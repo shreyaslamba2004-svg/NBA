@@ -1,51 +1,51 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ORL @ WAS,Anthony Davis 2+ ast + Wendell Carter Jr. 10+ pts,2,0.5602,0.4014,2.49,2.62,2.38,-0.0454,1.003,2.10-2.50
-ORL @ WAS,Wendell Carter Jr. 20+ pr + Desmond Bane 20+ pra,2,0.5492,0.4249,2.35,2.47,2.22,-0.0552,1.011,2.10-2.50
-ORL @ WAS,Wendell Carter Jr. 12+ pts + Desmond Bane 20+ pra,2,0.5176,0.3985,2.51,2.64,2.37,-0.0553,1.014,2.10-2.50
-ORL @ WAS,ORL win + Desmond Bane 20+ pra,2,0.5113,0.4935,2.03,2.13,1.91,-0.0563,1.025,1.85-2.10
+ORL @ WAS,ORL win + Wendell Carter Jr. 10+ pts,2,0.449,0.3913,2.56,2.68,2.5,-0.0228,1.034,2.10-2.50
+ORL @ WAS,Anthony Davis 2+ ast + Wendell Carter Jr. 10+ pts,2,0.5602,0.4038,2.48,2.6,2.36,-0.0469,1.003,2.10-2.50
+ORL @ WAS,Franz Wagner 25+ pts + Wendell Carter Jr. 15+ pr,2,0.5097,0.3938,2.54,2.67,2.39,-0.0572,1.015,2.10-2.50
 ORL @ WAS,ORL win + Wendell Carter Jr. 15+ pr,2,0.515,0.4713,2.12,2.23,2.0,-0.0587,1.009,1.85-2.10
 ORL @ WAS,Anthony Davis 2+ ast + Wendell Carter Jr. 15+ pr,2,0.6563,0.4968,2.01,2.11,1.89,-0.0624,0.999,1.85-2.10
+ORL @ WAS,Wendell Carter Jr. 20+ pr + Kyshawn George 1+ 3pm,2,0.5991,0.4625,2.16,2.27,2.03,-0.0632,1.002,1.85-2.10
 ORL @ WAS,Anthony Davis 2+ ast + Trae Young 20+ pra,2,0.6633,0.5215,1.92,2.01,1.79,-0.0657,1.005,1.65-1.85
 ORL @ WAS,Anthony Davis 2+ ast + Kyshawn George 15+ pr,2,0.6454,0.5061,1.98,2.07,1.84,-0.0674,1.002,1.65-1.85
 ORL @ WAS,Anthony Davis 2+ ast + Trae Young 10+ pts,2,0.6655,0.5275,1.9,1.99,1.76,-0.0695,1.003,1.65-1.85
 ORL @ WAS,Anthony Davis 2+ ast + Kyshawn George 1+ 3pm,2,0.7077,0.5637,1.77,1.86,1.65,-0.072,1.001,1.50-1.65
 ORL @ WAS,Anthony Davis 2+ ast + Trae Young 10+ pr,2,0.715,0.5696,1.76,1.84,1.63,-0.0728,1.0,1.50-1.65
-ORL @ WAS,Wendell Carter Jr. 15+ pr + Trae Young 1+ 3pm + Desmond Bane 20+ pra,3,0.6638,0.5271,1.9,1.99,1.64,-0.1358,1.003,1.50-1.65
+ORL @ WAS,Kyshawn George 15+ pr + Trae Young 1+ 3pm + Wendell Carter Jr. 6+ reb,3,0.6415,0.5279,1.89,1.99,1.62,-0.1434,1.003,1.50-1.65
 BKN @ CHA,Coby White pr under 20.5 + Moussa Diabate 5+ pa,2,0.6104,0.4709,2.12,2.23,1.97,-0.0719,0.996,1.85-2.10
 BKN @ CHA,game over 213.5 + Moussa Diabate 5+ pa,2,0.5197,0.4642,2.15,2.26,2.0,-0.0728,1.011,1.85-2.10
 BKN @ CHA,Coby White pra under 25.5 + Moussa Diabate 5+ pa,2,0.6169,0.478,2.09,2.2,1.94,-0.0739,0.995,1.85-2.10
 BKN @ CHA,Brandon Miller ra under 8.5 + Moussa Diabate 5+ pa,2,0.641,0.5191,1.93,2.02,1.77,-0.0799,0.999,1.65-1.85
-IND @ CHI,CHI win + Matas Buzelis 15+ pa,2,0.5011,0.4418,2.26,2.38,2.45,0.0821,1.028,2.10-2.50
-IND @ CHI,CHI win + Nic Claxton 10+ pr,2,0.5456,0.453,2.21,2.32,2.38,0.0787,1.01,2.10-2.50
-IND @ CHI,CHI win + Isaac Okoro 10+ pr,2,0.5079,0.4523,2.21,2.32,2.38,0.0746,1.024,2.10-2.50
-IND @ CHI,CHI win + Matas Buzelis 1+ 3pm,2,0.5639,0.5039,1.98,2.08,2.1,0.0567,1.007,1.85-2.10
-IND @ CHI,CHI win + Tre Jones 10+ pra,2,0.5785,0.517,1.93,2.03,2.04,0.0554,1.006,1.85-2.10
+IND @ CHI,CHI win + Nic Claxton 10+ pr,2,0.5456,0.453,2.21,2.32,2.44,0.1056,1.01,2.10-2.50
+IND @ CHI,CHI win + Isaac Okoro 10+ pr,2,0.5079,0.4523,2.21,2.32,2.43,0.1014,1.024,2.10-2.50
+IND @ CHI,CHI win + Matas Buzelis 10+ pts,2,0.5637,0.4975,2.01,2.11,2.2,0.0931,1.014,2.10-2.50
+IND @ CHI,CHI win + Matas Buzelis 10+ pa,2,0.5862,0.5202,1.92,2.02,2.09,0.0858,1.008,1.85-2.10
+IND @ CHI,CHI win + Tre Jones 10+ pra,2,0.5785,0.517,1.93,2.03,2.09,0.0817,1.006,1.85-2.10
 IND @ CHI,Nic Claxton 17+ pra + Matas Buzelis 10+ pts,2,0.5858,0.4553,2.2,2.31,2.05,-0.0666,1.004,1.85-2.10
 IND @ CHI,Tre Jones ast under 6.5 + Matas Buzelis 10+ pa,2,0.657,0.5201,1.92,2.02,1.78,-0.076,0.999,1.65-1.85
 IND @ CHI,Tre Jones ast under 6.5 + Matas Buzelis 1+ 3pm,2,0.6335,0.5049,1.98,2.08,1.83,-0.0761,1.0,1.65-1.85
 IND @ CHI,Tre Jones ra under 9.5 + Matas Buzelis 10+ pa,2,0.6146,0.5097,1.96,2.06,1.79,-0.086,0.997,1.65-1.85
 IND @ CHI,Nic Claxton 4+ reb + Matas Buzelis 10+ pts + Isaac Okoro 10+ pr,3,0.6269,0.5237,1.91,2.01,1.63,-0.1443,1.006,1.50-1.65
-OKC @ MIL,Tyler Herro pa under 24.5 + OKC win,2,0.4726,0.4361,2.29,2.41,2.28,-0.005,1.047,2.10-2.50
-OKC @ MIL,Tyler Herro pra under 28.5 + OKC win,2,0.4601,0.4291,2.33,2.45,2.31,-0.0077,1.048,2.10-2.50
-OKC @ MIL,Kyle Kuzma pa under 15.5 + OKC win,2,0.4754,0.4401,2.27,2.39,2.25,-0.0086,1.045,2.10-2.50
-OKC @ MIL,Ryan Rollins ra under 8.5 + OKC win,2,0.5073,0.4736,2.11,2.22,2.03,-0.0396,1.012,1.85-2.10
-OKC @ MIL,Kyle Kuzma pr under 18.5 + Isaiah Hartenstein 15+ pra,2,0.6486,0.4909,2.04,2.14,1.91,-0.0628,1.0,1.85-2.10
-OKC @ MIL,Kyle Kuzma pr under 18.5 + Isaiah Hartenstein 15+ pr,2,0.5962,0.4468,2.24,2.35,2.1,-0.063,0.998,1.85-2.10
-OKC @ MIL,Ryan Rollins ra under 8.5 + Jared McCain 1+ 3pm,2,0.6554,0.5161,1.94,2.03,1.8,-0.0721,1.0,1.65-1.85
-OKC @ MIL,Ryan Rollins ra under 8.5 + Myles Turner 5+ pa,2,0.6403,0.5053,1.98,2.08,1.83,-0.0736,0.998,1.65-1.85
-OKC @ MIL,OKC win + Kenrich Williams 10+ pr + Isaiah Hartenstein 10+ pa,3,0.5209,0.5184,1.93,2.03,1.73,-0.1052,1.03,1.65-1.85
-OKC @ MIL,OKC win + Kenrich Williams 10+ pr + Isaiah Hartenstein 15+ pr,3,0.5406,0.5398,1.85,1.95,1.64,-0.1158,1.019,1.50-1.65
-OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Jared McCain 1+ 3pm,3,0.5797,0.5879,1.7,1.79,1.5,-0.1172,1.021,1.50-1.65
-OKC @ MIL,OKC win + Isaiah Hartenstein 15+ pr + Shai Gilgeous-Alexander 4+ ast,3,0.5337,0.5473,1.83,1.92,1.61,-0.1186,1.022,1.50-1.65
+OKC @ MIL,Ryan Rollins 20+ pra + Myles Turner 10+ pr,2,0.728,0.4383,2.28,2.4,2.3,0.0066,1.003,2.10-2.50
+OKC @ MIL,Myles Turner 11+ pa + Ryan Rollins 15+ pra,2,0.7034,0.4261,2.35,2.46,2.35,-0.0007,1.005,2.10-2.50
+OKC @ MIL,Myles Turner 17+ pra + Ryan Rollins 15+ pra,2,0.7008,0.4263,2.35,2.46,2.34,-0.004,1.005,2.10-2.50
+OKC @ MIL,Ryan Rollins 20+ pra + Myles Turner 5+ pa,2,0.7584,0.4772,2.1,2.2,2.08,-0.0068,1.001,1.85-2.10
+OKC @ MIL,Ryan Rollins 15+ pa + Myles Turner 10+ pra,2,0.7829,0.5032,1.99,2.09,1.96,-0.0156,1.001,1.85-2.10
+OKC @ MIL,Ryan Rollins 15+ pa + Myles Turner 5+ pa,2,0.7918,0.5142,1.94,2.04,1.91,-0.0181,1.001,1.85-2.10
+OKC @ MIL,Ryan Rollins 4+ ast + Myles Turner 10+ pra,2,0.7357,0.523,1.91,2.01,1.82,-0.047,0.999,1.65-1.85
+OKC @ MIL,Ryan Rollins 4+ ast + Myles Turner 5+ pa,2,0.7445,0.5347,1.87,1.96,1.78,-0.0489,1.0,1.65-1.85
+OKC @ MIL,Ryan Rollins 1+ 3pm + Myles Turner 1+ 3pm,2,0.7821,0.6094,1.64,1.72,1.52,-0.073,1.0,1.50-1.65
+OKC @ MIL,Ryan Rollins 15+ pra + Myles Turner 10+ pr + OKC win,3,0.6756,0.5019,1.99,2.09,1.81,-0.0928,0.99,1.65-1.85
+OKC @ MIL,Ryan Rollins 10+ pa + Myles Turner 10+ pr + OKC win,3,0.6991,0.5441,1.84,1.93,1.65,-0.103,0.991,1.50-1.65
+OKC @ MIL,Ryan Rollins 1+ 3pm + OKC win + Myles Turner 10+ pra,3,0.6721,0.5393,1.85,1.95,1.65,-0.1118,0.99,1.50-1.65
 PHI @ HOU,Kevin Durant 25+ pa + HOU win,2,0.5209,0.4273,2.34,2.46,2.35,0.0038,1.036,2.10-2.50
 PHI @ HOU,Kevin Durant 21+ pts + HOU win,2,0.5031,0.418,2.39,2.51,2.39,0.0006,1.034,2.10-2.50
 PHI @ HOU,Kevin Durant 30+ pra + HOU win,2,0.544,0.4597,2.18,2.28,2.15,-0.0102,1.03,2.10-2.50
+PHI @ HOU,HOU win + Kevin Durant 4+ ast,2,0.5252,0.4667,2.14,2.25,2.08,-0.03,1.02,1.85-2.10
+PHI @ HOU,Jabari Walker 20+ pra + Kevin Durant 15+ pa,2,0.6503,0.4691,2.13,2.24,2.03,-0.0479,1.002,1.85-2.10
 PHI @ HOU,HOU win + Kevin Durant 25+ pra,2,0.6716,0.6245,1.6,1.68,1.52,-0.0486,1.016,1.50-1.65
-PHI @ HOU,Jabari Walker 20+ pra + Kevin Durant 15+ pa,2,0.647,0.4679,2.14,2.24,2.03,-0.0504,1.0,1.85-2.10
-PHI @ HOU,Jabari Walker 18+ pr + VJ Edgecombe 10+ pts,2,0.6243,0.4624,2.16,2.27,2.04,-0.0548,1.003,1.85-2.10
-PHI @ HOU,Jabari Walker 18+ pr + Alperen Sengun 6+ reb,2,0.6232,0.4574,2.19,2.3,2.07,-0.0552,1.0,1.85-2.10
-PHI @ HOU,HOU win + Jabari Walker 15+ pra,2,0.6979,0.612,1.63,1.72,1.54,-0.0553,0.993,1.50-1.65
-PHI @ HOU,HOU win + Jabari Walker 10+ pa,2,0.6545,0.5628,1.78,1.87,1.68,-0.0561,0.987,1.65-1.85
-PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 25+ pra,2,0.704,0.535,1.87,1.96,1.75,-0.0642,1.002,1.65-1.85
-PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 15+ pts,2,0.7218,0.5562,1.8,1.89,1.68,-0.0678,1.002,1.65-1.85
-PHI @ HOU,Jabari Walker 10+ pa + Alperen Sengun 6+ reb,2,0.7617,0.5989,1.67,1.75,1.55,-0.0746,1.0,1.50-1.65
+PHI @ HOU,Jabari Walker 18+ pr + Kevin Durant 15+ pa,2,0.6568,0.4842,2.07,2.17,1.95,-0.0536,1.003,1.85-2.10
+PHI @ HOU,HOU win + Jabari Walker 15+ pra,2,0.6968,0.6123,1.63,1.71,1.54,-0.0549,0.994,1.50-1.65
+PHI @ HOU,HOU win + Jabari Walker 10+ pa,2,0.6513,0.5619,1.78,1.87,1.68,-0.0575,0.987,1.65-1.85
+PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 25+ pra,2,0.7011,0.5346,1.87,1.96,1.75,-0.0649,1.003,1.65-1.85
+PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 15+ pts,2,0.7194,0.5562,1.8,1.89,1.68,-0.0678,1.003,1.65-1.85
+PHI @ HOU,Jabari Walker 10+ pa + Alperen Sengun 6+ reb,2,0.7585,0.5984,1.67,1.75,1.55,-0.0753,1.0,1.50-1.65
