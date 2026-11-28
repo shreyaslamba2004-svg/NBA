@@ -96,13 +96,14 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910048,IND @ CHI,prop_reb,over,Matas Buzelis,1641824.0,8.5,draftkings,557.0,6.57,0.2047,4.89,0.1422,0.1422,0.0624,,0.3446,0.1535,0.0088,0.0004,False,False,False,,,
 401910050,PHI @ HOU,prop_pr,over,Kevin Durant,201142.0,29.5,draftkings,174.0,2.74,0.4904,2.04,0.3411,0.3411,0.1494,,0.3438,0.3681,0.0087,0.0012,False,True,False,,,
 401910049,OKC @ MIL,prop_pra,over,Isaiah Hartenstein,1628392.0,39.5,draftkings,1280.0,13.8,0.0974,10.27,0.0677,0.0677,0.0297,,0.3439,0.0731,0.0087,0.0002,False,True,False,,,
-401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,5.5,draftkings,327.0,4.27,0.3146,3.18,0.2189,0.2189,0.0957,,0.3433,0.2362,0.0086,0.0007,False,True,False,,,
 401910046,ORL @ WAS,prop_pa,over,Anthony Davis,203076.0,44.5,draftkings,2400.0,25.0,0.0537,18.61,0.0374,0.0374,0.0163,,0.3433,0.0403,0.0086,0.0001,False,True,False,,,
+401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,5.5,draftkings,327.0,4.27,0.3146,3.18,0.2189,0.2189,0.0957,,0.3433,0.2362,0.0086,0.0007,False,True,False,,,
 401910050,PHI @ HOU,prop_ast,over,VJ Edgecombe,1642845.0,6.5,draftkings,277.0,3.77,0.3552,2.82,0.2479,0.2479,0.1073,,0.3392,0.2673,0.0078,0.0007,False,False,False,,,
 401910048,IND @ CHI,prop_reb,over,Matas Buzelis,1641824.0,9.5,draftkings,920.0,10.2,0.1312,7.62,0.0916,0.0916,0.0395,,0.3379,0.0988,0.0076,0.0002,False,True,False,,,
 401910046,ORL @ WAS,prop_pts,over,Wendell Carter Jr.,1628976.0,14.5,draftkings,231.0,3.31,0.403,2.48,0.2824,0.2824,0.1207,,0.3339,0.3042,0.0069,0.0007,False,True,False,Anthony Black,0.4418,0.3585
-401910050,PHI @ HOU,prop_ast,over,VJ Edgecombe,1642845.0,10.5,draftkings,2500.0,26.0,0.0509,19.63,0.0359,0.0359,0.015,,0.3243,0.0387,0.0051,0.0001,False,False,False,,,
+401910048,IND @ CHI,prop_pr,over,Josh Giddey,1630581.0,29.5,draftkings,557.0,6.57,0.2027,4.93,0.1422,0.1422,0.0605,,0.332,0.1532,0.0065,0.0003,False,True,False,Josh Giddey,0.0,0.2052
 401910050,PHI @ HOU,prop_reb,over,Jabari Walker,1631133.0,9.5,draftkings,336.0,4.36,0.3037,3.29,0.2144,0.2144,0.0894,,0.3242,0.2305,0.0051,0.0004,False,True,False,Kentavious Caldwell-Pope,0.3327,0.2834
+401910050,PHI @ HOU,prop_ast,over,VJ Edgecombe,1642845.0,10.5,draftkings,2500.0,26.0,0.0509,19.63,0.0359,0.0359,0.015,,0.3243,0.0387,0.0051,0.0001,False,False,False,,,
 401910049,OKC @ MIL,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,10.5,draftkings,1880.0,19.8,0.0669,14.96,0.0472,0.0472,0.0197,,0.3239,0.0508,0.005,0.0001,False,False,False,,,
 401910049,OKC @ MIL,prop_ast,over,Jared McCain,1642272.0,4.5,draftkings,1780.0,18.8,0.0702,14.24,0.0497,0.0497,0.0205,,0.3206,0.0534,0.0044,0.0001,False,False,False,,,
 401910048,IND @ CHI,prop_pr,over,Nic Claxton,1629651.0,24.5,draftkings,750.0,8.5,0.1551,6.45,0.11,0.11,0.0451,,0.3183,0.1181,0.004,0.0001,False,True,False,Josh Giddey,0.1848,0.1306

@@ -1,6 +1,6 @@
 # Line ladders · Sat 28 Nov 2026 (US date)
 
-Updated **Sun 29 Nov, 06:58 AM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Sun 29 Nov, 07:03 AM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -1451,15 +1451,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PRA | 28.5 | 39% | 2.55 | 61% | 1.64 | est |
 | PRA | 29.5 | 35% | 2.82 | 65% | 1.55 | est |
 | PRA | 30.5 | 32% | 3.14 | 68% | 1.47 | est |
-| PR | 19.5 | 70% | 1.43 | 30% | 3.32 | est |
-| PR | 20.5 | 65% | 1.53 | 35% | 2.88 | est |
-| PR | 21.5 | 60% | 1.66 | 40% | 2.52 | est |
-| PR | 22.5 | 55% | 1.81 | 45% | 2.24 | est |
-| PR | 23.5 ★ | 50% | 1.98 | 50% | 2.02 | book |
-| PR | 24.5 | 46% | 2.18 | 54% | 1.85 | est |
-| PR | 25.5 | 42% | 2.39 | 58% | 1.72 | est |
-| PR | 26.5 | 38% | 2.66 | 62% | 1.60 | est |
-| PR | 27.5 | 34% | 2.96 | 66% | 1.51 | est |
+| PR | 19.5 | 71% | 1.41 | 29% | 3.42 | est |
+| PR | 20.5 | 66% | 1.51 | 34% | 2.96 | est |
+| PR | 21.5 | 61% | 1.63 | 39% | 2.58 | est |
+| PR | 22.5 | 56% | 1.78 | 44% | 2.29 | est |
+| PR | 23.5 ★ | 52% | 1.94 | 48% | 2.06 | book |
+| PR | 24.5 | 47% | 2.13 | 53% | 1.89 | est |
+| PR | 25.5 | 43% | 2.33 | 57% | 1.75 | est |
+| PR | 26.5 | 38% | 2.60 | 62% | 1.63 | est |
+| PR | 27.5 | 35% | 2.88 | 65% | 1.53 | est |
 | PA | 16.5 | 69% | 1.45 | 31% | 3.25 | est |
 | PA | 17.5 | 64% | 1.56 | 36% | 2.80 | est |
 | PA | 18.5 | 59% | 1.69 | 41% | 2.44 | est |
@@ -1733,15 +1733,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PRA | 19.5 | 32% | 3.15 | 68% | 1.46 | est |
 | PRA | 20.5 | 27% | 3.74 | 73% | 1.36 | est |
 | PRA | 21.5 | 22% | 4.46 | 78% | 1.29 | est |
-| PR | 10.5 | 75% | 1.33 | 25% | 4.05 | est |
-| PR | 11.5 | 68% | 1.46 | 32% | 3.17 | est |
+| PR | 10.5 | 75% | 1.33 | 25% | 4.07 | est |
+| PR | 11.5 | 69% | 1.46 | 31% | 3.18 | est |
 | PR | 12.5 | 61% | 1.63 | 39% | 2.59 | est |
-| PR | 13.5 | 54% | 1.84 | 46% | 2.20 | est |
-| PR | 14.5 ★ | 47% | 2.11 | 53% | 1.90 | book |
-| PR | 15.5 | 41% | 2.44 | 59% | 1.69 | est |
-| PR | 16.5 | 35% | 2.86 | 65% | 1.54 | est |
-| PR | 17.5 | 29% | 3.42 | 71% | 1.41 | est |
-| PR | 18.5 | 24% | 4.13 | 76% | 1.32 | est |
+| PR | 13.5 | 55% | 1.83 | 45% | 2.20 | est |
+| PR | 14.5 ★ | 48% | 2.10 | 52% | 1.91 | book |
+| PR | 15.5 | 41% | 2.43 | 59% | 1.70 | est |
+| PR | 16.5 | 35% | 2.85 | 65% | 1.54 | est |
+| PR | 17.5 | 29% | 3.40 | 71% | 1.42 | est |
+| PR | 18.5 | 24% | 4.12 | 76% | 1.32 | est |
 | PA | 8.5 | 81% | 1.24 | 19% | 5.15 | est |
 | PA | 9.5 | 72% | 1.39 | 28% | 3.56 | book |
 | PA | 10.5 | 67% | 1.49 | 33% | 3.03 | est |
