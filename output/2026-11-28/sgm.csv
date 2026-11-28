@@ -1,14 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ORL @ WAS,Alex Sarr 2+ ast + Trae Young 1+ 3pm,2,0.5528,0.4221,2.37,2.49,2.22,-0.0628,1.004,2.10-2.50
-ORL @ WAS,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5283,0.4105,2.44,2.56,2.28,-0.0645,1.006,2.10-2.50
-ORL @ WAS,Alex Sarr 2+ ast + Kyshawn George 1+ 3pm,2,0.5767,0.4422,2.26,2.37,2.11,-0.0652,1.003,2.10-2.50
-ORL @ WAS,Alex Sarr 2+ ast + Trae Young 10+ pr,2,0.5828,0.455,2.2,2.31,2.04,-0.07,1.002,1.85-2.10
-ORL @ WAS,Alex Sarr 2+ ast + AJ Dybantsa 4+ reb,2,0.5659,0.4441,2.25,2.36,2.09,-0.0701,1.003,1.85-2.10
-ORL @ WAS,Trae Young 11+ ra + Kyshawn George 1+ 3pm,2,0.5977,0.4782,2.09,2.2,1.94,-0.0735,1.004,1.85-2.10
-ORL @ WAS,ORL win + Kyshawn George 1+ 3pm,2,0.5552,0.5281,1.89,1.99,1.74,-0.0818,0.995,1.65-1.85
-ORL @ WAS,ORL win + Trae Young 1+ 3pm,2,0.5308,0.5027,1.99,2.09,1.83,-0.082,0.994,1.65-1.85
-ORL @ WAS,ORL win + AJ Dybantsa 4+ reb,2,0.5474,0.5328,1.88,1.97,1.72,-0.0823,1.0,1.65-1.85
-ORL @ WAS,Trae Young 2+ 3pm + Alex Sarr 10+ pra,2,0.644,0.5536,1.81,1.9,1.65,-0.0888,1.002,1.50-1.65
+ORL @ WAS,Franz Wagner 32+ pr + Wendell Carter Jr. 15+ pr,2,0.5657,0.4028,2.48,2.61,2.41,-0.0312,1.006,2.10-2.50
+ORL @ WAS,Wendell Carter Jr. 20+ pr + Jalen Suggs 1+ 3pm,2,0.6132,0.4213,2.37,2.49,2.3,-0.0327,1.004,2.10-2.50
+ORL @ WAS,Wendell Carter Jr. 20+ pr + Franz Wagner 4+ reb,2,0.6274,0.4342,2.3,2.42,2.22,-0.0345,1.005,2.10-2.50
+ORL @ WAS,Wendell Carter Jr. 20+ pr + Desmond Bane 10+ pts,2,0.6668,0.4659,2.15,2.25,2.06,-0.0392,1.002,1.85-2.10
+ORL @ WAS,Wendell Carter Jr. 20+ pr + Kyshawn George 1+ 3pm,2,0.6585,0.4654,2.15,2.26,2.06,-0.0408,1.003,1.85-2.10
+ORL @ WAS,Wendell Carter Jr. 22+ pra + Desmond Bane 15+ pa,2,0.6448,0.4624,2.16,2.27,2.06,-0.0455,1.004,1.85-2.10
+ORL @ WAS,Wendell Carter Jr. 8+ reb + Kyshawn George 1+ 3pm,2,0.644,0.5042,1.98,2.08,1.85,-0.0676,1.001,1.65-1.85
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Jalen Suggs 1+ 3pm + Franz Wagner 4+ reb,3,0.7169,0.5214,1.92,2.01,1.69,-0.1163,1.003,1.65-1.85
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Desmond Bane 15+ pr + Jalen Suggs 1+ 3pm,3,0.7437,0.5366,1.86,1.96,1.64,-0.1174,1.0,1.50-1.65
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Desmond Bane 15+ pr + Jalen Suggs 1+ stl,3,0.7092,0.5198,1.92,2.02,1.7,-0.1188,1.002,1.65-1.85
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Jalen Suggs 1+ 3pm + Desmond Bane 15+ pa,3,0.7344,0.5362,1.87,1.96,1.64,-0.1191,1.001,1.50-1.65
+ORL @ WAS,Desmond Bane 15+ pr + Franz Wagner 4+ reb + Jalen Suggs 1+ stl,3,0.7026,0.5643,1.77,1.86,1.53,-0.1388,1.003,1.50-1.65
 BKN @ CHA,game over 213.5 + Egor Demin 10+ pra,2,0.465,0.4152,2.41,2.53,2.28,-0.052,1.034,2.10-2.50
 BKN @ CHA,Coby White pr under 20.5 + Egor Demin 10+ pra,2,0.5349,0.4125,2.42,2.55,2.25,-0.0707,0.997,2.10-2.50
 BKN @ CHA,Coby White pr under 20.5 + Moussa Diabate 5+ pa,2,0.6104,0.4709,2.12,2.23,1.97,-0.0719,0.996,1.85-2.10
@@ -23,10 +25,10 @@ BKN @ CHA,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 10+ pra,2,0.6897,0.5751
 BKN @ CHA,Mikel Brown Jr. 3pm under 2.5 + Moussa Diabate 5+ pa + Day'Ron Sharpe 10+ pra,3,0.6594,0.527,1.9,1.99,1.63,-0.1418,0.997,1.50-1.65
 IND @ CHI,CHI win + Isaac Okoro 10+ pr,2,0.5079,0.4481,2.23,2.34,2.46,0.1037,1.024,2.10-2.50
 IND @ CHI,CHI win + Nic Claxton 10+ pr,2,0.5456,0.4573,2.19,2.3,2.41,0.103,1.01,2.10-2.50
-IND @ CHI,CHI win + Matas Buzelis 1+ 3pm,2,0.5639,0.5003,2.0,2.1,2.17,0.0849,1.007,2.10-2.50
+IND @ CHI,CHI win + Matas Buzelis 15+ pr,2,0.5604,0.491,2.04,2.14,2.22,0.091,1.01,2.10-2.50
 IND @ CHI,CHI win + Tre Jones 10+ pra,2,0.5785,0.5202,1.92,2.02,2.08,0.0801,1.006,1.85-2.10
 IND @ CHI,CHI win + Pascal Siakam 20+ pra,2,0.5675,0.5117,1.95,2.05,2.07,0.0594,0.987,1.85-2.10
-IND @ CHI,game over 234.5 + Pascal Siakam 20+ pra,2,0.478,0.4612,2.17,2.28,2.02,-0.0684,1.019,1.85-2.10
+IND @ CHI,Nic Claxton 15+ pr + Matas Buzelis 15+ pr,2,0.5801,0.4569,2.19,2.3,2.04,-0.0679,1.007,1.85-2.10
 IND @ CHI,Tre Jones ast under 6.5 + Matas Buzelis 1+ 3pm,2,0.6335,0.5026,1.99,2.09,1.84,-0.0751,1.0,1.65-1.85
 IND @ CHI,Tre Jones ast under 6.5 + Pascal Siakam 20+ pra,2,0.648,0.5224,1.91,2.01,1.76,-0.082,0.997,1.65-1.85
 IND @ CHI,Nic Claxton 17+ pra + Tre Jones 10+ pra,2,0.6061,0.4947,2.02,2.12,1.85,-0.0848,1.004,1.65-1.85
