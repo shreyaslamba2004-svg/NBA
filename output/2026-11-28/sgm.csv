@@ -11,18 +11,18 @@ IND @ CHI,Isaac Okoro 10+ pr + Nic Claxton 4+ reb + Matas Buzelis 10+ pts,3,0.68
 IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pa + Matas Buzelis 10+ pts,3,0.7244,0.5706,1.75,1.84,1.53,-0.1294,1.009,1.50-1.65
 IND @ CHI,Isaac Okoro 10+ pr + Nic Claxton 4+ reb + Matas Buzelis 4+ reb,3,0.6277,0.4962,2.02,2.12,1.75,-0.1328,1.006,1.65-1.85
 IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pa + Matas Buzelis 4+ reb,3,0.6596,0.5234,1.91,2.01,1.66,-0.1335,1.006,1.65-1.85
-OKC @ MIL,Nate Ament pts under 12.5 + OKC win,2,0.511,0.4503,2.22,2.33,2.19,-0.0143,1.031,2.10-2.50
-OKC @ MIL,Nate Ament pr under 17.5 + OKC win,2,0.5057,0.4494,2.23,2.34,2.18,-0.0202,1.028,2.10-2.50
-OKC @ MIL,OKC win + Kel'el Ware pts under 13.5,2,0.5033,0.462,2.16,2.27,2.11,-0.0264,1.03,2.10-2.50
-OKC @ MIL,Bennett Stirtz pts under 10.5 + Ryan Rollins 1+ 3pm,2,0.5981,0.4551,2.2,2.31,2.06,-0.0639,1.002,1.85-2.10
-OKC @ MIL,Myles Turner 17+ pr + Ryan Rollins 1+ 3pm,2,0.5677,0.4457,2.24,2.36,2.1,-0.0661,1.003,1.85-2.10
-OKC @ MIL,game over 223.5 + Myles Turner 10+ pra,2,0.5318,0.4516,2.21,2.32,2.06,-0.0683,1.011,1.85-2.10
-OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Jared McCain 15+ pra,3,0.564,0.5114,1.96,2.05,1.8,-0.0795,1.041,1.65-1.85
-OKC @ MIL,Isaiah Hartenstein 10+ pa + Jared McCain 15+ pra,2,0.6972,0.5937,1.68,1.77,1.54,-0.0873,1.007,1.50-1.65
-OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Kenrich Williams 1+ 3pm,3,0.5476,0.4968,2.01,2.11,1.83,-0.0891,1.03,1.65-1.85
-OKC @ MIL,OKC win + Jared McCain 15+ pra + Isaiah Hartenstein 20+ pra,3,0.5578,0.5128,1.95,2.05,1.77,-0.0897,1.032,1.65-1.85
-OKC @ MIL,Isaiah Hartenstein 10+ pa + Kenrich Williams 1+ 3pm,2,0.6811,0.5803,1.72,1.81,1.57,-0.0912,1.002,1.50-1.65
-OKC @ MIL,Isaiah Hartenstein 10+ pa + Brayden Burries 1+ 3pm,2,0.6997,0.5935,1.68,1.77,1.53,-0.0914,1.001,1.50-1.65
+OKC @ MIL,OKC win + Isaiah Hartenstein 14+ pa,2,0.4745,0.4372,2.29,2.4,2.25,-0.0141,1.037,2.10-2.50
+OKC @ MIL,OKC win + Nate Ament pts under 12.5,2,0.511,0.4665,2.14,2.25,2.09,-0.0237,1.031,1.85-2.10
+OKC @ MIL,Jared McCain 2+ ast + OKC win,2,0.4731,0.4247,2.35,2.47,2.29,-0.0291,1.016,2.10-2.50
+OKC @ MIL,OKC win + Kel'el Ware pr under 21.5,2,0.465,0.4262,2.35,2.46,2.28,-0.0302,1.026,2.10-2.50
+OKC @ MIL,Myles Turner 17+ pr + Jared McCain 10+ pr,2,0.5957,0.469,2.13,2.24,1.99,-0.0685,1.005,1.85-2.10
+OKC @ MIL,Myles Turner 17+ pr + Ryan Rollins 1+ 3pm,2,0.5677,0.4444,2.25,2.36,2.1,-0.0688,1.003,1.85-2.10
+OKC @ MIL,Ryan Rollins 2+ 3pm + Jared McCain 10+ pr,2,0.6242,0.5081,1.97,2.07,1.81,-0.0801,1.0,1.65-1.85
+OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Jared McCain 10+ pts,3,0.5718,0.5193,1.93,2.02,1.76,-0.0838,1.036,1.65-1.85
+OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Kenrich Williams 1+ 3pm,3,0.5476,0.4982,2.01,2.11,1.83,-0.0897,1.03,1.65-1.85
+OKC @ MIL,Jared McCain 10+ pts + Kenrich Williams 1+ 3pm,2,0.6804,0.5855,1.71,1.79,1.55,-0.0929,1.003,1.50-1.65
+OKC @ MIL,Jared McCain 10+ pts + Kenrich Williams 10+ pr,2,0.6984,0.6027,1.66,1.74,1.5,-0.094,1.003,1.50-1.65
+OKC @ MIL,Kenrich Williams 1+ 3pm + Isaiah Hartenstein 20+ pra,2,0.6797,0.5904,1.69,1.78,1.53,-0.0944,1.004,1.50-1.65
 PHI @ HOU,Kevin Durant 31+ pra + HOU win,2,0.5138,0.4336,2.31,2.42,2.32,0.0074,1.033,2.10-2.50
 PHI @ HOU,Kevin Durant 25+ pa + HOU win,2,0.5209,0.4435,2.25,2.37,2.26,0.0033,1.036,2.10-2.50
 PHI @ HOU,HOU win + Kevin Durant 21+ pts,2,0.5031,0.4372,2.29,2.4,2.28,-0.0024,1.034,2.10-2.50
