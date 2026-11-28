@@ -1,13 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BKN @ CHA,Naz Reid pts under 18.5 + Day'Ron Sharpe 10+ pra,2,0.5834,0.477,2.1,2.2,2.01,-0.0405,0.999,1.85-2.10
-BKN @ CHA,Naz Reid pts under 18.5 + Moussa Diabate 5+ pa,2,0.5927,0.477,2.1,2.2,2.01,-0.0421,0.994,1.85-2.10
-BKN @ CHA,Moussa Diabate pts under 9.5 + Day'Ron Sharpe 10+ pra,2,0.4706,0.4572,2.19,2.3,2.06,-0.0578,0.998,1.85-2.10
-BKN @ CHA,Egor Demin pts under 9.5 + Moussa Diabate 5+ pa,2,0.461,0.4435,2.25,2.37,2.11,-0.0648,0.997,2.10-2.50
-BKN @ CHA,CHA win + Brandon Miller ra under 8.5,2,0.5246,0.3965,2.52,2.65,2.36,-0.0657,0.987,2.10-2.50
-BKN @ CHA,Day'Ron Sharpe 9+ pts + Moussa Diabate 5+ pa,2,0.4876,0.4419,2.26,2.38,2.11,-0.0682,0.998,2.10-2.50
-BKN @ CHA,Brandon Miller ra under 8.5 + Moussa Diabate 5+ pa,2,0.6414,0.5258,1.9,2.0,1.74,-0.0836,0.999,1.65-1.85
-BKN @ CHA,Brandon Miller ra under 8.5 + Day'Ron Sharpe 10+ pra,2,0.6287,0.5237,1.91,2.01,1.75,-0.0858,1.0,1.65-1.85
-BKN @ CHA,Brandon Miller ra under 8.5 + Moussa Diabate 5+ pa + Day'Ron Sharpe 10+ pra,3,0.6012,0.4799,2.08,2.19,1.8,-0.1383,0.999,1.65-1.85
+BKN @ CHA,Naz Reid pts under 18.5 + Sion James 5+ pr,2,0.5778,0.4415,2.27,2.38,2.2,-0.0276,0.996,2.10-2.50
+BKN @ CHA,Naz Reid pts under 18.5 + Royce O'Neale 5+ pr,2,0.5349,0.4087,2.45,2.57,2.37,-0.0315,0.992,2.10-2.50
+BKN @ CHA,Naz Reid pts under 18.5 + Royce O'Neale 5+ pra,2,0.5655,0.4376,2.29,2.4,2.21,-0.0333,0.993,2.10-2.50
+BKN @ CHA,Naz Reid pts under 18.5 + Moussa Diabate 5+ pa,2,0.6039,0.4805,2.08,2.19,2.01,-0.0351,0.998,1.85-2.10
+BKN @ CHA,Naz Reid pts under 18.5 + Day'Ron Sharpe 10+ pra,2,0.5932,0.4787,2.09,2.19,2.01,-0.0362,1.0,1.85-2.10
+BKN @ CHA,Naz Reid pts under 18.5 + Brandon Miller 1+ 3pm,2,0.5991,0.4815,2.08,2.18,2.0,-0.0376,0.998,1.85-2.10
+BKN @ CHA,Royce O'Neale 3pm under 1.5 + Sion James 5+ pr,2,0.6676,0.5188,1.93,2.02,1.79,-0.0724,0.999,1.65-1.85
+BKN @ CHA,Royce O'Neale 3pm under 1.5 + Moussa Diabate 5+ pa,2,0.6961,0.5632,1.78,1.86,1.63,-0.0819,0.999,1.50-1.65
+BKN @ CHA,Royce O'Neale 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6919,0.5655,1.77,1.86,1.62,-0.0825,1.0,1.50-1.65
+BKN @ CHA,Royce O'Neale 3pm under 1.5 + Day'Ron Sharpe 10+ pra,2,0.6835,0.5609,1.78,1.87,1.63,-0.0833,1.0,1.50-1.65
+BKN @ CHA,Royce O'Neale 3pm under 1.5 + Mikel Brown Jr. 10+ pa,2,0.6293,0.5162,1.94,2.03,1.77,-0.0845,0.999,1.65-1.85
+BKN @ CHA,Royce O'Neale 3pm under 1.5 + Grayson Allen 1+ 3pm,2,0.6498,0.5332,1.88,1.97,1.71,-0.0858,0.998,1.65-1.85
 IND @ CHI,IND win + Pascal Siakam 20+ pra,2,0.3756,0.4844,2.06,2.17,2.01,-0.0265,1.02,1.85-2.10
 IND @ CHI,IND win + Matas Buzelis 4+ reb,2,0.3278,0.4099,2.44,2.56,2.37,-0.0285,1.01,2.10-2.50
 IND @ CHI,IND win + Nic Claxton 4+ reb,2,0.3279,0.4049,2.47,2.59,2.38,-0.0353,1.0,2.10-2.50

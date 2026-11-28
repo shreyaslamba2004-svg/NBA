@@ -43,14 +43,14 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,6.5,draftkings,650.0,7.5,0.1938,5.16,0.1246,0.1246,0.0691,,0.4531,0.1371,0.0284,0.0011,False,False,False,,,
 401910050,PHI @ HOU,prop_reb,over,Jabari Walker,1631133.0,11.5,draftkings,850.0,9.5,0.1524,6.56,0.0984,0.0984,0.054,,0.4478,0.1082,0.0275,0.0008,False,True,False,,,
 401910050,PHI @ HOU,prop_ast,over,VJ Edgecombe,1642845.0,7.5,draftkings,508.0,6.08,0.2367,4.22,0.1537,0.1537,0.083,,0.4394,0.1687,0.026,0.0013,False,True,False,,,
+401910047,BKN @ CHA,prop_pts,under,Naz Reid,1629675.0,18.5,tab,-105.0,1.95,0.6335,1.58,0.4797,0.501,0.1325,6.78,0.2369,0.525,0.025,0.0066,False,True,True,,,
 401910049,OKC @ MIL,moneyline,MIL,,,,sportsbet,515.0,6.15,0.2174,4.6,0.1564,0.1667,0.0507,3.98,0.337,0.1667,0.0249,0.0012,False,True,True,,,
 401910050,PHI @ HOU,prop_ast,over,Amen Thompson,1641708.0,6.5,draftkings,1060.0,11.6,0.1233,8.11,0.0806,0.0806,0.0427,,0.4301,0.0883,0.0243,0.0006,False,False,False,,,
 401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,7.5,draftkings,1220.0,13.2,0.1083,9.23,0.0708,0.0708,0.0375,,0.4296,0.0776,0.0242,0.0005,False,True,False,,,
 401910050,PHI @ HOU,prop_reb,over,Jabari Walker,1631133.0,10.5,draftkings,549.0,6.49,0.2197,4.55,0.144,0.144,0.0757,,0.426,0.1577,0.0235,0.0011,False,False,False,Kentavious Caldwell-Pope,0.2428,0.201
 401910050,PHI @ HOU,prop_fg3m,under,Kentavious Caldwell-Pope,203484.0,1.5,draftkings,100.0,2.0,0.7105,1.41,0.4673,0.4673,0.2432,,0.4209,0.5113,0.0226,0.0057,True,False,True,Kentavious Caldwell-Pope,0.0,0.7087
-401910047,BKN @ CHA,prop_pts,under,Naz Reid,1629675.0,18.5,tab,-105.0,1.95,0.6229,1.61,0.4797,0.501,0.1219,6.78,0.2162,0.5231,0.0213,0.0056,False,True,True,,,
-401910048,IND @ CHI,prop_pr,over,Nic Claxton,1629651.0,24.5,draftkings,810.0,9.1,0.1551,6.45,0.1027,0.1027,0.0524,,0.4114,0.1122,0.0209,0.0006,False,True,False,Josh Giddey,0.1848,0.1306
 401910050,PHI @ HOU,prop_ast,over,Tyrese Maxey,1630178.0,11.5,draftkings,2000.0,21.0,0.0672,14.88,0.0445,0.0445,0.0227,,0.4113,0.0486,0.0209,0.0003,False,True,False,,,
+401910048,IND @ CHI,prop_pr,over,Nic Claxton,1629651.0,24.5,draftkings,810.0,9.1,0.1551,6.45,0.1027,0.1027,0.0524,,0.4114,0.1122,0.0209,0.0006,False,True,False,Josh Giddey,0.1848,0.1306
 401910049,OKC @ MIL,prop_pa,over,Isaiah Hartenstein,1628392.0,24.5,draftkings,1700.0,18.0,0.0781,12.81,0.0519,0.0519,0.0261,,0.4051,0.0567,0.0197,0.0003,False,True,False,,,
 401910049,OKC @ MIL,prop_ast,over,Alex Caruso,1627936.0,3.5,draftkings,330.0,4.3,0.3265,3.06,0.2173,0.2173,0.1091,,0.4038,0.2371,0.0195,0.0015,False,True,False,,,
 401910050,PHI @ HOU,prop_ast,over,Tyrese Maxey,1630178.0,9.5,draftkings,730.0,8.3,0.1685,5.93,0.1126,0.1126,0.0559,,0.3988,0.1227,0.0186,0.0006,False,True,False,,,
@@ -63,35 +63,39 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910048,IND @ CHI,prop_pra,over,Josh Giddey,1630581.0,34.5,draftkings,236.0,3.36,0.4132,2.42,0.2781,0.2781,0.1351,,0.3884,0.3026,0.0167,0.0018,False,True,False,Josh Giddey,0.0,0.414
 401910050,PHI @ HOU,prop_reb,over,Jabari Walker,1631133.0,12.5,draftkings,1280.0,13.8,0.1005,9.95,0.0677,0.0677,0.0328,,0.3868,0.0737,0.0164,0.0003,False,False,False,,,
 401910049,OKC @ MIL,prop_ast,over,Jared McCain,1642272.0,3.5,draftkings,750.0,8.5,0.163,6.14,0.11,0.11,0.053,,0.3853,0.1195,0.0162,0.0005,False,True,False,,,
+401910047,BKN @ CHA,prop_reb,over,Mikel Brown Jr.,905101761.0,4.5,draftkings,910.0,10.1,0.1364,7.33,0.0925,0.0925,0.0439,,0.3781,0.1005,0.0149,0.0004,False,False,False,,,
 401910049,OKC @ MIL,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,9.5,draftkings,1120.0,12.2,0.1128,8.87,0.0766,0.0766,0.0362,,0.376,0.0832,0.0145,0.0003,False,True,False,,,
 401910048,IND @ CHI,moneyline,IND,,,,pointsbetau,-105.0,1.95,0.3906,2.56,0.4892,0.5196,-0.1289,4.71,-0.2374,0.5196,0.0144,0.0038,False,True,True,T.J. McConnell,0.4145,0.4774
 401910050,PHI @ HOU,prop_ast,over,Amen Thompson,1641708.0,5.5,draftkings,514.0,6.14,0.2239,4.47,0.1522,0.1522,0.0716,,0.3745,0.1652,0.0142,0.0007,False,True,False,,,
 401910049,OKC @ MIL,prop_ast,over,Isaiah Hartenstein,1628392.0,7.5,draftkings,970.0,10.7,0.1283,7.79,0.0873,0.0873,0.041,,0.3733,0.0948,0.014,0.0004,False,True,False,,,
 401910050,PHI @ HOU,prop_pa,over,Amen Thompson,1641708.0,29.5,draftkings,900.0,10.0,0.1369,7.3,0.0935,0.0935,0.0435,,0.3693,0.1013,0.0133,0.0004,False,True,False,,,
+401910047,BKN @ CHA,prop_reb,over,Mikel Brown Jr.,905101761.0,3.5,draftkings,402.0,5.02,0.2718,3.68,0.1862,0.1862,0.0856,,0.3644,0.2017,0.0124,0.0008,False,True,False,,,
+401910047,BKN @ CHA,prop_pts,under,Moussa Diabate,1631217.0,9.5,unibet,100.0,2.0,0.5252,1.9,0.4594,0.502,0.0232,8.85,0.0504,0.5062,0.0124,0.0031,False,True,True,,,
 401910050,PHI @ HOU,prop_reb,over,Jabari Walker,1631133.0,9.5,draftkings,349.0,4.49,0.3037,3.29,0.2081,0.2081,0.0956,,0.3637,0.2254,0.0122,0.0009,False,True,False,Kentavious Caldwell-Pope,0.3327,0.2834
 401910048,IND @ CHI,prop_ast,over,Josh Giddey,1630581.0,10.5,draftkings,230.0,3.3,0.4131,2.42,0.2832,0.2832,0.1299,,0.3633,0.3067,0.0122,0.0013,False,False,False,Josh Giddey,0.0,0.4222
-401910049,OKC @ MIL,prop_pra,over,Myles Turner,1626167.0,29.5,draftkings,740.0,8.4,0.1597,6.26,0.1113,0.1113,0.0485,,0.3419,0.12,0.0083,0.0003,False,True,False,,,
+401910047,BKN @ CHA,prop_pts,over,Danny Wolf,1642874.0,7.5,pointsbetau,100.0,2.0,0.5612,1.78,0.4783,0.4917,0.0696,4.55,0.1224,0.5042,0.0085,0.0021,False,True,True,,,
 401910050,PHI @ HOU,prop_reb,over,Fred VanVleet,1627832.0,4.5,draftkings,432.0,5.32,0.2523,3.96,0.1757,0.1757,0.0766,,0.3421,0.1895,0.0083,0.0005,False,False,False,,,
-401910047,BKN @ CHA,prop_pts,under,Michael Porter Jr.,1629008.0,19.5,sportsbet,-114.0,1.88,0.6117,1.63,0.5,0.5203,0.0914,6.54,0.1482,0.5368,0.0078,0.0022,False,True,True,,,
+401910049,OKC @ MIL,prop_pra,over,Myles Turner,1626167.0,29.5,draftkings,740.0,8.4,0.1597,6.26,0.1113,0.1113,0.0485,,0.3419,0.12,0.0083,0.0003,False,True,False,,,
 401910050,PHI @ HOU,prop_ast,over,VJ Edgecombe,1642845.0,6.5,draftkings,276.0,3.76,0.3552,2.82,0.2486,0.2486,0.1067,,0.3356,0.2679,0.0072,0.0006,False,False,False,,,
-401910047,BKN @ CHA,prop_pts,over,Danny Wolf,1642874.0,7.5,pointsbetau,100.0,2.0,0.5278,1.89,0.4783,0.4979,0.0299,4.55,0.0555,0.5033,0.0065,0.0016,False,False,True,,,
 401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,5.5,draftkings,321.0,4.21,0.3146,3.18,0.222,0.222,0.0926,,0.3244,0.2388,0.0051,0.0004,False,True,False,,,
-401910047,BKN @ CHA,prop_pts,under,Moussa Diabate,1631217.0,9.5,unibet,100.0,2.0,0.5033,1.99,0.4594,0.502,0.0013,8.85,0.0066,0.5022,0.0045,0.0011,False,True,True,,,
 401910049,OKC @ MIL,prop_ast,over,Jared McCain,1642272.0,4.5,draftkings,1780.0,18.8,0.0702,14.24,0.0497,0.0497,0.0205,,0.3206,0.0534,0.0044,0.0001,False,False,False,,,
+401910047,BKN @ CHA,prop_pts,under,Michael Porter Jr.,1629008.0,19.5,sportsbet,-114.0,1.88,0.6382,1.57,0.5,0.5121,0.1261,6.54,0.198,0.5349,0.0042,0.0012,False,True,True,,,
 401910048,IND @ CHI,prop_reb,over,Nic Claxton,1629651.0,10.5,draftkings,990.0,10.9,0.1209,8.27,0.0857,0.0857,0.0351,,0.3177,0.0921,0.0039,0.0001,False,False,False,,,
 401910049,OKC @ MIL,prop_ast,over,Ajay Mitchell,1642349.0,5.5,draftkings,355.0,4.55,0.2894,3.46,0.2054,0.2054,0.084,,0.3168,0.2206,0.0038,0.0003,False,True,False,,,
 401910050,PHI @ HOU,prop_pra,over,Jabari Walker,1631133.0,19.5,draftkings,-108.0,1.93,0.6837,1.46,0.4853,0.4853,0.1985,,0.3168,0.5212,0.0038,0.001,True,True,False,Kentavious Caldwell-Pope,0.7088,0.6656
 401910050,PHI @ HOU,prop_ast,over,Tyrese Maxey,1630178.0,8.5,draftkings,416.0,5.16,0.255,3.92,0.1811,0.1811,0.0739,,0.3157,0.1945,0.0036,0.0002,False,False,False,,,
 401910050,PHI @ HOU,prop_ast,over,Amen Thompson,1641708.0,7.5,draftkings,2000.0,21.0,0.0626,15.98,0.0445,0.0445,0.0181,,0.3141,0.0478,0.0033,0.0,False,True,False,,,
 401910049,OKC @ MIL,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,8.5,draftkings,620.0,7.2,0.1824,5.48,0.1298,0.1298,0.0526,,0.3135,0.1393,0.0032,0.0001,False,False,False,,,
-401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,8.5,draftkings,2100.0,22.0,0.0596,16.78,0.0425,0.0425,0.0171,,0.3115,0.0456,0.0028,0.0,False,False,False,,,
 401910048,IND @ CHI,prop_pr,over,Nic Claxton,1629651.0,19.5,draftkings,279.0,3.79,0.346,2.89,0.2466,0.2466,0.0994,,0.3114,0.2646,0.0028,0.0003,False,True,False,Josh Giddey,0.4007,0.3063
+401910050,PHI @ HOU,prop_ast,over,Kevin Durant,201142.0,8.5,draftkings,2100.0,22.0,0.0596,16.78,0.0425,0.0425,0.0171,,0.3115,0.0456,0.0028,0.0,False,False,False,,,
 401910050,PHI @ HOU,prop_reb,over,Jabari Walker,1631133.0,13.5,draftkings,1900.0,20.0,0.0655,15.27,0.0467,0.0467,0.0188,,0.3101,0.0501,0.0026,0.0,False,True,False,,,
-401910048,IND @ CHI,prop_reb,over,Nic Claxton,1629651.0,8.5,draftkings,403.0,5.03,0.2594,3.86,0.1858,0.1858,0.0736,,0.3047,0.1991,0.0016,0.0001,False,False,False,Josh Giddey,0.2973,0.2375
+401910047,BKN @ CHA,prop_pts,under,Naz Reid,1629675.0,18.5,betright,-110.0,1.91,0.6335,1.58,0.4938,0.501,0.1325,6.08,0.2095,0.525,0.0023,0.0006,False,True,True,,,
 401910049,OKC @ MIL,prop_ast,over,Isaiah Hartenstein,1628392.0,8.5,draftkings,1720.0,18.2,0.0717,13.95,0.0514,0.0514,0.0203,,0.3047,0.055,0.0016,0.0,False,False,False,,,
+401910048,IND @ CHI,prop_reb,over,Nic Claxton,1629651.0,8.5,draftkings,403.0,5.03,0.2594,3.86,0.1858,0.1858,0.0736,,0.3047,0.1991,0.0016,0.0001,False,False,False,Josh Giddey,0.2973,0.2375
 401910048,IND @ CHI,prop_reb,over,Nic Claxton,1629651.0,9.5,draftkings,630.0,7.3,0.1786,5.6,0.128,0.128,0.0506,,0.304,0.1372,0.0014,0.0001,False,True,False,Josh Giddey,0.2096,0.1608
-401910049,OKC @ MIL,prop_ast,over,Jared McCain,1642272.0,2.5,draftkings,283.0,3.83,0.3398,2.94,0.244,0.244,0.0958,,0.3014,0.2614,0.001,0.0001,False,False,False,,,
 401910050,PHI @ HOU,moneyline,PHI,,,,tabtouch,480.0,5.8,0.2099,4.76,0.163,0.1726,0.0373,5.75,0.2174,0.1726,0.001,0.0001,False,True,True,,,
 401910050,PHI @ HOU,moneyline,PHI,,,,unibet,480.0,5.8,0.2099,4.76,0.1643,0.1726,0.0373,4.96,0.2174,0.1726,0.001,0.0001,False,True,True,,,
+401910049,OKC @ MIL,prop_ast,over,Jared McCain,1642272.0,2.5,draftkings,283.0,3.83,0.3398,2.94,0.244,0.244,0.0958,,0.3014,0.2614,0.001,0.0001,False,False,False,,,
+401910047,BKN @ CHA,prop_pts,under,Egor Demin,1642856.0,9.5,pointsbetau,105.0,2.05,0.5102,1.96,0.4675,0.4831,0.0271,4.34,0.046,0.488,0.0004,0.0001,False,True,True,,,
 401910049,OKC @ MIL,prop_ast,over,Ajay Mitchell,1642349.0,8.5,draftkings,2300.0,24.0,0.0541,18.49,0.0389,0.0389,0.0151,,0.2978,0.0417,0.0003,0.0,False,False,False,,,
 401910049,OKC @ MIL,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,10.5,draftkings,1840.0,19.4,0.0669,14.96,0.0482,0.0482,0.0187,,0.2971,0.0516,0.0002,0.0,False,False,False,,,
