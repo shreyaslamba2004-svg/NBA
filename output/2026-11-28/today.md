@@ -1,6 +1,6 @@
 # NBA model · Sat 28 Nov 2026 (US date)
 
-Updated **Sun 29 Nov, 08:52 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 29 Nov, 08:57 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -217,7 +217,7 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Matas Buzelis | 99% | 32.3<br><sub>30,25,38,27,34</sub> | 20.4<br><sub>25,9,21,15,24</sub> | 18.5 · –<br><sub>o 48% · u 52%</sub> | 6.4<br><sub>5,5,5,6,5</sub> | 5.5<br><sub>o 50% · u 50%</sub> | 2.5<br><sub>4,1,3,0,0</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 2.6<br><sub>5,1,4,4,0</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 0.9 | 1.1 | 2.7 | 29.3 |
+| Matas Buzelis | 99% | 32.3<br><sub>30,25,38,27,34</sub> | 20.4<br><sub>25,9,21,15,24</sub> | 18.5 · –<br><sub>o 48% · u 52%</sub> | 6.4<br><sub>5,5,5,6,5</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 2.5<br><sub>4,1,3,0,0</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 2.6<br><sub>5,1,4,4,0</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 0.9 | 1.1 | 2.7 | 29.3 |
 | Isaac Okoro | 99% | 31.6<br><sub>25,29,42,27,31</sub> | 12.1<br><sub>12,9,11,12,10</sub> | 10.5 · –<br><sub>o 52% · u 48%</sub> | 3.8<br><sub>3,7,1,4,3</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 2.5<br><sub>4,1,2,3,0</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 1.5<br><sub>4,1,2,3,1</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.1 | 0.4 | 1.2 | 18.4 |
 | Jalen Smith | 92% | 28.8<br><sub>21,-,34,25,-</sub> | 16.7<br><sub>14,-,26,11,-</sub> | 13.5 · –<br><sub>o 52% · u 48%</sub> | 9.1<br><sub>6,-,4,6,-</sub> | 7.5<br><sub>o 53% · u 47%</sub> | 2.5<br><sub>3,-,1,4,-</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 2.2<br><sub>2,-,6,1,-</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.9 | 0.9 | 1.4 | 28.2 |
 | Buddy Hield | 91% | 27.8<br><sub>19,23,40,27,27</sub> | 15.2<br><sub>11,15,33,17,9</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 4.2<br><sub>1,4,7,5,4</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 3.0<br><sub>2,0,6,0,4</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 2.8<br><sub>3,4,7,4,3</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.1 | 0.3 | 1.6 | 22.4 |
@@ -236,7 +236,7 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Matas Buzelis (CHI) | 99% | 31.1<br><sub>30,25,38,27,34</sub> | 19.0<br><sub>25,9,21,15,24</sub> | 18.5 · –<br><sub>o 48% · u 52%</sub> | 6.2<br><sub>5,5,5,6,5</sub> | 5.5<br><sub>o 50% · u 50%</sub> | 2.1<br><sub>4,1,3,0,0</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 2.5<br><sub>5,1,4,4,0</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 0.8 | 1.1 | 2.2 | 27.3 |
+| Matas Buzelis (CHI) | 99% | 31.1<br><sub>30,25,38,27,34</sub> | 19.0<br><sub>25,9,21,15,24</sub> | 18.5 · –<br><sub>o 48% · u 52%</sub> | 6.2<br><sub>5,5,5,6,5</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 2.1<br><sub>4,1,3,0,0</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 2.5<br><sub>5,1,4,4,0</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 0.8 | 1.1 | 2.2 | 27.3 |
 | Josh Giddey (CHI) | 100% | 30.9<br><sub>28,23,41,22,34</sub> | 15.4<br><sub>18,2,23,4,12</sub> | 13.5 · – | 7.8<br><sub>14,6,14,2,11</sub> | 6.5 | 10.1<br><sub>9,7,22,11,7</sub> | 8.5 | 1.6<br><sub>1,0,2,0,0</sub> | 1.5 | 0.9 | 0.6 | 3.0 | 33.3 |
 | Isaac Okoro (CHI) | 99% | 29.2<br><sub>25,29,42,27,31</sub> | 10.9<br><sub>12,9,11,12,10</sub> | 10.5 · –<br><sub>o 52% · u 48%</sub> | 3.4<br><sub>3,7,1,4,3</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 2.0<br><sub>4,1,2,3,0</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 1.4<br><sub>4,1,2,3,1</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.9 | 0.4 | 0.9 | 16.3 |
 | Jalen Smith (CHI) | 92% | 27.0<br><sub>21,-,34,25,-</sub> | 15.0<br><sub>14,-,26,11,-</sub> | 13.5 · –<br><sub>o 52% · u 48%</sub> | 8.6<br><sub>6,-,4,6,-</sub> | 7.5<br><sub>o 53% · u 47%</sub> | 2.0<br><sub>3,-,1,4,-</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 2.0<br><sub>2,-,6,1,-</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.8 | 0.9 | 1.1 | 25.5 |
