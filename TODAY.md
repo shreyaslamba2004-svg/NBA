@@ -1,6 +1,6 @@
 # NBA model · Sat 28 Nov 2026 (US date)
 
-Updated **Sun 29 Nov, 08:47 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 29 Nov, 08:52 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -79,7 +79,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| ORL @ WAS | Sun 29 Nov 09:00 | 115.9–111.8 | ORL 62% | 1.62 / 2.60 | WAS +4.5 | 227.5 | WAS +6.5 covers 57%; o218.5 69% |
+| ORL @ WAS | Sun 29 Nov 09:00 | 115.9–111.8 | ORL 62% | 1.62 / 2.60 | WAS +4.5 | 227.5 | WAS +6.5 covers 57%; o219.5 67% |
 | BKN @ CHA | Sun 29 Nov 10:00 | 101.9–113.4 | BKN 21% | 4.83 / 1.26 | CHA -11.5 | 215.5 | CHA -6.5 covers 64%; o212.5 56% |
 | IND @ CHI | Sun 29 Nov 12:00 | 115.2–118.3 | IND 41% | 2.41 / 1.71 | CHI -3.5 | 233.5 | CHI +1.5 covers 62%; o231.5 54% |
 | OKC @ MIL | Sun 29 Nov 12:00 | 118.1–107.2 | OKC 78% | 1.28 / 4.60 | MIL +11.5 | 225.5 | MIL +12.5 covers 54%; o222.5 56% |
