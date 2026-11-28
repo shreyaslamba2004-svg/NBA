@@ -1,16 +1,14 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ORL @ WAS,ORL win + Wendell Carter Jr. 10+ pts,2,0.449,0.3913,2.56,2.68,2.5,-0.0228,1.034,2.10-2.50
-ORL @ WAS,Anthony Davis 2+ ast + Wendell Carter Jr. 10+ pts,2,0.5602,0.4038,2.48,2.6,2.36,-0.0469,1.003,2.10-2.50
-ORL @ WAS,Wendell Carter Jr. 22+ pra + Anthony Davis 1+ blk,2,0.5223,0.3805,2.63,2.76,2.48,-0.0558,1.002,2.10-2.50
-ORL @ WAS,ORL win + Wendell Carter Jr. 15+ pr,2,0.515,0.47,2.13,2.23,2.0,-0.058,1.009,1.85-2.10
-ORL @ WAS,Anthony Davis 2+ ast + Wendell Carter Jr. 15+ pr,2,0.6563,0.4954,2.02,2.12,1.89,-0.0618,0.999,1.85-2.10
-ORL @ WAS,Wendell Carter Jr. 10+ pts + Anthony Davis 1+ blk,2,0.604,0.4509,2.22,2.33,2.08,-0.0633,0.999,1.85-2.10
-ORL @ WAS,Anthony Davis 2+ ast + Trae Young 20+ pra,2,0.6633,0.5215,1.92,2.01,1.79,-0.0657,1.005,1.65-1.85
-ORL @ WAS,Anthony Davis 2+ ast + Kyshawn George 15+ pr,2,0.6454,0.5061,1.98,2.07,1.84,-0.0674,1.002,1.65-1.85
-ORL @ WAS,Anthony Davis 2+ ast + Trae Young 10+ pts,2,0.6655,0.5275,1.9,1.99,1.76,-0.0695,1.003,1.65-1.85
-ORL @ WAS,Anthony Davis 2+ ast + Kyshawn George 1+ 3pm,2,0.7077,0.5637,1.77,1.86,1.65,-0.072,1.001,1.50-1.65
-ORL @ WAS,Anthony Davis 2+ ast + Trae Young 10+ pr,2,0.715,0.5696,1.76,1.84,1.63,-0.0728,1.0,1.50-1.65
-ORL @ WAS,Anthony Davis 1+ blk + Kyshawn George 15+ pr,2,0.6967,0.5658,1.77,1.86,1.62,-0.0823,1.0,1.50-1.65
+ORL @ WAS,Alex Sarr 11+ pa + Kyshawn George 15+ pr,2,0.5861,0.4233,2.36,2.48,2.26,-0.0442,1.009,2.10-2.50
+ORL @ WAS,Alex Sarr 10+ pts + Kyshawn George 15+ pr,2,0.5183,0.3891,2.57,2.7,2.45,-0.0453,1.012,2.10-2.50
+ORL @ WAS,Alex Sarr 11+ pa + Wendell Carter Jr. 15+ pr,2,0.5735,0.4108,2.43,2.56,2.32,-0.0466,1.004,2.10-2.50
+ORL @ WAS,Alex Sarr 11+ pa + Trae Young 10+ pr,2,0.6334,0.4736,2.11,2.22,1.99,-0.0555,1.006,1.85-2.10
+ORL @ WAS,Alex Sarr 11+ pa + Bilal Coulibaly 5+ pr,2,0.6347,0.473,2.11,2.22,1.99,-0.0566,1.004,1.85-2.10
+ORL @ WAS,Bilal Coulibaly 1+ 3pm + Trae Young 10+ pr,2,0.5994,0.45,2.22,2.33,2.09,-0.0576,1.005,1.85-2.10
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Kyshawn George 15+ pr + Trae Young 20+ pra,3,0.6836,0.5067,1.97,2.07,1.74,-0.1187,1.006,1.65-1.85
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Kyshawn George 15+ pr + Trae Young 10+ pts,3,0.6868,0.5132,1.95,2.05,1.71,-0.1212,1.005,1.65-1.85
+ORL @ WAS,Wendell Carter Jr. 15+ pr + Kyshawn George 15+ pr + Trae Young 6+ ast,3,0.6601,0.5008,2.0,2.1,1.75,-0.1245,1.005,1.65-1.85
+ORL @ WAS,Kyshawn George 15+ pr + Bilal Coulibaly 5+ pr + Trae Young 6+ ast,3,0.7324,0.5781,1.73,1.82,1.5,-0.1315,1.007,1.50-1.65
 BKN @ CHA,Coby White pr under 20.5 + Moussa Diabate 5+ pa,2,0.6104,0.4709,2.12,2.23,1.97,-0.0719,0.996,1.85-2.10
 BKN @ CHA,game over 213.5 + Moussa Diabate 5+ pa,2,0.5197,0.4642,2.15,2.26,2.0,-0.0728,1.011,1.85-2.10
 BKN @ CHA,Coby White pts under 17.5 + Moussa Diabate 5+ pa,2,0.6156,0.4778,2.09,2.2,1.94,-0.0743,0.995,1.85-2.10
