@@ -2997,3 +2997,6 @@ checked_utc,game,mins_to_tip,nba_id_found,source
 2026-11-29T20:25Z,MIA@CLE,4,False,espn
 2026-11-29T20:25Z,LAL@MEM,34,False,none
 2026-11-29T20:25Z,BOS@SAS,34,False,none
+2026-11-29T20:30Z,MIA@CLE,-1,False,espn
+2026-11-29T20:30Z,LAL@MEM,29,False,none
+2026-11-29T20:30Z,BOS@SAS,29,False,none
