@@ -1,0 +1,15 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.3852,2.6,2.73,2.44,-0.0585,1.039,2.10-2.50
+MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4688,2.13,2.24,1.98,-0.0737,0.999,1.85-2.10
+MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5937,0.462,2.16,2.27,2.0,-0.0741,0.997,1.85-2.10
+MIA @ CLE,Jaylon Tyson pr under 13.5 + Andrew Wiggins 5+ pa,2,0.5519,0.4323,2.31,2.43,2.14,-0.0758,0.997,2.10-2.50
+MIA @ CLE,Jaylon Tyson pr under 13.5 + Donovan Mitchell 1+ 3pm,2,0.5555,0.4384,2.28,2.4,2.11,-0.076,0.999,2.10-2.50
+MIA @ CLE,Jaylon Tyson ra under 6.5 + Bam Adebayo 6+ reb,2,0.5542,0.4433,2.26,2.37,2.08,-0.0764,1.001,1.85-2.10
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Andrew Wiggins 5+ pa,2,0.662,0.5441,1.84,1.93,1.68,-0.0872,0.998,1.65-1.85
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Bam Adebayo 6+ reb,2,0.622,0.5136,1.95,2.04,1.78,-0.0872,0.999,1.65-1.85
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6662,0.5516,1.81,1.9,1.65,-0.0877,0.999,1.65-1.85
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + James Harden 1+ 3pm,2,0.6667,0.5618,1.78,1.87,1.62,-0.0917,0.999,1.50-1.65
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Sam Merrill 5+ pr,2,0.6585,0.5601,1.79,1.87,1.62,-0.0927,1.0,1.50-1.65
+MIA @ CLE,Andrew Wiggins 5+ pa + Bam Adebayo 6+ reb + Davion Mitchell 10+ pts,3,0.6574,0.5613,1.78,1.87,1.52,-0.1491,1.005,1.50-1.65
+NOP @ POR,POR win + game under 228.5,2,0.412,0.398,2.51,2.64,2.33,-0.0721,1.012,2.10-2.50
+NOP @ POR,POR win + game over 228.5,2,0.328,0.3879,2.58,2.71,2.33,-0.0956,0.986,2.10-2.50
