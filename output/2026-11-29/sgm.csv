@@ -24,17 +24,17 @@ BOS @ SAS,SAS win + Dylan Harper 10+ pr,2,0.5624,0.5759,1.74,1.82,1.62,-0.0689,1
 BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5561,0.5666,1.76,1.85,1.63,-0.0777,0.998,1.50-1.65
 BOS @ SAS,Stephon Castle stl under 1.5 + Sam Hauser 5+ pr,2,0.7121,0.5751,1.74,1.83,1.6,-0.0814,0.999,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5748,0.4252,2.35,2.47,2.36,0.0035,1.01,2.10-2.50
-PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pa,2,0.7678,0.5386,1.86,1.95,1.78,-0.0439,0.999,1.65-1.85
+PHX @ UTA,Josh Green 3pm under 1.5 + Collin Gillespie 3pm under 2.5,2,0.6186,0.4127,2.42,2.54,2.35,-0.0315,0.999,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Jalen Green 1+ 3pm,2,0.7262,0.5108,1.96,2.06,1.87,-0.044,0.999,1.85-2.10
-PHX @ UTA,PHX win + Devin Booker 4+ ast,2,0.5536,0.504,1.98,2.08,1.9,-0.0442,1.019,1.85-2.10
-PHX @ UTA,Josh Green 3pm under 1.5 + Devin Booker 4+ ast,2,0.7263,0.5068,1.97,2.07,1.89,-0.0442,0.997,1.85-2.10
-PHX @ UTA,Ace Bailey 19+ pr + Devin Booker 4+ ast,2,0.4799,0.3972,2.52,2.64,2.4,-0.0453,1.002,2.10-2.50
+PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pa,2,0.7678,0.5404,1.85,1.94,1.77,-0.0447,0.999,1.65-1.85
+PHX @ UTA,PHX win + Devin Booker 4+ ast,2,0.5536,0.5079,1.97,2.07,1.88,-0.046,1.019,1.85-2.10
+PHX @ UTA,Josh Green 3pm under 1.5 + Devin Booker 4+ ast,2,0.7263,0.5108,1.96,2.06,1.87,-0.046,0.997,1.85-2.10
+PHX @ UTA,Ace Bailey 19+ pr + Devin Booker 4+ ast,2,0.4799,0.4006,2.5,2.62,2.38,-0.0464,1.002,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Keyonte George 1+ 3pm,2,0.8085,0.5764,1.74,1.82,1.65,-0.047,0.999,1.65-1.85
-PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pa,2,0.7669,0.5391,1.85,1.95,1.77,-0.0471,0.996,1.65-1.85
-PHX @ UTA,Ace Bailey 19+ pr + Jalen Green 1+ 3pm,2,0.4786,0.3993,2.5,2.63,2.39,-0.0474,1.002,2.10-2.50
-PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pr,2,0.8307,0.5932,1.69,1.77,1.6,-0.048,0.999,1.50-1.65
-PHX @ UTA,PHX win + Ace Bailey 10+ pr,2,0.6185,0.5762,1.74,1.82,1.61,-0.0701,0.997,1.50-1.65
-PHX @ UTA,Devin Booker 4+ ast + Jordan Goodwin 5+ pa + Ace Bailey 10+ pa,3,0.6493,0.5233,1.91,2.01,1.65,-0.1388,1.004,1.50-1.65
+PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pa,2,0.7669,0.5417,1.85,1.94,1.76,-0.0482,0.996,1.65-1.85
+PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pr,2,0.8307,0.5951,1.68,1.76,1.6,-0.0487,0.999,1.50-1.65
+PHX @ UTA,PHX win + Ace Bailey 10+ pr,2,0.6185,0.578,1.73,1.82,1.61,-0.0708,0.997,1.50-1.65
+PHX @ UTA,Collin Gillespie 3pm under 2.5 + Ace Bailey 10+ pr,2,0.6739,0.568,1.76,1.85,1.6,-0.0921,0.998,1.50-1.65
 MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3953,0.4005,2.5,2.62,2.44,-0.0246,1.039,2.10-2.50
 MIA @ CLE,MIA win + Andrew Wiggins 5+ pa,2,0.4464,0.4434,2.26,2.37,2.16,-0.0441,1.013,2.10-2.50
 MIA @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.4962,0.4496,2.22,2.34,2.12,-0.0483,1.014,2.10-2.50
@@ -83,16 +83,16 @@ DEN @ TOR,DEN win + Allen Graves 5+ pa,2,0.5559,0.5315,1.88,1.98,1.76,-0.064,0.9
 DEN @ TOR,Nikola Jokic 1+ 3pm + Cameron Johnson 10+ pr,2,0.669,0.5768,1.73,1.82,1.57,-0.0922,1.004,1.50-1.65
 DEN @ TOR,Scottie Barnes 1+ 3pm + Allen Graves 10+ pra,2,0.6411,0.5709,1.75,1.84,1.58,-0.0955,1.005,1.50-1.65
 DEN @ TOR,Scottie Barnes 1+ 3pm + Jakob Poeltl 15+ pra,2,0.6457,0.5738,1.74,1.83,1.58,-0.0955,1.004,1.50-1.65
-NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5071,0.4334,2.31,2.42,2.32,0.0061,1.036,2.10-2.50
-NOP @ POR,POR win + Sidy Cissoko 11+ pa,2,0.4886,0.441,2.27,2.38,2.27,0.0006,1.041,2.10-2.50
-NOP @ POR,POR win + Sidy Cissoko 15+ pra,2,0.4672,0.417,2.4,2.52,2.39,-0.0032,1.037,2.10-2.50
-NOP @ POR,POR win + Donovan Clingan 10+ pts,2,0.5657,0.5177,1.93,2.03,1.89,-0.0236,1.027,1.85-2.10
-NOP @ POR,POR win + Sidy Cissoko 2+ ast,2,0.5552,0.5047,1.98,2.08,1.92,-0.0307,1.016,1.85-2.10
-NOP @ POR,POR win + Toumani Camara 2+ ast,2,0.5066,0.4685,2.13,2.24,2.06,-0.0366,1.016,1.85-2.10
+NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5071,0.4327,2.31,2.43,2.32,0.0045,1.036,2.10-2.50
+NOP @ POR,Donovan Clingan 12+ pts + POR win,2,0.4696,0.4107,2.43,2.56,2.42,-0.0049,1.034,2.10-2.50
+NOP @ POR,POR win + Sidy Cissoko 15+ pra,2,0.4672,0.4198,2.38,2.5,2.37,-0.0052,1.037,2.10-2.50
+NOP @ POR,POR win + Donovan Clingan 10+ pts,2,0.5657,0.5155,1.94,2.04,1.9,-0.0226,1.027,1.85-2.10
+NOP @ POR,POR win + Sidy Cissoko 2+ ast,2,0.5552,0.5051,1.98,2.08,1.92,-0.0299,1.016,1.85-2.10
+NOP @ POR,POR win + Toumani Camara 2+ ast,2,0.5066,0.4699,2.13,2.23,2.06,-0.0336,1.016,1.85-2.10
 NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6125,0.6111,1.64,1.72,1.55,-0.0522,1.019,1.50-1.65
-NOP @ POR,Sidy Cissoko 2+ ast + Toumani Camara 10+ pa,2,0.6336,0.5108,1.96,2.06,1.82,-0.0706,1.009,1.65-1.85
-NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 20+ pra,2,0.6467,0.5102,1.96,2.06,1.82,-0.0729,1.001,1.65-1.85
-NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 15+ pa,2,0.6716,0.5372,1.86,1.95,1.72,-0.075,1.002,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Toumani Camara 10+ pa,2,0.6336,0.5128,1.95,2.05,1.81,-0.0705,1.009,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 20+ pra,2,0.6467,0.5111,1.96,2.05,1.82,-0.0724,1.001,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 15+ pa,2,0.6716,0.5376,1.86,1.95,1.72,-0.0743,1.002,1.65-1.85
 NOP @ POR,POR win + Sidy Cissoko 10+ pra + Jrue Holiday 15+ pa,3,0.6161,0.5541,1.8,1.89,1.65,-0.0859,1.026,1.50-1.65
 NOP @ POR,POR win + Yves Missi 5+ pa,2,0.5892,0.5937,1.68,1.77,1.54,-0.0864,0.985,1.50-1.65
 LAC @ GSW,Brandon Ingram pra under 28.5 + Draymond Green 5+ pa,2,0.6334,0.4744,2.11,2.21,1.98,-0.0605,1.0,1.85-2.10
