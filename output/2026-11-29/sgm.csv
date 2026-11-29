@@ -1,27 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4642,2.15,2.26,2.06,-0.0458,0.999,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4622,2.16,2.27,2.07,-0.0448,0.999,1.85-2.10
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.479,2.09,2.19,1.99,-0.0478,0.995,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.5,2.0,2.1,1.9,-0.0498,0.999,1.85-2.10
-LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.4007,2.5,2.62,2.37,-0.051,1.003,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4976,2.01,2.11,1.91,-0.0488,0.999,1.85-2.10
+LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.3989,2.51,2.63,2.38,-0.0499,1.003,2.10-2.50
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7276,0.5223,1.91,2.01,1.82,-0.0515,0.999,1.65-1.85
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7686,0.5552,1.8,1.89,1.71,-0.0525,0.999,1.65-1.85
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5515,1.81,1.9,1.72,-0.0528,0.999,1.65-1.85
-LAL @ MEM,Austin Reaves 4+ reb + Jaylen Wells 10+ pr,2,0.4967,0.379,2.64,2.77,2.5,-0.053,1.008,2.10-2.50
+LAL @ MEM,Cam Spencer 19+ pra + Jaylen Wells 10+ pr,2,0.5495,0.4051,2.47,2.59,2.34,-0.0542,1.003,2.10-2.50
 LAL @ MEM,Cam Spencer 8+ ra + Quentin Grimes 10+ pra,2,0.5685,0.4128,2.42,2.54,2.29,-0.0545,0.998,2.10-2.50
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pr,2,0.7346,0.5962,1.68,1.76,1.54,-0.082,1.0,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7059,0.5935,1.68,1.77,1.54,-0.0872,1.004,1.50-1.65
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7208,0.5497,1.82,1.91,1.59,-0.1274,1.003,1.50-1.65
-BOS @ SAS,Payton Pritchard 3pm under 2.5 + SAS win,2,0.4247,0.3939,2.54,2.67,2.45,-0.0361,1.038,2.10-2.50
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pr,2,0.7346,0.5936,1.68,1.77,1.55,-0.081,1.0,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7059,0.5909,1.69,1.78,1.55,-0.0862,1.004,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7208,0.5471,1.83,1.92,1.6,-0.1265,1.003,1.50-1.65
+BOS @ SAS,Payton Pritchard 3pm under 2.5 + SAS win,2,0.4247,0.3974,2.52,2.64,2.43,-0.036,1.038,2.10-2.50
 BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pra,2,0.6078,0.4653,2.15,2.26,2.01,-0.065,1.002,1.85-2.10
 BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pr,2,0.5878,0.4486,2.23,2.34,2.08,-0.065,1.001,1.85-2.10
 BOS @ SAS,Victor Wembanyama pa under 31.5 + Sam Hauser 5+ pra,2,0.6007,0.4681,2.14,2.24,1.99,-0.0701,1.002,1.85-2.10
-BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5025,0.5105,1.96,2.06,1.82,-0.0715,1.023,1.65-1.85
-BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5184,0.5283,1.89,1.99,1.75,-0.0732,1.022,1.65-1.85
-BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5069,0.5122,1.95,2.05,1.81,-0.0741,1.019,1.65-1.85
+BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5025,0.515,1.94,2.04,1.8,-0.0715,1.023,1.65-1.85
+BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5184,0.5329,1.88,1.97,1.74,-0.0732,1.022,1.65-1.85
+BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5069,0.5167,1.94,2.03,1.79,-0.0741,1.019,1.65-1.85
 BOS @ SAS,Paul George 3pm under 2.5 + Sam Hauser 5+ pra,2,0.5224,0.415,2.41,2.53,2.22,-0.079,0.998,2.10-2.50
 BOS @ SAS,Paul George 3pm under 2.5 + Sam Hauser 5+ pr,2,0.5049,0.3999,2.5,2.63,2.3,-0.0795,0.996,2.10-2.50
-BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5573,0.5688,1.76,1.85,1.6,-0.0922,1.001,1.50-1.65
-BOS @ SAS,SAS win + Neemias Queta 10+ pr,2,0.5534,0.5674,1.76,1.85,1.58,-0.1022,0.991,1.50-1.65
+BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5573,0.5738,1.74,1.83,1.58,-0.0921,1.001,1.50-1.65
+BOS @ SAS,SAS win + Sam Hauser 5+ pra,2,0.5465,0.5511,1.81,1.91,1.64,-0.0947,0.993,1.50-1.65
+BOS @ SAS,SAS win + Neemias Queta 10+ pr,2,0.5534,0.5725,1.75,1.83,1.57,-0.1022,0.991,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5756,0.4264,2.35,2.46,2.3,-0.0213,1.011,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Dillon Brooks 2+ ast,2,0.5974,0.4135,2.42,2.54,2.33,-0.0381,0.998,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Devin Booker 4+ ast,2,0.7227,0.4939,2.02,2.13,1.94,-0.0401,0.996,1.85-2.10
@@ -34,7 +35,7 @@ PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pra,2,0.8427,0.6016,1.66,
 PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pr,2,0.8319,0.5925,1.69,1.77,1.61,-0.0475,0.999,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win + Dillon Brooks 10+ pa,3,0.5342,0.3762,2.66,2.79,2.49,-0.0646,1.022,2.10-2.50
 PHX @ UTA,PHX win + Dillon Brooks 10+ pa,2,0.6059,0.5682,1.76,1.85,1.62,-0.0812,1.012,1.50-1.65
-MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.4162,2.4,2.52,2.26,-0.0612,1.039,2.10-2.50
+MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.4168,2.4,2.52,2.25,-0.0615,1.039,2.10-2.50
 MIA @ CLE,MIA win + Andrew Wiggins 10+ pra,2,0.3689,0.4002,2.5,2.62,2.34,-0.0628,1.033,2.10-2.50
 MIA @ CLE,Jaylon Tyson 12+ pa + Bam Adebayo 6+ reb,2,0.3718,0.4015,2.49,2.62,2.3,-0.0761,1.009,2.10-2.50
 MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4749,2.11,2.21,1.94,-0.0771,0.999,1.85-2.10
@@ -45,7 +46,7 @@ MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6662,0.549
 MIA @ CLE,Jaylon Tyson ra under 6.5 + James Harden 1+ 3pm,2,0.5927,0.4947,2.02,2.12,1.84,-0.088,0.998,1.65-1.85
 MIA @ CLE,Davion Mitchell 3pm under 2.5 + Sam Merrill 5+ pr,2,0.6585,0.5601,1.79,1.87,1.62,-0.0927,1.0,1.50-1.65
 MIA @ CLE,Davion Mitchell 3pm under 2.5 + James Harden 1+ 3pm,2,0.6667,0.5649,1.77,1.86,1.61,-0.0928,0.999,1.50-1.65
-MIA @ CLE,Andrew Wiggins 10+ pra + Davion Mitchell 10+ pts,2,0.646,0.5935,1.68,1.77,1.51,-0.103,1.007,1.50-1.65
+MIA @ CLE,Andrew Wiggins 10+ pra + Davion Mitchell 10+ pts,2,0.646,0.5944,1.68,1.77,1.51,-0.1032,1.007,1.50-1.65
 ORL @ DET,Franz Wagner ra under 14.5 + Paul Reed 4+ reb,2,0.5985,0.4409,2.27,2.38,2.15,-0.0531,1.0,2.10-2.50
 ORL @ DET,Franz Wagner ra under 14.5 + Kevin Huerter 10+ pra,2,0.64,0.4704,2.13,2.23,2.01,-0.0547,0.997,1.85-2.10
 ORL @ DET,Franz Wagner ast under 7.5 + Kevin Huerter 10+ pra,2,0.661,0.4865,2.06,2.16,1.94,-0.0561,0.998,1.85-2.10
@@ -77,8 +78,18 @@ DEN @ TOR,Scottie Barnes 6+ ast + Christian Braun 10+ pr,2,0.6427,0.5109,1.96,2.
 DEN @ TOR,DEN win + Nikola Jokic 20+ pa,2,0.5661,0.5608,1.78,1.87,1.63,-0.0855,1.012,1.50-1.65
 DEN @ TOR,DEN win + Nikola Jokic 6+ reb,2,0.5672,0.5544,1.8,1.89,1.64,-0.093,1.001,1.50-1.65
 DEN @ TOR,Nikola Jokic 1+ 3pm + Jakob Poeltl 10+ pa,2,0.6417,0.5612,1.78,1.87,1.6,-0.1001,0.999,1.50-1.65
-NOP @ POR,POR win + game under 229.5,2,0.4269,0.3948,2.53,2.66,2.35,-0.0714,1.012,2.10-2.50
-NOP @ POR,POR win + game over 229.5,2,0.3131,0.3904,2.56,2.69,2.31,-0.0975,0.984,2.10-2.50
+NOP @ POR,Donovan Clingan 13+ pa + POR win,2,0.5509,0.4342,2.3,2.42,2.31,0.0037,1.031,2.10-2.50
+NOP @ POR,Donovan Clingan 24+ pra + POR win,2,0.559,0.4447,2.25,2.36,2.23,-0.0081,1.018,2.10-2.50
+NOP @ POR,Donovan Clingan 11+ pts + POR win,2,0.521,0.4174,2.4,2.52,2.37,-0.0094,1.03,2.10-2.50
+NOP @ POR,Donovan Clingan 13+ pa + Trey Murphy III 1+ 3pm,2,0.6409,0.4582,2.18,2.29,2.09,-0.0433,1.003,1.85-2.10
+NOP @ POR,Donovan Clingan 24+ pra + Trey Murphy III 1+ 3pm,2,0.6572,0.4742,2.11,2.21,2.01,-0.0447,1.0,1.85-2.10
+NOP @ POR,Donovan Clingan 24+ pra + Toumani Camara 1+ 3pm,2,0.6748,0.4896,2.04,2.14,1.95,-0.0453,1.001,1.85-2.10
+NOP @ POR,Donovan Clingan 2+ ast + Sidy Cissoko 10+ pra,2,0.6793,0.5137,1.95,2.04,1.82,-0.0632,1.001,1.65-1.85
+NOP @ POR,Donovan Clingan 2+ ast + Toumani Camara 10+ pa,2,0.6533,0.5186,1.93,2.02,1.8,-0.0689,1.006,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Donovan Clingan 8+ reb,2,0.6531,0.5214,1.92,2.01,1.78,-0.0731,1.002,1.65-1.85
+NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6099,0.6083,1.64,1.73,1.52,-0.0746,1.015,1.50-1.65
+NOP @ POR,Donovan Clingan 2+ ast + Toumani Camara 1+ 3pm,2,0.6923,0.5668,1.76,1.85,1.62,-0.0797,1.002,1.50-1.65
+NOP @ POR,Sidy Cissoko 2+ ast + Toumani Camara 1+ 3pm,2,0.6699,0.5573,1.79,1.88,1.64,-0.0834,1.0,1.50-1.65
 LAC @ GSW,Brandon Ingram pts under 19.5 + Max Strus 5+ pa,2,0.5983,0.4478,2.23,2.34,2.09,-0.0641,0.997,1.85-2.10
 LAC @ GSW,Brandon Ingram pts under 19.5 + Brandin Podziemski 10+ pa,2,0.6334,0.4836,2.07,2.17,1.93,-0.0657,1.0,1.85-2.10
 LAC @ GSW,Brandon Ingram pa under 23.5 + Max Strus 5+ pa,2,0.608,0.4574,2.19,2.3,2.04,-0.0667,0.995,1.85-2.10
@@ -88,7 +99,15 @@ LAC @ GSW,Brandon Ingram pra under 28.5 + Rui Hachimura 1+ 3pm,2,0.5618,0.4356,2
 LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Max Strus 5+ pa,2,0.6229,0.4998,2.0,2.1,1.84,-0.079,1.0,1.65-1.85
 LAC @ GSW,Charles Bassey reb under 8.5 + Draymond Green 5+ pa,2,0.6373,0.5208,1.92,2.02,1.76,-0.0834,1.0,1.65-1.85
 LAC @ GSW,Charles Bassey reb under 8.5 + Brandin Podziemski 10+ pa,2,0.641,0.5262,1.9,2.0,1.74,-0.0835,1.001,1.65-1.85
-MIN @ SAC,Darius Acuff Jr. pts under 24.5 + MIN win,2,0.4519,0.4101,2.44,2.56,2.38,-0.0235,1.055,2.10-2.50
-MIN @ SAC,Ayo Dosunmu 20+ pts + MIN win,2,0.454,0.412,2.43,2.55,2.35,-0.0329,1.043,2.10-2.50
-MIN @ SAC,Precious Achiuwa 7+ pts + Bones Hyland 10+ pts,2,0.5087,0.384,2.6,2.73,2.47,-0.0511,1.004,2.10-2.50
-MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6138,0.5666,1.77,1.85,1.64,-0.0704,1.016,1.50-1.65
+MIN @ SAC,MIN win + Ayo Dosunmu 20+ pts,2,0.454,0.4083,2.45,2.57,2.36,-0.0382,1.043,2.10-2.50
+MIN @ SAC,Bones Hyland 19+ pa + MIN win,2,0.4506,0.3966,2.52,2.65,2.42,-0.0412,1.033,2.10-2.50
+MIN @ SAC,Bones Hyland 22+ pra + MIN win,2,0.4395,0.383,2.61,2.74,2.5,-0.043,1.031,2.10-2.50
+MIN @ SAC,Precious Achiuwa 7+ pts + Bones Hyland 10+ pa,2,0.5809,0.4487,2.23,2.34,2.08,-0.0649,1.0,1.85-2.10
+MIN @ SAC,Precious Achiuwa 7+ pts + Ayo Dosunmu 15+ pr,2,0.5733,0.448,2.23,2.34,2.09,-0.0652,1.002,1.85-2.10
+MIN @ SAC,Precious Achiuwa 11+ pr + Darius Acuff Jr. 4+ ast,2,0.6123,0.4798,2.08,2.19,1.95,-0.0664,1.005,1.85-2.10
+MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6138,0.5675,1.76,1.85,1.64,-0.0708,1.016,1.50-1.65
+MIN @ SAC,Precious Achiuwa 11+ pr + Terrence Shannon Jr. 10+ pa,2,0.6375,0.5046,1.98,2.08,1.83,-0.0753,0.998,1.65-1.85
+MIN @ SAC,Darius Acuff Jr. 10+ ra + Bones Hyland 10+ pa,2,0.5915,0.503,1.99,2.09,1.81,-0.0908,1.001,1.65-1.85
+MIN @ SAC,Ayo Dosunmu ra under 10.5 + Domantas Sabonis 10+ pa,2,0.5947,0.5027,1.99,2.09,1.81,-0.0909,0.998,1.65-1.85
+MIN @ SAC,Domantas Sabonis 15+ pa + Ayo Dosunmu 15+ pts,2,0.6585,0.5776,1.73,1.82,1.56,-0.097,1.003,1.50-1.65
+MIN @ SAC,MIN win + Domantas Sabonis 25+ pra,2,0.5868,0.5629,1.78,1.87,1.58,-0.1102,0.982,1.50-1.65
