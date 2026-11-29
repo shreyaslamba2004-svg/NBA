@@ -35,28 +35,27 @@ PHX @ UTA,Ace Bailey 19+ pr + Jalen Green 1+ 3pm,2,0.4786,0.3974,2.52,2.64,2.4,-
 PHX @ UTA,Josh Green 3pm under 1.5 + Oso Ighodaro 4+ reb,2,0.7059,0.5035,1.99,2.09,1.89,-0.0485,0.998,1.85-2.10
 PHX @ UTA,PHX win + Keyonte George 1+ 3pm,2,0.602,0.5593,1.79,1.88,1.63,-0.0888,0.998,1.50-1.65
 PHX @ UTA,PHX win + Ace Bailey 10+ pr,2,0.6185,0.5742,1.74,1.83,1.59,-0.0892,0.997,1.50-1.65
-MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3843,0.398,2.51,2.64,2.45,-0.0263,1.039,2.10-2.50
-MIA @ CLE,MIA win + Andrew Wiggins 5+ pa,2,0.4315,0.4417,2.26,2.38,2.15,-0.0511,1.01,2.10-2.50
-MIA @ CLE,CLE win + James Harden 1+ 3pm,2,0.5117,0.459,2.18,2.29,2.06,-0.0538,1.012,1.85-2.10
-MIA @ CLE,game over 238.5 + Davion Mitchell 10+ pts,2,0.4811,0.4056,2.47,2.59,2.33,-0.0556,1.037,2.10-2.50
-MIA @ CLE,Jaylon Tyson ra under 6.5 + Andrew Wiggins 5+ pa,2,0.5956,0.4775,2.09,2.2,1.93,-0.0774,1.001,1.85-2.10
-MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5921,0.4724,2.12,2.22,1.95,-0.0777,1.0,1.85-2.10
-MIA @ CLE,Jaylon Tyson reb under 4.5 + Andrew Wiggins 5+ pa,2,0.6322,0.5196,1.92,2.02,1.76,-0.0863,0.999,1.65-1.85
-MIA @ CLE,Jaylon Tyson ra under 6.5 + James Harden 1+ 3pm,2,0.5941,0.4942,2.02,2.12,1.85,-0.0871,0.999,1.65-1.85
-MIA @ CLE,James Harden ast under 7.5 + Andrew Wiggins 5+ pa,2,0.6011,0.5068,1.97,2.07,1.8,-0.0886,1.003,1.65-1.85
-MIA @ CLE,Andrew Wiggins 5+ pa + Davion Mitchell 10+ pts + Bam Adebayo 6+ reb,3,0.6586,0.5635,1.77,1.86,1.51,-0.1493,1.006,1.50-1.65
-ORL @ DET,DET win + Desmond Bane 3pm under 3.5,2,0.4483,0.3989,2.51,2.63,2.44,-0.0247,1.041,2.10-2.50
-ORL @ DET,ORL +4.5 + Desmond Bane 10+ pr,2,0.4765,0.4647,2.15,2.26,2.01,-0.0663,1.009,1.85-2.10
-ORL @ DET,Paul Reed 11+ pts + Daniss Jenkins 1+ 3pm,2,0.5641,0.448,2.23,2.34,2.08,-0.0676,1.007,1.85-2.10
-ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 10+ pr,2,0.6732,0.5206,1.92,2.02,1.79,-0.0677,0.999,1.65-1.85
-ORL @ DET,Franz Wagner ra under 14.5 + Desmond Bane 10+ pr,2,0.6759,0.5206,1.92,2.02,1.79,-0.0687,0.997,1.65-1.85
-ORL @ DET,Franz Wagner ra under 14.5 + Daniss Jenkins 1+ 3pm,2,0.6183,0.4771,2.1,2.2,1.95,-0.0689,0.997,1.85-2.10
-ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 15+ pra,2,0.6545,0.5101,1.96,2.06,1.82,-0.0706,0.998,1.65-1.85
-ORL @ DET,ORL +4.5 + Paul Reed 4+ reb,2,0.4437,0.4325,2.31,2.43,2.14,-0.0745,1.0,2.10-2.50
-ORL @ DET,DET win + Ausar Thompson 15+ pra,2,0.5862,0.5789,1.73,1.81,1.6,-0.0762,1.011,1.50-1.65
-ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5873,1.7,1.79,1.57,-0.079,1.006,1.50-1.65
-ORL @ DET,Isaiah Joe pts under 15.5 + Paul Reed 4+ reb,2,0.5335,0.4274,2.34,2.46,2.15,-0.081,0.997,2.10-2.50
-ORL @ DET,Desmond Bane 3pm under 3.5 + Ausar Thompson 10+ pr,2,0.6564,0.5545,1.8,1.89,1.64,-0.0908,1.0,1.50-1.65
+MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3843,0.3987,2.51,2.63,2.44,-0.0268,1.039,2.10-2.50
+MIA @ CLE,MIA win + Andrew Wiggins 5+ pa,2,0.4315,0.4426,2.26,2.37,2.14,-0.0516,1.01,2.10-2.50
+MIA @ CLE,CLE win + James Harden 1+ 3pm,2,0.5117,0.4579,2.18,2.29,2.07,-0.0533,1.012,1.85-2.10
+MIA @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5075,0.4459,2.24,2.35,2.12,-0.0559,1.005,2.10-2.50
+MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5921,0.4693,2.13,2.24,1.97,-0.076,1.0,1.85-2.10
+MIA @ CLE,Jaylon Tyson ra under 6.5 + Andrew Wiggins 5+ pa,2,0.5956,0.477,2.1,2.2,1.93,-0.0776,1.001,1.85-2.10
+MIA @ CLE,Jaylon Tyson ast under 2.5 + Andrew Wiggins 5+ pa,2,0.6208,0.5206,1.92,2.02,1.75,-0.089,1.001,1.65-1.85
+MIA @ CLE,James Harden ast under 7.5 + Andrew Wiggins 5+ pa,2,0.6011,0.5078,1.97,2.07,1.79,-0.0891,1.003,1.65-1.85
+MIA @ CLE,Jaylon Tyson 3pm under 1.5 + Andrew Wiggins 5+ pa,2,0.5937,0.5001,2.0,2.1,1.82,-0.0908,1.0,1.65-1.85
+ORL @ DET,DET win + Desmond Bane 3pm under 3.5,2,0.4483,0.3946,2.53,2.66,2.48,-0.0219,1.041,2.10-2.50
+ORL @ DET,ORL +4.5 + Jalen Suggs 10+ pa,2,0.422,0.4164,2.4,2.52,2.3,-0.0404,1.04,2.10-2.50
+ORL @ DET,ORL +4.5 + Desmond Bane 10+ pts,2,0.4429,0.4378,2.28,2.4,2.17,-0.0518,1.028,2.10-2.50
+ORL @ DET,ORL +4.5 + Jalen Suggs 10+ pra,2,0.4662,0.4606,2.17,2.28,2.03,-0.0654,1.013,1.85-2.10
+ORL @ DET,ORL +4.5 + Desmond Bane 10+ pr,2,0.4765,0.4649,2.15,2.26,2.01,-0.0664,1.009,1.85-2.10
+ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 10+ pr,2,0.6732,0.52,1.92,2.02,1.79,-0.0674,0.999,1.65-1.85
+ORL @ DET,Franz Wagner ra under 14.5 + Jalen Suggs 1+ 3pm,2,0.5743,0.4464,2.24,2.35,2.09,-0.0685,0.999,1.85-2.10
+ORL @ DET,Franz Wagner ra under 14.5 + Desmond Bane 10+ pr,2,0.6759,0.5208,1.92,2.02,1.79,-0.0688,0.997,1.65-1.85
+ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 15+ pra,2,0.6545,0.5108,1.96,2.06,1.82,-0.0708,0.998,1.65-1.85
+ORL @ DET,DET win + Ausar Thompson 15+ pra,2,0.5862,0.5798,1.72,1.81,1.59,-0.0765,1.011,1.50-1.65
+ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5866,1.7,1.79,1.57,-0.0787,1.006,1.50-1.65
+ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5769,1.73,1.82,1.58,-0.0885,0.996,1.50-1.65
 ATL @ NYK,NYK win + Karl-Anthony Towns 30+ pra,2,0.5589,0.5344,1.87,1.96,1.81,-0.032,1.024,1.65-1.85
 ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5762,0.554,1.81,1.9,1.73,-0.0392,1.018,1.65-1.85
 ATL @ NYK,NYK win + Mikal Bridges 10+ pr,2,0.5726,0.5495,1.82,1.91,1.75,-0.0407,1.016,1.65-1.85
