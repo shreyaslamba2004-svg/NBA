@@ -1,25 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4803,2.08,2.19,2.0,-0.0387,0.999,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.4659,2.15,2.25,2.06,-0.0397,0.995,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5368,1.86,1.96,1.78,-0.0447,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4483,2.23,2.34,2.15,-0.0359,0.999,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4826,2.07,2.18,1.99,-0.0398,0.999,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.4673,2.14,2.25,2.05,-0.0403,0.995,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5375,1.86,1.95,1.78,-0.0451,0.999,1.65-1.85
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7686,0.542,1.85,1.94,1.76,-0.0453,0.999,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 1+ 3pm,2,0.6688,0.477,2.1,2.2,2.0,-0.0455,1.001,1.85-2.10
-LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pra,2,0.581,0.4259,2.35,2.47,2.22,-0.054,1.001,2.10-2.50
-LAL @ MEM,Cam Spencer 8+ ra + Quentin Grimes 10+ pra,2,0.5685,0.4132,2.42,2.54,2.29,-0.055,0.998,2.10-2.50
-LAL @ MEM,Austin Reaves 4+ reb + Jaylen Wells 10+ pra,2,0.5253,0.397,2.52,2.64,2.38,-0.0567,1.006,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7276,0.5126,1.95,2.05,1.86,-0.0454,0.999,1.85-2.10
+LAL @ MEM,Austin Reaves 4+ reb + Jaylen Wells 10+ pra,2,0.5253,0.3913,2.56,2.68,2.43,-0.0482,1.006,2.10-2.50
+LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.4008,2.5,2.62,2.37,-0.0513,1.003,2.10-2.50
 LAL @ MEM,Cam Spencer 5+ ast + Quentin Grimes 5+ pr,2,0.6759,0.5256,1.9,2.0,1.77,-0.0715,1.0,1.65-1.85
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7208,0.5466,1.83,1.92,1.6,-0.1262,1.003,1.50-1.65
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Austin Reaves 1+ 3pm,3,0.6859,0.53,1.89,1.98,1.64,-0.1299,1.003,1.50-1.65
-LAL @ MEM,Quentin Grimes 10+ pra + Jake LaRavia 5+ pr + Cam Spencer 1+ 3pm,3,0.6774,0.533,1.88,1.97,1.62,-0.1347,1.003,1.50-1.65
-BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5025,0.5087,1.97,2.06,1.83,-0.0708,1.023,1.65-1.85
-BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 20+ pra,2,0.4588,0.3931,2.54,2.67,2.36,-0.0712,1.019,2.10-2.50
-BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5184,0.5256,1.9,2.0,1.77,-0.0721,1.022,1.65-1.85
-BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 15+ pa,2,0.473,0.4059,2.46,2.59,2.28,-0.073,1.017,2.10-2.50
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle 15+ pra,2,0.6586,0.5208,1.92,2.02,1.78,-0.0743,0.999,1.65-1.85
-BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 10+ pts,2,0.4621,0.3962,2.52,2.65,2.33,-0.0764,1.013,2.10-2.50
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle 4+ ast,2,0.5894,0.469,2.13,2.24,1.97,-0.0768,0.998,1.85-2.10
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle 15+ pa,2,0.5903,0.4653,2.15,2.26,1.98,-0.0785,0.994,1.85-2.10
-BOS @ SAS,Victor Wembanyama pts under 28.5 + Stephon Castle 15+ pra,2,0.6168,0.4862,2.06,2.16,1.89,-0.0799,0.994,1.85-2.10
+LAL @ MEM,Jaylen Wells 10+ pr + Quentin Grimes 10+ pra,2,0.7346,0.5914,1.69,1.78,1.56,-0.0801,1.0,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7059,0.5914,1.69,1.78,1.54,-0.0864,1.004,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Walker Kessler 8+ reb,2,0.6707,0.5744,1.74,1.83,1.58,-0.0915,1.003,1.50-1.65
+BOS @ SAS,Stephon Castle 3pm under 2.5 + Payton Pritchard 3pm under 2.5,2,0.5059,0.3818,2.62,2.75,2.45,-0.0627,1.003,2.10-2.50
+BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pra,2,0.6078,0.4642,2.15,2.26,2.02,-0.0645,1.002,1.85-2.10
+BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pr,2,0.5878,0.4475,2.23,2.35,2.09,-0.0645,1.001,1.85-2.10
+BOS @ SAS,Victor Wembanyama pa under 31.5 + Sam Hauser 5+ pra,2,0.6007,0.467,2.14,2.25,1.99,-0.0696,1.002,1.85-2.10
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6512,0.5155,1.94,2.04,1.8,-0.0744,0.999,1.65-1.85
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle 15+ pra,2,0.6586,0.522,1.92,2.01,1.77,-0.0748,0.999,1.65-1.85
+BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 20+ pra,2,0.4588,0.3979,2.51,2.64,2.32,-0.0759,1.019,2.10-2.50
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Neemias Queta 10+ pr,2,0.653,0.5198,1.92,2.02,1.78,-0.0761,0.999,1.65-1.85
+BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 15+ pa,2,0.473,0.4107,2.43,2.56,2.25,-0.0777,1.017,2.10-2.50
+BOS @ SAS,Stephon Castle 3pm under 2.5 + Neemias Queta 10+ pr,2,0.6889,0.573,1.75,1.83,1.59,-0.0871,1.0,1.50-1.65
+BOS @ SAS,Stephon Castle 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6855,0.567,1.76,1.85,1.61,-0.0875,0.999,1.50-1.65
+BOS @ SAS,Stephon Castle 3pm under 2.5 + Payton Pritchard 10+ pra,2,0.6893,0.5779,1.73,1.82,1.58,-0.0887,1.0,1.50-1.65
 MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.4081,2.45,2.57,2.3,-0.0599,1.039,2.10-2.50
 MIA @ CLE,MIA win + Andrew Wiggins 10+ pra,2,0.3689,0.39,2.56,2.69,2.41,-0.06,1.033,2.10-2.50
 MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4712,2.12,2.23,1.96,-0.0752,0.999,1.85-2.10
@@ -32,5 +35,5 @@ MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6662,0.549
 MIA @ CLE,Davion Mitchell 3pm under 2.5 + James Harden 1+ 3pm,2,0.6667,0.5635,1.77,1.86,1.61,-0.0923,0.999,1.50-1.65
 MIA @ CLE,Davion Mitchell 3pm under 2.5 + Sam Merrill 5+ pr,2,0.6585,0.5601,1.79,1.87,1.62,-0.0927,1.0,1.50-1.65
 MIA @ CLE,Andrew Wiggins 10+ pra + Davion Mitchell 10+ pts,2,0.646,0.5897,1.7,1.78,1.52,-0.1017,1.007,1.50-1.65
-NOP @ POR,POR win + game under 228.5,2,0.412,0.398,2.51,2.64,2.33,-0.0721,1.012,2.10-2.50
-NOP @ POR,POR win + game over 228.5,2,0.328,0.3879,2.58,2.71,2.33,-0.0956,0.986,2.10-2.50
+NOP @ POR,POR win + game under 228.5,2,0.412,0.3903,2.56,2.69,2.37,-0.0738,1.012,2.10-2.50
+NOP @ POR,POR win + game over 228.5,2,0.328,0.3954,2.53,2.66,2.28,-0.0972,0.986,2.10-2.50
