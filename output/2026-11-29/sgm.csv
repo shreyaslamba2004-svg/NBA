@@ -11,14 +11,14 @@ LAL @ MEM,LAL win + Quentin Grimes 5+ pa,2,0.5802,0.5541,1.8,1.89,1.69,-0.0653,1
 LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.6865,0.5742,1.74,1.83,1.59,-0.0871,1.002,1.50-1.65
 LAL @ MEM,Luka Doncic 1+ stl + Cam Spencer 10+ pr,2,0.6826,0.5949,1.68,1.77,1.51,-0.0996,0.999,1.50-1.65
 LAL @ MEM,Luka Doncic 1+ stl + Cam Spencer 1+ 3pm,2,0.6814,0.5966,1.68,1.76,1.51,-0.101,0.998,1.50-1.65
-BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.4042,2.47,2.6,2.38,-0.0394,1.028,2.10-2.50
-BOS @ SAS,SAS -4.5 + Stephon Castle 15+ pa,2,0.4134,0.4318,2.32,2.43,2.22,-0.04,1.029,2.10-2.50
-BOS @ SAS,SAS -4.5 + Stephon Castle 10+ pts,2,0.4034,0.417,2.4,2.52,2.3,-0.0413,1.025,2.10-2.50
+BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.4042,2.47,2.6,2.41,-0.026,1.028,2.10-2.50
+BOS @ SAS,SAS -4.5 + Stephon Castle 15+ pa,2,0.4134,0.4318,2.32,2.43,2.25,-0.0266,1.029,2.10-2.50
+BOS @ SAS,SAS -4.5 + Stephon Castle 10+ pts,2,0.4034,0.417,2.4,2.52,2.33,-0.0279,1.025,2.10-2.50
+BOS @ SAS,SAS -4.5 + Dylan Harper 10+ pr,2,0.4439,0.466,2.15,2.25,2.05,-0.0443,1.011,1.85-2.10
 BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5101,0.5143,1.94,2.04,1.84,-0.0548,1.021,1.65-1.85
 BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5218,0.5316,1.88,1.98,1.78,-0.0553,1.023,1.65-1.85
+BOS @ SAS,SAS -4.5 + Jayson Tatum 4+ reb,2,0.4375,0.4572,2.19,2.3,2.06,-0.0565,0.997,1.85-2.10
 BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4963,2.01,2.12,1.9,-0.0573,1.019,1.85-2.10
-BOS @ SAS,SAS -4.5 + Dylan Harper 10+ pr,2,0.4439,0.466,2.15,2.25,2.02,-0.0574,1.011,1.85-2.10
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6552,0.4896,2.04,2.14,1.92,-0.0593,1.0,1.85-2.10
 BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5043,0.5149,1.94,2.04,1.83,-0.0593,1.019,1.65-1.85
 BOS @ SAS,SAS win + Dylan Harper 10+ pr,2,0.5624,0.5759,1.74,1.82,1.62,-0.0689,1.009,1.50-1.65
 BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5561,0.5668,1.76,1.85,1.63,-0.0778,0.998,1.50-1.65
@@ -35,12 +35,12 @@ PHX @ UTA,Ace Bailey 19+ pr + Jalen Green 1+ 3pm,2,0.4786,0.3988,2.51,2.63,2.39,
 PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pr,2,0.8307,0.5932,1.69,1.77,1.6,-0.048,0.999,1.50-1.65
 PHX @ UTA,PHX win + Ace Bailey 10+ pr,2,0.6185,0.5762,1.74,1.82,1.61,-0.0701,0.997,1.50-1.65
 PHX @ UTA,Devin Booker 4+ ast + Ace Bailey 10+ pa + Jordan Goodwin 5+ pa,3,0.6493,0.5276,1.9,1.99,1.63,-0.1405,1.004,1.50-1.65
-MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3953,0.4002,2.5,2.62,2.43,-0.0291,1.039,2.10-2.50
+MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3953,0.4002,2.5,2.62,2.44,-0.0243,1.039,2.10-2.50
+MIA @ CLE,MIA win + Andrew Wiggins 5+ pa,2,0.4464,0.4424,2.26,2.37,2.16,-0.0436,1.013,2.10-2.50
 MIA @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.4962,0.4496,2.22,2.34,2.12,-0.0483,1.014,2.10-2.50
-MIA @ CLE,MIA win + Andrew Wiggins 5+ pa,2,0.4464,0.4424,2.26,2.37,2.15,-0.0483,1.013,2.10-2.50
 MIA @ CLE,CLE win + Sam Merrill 5+ pr,2,0.4944,0.4492,2.23,2.34,2.1,-0.0573,1.005,1.85-2.10
 MIA @ CLE,CLE win + James Harden 1+ 3pm,2,0.4946,0.4551,2.2,2.31,2.06,-0.0605,1.004,1.85-2.10
-MIA @ CLE,MIA win + Sam Merrill 5+ pr,2,0.4389,0.4446,2.25,2.36,2.09,-0.0707,0.994,1.85-2.10
+MIA @ CLE,MIA win + James Harden 1+ 3pm,2,0.4396,0.4509,2.22,2.33,2.07,-0.0682,0.995,1.85-2.10
 MIA @ CLE,Bobby Portis 3pm under 1.5 + Andrew Wiggins 5+ pa,2,0.7221,0.5694,1.76,1.84,1.62,-0.0753,1.0,1.50-1.65
 MIA @ CLE,Bobby Portis 3pm under 1.5 + Donovan Mitchell 1+ 3pm,2,0.72,0.5786,1.73,1.81,1.59,-0.0787,1.0,1.50-1.65
 MIA @ CLE,Bobby Portis 3pm under 1.5 + Davion Mitchell 10+ pts,2,0.624,0.5025,1.99,2.09,1.83,-0.0795,1.0,1.65-1.85
@@ -83,18 +83,18 @@ DEN @ TOR,DEN win + Allen Graves 5+ pa,2,0.5559,0.5315,1.88,1.98,1.76,-0.064,0.9
 DEN @ TOR,Nikola Jokic 1+ 3pm + Cameron Johnson 10+ pr,2,0.669,0.5768,1.73,1.82,1.57,-0.0922,1.004,1.50-1.65
 DEN @ TOR,Scottie Barnes 1+ 3pm + Allen Graves 10+ pra,2,0.6411,0.5709,1.75,1.84,1.58,-0.0955,1.005,1.50-1.65
 DEN @ TOR,Scottie Barnes 1+ 3pm + Jakob Poeltl 15+ pra,2,0.6457,0.5738,1.74,1.83,1.58,-0.0955,1.004,1.50-1.65
-NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5071,0.4293,2.33,2.45,2.36,0.0131,1.036,2.10-2.50
-NOP @ POR,Donovan Clingan 12+ pts + POR win,2,0.4696,0.4063,2.46,2.58,2.47,0.0031,1.034,2.10-2.50
+NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5071,0.4334,2.31,2.42,2.32,0.0061,1.036,2.10-2.50
 NOP @ POR,POR win + Sidy Cissoko 11+ pa,2,0.4886,0.441,2.27,2.38,2.27,0.0006,1.041,2.10-2.50
-NOP @ POR,POR win + Donovan Clingan 10+ pts,2,0.5657,0.5133,1.95,2.05,1.91,-0.0214,1.027,1.85-2.10
-NOP @ POR,POR win + Sidy Cissoko 2+ ast,2,0.5552,0.5024,1.99,2.09,1.94,-0.0237,1.016,1.85-2.10
+NOP @ POR,POR win + Sidy Cissoko 15+ pra,2,0.4672,0.417,2.4,2.52,2.39,-0.0032,1.037,2.10-2.50
+NOP @ POR,POR win + Donovan Clingan 10+ pts,2,0.5657,0.5177,1.93,2.03,1.89,-0.0236,1.027,1.85-2.10
+NOP @ POR,POR win + Sidy Cissoko 2+ ast,2,0.5552,0.5047,1.98,2.08,1.92,-0.0307,1.016,1.85-2.10
 NOP @ POR,Jrue Holiday 6+ ast + Sidy Cissoko 10+ pra,2,0.6288,0.462,2.16,2.27,2.05,-0.051,1.003,1.85-2.10
 NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6125,0.6111,1.64,1.72,1.55,-0.0522,1.019,1.50-1.65
-NOP @ POR,Sidy Cissoko 2+ ast + Toumani Camara 10+ pa,2,0.6336,0.5084,1.97,2.07,1.84,-0.064,1.009,1.65-1.85
-NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 20+ pra,2,0.6467,0.5079,1.97,2.07,1.84,-0.0663,1.001,1.65-1.85
-NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 15+ pa,2,0.6716,0.5319,1.88,1.97,1.75,-0.0673,1.002,1.65-1.85
-NOP @ POR,POR win + Yves Missi 5+ pa,2,0.5892,0.5961,1.68,1.76,1.53,-0.0871,0.985,1.50-1.65
-NOP @ POR,POR win + Toumani Camara 15+ pra + Jrue Holiday 15+ pra,3,0.5984,0.5671,1.76,1.85,1.59,-0.0995,1.024,1.50-1.65
+NOP @ POR,Sidy Cissoko 2+ ast + Toumani Camara 10+ pa,2,0.6336,0.5108,1.96,2.06,1.82,-0.0706,1.009,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 20+ pra,2,0.6467,0.5102,1.96,2.06,1.82,-0.0729,1.001,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 15+ pa,2,0.6716,0.5372,1.86,1.95,1.72,-0.075,1.002,1.65-1.85
+NOP @ POR,POR win + Sidy Cissoko 10+ pra + Jrue Holiday 15+ pa,3,0.6161,0.5541,1.8,1.89,1.65,-0.0859,1.026,1.50-1.65
+NOP @ POR,POR win + Yves Missi 5+ pa,2,0.5892,0.5937,1.68,1.77,1.54,-0.0864,0.985,1.50-1.65
 LAC @ GSW,Brandon Ingram pra under 28.5 + Draymond Green 5+ pa,2,0.6334,0.4714,2.12,2.23,2.0,-0.0591,1.0,1.85-2.10
 LAC @ GSW,Brandon Ingram pa under 23.5 + Draymond Green 5+ pa,2,0.6456,0.4808,2.08,2.18,1.96,-0.06,0.999,1.85-2.10
 LAC @ GSW,Brandon Ingram pr under 24.5 + Draymond Green 5+ pa,2,0.6203,0.4662,2.15,2.25,2.01,-0.0614,1.001,1.85-2.10
