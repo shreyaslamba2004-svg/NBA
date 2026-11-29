@@ -47,18 +47,18 @@ DEN @ TOR,Christian Braun stl under 1.5 + Cameron Johnson 10+ pra,2,0.6442,0.519
 DEN @ TOR,Nikola Jokic 1+ 3pm + Scottie Barnes 4+ ast,2,0.6674,0.5658,1.77,1.86,1.6,-0.0931,0.999,1.50-1.65
 DEN @ TOR,Nikola Jokic 1+ 3pm + Christian Braun 10+ pr,2,0.6893,0.5964,1.68,1.76,1.52,-0.0945,1.003,1.50-1.65
 DEN @ TOR,Scottie Barnes 1+ 3pm + Ja'Kobe Walter 10+ pra,2,0.6367,0.5591,1.79,1.88,1.62,-0.0957,1.004,1.50-1.65
-NOP @ POR,Saddiq Bey pts under 16.5 + POR win,2,0.4955,0.4061,2.46,2.59,2.44,-0.0076,1.036,2.10-2.50
-NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5215,0.4348,2.3,2.41,2.27,-0.0117,1.031,2.10-2.50
-NOP @ POR,Saddiq Bey pa under 19.5 + POR win,2,0.5076,0.4279,2.34,2.45,2.31,-0.0121,1.039,2.10-2.50
-NOP @ POR,Sidy Cissoko 2+ ast + POR win,2,0.5377,0.4713,2.12,2.23,2.03,-0.0436,1.012,1.85-2.10
-NOP @ POR,Donovan Clingan 26+ pra + Trey Murphy III 1+ 3pm,2,0.6059,0.4502,2.22,2.33,2.09,-0.0582,1.001,1.85-2.10
-NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6464,0.6004,1.67,1.75,1.57,-0.0592,1.015,1.50-1.65
-NOP @ POR,POR win + Jrue Holiday 20+ pra,2,0.6685,0.6263,1.6,1.68,1.5,-0.0597,1.017,1.50-1.65
-NOP @ POR,Donovan Clingan 14+ ra + Trey Murphy III 1+ 3pm,2,0.5959,0.4521,2.21,2.32,2.08,-0.0616,1.001,1.85-2.10
-NOP @ POR,Sidy Cissoko 2+ ast + Trey Murphy III 1+ 3pm,2,0.6171,0.5022,1.99,2.09,1.84,-0.0765,1.002,1.65-1.85
-NOP @ POR,Sidy Cissoko 10+ pra + Toumani Camara 15+ pra,2,0.7212,0.6,1.67,1.75,1.52,-0.085,1.004,1.50-1.65
-NOP @ POR,POR win + Toumani Camara 10+ pa + Jrue Holiday 20+ pra,3,0.584,0.5042,1.98,2.08,1.81,-0.0866,1.037,1.65-1.85
-NOP @ POR,POR win + Sidy Cissoko 10+ pra + Jrue Holiday 20+ pra,3,0.5903,0.5013,1.99,2.09,1.81,-0.0918,1.027,1.65-1.85
+NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5399,0.4343,2.3,2.42,2.27,-0.0127,1.028,2.10-2.50
+NOP @ POR,Donovan Clingan 24+ pr + POR win,2,0.5364,0.4149,2.41,2.53,2.38,-0.0137,1.017,2.10-2.50
+NOP @ POR,Donovan Clingan 26+ pra + POR win,2,0.5515,0.4258,2.35,2.47,2.31,-0.0169,1.017,2.10-2.50
+NOP @ POR,Sidy Cissoko 2+ ast + POR win,2,0.5533,0.4702,2.13,2.23,2.03,-0.0457,1.01,1.85-2.10
+NOP @ POR,POR win + Donovan Clingan 2+ ast,2,0.5785,0.4979,2.01,2.11,1.91,-0.0471,1.011,1.85-2.10
+NOP @ POR,Donovan Clingan 26+ pra + Trey Murphy III 1+ 3pm,2,0.6213,0.4531,2.21,2.32,2.09,-0.0522,1.002,1.85-2.10
+NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6683,0.5994,1.67,1.75,1.57,-0.0608,1.012,1.50-1.65
+NOP @ POR,POR win + Jrue Holiday 20+ pra,2,0.6871,0.6244,1.6,1.68,1.5,-0.0625,1.014,1.50-1.65
+NOP @ POR,Donovan Clingan 2+ ast + Jrue Holiday 10+ pts,2,0.6305,0.5176,1.93,2.03,1.79,-0.0743,1.006,1.65-1.85
+NOP @ POR,Donovan Clingan 2+ ast + Trey Murphy III 1+ 3pm,2,0.6565,0.5337,1.87,1.97,1.73,-0.0746,1.003,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Trey Murphy III 1+ 3pm,2,0.6264,0.5028,1.99,2.09,1.84,-0.0753,1.0,1.65-1.85
+NOP @ POR,Toumani Camara 15+ pra + Jrue Holiday 20+ pra,2,0.7051,0.5968,1.68,1.76,1.53,-0.0867,1.006,1.50-1.65
 LAC @ GSW,GSW -3.5 + Draymond Green 5+ pa,2,0.482,0.4498,2.22,2.33,2.08,-0.0643,1.01,1.85-2.10
 LAC @ GSW,GSW win + Draymond Green 5+ pa,2,0.5748,0.5277,1.9,1.99,1.76,-0.0713,1.01,1.65-1.85
 LAC @ GSW,Charles Bassey pr under 18.5 + Max Strus 5+ pa,2,0.5575,0.4443,2.25,2.36,2.08,-0.0763,1.001,1.85-2.10
