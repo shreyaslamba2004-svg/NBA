@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ CHI,Tre Jones ast under 7.5 + Nic Claxton 4+ reb,2,0.6308,0.4151,2.41,2.53,2.36,-0.0224,1.001,2.10-2.50
-IND @ CHI,Tre Jones ra under 11.5 + Nic Claxton 4+ reb,2,0.6425,0.424,2.36,2.48,2.3,-0.0243,0.999,2.10-2.50
-IND @ CHI,Tre Jones ra under 11.5 + Isaac Okoro 10+ pr,2,0.6333,0.4124,2.42,2.55,2.37,-0.0244,0.996,2.10-2.50
-IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 15+ pra,2,0.6997,0.4631,2.16,2.27,2.1,-0.0284,0.996,1.85-2.10
-IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 4+ reb,2,0.7049,0.4758,2.1,2.21,2.04,-0.0297,0.999,1.85-2.10
-IND @ CHI,Tre Jones ast under 7.5 + Jalen Smith 4+ reb,2,0.6904,0.4647,2.15,2.26,2.09,-0.0302,0.998,1.85-2.10
-IND @ CHI,Jalen Smith 10+ pts + Isaac Okoro 10+ pr,2,0.7215,0.5947,1.68,1.77,1.54,-0.0827,1.004,1.50-1.65
-IND @ CHI,Jalen Smith 10+ pts + Nic Claxton 4+ reb,2,0.7282,0.6082,1.64,1.73,1.5,-0.0874,1.002,1.50-1.65
-IND @ CHI,Jalen Smith 10+ pts + Isaac Okoro 10+ pr + Nic Claxton 4+ reb,3,0.6262,0.4754,2.1,2.21,1.84,-0.1238,1.006,1.65-1.85
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 15+ pr + Nic Claxton 4+ reb,3,0.675,0.5154,1.94,2.04,1.69,-0.1271,1.004,1.65-1.85
-IND @ CHI,Jalen Smith 10+ pts + Isaac Okoro 10+ pr + Matas Buzelis 15+ pr,3,0.6695,0.52,1.92,2.02,1.68,-0.1276,1.008,1.65-1.85
-IND @ CHI,Isaac Okoro 10+ pr + Nic Claxton 4+ reb + Jalen Smith 15+ pra,3,0.7031,0.5439,1.84,1.93,1.6,-0.1304,1.003,1.50-1.65
+IND @ CHI,IND win + Jalen Smith 6+ reb,2,0.3927,0.394,2.54,2.66,2.48,-0.0228,1.008,2.10-2.50
+IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 6+ reb,2,0.6134,0.3993,2.5,2.63,2.45,-0.0232,0.997,2.10-2.50
+IND @ CHI,Tre Jones ast under 7.5 + Nic Claxton 4+ reb,2,0.6308,0.417,2.4,2.52,2.34,-0.0234,1.001,2.10-2.50
+IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 15+ pra,2,0.6997,0.4642,2.15,2.26,2.09,-0.0289,0.996,1.85-2.10
+IND @ CHI,Tre Jones ast under 7.5 + Jalen Smith 4+ reb,2,0.6904,0.4663,2.14,2.25,2.08,-0.031,0.998,1.85-2.10
+IND @ CHI,Tre Jones ra under 11.5 + Matas Buzelis 15+ pr,2,0.6848,0.4623,2.16,2.27,2.09,-0.0316,0.997,1.85-2.10
+IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pts,2,0.7215,0.5981,1.67,1.76,1.53,-0.084,1.004,1.50-1.65
+IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pts + Nic Claxton 4+ reb,3,0.6262,0.4803,2.08,2.19,1.82,-0.1259,1.006,1.65-1.85
+IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 15+ pr + Nic Claxton 4+ reb,3,0.675,0.5177,1.93,2.03,1.68,-0.128,1.004,1.65-1.85
+IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pts + Matas Buzelis 15+ pr,3,0.6695,0.5229,1.91,2.01,1.67,-0.1288,1.008,1.65-1.85
+IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pa + Nic Claxton 4+ reb,3,0.6793,0.5283,1.89,1.99,1.64,-0.1312,1.004,1.50-1.65
+IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 15+ pr + Matas Buzelis 15+ pr,3,0.7212,0.5634,1.77,1.86,1.54,-0.1315,1.004,1.50-1.65
 OKC @ MIL,OKC win + Isaiah Hartenstein 14+ pa,2,0.4745,0.4364,2.29,2.41,2.25,-0.0159,1.037,2.10-2.50
 OKC @ MIL,OKC win + Jared McCain 20+ pra,2,0.4708,0.4315,2.32,2.43,2.28,-0.0181,1.034,2.10-2.50
 OKC @ MIL,game over 222.5 + Myles Turner 15+ pra,2,0.4942,0.4029,2.48,2.61,2.43,-0.0219,1.043,2.10-2.50
@@ -27,11 +27,11 @@ PHI @ HOU,Kevin Durant 31+ pra + HOU win,2,0.5138,0.4336,2.31,2.42,2.32,0.0074,1
 PHI @ HOU,Kevin Durant 25+ pa + HOU win,2,0.5209,0.4435,2.25,2.37,2.26,0.0033,1.036,2.10-2.50
 PHI @ HOU,HOU win + Kevin Durant 21+ pts,2,0.5031,0.4372,2.29,2.4,2.28,-0.0024,1.034,2.10-2.50
 PHI @ HOU,HOU win + Kevin Durant 30+ pra,2,0.544,0.4727,2.12,2.22,2.1,-0.0081,1.03,1.85-2.10
-PHI @ HOU,Jabari Walker 20+ pra + Alperen Sengun 6+ reb,2,0.621,0.4515,2.21,2.33,2.1,-0.053,1.0,1.85-2.10
-PHI @ HOU,Jabari Walker 18+ pr + Reed Sheppard 5+ pa,2,0.6061,0.4538,2.2,2.31,2.08,-0.0556,1.003,1.85-2.10
-PHI @ HOU,HOU win + Jabari Walker 10+ pa,2,0.6513,0.583,1.72,1.8,1.62,-0.0576,0.987,1.50-1.65
-PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 25+ pra,2,0.7011,0.5448,1.84,1.93,1.71,-0.0696,1.003,1.65-1.85
-PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 20+ pr,2,0.7265,0.5753,1.74,1.83,1.61,-0.0736,1.003,1.50-1.65
-PHI @ HOU,Jabari Walker 10+ pa + Kevin Durant 15+ pts,2,0.7194,0.5713,1.75,1.84,1.62,-0.0742,1.003,1.50-1.65
-PHI @ HOU,HOU win + Jabari Walker 15+ pra + Kevin Durant 15+ pts,3,0.6094,0.5137,1.95,2.04,1.78,-0.0836,1.013,1.65-1.85
-PHI @ HOU,HOU win + Jabari Walker 15+ pra + Kevin Durant 20+ pr,3,0.6128,0.5152,1.94,2.04,1.77,-0.0869,1.009,1.65-1.85
+PHI @ HOU,Jabari Walker 18+ pr + Reed Sheppard 5+ pa,2,0.6061,0.4544,2.2,2.31,2.08,-0.0543,1.003,1.85-2.10
+PHI @ HOU,Jabari Walker 20+ pra + Alperen Sengun 6+ reb,2,0.621,0.4543,2.2,2.31,2.08,-0.0547,1.0,1.85-2.10
+PHI @ HOU,HOU win + Jabari Walker 15+ pra + Kevin Durant 15+ pts,3,0.6094,0.5156,1.94,2.04,1.78,-0.0845,1.013,1.65-1.85
+PHI @ HOU,HOU win + Jabari Walker 15+ pra + Kevin Durant 20+ pr,3,0.6128,0.5171,1.93,2.03,1.76,-0.0877,1.009,1.65-1.85
+PHI @ HOU,HOU win + Jabari Walker 15+ pra + Reed Sheppard 5+ pr,3,0.606,0.5127,1.95,2.05,1.76,-0.0955,1.001,1.65-1.85
+PHI @ HOU,HOU win + Kevin Durant 20+ pr + Reed Sheppard 5+ pa,3,0.6109,0.5544,1.8,1.89,1.63,-0.0957,1.018,1.50-1.65
+PHI @ HOU,HOU win + Kevin Durant 20+ pr + Alperen Sengun 6+ reb,3,0.631,0.5699,1.75,1.84,1.58,-0.0979,1.015,1.50-1.65
+PHI @ HOU,HOU win + Kevin Durant 20+ pr + Jabari Walker 4+ reb,3,0.6412,0.5807,1.72,1.81,1.55,-0.0989,1.014,1.50-1.65
