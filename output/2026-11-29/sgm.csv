@@ -42,8 +42,8 @@ MIA @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5075,0.4459,2.24,2.35,2.12,-0.05
 MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5921,0.4693,2.13,2.24,1.97,-0.076,1.0,1.85-2.10
 MIA @ CLE,Jaylon Tyson ra under 6.5 + Andrew Wiggins 5+ pa,2,0.5956,0.477,2.1,2.2,1.93,-0.0776,1.001,1.85-2.10
 MIA @ CLE,Jaylon Tyson ast under 2.5 + Andrew Wiggins 5+ pa,2,0.6208,0.5206,1.92,2.02,1.75,-0.089,1.001,1.65-1.85
-MIA @ CLE,James Harden ast under 7.5 + Andrew Wiggins 5+ pa,2,0.6011,0.5078,1.97,2.07,1.79,-0.0891,1.003,1.65-1.85
 MIA @ CLE,Jaylon Tyson 3pm under 1.5 + Andrew Wiggins 5+ pa,2,0.5937,0.5001,2.0,2.1,1.82,-0.0908,1.0,1.65-1.85
+MIA @ CLE,Jaylon Tyson 3pm under 1.5 + Donovan Mitchell 1+ 3pm,2,0.5925,0.5064,1.97,2.07,1.79,-0.0939,1.0,1.65-1.85
 ORL @ DET,DET win + Desmond Bane 3pm under 3.5,2,0.4483,0.3946,2.53,2.66,2.48,-0.0219,1.041,2.10-2.50
 ORL @ DET,ORL +4.5 + Jalen Suggs 10+ pa,2,0.422,0.4164,2.4,2.52,2.3,-0.0404,1.04,2.10-2.50
 ORL @ DET,ORL +4.5 + Desmond Bane 10+ pts,2,0.4429,0.4378,2.28,2.4,2.17,-0.0518,1.028,2.10-2.50
@@ -80,18 +80,18 @@ DEN @ TOR,DEN win + Jakob Poeltl 15+ pra,2,0.5391,0.5159,1.94,2.04,1.81,-0.0657,
 DEN @ TOR,Nikola Jokic 1+ 3pm + Cameron Johnson 10+ pr,2,0.669,0.5779,1.73,1.82,1.57,-0.0926,1.004,1.50-1.65
 DEN @ TOR,Nikola Jokic 1+ 3pm + Scottie Barnes 4+ ast,2,0.6807,0.579,1.73,1.81,1.57,-0.0937,0.999,1.50-1.65
 DEN @ TOR,Scottie Barnes 1+ 3pm + Jakob Poeltl 15+ pra,2,0.6457,0.5738,1.74,1.83,1.58,-0.0955,1.004,1.50-1.65
-NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5071,0.4258,2.35,2.47,2.36,0.0049,1.036,2.10-2.50
-NOP @ POR,Sidy Cissoko 15+ pra + POR win,2,0.4672,0.4105,2.44,2.56,2.43,-0.0008,1.037,2.10-2.50
-NOP @ POR,POR win + Sidy Cissoko 11+ pa,2,0.4886,0.4392,2.28,2.39,2.27,-0.0037,1.041,2.10-2.50
-NOP @ POR,POR win + Donovan Clingan 10+ pts,2,0.5657,0.5072,1.97,2.07,1.94,-0.0182,1.027,1.85-2.10
-NOP @ POR,POR win + Sidy Cissoko 2+ ast,2,0.5552,0.5001,2.0,2.1,1.94,-0.0282,1.016,1.85-2.10
-NOP @ POR,POR win + Sidy Cissoko 10+ pra,2,0.6693,0.6336,1.58,1.66,1.5,-0.0465,1.012,1.50-1.65
-NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6125,0.6088,1.64,1.72,1.56,-0.0513,1.019,1.50-1.65
-NOP @ POR,game over 228.5 + Trey Murphy III 10+ pa,2,0.4059,0.4619,2.16,2.27,2.04,-0.0593,1.03,1.85-2.10
-NOP @ POR,POR win + Sidy Cissoko 1+ 3pm,2,0.607,0.6165,1.62,1.7,1.52,-0.0635,1.011,1.50-1.65
-NOP @ POR,POR win + Sidy Cissoko 10+ pra + Toumani Camara 10+ pa,3,0.5809,0.5137,1.95,2.04,1.8,-0.0765,1.032,1.65-1.85
-NOP @ POR,Sidy Cissoko 2+ ast + Trey Murphy III 10+ pa,2,0.6833,0.5551,1.8,1.89,1.66,-0.0772,1.003,1.65-1.85
-NOP @ POR,Sidy Cissoko 2+ ast + Trey Murphy III 1+ 3pm,2,0.6588,0.5346,1.87,1.96,1.72,-0.0781,1.002,1.65-1.85
+NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.5071,0.4293,2.33,2.45,2.36,0.0131,1.036,2.10-2.50
+NOP @ POR,Donovan Clingan 12+ pts + POR win,2,0.4696,0.4047,2.47,2.59,2.47,-0.0007,1.034,2.10-2.50
+NOP @ POR,POR win + Sidy Cissoko 11+ pa,2,0.4886,0.4404,2.27,2.38,2.27,-0.0008,1.041,2.10-2.50
+NOP @ POR,POR win + Donovan Clingan 10+ pts,2,0.5657,0.5118,1.95,2.05,1.91,-0.0207,1.027,1.85-2.10
+NOP @ POR,POR win + Sidy Cissoko 2+ ast,2,0.5552,0.5005,2.0,2.1,1.94,-0.0274,1.016,1.85-2.10
+NOP @ POR,POR win + Toumani Camara 15+ pra,2,0.6125,0.6097,1.64,1.72,1.56,-0.0517,1.019,1.50-1.65
+NOP @ POR,Donovan Clingan 26+ pra + Jrue Holiday 15+ pa,2,0.5995,0.4527,2.21,2.32,2.09,-0.0531,1.005,1.85-2.10
+NOP @ POR,Sidy Cissoko 2+ ast + Toumani Camara 10+ pa,2,0.6336,0.505,1.98,2.08,1.85,-0.0668,1.009,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 15+ pa,2,0.6716,0.5305,1.88,1.98,1.75,-0.071,1.002,1.65-1.85
+NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 20+ pra,2,0.6467,0.5089,1.96,2.06,1.83,-0.0711,1.001,1.65-1.85
+NOP @ POR,POR win + Yves Missi 5+ pa,2,0.5892,0.5971,1.67,1.76,1.53,-0.0875,0.985,1.50-1.65
+NOP @ POR,POR win + Toumani Camara 15+ pra + Jrue Holiday 15+ pra,3,0.5984,0.566,1.77,1.85,1.59,-0.0991,1.024,1.50-1.65
 LAC @ GSW,Brandon Ingram pra under 28.5 + Draymond Green 5+ pa,2,0.6334,0.471,2.12,2.23,2.0,-0.0589,1.0,1.85-2.10
 LAC @ GSW,Brandon Ingram pts under 19.5 + Draymond Green 5+ pa,2,0.6317,0.4771,2.1,2.2,1.96,-0.0625,1.001,1.85-2.10
 LAC @ GSW,Brandon Ingram pa under 23.5 + Draymond Green 5+ pa,2,0.6456,0.4862,2.06,2.16,1.93,-0.0631,0.999,1.85-2.10
