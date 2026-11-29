@@ -11,18 +11,18 @@ LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 10+ pr,2,0.7087,0.5931,1.69,1.77,1.5
 LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.6865,0.5792,1.73,1.81,1.57,-0.089,1.002,1.50-1.65
 LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 4+ ast + Quentin Grimes 5+ pr,3,0.6758,0.5194,1.93,2.02,1.67,-0.1301,1.002,1.65-1.85
 LAL @ MEM,Jaylen Wells 10+ pr + Quentin Grimes 5+ pr + Luka Doncic 1+ stl,3,0.6692,0.5202,1.92,2.02,1.67,-0.1319,1.003,1.65-1.85
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Keldon Johnson 5+ pr,2,0.6767,0.4773,2.1,2.2,2.0,-0.0441,1.0,1.85-2.10
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Keldon Johnson 5+ pa,2,0.6232,0.4397,2.27,2.39,2.17,-0.0452,0.999,2.10-2.50
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Keldon Johnson 5+ pra,2,0.6905,0.493,2.03,2.13,1.93,-0.046,1.001,1.85-2.10
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Neemias Queta 10+ pr,2,0.6795,0.4848,2.06,2.17,1.97,-0.0471,0.999,1.85-2.10
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Devin Vassell 1+ 3pm,2,0.6103,0.4349,2.3,2.41,2.19,-0.0481,0.998,2.10-2.50
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle 10+ pts,2,0.5886,0.4188,2.39,2.51,2.27,-0.0499,0.996,2.10-2.50
-BOS @ SAS,SAS win + Keldon Johnson 5+ pa,2,0.5404,0.5097,1.96,2.06,1.83,-0.0653,1.013,1.65-1.85
-BOS @ SAS,SAS win + Julian Champagnie 10+ pra,2,0.5318,0.5062,1.98,2.07,1.84,-0.0662,1.015,1.65-1.85
-BOS @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.5292,0.5042,1.98,2.08,1.85,-0.068,1.013,1.65-1.85
-BOS @ SAS,SAS win + Keldon Johnson 5+ pra,2,0.5906,0.5638,1.77,1.86,1.63,-0.0786,1.002,1.50-1.65
-BOS @ SAS,Stephon Castle stl under 1.5 + Keldon Johnson 5+ pr,2,0.7506,0.6029,1.66,1.74,1.52,-0.081,0.998,1.50-1.65
-BOS @ SAS,Stephon Castle stl under 1.5 + Jayson Tatum 4+ reb,2,0.745,0.6025,1.66,1.74,1.53,-0.081,1.0,1.50-1.65
+BOS @ SAS,game over 214.5 + Julian Champagnie 10+ pr,2,0.4544,0.4123,2.43,2.55,2.32,-0.043,1.05,2.10-2.50
+BOS @ SAS,game over 214.5 + Neemias Queta 15+ pr,2,0.45,0.41,2.44,2.56,2.33,-0.0437,1.05,2.10-2.50
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Keldon Johnson 5+ pr,2,0.6767,0.4789,2.09,2.19,1.99,-0.0448,1.0,1.85-2.10
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Keldon Johnson 5+ pa,2,0.6232,0.4417,2.26,2.38,2.16,-0.0463,0.999,2.10-2.50
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6691,0.474,2.11,2.22,2.01,-0.0473,0.998,1.85-2.10
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Neemias Queta 10+ pr,2,0.6795,0.4858,2.06,2.16,1.96,-0.0476,0.999,1.85-2.10
+BOS @ SAS,SAS win + Keldon Johnson 5+ pa,2,0.5404,0.5119,1.95,2.05,1.82,-0.0663,1.013,1.65-1.85
+BOS @ SAS,SAS win + Julian Champagnie 10+ pra,2,0.5318,0.507,1.97,2.07,1.84,-0.0666,1.015,1.65-1.85
+BOS @ SAS,SAS win + Keldon Johnson 5+ pr,2,0.5803,0.5489,1.82,1.91,1.68,-0.0752,1.003,1.65-1.85
+BOS @ SAS,Stephon Castle stl under 1.5 + Jayson Tatum 4+ reb,2,0.745,0.6011,1.66,1.75,1.53,-0.0806,1.0,1.50-1.65
+BOS @ SAS,Stephon Castle stl under 1.5 + Keldon Johnson 5+ pr,2,0.7506,0.6049,1.65,1.74,1.52,-0.0817,0.998,1.50-1.65
+BOS @ SAS,Stephon Castle stl under 1.5 + Keldon Johnson 5+ pa,2,0.6923,0.5588,1.79,1.88,1.64,-0.0817,0.999,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5748,0.4147,2.41,2.53,2.39,-0.0097,1.01,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Collin Gillespie 3pm under 2.5,2,0.6186,0.4151,2.41,2.53,2.33,-0.033,0.999,2.10-2.50
 PHX @ UTA,UTA +4.5 + Ace Bailey 15+ pra,2,0.413,0.4118,2.43,2.55,2.32,-0.045,1.026,2.10-2.50
