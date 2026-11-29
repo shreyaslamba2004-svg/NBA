@@ -1,82 +1,81 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,LAL -4.5 + Quentin Grimes 10+ pra,2,0.4215,0.3952,2.53,2.66,2.45,-0.0328,1.02,2.10-2.50
+LAL @ MEM,LAL win + Quentin Grimes 10+ pr,2,0.4647,0.4091,2.44,2.57,2.4,-0.0179,1.032,2.10-2.50
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.661,0.4486,2.23,2.34,2.15,-0.0354,0.999,2.10-2.50
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Cam Spencer 10+ pr,2,0.6646,0.4544,2.2,2.31,2.12,-0.0367,1.0,2.10-2.50
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6854,0.4618,2.17,2.27,2.09,-0.037,0.996,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Cam Spencer 10+ pr,2,0.6646,0.4571,2.19,2.3,2.1,-0.0381,1.0,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7692,0.5299,1.89,1.98,1.81,-0.0384,1.0,1.65-1.85
 LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7002,0.4835,2.07,2.17,1.99,-0.0386,1.0,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Cam Spencer 1+ 3pm,2,0.6633,0.4645,2.15,2.26,2.06,-0.0411,1.001,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Cam Spencer 10+ pra,2,0.7639,0.5348,1.87,1.96,1.79,-0.0416,1.0,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7623,0.5341,1.87,1.97,1.79,-0.0425,1.0,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Cam Spencer 1+ 3pm,2,0.6633,0.4647,2.15,2.26,2.06,-0.0413,1.001,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Cam Spencer 10+ pra,2,0.7639,0.5364,1.86,1.96,1.79,-0.0424,1.0,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7309,0.5115,1.95,2.05,1.87,-0.0444,0.997,1.85-2.10
 LAL @ MEM,LAL win + Jake LaRavia 5+ pr,2,0.552,0.5378,1.86,1.95,1.73,-0.0677,1.006,1.65-1.85
-LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 10+ pr,2,0.7037,0.5817,1.72,1.81,1.57,-0.087,1.0,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7022,0.5945,1.68,1.77,1.53,-0.0913,1.001,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.679,0.5757,1.74,1.82,1.58,-0.0915,1.001,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 10+ pr,2,0.7037,0.5852,1.71,1.79,1.56,-0.0883,1.0,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.679,0.5706,1.75,1.84,1.6,-0.0895,1.001,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7022,0.5948,1.68,1.77,1.53,-0.0915,1.001,1.50-1.65
 BOS @ SAS,SAS win + Payton Pritchard 3pm under 2.5,2,0.4246,0.3921,2.55,2.68,2.49,-0.0246,1.038,2.10-2.50
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle stl under 1.5,2,0.5536,0.3924,2.55,2.68,2.44,-0.0437,1.006,2.10-2.50
-BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.3962,2.52,2.65,2.39,-0.0517,1.028,2.10-2.50
-BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4877,2.05,2.15,1.93,-0.0601,1.019,1.85-2.10
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle stl under 1.5,2,0.5536,0.3949,2.53,2.66,2.42,-0.0455,1.006,2.10-2.50
+BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.3952,2.53,2.66,2.4,-0.051,1.028,2.10-2.50
+BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4864,2.06,2.16,1.93,-0.0595,1.019,1.85-2.10
 BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5101,0.5153,1.94,2.04,1.82,-0.0619,1.021,1.65-1.85
 BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5218,0.5321,1.88,1.97,1.76,-0.0622,1.023,1.65-1.85
-BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pra,2,0.6107,0.4653,2.15,2.26,2.01,-0.0658,0.999,1.85-2.10
+BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pra,2,0.6107,0.4635,2.16,2.27,2.02,-0.0649,0.999,1.85-2.10
 BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5043,0.5154,1.94,2.04,1.81,-0.0661,1.019,1.65-1.85
-BOS @ SAS,SAS -4.5 + Julian Champagnie 5+ pa,2,0.4415,0.4492,2.23,2.34,2.07,-0.0685,1.009,1.85-2.10
-BOS @ SAS,Stephon Castle stl under 1.5 + Julian Champagnie 5+ pa,2,0.7388,0.5863,1.71,1.79,1.57,-0.0774,0.999,1.50-1.65
-BOS @ SAS,Victor Wembanyama stl under 1.5 + Julian Champagnie 5+ pa,2,0.692,0.5611,1.78,1.87,1.64,-0.0819,1.0,1.50-1.65
-BOS @ SAS,Devin Vassell stl under 1.5 + Julian Champagnie 5+ pa,2,0.6881,0.5609,1.78,1.87,1.64,-0.0822,1.001,1.50-1.65
+BOS @ SAS,Victor Wembanyama pts under 28.5 + Neemias Queta 5+ pa,2,0.6318,0.4858,2.06,2.16,1.92,-0.0682,0.999,1.85-2.10
+BOS @ SAS,Stephon Castle stl under 1.5 + Julian Champagnie 5+ pa,2,0.7388,0.587,1.7,1.79,1.57,-0.0776,0.999,1.50-1.65
+BOS @ SAS,Stephon Castle stl under 1.5 + Sam Hauser 5+ pra,2,0.733,0.5926,1.69,1.77,1.55,-0.0813,0.999,1.50-1.65
+BOS @ SAS,Devin Vassell stl under 1.5 + Julian Champagnie 5+ pa,2,0.6881,0.5616,1.78,1.87,1.63,-0.0824,1.001,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5748,0.4255,2.35,2.47,2.31,-0.0168,1.01,2.10-2.50
-PHX @ UTA,Josh Green 3pm under 1.5 + Keyonte George 6+ ast,2,0.5723,0.3858,2.59,2.72,2.49,-0.0406,0.992,2.10-2.50
-PHX @ UTA,Josh Green 3pm under 1.5 + Devin Booker 4+ ast,2,0.7263,0.5063,1.98,2.07,1.89,-0.0437,0.997,1.85-2.10
+PHX @ UTA,Josh Green 3pm under 1.5 + Devin Booker 4+ ast,2,0.7263,0.5031,1.99,2.09,1.9,-0.0422,0.997,1.85-2.10
 PHX @ UTA,Josh Green 3pm under 1.5 + Jalen Green 1+ 3pm,2,0.7262,0.5117,1.95,2.05,1.87,-0.0443,0.999,1.85-2.10
 PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pa,2,0.7678,0.5438,1.84,1.93,1.75,-0.046,0.999,1.65-1.85
 PHX @ UTA,UTA +4.5 + Ace Bailey 10+ pts,2,0.3891,0.3822,2.62,2.75,2.49,-0.0464,1.039,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pra,2,0.845,0.6019,1.66,1.74,1.58,-0.0465,1.0,1.50-1.65
+PHX @ UTA,Josh Green 3pm under 1.5 + Oso Ighodaro 5+ pa,2,0.7928,0.5664,1.77,1.85,1.68,-0.047,1.0,1.65-1.85
 PHX @ UTA,Josh Green 3pm under 1.5 + Oso Ighodaro 4+ reb,2,0.7059,0.5013,1.99,2.09,1.9,-0.0474,0.998,1.85-2.10
 PHX @ UTA,Josh Green 3pm under 1.5 + Dillon Brooks 1+ 3pm,2,0.7498,0.5322,1.88,1.97,1.79,-0.0476,0.998,1.65-1.85
-PHX @ UTA,Josh Green 3pm under 1.5 + Collin Gillespie 5+ pr,2,0.8469,0.6056,1.65,1.73,1.57,-0.0477,0.999,1.50-1.65
-PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pa,2,0.7669,0.5417,1.85,1.94,1.76,-0.048,0.996,1.65-1.85
+PHX @ UTA,game over 223.5 + Ace Bailey 10+ pts,2,0.5738,0.3859,2.59,2.72,2.46,-0.0509,1.032,2.10-2.50
+PHX @ UTA,PHX win + Oso Ighodaro 5+ pa,2,0.599,0.5619,1.78,1.87,1.64,-0.0761,1.013,1.50-1.65
 PHX @ UTA,PHX win + Jordan Goodwin 5+ pra,2,0.6327,0.5918,1.69,1.77,1.55,-0.0838,1.003,1.50-1.65
-MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.4081,2.45,2.57,2.38,-0.0299,1.039,2.10-2.50
 MIA @ CLE,MIA win + Andrew Wiggins 5+ pa,2,0.4227,0.4411,2.27,2.38,2.16,-0.0455,1.013,2.10-2.50
 MIA @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5205,0.4468,2.24,2.35,2.12,-0.0525,1.01,2.10-2.50
+MIA @ CLE,MIA win + Bam Adebayo 6+ reb,2,0.3929,0.4115,2.43,2.55,2.29,-0.0557,1.003,2.10-2.50
 MIA @ CLE,CLE win + Sam Merrill 5+ pr,2,0.5138,0.4528,2.21,2.32,2.08,-0.0589,1.009,1.85-2.10
 MIA @ CLE,CLE win + James Harden 1+ 3pm,2,0.5188,0.4542,2.2,2.31,2.07,-0.0609,1.006,1.85-2.10
 MIA @ CLE,MIA win + James Harden 1+ 3pm,2,0.4169,0.4505,2.22,2.33,2.06,-0.0721,0.993,1.85-2.10
 MIA @ CLE,Jaylon Tyson ra under 6.5 + James Harden 1+ 3pm,2,0.5927,0.4971,2.01,2.11,1.83,-0.0883,0.998,1.65-1.85
 MIA @ CLE,James Harden ra under 12.5 + Donovan Mitchell 1+ 3pm,2,0.5948,0.4968,2.01,2.11,1.83,-0.0888,0.997,1.65-1.85
 MIA @ CLE,Jaylon Tyson ra under 6.5 + Sam Merrill 5+ pr,2,0.584,0.4931,2.03,2.13,1.84,-0.091,0.997,1.65-1.85
-MIA @ CLE,Andrew Wiggins 5+ pa + Bam Adebayo 6+ reb + Davion Mitchell 10+ pts,3,0.6574,0.5602,1.78,1.87,1.52,-0.1486,1.005,1.50-1.65
 ORL @ DET,Franz Wagner ra under 14.5 + Paul Reed 4+ reb,2,0.6449,0.478,2.09,2.2,1.98,-0.0552,1.0,1.85-2.10
-ORL @ DET,Franz Wagner ra under 14.5 + Daniss Jenkins 1+ 3pm,2,0.6321,0.4712,2.12,2.23,2.0,-0.0586,0.997,1.85-2.10
-ORL @ DET,Paul Reed 11+ pts + Daniss Jenkins 1+ 3pm,2,0.5467,0.4336,2.31,2.42,2.15,-0.0689,1.004,2.10-2.50
+ORL @ DET,Franz Wagner ra under 14.5 + Daniss Jenkins 1+ 3pm,2,0.6321,0.4686,2.13,2.24,2.01,-0.0574,0.997,1.85-2.10
+ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 10+ pr,2,0.6836,0.5126,1.95,2.05,1.84,-0.0577,0.999,1.65-1.85
 ORL @ DET,ORL +4.5 + Paul Reed 4+ reb,2,0.4371,0.4322,2.31,2.43,2.15,-0.069,1.007,2.10-2.50
-ORL @ DET,Paul Reed 18+ pr + Daniss Jenkins 1+ 3pm,2,0.547,0.4433,2.26,2.37,2.09,-0.0726,1.007,1.85-2.10
-ORL @ DET,Desmond Bane pts under 17.5 + Paul Reed 4+ reb,2,0.5347,0.4298,2.33,2.44,2.14,-0.0787,1.0,2.10-2.50
-ORL @ DET,Franz Wagner reb under 7.5 + Paul Reed 4+ reb,2,0.6243,0.5029,1.99,2.09,1.83,-0.0797,1.0,1.65-1.85
-ORL @ DET,Franz Wagner reb under 7.5 + Daniss Jenkins 1+ 3pm,2,0.6129,0.4965,2.01,2.11,1.85,-0.0816,0.999,1.65-1.85
+ORL @ DET,Paul Reed 11+ pts + Daniss Jenkins 1+ 3pm,2,0.5467,0.4304,2.32,2.44,2.16,-0.0693,1.004,2.10-2.50
+ORL @ DET,Paul Reed 11+ pts + Ausar Thompson 10+ pr,2,0.5889,0.469,2.13,2.24,1.98,-0.0733,1.003,1.85-2.10
+ORL @ DET,Desmond Bane pts under 17.5 + Daniss Jenkins 1+ 3pm,2,0.5255,0.4224,2.37,2.49,2.18,-0.0782,1.001,2.10-2.50
+ORL @ DET,Franz Wagner reb under 7.5 + Ausar Thompson 10+ pr,2,0.662,0.5337,1.87,1.97,1.73,-0.079,1.0,1.65-1.85
 ATL @ NYK,NYK win + Mikal Bridges 10+ pa,2,0.5454,0.5343,1.87,1.97,1.81,-0.033,1.024,1.65-1.85
 ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5614,0.5572,1.79,1.88,1.72,-0.0394,1.02,1.65-1.85
 ATL @ NYK,NYK win + Mikal Bridges 10+ pr,2,0.5689,0.555,1.8,1.89,1.73,-0.0395,1.016,1.65-1.85
-ATL @ NYK,NYK win + Karl-Anthony Towns 15+ pa,2,0.5993,0.5967,1.68,1.76,1.6,-0.0445,1.015,1.50-1.65
 ATL @ NYK,NYK win + Karl-Anthony Towns 8+ reb,2,0.5974,0.5868,1.7,1.79,1.61,-0.0569,0.999,1.50-1.65
 ATL @ NYK,game over 217.5 + Karl-Anthony Towns 25+ pr,2,0.5328,0.4238,2.36,2.48,2.21,-0.0619,1.038,2.10-2.50
 ATL @ NYK,game over 217.5 + Mikal Bridges 10+ pa,2,0.5139,0.4034,2.48,2.6,2.32,-0.0625,1.034,2.10-2.50
 ATL @ NYK,ATL +5.5 + Nickeil Alexander-Walker 10+ pts,2,0.4644,0.4548,2.2,2.31,2.06,-0.0628,1.019,1.85-2.10
 ATL @ NYK,NYK win + Aaron Wiggins 5+ pa,2,0.6162,0.6119,1.63,1.72,1.53,-0.0631,0.995,1.50-1.65
-ATL @ NYK,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pa,2,0.559,0.4542,2.2,2.31,2.06,-0.0659,1.015,1.85-2.10
+ATL @ NYK,ATL +5.5 + Onyeka Okongwu 15+ pra,2,0.4611,0.4469,2.24,2.35,2.1,-0.0633,1.016,1.85-2.10
+ATL @ NYK,NYK win + Onyeka Okongwu 15+ pra,2,0.5894,0.5802,1.72,1.81,1.61,-0.0658,0.99,1.50-1.65
 ATL @ NYK,game over 217.5 + Karl-Anthony Towns 10+ reb,2,0.5105,0.401,2.49,2.62,2.33,-0.0668,1.029,2.10-2.50
-ATL @ NYK,NYK win + Mikal Bridges 10+ pa + Karl-Anthony Towns 25+ pr,3,0.476,0.4483,2.23,2.34,2.08,-0.0674,1.047,1.85-2.10
-DEN @ TOR,DEN -3.5 + Cameron Johnson 10+ pa,2,0.4392,0.4078,2.45,2.58,2.3,-0.0627,1.032,2.10-2.50
-DEN @ TOR,Scottie Barnes 6+ ast + Jakob Poeltl 10+ pa,2,0.6103,0.4804,2.08,2.19,1.95,-0.0637,1.011,1.85-2.10
-DEN @ TOR,Scottie Barnes 14+ ra + Jakob Poeltl 10+ pa,2,0.4783,0.3868,2.59,2.71,2.41,-0.0676,1.014,2.10-2.50
-DEN @ TOR,TOR +3.5 + Jakob Poeltl 10+ pa,2,0.4328,0.4111,2.43,2.55,2.27,-0.068,1.029,2.10-2.50
-DEN @ TOR,Scottie Barnes 6+ ast + Cameron Johnson 10+ pr,2,0.6302,0.4959,2.02,2.12,1.88,-0.0699,1.004,1.85-2.10
-DEN @ TOR,Scottie Barnes 6+ ast + Jakob Poeltl 15+ pra,2,0.6544,0.5203,1.92,2.02,1.79,-0.0699,1.006,1.65-1.85
-DEN @ TOR,Scottie Barnes 6+ ast + Allen Graves 1+ 3pm,2,0.5757,0.4551,2.2,2.31,2.04,-0.0706,1.004,1.85-2.10
-DEN @ TOR,Scottie Barnes 6+ ast + Allen Graves 10+ pra,2,0.648,0.5178,1.93,2.03,1.79,-0.073,1.004,1.65-1.85
-DEN @ TOR,Scottie Barnes 6+ ast + Allen Graves 5+ pa,2,0.6718,0.5364,1.86,1.96,1.73,-0.0735,1.003,1.65-1.85
-DEN @ TOR,Nikola Jokic 1+ 3pm + Cameron Johnson 10+ pr,2,0.669,0.5791,1.73,1.81,1.57,-0.093,1.004,1.50-1.65
-DEN @ TOR,Scottie Barnes 1+ 3pm + Jakob Poeltl 15+ pra,2,0.6457,0.5708,1.75,1.84,1.59,-0.0931,1.004,1.50-1.65
-DEN @ TOR,Scottie Barnes 1+ 3pm + Allen Graves 10+ pra,2,0.6411,0.5695,1.76,1.84,1.59,-0.0937,1.005,1.50-1.65
+ATL @ NYK,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pa,2,0.559,0.4537,2.2,2.31,2.06,-0.067,1.015,1.85-2.10
+DEN @ TOR,Scottie Barnes 6+ ast + Jakob Poeltl 10+ pa,2,0.6103,0.4785,2.09,2.19,1.96,-0.0626,1.011,1.85-2.10
+DEN @ TOR,DEN -3.5 + Cameron Johnson 10+ pa,2,0.4392,0.408,2.45,2.57,2.3,-0.0628,1.032,2.10-2.50
+DEN @ TOR,DEN -3.5 + Christian Braun 10+ pa,2,0.4299,0.4025,2.48,2.61,2.32,-0.0667,1.03,2.10-2.50
+DEN @ TOR,Scottie Barnes 14+ ra + Jakob Poeltl 10+ pa,2,0.4783,0.3859,2.59,2.72,2.42,-0.0671,1.014,2.10-2.50
+DEN @ TOR,Scottie Barnes 6+ ast + Jakob Poeltl 15+ pra,2,0.6544,0.5187,1.93,2.02,1.79,-0.0691,1.006,1.65-1.85
+DEN @ TOR,Scottie Barnes 6+ ast + Cameron Johnson 10+ pr,2,0.6302,0.4963,2.01,2.12,1.87,-0.07,1.004,1.85-2.10
+DEN @ TOR,Scottie Barnes 6+ ast + Allen Graves 1+ 3pm,2,0.5757,0.4546,2.2,2.31,2.05,-0.0702,1.004,1.85-2.10
+DEN @ TOR,Scottie Barnes 6+ ast + Allen Graves 10+ pra,2,0.648,0.5148,1.94,2.04,1.8,-0.0716,1.004,1.65-1.85
+DEN @ TOR,Scottie Barnes 6+ ast + Allen Graves 5+ pa,2,0.6718,0.5351,1.87,1.96,1.73,-0.0729,1.003,1.65-1.85
+DEN @ TOR,Nikola Jokic 1+ 3pm + Cameron Johnson 10+ pr,2,0.669,0.5788,1.73,1.81,1.57,-0.093,1.004,1.50-1.65
+DEN @ TOR,Scottie Barnes 1+ 3pm + Jakob Poeltl 15+ pra,2,0.6457,0.5674,1.76,1.85,1.59,-0.0958,1.004,1.50-1.65
+DEN @ TOR,Scottie Barnes 1+ 3pm + Allen Graves 10+ pra,2,0.6411,0.5647,1.77,1.86,1.6,-0.0958,1.005,1.50-1.65
 NOP @ POR,Donovan Clingan 14+ pa + POR win,2,0.507,0.4262,2.35,2.46,2.37,0.01,1.035,2.10-2.50
 NOP @ POR,Donovan Clingan 12+ pts + POR win,2,0.4702,0.4016,2.49,2.61,2.49,0.0014,1.033,2.10-2.50
 NOP @ POR,Donovan Clingan 26+ pra + POR win,2,0.497,0.4173,2.4,2.52,2.39,-0.0024,1.024,2.10-2.50
