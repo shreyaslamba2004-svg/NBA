@@ -1,23 +1,23 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAC @ GSW,LAC +2.5 + Darius Garland 15+ pr,2,0.4033,0.4017,2.49,2.61,2.37,-0.0466,1.039,2.10-2.50
-LAC @ GSW,LAC +2.5 + Darius Garland 20+ pra,2,0.4188,0.4171,2.4,2.52,2.28,-0.0478,1.037,2.10-2.50
-LAC @ GSW,LAC +2.5 + Max Strus 5+ pa,2,0.4408,0.4261,2.35,2.46,2.21,-0.0588,1.018,2.10-2.50
+LAC @ GSW,GSW -3.5 + Draymond Green 5+ pa,2,0.482,0.449,2.23,2.34,2.08,-0.0638,1.01,1.85-2.10
 LAC @ GSW,Charles Bassey pts under 11.5 + Max Strus 5+ pa,2,0.6118,0.4645,2.15,2.26,2.01,-0.0654,1.0,1.85-2.10
 LAC @ GSW,Brandon Ingram pr under 24.5 + Draymond Green 5+ pa,2,0.5946,0.4555,2.2,2.31,2.05,-0.0684,0.999,1.85-2.10
-LAC @ GSW,LAC +2.5 + Rui Hachimura 10+ pr,2,0.4487,0.4455,2.24,2.36,2.09,-0.0686,1.014,1.85-2.10
+LAC @ GSW,Brandon Ingram pr under 24.5 + Max Strus 5+ pa,2,0.5669,0.4298,2.33,2.44,2.17,-0.0687,0.996,2.10-2.50
+LAC @ GSW,Brandon Ingram pts under 19.5 + Max Strus 5+ pa,2,0.5803,0.4394,2.28,2.39,2.12,-0.0689,0.995,2.10-2.50
 LAC @ GSW,GSW win + Draymond Green 5+ pa,2,0.5748,0.5268,1.9,1.99,1.76,-0.0709,1.01,1.65-1.85
+LAC @ GSW,Charles Bassey pr under 18.5 + Max Strus 5+ pa,2,0.5575,0.4362,2.29,2.41,2.13,-0.0718,1.001,2.10-2.50
 LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Max Strus 5+ pa,2,0.6292,0.5084,1.97,2.07,1.8,-0.0831,0.998,1.65-1.85
 LAC @ GSW,Brandon Ingram 3pm under 1.5 + Darius Garland 10+ pr,2,0.6051,0.4953,2.02,2.12,1.85,-0.0844,0.999,1.65-1.85
 LAC @ GSW,Max Strus 5+ pa + Rui Hachimura 1+ 3pm + Darius Garland 15+ pr,3,0.6576,0.5592,1.79,1.88,1.52,-0.1493,1.004,1.50-1.65
-MIN @ SAC,MIN win + Emanuel Sharp 3pm under 1.5,2,0.5458,0.4697,2.13,2.24,2.1,-0.0137,1.023,1.85-2.10
+MIN @ SAC,MIN win + Emanuel Sharp 3pm under 1.5,2,0.5458,0.4644,2.15,2.26,2.13,-0.0107,1.023,2.10-2.50
 MIN @ SAC,MIN win + Trey Lyles 12+ pr,2,0.4728,0.4213,2.37,2.49,2.31,-0.0277,1.018,2.10-2.50
 MIN @ SAC,MIN win + Terrence Shannon Jr. reb under 4.5,2,0.5116,0.4502,2.22,2.33,2.13,-0.0411,1.0,2.10-2.50
-MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6252,0.5837,1.71,1.8,1.64,-0.0423,1.014,1.50-1.65
-MIN @ SAC,MIN win + Trey Lyles 4+ reb,2,0.5434,0.479,2.09,2.19,1.99,-0.0444,0.997,1.85-2.10
-MIN @ SAC,MIN win + Precious Achiuwa 12+ pr,2,0.4806,0.4027,2.48,2.61,2.37,-0.0475,0.979,2.10-2.50
+MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6252,0.5842,1.71,1.8,1.64,-0.0426,1.014,1.50-1.65
+MIN @ SAC,MIN win + Trey Lyles 4+ reb,2,0.5434,0.4797,2.08,2.19,1.99,-0.0448,0.997,1.85-2.10
 MIN @ SAC,Precious Achiuwa 7+ pts + Trey Lyles 5+ pr,2,0.6482,0.4873,2.05,2.15,1.93,-0.0588,1.002,1.85-2.10
-MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Trey Lyles 5+ pr,2,0.6955,0.5498,1.82,1.91,1.68,-0.0747,1.001,1.65-1.85
+MIN @ SAC,Precious Achiuwa 7+ pts + Darius Acuff Jr. 4+ ast,2,0.6162,0.466,2.15,2.25,2.02,-0.0594,1.003,1.85-2.10
+MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Trey Lyles 5+ pr,2,0.6955,0.5436,1.84,1.93,1.71,-0.072,1.001,1.65-1.85
+MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Darius Acuff Jr. 4+ ast,2,0.6596,0.5186,1.93,2.02,1.78,-0.0747,0.999,1.65-1.85
 MIN @ SAC,MIN win + Domantas Sabonis 10+ pts,2,0.6273,0.6014,1.66,1.75,1.53,-0.0768,0.984,1.50-1.65
-MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Darius Acuff Jr. 4+ ast,2,0.6596,0.5245,1.91,2.0,1.76,-0.0775,0.999,1.65-1.85
-MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Ayo Dosunmu 15+ pr,2,0.6686,0.5368,1.86,1.96,1.71,-0.0797,0.999,1.65-1.85
+MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Ayo Dosunmu 15+ pr,2,0.6686,0.5308,1.88,1.98,1.74,-0.077,0.999,1.65-1.85
 MIN @ SAC,MIN win + Ayo Dosunmu 15+ pr + Domantas Sabonis 8+ reb,3,0.6271,0.5859,1.71,1.79,1.52,-0.1093,1.01,1.50-1.65
