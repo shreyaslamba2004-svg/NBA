@@ -303,3 +303,8 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401909334,2026-11-27,UTA,DEN,Draft Kings,9.5,231.5,-110.0,-110.0,322,-410,-108.0,-112.0,9.5,228.5,"Bill Kennedy, CJ Washington, Ray Acosta"
 401909335,2026-11-27,LAC,NOP,Draft Kings,-1.5,229.5,-114.0,-106.0,-125,105,-115.0,-105.0,-2.5,228.5,"Curtis Blair, Jenna Schroeder, Sha'Rae Mitchell"
 401909336,2026-11-27,POR,GSW,Draft Kings,-8.5,215.5,-111.0,-109.0,-324,261,-108.0,-112.0,-9.5,221.5,"Derrick Collins, James Williams, Justin Van Duyne"
+401910046,2026-11-28,WAS,ORL,DraftKings,6.5,219.5,-112.0,-108.0,184,-222,-116.0,-104.0,3.5,218.5,"Brent Barnaky, Sean Corbin, Jonathan Sterling"
+401910047,2026-11-28,CHA,BKN,DraftKings,-6.5,212.5,-110.0,-110.0,-257,211,-104.0,-117.0,-5.5,213.5,"Sean Wright, Jason Goldenberg, Suyash Mehta"
+401910048,2026-11-28,CHI,IND,DraftKings,1.5,230.5,-111.0,-109.0,119,-141,-105.0,-115.0,-2.5,236.5,"J.B. DeRosa, Brandon Adair, Chelisa Painter"
+401910049,2026-11-28,MIL,OKC,DraftKings,13.5,222.5,-114.0,-106.0,483,-670,-117.0,-104.0,11.5,228.5,"Marat Kogut, Nick Buchert, Simone Jelks"
+401910050,2026-11-28,HOU,PHI,DraftKings,-13.5,222.5,-115.0,-106.0,-620,453,-110.0,-110.0,-11.5,220.5,"Tony Brothers, Phenizee Ransom, Ray Acosta"
