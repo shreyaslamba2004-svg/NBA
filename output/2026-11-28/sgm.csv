@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ CHI,IND win + Jalen Smith 6+ reb,2,0.3927,0.394,2.54,2.66,2.48,-0.0228,1.008,2.10-2.50
-IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 6+ reb,2,0.6134,0.3993,2.5,2.63,2.45,-0.0232,0.997,2.10-2.50
-IND @ CHI,Tre Jones ast under 7.5 + Nic Claxton 4+ reb,2,0.6308,0.417,2.4,2.52,2.34,-0.0234,1.001,2.10-2.50
-IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 15+ pra,2,0.6997,0.4642,2.15,2.26,2.09,-0.0289,0.996,1.85-2.10
-IND @ CHI,Tre Jones ast under 7.5 + Jalen Smith 4+ reb,2,0.6904,0.4663,2.14,2.25,2.08,-0.031,0.998,1.85-2.10
-IND @ CHI,Tre Jones ra under 11.5 + Matas Buzelis 15+ pr,2,0.6848,0.4623,2.16,2.27,2.09,-0.0316,0.997,1.85-2.10
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pts,2,0.7215,0.5981,1.67,1.76,1.53,-0.084,1.004,1.50-1.65
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pts + Nic Claxton 4+ reb,3,0.6262,0.4803,2.08,2.19,1.82,-0.1259,1.006,1.65-1.85
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 15+ pr + Nic Claxton 4+ reb,3,0.675,0.5177,1.93,2.03,1.68,-0.128,1.004,1.65-1.85
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pts + Matas Buzelis 15+ pr,3,0.6695,0.5229,1.91,2.01,1.67,-0.1288,1.008,1.65-1.85
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 10+ pa + Nic Claxton 4+ reb,3,0.6793,0.5283,1.89,1.99,1.64,-0.1312,1.004,1.50-1.65
-IND @ CHI,Isaac Okoro 10+ pr + Jalen Smith 15+ pr + Matas Buzelis 15+ pr,3,0.7212,0.5634,1.77,1.86,1.54,-0.1315,1.004,1.50-1.65
-OKC @ MIL,OKC win + Isaiah Hartenstein 14+ pa,2,0.4745,0.4364,2.29,2.41,2.25,-0.0159,1.037,2.10-2.50
-OKC @ MIL,OKC win + Jared McCain 20+ pra,2,0.4708,0.4315,2.32,2.43,2.28,-0.0181,1.034,2.10-2.50
-OKC @ MIL,game over 222.5 + Myles Turner 15+ pra,2,0.4942,0.4029,2.48,2.61,2.43,-0.0219,1.043,2.10-2.50
-OKC @ MIL,game over 222.5 + Jared McCain 10+ pr,2,0.5367,0.4565,2.19,2.3,2.07,-0.0558,1.017,1.85-2.10
-OKC @ MIL,Myles Turner 17+ pr + Jared McCain 10+ pr,2,0.5957,0.4697,2.13,2.24,1.99,-0.0671,1.005,1.85-2.10
-OKC @ MIL,Bennett Stirtz pa under 12.5 + Ryan Rollins 1+ 3pm,2,0.5862,0.457,2.19,2.3,2.04,-0.069,1.004,1.85-2.10
-OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Jared McCain 10+ pts,3,0.5718,0.5135,1.95,2.04,1.79,-0.0813,1.036,1.65-1.85
-OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Kenrich Williams 1+ 3pm,3,0.5476,0.4971,2.01,2.11,1.83,-0.0892,1.03,1.65-1.85
-OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Kenrich Williams 10+ pr,3,0.5623,0.5133,1.95,2.05,1.77,-0.0905,1.03,1.65-1.85
-OKC @ MIL,Jared McCain 10+ pts + Kenrich Williams 1+ 3pm,2,0.6804,0.5819,1.72,1.8,1.56,-0.0914,1.003,1.50-1.65
-OKC @ MIL,Brayden Burries 1+ 3pm + Jared McCain 10+ pts,2,0.6978,0.5902,1.69,1.78,1.54,-0.0918,1.0,1.50-1.65
-OKC @ MIL,Jared McCain 10+ pts + Kenrich Williams 10+ pr,2,0.6984,0.6006,1.66,1.75,1.51,-0.0932,1.003,1.50-1.65
+IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 6+ reb,2,0.6179,0.4015,2.49,2.62,2.45,-0.0178,1.001,2.10-2.50
+IND @ CHI,Tre Jones ra under 11.5 + Nic Claxton 4+ reb,2,0.6491,0.4282,2.34,2.45,2.29,-0.02,1.003,2.10-2.50
+IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 15+ pr,2,0.677,0.4404,2.27,2.38,2.22,-0.0212,0.998,2.10-2.50
+IND @ CHI,Tre Jones ra under 11.5 + Jalen Smith 15+ pra,2,0.7061,0.4663,2.14,2.25,2.09,-0.0245,0.999,1.85-2.10
+IND @ CHI,Tre Jones ast under 7.5 + Jalen Smith 4+ reb,2,0.6967,0.4677,2.14,2.25,2.08,-0.0281,1.0,1.85-2.10
+IND @ CHI,Tre Jones pra under 27.5 + Jalen Smith 15+ pra,2,0.656,0.4654,2.15,2.26,2.05,-0.0472,0.999,1.85-2.10
+IND @ CHI,Jalen Smith 10+ pts + Isaac Okoro 10+ pr,2,0.713,0.5961,1.68,1.76,1.53,-0.0874,1.002,1.50-1.65
+IND @ CHI,Jalen Smith 10+ pts + Isaac Okoro 10+ pr + Nic Claxton 4+ reb,3,0.6192,0.4787,2.09,2.19,1.82,-0.1291,1.005,1.65-1.85
+IND @ CHI,Jalen Smith 15+ pr + Isaac Okoro 10+ pr + Nic Claxton 4+ reb,3,0.6697,0.5165,1.94,2.03,1.68,-0.1305,1.002,1.65-1.85
+IND @ CHI,Isaac Okoro 10+ pr + Nic Claxton 4+ reb + Jalen Smith 10+ pa,3,0.6741,0.5274,1.9,1.99,1.64,-0.1331,1.003,1.50-1.65
+IND @ CHI,Isaac Okoro 10+ pr + Nic Claxton 4+ reb + Jalen Smith 15+ pra,3,0.6976,0.5462,1.83,1.92,1.58,-0.1345,1.002,1.50-1.65
+IND @ CHI,Jalen Smith 15+ pr + Isaac Okoro 10+ pr + Matas Buzelis 4+ reb,3,0.6556,0.517,1.93,2.03,1.67,-0.1348,1.003,1.65-1.85
+OKC @ MIL,Isaiah Hartenstein 14+ pa + OKC win,2,0.4745,0.4379,2.28,2.4,2.25,-0.0125,1.037,2.10-2.50
+OKC @ MIL,OKC win + Kel'el Ware pr under 22.5,2,0.5028,0.4573,2.19,2.3,2.12,-0.0293,1.024,2.10-2.50
+OKC @ MIL,Jared McCain 2+ ast + OKC win,2,0.4731,0.4255,2.35,2.47,2.28,-0.0318,1.016,2.10-2.50
+OKC @ MIL,game over 222.5 + Jared McCain 10+ pr,2,0.5367,0.4556,2.2,2.3,2.07,-0.0553,1.017,1.85-2.10
+OKC @ MIL,Myles Turner 17+ pr + Jared McCain 10+ pr,2,0.5957,0.4617,2.17,2.27,2.02,-0.0663,1.005,1.85-2.10
+OKC @ MIL,Isaiah Hartenstein 14+ pa + Jared McCain 10+ pr,2,0.5513,0.4459,2.24,2.35,2.09,-0.0673,1.006,1.85-2.10
+OKC @ MIL,OKC win + Jared McCain 10+ pts + Isaiah Hartenstein 10+ pa,3,0.5718,0.5158,1.94,2.04,1.78,-0.0821,1.036,1.65-1.85
+OKC @ MIL,Jared McCain 10+ pts + Isaiah Hartenstein 10+ pa,2,0.7078,0.5996,1.67,1.75,1.52,-0.0887,1.004,1.50-1.65
+OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Jared McCain 10+ pa,3,0.6127,0.5567,1.8,1.89,1.64,-0.0896,1.03,1.50-1.65
+OKC @ MIL,OKC win + Isaiah Hartenstein 10+ pa + Kenrich Williams 1+ 3pm,3,0.5476,0.4994,2.0,2.1,1.82,-0.0902,1.03,1.65-1.85
+OKC @ MIL,Brayden Burries 1+ 3pm + Isaiah Hartenstein 10+ pa,2,0.6997,0.5915,1.69,1.78,1.54,-0.0907,1.001,1.50-1.65
+OKC @ MIL,OKC win + Jared McCain 10+ pts + Isaiah Hartenstein 20+ pra,3,0.5657,0.5179,1.93,2.03,1.75,-0.0923,1.028,1.65-1.85
 PHI @ HOU,Kevin Durant 31+ pra + HOU win,2,0.5138,0.4336,2.31,2.42,2.32,0.0074,1.033,2.10-2.50
 PHI @ HOU,Kevin Durant 25+ pa + HOU win,2,0.5209,0.4435,2.25,2.37,2.26,0.0033,1.036,2.10-2.50
 PHI @ HOU,HOU win + Kevin Durant 21+ pts,2,0.5031,0.4372,2.29,2.4,2.28,-0.0024,1.034,2.10-2.50
