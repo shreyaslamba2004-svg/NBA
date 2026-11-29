@@ -11,17 +11,17 @@ LAL @ MEM,LAL win + Quentin Grimes 5+ pa,2,0.5802,0.5541,1.8,1.89,1.69,-0.0653,1
 LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.6865,0.5742,1.74,1.83,1.59,-0.0871,1.002,1.50-1.65
 LAL @ MEM,Luka Doncic 1+ stl + Cam Spencer 10+ pr,2,0.6826,0.5949,1.68,1.77,1.51,-0.0996,0.999,1.50-1.65
 LAL @ MEM,Luka Doncic 1+ stl + Cam Spencer 1+ 3pm,2,0.6814,0.5966,1.68,1.76,1.51,-0.101,0.998,1.50-1.65
-BOS @ SAS,SAS win + Payton Pritchard 3pm under 2.5,2,0.4246,0.4069,2.46,2.58,2.39,-0.027,1.038,2.10-2.50
-BOS @ SAS,SAS -4.5 + Stephon Castle 15+ pa,2,0.4134,0.4304,2.32,2.44,2.23,-0.0392,1.029,2.10-2.50
-BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.4045,2.47,2.6,2.37,-0.0396,1.028,2.10-2.50
-BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5218,0.5299,1.89,1.98,1.78,-0.0545,1.023,1.65-1.85
-BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5101,0.5136,1.95,2.04,1.84,-0.0545,1.021,1.65-1.85
+BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.4042,2.47,2.6,2.38,-0.0394,1.028,2.10-2.50
+BOS @ SAS,SAS -4.5 + Stephon Castle 15+ pa,2,0.4134,0.4318,2.32,2.43,2.22,-0.04,1.029,2.10-2.50
+BOS @ SAS,SAS -4.5 + Stephon Castle 10+ pts,2,0.4034,0.417,2.4,2.52,2.3,-0.0413,1.025,2.10-2.50
+BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5101,0.5143,1.94,2.04,1.84,-0.0548,1.021,1.65-1.85
+BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5218,0.5316,1.88,1.98,1.78,-0.0553,1.023,1.65-1.85
+BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4963,2.01,2.12,1.9,-0.0573,1.019,1.85-2.10
 BOS @ SAS,SAS -4.5 + Dylan Harper 10+ pr,2,0.4439,0.466,2.15,2.25,2.02,-0.0574,1.011,1.85-2.10
-BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4966,2.01,2.11,1.9,-0.0575,1.019,1.85-2.10
-BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5043,0.5132,1.95,2.05,1.83,-0.0585,1.019,1.65-1.85
-BOS @ SAS,Julian Champagnie 3pm under 2.5 + Sam Hauser 5+ pr,2,0.626,0.4577,2.18,2.29,2.05,-0.0596,0.995,1.85-2.10
+BOS @ SAS,Julian Champagnie 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6552,0.4896,2.04,2.14,1.92,-0.0593,1.0,1.85-2.10
+BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5043,0.5149,1.94,2.04,1.83,-0.0593,1.019,1.65-1.85
 BOS @ SAS,SAS win + Dylan Harper 10+ pr,2,0.5624,0.5759,1.74,1.82,1.62,-0.0689,1.009,1.50-1.65
-BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5561,0.5688,1.76,1.85,1.62,-0.0786,0.998,1.50-1.65
+BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5561,0.5668,1.76,1.85,1.63,-0.0778,0.998,1.50-1.65
 BOS @ SAS,Stephon Castle stl under 1.5 + Sam Hauser 5+ pr,2,0.7121,0.5726,1.75,1.83,1.61,-0.0805,0.999,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5748,0.4252,2.35,2.47,2.31,-0.0179,1.01,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Devin Booker 4+ ast,2,0.7263,0.5002,2.0,2.1,1.92,-0.0411,0.997,1.85-2.10
@@ -47,7 +47,7 @@ MIA @ CLE,Bobby Portis 3pm under 1.5 + James Harden 1+ 3pm,2,0.7239,0.5937,1.68,
 MIA @ CLE,Bobby Portis 3pm under 1.5 + Davion Mitchell 10+ pts,2,0.6238,0.5008,2.0,2.1,1.83,-0.0832,0.995,1.65-1.85
 MIA @ CLE,Bobby Portis 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.672,0.5498,1.82,1.91,1.66,-0.086,0.997,1.65-1.85
 MIA @ CLE,Jaylon Tyson ast under 2.5 + Andrew Wiggins 5+ pa,2,0.6208,0.5206,1.92,2.02,1.75,-0.089,1.001,1.65-1.85
-ORL @ DET,DET win + Desmond Bane 3pm under 3.5,2,0.4483,0.3946,2.53,2.66,2.48,-0.0219,1.041,2.10-2.50
+ORL @ DET,DET win + Desmond Bane 3pm under 3.5,2,0.4483,0.3938,2.54,2.67,2.5,-0.0164,1.041,2.10-2.50
 ORL @ DET,ORL +4.5 + Jalen Suggs 10+ pa,2,0.422,0.4164,2.4,2.52,2.3,-0.0404,1.04,2.10-2.50
 ORL @ DET,ORL +4.5 + Desmond Bane 10+ pts,2,0.4429,0.4378,2.28,2.4,2.17,-0.0518,1.028,2.10-2.50
 ORL @ DET,ORL +4.5 + Jalen Suggs 10+ pra,2,0.4662,0.4606,2.17,2.28,2.03,-0.0654,1.013,1.85-2.10
@@ -56,9 +56,9 @@ ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 10+ pr,2,0.6732,0.52,1.92,
 ORL @ DET,Franz Wagner ra under 14.5 + Jalen Suggs 1+ 3pm,2,0.5743,0.4464,2.24,2.35,2.09,-0.0685,0.999,1.85-2.10
 ORL @ DET,Franz Wagner ra under 14.5 + Desmond Bane 10+ pr,2,0.6759,0.5208,1.92,2.02,1.79,-0.0688,0.997,1.65-1.85
 ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 15+ pra,2,0.6545,0.5108,1.96,2.06,1.82,-0.0708,0.998,1.65-1.85
-ORL @ DET,DET win + Ausar Thompson 15+ pra,2,0.5862,0.5798,1.72,1.81,1.59,-0.0765,1.011,1.50-1.65
-ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5866,1.7,1.79,1.57,-0.0787,1.006,1.50-1.65
-ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5769,1.73,1.82,1.58,-0.0885,0.996,1.50-1.65
+ORL @ DET,DET win + Ausar Thompson 15+ pra,2,0.5862,0.5787,1.73,1.81,1.6,-0.0714,1.011,1.50-1.65
+ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5855,1.71,1.79,1.58,-0.0736,1.006,1.50-1.65
+ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5758,1.74,1.82,1.59,-0.0834,0.996,1.50-1.65
 ATL @ NYK,NYK win + Karl-Anthony Towns 30+ pra,2,0.5589,0.5344,1.87,1.96,1.81,-0.032,1.024,1.65-1.85
 ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5762,0.553,1.81,1.9,1.74,-0.0388,1.018,1.65-1.85
 ATL @ NYK,NYK win + Mikal Bridges 10+ pr,2,0.5726,0.5495,1.82,1.91,1.75,-0.0407,1.016,1.65-1.85
