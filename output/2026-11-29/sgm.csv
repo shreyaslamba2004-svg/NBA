@@ -1,52 +1,52 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4483,2.23,2.34,2.15,-0.0359,0.999,2.10-2.50
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4826,2.07,2.18,1.99,-0.0398,0.999,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.4673,2.14,2.25,2.05,-0.0403,0.995,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5373,1.86,1.95,1.78,-0.045,0.999,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7686,0.542,1.85,1.94,1.76,-0.0453,0.999,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7276,0.5126,1.95,2.05,1.86,-0.0454,0.999,1.85-2.10
-LAL @ MEM,Austin Reaves 4+ reb + Jaylen Wells 10+ pra,2,0.5253,0.3913,2.56,2.68,2.43,-0.0482,1.006,2.10-2.50
-LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.4008,2.5,2.62,2.37,-0.0513,1.003,2.10-2.50
-LAL @ MEM,Cam Spencer 5+ ast + Quentin Grimes 5+ pr,2,0.6759,0.5256,1.9,2.0,1.77,-0.0715,1.0,1.65-1.85
-LAL @ MEM,Jaylen Wells 10+ pr + Quentin Grimes 10+ pra,2,0.7346,0.5914,1.69,1.78,1.56,-0.0801,1.0,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7059,0.5914,1.69,1.78,1.54,-0.0864,1.004,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Walker Kessler 8+ reb,2,0.6707,0.5746,1.74,1.83,1.58,-0.0916,1.003,1.50-1.65
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4536,2.2,2.31,2.12,-0.0394,0.999,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4876,2.05,2.15,1.96,-0.043,0.999,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.4717,2.12,2.23,2.03,-0.0433,0.995,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7276,0.5152,1.94,2.04,1.85,-0.0473,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7686,0.5476,1.83,1.92,1.74,-0.0485,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5438,1.84,1.93,1.75,-0.0485,0.999,1.65-1.85
+LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.3976,2.52,2.64,2.39,-0.0492,1.003,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 1+ 3pm,2,0.6688,0.4847,2.06,2.17,1.96,-0.05,1.001,1.85-2.10
+LAL @ MEM,Austin Reaves 4+ reb + Jaylen Wells 10+ pra,2,0.5253,0.3951,2.53,2.66,2.4,-0.0529,1.006,2.10-2.50
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7208,0.5455,1.83,1.92,1.6,-0.1257,1.003,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Austin Reaves 1+ 3pm,3,0.6859,0.5316,1.88,1.98,1.64,-0.1305,1.003,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jake LaRavia 5+ pr + Cam Spencer 1+ 3pm,3,0.6774,0.5302,1.89,1.98,1.63,-0.1334,1.003,1.50-1.65
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Payton Pritchard 3pm under 2.5,2,0.5059,0.3818,2.62,2.75,2.45,-0.0627,1.003,2.10-2.50
 BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pra,2,0.6078,0.4642,2.15,2.26,2.02,-0.0645,1.002,1.85-2.10
 BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pr,2,0.5878,0.4475,2.23,2.35,2.09,-0.0645,1.001,1.85-2.10
 BOS @ SAS,Victor Wembanyama pa under 31.5 + Sam Hauser 5+ pra,2,0.6007,0.467,2.14,2.25,1.99,-0.0696,1.002,1.85-2.10
+BOS @ SAS,Victor Wembanyama pr under 40.5 + Sam Hauser 5+ pra,2,0.5675,0.4428,2.26,2.37,2.1,-0.0698,1.003,2.10-2.50
+BOS @ SAS,Victor Wembanyama pr under 40.5 + Sam Hauser 5+ pr,2,0.5483,0.4264,2.35,2.46,2.18,-0.0708,1.001,2.10-2.50
 BOS @ SAS,Julian Champagnie 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6512,0.5155,1.94,2.04,1.8,-0.0744,0.999,1.65-1.85
 BOS @ SAS,Julian Champagnie 3pm under 2.5 + Stephon Castle 15+ pra,2,0.6586,0.522,1.92,2.01,1.77,-0.0748,0.999,1.65-1.85
-BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 20+ pra,2,0.4588,0.3979,2.51,2.64,2.32,-0.0759,1.019,2.10-2.50
 BOS @ SAS,Julian Champagnie 3pm under 2.5 + Neemias Queta 10+ pr,2,0.653,0.5198,1.92,2.02,1.78,-0.0761,0.999,1.65-1.85
-BOS @ SAS,Dylan Harper 14+ pts + Stephon Castle 15+ pa,2,0.473,0.4107,2.43,2.56,2.25,-0.0777,1.017,2.10-2.50
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Neemias Queta 10+ pr,2,0.6889,0.573,1.75,1.83,1.59,-0.0871,1.0,1.50-1.65
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6855,0.567,1.76,1.85,1.61,-0.0875,0.999,1.50-1.65
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Payton Pritchard 10+ pra,2,0.6893,0.5779,1.73,1.82,1.58,-0.0887,1.0,1.50-1.65
 MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.4162,2.4,2.52,2.26,-0.0612,1.039,2.10-2.50
 MIA @ CLE,MIA win + Andrew Wiggins 10+ pra,2,0.3689,0.3984,2.51,2.64,2.36,-0.0618,1.033,2.10-2.50
-MIA @ CLE,Donovan Mitchell 2+ 3pm + Giannis Antetokounmpo ast under 6.5,2,0.5026,0.3886,2.57,2.7,2.4,-0.0678,1.003,2.10-2.50
-MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4637,2.16,2.26,2.0,-0.0716,0.999,1.85-2.10
+MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4691,2.13,2.24,1.97,-0.0742,0.999,1.85-2.10
+MIA @ CLE,Jaylon Tyson pr under 13.5 + Donovan Mitchell 1+ 3pm,2,0.5555,0.4379,2.28,2.4,2.11,-0.0761,0.999,2.10-2.50
 MIA @ CLE,Jaylon Tyson pra under 16.5 + Davion Mitchell 10+ pr,2,0.5862,0.4676,2.14,2.25,1.97,-0.077,1.0,1.85-2.10
 MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5937,0.4685,2.13,2.24,1.97,-0.0775,0.997,1.85-2.10
-MIA @ CLE,Donovan Mitchell 2+ 3pm + Bam Adebayo 6+ reb,2,0.6688,0.5462,1.83,1.92,1.68,-0.0813,1.002,1.65-1.85
-MIA @ CLE,Donovan Mitchell 2+ 3pm + Andrew Wiggins 10+ pra,2,0.6107,0.5013,1.99,2.09,1.83,-0.0814,1.003,1.65-1.85
-MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6662,0.5407,1.85,1.94,1.7,-0.0834,0.999,1.65-1.85
-MIA @ CLE,Donovan Mitchell 2+ 3pm + Andrew Wiggins 5+ pa,2,0.711,0.5838,1.71,1.8,1.57,-0.0845,1.0,1.50-1.65
-MIA @ CLE,Donovan Mitchell 2+ 3pm + Davion Mitchell 10+ pr,2,0.701,0.5818,1.72,1.8,1.57,-0.0854,1.002,1.50-1.65
-MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 20+ pra,2,0.6744,0.5688,1.76,1.85,1.59,-0.0937,0.997,1.50-1.65
-ORL @ DET,game over 208.5 + Franz Wagner 20+ pts,2,0.4524,0.3773,2.65,2.78,2.47,-0.0678,1.07,2.10-2.50
-ORL @ DET,DET win + Daniss Jenkins 2+ 3pm,2,0.3963,0.4034,2.48,2.6,2.29,-0.0767,1.031,2.10-2.50
-ORL @ DET,ORL +4.5 + Franz Wagner 15+ pts,2,0.4211,0.4386,2.28,2.39,2.1,-0.0808,1.037,1.85-2.10
-ORL @ DET,Franz Wagner pts under 24.5 + Daniss Jenkins 1+ 3pm,2,0.5138,0.4286,2.33,2.45,2.14,-0.0848,1.003,2.10-2.50
-ORL @ DET,DET -4.5 + Daniss Jenkins 1+ 3pm,2,0.4505,0.4372,2.29,2.4,2.07,-0.0938,1.01,1.85-2.10
-ORL @ DET,Wendell Carter Jr. pts under 11.5 + Daniss Jenkins 1+ 3pm,2,0.502,0.4464,2.24,2.35,2.01,-0.1026,1.0,1.85-2.10
-ORL @ DET,John Collins 3pm under 1.5 + Daniss Jenkins 1+ 3pm,2,0.5708,0.5373,1.86,1.95,1.65,-0.1138,1.001,1.50-1.65
-ORL @ DET,John Collins 3pm under 1.5 + Franz Wagner 15+ pts,2,0.5486,0.5463,1.83,1.92,1.6,-0.1274,0.998,1.50-1.65
-ORL @ DET,Daniss Jenkins 1+ 3pm + Wendell Carter Jr. 10+ pts,2,0.4994,0.5132,1.95,2.05,1.7,-0.13,1.002,1.65-1.85
-ORL @ DET,Daniss Jenkins 2+ 3pm + Franz Wagner 15+ pts,2,0.5075,0.5324,1.88,1.97,1.63,-0.1324,1.002,1.50-1.65
-NOP @ POR,POR win + game under 229.5,2,0.4269,0.4034,2.48,2.6,2.3,-0.0713,1.012,2.10-2.50
-NOP @ POR,POR win + game over 229.5,2,0.3131,0.3821,2.62,2.75,2.36,-0.0973,0.984,2.10-2.50
-MIN @ SAC,MIN win + Domantas Sabonis pts under 14.5,2,0.3701,0.3855,2.59,2.72,2.46,-0.053,1.055,2.10-2.50
-MIN @ SAC,MIN win + game under 220.5,2,0.2464,0.3673,2.72,2.86,2.5,-0.0824,1.001,2.10-2.50
-MIN @ SAC,MIN win + game over 220.5,2,0.4865,0.3668,2.73,2.86,2.5,-0.0837,1.0,2.10-2.50
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6662,0.547,1.83,1.92,1.67,-0.0859,0.999,1.65-1.85
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Bam Adebayo 6+ reb,2,0.622,0.5111,1.96,2.05,1.79,-0.0862,0.999,1.65-1.85
+MIA @ CLE,James Harden ra under 12.5 + Donovan Mitchell 20+ pra,2,0.6042,0.5028,1.99,2.09,1.82,-0.087,0.998,1.65-1.85
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + James Harden 1+ 3pm,2,0.6667,0.5642,1.77,1.86,1.61,-0.0926,0.999,1.50-1.65
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Sam Merrill 5+ pr,2,0.6585,0.5601,1.79,1.87,1.62,-0.0927,1.0,1.50-1.65
+MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 20+ pra,2,0.6744,0.5706,1.75,1.84,1.59,-0.0944,0.997,1.50-1.65
+ORL @ DET,DET win + Kevin Huerter 10+ pts,2,0.4523,0.4177,2.39,2.51,2.27,-0.0522,1.037,2.10-2.50
+ORL @ DET,DET win + John Collins 1+ 3pm,2,0.4574,0.4489,2.23,2.34,2.05,-0.0798,1.021,1.85-2.10
+ORL @ DET,John Collins 11+ pts + Daniss Jenkins 1+ 3pm,2,0.4995,0.4285,2.33,2.45,2.13,-0.0868,1.009,2.10-2.50
+ORL @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.5552,0.5412,1.85,1.94,1.68,-0.0892,1.009,1.65-1.85
+ORL @ DET,Franz Wagner pts under 24.5 + Daniss Jenkins 1+ 3pm,2,0.5138,0.4363,2.29,2.41,2.09,-0.0895,1.003,1.85-2.10
+ORL @ DET,DET -4.5 + Daniss Jenkins 1+ 3pm,2,0.4505,0.4255,2.35,2.47,2.13,-0.0931,1.01,2.10-2.50
+ORL @ DET,Desmond Bane pts under 18.5 + Daniss Jenkins 1+ 3pm,2,0.51,0.4357,2.29,2.41,2.08,-0.0943,0.999,1.85-2.10
+ORL @ DET,John Collins 3pm under 1.5 + Daniss Jenkins 1+ 3pm,2,0.5708,0.5343,1.87,1.97,1.66,-0.1127,1.001,1.65-1.85
+ORL @ DET,Daniss Jenkins 1+ 3pm + John Collins 1+ 3pm,2,0.6139,0.5837,1.71,1.8,1.52,-0.114,1.003,1.50-1.65
+NOP @ POR,POR win + game under 229.5,2,0.4269,0.3948,2.53,2.66,2.35,-0.0714,1.012,2.10-2.50
+NOP @ POR,POR win + game over 229.5,2,0.3131,0.3904,2.56,2.69,2.31,-0.0975,0.984,2.10-2.50
+MIN @ SAC,Ayo Dosunmu 20+ pts + MIN win,2,0.454,0.4067,2.46,2.58,2.38,-0.0314,1.043,2.10-2.50
+MIN @ SAC,MIN win + Jaden McDaniels 20+ pts,2,0.4039,0.4009,2.49,2.62,2.36,-0.0523,1.042,2.10-2.50
+MIN @ SAC,Precious Achiuwa 7+ pts + Bones Hyland 10+ pts,2,0.5087,0.3833,2.61,2.74,2.47,-0.0524,1.004,2.10-2.50
+MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6138,0.5663,1.77,1.85,1.64,-0.0703,1.016,1.50-1.65
