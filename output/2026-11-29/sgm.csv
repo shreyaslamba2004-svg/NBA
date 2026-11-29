@@ -1,39 +1,40 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5675,0.4138,2.42,2.54,2.41,-0.0026,1.013,2.10-2.50
-PHX @ UTA,UTA +4.5 + Ace Bailey 10+ pts,2,0.3966,0.3896,2.57,2.7,2.48,-0.0332,1.036,2.10-2.50
-PHX @ UTA,UTA +4.5 + Ace Bailey 15+ pr,2,0.3926,0.3863,2.59,2.72,2.48,-0.0402,1.029,2.10-2.50
-PHX @ UTA,Josh Green 3pm under 1.5 + Jalen Green 1+ 3pm,2,0.7235,0.501,2.0,2.1,1.92,-0.0403,0.999,1.85-2.10
-PHX @ UTA,Josh Green 3pm under 1.5 + Keyonte George 4+ ast,2,0.7706,0.5364,1.86,1.96,1.79,-0.0408,1.0,1.65-1.85
-PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pa,2,0.7649,0.5345,1.87,1.96,1.79,-0.0422,0.999,1.65-1.85
-PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pts,2,0.7033,0.4891,2.04,2.15,1.96,-0.0431,0.997,1.85-2.10
-PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pa,2,0.7739,0.5413,1.85,1.94,1.77,-0.0434,0.998,1.65-1.85
-PHX @ UTA,Josh Green 3pm under 1.5 + Oso Ighodaro 4+ reb,2,0.7075,0.5024,1.99,2.09,1.9,-0.0453,1.0,1.85-2.10
-PHX @ UTA,Jalen Green 1+ 3pm + Ace Bailey 15+ pr,2,0.6746,0.5783,1.73,1.82,1.57,-0.0927,1.002,1.50-1.65
-PHX @ UTA,Jalen Green 1+ 3pm + Ace Bailey 10+ pts,2,0.6758,0.5783,1.73,1.82,1.57,-0.0937,1.001,1.50-1.65
-PHX @ UTA,Jalen Green 1+ 3pm + Oso Ighodaro 4+ reb,2,0.6789,0.5932,1.69,1.77,1.52,-0.0971,1.002,1.50-1.65
-ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 10+ pr,2,0.6732,0.5141,1.95,2.04,1.82,-0.0646,0.999,1.65-1.85
-ORL @ DET,Franz Wagner ra under 14.5 + Jalen Suggs 1+ 3pm,2,0.5743,0.442,2.26,2.38,2.11,-0.0661,0.999,2.10-2.50
-ORL @ DET,Franz Wagner ra under 14.5 + Paul Reed 4+ reb,2,0.6341,0.4807,2.08,2.18,1.94,-0.0662,0.995,1.85-2.10
-ORL @ DET,Franz Wagner ra under 14.5 + Daniss Jenkins 1+ 3pm,2,0.6183,0.4752,2.1,2.21,1.96,-0.0676,0.997,1.85-2.10
-ORL @ DET,Franz Wagner ra under 14.5 + Wendell Carter Jr. 10+ pr,2,0.6652,0.505,1.98,2.08,1.85,-0.0678,0.994,1.65-1.85
-ORL @ DET,Paul Reed 11+ pts + Daniss Jenkins 1+ 3pm,2,0.5641,0.4471,2.24,2.35,2.08,-0.0685,1.007,1.85-2.10
-ORL @ DET,ORL +4.5 + Jalen Suggs 1+ 3pm,2,0.4077,0.4025,2.48,2.61,2.31,-0.0691,1.019,2.10-2.50
-ORL @ DET,Paul Reed 11+ pts + Jalen Suggs 1+ 3pm,2,0.522,0.4144,2.41,2.53,2.24,-0.0703,1.005,2.10-2.50
-ORL @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.5526,0.5332,1.88,1.97,1.73,-0.0794,1.008,1.65-1.85
-ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5745,1.74,1.83,1.6,-0.0801,1.006,1.50-1.65
-ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5612,1.78,1.87,1.62,-0.0883,0.996,1.50-1.65
-ATL @ NYK,OG Anunoby 19+ pr + Karl-Anthony Towns 25+ pr,2,0.5864,0.4408,2.27,2.38,2.15,-0.0522,1.01,2.10-2.50
-ATL @ NYK,OG Anunoby 19+ pr + Karl-Anthony Towns 10+ reb,2,0.579,0.4259,2.35,2.47,2.23,-0.0524,1.005,2.10-2.50
-ATL @ NYK,OG Anunoby 14+ pts + Karl-Anthony Towns 10+ reb,2,0.5589,0.4193,2.39,2.5,2.25,-0.0559,1.009,2.10-2.50
-ATL @ NYK,OG Anunoby 19+ pr + Mikal Bridges 10+ pr,2,0.5864,0.449,2.23,2.34,2.09,-0.0599,1.006,1.85-2.10
-ATL @ NYK,ATL +5.5 + Nickeil Alexander-Walker 10+ pts,2,0.4523,0.4557,2.19,2.3,2.06,-0.0604,1.016,1.85-2.10
-ATL @ NYK,OG Anunoby 19+ pr + Karl-Anthony Towns 15+ pa,2,0.616,0.4731,2.11,2.22,1.99,-0.0608,1.006,1.85-2.10
-ATL @ NYK,NYK win + Mikal Bridges 10+ pa,2,0.5596,0.5122,1.95,2.05,1.83,-0.0633,1.026,1.65-1.85
-ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5835,0.5308,1.88,1.98,1.75,-0.0716,1.015,1.65-1.85
-ATL @ NYK,NYK win + Mikal Bridges 10+ pr,2,0.5872,0.5442,1.84,1.93,1.7,-0.0732,1.018,1.65-1.85
-ATL @ NYK,NYK win + Karl-Anthony Towns 15+ pa,2,0.6147,0.5713,1.75,1.84,1.61,-0.0774,1.014,1.50-1.65
-ATL @ NYK,NYK win + Nickeil Alexander-Walker 10+ pts,2,0.6113,0.5668,1.76,1.85,1.59,-0.0964,0.992,1.50-1.65
-ATL @ NYK,Karl-Anthony Towns 25+ pr + OG Anunoby 1+ 3pm + Mikal Bridges 10+ pa,3,0.6271,0.5324,1.88,1.97,1.61,-0.1441,1.01,1.50-1.65
+PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5619,0.4131,2.42,2.54,2.41,-0.0042,1.014,2.10-2.50
+PHX @ UTA,Jusuf Nurkic 8+ pts + Jalen Green 1+ 3pm,2,0.5468,0.41,2.44,2.56,2.38,-0.0262,1.003,2.10-2.50
+PHX @ UTA,Jusuf Nurkic 8+ pts + Oso Ighodaro 4+ reb,2,0.5499,0.4133,2.42,2.54,2.36,-0.0263,1.004,2.10-2.50
+PHX @ UTA,Jusuf Nurkic 8+ pts + Oso Ighodaro 5+ pa,2,0.6077,0.4629,2.16,2.27,2.09,-0.0303,1.003,1.85-2.10
+PHX @ UTA,Josh Green 3pm under 1.5 + Jalen Green 1+ 3pm,2,0.7142,0.5002,2.0,2.1,1.92,-0.0419,1.001,1.85-2.10
+PHX @ UTA,Josh Green 3pm under 1.5 + Jordan Goodwin 5+ pa,2,0.7628,0.5345,1.87,1.96,1.79,-0.0423,1.001,1.65-1.85
+PHX @ UTA,Josh Green 3pm under 1.5 + Jusuf Nurkic 6+ reb,2,0.7048,0.4896,2.04,2.14,1.96,-0.0425,0.998,1.85-2.10
+PHX @ UTA,Josh Green 3pm under 1.5 + Keyonte George 4+ ast,2,0.7665,0.535,1.87,1.96,1.79,-0.0434,0.999,1.65-1.85
+PHX @ UTA,Josh Green 3pm under 1.5 + Oso Ighodaro 5+ pa,2,0.7937,0.5646,1.77,1.86,1.69,-0.0461,1.0,1.65-1.85
+PHX @ UTA,Jalen Green 1+ 3pm + Oso Ighodaro 4+ reb,2,0.6915,0.5939,1.68,1.77,1.52,-0.096,0.999,1.50-1.65
+PHX @ UTA,Keyonte George 4+ ast + Jordan Goodwin 5+ pa + Oso Ighodaro 4+ reb,3,0.6622,0.5251,1.9,2.0,1.65,-0.1355,1.004,1.50-1.65
+PHX @ UTA,Keyonte George 4+ ast + Jordan Goodwin 5+ pa + Jalen Green 10+ pts,3,0.6583,0.5326,1.88,1.97,1.62,-0.1372,1.006,1.50-1.65
+ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 10+ pr,2,0.6732,0.5116,1.95,2.05,1.83,-0.0635,0.999,1.65-1.85
+ORL @ DET,Franz Wagner ra under 14.5 + Paul Reed 4+ reb,2,0.6341,0.4772,2.1,2.2,1.96,-0.0646,0.995,1.85-2.10
+ORL @ DET,Franz Wagner ra under 14.5 + Jalen Suggs 1+ 3pm,2,0.5743,0.441,2.27,2.38,2.12,-0.0656,0.999,2.10-2.50
+ORL @ DET,Franz Wagner ra under 14.5 + Ausar Thompson 15+ pra,2,0.6545,0.5018,1.99,2.09,1.86,-0.0667,0.998,1.85-2.10
+ORL @ DET,Franz Wagner ra under 14.5 + Daniss Jenkins 1+ 3pm,2,0.6183,0.474,2.11,2.22,1.97,-0.0671,0.997,1.85-2.10
+ORL @ DET,ORL +4.5 + Jalen Suggs 1+ 3pm,2,0.4077,0.4016,2.49,2.61,2.32,-0.0686,1.019,2.10-2.50
+ORL @ DET,Franz Wagner ra under 14.5 + Wendell Carter Jr. 10+ pr,2,0.6652,0.5071,1.97,2.07,1.84,-0.0687,0.994,1.65-1.85
+ORL @ DET,Paul Reed 18+ pr + Jalen Suggs 1+ 3pm,2,0.5229,0.4156,2.41,2.53,2.24,-0.069,1.005,2.10-2.50
+ORL @ DET,DET win + Ausar Thompson 15+ pra,2,0.5862,0.5643,1.77,1.86,1.64,-0.0765,1.011,1.50-1.65
+ORL @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.5526,0.5319,1.88,1.97,1.73,-0.0788,1.008,1.65-1.85
+ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5717,1.75,1.84,1.61,-0.079,1.006,1.50-1.65
+ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5636,1.77,1.86,1.62,-0.0892,0.996,1.50-1.65
+ATL @ NYK,OG Anunoby 19+ pr + Karl-Anthony Towns 10+ reb,2,0.579,0.4181,2.39,2.51,2.28,-0.0473,1.005,2.10-2.50
+ATL @ NYK,OG Anunoby 21+ pra + Karl-Anthony Towns 10+ reb,2,0.5659,0.4104,2.44,2.56,2.32,-0.0485,1.005,2.10-2.50
+ATL @ NYK,OG Anunoby 19+ pr + Karl-Anthony Towns 25+ pr,2,0.5864,0.4363,2.29,2.41,2.18,-0.0489,1.01,2.10-2.50
+ATL @ NYK,OG Anunoby 19+ pr + Nickeil Alexander-Walker 10+ pts,2,0.6235,0.4679,2.14,2.24,2.01,-0.0583,1.002,1.85-2.10
+ATL @ NYK,OG Anunoby 21+ pra + Nickeil Alexander-Walker 10+ pts,2,0.6092,0.4591,2.18,2.29,2.05,-0.0598,1.002,1.85-2.10
+ATL @ NYK,OG Anunoby 19+ pr + Aaron Wiggins 5+ pa,2,0.6476,0.4861,2.06,2.16,1.93,-0.0598,1.001,1.85-2.10
+ATL @ NYK,NYK win + Mikal Bridges 10+ pa,2,0.5596,0.5089,1.97,2.06,1.84,-0.0619,1.026,1.65-1.85
+ATL @ NYK,NYK win + Mikal Bridges 10+ pr,2,0.5872,0.5326,1.88,1.97,1.75,-0.0685,1.018,1.65-1.85
+ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5835,0.5355,1.87,1.96,1.73,-0.0735,1.015,1.65-1.85
+ATL @ NYK,NYK win + Dyson Daniels 4+ reb,2,0.6097,0.5642,1.77,1.86,1.61,-0.089,1.0,1.50-1.65
+ATL @ NYK,NYK win + Aaron Wiggins 5+ pa,2,0.637,0.5897,1.7,1.78,1.54,-0.0946,0.994,1.50-1.65
+ATL @ NYK,NYK win + Nickeil Alexander-Walker 10+ pts,2,0.6113,0.5658,1.77,1.86,1.6,-0.0961,0.992,1.50-1.65
 DEN @ TOR,DEN win + Christian Braun 10+ pa,2,0.4858,0.4642,2.15,2.26,2.05,-0.0506,1.03,1.85-2.10
 DEN @ TOR,DEN win + Cameron Johnson 10+ pa,2,0.4867,0.4652,2.15,2.26,2.03,-0.0549,1.026,1.85-2.10
 DEN @ TOR,DEN -2.5 + Christian Braun 10+ pa,2,0.4369,0.4074,2.45,2.58,2.32,-0.0555,1.033,2.10-2.50
@@ -67,15 +68,15 @@ LAC @ GSW,Brandon Ingram pa under 23.5 + Darius Garland 15+ pra,2,0.6249,0.4983,
 LAC @ GSW,Charles Bassey pts under 10.5 + Rui Hachimura 1+ 3pm,2,0.5208,0.4201,2.38,2.5,2.18,-0.0821,0.998,2.10-2.50
 LAC @ GSW,Brandon Ingram pts under 19.5 + Rui Hachimura 1+ 3pm,2,0.5478,0.4355,2.3,2.41,2.11,-0.0824,0.994,2.10-2.50
 LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Max Strus 5+ pa,2,0.6292,0.5093,1.96,2.06,1.8,-0.0834,0.998,1.65-1.85
+MIN @ SAC,MIN win + Ayo Dosunmu 20+ pts,2,0.469,0.424,2.36,2.48,2.35,-0.0045,1.044,2.10-2.50
+MIN @ SAC,MIN win + Emanuel Sharp 3pm under 1.5,2,0.5458,0.4722,2.12,2.22,2.09,-0.0152,1.023,1.85-2.10
+MIN @ SAC,MIN win + Trey Lyles 12+ pr,2,0.4728,0.4179,2.39,2.51,2.33,-0.0256,1.018,2.10-2.50
+MIN @ SAC,MIN win + Terrence Shannon Jr. reb under 4.5,2,0.5116,0.4484,2.23,2.34,2.14,-0.04,1.0,2.10-2.50
 MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6252,0.584,1.71,1.8,1.64,-0.0424,1.014,1.50-1.65
-MIN @ SAC,MIN win + Trey Lyles 4+ reb,2,0.5434,0.4864,2.06,2.16,1.96,-0.0482,0.997,1.85-2.10
-MIN @ SAC,MIN win + Precious Achiuwa 7+ pts,2,0.4823,0.3988,2.51,2.63,2.37,-0.0534,0.971,2.10-2.50
-MIN @ SAC,MIN win + Precious Achiuwa 12+ pr,2,0.4806,0.412,2.43,2.55,2.29,-0.0553,0.979,2.10-2.50
-MIN @ SAC,Precious Achiuwa 7+ pts + Bones Hyland 10+ pts,2,0.554,0.4123,2.43,2.55,2.29,-0.0569,1.004,2.10-2.50
-MIN @ SAC,Precious Achiuwa 7+ pts + Darius Acuff Jr. 4+ ast,2,0.6162,0.4719,2.12,2.22,1.98,-0.0646,1.003,1.85-2.10
-MIN @ SAC,Precious Achiuwa 7+ pts + Keegan Murray 10+ pr,2,0.6408,0.4935,2.03,2.13,1.89,-0.0661,1.002,1.85-2.10
-MIN @ SAC,Precious Achiuwa 12+ pr + Keegan Murray 10+ pr,2,0.6335,0.506,1.98,2.07,1.83,-0.075,1.003,1.65-1.85
-MIN @ SAC,MIN win + Domantas Sabonis 10+ pts,2,0.6273,0.6,1.67,1.75,1.54,-0.0763,0.984,1.50-1.65
-MIN @ SAC,Precious Achiuwa 12+ pr + Terrence Shannon Jr. 10+ pa,2,0.6297,0.511,1.96,2.05,1.8,-0.0794,1.002,1.65-1.85
+MIN @ SAC,MIN win + Trey Lyles 4+ reb,2,0.5434,0.4838,2.07,2.17,1.97,-0.047,0.997,1.85-2.10
+MIN @ SAC,Precious Achiuwa 7+ pts + Trey Lyles 5+ pr,2,0.6482,0.4923,2.03,2.13,1.9,-0.0635,1.002,1.85-2.10
+MIN @ SAC,Precious Achiuwa 12+ pr + Trey Lyles 5+ pr,2,0.6411,0.5036,1.99,2.08,1.84,-0.0746,1.003,1.65-1.85
+MIN @ SAC,MIN win + Domantas Sabonis 10+ pts,2,0.6273,0.5988,1.67,1.75,1.54,-0.0759,0.984,1.50-1.65
+MIN @ SAC,Precious Achiuwa 12+ pr + Keegan Murray 10+ pr,2,0.6335,0.5054,1.98,2.08,1.83,-0.0775,1.003,1.65-1.85
+MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Darius Acuff Jr. 4+ ast,2,0.6596,0.5292,1.89,1.98,1.74,-0.0798,0.999,1.65-1.85
 MIN @ SAC,MIN win + Domantas Sabonis 15+ pa,2,0.6149,0.5859,1.71,1.79,1.57,-0.0804,0.979,1.50-1.65
-MIN @ SAC,Precious Achiuwa 12+ pr + Darius Acuff Jr. 1+ 3pm,2,0.6188,0.504,1.98,2.08,1.82,-0.0826,0.999,1.65-1.85
