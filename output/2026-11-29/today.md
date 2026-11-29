@@ -1,6 +1,6 @@
 # NBA model · Sun 29 Nov 2026 (US date)
 
-Updated **Mon 30 Nov, 04:57 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 30 Nov, 05:02 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -39,7 +39,6 @@ These look good but hinge on a questionable player. The model's chance is shown 
 
 | Bet | Game | Book | Odds | Wait for news on | Model if he sits | Model if he plays | EV now (blended odds he plays) |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| SAC to win | MIN @ SAC | draftkings | 3.96 | Rudy Gobert | 27.9% | 23.3% | +7.5% |
 | Ja Morant AST over 7.5 (8+) | NOP @ POR | draftkings | 3.88 | Ja Morant | void | 42.3% | +6.0% |
 
 ## Projections
@@ -59,7 +58,7 @@ Game lines below assume every questionable player sits; each game's section show
 | DEN @ TOR | Mon 30 Nov 10:00 | 115.1–108.8 | DEN 67% | 1.49 / 3.04 | TOR +6.5 | 223.5 | TOR +2.5 covers 38%; o223.5 51% |
 | NOP @ POR | Mon 30 Nov 10:00 | 108.1–117.1 | NOP 26% | 3.86 / 1.35 | POR -9.5 | 225.5 | POR -10.5 covers 46%; o228.5 43% |
 | LAC @ GSW | Mon 30 Nov 12:30 | 108.9–111.6 | LAC 42% | 2.37 / 1.73 | GSW -2.5 | 220.5 | GSW -2.5 covers 51%; o215.5 60% |
-| MIN @ SAC | Mon 30 Nov 13:00 | 118.5–110.1 | MIN 72% | 1.39 / 3.58 | SAC +8.5 | 228.5 | SAC +9.5 covers 53%; o220.5 66% |
+| MIN @ SAC | Mon 30 Nov 13:00 | 118.5–110.1 | MIN 72% | 1.39 / 3.58 | SAC +8.5 | 228.5 | SAC +8.5 covers 50%; o220.5 66% |
 
 ### LAL @ MEM
 Out: Cameron Boozer (MEM), Zach Edey (MEM), Jerami Grant (MEM), GG Jackson (MEM), Scotty Pippen Jr. (MEM)
@@ -908,10 +907,10 @@ Out: Jonathan Mogbo (SAC), Maxime Raynaud (SAC), Ben Simmons (SAC), LaMelo Ball 
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 118.5–110.1 | MIN 72% | 1.39 / 3.58 | SAC +8.5 | 228.5 | SAC +9.5 covers 53%; o220.5 66% |
-| Expected (weighted by chance each plays) | 118.9–110.0 | MIN 73% | 1.36 / 3.75 | SAC +8.5 | 228.5 | SAC +9.5 covers 52%; o220.5 66% |
-| if Rudy Gobert plays | 119.6–109.2 | MIN 77% | 1.30 / 4.30 | SAC +10.5 | 228.5 | SAC +9.5 covers 47%; o220.5 67% |
-| if Zach LaVine plays | 118.5–110.6 | MIN 71% | 1.41 / 3.45 | SAC +7.5 | 228.5 | SAC +9.5 covers 55%; o220.5 67% |
+| Confirmed players only | 118.5–110.1 | MIN 72% | 1.39 / 3.58 | SAC +8.5 | 228.5 | SAC +8.5 covers 50%; o220.5 66% |
+| Expected (weighted by chance each plays) | 118.9–110.0 | MIN 73% | 1.36 / 3.75 | SAC +8.5 | 228.5 | SAC +8.5 covers 49%; o220.5 66% |
+| if Rudy Gobert plays | 119.6–109.2 | MIN 77% | 1.30 / 4.30 | SAC +10.5 | 228.5 | SAC +8.5 covers 45%; o220.5 67% |
+| if Zach LaVine plays | 118.5–110.6 | MIN 71% | 1.41 / 3.45 | SAC +7.5 | 228.5 | SAC +8.5 covers 52%; o220.5 67% |
 
 **Questionable players: chance to play, and their projection if they do**
 
