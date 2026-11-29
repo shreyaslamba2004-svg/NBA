@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,LAL -4.5 + Quentin Grimes 10+ pra,2,0.4215,0.3993,2.5,2.63,2.45,-0.022,1.02,2.10-2.50
-LAL @ MEM,LAL -4.5 + Jake LaRavia 5+ pr,2,0.4435,0.4338,2.31,2.42,2.21,-0.041,1.008,2.10-2.50
-LAL @ MEM,LAL -4.5 + Quentin Grimes 5+ pa,2,0.4602,0.4529,2.21,2.32,2.11,-0.0451,1.006,2.10-2.50
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.661,0.4639,2.16,2.26,2.06,-0.0456,0.999,1.85-2.10
-LAL @ MEM,LAL -4.5 + Quentin Grimes 5+ pr,2,0.4633,0.455,2.2,2.31,2.1,-0.0466,1.004,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6854,0.4776,2.09,2.2,1.99,-0.0472,0.996,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7692,0.5557,1.8,1.89,1.71,-0.0518,1.0,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7623,0.5518,1.81,1.9,1.72,-0.0523,1.0,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7309,0.5259,1.9,2.0,1.8,-0.0532,0.997,1.65-1.85
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pr,2,0.7296,0.5933,1.69,1.77,1.55,-0.0821,1.001,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7022,0.5907,1.69,1.78,1.54,-0.0899,1.001,1.50-1.65
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7181,0.5505,1.82,1.91,1.58,-0.1279,1.004,1.50-1.65
+LAL @ MEM,LAL -4.5 + Quentin Grimes 10+ pra,2,0.4215,0.3951,2.53,2.66,2.45,-0.0327,1.02,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.661,0.4566,2.19,2.3,2.1,-0.0411,0.999,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6854,0.4714,2.12,2.23,2.03,-0.0433,0.996,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7002,0.4925,2.03,2.13,1.94,-0.0445,1.0,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7692,0.5482,1.82,1.92,1.74,-0.0478,1.0,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7623,0.5437,1.84,1.93,1.75,-0.048,1.0,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7309,0.5197,1.92,2.02,1.83,-0.0496,0.997,1.65-1.85
+LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5485,0.4074,2.45,2.58,2.33,-0.0504,1.008,2.10-2.50
+LAL @ MEM,LAL -4.5 + Jake LaRavia 5+ pr,2,0.4435,0.4298,2.33,2.44,2.21,-0.0518,1.008,2.10-2.50
+LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7022,0.5938,1.68,1.77,1.53,-0.0912,1.001,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7181,0.5515,1.81,1.9,1.58,-0.1284,1.004,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jake LaRavia 5+ pr + Cam Spencer 1+ 3pm,3,0.6813,0.533,1.88,1.97,1.63,-0.1302,1.006,1.50-1.65
 BOS @ SAS,SAS win + Payton Pritchard 3pm under 2.5,2,0.4246,0.3921,2.55,2.68,2.49,-0.0246,1.038,2.10-2.50
 BOS @ SAS,game over 213.5 + Stephon Castle 20+ pra,2,0.4795,0.4139,2.42,2.54,2.32,-0.0401,1.042,2.10-2.50
 BOS @ SAS,game over 213.5 + Julian Champagnie 10+ pr,2,0.4621,0.3893,2.57,2.7,2.46,-0.043,1.033,2.10-2.50
