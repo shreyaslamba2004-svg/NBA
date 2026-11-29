@@ -1,52 +1,63 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
-401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,9.5,draftkings,1180.0,12.8,0.1411,7.09,0.073,0.073,0.0681,,0.806,0.0853,0.0923,0.002,False,True,False,,,
-401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,10.5,draftkings,1820.0,19.2,0.0886,11.29,0.0487,0.0487,0.0399,,0.7005,0.0559,0.0732,0.001,False,False,False,,,
+401910057,DEN @ TOR,prop_ast,over,Scottie Barnes,1630567.0,11.5,draftkings,1720.0,18.2,0.1061,9.42,0.0514,0.0514,0.0548,,0.9316,0.0613,0.115,0.0017,False,True,False,,,
+401910057,DEN @ TOR,prop_ast,over,Scottie Barnes,1630567.0,10.5,draftkings,1060.0,11.6,0.1617,6.19,0.0806,0.0806,0.0811,,0.8754,0.0952,0.1049,0.0025,False,False,False,,,
+401910057,DEN @ TOR,prop_ast,over,Scottie Barnes,1630567.0,9.5,draftkings,630.0,7.3,0.2436,4.11,0.128,0.128,0.1155,,0.7781,0.1489,0.0873,0.0035,False,True,False,Immanuel Quickley,0.2767,0.2291
+401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,9.5,draftkings,1160.0,12.6,0.1411,7.09,0.0742,0.0742,0.0669,,0.7778,0.0863,0.0872,0.0019,False,True,False,,,
+401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,10.5,draftkings,1880.0,19.8,0.0886,11.29,0.0472,0.0472,0.0414,,0.7536,0.0547,0.0828,0.0011,False,False,False,,,
 401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,8.5,draftkings,690.0,7.9,0.2129,4.7,0.1183,0.1183,0.0946,,0.6816,0.1354,0.0698,0.0025,False,False,False,,,
 401910053,PHX @ UTA,prop_ast,over,Devin Booker,1626164.0,9.5,draftkings,1300.0,14.0,0.1199,8.34,0.0668,0.0668,0.0532,,0.6789,0.0764,0.0693,0.0013,False,True,False,,,
+401910057,DEN @ TOR,prop_ast,over,Scottie Barnes,1630567.0,12.5,draftkings,2400.0,25.0,0.0645,15.51,0.0374,0.0374,0.0271,,0.6124,0.0423,0.0573,0.0006,False,False,False,,,
 401910053,PHX @ UTA,prop_ast,over,Devin Booker,1626164.0,8.5,draftkings,730.0,8.3,0.19,5.26,0.1126,0.1126,0.0774,,0.5768,0.1266,0.0508,0.0017,False,False,False,,,
-401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,7.5,draftkings,1140.0,12.4,0.126,7.94,0.0754,0.0754,0.0506,,0.5621,0.0845,0.0482,0.0011,False,True,False,Josh Hart,0.1694,0.1144
-401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,7.5,draftkings,407.0,5.07,0.3079,3.25,0.1843,0.1843,0.1235,,0.5609,0.2067,0.0479,0.0029,False,True,False,,,
+401910057,DEN @ TOR,prop_ast,over,Scottie Barnes,1630567.0,8.5,draftkings,360.0,4.6,0.3405,2.94,0.2032,0.2032,0.1374,,0.5665,0.228,0.049,0.0034,False,False,False,Immanuel Quickley,0.3772,0.3257
+401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,7.5,draftkings,401.0,5.01,0.3079,3.25,0.1865,0.1865,0.1213,,0.5424,0.2085,0.0446,0.0028,False,True,False,,,
 401910053,PHX @ UTA,prop_ast,over,Devin Booker,1626164.0,10.5,draftkings,2100.0,22.0,0.0701,14.26,0.0425,0.0425,0.0276,,0.5424,0.0475,0.0446,0.0005,False,False,False,,,
-401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,6.5,draftkings,610.0,7.1,0.2153,4.65,0.1316,0.1316,0.0837,,0.5285,0.1468,0.0421,0.0017,False,False,False,Josh Hart,0.2742,0.1999
+401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,7.5,draftkings,1120.0,12.2,0.126,7.94,0.0766,0.0766,0.0494,,0.5369,0.0855,0.0436,0.001,False,True,False,Josh Hart,0.1694,0.1144
+401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,11.5,draftkings,2700.0,28.0,0.0546,18.33,0.0334,0.0334,0.0212,,0.5277,0.0372,0.0419,0.0004,False,True,False,,,
 401910054,MIA @ CLE,prop_ast,under,Ryan Conwell,905107157.0,1.5,draftkings,144.0,2.44,0.6155,1.62,0.383,0.383,0.2325,,0.5018,0.4251,0.0372,0.0065,True,False,True,,,
 401910056,ATL @ NYK,prop_pra,over,Jalen Brunson,1628973.0,54.5,draftkings,1640.0,17.4,0.086,11.63,0.0537,0.0537,0.0323,,0.4963,0.0596,0.0363,0.0006,False,True,False,,,
-401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,11.5,draftkings,2600.0,27.0,0.0546,18.33,0.0346,0.0346,0.0199,,0.4731,0.0382,0.0321,0.0003,False,True,False,,,
+401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,6.5,draftkings,585.0,6.85,0.2153,4.65,0.1364,0.1364,0.0788,,0.4747,0.1507,0.0323,0.0014,False,False,False,Josh Hart,0.2742,0.1999
 401910056,ATL @ NYK,prop_pa,over,Karl-Anthony Towns,1626157.0,39.5,draftkings,1380.0,14.8,0.099,10.1,0.0631,0.0631,0.0358,,0.4647,0.0696,0.0305,0.0006,False,True,False,,,
-401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,8.5,draftkings,2000.0,21.0,0.0695,14.38,0.0445,0.0445,0.025,,0.4603,0.049,0.0297,0.0004,False,False,False,,,
 401910057,DEN @ TOR,prop_pts,over,Nikola Jokic,203999.0,39.5,draftkings,1400.0,15.0,0.0973,10.27,0.0623,0.0623,0.035,,0.46,0.0686,0.0297,0.0005,False,True,False,,,
 401910057,DEN @ TOR,prop_pa,over,Nikola Jokic,203999.0,54.5,draftkings,2300.0,24.0,0.0603,16.6,0.0389,0.0389,0.0213,,0.4461,0.0428,0.0272,0.0003,False,True,False,,,
 401910056,ATL @ NYK,prop_pts,over,Jalen Brunson,1628973.0,44.5,draftkings,2100.0,22.0,0.0655,15.26,0.0425,0.0425,0.0231,,0.4417,0.0467,0.0264,0.0003,False,True,False,,,
-401910056,ATL @ NYK,prop_pra,over,Karl-Anthony Towns,1626157.0,54.5,draftkings,1100.0,12.0,0.1199,8.34,0.0779,0.0779,0.042,,0.4389,0.0855,0.0259,0.0006,False,True,False,,,
-401910051,LAL @ MEM,prop_reb,over,Austin Reaves,1630559.0,6.5,draftkings,890.0,9.9,0.1452,6.89,0.0944,0.0944,0.0508,,0.4376,0.1036,0.0256,0.0007,False,False,False,,,
 401910053,PHX @ UTA,prop_ast,over,Devin Booker,1626164.0,7.5,draftkings,398.0,4.98,0.2882,3.47,0.1877,0.1877,0.1006,,0.4354,0.2059,0.0252,0.0016,False,True,False,,,
-401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,5.5,draftkings,317.0,4.17,0.3413,2.93,0.2241,0.2241,0.1171,,0.423,0.2453,0.023,0.0018,False,True,False,Josh Hart,0.4068,0.3178
+401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,8.5,draftkings,1960.0,20.6,0.0695,14.38,0.0454,0.0454,0.0242,,0.4324,0.0497,0.0247,0.0003,False,False,False,,,
 401910056,ATL @ NYK,prop_pts,over,Jalen Brunson,1628973.0,39.5,draftkings,1040.0,11.4,0.1247,8.02,0.082,0.082,0.0427,,0.4215,0.0897,0.0227,0.0005,False,True,False,,,
-401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,6.5,draftkings,232.0,3.32,0.428,2.34,0.2815,0.2815,0.1465,,0.4208,0.308,0.0226,0.0024,False,False,False,,,
-401910051,LAL @ MEM,prop_reb,over,Austin Reaves,1630559.0,5.5,draftkings,467.0,5.67,0.2504,3.99,0.1648,0.1648,0.0856,,0.42,0.1803,0.0224,0.0012,False,True,False,,,
 401910054,MIA @ CLE,prop_fg3m,under,Klay Thompson,202691.0,3.5,draftkings,-128.0,1.78,0.7968,1.25,0.5247,0.5247,0.2721,,0.4193,0.5739,0.0223,0.0071,True,True,True,,,
+401910051,LAL @ MEM,prop_reb,over,Austin Reaves,1630559.0,6.5,draftkings,870.0,9.7,0.1452,6.89,0.0963,0.0963,0.0489,,0.4085,0.1052,0.0204,0.0006,False,False,False,,,
+401910051,LAL @ MEM,prop_ast,over,Cam Spencer,1642285.0,6.5,draftkings,227.0,3.27,0.428,2.34,0.2858,0.2858,0.1422,,0.3994,0.3115,0.0187,0.0021,False,False,False,,,
+401910052,BOS @ SAS,prop_ast,over,Stephon Castle,1642264.0,10.5,draftkings,1180.0,12.8,0.1093,9.15,0.073,0.073,0.0363,,0.399,0.0796,0.0186,0.0004,False,False,False,,,
+401910057,DEN @ TOR,prop_ast,over,Scottie Barnes,1630567.0,7.5,draftkings,208.0,3.08,0.4532,2.21,0.3034,0.3034,0.1498,,0.396,0.3306,0.0181,0.0022,False,True,False,Immanuel Quickley,0.4964,0.4409
 401910054,MIA @ CLE,prop_fg3m,under,Ryan Conwell,905107157.0,1.5,draftkings,110.0,2.1,0.6636,1.51,0.445,0.445,0.2186,,0.3936,0.4846,0.0177,0.004,True,True,True,,,
 401910054,MIA @ CLE,prop_pts,over,Giannis Antetokounmpo,203507.0,49.5,draftkings,2200.0,23.0,0.0605,16.54,0.0406,0.0406,0.0198,,0.3909,0.0442,0.0172,0.0002,False,True,False,,,
 401910057,DEN @ TOR,prop_pts,over,Nikola Jokic,203999.0,44.5,draftkings,2700.0,28.0,0.0496,20.18,0.0334,0.0334,0.0162,,0.3875,0.0363,0.0166,0.0002,False,True,False,,,
 401910056,ATL @ NYK,prop_pa,over,Karl-Anthony Towns,1626157.0,34.5,draftkings,596.0,6.96,0.1993,5.02,0.1343,0.1343,0.065,,0.3868,0.146,0.0164,0.0007,False,True,False,OG Anunoby,0.2618,0.2021
-401910056,ATL @ NYK,prop_pr,over,Jalen Brunson,1628973.0,44.5,draftkings,1180.0,12.8,0.1083,9.24,0.073,0.073,0.0353,,0.3859,0.0794,0.0163,0.0003,False,True,False,,,
-401910052,BOS @ SAS,prop_ast,over,Stephon Castle,1642264.0,10.5,draftkings,1160.0,12.6,0.1093,9.15,0.0742,0.0742,0.0351,,0.3771,0.0805,0.0147,0.0003,False,False,False,,,
+401910056,ATL @ NYK,prop_ast,over,Mikal Bridges,1628969.0,4.5,draftkings,720.0,8.2,0.1683,5.94,0.114,0.114,0.0543,,0.3797,0.1238,0.0152,0.0005,False,False,False,,,
 401910051,LAL @ MEM,prop_reb,over,Quentin Grimes,1629656.0,5.5,draftkings,940.0,10.4,0.1321,7.57,0.0899,0.0899,0.0423,,0.374,0.0975,0.0141,0.0004,False,True,False,,,
 401910056,ATL @ NYK,prop_pra,over,Jalen Brunson,1628973.0,49.5,draftkings,820.0,9.2,0.1493,6.7,0.1016,0.1016,0.0477,,0.3731,0.1102,0.014,0.0004,False,True,False,,,
-401910056,ATL @ NYK,prop_pra,over,Karl-Anthony Towns,1626157.0,49.5,draftkings,539.0,6.39,0.2128,4.7,0.1463,0.1463,0.0665,,0.3595,0.1583,0.0115,0.0005,False,True,False,OG Anunoby,0.272,0.2318
+401910056,ATL @ NYK,prop_ast,over,Karl-Anthony Towns,1626157.0,5.5,draftkings,302.0,4.02,0.3413,2.93,0.2325,0.2325,0.1088,,0.3718,0.2522,0.0137,0.0011,False,True,False,Josh Hart,0.4068,0.3178
+401910056,ATL @ NYK,prop_pr,over,Jalen Brunson,1628973.0,44.5,draftkings,1160.0,12.6,0.1083,9.24,0.0742,0.0742,0.0341,,0.3643,0.0803,0.0124,0.0003,False,True,False,,,
+401910057,DEN @ TOR,prop_ast,over,Allen Graves,905149115.0,2.5,draftkings,590.0,6.9,0.1975,5.06,0.1354,0.1354,0.0621,,0.3628,0.1467,0.0121,0.0005,False,False,False,Immanuel Quickley,0.2549,0.2122
+401910051,LAL @ MEM,prop_reb,over,Austin Reaves,1630559.0,5.5,draftkings,442.0,5.42,0.2504,3.99,0.1724,0.1724,0.078,,0.3574,0.1866,0.0111,0.0006,False,True,False,,,
+401910059,LAC @ GSW,prop_ast,over,Draymond Green,203110.0,9.5,draftkings,1220.0,13.2,0.1025,9.75,0.0708,0.0708,0.0317,,0.3533,0.0765,0.0104,0.0002,False,True,False,,,
 401910052,BOS @ SAS,prop_fg3m,under,Sam Hauser,1630573.0,1.5,draftkings,117.0,2.17,0.6195,1.61,0.4312,0.4312,0.1883,6.87,0.3444,0.4653,0.0097,0.0021,True,True,True,,,
-401910056,ATL @ NYK,prop_pra,over,Karl-Anthony Towns,1626157.0,59.5,draftkings,2000.0,21.0,0.0642,15.58,0.0445,0.0445,0.0197,,0.3477,0.0481,0.0094,0.0001,False,True,False,,,
-401910056,ATL @ NYK,prop_ast,over,Mikal Bridges,1628969.0,4.5,draftkings,700.0,8.0,0.1683,5.94,0.1168,0.1168,0.0514,,0.3461,0.1261,0.0091,0.0003,False,False,False,,,
 401910051,LAL @ MEM,prop_pts,over,Jaylen Wells,1642377.0,19.5,draftkings,1040.0,11.4,0.118,8.48,0.082,0.082,0.036,,0.3448,0.0885,0.0088,0.0002,False,True,False,,,
 401910053,PHX @ UTA,prop_fg3m,under,Josh Green,1630182.0,1.5,draftkings,-186.0,1.54,0.8733,1.15,0.6078,0.6078,0.2655,,0.3428,0.6559,0.0085,0.0039,True,True,True,Mo Bamba,0.8246,0.8735
-401910051,LAL @ MEM,prop_reb,over,Austin Reaves,1630559.0,7.5,draftkings,1640.0,17.4,0.077,12.99,0.0537,0.0537,0.0233,,0.3398,0.0579,0.0079,0.0001,False,True,False,,,
+401910059,LAC @ GSW,prop_ast,over,Draymond Green,203110.0,8.5,draftkings,720.0,8.2,0.1625,6.16,0.114,0.114,0.0485,,0.3322,0.1227,0.0065,0.0002,False,False,False,,,
 401910051,LAL @ MEM,prop_reb,over,Quentin Grimes,1629656.0,4.5,draftkings,447.0,5.47,0.242,4.13,0.1709,0.1709,0.0711,,0.3236,0.1837,0.005,0.0003,False,False,False,,,
+401910052,BOS @ SAS,prop_ast,over,Stephon Castle,1642264.0,11.5,draftkings,1940.0,20.4,0.0648,15.42,0.0458,0.0458,0.019,,0.3227,0.0493,0.0048,0.0001,False,True,False,,,
 401910056,ATL @ NYK,prop_pa,over,Karl-Anthony Towns,1626157.0,44.5,draftkings,2600.0,27.0,0.049,20.43,0.0346,0.0346,0.0143,,0.3217,0.0372,0.0047,0.0,False,True,False,,,
 401910054,MIA @ CLE,prop_reb,over,Bam Adebayo,1628389.0,13.5,draftkings,890.0,9.9,0.1333,7.5,0.0944,0.0944,0.0389,,0.3192,0.1014,0.0042,0.0001,False,True,False,,,
-401910051,LAL @ MEM,prop_reb,over,Austin Reaves,1630559.0,4.5,draftkings,225.0,3.25,0.4056,2.47,0.2876,0.2876,0.118,,0.3182,0.3089,0.004,0.0004,False,False,False,,,
 401910055,ORL @ DET,prop_ast,under,Franz Wagner,1630532.0,7.5,draftkings,-113.0,1.88,0.6967,1.44,0.4958,0.4958,0.2009,,0.3132,0.5322,0.0031,0.0009,True,True,True,Anthony Black,0.6397,0.7196
+401910056,ATL @ NYK,prop_reb,over,Mikal Bridges,1628969.0,6.5,draftkings,1060.0,11.6,0.1132,8.84,0.0806,0.0806,0.0326,,0.3127,0.0865,0.003,0.0001,False,False,False,,,
 401910051,LAL @ MEM,prop_fg3m,under,Matisse Thybulle,1629680.0,1.5,draftkings,-151.0,1.66,0.7889,1.27,0.5622,0.5622,0.2267,,0.3114,0.6033,0.0028,0.001,True,True,True,,,
 401910052,BOS @ SAS,prop_ast,over,Stephon Castle,1642264.0,9.5,draftkings,680.0,7.8,0.1676,5.97,0.1198,0.1198,0.0478,,0.3072,0.1285,0.002,0.0001,False,True,False,,,
 401910056,ATL @ NYK,prop_pr,over,Jalen Brunson,1628973.0,49.5,draftkings,2100.0,22.0,0.0593,16.86,0.0425,0.0425,0.0168,,0.305,0.0455,0.0016,0.0,False,True,False,,,
 401910054,MIA @ CLE,prop_pa,under,Ryan Conwell,905107157.0,11.5,draftkings,-127.0,1.79,0.7296,1.37,0.5229,0.5229,0.2067,,0.3041,0.5603,0.0015,0.0005,True,False,True,,,
 401910054,MIA @ CLE,prop_reb,over,Bam Adebayo,1628389.0,14.5,draftkings,1340.0,14.4,0.0906,11.04,0.0649,0.0649,0.0257,,0.304,0.0695,0.0014,0.0,False,False,False,,,
+401910056,ATL @ NYK,prop_ast,over,Mikal Bridges,1628969.0,3.5,draftkings,308.0,4.08,0.3192,3.13,0.2291,0.2291,0.0901,,0.3023,0.2454,0.0011,0.0001,False,True,False,,,
+401910060,MIN @ SAC,prop_pts,over,Bones Hyland,1630538.0,24.5,draftkings,830.0,9.3,0.14,7.15,0.1005,0.1005,0.0395,,0.3016,0.1076,0.001,0.0,False,True,False,Rudy Gobert,0.1685,0.1204
+401910056,ATL @ NYK,prop_reb,over,Mikal Bridges,1628969.0,5.5,draftkings,538.0,6.38,0.2038,4.91,0.1465,0.1465,0.0574,,0.3005,0.1569,0.0008,0.0,False,True,False,,,
+401910055,ORL @ DET,prop_ra,under,Franz Wagner,1630532.0,14.5,draftkings,-109.0,1.92,0.6753,1.48,0.4878,0.4878,0.1874,6.9,0.2948,0.5218,0.0005,0.0001,True,True,True,Anthony Black,0.6125,0.7022
+401910057,DEN @ TOR,prop_ast,over,Jakob Poeltl,1627751.0,4.5,draftkings,582.0,6.82,0.1904,5.25,0.137,0.137,0.0534,,0.2987,0.1467,0.0005,0.0,False,False,False,Immanuel Quickley,0.2598,0.1897
 401910056,ATL @ NYK,prop_ast,over,Mikal Bridges,1628969.0,5.5,draftkings,1540.0,16.4,0.0791,12.64,0.057,0.057,0.0221,,0.2972,0.061,0.0002,0.0,False,True,False,,,
