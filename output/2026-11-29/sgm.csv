@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4536,2.2,2.31,2.12,-0.0394,0.999,2.10-2.50
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4876,2.05,2.15,1.96,-0.043,0.999,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.4717,2.12,2.23,2.03,-0.0433,0.995,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7276,0.5152,1.94,2.04,1.85,-0.0473,0.999,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7686,0.5476,1.83,1.92,1.74,-0.0485,0.999,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5438,1.84,1.93,1.75,-0.0485,0.999,1.65-1.85
-LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.3976,2.52,2.64,2.39,-0.0492,1.003,2.10-2.50
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 1+ 3pm,2,0.6688,0.4847,2.06,2.17,1.96,-0.05,1.001,1.85-2.10
-LAL @ MEM,Austin Reaves 4+ reb + Jaylen Wells 10+ pra,2,0.5253,0.3951,2.53,2.66,2.4,-0.0529,1.006,2.10-2.50
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7208,0.5455,1.83,1.92,1.6,-0.1257,1.003,1.50-1.65
-LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Austin Reaves 1+ 3pm,3,0.6859,0.5316,1.88,1.98,1.64,-0.1305,1.003,1.50-1.65
-LAL @ MEM,Quentin Grimes 10+ pra + Jake LaRavia 5+ pr + Cam Spencer 1+ 3pm,3,0.6774,0.5302,1.89,1.98,1.63,-0.1334,1.003,1.50-1.65
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pr,2,0.662,0.4521,2.21,2.32,2.13,-0.0387,0.999,2.10-2.50
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6863,0.4689,2.13,2.24,2.04,-0.0419,0.995,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 10+ pra,2,0.7014,0.4878,2.05,2.15,1.96,-0.0431,0.999,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7686,0.5467,1.83,1.92,1.74,-0.048,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7626,0.5431,1.84,1.93,1.75,-0.0482,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7276,0.5174,1.93,2.03,1.84,-0.0484,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 1+ 3pm,2,0.6688,0.4826,2.07,2.18,1.97,-0.049,1.001,1.85-2.10
+LAL @ MEM,Cam Spencer 8+ ra + Jaylen Wells 10+ pr,2,0.5492,0.3969,2.52,2.65,2.39,-0.0508,1.003,2.10-2.50
+LAL @ MEM,Cam Spencer 8+ ra + Quentin Grimes 10+ pra,2,0.5685,0.4109,2.43,2.56,2.3,-0.0555,0.998,2.10-2.50
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Jake LaRavia 5+ pr,3,0.7208,0.5448,1.84,1.93,1.61,-0.1255,1.003,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Austin Reaves 1+ 3pm,3,0.6859,0.5286,1.89,1.99,1.65,-0.1294,1.003,1.50-1.65
+LAL @ MEM,Quentin Grimes 10+ pra + Jaylen Wells 10+ pra + Cedric Coward 10+ pts,3,0.6783,0.5297,1.89,1.98,1.64,-0.1304,1.005,1.50-1.65
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Payton Pritchard 3pm under 2.5,2,0.5059,0.3818,2.62,2.75,2.45,-0.0627,1.003,2.10-2.50
 BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pra,2,0.6078,0.4642,2.15,2.26,2.02,-0.0645,1.002,1.85-2.10
 BOS @ SAS,Victor Wembanyama pts under 28.5 + Sam Hauser 5+ pr,2,0.5878,0.4475,2.23,2.35,2.09,-0.0645,1.001,1.85-2.10
@@ -23,12 +23,24 @@ BOS @ SAS,Julian Champagnie 3pm under 2.5 + Neemias Queta 10+ pr,2,0.653,0.5198,
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Neemias Queta 10+ pr,2,0.6889,0.573,1.75,1.83,1.59,-0.0871,1.0,1.50-1.65
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6855,0.567,1.76,1.85,1.61,-0.0875,0.999,1.50-1.65
 BOS @ SAS,Stephon Castle 3pm under 2.5 + Payton Pritchard 10+ pra,2,0.6893,0.5779,1.73,1.82,1.58,-0.0887,1.0,1.50-1.65
+PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5756,0.4281,2.34,2.45,2.29,-0.0207,1.011,2.10-2.50
+PHX @ UTA,Josh Green 3pm under 1.5 + Collin Gillespie 3pm under 2.5,2,0.6122,0.3975,2.52,2.64,2.46,-0.0227,1.001,2.10-2.50
+PHX @ UTA,Josh Green 3pm under 1.5 + Keyonte George 2+ 3pm,2,0.6457,0.4478,2.23,2.34,2.14,-0.0434,0.996,2.10-2.50
+PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 10+ pts,2,0.6961,0.4859,2.06,2.16,1.96,-0.0453,0.996,1.85-2.10
+PHX @ UTA,Josh Green 3pm under 1.5 + Dillon Brooks 1+ 3pm,2,0.7561,0.5375,1.86,1.95,1.77,-0.0464,0.999,1.65-1.85
+PHX @ UTA,Josh Green 3pm under 1.5 + Jalen Green 1+ 3pm,2,0.7276,0.5253,1.9,2.0,1.81,-0.0495,1.0,1.65-1.85
+PHX @ UTA,Josh Green 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.7552,0.5434,1.84,1.93,1.75,-0.05,0.998,1.65-1.85
+PHX @ UTA,Jordan Goodwin 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.5726,0.4713,2.12,2.23,1.95,-0.0785,1.007,1.85-2.10
+PHX @ UTA,Collin Gillespie 3pm under 2.5 + Ace Bailey 10+ pts,2,0.5595,0.4496,2.22,2.34,2.04,-0.0816,0.998,1.85-2.10
+PHX @ UTA,PHX win + Devin Booker 1+ 3pm,2,0.5823,0.5581,1.79,1.88,1.63,-0.0882,1.008,1.50-1.65
+PHX @ UTA,PHX win + Keyonte George 1+ 3pm,2,0.6008,0.5671,1.76,1.85,1.59,-0.096,0.996,1.50-1.65
+PHX @ UTA,Keyonte George 2+ 3pm + Dillon Brooks 1+ 3pm,2,0.6432,0.5623,1.78,1.87,1.6,-0.0988,1.0,1.50-1.65
 MIA @ CLE,MIA win + Davion Mitchell 10+ pts,2,0.3756,0.4162,2.4,2.52,2.26,-0.0612,1.039,2.10-2.50
 MIA @ CLE,MIA win + Andrew Wiggins 10+ pra,2,0.3689,0.3984,2.51,2.64,2.36,-0.0618,1.033,2.10-2.50
-MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4691,2.13,2.24,1.97,-0.0742,0.999,1.85-2.10
-MIA @ CLE,Jaylon Tyson pr under 13.5 + Donovan Mitchell 1+ 3pm,2,0.5555,0.4379,2.28,2.4,2.11,-0.0761,0.999,2.10-2.50
-MIA @ CLE,Jaylon Tyson pra under 16.5 + Davion Mitchell 10+ pr,2,0.5862,0.4676,2.14,2.25,1.97,-0.077,1.0,1.85-2.10
-MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5937,0.4685,2.13,2.24,1.97,-0.0775,0.997,1.85-2.10
+MIA @ CLE,Jaylon Tyson pra under 16.5 + Donovan Mitchell 1+ 3pm,2,0.5981,0.4718,2.12,2.23,1.96,-0.0757,0.999,1.85-2.10
+MIA @ CLE,CLE win + Donovan Mitchell 15+ pts,2,0.5066,0.4331,2.31,2.42,2.13,-0.0764,1.023,2.10-2.50
+MIA @ CLE,Jaylon Tyson pra under 16.5 + Davion Mitchell 10+ pr,2,0.5862,0.4703,2.13,2.23,1.96,-0.0785,1.0,1.85-2.10
+MIA @ CLE,Jaylon Tyson ra under 6.5 + Bam Adebayo 6+ reb,2,0.5542,0.4458,2.24,2.36,2.07,-0.0786,1.001,1.85-2.10
 MIA @ CLE,Davion Mitchell 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6662,0.547,1.83,1.92,1.67,-0.0859,0.999,1.65-1.85
 MIA @ CLE,Davion Mitchell 3pm under 2.5 + Bam Adebayo 6+ reb,2,0.622,0.5111,1.96,2.05,1.79,-0.0862,0.999,1.65-1.85
 MIA @ CLE,James Harden ra under 12.5 + Donovan Mitchell 20+ pra,2,0.6042,0.5028,1.99,2.09,1.82,-0.087,0.998,1.65-1.85
@@ -44,9 +56,11 @@ ORL @ DET,DET -4.5 + Daniss Jenkins 1+ 3pm,2,0.4505,0.4255,2.35,2.47,2.13,-0.093
 ORL @ DET,Desmond Bane pts under 18.5 + Daniss Jenkins 1+ 3pm,2,0.51,0.4357,2.29,2.41,2.08,-0.0943,0.999,1.85-2.10
 ORL @ DET,John Collins 3pm under 1.5 + Daniss Jenkins 1+ 3pm,2,0.5708,0.5343,1.87,1.97,1.66,-0.1127,1.001,1.65-1.85
 ORL @ DET,Daniss Jenkins 1+ 3pm + John Collins 1+ 3pm,2,0.6139,0.5837,1.71,1.8,1.52,-0.114,1.003,1.50-1.65
+DEN @ TOR,DEN win + Nikola Jokic 3pm under 1.5,2,0.3314,0.3717,2.69,2.83,2.31,-0.1419,0.971,2.10-2.50
 NOP @ POR,POR win + game under 229.5,2,0.4269,0.3948,2.53,2.66,2.35,-0.0714,1.012,2.10-2.50
 NOP @ POR,POR win + game over 229.5,2,0.3131,0.3904,2.56,2.69,2.31,-0.0975,0.984,2.10-2.50
-MIN @ SAC,Ayo Dosunmu 20+ pts + MIN win,2,0.454,0.4067,2.46,2.58,2.38,-0.0314,1.043,2.10-2.50
-MIN @ SAC,MIN win + Jaden McDaniels 20+ pts,2,0.4039,0.4009,2.49,2.62,2.36,-0.0523,1.042,2.10-2.50
+LAC @ GSW,GSW win + Derrick Jones Jr. 1+ 3pm,2,0.3993,0.3609,2.77,2.91,2.48,-0.1049,0.979,2.10-2.50
+MIN @ SAC,Ayo Dosunmu 20+ pts + MIN win,2,0.454,0.4025,2.48,2.61,2.41,-0.0312,1.043,2.10-2.50
+MIN @ SAC,MIN win + Jaden McDaniels 20+ pts,2,0.4039,0.3967,2.52,2.65,2.39,-0.0521,1.042,2.10-2.50
 MIN @ SAC,Precious Achiuwa 7+ pts + Bones Hyland 10+ pts,2,0.5087,0.3833,2.61,2.74,2.47,-0.0524,1.004,2.10-2.50
-MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6138,0.5663,1.77,1.85,1.64,-0.0703,1.016,1.50-1.65
+MIN @ SAC,MIN win + Bones Hyland 10+ pts,2,0.6138,0.5604,1.78,1.87,1.66,-0.0702,1.016,1.65-1.85
