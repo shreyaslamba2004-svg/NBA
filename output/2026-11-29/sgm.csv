@@ -41,9 +41,12 @@ MIA @ CLE,CLE win + James Harden 1+ 3pm,2,0.5117,0.4579,2.18,2.29,2.07,-0.0533,1
 MIA @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5075,0.4459,2.24,2.35,2.12,-0.0559,1.005,2.10-2.50
 MIA @ CLE,Jaylon Tyson pra under 16.5 + Andrew Wiggins 5+ pa,2,0.5921,0.4693,2.13,2.24,1.97,-0.076,1.0,1.85-2.10
 MIA @ CLE,Jaylon Tyson ra under 6.5 + Andrew Wiggins 5+ pa,2,0.5956,0.477,2.1,2.2,1.93,-0.0776,1.001,1.85-2.10
+MIA @ CLE,Bobby Portis 3pm under 1.5 + Donovan Mitchell 1+ 3pm,2,0.7236,0.5827,1.72,1.8,1.58,-0.0782,1.002,1.50-1.65
+MIA @ CLE,Bobby Portis 3pm under 1.5 + Andrew Wiggins 5+ pa,2,0.7221,0.5732,1.74,1.83,1.61,-0.0787,0.998,1.50-1.65
+MIA @ CLE,Bobby Portis 3pm under 1.5 + James Harden 1+ 3pm,2,0.7239,0.5937,1.68,1.77,1.54,-0.0828,1.001,1.50-1.65
+MIA @ CLE,Bobby Portis 3pm under 1.5 + Davion Mitchell 10+ pts,2,0.6238,0.5008,2.0,2.1,1.83,-0.0832,0.995,1.65-1.85
+MIA @ CLE,Bobby Portis 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.672,0.5498,1.82,1.91,1.66,-0.086,0.997,1.65-1.85
 MIA @ CLE,Jaylon Tyson ast under 2.5 + Andrew Wiggins 5+ pa,2,0.6208,0.5206,1.92,2.02,1.75,-0.089,1.001,1.65-1.85
-MIA @ CLE,Jaylon Tyson 3pm under 1.5 + Andrew Wiggins 5+ pa,2,0.5937,0.5001,2.0,2.1,1.82,-0.0908,1.0,1.65-1.85
-MIA @ CLE,Jaylon Tyson 3pm under 1.5 + Donovan Mitchell 1+ 3pm,2,0.5925,0.5064,1.97,2.07,1.79,-0.0939,1.0,1.65-1.85
 ORL @ DET,DET win + Desmond Bane 3pm under 3.5,2,0.4483,0.3946,2.53,2.66,2.48,-0.0219,1.041,2.10-2.50
 ORL @ DET,ORL +4.5 + Jalen Suggs 10+ pa,2,0.422,0.4164,2.4,2.52,2.3,-0.0404,1.04,2.10-2.50
 ORL @ DET,ORL +4.5 + Desmond Bane 10+ pts,2,0.4429,0.4378,2.28,2.4,2.17,-0.0518,1.028,2.10-2.50
@@ -57,17 +60,17 @@ ORL @ DET,DET win + Ausar Thompson 15+ pra,2,0.5862,0.5798,1.72,1.81,1.59,-0.076
 ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5866,1.7,1.79,1.57,-0.0787,1.006,1.50-1.65
 ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5769,1.73,1.82,1.58,-0.0885,0.996,1.50-1.65
 ATL @ NYK,NYK win + Karl-Anthony Towns 30+ pra,2,0.5589,0.5344,1.87,1.96,1.81,-0.032,1.024,1.65-1.85
-ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5762,0.554,1.81,1.9,1.73,-0.0392,1.018,1.65-1.85
+ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr,2,0.5762,0.553,1.81,1.9,1.74,-0.0388,1.018,1.65-1.85
 ATL @ NYK,NYK win + Mikal Bridges 10+ pr,2,0.5726,0.5495,1.82,1.91,1.75,-0.0407,1.016,1.65-1.85
-ATL @ NYK,NYK win + Karl-Anthony Towns 15+ pa,2,0.6154,0.5963,1.68,1.76,1.61,-0.0426,1.016,1.50-1.65
+ATL @ NYK,NYK win + Karl-Anthony Towns 15+ pa,2,0.6154,0.5949,1.68,1.77,1.61,-0.0421,1.016,1.50-1.65
 ATL @ NYK,game over 217.5 + Karl-Anthony Towns 30+ pra,2,0.5292,0.4106,2.44,2.56,2.33,-0.045,1.048,2.10-2.50
-ATL @ NYK,game over 217.5 + Karl-Anthony Towns 25+ pr,2,0.543,0.4237,2.36,2.48,2.23,-0.0566,1.036,2.10-2.50
+ATL @ NYK,game over 217.5 + Karl-Anthony Towns 25+ pr,2,0.543,0.4229,2.36,2.48,2.23,-0.0562,1.036,2.10-2.50
 ATL @ NYK,game over 217.5 + Mikal Bridges 10+ pr,2,0.5392,0.42,2.38,2.5,2.24,-0.0586,1.034,2.10-2.50
-ATL @ NYK,ATL +5.5 + Onyeka Okongwu 15+ pra,2,0.4544,0.4481,2.23,2.34,2.1,-0.0608,1.018,1.85-2.10
-ATL @ NYK,NYK win + Onyeka Okongwu 15+ pra,2,0.6012,0.5794,1.73,1.81,1.61,-0.0671,0.989,1.50-1.65
-ATL @ NYK,game over 217.5 + Onyeka Okongwu 15+ pra,2,0.5745,0.4493,2.23,2.34,2.07,-0.071,1.021,1.85-2.10
-ATL @ NYK,game over 217.5 + Karl-Anthony Towns 15+ pa,2,0.572,0.4498,2.22,2.33,2.06,-0.0727,1.021,1.85-2.10
-ATL @ NYK,Karl-Anthony Towns 10+ reb + Mikal Bridges 10+ pr + Onyeka Okongwu 15+ pra,3,0.6572,0.5647,1.77,1.86,1.51,-0.1477,1.009,1.50-1.65
+ATL @ NYK,NYK win + Onyeka Okongwu 15+ pra,2,0.6012,0.5768,1.73,1.82,1.62,-0.0661,0.989,1.50-1.65
+ATL @ NYK,game over 217.5 + Onyeka Okongwu 15+ pra,2,0.5745,0.4474,2.24,2.35,2.08,-0.07,1.021,1.85-2.10
+ATL @ NYK,game over 217.5 + Karl-Anthony Towns 15+ pa,2,0.572,0.4488,2.23,2.34,2.07,-0.0722,1.021,1.85-2.10
+ATL @ NYK,NYK win + Karl-Anthony Towns 25+ pr + Mikal Bridges 10+ pr,3,0.5025,0.458,2.18,2.29,2.02,-0.0734,1.038,1.85-2.10
+ATL @ NYK,Karl-Anthony Towns 10+ reb + Onyeka Okongwu 15+ pra + Mikal Bridges 10+ pr,3,0.6572,0.5622,1.78,1.87,1.52,-0.1469,1.009,1.50-1.65
 DEN @ TOR,DEN win + Cameron Johnson 10+ pa,2,0.5094,0.4852,2.06,2.16,2.0,-0.0303,1.027,1.85-2.10
 DEN @ TOR,DEN win + Christian Braun 10+ pa,2,0.498,0.4769,2.1,2.2,2.02,-0.035,1.024,1.85-2.10
 DEN @ TOR,DEN win + Nikola Jokic 1+ 3pm,2,0.4503,0.4174,2.4,2.52,2.31,-0.0355,1.015,2.10-2.50
@@ -92,15 +95,15 @@ NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 15+ pa,2,0.6716,0.5305,1.88,1.98,1.
 NOP @ POR,Sidy Cissoko 2+ ast + Jrue Holiday 20+ pra,2,0.6467,0.5089,1.96,2.06,1.83,-0.0711,1.001,1.65-1.85
 NOP @ POR,POR win + Yves Missi 5+ pa,2,0.5892,0.5971,1.67,1.76,1.53,-0.0875,0.985,1.50-1.65
 NOP @ POR,POR win + Toumani Camara 15+ pra + Jrue Holiday 15+ pra,3,0.5984,0.566,1.77,1.85,1.59,-0.0991,1.024,1.50-1.65
-LAC @ GSW,Brandon Ingram pra under 28.5 + Draymond Green 5+ pa,2,0.6334,0.471,2.12,2.23,2.0,-0.0589,1.0,1.85-2.10
-LAC @ GSW,Brandon Ingram pts under 19.5 + Draymond Green 5+ pa,2,0.6317,0.4771,2.1,2.2,1.96,-0.0625,1.001,1.85-2.10
-LAC @ GSW,Brandon Ingram pa under 23.5 + Draymond Green 5+ pa,2,0.6456,0.4862,2.06,2.16,1.93,-0.0631,0.999,1.85-2.10
+LAC @ GSW,Brandon Ingram pra under 28.5 + Draymond Green 5+ pa,2,0.6334,0.4714,2.12,2.23,2.0,-0.0591,1.0,1.85-2.10
+LAC @ GSW,Brandon Ingram pa under 23.5 + Draymond Green 5+ pa,2,0.6456,0.4808,2.08,2.18,1.96,-0.06,0.999,1.85-2.10
+LAC @ GSW,Brandon Ingram pr under 24.5 + Draymond Green 5+ pa,2,0.6203,0.4662,2.15,2.25,2.01,-0.0614,1.001,1.85-2.10
 LAC @ GSW,Brandon Ingram pra under 28.5 + Max Strus 5+ pa,2,0.5982,0.4428,2.26,2.37,2.11,-0.0648,0.993,2.10-2.50
-LAC @ GSW,Brandon Ingram pra under 28.5 + Rui Hachimura 1+ 3pm,2,0.5649,0.4288,2.33,2.45,2.17,-0.0684,0.995,2.10-2.50
-LAC @ GSW,Charles Bassey pr under 18.5 + Max Strus 5+ pa,2,0.5519,0.4277,2.34,2.46,2.17,-0.0722,0.998,2.10-2.50
-LAC @ GSW,GSW win + Draymond Green 5+ pa,2,0.571,0.5241,1.91,2.0,1.76,-0.078,1.005,1.65-1.85
-LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Draymond Green 5+ pa,2,0.6574,0.5273,1.9,1.99,1.75,-0.0788,1.0,1.65-1.85
-LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Max Strus 5+ pa,2,0.6222,0.4967,2.01,2.11,1.85,-0.0826,0.995,1.65-1.85
+LAC @ GSW,game over 215.5 + Max Strus 5+ pa,2,0.5653,0.4421,2.26,2.38,2.11,-0.0663,1.016,2.10-2.50
+LAC @ GSW,Brandon Ingram pr under 24.5 + Max Strus 5+ pa,2,0.5859,0.4379,2.28,2.4,2.13,-0.0671,0.993,2.10-2.50
+LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Draymond Green 5+ pa,2,0.6574,0.521,1.92,2.02,1.77,-0.0757,1.0,1.65-1.85
+LAC @ GSW,Brandon Ingram ra under 9.5 + Draymond Green 5+ pa,2,0.6372,0.5175,1.93,2.03,1.78,-0.0767,1.003,1.65-1.85
+LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Rui Hachimura 10+ pr,2,0.6365,0.5184,1.93,2.03,1.77,-0.0824,0.999,1.65-1.85
 MIN @ SAC,SAC +8.5 + Domantas Sabonis 15+ pa,2,0.4098,0.4007,2.5,2.62,2.43,-0.0249,1.051,2.10-2.50
 MIN @ SAC,SAC +8.5 + Domantas Sabonis 10+ pts,2,0.4155,0.4066,2.46,2.58,2.36,-0.0386,1.037,2.10-2.50
 MIN @ SAC,Trey Lyles 12+ pr + MIN win,2,0.4711,0.4066,2.46,2.58,2.35,-0.0451,1.025,2.10-2.50
