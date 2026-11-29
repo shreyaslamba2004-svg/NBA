@@ -1,13 +1,13 @@
 game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,market_source,p_over_blend
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,14.5,False,0.7239,0.7061,est,0.7093
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,15.5,False,0.6706,0.651,est,0.6545
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,16.5,False,0.617,0.5961,est,0.5999
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,17.5,False,0.5668,0.5452,est,0.5491
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,18.5,True,0.5166,0.4948,book,0.4988
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,19.5,False,0.4651,0.4434,est,0.4474
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,20.5,False,0.4188,0.3977,est,0.4015
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,21.5,False,0.3738,0.3536,est,0.3572
-401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,22.5,False,0.3333,0.3142,est,0.3177
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,14.5,False,0.7239,0.7127,est,0.7148
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,15.5,False,0.6706,0.6583,est,0.6605
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,16.5,False,0.617,0.6039,est,0.6063
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,17.5,False,0.5668,0.5532,est,0.5557
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,18.5,True,0.5166,0.5029,book,0.5054
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,19.5,False,0.4651,0.4514,est,0.4539
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,20.5,False,0.4188,0.4055,est,0.4079
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,21.5,False,0.3738,0.361,est,0.3633
+401910048,IND @ CHI,CHI,1641824,Matas Buzelis,pts,22.5,False,0.3333,0.3212,est,0.3234
 401910048,IND @ CHI,CHI,1641824,Matas Buzelis,reb,2.5,False,0.9294,0.8776,book,0.887
 401910048,IND @ CHI,CHI,1641824,Matas Buzelis,reb,3.5,False,0.8475,0.7912,book,0.8014
 401910048,IND @ CHI,CHI,1641824,Matas Buzelis,reb,4.5,False,0.7242,0.6652,book,0.6759
@@ -66,15 +66,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,CHI,1641824,Matas Buzelis,ra,8.5,False,0.5064,0.4358,est,0.4486
 401910048,IND @ CHI,CHI,1641824,Matas Buzelis,ra,9.5,False,0.3938,0.3285,est,0.3403
 401910048,IND @ CHI,CHI,1641824,Matas Buzelis,ra,10.5,False,0.2919,0.2369,est,0.2468
+401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,4.5,False,0.9188,0.8611,est,0.8715
 401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,5.5,False,0.8664,0.7821,book,0.7974
-401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,6.5,False,0.8033,0.7418,est,0.7529
+401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,6.5,False,0.8033,0.691,est,0.7113
 401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,7.5,False,0.7313,0.6425,book,0.6586
-401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,8.5,False,0.6554,0.5722,est,0.5873
-401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,9.5,True,0.5748,0.4874,book,0.5032
-401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,10.5,False,0.4972,0.4103,est,0.426
+401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,8.5,True,0.6554,0.5101,book,0.5364
+401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,9.5,False,0.5748,0.4836,book,0.5001
+401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,10.5,False,0.4972,0.3513,est,0.3777
 401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,11.5,False,0.4221,0.3411,book,0.3558
-401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,12.5,False,0.3558,0.2798,est,0.2935
-401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,13.5,False,0.2935,0.2261,est,0.2383
+401910048,IND @ CHI,CHI,1629651,Nic Claxton,pts,12.5,False,0.3558,0.2322,est,0.2546
 401910048,IND @ CHI,CHI,1629651,Nic Claxton,reb,2.5,False,0.9386,0.8739,book,0.8856
 401910048,IND @ CHI,CHI,1629651,Nic Claxton,reb,3.5,False,0.8661,0.7865,book,0.8009
 401910048,IND @ CHI,CHI,1629651,Nic Claxton,reb,4.5,False,0.7654,0.6691,book,0.6865
@@ -325,15 +325,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,CHI,1641722,Jordan Hawkins,ra,5.5,False,0.2553,,model only,0.2553
 401910048,IND @ CHI,CHI,1641722,Jordan Hawkins,ra,6.5,False,0.1601,,model only,0.1601
 401910048,IND @ CHI,CHI,1641722,Jordan Hawkins,ra,7.5,False,0.0929,,model only,0.0929
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,11.5,False,0.6662,0.7225,est,0.7123
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,12.5,False,0.6026,0.6641,est,0.653
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,13.5,False,0.5396,0.6045,est,0.5927
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,14.5,False,0.4776,0.5439,est,0.5319
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,15.5,True,0.4206,0.4863,book,0.4744
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,16.5,False,0.3675,0.431,est,0.4195
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,17.5,False,0.3175,0.3775,est,0.3667
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,18.5,False,0.2765,0.3326,est,0.3224
-401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,19.5,False,0.2336,0.2844,est,0.2752
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,10.5,False,0.7256,0.7438,est,0.7405
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,11.5,False,0.6662,0.6867,est,0.683
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,12.5,False,0.6026,0.6247,est,0.6207
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,13.5,False,0.5396,0.5627,est,0.5585
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,14.5,True,0.4776,0.501,book,0.4968
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,15.5,False,0.4206,0.4892,book,0.4768
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,16.5,False,0.3675,0.3894,est,0.3855
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,17.5,False,0.3175,0.338,est,0.3343
+401910048,IND @ CHI,CHI,1627741,Buddy Hield,pts,18.5,False,0.2765,0.2956,est,0.2921
 401910048,IND @ CHI,CHI,1627741,Buddy Hield,reb,0.5,False,0.9751,0.9729,est,0.9733
 401910048,IND @ CHI,CHI,1627741,Buddy Hield,reb,1.5,False,0.8953,0.8871,est,0.8885
 401910048,IND @ CHI,CHI,1627741,Buddy Hield,reb,2.5,False,0.7535,0.7246,book,0.7298
@@ -393,15 +393,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,CHI,1627741,Buddy Hield,ra,8.5,False,0.3077,0.3403,est,0.3344
 401910048,IND @ CHI,CHI,1627741,Buddy Hield,ra,9.5,False,0.2173,0.2438,est,0.239
 401910048,IND @ CHI,CHI,1627741,Buddy Hield,ra,10.5,False,0.145,0.1645,est,0.161
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,11.5,False,0.6254,0.7209,est,0.7036
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,12.5,False,0.5629,0.6657,est,0.6471
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,13.5,False,0.5019,0.6092,est,0.5898
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,14.5,False,0.4435,0.552,est,0.5324
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,15.5,True,0.3907,0.4979,book,0.4785
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,16.5,False,0.3404,0.4439,est,0.4252
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,17.5,False,0.2957,0.3937,est,0.3759
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,18.5,False,0.2538,0.3447,est,0.3282
-401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,19.5,False,0.2144,0.2968,est,0.2819
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,11.5,False,0.6254,0.7217,est,0.7043
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,12.5,False,0.5629,0.6667,est,0.6479
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,13.5,False,0.5019,0.6102,est,0.5906
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,14.5,False,0.4435,0.5217,book,0.5075
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,15.5,True,0.3907,0.499,book,0.4794
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,16.5,False,0.3404,0.4929,book,0.4653
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,17.5,False,0.2957,0.3947,est,0.3768
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,18.5,False,0.2538,0.3457,est,0.329
+401910048,IND @ CHI,CHI,1630200,Tre Jones,pts,19.5,False,0.2144,0.2977,est,0.2826
 401910048,IND @ CHI,CHI,1630200,Tre Jones,reb,0.5,False,0.9381,0.9647,est,0.9599
 401910048,IND @ CHI,CHI,1630200,Tre Jones,reb,1.5,False,0.792,0.8731,est,0.8584
 401910048,IND @ CHI,CHI,1630200,Tre Jones,reb,2.5,False,0.5907,0.7142,book,0.6919
@@ -590,15 +590,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,CHI,1630171,Isaac Okoro,ra,6.5,False,0.4402,0.3945,est,0.4028
 401910048,IND @ CHI,CHI,1630171,Isaac Okoro,ra,7.5,False,0.3123,0.2734,est,0.2805
 401910048,IND @ CHI,CHI,1630171,Isaac Okoro,ra,8.5,False,0.211,0.1814,est,0.1868
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,10.5,False,0.7868,0.7347,est,0.7442
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,9.5,False,0.8373,0.7495,book,0.7654
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,10.5,False,0.7868,0.6998,est,0.7155
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,11.5,False,0.7321,0.647,book,0.6624
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,12.5,False,0.6752,0.6095,est,0.6214
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,13.5,False,0.6138,0.544,est,0.5566
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,14.5,True,0.5535,0.482,book,0.4949
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,15.5,False,0.497,0.4259,est,0.4388
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,16.5,False,0.4436,0.3745,est,0.387
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,12.5,False,0.6752,0.5678,est,0.5872
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,13.5,True,0.6138,0.501,book,0.5214
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,14.5,False,0.5535,0.4826,book,0.4954
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,15.5,False,0.497,0.3844,est,0.4048
+401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,16.5,False,0.4436,0.335,est,0.3547
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,17.5,False,0.3901,0.3245,book,0.3364
-401910048,IND @ CHI,CHI,1630188,Jalen Smith,pts,18.5,False,0.3414,0.2801,est,0.2912
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,reb,4.5,False,0.9002,0.8233,book,0.8372
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,reb,5.5,False,0.8256,0.7357,book,0.752
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,reb,6.5,False,0.7321,0.6302,book,0.6486
@@ -656,15 +656,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,ra,10.5,False,0.5605,0.4351,est,0.4578
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,ra,11.5,False,0.4663,0.3454,est,0.3673
 401910048,IND @ CHI,CHI,1630188,Jalen Smith,ra,12.5,False,0.378,0.2685,est,0.2883
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,2.5,False,0.9445,0.9021,est,0.9097
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,3.5,False,0.8917,0.8168,est,0.8304
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,4.5,False,0.8227,0.7153,est,0.7347
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,5.5,False,0.7396,0.606,est,0.6302
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,6.5,True,0.6486,0.4999,book,0.5268
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,7.5,False,0.5567,0.4048,est,0.4323
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,8.5,False,0.4664,0.3212,est,0.3475
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,9.5,False,0.3857,0.2538,est,0.2777
-401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,10.5,False,0.3141,0.1987,est,0.2196
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,2.5,False,0.9445,0.9014,est,0.9092
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,3.5,False,0.8917,0.8157,est,0.8294
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,4.5,False,0.8227,0.7137,est,0.7334
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,5.5,False,0.7396,0.6042,est,0.6287
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,6.5,True,0.6486,0.498,book,0.5253
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,7.5,False,0.5567,0.403,est,0.4308
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,8.5,False,0.4664,0.3196,est,0.3461
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,9.5,False,0.3857,0.2523,est,0.2765
+401910048,IND @ CHI,CHI,1630172,Patrick Williams,pts,10.5,False,0.3141,0.1975,est,0.2186
 401910048,IND @ CHI,CHI,1630172,Patrick Williams,reb,0.5,False,0.9488,0.9404,est,0.9419
 401910048,IND @ CHI,CHI,1630172,Patrick Williams,reb,1.5,False,0.8231,0.7985,est,0.803
 401910048,IND @ CHI,CHI,1630172,Patrick Williams,reb,2.5,False,0.6479,0.6032,book,0.6113
@@ -788,15 +788,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1630643,Jay Huff,ra,5.5,False,0.2553,,model only,0.2553
 401910048,IND @ CHI,IND,1630643,Jay Huff,ra,6.5,False,0.165,,model only,0.165
 401910048,IND @ CHI,IND,1630643,Jay Huff,ra,7.5,False,0.098,,model only,0.098
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,4.5,False,0.7738,,model only,0.7738
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,5.5,False,0.6871,,model only,0.6871
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,6.5,False,0.6023,,model only,0.6023
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,7.5,False,0.5213,,model only,0.5213
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,8.5,False,0.4439,,model only,0.4439
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,9.5,False,0.3724,,model only,0.3724
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,10.5,False,0.3051,,model only,0.3051
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,11.5,False,0.2489,,model only,0.2489
-401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,12.5,False,0.2002,,model only,0.2002
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,3.5,False,0.8475,0.8532,est,0.8522
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,4.5,False,0.7738,0.7815,est,0.7801
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,5.5,False,0.6871,0.6966,est,0.6949
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,6.5,False,0.6023,0.613,est,0.6111
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,7.5,True,0.5213,0.5325,book,0.5305
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,8.5,False,0.4439,0.4551,est,0.453
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,9.5,False,0.3724,0.383,est,0.3811
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,10.5,False,0.3051,0.3147,est,0.3129
+401910048,IND @ CHI,IND,204456,T.J. McConnell,pts,11.5,False,0.2489,0.2574,est,0.2559
 401910048,IND @ CHI,IND,204456,T.J. McConnell,reb,0.5,False,0.8573,,model only,0.8573
 401910048,IND @ CHI,IND,204456,T.J. McConnell,reb,1.5,False,0.6232,,model only,0.6232
 401910048,IND @ CHI,IND,204456,T.J. McConnell,reb,2.5,False,0.4036,,model only,0.4036
@@ -855,13 +855,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,204456,T.J. McConnell,ra,9.5,False,0.2766,,model only,0.2766
 401910048,IND @ CHI,IND,204456,T.J. McConnell,ra,10.5,False,0.2084,,model only,0.2084
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,11.5,False,0.7714,0.7222,book,0.7311
-401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,12.5,False,0.7174,0.6943,est,0.6985
-401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,13.5,False,0.6604,0.6351,est,0.6396
+401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,12.5,False,0.7174,0.6938,est,0.6981
+401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,13.5,False,0.6604,0.6345,est,0.6392
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,14.5,False,0.6008,0.5695,book,0.5752
-401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,15.5,True,0.5384,0.5107,book,0.5157
-401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,16.5,False,0.4814,0.4537,est,0.4587
+401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,15.5,True,0.5384,0.5101,book,0.5152
+401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,16.5,False,0.4814,0.4733,book,0.4748
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,17.5,False,0.4242,0.4046,book,0.4081
-401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,18.5,False,0.3741,0.3485,est,0.3531
+401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,18.5,False,0.3741,0.3479,est,0.3527
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,pts,19.5,False,0.3257,0.3074,book,0.3107
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,reb,0.5,False,0.9466,0.9407,est,0.9418
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,reb,1.5,False,0.7998,0.7813,est,0.7847
@@ -922,14 +922,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,ra,12.5,False,0.3563,0.3323,est,0.3366
 401910048,IND @ CHI,IND,1629614,Andrew Nembhard,ra,13.5,False,0.2716,0.2511,est,0.2548
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,7.5,False,0.8413,0.7362,book,0.7552
-401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,8.5,False,0.7801,0.7192,est,0.7302
+401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,8.5,False,0.7801,0.7313,est,0.7402
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,9.5,False,0.7107,0.6134,book,0.631
-401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,10.5,False,0.6398,0.5618,est,0.5759
-401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,11.5,True,0.5705,0.4895,book,0.5042
-401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,12.5,False,0.5018,0.421,est,0.4357
-401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,13.5,False,0.4327,0.3551,est,0.3691
+401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,10.5,False,0.6398,0.5767,est,0.5881
+401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,11.5,True,0.5705,0.5047,book,0.5166
+401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,12.5,False,0.5018,0.491,book,0.493
+401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,13.5,False,0.4327,0.3691,est,0.3806
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,14.5,False,0.3719,0.3157,book,0.3259
-401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,15.5,False,0.3197,0.2533,est,0.2653
+401910048,IND @ CHI,IND,1630174,Aaron Nesmith,pts,15.5,False,0.3197,0.265,est,0.2749
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,reb,0.5,False,0.9777,0.9696,est,0.9711
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,reb,1.5,False,0.9011,0.8692,est,0.8749
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,reb,2.5,False,0.7625,0.6873,book,0.7009
@@ -987,15 +987,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,ra,6.5,False,0.453,0.3652,est,0.3811
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,ra,7.5,False,0.3252,0.2508,est,0.2643
 401910048,IND @ CHI,IND,1630174,Aaron Nesmith,ra,8.5,False,0.2188,0.1629,est,0.173
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,8.5,False,0.7302,0.7796,est,0.7706
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,9.5,False,0.6606,0.7178,est,0.7074
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,10.5,False,0.5884,0.6513,est,0.64
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,11.5,False,0.5171,0.5833,est,0.5713
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,12.5,True,0.4469,0.5136,book,0.5015
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,13.5,False,0.3836,0.4485,est,0.4367
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,14.5,False,0.3253,0.3865,est,0.3754
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,15.5,False,0.2768,0.3334,est,0.3231
-401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,16.5,False,0.2304,0.2812,est,0.272
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,9.5,False,0.6606,0.7497,est,0.7336
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,10.5,False,0.5884,0.6875,est,0.6696
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,11.5,False,0.5171,0.6224,est,0.6033
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,12.5,False,0.4469,0.5136,book,0.5015
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,13.5,True,0.3836,0.4892,book,0.4701
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,14.5,False,0.3253,0.4259,est,0.4077
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,15.5,False,0.2768,0.3707,est,0.3537
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,16.5,False,0.2304,0.3154,est,0.3
+401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,pts,17.5,False,0.1887,0.2636,est,0.2501
 401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,reb,1.5,False,0.8967,0.9026,est,0.9015
 401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,reb,2.5,False,0.7535,0.7431,book,0.745
 401910048,IND @ CHI,IND,1626162,Kelly Oubre Jr.,reb,3.5,False,0.5708,0.5792,book,0.5777
@@ -1121,15 +1121,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1627783,Pascal Siakam,ra,11.5,False,0.3403,0.3494,est,0.3477
 401910048,IND @ CHI,IND,1627783,Pascal Siakam,ra,12.5,False,0.2549,0.2626,est,0.2612
 401910048,IND @ CHI,IND,1627783,Pascal Siakam,ra,13.5,False,0.1845,0.1906,est,0.1895
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,1.5,False,0.9119,,model only,0.9119
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,2.5,False,0.814,,model only,0.814
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,3.5,False,0.6994,,model only,0.6994
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,4.5,False,0.5816,,model only,0.5816
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,5.5,False,0.4654,,model only,0.4654
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,6.5,False,0.3632,,model only,0.3632
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,7.5,False,0.2736,,model only,0.2736
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,8.5,False,0.2029,,model only,0.2029
-401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,9.5,False,0.1469,,model only,0.1469
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,0.5,False,0.9744,0.969,est,0.97
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,1.5,False,0.9119,0.8947,est,0.8978
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,2.5,False,0.814,0.7823,est,0.7881
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,3.5,False,0.6994,0.6565,est,0.6643
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,4.5,True,0.5816,0.5331,book,0.5419
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,5.5,False,0.4654,0.4169,est,0.4257
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,6.5,False,0.3632,0.319,est,0.327
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,7.5,False,0.2736,0.2363,est,0.243
+401910048,IND @ CHI,IND,1641771,Jalen Slawson,pts,8.5,False,0.2029,0.1729,est,0.1783
 401910048,IND @ CHI,IND,1641771,Jalen Slawson,reb,1.5,False,0.8598,,model only,0.8598
 401910048,IND @ CHI,IND,1641771,Jalen Slawson,reb,2.5,False,0.7173,,model only,0.7173
 401910048,IND @ CHI,IND,1641771,Jalen Slawson,reb,3.5,False,0.5535,,model only,0.5535
@@ -1188,15 +1188,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1641771,Jalen Slawson,ra,7.5,False,0.2993,,model only,0.2993
 401910048,IND @ CHI,IND,1641771,Jalen Slawson,ra,8.5,False,0.2156,,model only,0.2156
 401910048,IND @ CHI,IND,1641771,Jalen Slawson,ra,9.5,False,0.1452,,model only,0.1452
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,2.5,False,0.8705,,model only,0.8705
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,3.5,False,0.7747,,model only,0.7747
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,4.5,False,0.6609,,model only,0.6609
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,5.5,False,0.5501,,model only,0.5501
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,6.5,False,0.4428,,model only,0.4428
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,7.5,False,0.3466,,model only,0.3466
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,8.5,False,0.2657,,model only,0.2657
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,9.5,False,0.1986,,model only,0.1986
-401910048,IND @ CHI,IND,905105854,Braden Smith,pts,10.5,False,0.1451,,model only,0.1451
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,1.5,False,0.9443,0.9345,est,0.9363
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,2.5,False,0.8705,0.8497,est,0.8535
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,3.5,False,0.7747,0.7431,est,0.7488
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,4.5,False,0.6609,0.6212,est,0.6284
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,5.5,True,0.5501,0.5071,book,0.5149
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,6.5,False,0.4428,0.4007,est,0.4083
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,7.5,False,0.3466,0.3085,est,0.3154
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,8.5,False,0.2657,0.2334,est,0.2392
+401910048,IND @ CHI,IND,905105854,Braden Smith,pts,9.5,False,0.1986,0.1725,est,0.1772
 401910048,IND @ CHI,IND,905105854,Braden Smith,reb,0.5,False,0.8559,,model only,0.8559
 401910048,IND @ CHI,IND,905105854,Braden Smith,reb,1.5,False,0.6024,,model only,0.6024
 401910048,IND @ CHI,IND,905105854,Braden Smith,reb,2.5,False,0.3625,,model only,0.3625
@@ -1254,15 +1254,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,905105854,Braden Smith,ra,7.5,False,0.2806,,model only,0.2806
 401910048,IND @ CHI,IND,905105854,Braden Smith,ra,8.5,False,0.194,,model only,0.194
 401910048,IND @ CHI,IND,905105854,Braden Smith,ra,9.5,False,0.1283,,model only,0.1283
-401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,6.5,False,0.8359,0.8076,est,0.8128
 401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,7.5,False,0.7739,0.7061,book,0.7184
-401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,8.5,False,0.7091,0.6676,est,0.6752
+401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,8.5,False,0.7091,0.6986,est,0.7005
 401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,9.5,False,0.6394,0.5845,book,0.5944
-401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,10.5,True,0.57,0.522,book,0.5307
-401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,11.5,False,0.5021,0.4627,book,0.4698
-401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,12.5,False,0.4373,0.3904,est,0.3989
-401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,13.5,False,0.3778,0.3334,est,0.3415
+401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,10.5,False,0.57,0.522,book,0.5307
+401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,11.5,True,0.5021,0.4895,book,0.4918
+401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,12.5,False,0.4373,0.425,est,0.4272
+401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,13.5,False,0.3778,0.366,est,0.3681
 401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,14.5,False,0.3242,0.3005,book,0.3048
+401910048,IND @ CHI,IND,1630167,Obi Toppin,pts,15.5,False,0.2759,0.266,est,0.2678
 401910048,IND @ CHI,IND,1630167,Obi Toppin,reb,1.5,False,0.8949,0.8927,est,0.8931
 401910048,IND @ CHI,IND,1630167,Obi Toppin,reb,2.5,False,0.7644,0.7462,book,0.7495
 401910048,IND @ CHI,IND,1630167,Obi Toppin,reb,3.5,False,0.6077,0.5947,book,0.5971
@@ -1320,15 +1320,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1630167,Obi Toppin,ra,7.5,False,0.3326,,model only,0.3326
 401910048,IND @ CHI,IND,1630167,Obi Toppin,ra,8.5,False,0.238,,model only,0.238
 401910048,IND @ CHI,IND,1630167,Obi Toppin,ra,9.5,False,0.1631,,model only,0.1631
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,2.5,False,0.8517,,model only,0.8517
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,3.5,False,0.7625,,model only,0.7625
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,4.5,False,0.6603,,model only,0.6603
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,5.5,False,0.5562,,model only,0.5562
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,6.5,False,0.4587,,model only,0.4587
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,7.5,False,0.3696,,model only,0.3696
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,8.5,False,0.2882,,model only,0.2882
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,9.5,False,0.2247,,model only,0.2247
-401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,10.5,False,0.171,,model only,0.171
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,1.5,False,0.9264,0.9025,est,0.9068
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,2.5,False,0.8517,0.8086,est,0.8164
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,3.5,False,0.7625,0.7025,est,0.7134
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,4.5,False,0.6603,0.5885,est,0.6015
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,5.5,True,0.5562,0.4797,book,0.4936
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,6.5,False,0.4587,0.384,est,0.3975
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,7.5,False,0.3696,0.3013,est,0.3136
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,8.5,False,0.2882,0.2295,est,0.2401
+401910048,IND @ CHI,IND,1641716,Jarace Walker,pts,9.5,False,0.2247,0.1757,est,0.1846
 401910048,IND @ CHI,IND,1641716,Jarace Walker,reb,0.5,False,0.9377,,model only,0.9377
 401910048,IND @ CHI,IND,1641716,Jarace Walker,reb,1.5,False,0.8185,,model only,0.8185
 401910048,IND @ CHI,IND,1641716,Jarace Walker,reb,2.5,False,0.6564,,model only,0.6564
@@ -1386,15 +1386,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1641716,Jarace Walker,ra,6.5,False,0.3524,,model only,0.3524
 401910048,IND @ CHI,IND,1641716,Jarace Walker,ra,7.5,False,0.255,,model only,0.255
 401910048,IND @ CHI,IND,1641716,Jarace Walker,ra,8.5,False,0.1762,,model only,0.1762
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,9.5,False,0.6867,0.7423,est,0.7322
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,10.5,False,0.614,0.6764,est,0.6651
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,11.5,False,0.5414,0.608,est,0.596
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,12.5,False,0.4723,0.5404,est,0.5281
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,13.5,True,0.407,0.4742,book,0.462
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,14.5,False,0.3475,0.4116,est,0.4
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,15.5,False,0.295,0.3547,est,0.3439
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,16.5,False,0.247,0.3012,est,0.2914
-401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,17.5,False,0.202,0.2495,est,0.2409
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,9.5,False,0.6867,0.7555,est,0.7431
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,10.5,False,0.614,0.6917,est,0.6776
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,11.5,False,0.5414,0.6247,est,0.6096
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,12.5,False,0.4723,0.5579,est,0.5424
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,13.5,True,0.407,0.4918,book,0.4765
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,14.5,False,0.3475,0.4288,est,0.4141
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,15.5,False,0.295,0.371,est,0.3573
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,16.5,False,0.247,0.3162,est,0.3037
+401910048,IND @ CHI,IND,1627826,Ivica Zubac,pts,17.5,False,0.202,0.263,est,0.2519
 401910048,IND @ CHI,IND,1627826,Ivica Zubac,reb,7.5,False,0.7779,0.7446,book,0.7506
 401910048,IND @ CHI,IND,1627826,Ivica Zubac,reb,8.5,False,0.6919,0.6548,book,0.6615
 401910048,IND @ CHI,IND,1627826,Ivica Zubac,reb,9.5,False,0.599,0.5547,book,0.5627
@@ -1451,15 +1451,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910048,IND @ CHI,IND,1627826,Ivica Zubac,ra,13.5,False,0.3982,0.3726,est,0.3772
 401910048,IND @ CHI,IND,1627826,Ivica Zubac,ra,14.5,False,0.3191,0.2961,est,0.3003
 401910048,IND @ CHI,IND,1627826,Ivica Zubac,ra,15.5,False,0.2523,0.2325,est,0.2361
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,8.5,False,0.6666,0.7534,est,0.7377
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,9.5,False,0.5864,0.6842,est,0.6665
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,10.5,False,0.5089,0.6128,est,0.594
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,11.5,False,0.4343,0.5398,est,0.5207
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,12.5,True,0.3669,0.4696,book,0.451
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,13.5,False,0.3063,0.4029,est,0.3854
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,14.5,False,0.2521,0.3399,est,0.324
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,15.5,False,0.2067,0.2848,est,0.2706
-401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,16.5,False,0.1661,0.2334,est,0.2212
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,7.5,False,0.7421,0.7961,est,0.7863
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,8.5,False,0.6666,0.7306,est,0.719
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,9.5,False,0.5864,0.6579,est,0.645
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,10.5,False,0.5089,0.5843,est,0.5706
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,11.5,True,0.4343,0.5101,book,0.4964
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,12.5,False,0.3669,0.4696,book,0.451
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,13.5,False,0.3063,0.3746,est,0.3622
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,14.5,False,0.2521,0.3137,est,0.3026
+401910049,OKC @ MIL,MIL,905164559,Nate Ament,pts,15.5,False,0.2067,0.2611,est,0.2513
 401910049,OKC @ MIL,MIL,905164559,Nate Ament,reb,1.5,False,0.9261,0.93,est,0.9293
 401910049,OKC @ MIL,MIL,905164559,Nate Ament,reb,2.5,False,0.8172,0.8005,book,0.8035
 401910049,OKC @ MIL,MIL,905164559,Nate Ament,reb,3.5,False,0.6639,0.6621,book,0.6624
@@ -1516,15 +1516,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,905164559,Nate Ament,ra,7.5,False,0.3002,,model only,0.3002
 401910049,OKC @ MIL,MIL,905164559,Nate Ament,ra,8.5,False,0.203,,model only,0.203
 401910049,OKC @ MIL,MIL,905164559,Nate Ament,ra,9.5,False,0.1294,,model only,0.1294
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,11.5,False,0.7139,0.7471,est,0.7411
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,12.5,False,0.6523,0.6894,est,0.6827
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,13.5,False,0.5904,0.6305,est,0.6232
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,14.5,False,0.5276,0.5693,est,0.5618
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,15.5,True,0.4686,0.5107,book,0.5031
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,16.5,False,0.4156,0.457,est,0.4496
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,17.5,False,0.3627,0.4025,est,0.3953
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,18.5,False,0.3158,0.3533,est,0.3465
-401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,19.5,False,0.2746,0.3094,est,0.3031
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,11.5,False,0.7139,0.7429,est,0.7377
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,12.5,False,0.6523,0.6847,est,0.6788
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,13.5,False,0.5904,0.6253,est,0.619
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,14.5,False,0.5276,0.5639,est,0.5574
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,15.5,True,0.4686,0.5052,book,0.4986
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,16.5,False,0.4156,0.4516,est,0.4451
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,17.5,False,0.3627,0.3972,est,0.391
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,18.5,False,0.3158,0.3483,est,0.3424
+401910049,OKC @ MIL,MIL,905082206,Brayden Burries,pts,19.5,False,0.2746,0.3047,est,0.2993
 401910049,OKC @ MIL,MIL,905082206,Brayden Burries,reb,3.5,False,0.8609,0.8132,book,0.8218
 401910049,OKC @ MIL,MIL,905082206,Brayden Burries,reb,4.5,False,0.7522,0.7027,book,0.7117
 401910049,OKC @ MIL,MIL,905082206,Brayden Burries,reb,5.5,False,0.6226,0.5681,book,0.578
@@ -1584,15 +1584,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,905082206,Brayden Burries,ra,10.5,False,0.464,0.4142,est,0.4232
 401910049,OKC @ MIL,MIL,905082206,Brayden Burries,ra,11.5,False,0.3702,0.3244,est,0.3327
 401910049,OKC @ MIL,MIL,905082206,Brayden Burries,ra,12.5,False,0.2864,0.2468,est,0.254
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,3.5,False,0.8368,,model only,0.8368
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,4.5,False,0.7515,,model only,0.7515
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,5.5,False,0.6562,,model only,0.6562
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,6.5,False,0.5577,,model only,0.5577
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,7.5,False,0.4619,,model only,0.4619
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,8.5,False,0.3729,,model only,0.3729
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,9.5,False,0.299,,model only,0.299
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,10.5,False,0.2388,,model only,0.2388
-401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,11.5,False,0.1866,,model only,0.1866
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,3.5,False,0.8368,0.8531,est,0.8502
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,4.5,False,0.7515,0.774,est,0.77
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,5.5,False,0.6562,0.6837,est,0.6787
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,6.5,False,0.5577,0.5881,est,0.5826
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,7.5,True,0.4619,0.4929,book,0.4873
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,8.5,False,0.3729,0.4024,est,0.3971
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,9.5,False,0.299,0.3257,est,0.3209
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,10.5,False,0.2388,0.2621,est,0.2579
+401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,pts,11.5,False,0.1866,0.2062,est,0.2027
 401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,reb,0.5,False,0.9259,,model only,0.9259
 401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,reb,1.5,False,0.7705,,model only,0.7705
 401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,reb,2.5,False,0.5778,,model only,0.5778
@@ -1650,15 +1650,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,ra,6.5,False,0.3272,,model only,0.3272
 401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,ra,7.5,False,0.2243,,model only,0.2243
 401910049,OKC @ MIL,MIL,1631172,Ousmane Dieng,ra,8.5,False,0.1491,,model only,0.1491
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,3.5,False,0.8502,,model only,0.8502
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,4.5,False,0.7639,,model only,0.7639
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,5.5,False,0.6705,,model only,0.6705
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,6.5,False,0.573,,model only,0.573
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,7.5,False,0.4767,,model only,0.4767
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,8.5,False,0.3921,,model only,0.3921
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,9.5,False,0.3145,,model only,0.3145
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,10.5,False,0.2496,,model only,0.2496
-401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,11.5,False,0.1966,,model only,0.1966
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,3.5,False,0.8502,0.8711,est,0.8673
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,4.5,False,0.7639,0.7939,est,0.7885
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,5.5,False,0.6705,0.7078,est,0.7011
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,6.5,False,0.573,0.615,est,0.6074
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,7.5,True,0.4767,0.5203,book,0.5124
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,8.5,False,0.3921,0.4343,est,0.4267
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,9.5,False,0.3145,0.3532,est,0.3462
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,10.5,False,0.2496,0.2836,est,0.2774
+401910049,OKC @ MIL,MIL,1631260,AJ Green,pts,11.5,False,0.1966,0.2256,est,0.2204
 401910049,OKC @ MIL,MIL,1631260,AJ Green,reb,0.5,False,0.8347,,model only,0.8347
 401910049,OKC @ MIL,MIL,1631260,AJ Green,reb,1.5,False,0.5612,,model only,0.5612
 401910049,OKC @ MIL,MIL,1631260,AJ Green,reb,2.5,False,0.3216,,model only,0.3216
@@ -1910,15 +1910,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,1631250,Pete Nance,ra,6.5,False,0.2727,,model only,0.2727
 401910049,OKC @ MIL,MIL,1631250,Pete Nance,ra,7.5,False,0.1791,,model only,0.1791
 401910049,OKC @ MIL,MIL,1631250,Pete Nance,ra,8.5,False,0.1102,,model only,0.1102
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,11.5,False,0.7172,0.7146,est,0.7151
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,12.5,False,0.6617,0.6588,est,0.6594
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,13.5,False,0.6012,0.5981,est,0.5986
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,14.5,False,0.5408,0.5376,est,0.5382
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,15.5,True,0.4852,0.482,book,0.4826
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,16.5,False,0.4294,0.4262,est,0.4268
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,17.5,False,0.3762,0.3731,est,0.3737
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,18.5,False,0.3303,0.3275,est,0.328
-401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,19.5,False,0.2836,0.281,est,0.2815
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,11.5,False,0.7172,0.7311,est,0.7286
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,12.5,False,0.6617,0.6771,est,0.6743
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,13.5,False,0.6012,0.6177,est,0.6147
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,14.5,False,0.5408,0.558,est,0.5549
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,15.5,True,0.4852,0.5026,book,0.4995
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,16.5,False,0.4294,0.4799,book,0.4708
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,17.5,False,0.3762,0.3926,est,0.3896
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,18.5,False,0.3303,0.3459,est,0.3431
+401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,pts,19.5,False,0.2836,0.2979,est,0.2953
 401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,reb,1.5,False,0.9346,0.9268,est,0.9282
 401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,reb,2.5,False,0.8289,0.7637,book,0.7755
 401910049,OKC @ MIL,MIL,1631157,Ryan Rollins,reb,3.5,False,0.6815,0.6292,book,0.6387
@@ -2105,15 +2105,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,1630579,Jericho Sims,ra,6.5,False,0.2824,,model only,0.2824
 401910049,OKC @ MIL,MIL,1630579,Jericho Sims,ra,7.5,False,0.1981,,model only,0.1981
 401910049,OKC @ MIL,MIL,1630579,Jericho Sims,ra,8.5,False,0.1388,,model only,0.1388
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,3.5,False,0.8283,,model only,0.8283
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,4.5,False,0.7464,,model only,0.7464
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,5.5,False,0.65,,model only,0.65
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,6.5,False,0.5565,,model only,0.5565
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,7.5,False,0.4712,,model only,0.4712
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,8.5,False,0.3873,,model only,0.3873
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,9.5,False,0.3111,,model only,0.3111
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,10.5,False,0.2479,,model only,0.2479
-401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,11.5,False,0.1937,,model only,0.1937
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,0.5,False,0.9846,0.957,est,0.962
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,1.5,False,0.9519,0.8737,est,0.8879
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,2.5,False,0.9049,0.7688,est,0.7934
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,3.5,False,0.8283,0.6278,est,0.6641
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,4.5,True,0.7464,0.5071,book,0.5504
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,5.5,False,0.65,0.3936,est,0.44
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,6.5,False,0.5565,0.3049,est,0.3505
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,7.5,False,0.4712,0.2375,est,0.2798
+401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,pts,8.5,False,0.3873,0.181,est,0.2183
 401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,reb,0.5,False,0.6901,,model only,0.6901
 401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,reb,1.5,False,0.3658,,model only,0.3658
 401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,reb,2.5,False,0.1572,,model only,0.1572
@@ -2167,15 +2167,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,ra,3.5,False,0.2122,,model only,0.2122
 401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,ra,4.5,False,0.1032,,model only,0.1032
 401910049,OKC @ MIL,MIL,1629018,Gary Trent Jr.,ra,5.5,False,0.0466,,model only,0.0466
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,6.5,False,0.8641,0.8021,est,0.8133
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,7.5,False,0.8079,0.7284,est,0.7428
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,8.5,False,0.744,0.6495,est,0.6666
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,9.5,False,0.6708,0.5651,est,0.5842
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,10.5,True,0.5986,0.4874,book,0.5075
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,11.5,False,0.5264,0.4148,est,0.435
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,12.5,False,0.4578,0.35,est,0.3695
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,13.5,False,0.3899,0.2896,est,0.3077
-401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,14.5,False,0.3297,0.2388,est,0.2552
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,6.5,False,0.8641,0.81,est,0.8198
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,7.5,False,0.8079,0.7383,est,0.7509
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,8.5,False,0.744,0.6609,est,0.676
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,9.5,False,0.6708,0.5774,est,0.5943
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,10.5,True,0.5986,0.5,book,0.5178
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,11.5,False,0.5264,0.4271,est,0.4451
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,12.5,False,0.4578,0.3615,est,0.3789
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,13.5,False,0.3899,0.3,est,0.3163
+401910049,OKC @ MIL,MIL,1626167,Myles Turner,pts,14.5,False,0.3297,0.248,est,0.2628
 401910049,OKC @ MIL,MIL,1626167,Myles Turner,reb,2.5,False,0.9423,0.8854,book,0.8957
 401910049,OKC @ MIL,MIL,1626167,Myles Turner,reb,3.5,False,0.8718,0.8005,book,0.8134
 401910049,OKC @ MIL,MIL,1626167,Myles Turner,reb,4.5,False,0.7654,0.6854,book,0.6999
@@ -2234,15 +2234,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,MIL,1626167,Myles Turner,ra,10.5,False,0.3549,,model only,0.3549
 401910049,OKC @ MIL,MIL,1626167,Myles Turner,ra,11.5,False,0.2637,,model only,0.2637
 401910049,OKC @ MIL,MIL,1626167,Myles Turner,ra,12.5,False,0.1931,,model only,0.1931
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,9.5,False,0.6461,0.7252,est,0.7109
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,10.5,False,0.5766,0.6631,est,0.6474
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,11.5,False,0.5046,0.5955,est,0.5791
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,12.5,False,0.436,0.5277,est,0.5111
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,13.5,True,0.3755,0.465,book,0.4488
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,14.5,False,0.319,0.4037,est,0.3884
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,15.5,False,0.2686,0.3468,est,0.3326
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,16.5,False,0.2243,0.2948,est,0.282
-401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,17.5,False,0.1866,0.2491,est,0.2378
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,8.5,False,0.7165,0.7664,est,0.7574
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,9.5,False,0.6461,0.7034,est,0.693
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,10.5,False,0.5766,0.6388,est,0.6275
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,11.5,False,0.5046,0.5695,est,0.5577
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,12.5,True,0.436,0.501,book,0.4892
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,13.5,False,0.3755,0.4723,book,0.4548
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,14.5,False,0.319,0.3782,est,0.3675
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,15.5,False,0.2686,0.3229,est,0.3131
+401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,pts,16.5,False,0.2243,0.273,est,0.2642
 401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,reb,5.5,False,0.7712,0.8066,book,0.8002
 401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,reb,6.5,False,0.67,0.7255,book,0.7155
 401910049,OKC @ MIL,MIL,905105623,Kel'el Ware,reb,7.5,False,0.5559,0.6321,book,0.6183
@@ -2305,7 +2305,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,4.5,False,0.8212,0.7213,est,0.7394
 401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,5.5,False,0.7399,0.6159,est,0.6383
 401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,6.5,True,0.652,0.5136,book,0.5387
-401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,7.5,False,0.5605,0.4181,est,0.4439
+401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,7.5,False,0.5605,0.4818,book,0.496
 401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,8.5,False,0.4785,0.3408,est,0.3657
 401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,9.5,False,0.3971,0.2707,est,0.2936
 401910049,OKC @ MIL,OKC,1627936,Alex Caruso,pts,10.5,False,0.3248,0.2133,est,0.2335
@@ -2493,15 +2493,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,905105800,Josh Dix,ra,4.5,False,0.2542,,model only,0.2542
 401910049,OKC @ MIL,OKC,905105800,Josh Dix,ra,5.5,False,0.1492,,model only,0.1492
 401910049,OKC @ MIL,OKC,905105800,Josh Dix,ra,6.5,False,0.0822,,model only,0.0822
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,27.5,False,0.6805,0.641,est,0.6482
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,28.5,False,0.6491,0.6079,est,0.6154
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,29.5,False,0.6159,0.5734,est,0.5811
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,30.5,False,0.5858,0.5425,est,0.5503
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,31.5,True,0.5527,0.5088,book,0.5167
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,32.5,False,0.5222,0.4781,est,0.4861
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,33.5,False,0.4912,0.4473,est,0.4552
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,34.5,False,0.4597,0.4164,est,0.4242
-401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,35.5,False,0.4291,0.3865,est,0.3942
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,28.5,False,0.6491,0.6269,est,0.6309
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,29.5,False,0.6159,0.5929,est,0.597
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,30.5,False,0.5858,0.5203,book,0.5322
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,31.5,False,0.5527,0.5071,book,0.5154
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,32.5,True,0.5222,0.4981,book,0.5025
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,33.5,False,0.4912,0.4672,est,0.4715
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,34.5,False,0.4597,0.4359,est,0.4402
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,35.5,False,0.4291,0.4057,est,0.4099
+401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,pts,36.5,False,0.398,0.3752,est,0.3793
 401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,reb,1.5,False,0.9155,0.9147,est,0.9148
 401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,reb,2.5,False,0.7863,0.7327,book,0.7424
 401910049,OKC @ MIL,OKC,1628983,Shai Gilgeous-Alexander,reb,3.5,False,0.6153,0.5845,book,0.5901
@@ -2631,15 +2631,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,1628392,Isaiah Hartenstein,ra,17.5,False,0.454,0.3946,est,0.4054
 401910049,OKC @ MIL,OKC,1628392,Isaiah Hartenstein,ra,18.5,False,0.3854,0.3296,est,0.3397
 401910049,OKC @ MIL,OKC,1628392,Isaiah Hartenstein,ra,19.5,False,0.3239,0.273,est,0.2822
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,10.5,False,0.7904,0.7293,est,0.7404
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,10.5,False,0.7904,0.7489,est,0.7564
 401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,11.5,False,0.7345,0.6522,book,0.6671
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,12.5,False,0.6798,0.6027,est,0.6166
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,13.5,False,0.6207,0.539,est,0.5538
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,14.5,True,0.5624,0.4787,book,0.4939
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,15.5,False,0.5039,0.4205,est,0.4356
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,16.5,False,0.447,0.3661,est,0.3807
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,12.5,False,0.6798,0.6267,est,0.6363
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,13.5,False,0.6207,0.564,est,0.5743
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,14.5,True,0.5624,0.504,book,0.5146
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,15.5,False,0.5039,0.4454,est,0.456
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,16.5,False,0.447,0.3899,est,0.4002
 401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,17.5,False,0.393,0.3201,book,0.3333
-401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,18.5,False,0.3428,0.2715,est,0.2844
+401910049,OKC @ MIL,OKC,1642272,Jared McCain,pts,18.5,False,0.3428,0.292,est,0.3012
 401910049,OKC @ MIL,OKC,1642272,Jared McCain,reb,0.5,False,0.9583,0.9481,est,0.9499
 401910049,OKC @ MIL,OKC,1642272,Jared McCain,reb,1.5,False,0.8321,0.7977,est,0.8039
 401910049,OKC @ MIL,OKC,1642272,Jared McCain,reb,2.5,True,0.6479,0.5941,book,0.6038
@@ -2702,7 +2702,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,15.5,False,0.571,0.6213,est,0.6122
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,16.5,False,0.5143,0.5662,est,0.5568
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,17.5,True,0.4614,0.5136,book,0.5042
-401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,18.5,False,0.4106,0.462,est,0.4527
+401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,18.5,False,0.4106,0.4797,book,0.4672
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,19.5,False,0.3605,0.4028,book,0.3951
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,20.5,False,0.3168,0.3637,est,0.3552
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,pts,21.5,False,0.2758,0.3194,est,0.3115
@@ -2765,15 +2765,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,ra,8.5,False,0.4581,0.4179,est,0.4252
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,ra,9.5,False,0.3491,0.313,est,0.3195
 401910049,OKC @ MIL,OKC,1642349,Ajay Mitchell,ra,10.5,False,0.2549,0.2251,est,0.2305
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,2.5,False,0.8678,,model only,0.8678
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,3.5,False,0.7641,,model only,0.7641
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,4.5,False,0.6443,,model only,0.6443
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,5.5,False,0.5239,,model only,0.5239
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,6.5,False,0.4068,,model only,0.4068
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,7.5,False,0.3127,,model only,0.3127
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,8.5,False,0.2304,,model only,0.2304
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,9.5,False,0.1657,,model only,0.1657
-401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,10.5,False,0.1184,,model only,0.1184
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,2.5,False,0.8678,0.9162,est,0.9074
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,3.5,False,0.7641,0.8436,est,0.8292
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,4.5,False,0.6443,0.751,est,0.7317
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,5.5,False,0.5239,0.6469,est,0.6247
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,6.5,True,0.4068,0.5331,book,0.5102
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,7.5,False,0.3127,0.431,est,0.4096
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,8.5,False,0.2304,0.3327,est,0.3142
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,9.5,False,0.1657,0.2485,est,0.2335
+401910049,OKC @ MIL,OKC,904432185,Micah Peavy,pts,10.5,False,0.1184,0.1828,est,0.1712
 401910049,OKC @ MIL,OKC,904432185,Micah Peavy,reb,1.5,False,0.9095,,model only,0.9095
 401910049,OKC @ MIL,OKC,904432185,Micah Peavy,reb,2.5,False,0.7928,,model only,0.7928
 401910049,OKC @ MIL,OKC,904432185,Micah Peavy,reb,3.5,False,0.6412,,model only,0.6412
@@ -2831,14 +2831,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,904432185,Micah Peavy,ra,7.5,False,0.2406,,model only,0.2406
 401910049,OKC @ MIL,OKC,904432185,Micah Peavy,ra,8.5,False,0.1568,,model only,0.1568
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,5.5,False,0.7521,0.7634,book,0.7614
-401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,6.5,False,0.667,0.7541,est,0.7383
+401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,6.5,False,0.667,0.7534,est,0.7378
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,7.5,False,0.5768,0.6488,book,0.6358
-401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,8.5,False,0.4907,0.5959,est,0.5769
-401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,9.5,True,0.4073,0.5126,book,0.4935
-401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,10.5,False,0.3325,0.4326,est,0.4145
+401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,8.5,False,0.4907,0.5951,est,0.5762
+401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,9.5,True,0.4073,0.5117,book,0.4928
+401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,10.5,False,0.3325,0.4672,book,0.4428
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,11.5,False,0.2643,0.3799,book,0.359
-401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,12.5,False,0.2092,0.2882,est,0.2739
-401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,13.5,False,0.1646,0.2317,est,0.2195
+401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,12.5,False,0.2092,0.2875,est,0.2733
+401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,pts,13.5,False,0.1646,0.231,est,0.219
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,reb,0.5,False,0.8778,0.9042,est,0.8994
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,reb,1.5,False,0.654,0.713,est,0.7023
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,reb,2.5,True,0.4114,0.4787,book,0.4665
@@ -2896,15 +2896,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,ra,5.5,False,0.2879,0.3799,est,0.3633
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,ra,6.5,False,0.1821,0.2523,est,0.2396
 401910049,OKC @ MIL,OKC,905241364,Bennett Stirtz,ra,7.5,False,0.1083,0.1555,est,0.147
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,4.5,False,0.8879,0.85,est,0.8568
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,5.5,False,0.828,0.7748,est,0.7844
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,6.5,False,0.7534,0.6859,est,0.6981
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,7.5,False,0.6748,0.5974,est,0.6114
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,8.5,True,0.5917,0.5088,book,0.5238
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,9.5,False,0.5083,0.4249,est,0.44
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,10.5,False,0.4318,0.352,est,0.3664
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,11.5,False,0.3617,0.2883,est,0.3016
-401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,12.5,False,0.3005,0.2349,est,0.2468
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,4.5,False,0.8879,0.8494,est,0.8564
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,5.5,False,0.828,0.7741,est,0.7839
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,6.5,False,0.7534,0.685,est,0.6974
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,7.5,False,0.6748,0.5964,est,0.6106
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,8.5,True,0.5917,0.5078,book,0.523
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,9.5,False,0.5083,0.424,est,0.4392
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,10.5,False,0.4318,0.3511,est,0.3657
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,11.5,False,0.3617,0.2875,est,0.3009
+401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,pts,12.5,False,0.3005,0.2342,est,0.2462
 401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,reb,2.5,False,0.8443,0.8447,book,0.8446
 401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,reb,3.5,False,0.7165,0.7327,book,0.7298
 401910049,OKC @ MIL,OKC,1629026,Kenrich Williams,reb,4.5,False,0.567,0.596,book,0.5908
