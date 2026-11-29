@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MEM,Luka Doncic pts under 33.5 + Quentin Grimes 5+ pr,2,0.5605,0.4561,2.19,2.3,2.12,-0.0329,1.0,2.10-2.50
-LAL @ MEM,Luka Doncic pts under 33.5 + Jaylen Wells 10+ pr,2,0.4752,0.3878,2.58,2.71,2.49,-0.0337,1.0,2.10-2.50
-LAL @ MEM,game over 229.5 + Jaylen Wells 10+ pr,2,0.4712,0.402,2.49,2.61,2.4,-0.0356,1.035,2.10-2.50
-LAL @ MEM,Luka Doncic pts under 33.5 + Jaylen Wells 5+ pa,2,0.5561,0.4648,2.15,2.26,2.07,-0.0394,1.0,1.85-2.10
-LAL @ MEM,Walker Kessler pts under 13.5 + Quentin Grimes 5+ pr,2,0.6492,0.4764,2.1,2.2,2.02,-0.0399,0.999,1.85-2.10
-LAL @ MEM,Walker Kessler pts under 13.5 + Jake LaRavia 5+ pr,2,0.6246,0.46,2.17,2.28,2.08,-0.0432,0.996,1.85-2.10
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7448,0.537,1.86,1.96,1.77,-0.0511,1.0,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7166,0.5185,1.93,2.03,1.82,-0.0543,0.998,1.65-1.85
-LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 5+ pa,2,0.7397,0.5478,1.83,1.92,1.72,-0.0565,1.001,1.65-1.85
-LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.6739,0.579,1.73,1.81,1.56,-0.0948,1.001,1.50-1.65
-LAL @ MEM,Luka Doncic 1+ stl + Cam Spencer 1+ 3pm,2,0.6749,0.5907,1.69,1.78,1.52,-0.0995,1.0,1.50-1.65
-LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.6822,0.5943,1.68,1.77,1.51,-0.1008,0.997,1.50-1.65
-BOS @ SAS,Sam Hauser pts under 7.5 + Julian Champagnie 10+ pra,2,0.5383,0.4442,2.25,2.36,2.18,-0.0316,0.999,2.10-2.50
-BOS @ SAS,Sam Hauser pts under 7.5 + Julian Champagnie 10+ pr,2,0.5017,0.411,2.43,2.55,2.35,-0.0335,0.995,2.10-2.50
-BOS @ SAS,Sam Hauser pts under 7.5 + Keldon Johnson 5+ pr,2,0.5815,0.4879,2.05,2.15,1.98,-0.0338,1.001,1.85-2.10
-BOS @ SAS,Sam Hauser pts under 7.5 + Devin Vassell 1+ 3pm,2,0.5254,0.4417,2.26,2.38,2.18,-0.0349,1.0,2.10-2.50
-BOS @ SAS,Sam Hauser pts under 7.5 + Stephon Castle 10+ pr,2,0.585,0.4946,2.02,2.12,1.95,-0.0358,1.0,1.85-2.10
-BOS @ SAS,Derrick White pts under 12.5 + Jayson Tatum 4+ reb,2,0.5768,0.4787,2.09,2.19,2.01,-0.0365,1.0,1.85-2.10
-BOS @ SAS,Julian Champagnie 10+ pr + Stephon Castle 10+ pts,2,0.6859,0.5992,1.67,1.75,1.51,-0.0951,1.004,1.50-1.65
-BOS @ SAS,Julian Champagnie 10+ pr + Devin Vassell 1+ 3pm + Stephon Castle 10+ pts,3,0.5922,0.4897,2.04,2.14,1.76,-0.1391,1.009,1.65-1.85
-BOS @ SAS,Julian Champagnie 10+ pr + Stephon Castle 10+ pts + Keldon Johnson 5+ pa,3,0.6021,0.4995,2.0,2.1,1.72,-0.1393,1.01,1.65-1.85
-BOS @ SAS,Julian Champagnie 10+ pr + Jayson Tatum 4+ reb + Devin Vassell 1+ 3pm,3,0.6739,0.5568,1.8,1.89,1.54,-0.1405,1.008,1.50-1.65
-BOS @ SAS,Julian Champagnie 10+ pr + Keldon Johnson 5+ pr + Stephon Castle 10+ pts,3,0.6532,0.5392,1.85,1.95,1.59,-0.1409,1.007,1.50-1.65
-BOS @ SAS,Julian Champagnie 10+ pr + Devin Vassell 1+ 3pm + Keldon Johnson 5+ pa,3,0.6222,0.5161,1.94,2.03,1.66,-0.1417,1.007,1.65-1.85
+LAL @ MEM,Luka Doncic pts under 33.5 + Jaylen Wells 10+ pr,2,0.483,0.3886,2.57,2.7,2.49,-0.0319,0.998,2.10-2.50
+LAL @ MEM,Luka Doncic pts under 33.5 + Quentin Grimes 5+ pr,2,0.5624,0.4562,2.19,2.3,2.12,-0.0327,0.999,2.10-2.50
+LAL @ MEM,Luka Doncic pts under 33.5 + Jaylen Wells 10+ pra,2,0.5128,0.419,2.39,2.51,2.31,-0.033,1.001,2.10-2.50
+LAL @ MEM,Luka Doncic pts under 33.5 + Jaylen Wells 5+ pa,2,0.5609,0.4656,2.15,2.26,2.07,-0.0378,0.999,1.85-2.10
+LAL @ MEM,Walker Kessler pts under 13.5 + Quentin Grimes 5+ pr,2,0.6527,0.4773,2.1,2.2,2.02,-0.0381,0.999,1.85-2.10
+LAL @ MEM,Walker Kessler pts under 13.5 + Jake LaRavia 5+ pr,2,0.6215,0.4613,2.17,2.28,2.08,-0.0405,1.0,1.85-2.10
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7638,0.5396,1.85,1.95,1.77,-0.0465,0.999,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.727,0.5212,1.92,2.01,1.82,-0.0494,1.0,1.65-1.85
+LAL @ MEM,Matisse Thybulle 3pm under 1.5 + Jaylen Wells 5+ pa,2,0.7614,0.5504,1.82,1.91,1.72,-0.052,0.999,1.65-1.85
+LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 1+ 3pm,2,0.7046,0.601,1.66,1.75,1.51,-0.0907,1.003,1.50-1.65
+LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.6796,0.58,1.72,1.81,1.56,-0.0932,1.001,1.50-1.65
+LAL @ MEM,Cam Spencer 1+ 3pm + Luka Doncic 1+ stl,2,0.6797,0.5899,1.7,1.78,1.52,-0.1007,0.996,1.50-1.65
+BOS @ SAS,Sam Hauser pts under 7.5 + Keldon Johnson 5+ pr,2,0.5718,0.4862,2.06,2.16,1.98,-0.0371,1.0,1.85-2.10
+BOS @ SAS,Sam Hauser pts under 7.5 + Julian Champagnie 10+ pra,2,0.5181,0.4414,2.27,2.38,2.18,-0.0378,1.0,2.10-2.50
+BOS @ SAS,Sam Hauser pts under 7.5 + Julian Champagnie 10+ pr,2,0.4822,0.4091,2.44,2.57,2.35,-0.0381,0.999,2.10-2.50
+BOS @ SAS,Sam Hauser pts under 7.5 + Keldon Johnson 5+ pa,2,0.5266,0.4488,2.23,2.34,2.14,-0.0388,0.999,2.10-2.50
+BOS @ SAS,Sam Hauser pts under 7.5 + Jayson Tatum 4+ reb,2,0.5656,0.4831,2.07,2.17,1.99,-0.0398,0.999,1.85-2.10
+BOS @ SAS,Sam Hauser pts under 7.5 + Neemias Queta 10+ pr,2,0.5729,0.4914,2.03,2.14,1.95,-0.042,0.998,1.85-2.10
+BOS @ SAS,Julian Champagnie 10+ pr + Stephon Castle 10+ pts,2,0.6784,0.6007,1.66,1.75,1.51,-0.0927,1.01,1.50-1.65
+BOS @ SAS,Julian Champagnie 10+ pr + Stephon Castle 15+ pr,2,0.6553,0.5852,1.71,1.79,1.55,-0.0934,1.011,1.50-1.65
+BOS @ SAS,Julian Champagnie 10+ pr + Neemias Queta 15+ pr,2,0.6447,0.5729,1.75,1.83,1.57,-0.1003,1.003,1.50-1.65
+BOS @ SAS,Julian Champagnie 10+ pr + Stephon Castle 10+ pts + Devin Vassell 1+ 3pm,3,0.587,0.4906,2.04,2.14,1.76,-0.1376,1.014,1.65-1.85
+BOS @ SAS,Julian Champagnie 10+ pr + Devin Vassell 1+ 3pm + Stephon Castle 15+ pr,3,0.5662,0.4772,2.1,2.2,1.8,-0.1394,1.014,1.65-1.85
+BOS @ SAS,Julian Champagnie 10+ pr + Keldon Johnson 5+ pa + Stephon Castle 15+ pr,3,0.5778,0.4869,2.05,2.16,1.77,-0.1394,1.014,1.65-1.85
 PHX @ UTA,Josh Green 3pm under 1.5 + Darryn Peterson 3pm under 2.5,2,0.6204,0.3992,2.5,2.63,2.47,-0.0133,1.006,2.10-2.50
 PHX @ UTA,Josh Green 3pm under 1.5 + Jalen Green 1+ 3pm,2,0.7235,0.4861,2.06,2.16,1.99,-0.0307,0.999,1.85-2.10
 PHX @ UTA,Josh Green 3pm under 1.5 + Dillon Brooks 1+ 3pm,2,0.7519,0.5114,1.96,2.05,1.89,-0.0319,1.001,1.85-2.10
@@ -46,6 +46,18 @@ ORL @ DET,game over 205.5 + Daniss Jenkins 1+ 3pm,2,0.6429,0.4293,2.33,2.45,2.16
 ORL @ DET,DET win + Ausar Thompson 10+ pr,2,0.5993,0.5746,1.74,1.83,1.61,-0.076,1.006,1.50-1.65
 ORL @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.5526,0.5355,1.87,1.96,1.72,-0.0763,1.008,1.65-1.85
 ORL @ DET,DET win + Wendell Carter Jr. 10+ pr,2,0.5889,0.5651,1.77,1.86,1.62,-0.0858,0.996,1.50-1.65
+ATL @ NYK,ATL +5.5 + Onyeka Okongwu 15+ pr,2,0.4226,0.4247,2.35,2.47,2.22,-0.0564,1.028,2.10-2.50
+ATL @ NYK,game over 218.5 + Onyeka Okongwu 15+ pr,2,0.512,0.417,2.4,2.52,2.26,-0.057,1.041,2.10-2.50
+ATL @ NYK,ATL +5.5 + Nickeil Alexander-Walker 10+ pts,2,0.451,0.4631,2.16,2.27,2.01,-0.0684,1.02,1.85-2.10
+ATL @ NYK,ATL +5.5 + Nickeil Alexander-Walker 15+ pra,2,0.4513,0.4632,2.16,2.27,2.01,-0.069,1.019,1.85-2.10
+ATL @ NYK,ATL +5.5 + Luguentz Dort 5+ pr,2,0.4693,0.4642,2.15,2.26,2.0,-0.0707,1.008,1.85-2.10
+ATL @ NYK,ATL +5.5 + Onyeka Okongwu 1+ 3pm,2,0.4098,0.4189,2.39,2.51,2.22,-0.0709,1.016,2.10-2.50
+ATL @ NYK,Nickeil Alexander-Walker 3pm under 3.5 + Luguentz Dort 5+ pr,2,0.6475,0.518,1.93,2.03,1.77,-0.0807,0.998,1.65-1.85
+ATL @ NYK,Nickeil Alexander-Walker 3pm under 3.5 + Dyson Daniels 10+ pr,2,0.6286,0.5086,1.97,2.06,1.8,-0.086,0.995,1.65-1.85
+ATL @ NYK,NYK win + Luguentz Dort 5+ pr,2,0.6436,0.5771,1.73,1.82,1.58,-0.0868,0.997,1.50-1.65
+ATL @ NYK,Nickeil Alexander-Walker 3pm under 3.5 + Aaron Wiggins 5+ pa,2,0.6396,0.5297,1.89,1.98,1.72,-0.0877,0.998,1.65-1.85
+ATL @ NYK,NYK win + Dyson Daniels 10+ pr,2,0.6254,0.567,1.76,1.85,1.6,-0.0911,0.995,1.50-1.65
+ATL @ NYK,NYK win + Dyson Daniels 4+ reb,2,0.6075,0.5646,1.77,1.86,1.61,-0.0926,0.999,1.50-1.65
 DEN @ TOR,game over 223.5 + Christian Braun 10+ pa,2,0.4737,0.4102,2.44,2.56,2.31,-0.0524,1.05,2.10-2.50
 DEN @ TOR,TOR +2.5 + Jakob Poeltl 10+ pa,2,0.4086,0.4143,2.41,2.53,2.28,-0.0545,1.03,2.10-2.50
 DEN @ TOR,DEN win + Cameron Johnson 10+ pa,2,0.5094,0.4678,2.14,2.24,2.02,-0.0572,1.027,1.85-2.10
