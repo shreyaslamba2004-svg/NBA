@@ -11,16 +11,16 @@ LAL @ MEM,LAL win + Jaylen Wells 10+ pra,2,0.5227,0.4972,2.01,2.11,1.84,-0.0848,
 LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 4+ ast,2,0.6943,0.5772,1.73,1.82,1.59,-0.085,1.003,1.50-1.65
 LAL @ MEM,Jaylen Wells 10+ pr + Luka Doncic 1+ stl,2,0.6865,0.5726,1.75,1.83,1.6,-0.0864,1.002,1.50-1.65
 LAL @ MEM,Jaylen Wells 10+ pr + Cam Spencer 10+ pr,2,0.7087,0.5913,1.69,1.78,1.54,-0.0879,1.001,1.50-1.65
-BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.4048,2.47,2.59,2.41,-0.0264,1.028,2.10-2.50
 BOS @ SAS,SAS -4.5 + Stephon Castle 15+ pa,2,0.4134,0.4325,2.31,2.43,2.25,-0.0269,1.029,2.10-2.50
+BOS @ SAS,SAS -4.5 + Julian Champagnie 10+ pr,2,0.3895,0.4057,2.46,2.59,2.4,-0.027,1.028,2.10-2.50
 BOS @ SAS,SAS -4.5 + Stephon Castle 10+ pts,2,0.4034,0.4177,2.39,2.51,2.33,-0.0283,1.025,2.10-2.50
-BOS @ SAS,SAS -4.5 + Dylan Harper 10+ pr,2,0.4439,0.4653,2.15,2.26,2.05,-0.0439,1.011,1.85-2.10
+BOS @ SAS,SAS -4.5 + Dylan Harper 10+ pr,2,0.4439,0.466,2.15,2.25,2.05,-0.0443,1.011,1.85-2.10
 BOS @ SAS,SAS win + Stephon Castle 10+ pts,2,0.5101,0.5152,1.94,2.04,1.83,-0.0552,1.021,1.65-1.85
 BOS @ SAS,SAS win + Stephon Castle 15+ pa,2,0.5218,0.5324,1.88,1.97,1.77,-0.0556,1.023,1.65-1.85
 BOS @ SAS,SAS -4.5 + Jayson Tatum 4+ reb,2,0.4375,0.457,2.19,2.3,2.06,-0.0563,0.997,1.85-2.10
-BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4969,2.01,2.11,1.9,-0.0577,1.019,1.85-2.10
+BOS @ SAS,SAS win + Julian Champagnie 10+ pr,2,0.4902,0.4981,2.01,2.11,1.89,-0.0582,1.019,1.85-2.10
 BOS @ SAS,SAS win + Stephon Castle 20+ pra,2,0.5043,0.5162,1.94,2.03,1.82,-0.0599,1.019,1.65-1.85
-BOS @ SAS,SAS win + Dylan Harper 10+ pr,2,0.5624,0.575,1.74,1.83,1.62,-0.0684,1.009,1.50-1.65
+BOS @ SAS,SAS win + Dylan Harper 10+ pr,2,0.5624,0.5759,1.74,1.82,1.62,-0.0689,1.009,1.50-1.65
 BOS @ SAS,SAS win + Jayson Tatum 4+ reb,2,0.5561,0.5666,1.76,1.85,1.63,-0.0777,0.998,1.50-1.65
 BOS @ SAS,Stephon Castle stl under 1.5 + Sam Hauser 5+ pr,2,0.7121,0.5751,1.74,1.83,1.6,-0.0814,0.999,1.50-1.65
 PHX @ UTA,Josh Green 3pm under 1.5 + PHX win,2,0.5748,0.4252,2.35,2.47,2.36,0.0035,1.01,2.10-2.50
@@ -98,12 +98,12 @@ NOP @ POR,POR win + Yves Missi 5+ pa,2,0.5892,0.5937,1.68,1.77,1.54,-0.0864,0.98
 LAC @ GSW,Brandon Ingram pra under 28.5 + Draymond Green 5+ pa,2,0.6334,0.4744,2.11,2.21,1.98,-0.0605,1.0,1.85-2.10
 LAC @ GSW,Brandon Ingram pa under 23.5 + Draymond Green 5+ pa,2,0.6456,0.4839,2.07,2.17,1.94,-0.0614,0.999,1.85-2.10
 LAC @ GSW,Brandon Ingram pr under 24.5 + Draymond Green 5+ pa,2,0.6203,0.4692,2.13,2.24,2.0,-0.0629,1.001,1.85-2.10
-LAC @ GSW,game over 215.5 + Max Strus 5+ pa,2,0.5653,0.4434,2.26,2.37,2.11,-0.0645,1.016,2.10-2.50
-LAC @ GSW,Brandon Ingram pra under 28.5 + Max Strus 5+ pa,2,0.5982,0.4432,2.26,2.37,2.11,-0.065,0.993,2.10-2.50
-LAC @ GSW,Brandon Ingram pr under 24.5 + Max Strus 5+ pa,2,0.5859,0.4382,2.28,2.4,2.13,-0.0674,0.993,2.10-2.50
+LAC @ GSW,game over 215.5 + Max Strus 5+ pa,2,0.5653,0.443,2.26,2.37,2.11,-0.0643,1.016,2.10-2.50
+LAC @ GSW,Brandon Ingram pra under 28.5 + Max Strus 5+ pa,2,0.5982,0.4428,2.26,2.37,2.11,-0.0648,0.993,2.10-2.50
+LAC @ GSW,Brandon Ingram pr under 24.5 + Max Strus 5+ pa,2,0.5859,0.4379,2.28,2.4,2.13,-0.0671,0.993,2.10-2.50
 LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Draymond Green 5+ pa,2,0.6574,0.5243,1.91,2.0,1.76,-0.0771,1.0,1.65-1.85
-LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Rui Hachimura 10+ pr,2,0.6365,0.5184,1.93,2.03,1.77,-0.0824,0.999,1.65-1.85
-LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Darius Garland 10+ pr,2,0.6511,0.5295,1.89,1.98,1.73,-0.084,0.997,1.65-1.85
+LAC @ GSW,Brandon Ingram ra under 9.5 + Draymond Green 5+ pa,2,0.6372,0.5213,1.92,2.01,1.77,-0.0798,1.003,1.65-1.85
+LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Rui Hachimura 10+ pr,2,0.6365,0.5192,1.93,2.02,1.77,-0.0828,0.999,1.65-1.85
 MIN @ SAC,SAC +8.5 + Domantas Sabonis 15+ pa,2,0.4098,0.4041,2.47,2.6,2.39,-0.0342,1.051,2.10-2.50
 MIN @ SAC,Trey Lyles 12+ pr + MIN win,2,0.4711,0.4066,2.46,2.58,2.35,-0.0451,1.025,2.10-2.50
 MIN @ SAC,SAC +8.5 + Domantas Sabonis 10+ pts,2,0.4155,0.4101,2.44,2.56,2.32,-0.0478,1.037,2.10-2.50
