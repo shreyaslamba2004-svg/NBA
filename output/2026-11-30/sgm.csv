@@ -1,0 +1,26 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+WAS @ CHA,Bilal Coulibaly 1+ 3pm + Trae Young 20+ pra,2,0.5323,0.415,2.41,2.53,2.25,-0.0646,1.008,2.10-2.50
+WAS @ CHA,Alex Sarr 2+ ast + Trae Young 20+ pra,2,0.4609,0.3735,2.68,2.81,2.5,-0.0678,1.008,2.10-2.50
+WAS @ CHA,Bilal Coulibaly 11+ pr + Trae Young 20+ pra,2,0.484,0.397,2.52,2.65,2.34,-0.0698,1.016,2.10-2.50
+WAS @ CHA,Bilal Coulibaly 1+ 3pm + Anthony Davis 6+ reb,2,0.5765,0.458,2.18,2.29,2.03,-0.0711,1.006,1.85-2.10
+WAS @ CHA,Bilal Coulibaly 1+ 3pm + Trae Young 10+ pr,2,0.583,0.4584,2.18,2.29,2.03,-0.0715,1.003,1.85-2.10
+WAS @ CHA,Anthony Davis 2+ ast + Trae Young 20+ pra,2,0.6144,0.4924,2.03,2.13,1.88,-0.0727,1.005,1.85-2.10
+WAS @ CHA,Anthony Davis 2+ ast + Trae Young 10+ pr,2,0.6763,0.5467,1.83,1.92,1.69,-0.0751,1.004,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6854,0.5457,1.83,1.92,1.69,-0.0754,1.0,1.65-1.85
+WAS @ CHA,Bilal Coulibaly 3+ reb + Trae Young 10+ pr,2,0.6411,0.5299,1.89,1.98,1.74,-0.0802,1.002,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6934,0.5649,1.77,1.86,1.63,-0.081,1.0,1.50-1.65
+WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pa,2,0.6867,0.5638,1.77,1.86,1.63,-0.0811,1.002,1.50-1.65
+OKC @ BKN,Mikel Brown Jr. pr under 15.5 + Kenrich Williams 5+ pa,2,0.6015,0.4365,2.29,2.41,2.17,-0.053,1.001,2.10-2.50
+OKC @ BKN,Mikel Brown Jr. pa under 17.5 + Julius Randle 4+ reb,2,0.5833,0.4222,2.37,2.49,2.24,-0.0533,1.0,2.10-2.50
+OKC @ BKN,Mikel Brown Jr. pa under 17.5 + Kenrich Williams 5+ pa,2,0.6186,0.448,2.23,2.34,2.11,-0.0534,1.0,2.10-2.50
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Julius Randle 4+ reb,2,0.6502,0.4725,2.12,2.22,2.0,-0.0544,1.0,1.85-2.10
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Kenrich Williams 5+ pa,2,0.6885,0.5005,2.0,2.1,1.89,-0.0559,0.998,1.85-2.10
+OKC @ BKN,Mikel Brown Jr. pa under 17.5 + Jared McCain 1+ 3pm,2,0.6145,0.4561,2.19,2.3,2.06,-0.0582,1.0,1.85-2.10
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 1+ 3pm,2,0.685,0.5103,1.96,2.06,1.84,-0.0594,1.0,1.65-1.85
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 10+ pr,2,0.699,0.5198,1.92,2.02,1.81,-0.0616,0.997,1.65-1.85
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 10+ pr,2,0.6849,0.5141,1.95,2.04,1.82,-0.0636,0.998,1.65-1.85
+OKC @ BKN,Jared McCain 10+ pts + Day'Ron Sharpe 6+ reb,2,0.6631,0.5868,1.7,1.79,1.53,-0.1019,1.0,1.50-1.65
+OKC @ BKN,Kenrich Williams 5+ pa + Jared McCain 10+ pts + Bennett Stirtz 5+ pa,3,0.6697,0.5425,1.84,1.94,1.59,-0.1354,1.009,1.50-1.65
+OKC @ BKN,Jared McCain 10+ pts + Kenrich Williams 10+ pra + Day'Ron Sharpe 10+ pr,3,0.6612,0.5385,1.86,1.95,1.6,-0.1396,1.005,1.50-1.65
+SAS @ MIL,SAS win + game over 224.5,2,0.4396,0.4212,2.37,2.49,2.18,-0.0826,1.0,2.10-2.50
+SAS @ MIL,SAS win + game under 224.5,2,0.3542,0.421,2.38,2.49,2.18,-0.0831,1.0,2.10-2.50
