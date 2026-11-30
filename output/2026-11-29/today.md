@@ -1,6 +1,6 @@
 # NBA model · Sun 29 Nov 2026 (US date)
 
-Updated **Mon 30 Nov, 11:21 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 30 Nov, 11:31 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -69,7 +69,7 @@ Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Moses Moody (GSW), Kristaps Po
 | De'Anthony Melton | 99% | 24.5<br><sub>19,25,27,27,27</sub> | 11.8<br><sub>0,9,2,24,17</sub> | 12.5 · –<br><sub>o 46% · u 54%</sub> | 3.8<br><sub>2,1,3,4,7</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 3.2<br><sub>2,5,7,7,3</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 1.9<br><sub>0,1,0,8,5</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 1.5 | 0.4 | 1.9 | 18.8 |
 | Will Richard | 99% | 19.8<br><sub>27,27,17,17,22</sub> | 6.7<br><sub>20,15,3,3,2</sub> | 6.5 · –<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>0,5,2,2,2</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.2<br><sub>3,0,2,1,2</sub> |  | 0.8<br><sub>1,1,1,1,0</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 1.0 | 0.2 | 0.8 | 10.2 |
 | Charles Bassey | 98% | 18.8<br><sub>22,25,26,22,23</sub> | 9.6<br><sub>10,16,13,10,12</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 7.0<br><sub>8,13,9,7,5</sub> | 7.5<br><sub>o 46% · u 54%</sub> | 1.0<br><sub>0,1,3,1,2</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.5 | 1.0 | 1.3 | 17.6 |
-| Al Horford | 99% | 17.0<br><sub>-,17,18,13,20</sub> | 5.7<br><sub>-,3,7,2,6</sub> |  | 3.7<br><sub>-,2,3,2,9</sub> |  | 1.9<br><sub>-,2,2,2,4</sub> |  | 0.8<br><sub>-,0,1,0,2</sub> |  | 0.5 | 0.7 | 0.6 | 11.3 |
+| Al Horford | 99% | 17.0<br><sub>-,17,18,13,20</sub> | 5.7<br><sub>-,3,7,2,6</sub> | 5.5 · –<br><sub>o 50% · u 50%</sub> | 3.7<br><sub>-,2,3,2,9</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 1.9<br><sub>-,2,2,2,4</sub> |  | 0.8<br><sub>-,0,1,0,2</sub> | 1.5<br><sub>o 31% · u 69%</sub> | 0.5 | 0.7 | 0.6 | 11.3 |
 | Gui Santos | 97% | 16.2<br><sub>17,23,23,24,8</sub> | 7.6<br><sub>6,8,13,22,5</sub> |  | 3.4<br><sub>6,3,5,3,2</sub> |  | 1.7<br><sub>6,0,3,1,0</sub> |  | 0.7<br><sub>0,0,3,2,1</sub> |  | 0.6 | 0.2 | 1.1 | 12.6 |
 | Gary Payton II | 91% | 15.7<br><sub>16,24,13,17,17</sub> | 7.0<br><sub>8,2,8,9,7</sub> |  | 2.8<br><sub>8,1,1,3,3</sub> |  | 1.2<br><sub>2,1,0,1,2</sub> |  | 0.5<br><sub>2,0,0,1,1</sub> |  | 1.0 | 0.2 | 0.7 | 10.9 |
 | Brandon Williams | 91% | 15.5<br><sub>-,-,-,13,13</sub> | 9.8<br><sub>-,-,-,14,6</sub> |  | 2.0<br><sub>-,-,-,2,2</sub> |  | 2.6<br><sub>-,-,-,3,2</sub> |  | 0.5<br><sub>-,-,-,0,1</sub> |  | 0.6 | 0.3 | 1.3 | 14.4 |

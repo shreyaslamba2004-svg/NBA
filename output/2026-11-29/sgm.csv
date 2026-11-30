@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+LAC @ GSW,Al Horford 3pm under 1.5 + De'Anthony Melton 3pm under 2.5,2,0.5851,0.4161,2.4,2.52,2.29,-0.0458,1.004,2.10-2.50
+LAC @ GSW,Al Horford 3pm under 1.5 + GSW win,2,0.4911,0.3856,2.59,2.72,2.43,-0.0649,0.982,2.10-2.50
 LAC @ GSW,GSW -3.5 + Brandin Podziemski 10+ pa,2,0.4971,0.4571,2.19,2.3,2.04,-0.0657,1.012,1.85-2.10
 LAC @ GSW,Charles Bassey pts under 10.5 + Draymond Green 5+ pr,2,0.5911,0.4482,2.23,2.34,2.08,-0.0662,0.998,1.85-2.10
 LAC @ GSW,GSW -3.5 + Draymond Green 5+ pr,2,0.4844,0.4354,2.3,2.41,2.14,-0.0669,1.005,2.10-2.50
-LAC @ GSW,Charles Bassey pts under 10.5 + Rui Hachimura 1+ 3pm,2,0.5463,0.4201,2.38,2.5,2.22,-0.0677,1.0,2.10-2.50
 LAC @ GSW,Charles Bassey pts under 10.5 + Rui Hachimura 10+ pr,2,0.5894,0.4572,2.19,2.3,2.04,-0.0681,1.002,1.85-2.10
-LAC @ GSW,Charles Bassey pts under 10.5 + Max Strus 5+ pa,2,0.5694,0.4322,2.31,2.43,2.15,-0.0689,0.996,2.10-2.50
+LAC @ GSW,Al Horford 3pm under 1.5 + Draymond Green 5+ pr,2,0.7744,0.5988,1.67,1.75,1.55,-0.0711,0.999,1.50-1.65
+LAC @ GSW,Al Horford 3pm under 1.5 + Max Strus 5+ pa,2,0.748,0.5789,1.73,1.81,1.6,-0.0714,0.999,1.50-1.65
+LAC @ GSW,Al Horford 3pm under 1.5 + Draymond Green 5+ pa,2,0.7814,0.611,1.64,1.72,1.52,-0.0736,0.999,1.50-1.65
 LAC @ GSW,GSW win + Draymond Green 5+ pr,2,0.5736,0.5109,1.96,2.06,1.81,-0.0738,1.005,1.65-1.85
+LAC @ GSW,Al Horford 3pm under 1.5 + Rui Hachimura 1+ 3pm,2,0.7145,0.5602,1.79,1.87,1.65,-0.0744,0.998,1.65-1.85
 LAC @ GSW,GSW win + Brandin Podziemski 10+ pa,2,0.5872,0.5352,1.87,1.96,1.73,-0.0747,1.01,1.65-1.85
-LAC @ GSW,GSW win + Draymond Green 5+ pa,2,0.5793,0.5218,1.92,2.01,1.77,-0.0754,1.006,1.65-1.85
-LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Darius Garland 10+ pr,2,0.6815,0.5617,1.78,1.87,1.63,-0.0856,1.0,1.50-1.65
-LAC @ GSW,De'Anthony Melton 3pm under 2.5 + Brandin Podziemski 10+ pa,2,0.6756,0.5577,1.79,1.88,1.63,-0.0883,0.997,1.50-1.65
-LAC @ GSW,Max Strus 5+ pa + Rui Hachimura 1+ 3pm + Darius Garland 15+ pr,3,0.6564,0.5624,1.78,1.87,1.51,-0.1497,1.005,1.50-1.65
 MIN @ SAC,MIN win + Emanuel Sharp 3pm under 1.5,2,0.5458,0.4644,2.15,2.26,2.13,-0.0107,1.023,2.10-2.50
 MIN @ SAC,MIN win + Bones Hyland 19+ pa,2,0.4577,0.4107,2.43,2.56,2.4,-0.014,1.032,2.10-2.50
 MIN @ SAC,MIN win + Terrence Shannon Jr. reb under 4.5,2,0.5116,0.4502,2.22,2.33,2.13,-0.0411,1.0,2.10-2.50
