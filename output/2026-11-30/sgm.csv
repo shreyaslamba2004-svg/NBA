@@ -5,18 +5,18 @@ WAS @ CHA,Christian Anderson 7+ pts + Bilal Coulibaly 5+ pr,2,0.5947,0.4445,2.25
 WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.5115,1.96,2.05,1.87,-0.0446,1.005,1.85-2.10
 WAS @ CHA,Anthony Davis 2+ ast + Alex Sarr 10+ pr,2,0.6117,0.4655,2.15,2.26,2.05,-0.0448,1.005,1.85-2.10
 WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pr,2,0.6108,0.465,2.15,2.26,2.05,-0.0459,1.003,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5385,1.86,1.95,1.76,-0.0536,1.002,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pra,2,0.6681,0.5181,1.93,2.03,1.83,-0.0539,1.001,1.65-1.85
 WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6839,0.5319,1.88,1.97,1.78,-0.054,1.001,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5396,1.85,1.95,1.75,-0.0542,1.002,1.65-1.85
+WAS @ CHA,Alex Sarr 10+ pa + Kyshawn George 10+ pr,2,0.628,0.5075,1.97,2.07,1.85,-0.0631,1.002,1.65-1.85
 WAS @ CHA,Alex Sarr 10+ pr + Grayson Allen 10+ pr + Bilal Coulibaly 5+ pr,3,0.6878,0.5499,1.82,1.91,1.59,-0.1261,1.003,1.50-1.65
 WAS @ CHA,Alex Sarr 5+ pa + Grayson Allen 10+ pr + Kyshawn George 10+ pts,3,0.6872,0.5577,1.79,1.88,1.56,-0.1287,1.004,1.50-1.65
 WAS @ CHA,Alex Sarr 10+ pr + Bilal Coulibaly 5+ pr + Grayson Allen 10+ pa,3,0.7008,0.5666,1.76,1.85,1.54,-0.1296,1.002,1.50-1.65
+DEN @ DET,DET win + Javonte Green 10+ pra,2,0.4634,0.4386,2.28,2.39,2.21,-0.0316,1.017,2.10-2.50
+DEN @ DET,DET win + John Collins 15+ pra,2,0.4516,0.4415,2.26,2.38,2.19,-0.035,1.024,2.10-2.50
 DEN @ DET,DEN +2.5 + Cameron Johnson 10+ pa,2,0.477,0.4135,2.42,2.54,2.33,-0.0366,1.028,2.10-2.50
-DEN @ DET,Cameron Johnson 19+ pra + Javonte Green 1+ 3pm,2,0.5166,0.3931,2.54,2.67,2.44,-0.0421,1.004,2.10-2.50
-DEN @ DET,Ausar Thompson 6+ ast + Javonte Green 10+ pra,2,0.5383,0.41,2.44,2.56,2.33,-0.0433,1.008,2.10-2.50
+DEN @ DET,DET win + Daniss Jenkins 4+ ast,2,0.4795,0.4743,2.11,2.21,2.02,-0.0427,1.019,1.85-2.10
+DEN @ DET,DET win + Javonte Green 5+ pa,2,0.5042,0.4902,2.04,2.14,1.94,-0.0477,1.009,1.85-2.10
 DEN @ DET,Cameron Johnson 16+ pr + Nikola Jokic 6+ ast,2,0.5611,0.4533,2.21,2.32,2.09,-0.0536,1.01,1.85-2.10
-DEN @ DET,Cameron Johnson 12+ pts + Nikola Jokic 6+ ast,2,0.5653,0.459,2.18,2.29,2.06,-0.0557,1.011,1.85-2.10
-DEN @ DET,Ausar Thompson 6+ ast + Javonte Green 5+ pa,2,0.5878,0.46,2.17,2.28,2.05,-0.0558,1.003,1.85-2.10
 DEN @ DET,Javonte Green 1+ 3pm + John Collins 15+ pra,2,0.7062,0.5987,1.67,1.75,1.53,-0.0814,1.002,1.50-1.65
 DEN @ DET,Javonte Green 10+ pra + Cameron Johnson 10+ pr + Ausar Thompson 4+ ast,3,0.6842,0.5159,1.94,2.04,1.73,-0.1082,1.005,1.65-1.85
 DEN @ DET,Cameron Johnson 10+ pa + Javonte Green 1+ 3pm + Ausar Thompson 4+ ast,3,0.6472,0.484,2.07,2.17,1.84,-0.1086,1.002,1.65-1.85
@@ -47,36 +47,37 @@ LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Luka Doncic 1+ stl,2,0.6528,0.5004,2.
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.7088,0.5485,1.82,1.91,1.73,-0.0532,1.0,1.65-1.85
 LAL @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.6408,0.6137,1.63,1.71,1.54,-0.0537,1.011,1.50-1.65
 LAL @ HOU,Luka Doncic 3pm under 4.5 + Austin Reaves 1+ 3pm,2,0.6026,0.4885,2.05,2.15,1.91,-0.0693,1.0,1.85-2.10
-BOS @ DAL,BOS win + Payton Pritchard 10+ pts,2,0.4724,0.4618,2.17,2.27,2.2,0.0175,1.028,2.10-2.50
-BOS @ DAL,BOS win + Jayson Tatum 4+ ast,2,0.5055,0.5043,1.98,2.08,1.99,0.0026,1.019,1.85-2.10
-BOS @ DAL,BOS win + P.J. Washington 4+ reb,2,0.4765,0.4557,2.19,2.3,2.19,-0.0029,1.001,2.10-2.50
-BOS @ DAL,BOS win + Payton Pritchard 10+ pa,2,0.5369,0.5283,1.89,1.99,1.88,-0.0043,1.008,1.85-2.10
-BOS @ DAL,BOS win + Payton Pritchard 1+ 3pm,2,0.5175,0.511,1.96,2.05,1.94,-0.0065,1.007,1.85-2.10
-BOS @ DAL,BOS win + Payton Pritchard 10+ pts + Jayson Tatum 4+ ast,3,0.4268,0.4065,2.46,2.58,2.41,-0.0212,1.051,2.10-2.50
-BOS @ DAL,Sam Hauser 3pm under 2.5 + Payton Pritchard 10+ pa,2,0.6851,0.5232,1.91,2.01,1.81,-0.0506,0.997,1.65-1.85
-BOS @ DAL,Morez Johnson Jr. reb under 5.5 + P.J. Washington 10+ pr,2,0.6745,0.5153,1.94,2.04,1.84,-0.0515,0.997,1.65-1.85
-BOS @ DAL,Sam Hauser 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6813,0.5232,1.91,2.01,1.81,-0.0517,0.998,1.65-1.85
-BOS @ DAL,Kyrie Irving stl under 1.5 + P.J. Washington 10+ pr,2,0.6727,0.5644,1.77,1.86,1.63,-0.0795,1.0,1.50-1.65
-BOS @ DAL,Kyrie Irving stl under 1.5 + Jayson Tatum 4+ reb,2,0.6842,0.5822,1.72,1.8,1.58,-0.0825,1.001,1.50-1.65
-BOS @ DAL,Kyrie Irving stl under 1.5 + Payton Pritchard 1+ 3pm,2,0.6636,0.5634,1.77,1.86,1.63,-0.0828,1.0,1.50-1.65
-SAS @ MIL,Luke Kornet pra under 20.5 + SAS win,2,0.6499,0.5019,1.99,2.09,2.3,0.1519,0.996,2.10-2.50
-SAS @ MIL,SAS win + Luke Kornet ra under 10.5,2,0.5874,0.4932,2.03,2.13,2.26,0.1169,1.0,2.10-2.50
-SAS @ MIL,Luke Kornet pra under 20.5 + SAS win + Stephon Castle 15+ pr,3,0.6246,0.4637,2.16,2.26,2.36,0.093,1.0,2.10-2.50
-SAS @ MIL,Luke Kornet pra under 20.5 + Brayden Burries 10+ pa,2,0.8054,0.4947,2.02,2.12,2.1,0.0364,1.0,1.85-2.10
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts,2,0.6038,0.6542,1.53,1.61,1.58,0.035,1.017,1.50-1.65
-SAS @ MIL,SAS win + Luke Kornet ast under 2.5,2,0.5064,0.52,1.92,2.02,1.97,0.0268,0.992,1.85-2.10
-SAS @ MIL,SAS win + Brayden Burries 10+ pts,2,0.5517,0.5418,1.85,1.94,1.89,0.0255,0.976,1.85-2.10
-SAS @ MIL,Luke Kornet pra under 20.5 + Stephon Castle 15+ pr,2,0.8487,0.5536,1.81,1.9,1.84,0.0162,0.998,1.65-1.85
-SAS @ MIL,SAS win + Stephon Castle 4+ reb,2,0.5933,0.6525,1.53,1.61,1.56,0.0154,1.002,1.50-1.65
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 1+ 3pm,3,0.5376,0.5566,1.8,1.89,1.77,-0.0145,1.022,1.65-1.85
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 15+ pr,3,0.5814,0.6056,1.65,1.73,1.62,-0.0161,1.023,1.50-1.65
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Devin Vassell 1+ 3pm,3,0.5497,0.5784,1.73,1.82,1.7,-0.0186,1.023,1.65-1.85
-NOP @ SAC,NOP win + Jeremiah Fears 4+ ast,2,0.3928,0.4608,2.17,2.28,2.09,-0.0366,1.028,1.85-2.10
-NOP @ SAC,NOP win + Jeremiah Fears 1+ 3pm,2,0.379,0.4461,2.24,2.35,2.15,-0.0421,1.023,2.10-2.50
-NOP @ SAC,NOP win + Jeremiah Fears 10+ pts,2,0.4263,0.5094,1.96,2.06,1.87,-0.0499,1.019,1.85-2.10
-NOP @ SAC,NOP -2.5 + Jeremiah Fears 4+ ast,2,0.3425,0.4136,2.42,2.54,2.3,-0.05,1.027,2.10-2.50
-NOP @ SAC,NOP -2.5 + Jeremiah Fears 1+ 3pm,2,0.3315,0.4018,2.49,2.61,2.36,-0.0522,1.026,2.10-2.50
-NOP @ SAC,NOP -2.5 + Jeremiah Fears 10+ pts,2,0.3719,0.4575,2.19,2.29,2.05,-0.0625,1.019,1.85-2.10
-NOP @ SAC,NOP win + Domantas Sabonis 20+ pra,2,0.4246,0.5088,1.97,2.06,1.81,-0.0768,0.991,1.65-1.85
-NOP @ SAC,Keegan Murray 3pm under 1.5 + Domantas Sabonis 20+ pra,2,0.5767,0.4991,2.0,2.1,1.82,-0.0913,0.996,1.65-1.85
-NOP @ SAC,Darius Acuff Jr. 3pm under 3.5 + Jeremiah Fears 10+ pts,2,0.6053,0.5333,1.88,1.97,1.7,-0.0928,1.001,1.65-1.85
+BOS @ DAL,BOS win + Payton Pritchard 15+ pa,2,0.4558,0.4504,2.22,2.33,2.25,0.0134,1.039,2.10-2.50
+BOS @ DAL,BOS win + Baylor Scheierman 5+ pr,2,0.4954,0.4804,2.08,2.19,2.07,-0.0063,1.013,1.85-2.10
+BOS @ DAL,BOS win + Jayson Tatum 4+ ast,2,0.5055,0.5043,1.98,2.08,1.97,-0.0082,1.019,1.85-2.10
+BOS @ DAL,BOS win + P.J. Washington 4+ reb,2,0.4765,0.4535,2.21,2.32,2.18,-0.0122,1.001,2.10-2.50
+BOS @ DAL,BOS win + Payton Pritchard 1+ 3pm,2,0.5175,0.5103,1.96,2.06,1.93,-0.0168,1.007,1.85-2.10
+BOS @ DAL,BOS win + Payton Pritchard 15+ pa + Jayson Tatum 4+ ast,3,0.4118,0.3966,2.52,2.65,2.46,-0.0249,1.061,2.10-2.50
+BOS @ DAL,Sam Hauser 3pm under 2.5 + Payton Pritchard 10+ pa,2,0.6851,0.5246,1.91,2.0,1.81,-0.0514,0.997,1.65-1.85
+BOS @ DAL,Sam Hauser 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6813,0.5228,1.91,2.01,1.81,-0.0514,0.998,1.65-1.85
+BOS @ DAL,Morez Johnson Jr. reb under 5.5 + P.J. Washington 10+ pr,2,0.6745,0.5187,1.93,2.02,1.82,-0.0538,0.997,1.65-1.85
+BOS @ DAL,Kyrie Irving stl under 1.5 + P.J. Washington 10+ pr,2,0.6727,0.5632,1.78,1.86,1.64,-0.0789,1.0,1.50-1.65
+BOS @ DAL,Baylor Scheierman 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6681,0.5631,1.78,1.86,1.63,-0.0812,1.0,1.50-1.65
+BOS @ DAL,Kyrie Irving stl under 1.5 + Jayson Tatum 4+ reb,2,0.6842,0.5817,1.72,1.81,1.58,-0.0822,1.001,1.50-1.65
+SAS @ MIL,SAS win + Luke Kornet ra under 10.5,2,0.5874,0.4983,2.01,2.11,2.21,0.1022,1.0,2.10-2.50
+SAS @ MIL,SAS win + Kel'el Ware pr under 22.5,2,0.5076,0.4752,2.1,2.21,2.29,0.0903,1.029,2.10-2.50
+SAS @ MIL,SAS win + Nate Ament pts under 7.5,2,0.4616,0.445,2.25,2.36,2.44,0.0877,1.037,2.10-2.50
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts,2,0.6038,0.6387,1.57,1.64,1.62,0.0348,1.017,1.50-1.65
+SAS @ MIL,SAS win + Stephon Castle 4+ reb,2,0.5933,0.6572,1.52,1.6,1.53,0.0059,1.002,1.50-1.65
+SAS @ MIL,SAS win + Kyle Kuzma 1+ 3pm,2,0.593,0.6581,1.52,1.6,1.51,-0.0075,0.989,1.50-1.65
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 1+ 3pm,3,0.5376,0.5435,1.84,1.93,1.81,-0.0147,1.022,1.65-1.85
+SAS @ MIL,Luke Kornet ra under 10.5 + Ryan Rollins 1+ 3pm,2,0.7065,0.4887,2.05,2.15,2.02,-0.0152,0.997,1.85-2.10
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 15+ pr,3,0.5814,0.5924,1.69,1.77,1.66,-0.0168,1.023,1.65-1.85
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Brayden Burries 4+ reb,3,0.5309,0.5306,1.88,1.98,1.85,-0.0176,1.016,1.85-2.10
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Devin Vassell 1+ 3pm,3,0.5497,0.5643,1.77,1.86,1.74,-0.0184,1.023,1.65-1.85
+SAS @ MIL,Luke Kornet ra under 10.5 + Brayden Burries 4+ reb,2,0.7026,0.4948,2.02,2.12,1.98,-0.0188,0.999,1.85-2.10
+NOP @ SAC,NOP win + Jeremiah Fears 4+ ast,2,0.3928,0.4593,2.18,2.29,2.14,-0.019,1.028,2.10-2.50
+NOP @ SAC,NOP win + Jeremiah Fears 1+ 3pm,2,0.379,0.4464,2.24,2.35,2.18,-0.0256,1.023,2.10-2.50
+NOP @ SAC,NOP win + Jeremiah Fears 15+ pa,2,0.4263,0.5113,1.96,2.05,1.89,-0.0326,1.021,1.85-2.10
+NOP @ SAC,NOP win + Jeremiah Fears 10+ pts,2,0.4263,0.5084,1.97,2.07,1.9,-0.0329,1.019,1.85-2.10
+NOP @ SAC,NOP -1.5 + Jeremiah Fears 4+ ast,2,0.3679,0.4334,2.31,2.42,2.23,-0.0346,1.028,2.10-2.50
+NOP @ SAC,NOP -1.5 + Jeremiah Fears 15+ pa,2,0.3996,0.4829,2.07,2.17,1.97,-0.0472,1.022,1.85-2.10
+NOP @ SAC,NOP win + Domantas Sabonis 20+ pra,2,0.4246,0.5103,1.96,2.06,1.84,-0.0615,0.991,1.65-1.85
+NOP @ SAC,Keegan Murray 3pm under 1.5 + Domantas Sabonis 20+ pra,2,0.5767,0.5006,2.0,2.1,1.81,-0.0921,0.996,1.65-1.85
+NOP @ SAC,Darius Acuff Jr. 3pm under 3.5 + Jeremiah Fears 10+ pts,2,0.6053,0.5323,1.88,1.97,1.71,-0.0923,1.001,1.65-1.85
+NOP @ SAC,Darius Acuff Jr. 3pm under 3.5 + Domantas Sabonis 20+ pra,2,0.6172,0.5468,1.83,1.92,1.65,-0.0985,0.996,1.50-1.65
