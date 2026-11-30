@@ -1,22 +1,22 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pr,2,0.5431,0.4105,2.44,2.56,2.34,-0.0402,1.006,2.10-2.50
-WAS @ CHA,WAS +3.5 + Kyshawn George 10+ pts,2,0.3689,0.4168,2.4,2.52,2.3,-0.0417,1.036,2.10-2.50
 WAS @ CHA,Christian Anderson 7+ pts + Bilal Coulibaly 5+ pr,2,0.5947,0.4482,2.23,2.34,2.14,-0.0425,1.003,2.10-2.50
+WAS @ CHA,WAS +3.5 + Kyshawn George 10+ pts,2,0.3689,0.4184,2.39,2.51,2.29,-0.043,1.036,2.10-2.50
 WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.5121,1.95,2.05,1.87,-0.0449,1.005,1.85-2.10
 WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pr,2,0.6108,0.4669,2.14,2.25,2.04,-0.0471,1.003,1.85-2.10
 WAS @ CHA,CHA win + Grayson Allen 10+ pr,2,0.5792,0.4655,2.15,2.26,2.05,-0.0471,1.018,1.85-2.10
 WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5385,1.86,1.95,1.76,-0.0536,1.002,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6839,0.5327,1.88,1.97,1.78,-0.0544,1.001,1.65-1.85
 WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pra,2,0.6681,0.5192,1.93,2.02,1.82,-0.0545,1.001,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6839,0.5333,1.88,1.97,1.77,-0.0547,1.001,1.65-1.85
 WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Alex Sarr 10+ pr,3,0.6878,0.5575,1.79,1.88,1.56,-0.1298,1.003,1.50-1.65
-WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Kyshawn George 10+ pts,3,0.6785,0.555,1.8,1.89,1.56,-0.1317,1.003,1.50-1.65
-WAS @ CHA,Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr + Kyshawn George 10+ pts,3,0.6792,0.5578,1.79,1.88,1.56,-0.1322,1.004,1.50-1.65
-DEN @ DET,DET win + Javonte Green 10+ pra,2,0.4634,0.433,2.31,2.43,2.29,-0.0106,1.017,2.10-2.50
-DEN @ DET,DET win + John Collins 15+ pra,2,0.4516,0.4412,2.27,2.38,2.23,-0.018,1.024,2.10-2.50
-DEN @ DET,DET win + Javonte Green 1+ 3pm,2,0.4581,0.4346,2.3,2.42,2.25,-0.0217,1.011,2.10-2.50
-DEN @ DET,DET win + Daniss Jenkins 4+ ast,2,0.4795,0.4723,2.12,2.22,2.06,-0.0247,1.019,1.85-2.10
-DEN @ DET,DET win + Javonte Green 5+ pa,2,0.5042,0.4854,2.06,2.16,2.0,-0.0282,1.009,1.85-2.10
-DEN @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.4808,0.4783,2.09,2.2,2.01,-0.0389,1.008,1.85-2.10
+WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Kyshawn George 10+ pts,3,0.6785,0.5571,1.79,1.88,1.56,-0.1328,1.003,1.50-1.65
+WAS @ CHA,Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr + Kyshawn George 10+ pts,3,0.6792,0.56,1.79,1.88,1.55,-0.1333,1.004,1.50-1.65
+DEN @ DET,DET win + Javonte Green 10+ pra,2,0.4634,0.433,2.31,2.43,2.32,0.0039,1.017,2.10-2.50
+DEN @ DET,DET win + John Collins 15+ pra,2,0.4516,0.4412,2.27,2.38,2.26,-0.0036,1.024,2.10-2.50
+DEN @ DET,DET win + Javonte Green 1+ 3pm,2,0.4581,0.4346,2.3,2.42,2.28,-0.0074,1.011,2.10-2.50
+DEN @ DET,DET win + Daniss Jenkins 4+ ast,2,0.4795,0.4723,2.12,2.22,2.1,-0.0104,1.019,1.85-2.10
+DEN @ DET,DET win + Javonte Green 5+ pa,2,0.5042,0.4854,2.06,2.16,2.03,-0.0139,1.009,1.85-2.10
+DEN @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.4808,0.4783,2.09,2.2,2.04,-0.0248,1.008,1.85-2.10
 DEN @ DET,Javonte Green 10+ pra + Cameron Johnson 10+ pa + Ausar Thompson 4+ ast,3,0.6532,0.4957,2.02,2.12,1.8,-0.1091,1.006,1.65-1.85
 DEN @ DET,Javonte Green 10+ pra + Cameron Johnson 10+ pa + Daniss Jenkins 4+ ast,3,0.6668,0.5124,1.95,2.05,1.73,-0.1139,1.004,1.65-1.85
 DEN @ DET,Javonte Green 1+ 3pm + Cameron Johnson 10+ pa + John Collins 15+ pra,3,0.6228,0.4821,2.07,2.18,1.84,-0.1146,1.006,1.65-1.85
@@ -37,16 +37,16 @@ OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pa,2,0.7251,0.5795,1.73,
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Isaiah Hartenstein 15+ pra,2,0.7094,0.572,1.75,1.84,1.63,-0.0676,0.999,1.50-1.65
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + HOU win,2,0.5651,0.4439,2.25,2.37,2.33,0.0357,1.016,2.10-2.50
 LAL @ HOU,HOU win + Quentin Grimes ast under 2.5,2,0.4615,0.4055,2.47,2.59,2.45,-0.0049,1.016,2.10-2.50
-LAL @ HOU,HOU win + Reed Sheppard 5+ pr,2,0.5745,0.5342,1.87,1.97,1.82,-0.029,1.009,1.65-1.85
-LAL @ HOU,HOU win + Jabari Smith Jr. 15+ pra,2,0.5957,0.5721,1.75,1.84,1.69,-0.0337,1.014,1.65-1.85
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Reed Sheppard 5+ pr,2,0.6868,0.5039,1.98,2.08,1.92,-0.0346,1.001,1.85-2.10
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + HOU win + Jabari Smith Jr. 10+ pr,3,0.5457,0.4107,2.43,2.56,2.39,-0.0177,1.019,2.10-2.50
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7691,0.5641,1.77,1.86,1.71,-0.0378,0.998,1.65-1.85
 LAL @ HOU,HOU win + Reed Sheppard 5+ pa,2,0.5912,0.5656,1.77,1.86,1.7,-0.0383,1.008,1.65-1.85
-LAL @ HOU,game over 221.5 + Jabari Smith Jr. 15+ pra,2,0.4693,0.4335,2.31,2.42,2.22,-0.0392,1.042,2.10-2.50
+LAL @ HOU,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.6104,0.5795,1.73,1.81,1.66,-0.0387,1.005,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Luka Doncic 1+ stl,2,0.6528,0.4844,2.06,2.17,1.98,-0.0411,0.998,1.85-2.10
+LAL @ HOU,HOU win + Quentin Grimes 5+ pr,2,0.6367,0.5919,1.69,1.77,1.62,-0.0421,0.996,1.50-1.65
 LAL @ HOU,HOU win + Luka Doncic 1+ stl,2,0.5421,0.5098,1.96,2.06,1.88,-0.0424,0.999,1.85-2.10
-LAL @ HOU,HOU win + Jake LaRavia 5+ pr,2,0.6091,0.5797,1.73,1.81,1.64,-0.0513,0.993,1.50-1.65
-LAL @ HOU,Reed Sheppard 5+ pr + Luka Doncic 1+ stl,2,0.6707,0.589,1.7,1.78,1.54,-0.0915,1.002,1.50-1.65
-LAL @ HOU,Reed Sheppard 5+ pr + Ziaire Williams 5+ pra,2,0.6817,0.6003,1.67,1.75,1.51,-0.0928,1.001,1.50-1.65
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pr,2,0.789,0.5951,1.68,1.76,1.61,-0.0434,1.0,1.50-1.65
+LAL @ HOU,HOU win + Jabari Smith Jr. 10+ pr,2,0.6561,0.6273,1.59,1.67,1.52,-0.0434,1.003,1.50-1.65
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Ziaire Williams 5+ pra,2,0.6618,0.4924,2.03,2.13,1.94,-0.0449,0.995,1.85-2.10
 BOS @ DAL,BOS win + Payton Pritchard 10+ pts,2,0.4724,0.4557,2.19,2.3,2.18,-0.0068,1.028,2.10-2.50
 BOS @ DAL,BOS win + Baylor Scheierman 5+ pr,2,0.4954,0.4789,2.09,2.19,2.04,-0.0224,1.013,1.85-2.10
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 4+ reb,2,0.6124,0.4348,2.3,2.41,2.24,-0.0263,0.997,2.10-2.50
