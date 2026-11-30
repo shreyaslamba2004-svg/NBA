@@ -11,39 +11,42 @@ WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6842,0.5349,1.87,1.96
 WAS @ CHA,Grayson Allen 10+ pa + Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr,3,0.7318,0.5777,1.73,1.82,1.52,-0.1235,1.002,1.50-1.65
 WAS @ CHA,Grayson Allen 10+ pa + Alex Sarr 10+ pr + Anthony Davis 6+ reb,3,0.711,0.576,1.74,1.82,1.51,-0.1289,1.003,1.50-1.65
 WAS @ CHA,Grayson Allen 10+ pa + Alex Sarr 10+ pr + Trae Young 1+ 3pm,3,0.6989,0.5651,1.77,1.86,1.54,-0.1314,1.0,1.50-1.65
-DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 1+ 3pm,2,0.8239,0.5174,1.93,2.03,1.99,0.0318,1.0,1.85-2.10
-DEN @ DET,Duncan Robinson 11+ pts + Nikola Jokic 6+ ast,2,0.7086,0.4859,2.06,2.16,2.11,0.0275,1.002,2.10-2.50
-DEN @ DET,Duncan Robinson 11+ pts + Julian Strawther 1+ 3pm,2,0.7108,0.4848,2.06,2.17,2.12,0.0268,1.0,2.10-2.50
-DEN @ DET,Marvin Bagley III 7+ pts + Nikola Jokic 6+ ast,2,0.755,0.4915,2.03,2.14,2.08,0.0229,1.003,1.85-2.10
-DEN @ DET,Marvin Bagley III 7+ pts + Julian Strawther 1+ 3pm,2,0.7579,0.4908,2.04,2.14,2.08,0.0229,1.001,1.85-2.10
-DEN @ DET,Duncan Robinson 14+ pr + Nikola Jokic 6+ ast,2,0.6745,0.4597,2.18,2.28,2.18,0.002,1.003,2.10-2.50
-DEN @ DET,Cameron Johnson 6+ ra + Duncan Robinson 1+ 3pm,2,0.6704,0.5228,1.91,2.01,1.8,-0.057,0.999,1.65-1.85
-DEN @ DET,Duncan Robinson 2+ ast + Nikola Jokic 6+ ast,2,0.6532,0.5291,1.89,1.98,1.77,-0.0634,1.003,1.65-1.85
-DEN @ DET,Duncan Robinson 2+ ast + Julian Strawther 1+ 3pm,2,0.6542,0.5271,1.9,1.99,1.77,-0.0655,0.999,1.65-1.85
-OKC @ BKN,Shai Gilgeous-Alexander 41+ pra + OKC win,2,0.4728,0.4191,2.39,2.51,2.4,0.007,1.055,2.10-2.50
-OKC @ BKN,Shai Gilgeous-Alexander 37+ pa + OKC win,2,0.4745,0.4123,2.43,2.55,2.44,0.0058,1.056,2.10-2.50
-OKC @ BKN,Shai Gilgeous-Alexander 31+ pts + OKC win,2,0.4665,0.4056,2.47,2.59,2.46,-0.0027,1.048,2.10-2.50
-OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + OKC win,2,0.5598,0.4746,2.11,2.21,2.07,-0.0192,1.019,1.85-2.10
-OKC @ BKN,Bennett Stirtz 3pm under 1.5 + Egor Demin 5+ pr,2,0.5987,0.4639,2.16,2.26,2.04,-0.0537,1.0,1.85-2.10
-OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Julius Randle 4+ reb,2,0.6661,0.5096,1.96,2.06,1.86,-0.0539,0.998,1.85-2.10
+DEN @ DET,John Collins 12+ pts + Duncan Robinson 10+ pr,2,0.5984,0.4694,2.13,2.24,2.26,0.061,1.005,2.10-2.50
+DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 10+ pr,2,0.7906,0.4566,2.19,2.3,2.32,0.0593,0.999,2.10-2.50
+DEN @ DET,Marvin Bagley III 7+ pts + Julian Strawther 10+ pts,2,0.7068,0.4427,2.26,2.37,2.34,0.0365,1.004,2.10-2.50
+DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 1+ 3pm,2,0.8239,0.5237,1.91,2.01,1.96,0.0279,1.0,1.85-2.10
+DEN @ DET,John Collins 12+ pts + Isaiah Joe 15+ pra,2,0.5628,0.4904,2.04,2.14,2.1,0.0273,1.007,1.85-2.10
+DEN @ DET,John Collins 12+ pts + Duncan Robinson 1+ 3pm,2,0.6222,0.5371,1.86,1.96,1.91,0.0272,1.004,1.85-2.10
+DEN @ DET,Julian Strawther 10+ pts + Javonte Green 10+ pr,2,0.6685,0.5715,1.75,1.84,1.6,-0.0831,1.003,1.50-1.65
+DEN @ DET,Julian Strawther 10+ pts + Isaiah Joe 2+ 3pm,2,0.6982,0.6009,1.66,1.75,1.52,-0.0857,1.002,1.50-1.65
+DEN @ DET,Javonte Green 10+ pr + Isaiah Joe 2+ 3pm,2,0.6908,0.6013,1.66,1.75,1.52,-0.0862,1.005,1.50-1.65
+DEN @ DET,Duncan Robinson 10+ pr + Julian Strawther 10+ pts + Daniss Jenkins 1+ 3pm,3,0.6785,0.5017,1.99,2.09,1.79,-0.1042,1.002,1.65-1.85
+DEN @ DET,Duncan Robinson 10+ pr + Javonte Green 10+ pr + Isaiah Joe 10+ pr,3,0.7153,0.5385,1.86,1.95,1.66,-0.105,1.006,1.65-1.85
+DEN @ DET,Duncan Robinson 10+ pr + Javonte Green 10+ pr + Daniss Jenkins 1+ 3pm,3,0.671,0.5017,1.99,2.09,1.78,-0.1051,1.004,1.65-1.85
+OKC @ BKN,Day'Ron Sharpe 10+ pts + Julius Randle 4+ reb,2,0.5025,0.4122,2.43,2.55,2.35,-0.0316,1.004,2.10-2.50
+OKC @ BKN,Day'Ron Sharpe 10+ pts + Noah Clowney 5+ pa,2,0.5115,0.4339,2.3,2.42,2.22,-0.0359,1.01,2.10-2.50
+OKC @ BKN,Ajay Mitchell pts under 18.5 + Julius Randle 4+ reb,2,0.523,0.415,2.41,2.53,2.32,-0.0389,0.994,2.10-2.50
+OKC @ BKN,Day'Ron Sharpe 10+ pts + Egor Demin 5+ pa,2,0.5457,0.4676,2.14,2.25,2.04,-0.045,1.003,1.85-2.10
+OKC @ BKN,Day'Ron Sharpe 10+ pts + Egor Demin 5+ pr,2,0.5428,0.4637,2.16,2.26,2.06,-0.045,1.002,1.85-2.10
+OKC @ BKN,Day'Ron Sharpe 10+ pts + Isaiah Hartenstein 15+ pra,2,0.5336,0.4613,2.17,2.28,2.06,-0.0483,1.003,1.85-2.10
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Bennett Stirtz 5+ pr,2,0.661,0.5234,1.91,2.01,1.79,-0.0621,0.999,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 1+ 3pm,2,0.6922,0.5523,1.81,1.9,1.7,-0.0624,1.001,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pr,2,0.7231,0.576,1.74,1.82,1.63,-0.0625,1.001,1.50-1.65
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Noah Clowney 5+ pa,2,0.6747,0.5338,1.87,1.97,1.76,-0.0627,0.999,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pa,2,0.7251,0.5795,1.73,1.81,1.61,-0.0648,0.999,1.50-1.65
-OKC @ BKN,OKC win + Julius Randle 4+ reb,2,0.6452,0.5964,1.68,1.76,1.57,-0.0659,0.999,1.50-1.65
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + HOU win,2,0.5651,0.4347,2.3,2.42,2.27,-0.0153,1.016,2.10-2.50
-LAL @ HOU,game over 221.5 + Alperen Sengun 20+ pr,2,0.4742,0.4263,2.35,2.46,2.27,-0.0335,1.039,2.10-2.50
-LAL @ HOU,game over 221.5 + Alperen Sengun 25+ pra,2,0.4812,0.4366,2.29,2.4,2.21,-0.0369,1.039,2.10-2.50
-LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pra,2,0.6192,0.4693,2.13,2.24,2.03,-0.0465,1.0,1.85-2.10
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Isaiah Hartenstein 15+ pra,2,0.7094,0.572,1.75,1.84,1.63,-0.0676,0.999,1.50-1.65
+LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 6+ reb,2,0.5542,0.4355,2.3,2.41,2.28,-0.0076,1.002,2.10-2.50
+LAL @ HOU,Walker Kessler pts under 11.5 + Reed Sheppard 5+ pa,2,0.5531,0.4365,2.29,2.41,2.27,-0.008,1.003,2.10-2.50
+LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pr,2,0.5588,0.437,2.29,2.4,2.27,-0.0092,0.999,2.10-2.50
+LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pra,2,0.6192,0.4869,2.05,2.16,2.03,-0.0098,1.0,1.85-2.10
+LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 20+ pra,2,0.5645,0.4739,2.11,2.22,2.03,-0.0362,1.001,1.85-2.10
+LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 15+ pr,2,0.565,0.4753,2.1,2.21,2.02,-0.0377,1.0,1.85-2.10
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Reed Sheppard 5+ pa,2,0.7081,0.5416,1.85,1.94,1.76,-0.048,1.002,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 20+ pr,2,0.7163,0.5428,1.84,1.93,1.75,-0.0481,0.999,1.65-1.85
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 25+ pra,2,0.7272,0.5513,1.81,1.9,1.73,-0.0485,0.999,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7691,0.5815,1.72,1.81,1.64,-0.0487,0.998,1.50-1.65
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7599,0.5764,1.73,1.82,1.65,-0.0488,0.999,1.65-1.85
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 20+ pra,2,0.7937,0.6075,1.65,1.73,1.56,-0.0498,1.0,1.50-1.65
-LAL @ HOU,Kevin Durant 9+ ra + Quentin Grimes 5+ pr,2,0.5898,0.4596,2.18,2.28,2.06,-0.0535,1.001,1.85-2.10
-LAL @ HOU,Kevin Durant 9+ ra + Quentin Grimes 5+ pa,2,0.5817,0.4548,2.2,2.31,2.08,-0.0553,1.0,1.85-2.10
-LAL @ HOU,HOU win + Quentin Grimes 5+ pr,2,0.6367,0.5658,1.77,1.86,1.62,-0.0806,0.996,1.50-1.65
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7599,0.5784,1.73,1.82,1.64,-0.0499,0.999,1.50-1.65
+LAL @ HOU,Alperen Sengun 20+ pr + Quentin Grimes 5+ pa + Luka Doncic 4+ reb,3,0.6929,0.5768,1.73,1.82,1.5,-0.1339,1.006,1.50-1.65
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 4+ reb,2,0.6124,0.4301,2.33,2.44,2.27,-0.023,0.997,2.10-2.50
 BOS @ DAL,Sam Hauser 3pm under 2.5 + Cooper Flagg 4+ reb,2,0.6422,0.4607,2.17,2.28,2.11,-0.0268,1.0,2.10-2.50
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 10+ pra,2,0.6888,0.5028,1.99,2.09,1.93,-0.0315,1.0,1.85-2.10
@@ -58,16 +61,14 @@ BOS @ DAL,Kyrie Irving stl under 1.5 + P.J. Washington 10+ pra,2,0.6896,0.5811,1
 BOS @ DAL,Kyrie Irving stl under 1.5 + Jayson Tatum 4+ reb,2,0.6842,0.5783,1.73,1.82,1.59,-0.0807,1.001,1.50-1.65
 SAS @ MIL,Luke Kornet pra under 18.5 + Brayden Burries 4+ reb,2,0.7287,0.4495,2.22,2.34,2.3,0.0357,1.0,2.10-2.50
 SAS @ MIL,Luke Kornet pra under 18.5 + Ryan Rollins 1+ 3pm,2,0.7326,0.4571,2.19,2.3,2.25,0.0299,0.998,2.10-2.50
-SAS @ MIL,Luke Kornet reb under 7.5 + SAS win,2,0.5594,0.4183,2.39,2.51,2.44,0.021,1.005,2.10-2.50
 SAS @ MIL,Luke Kornet pra under 18.5 + Tyler Herro 1+ 3pm,2,0.7641,0.4986,2.01,2.11,2.04,0.0189,1.0,1.85-2.10
+SAS @ MIL,Luke Kornet pra under 18.5 + Julian Champagnie 10+ pts,2,0.665,0.4241,2.36,2.48,2.4,0.0184,0.993,2.10-2.50
 SAS @ MIL,Luke Kornet pra under 18.5 + Tyler Herro 15+ pr,2,0.7563,0.494,2.02,2.13,2.06,0.0157,0.998,1.85-2.10
 SAS @ MIL,Luke Kornet pra under 18.5 + Tyler Herro 20+ pra,2,0.7388,0.484,2.07,2.17,2.09,0.0139,0.997,1.85-2.10
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts,2,0.6038,0.5816,1.72,1.81,1.62,-0.0569,1.017,1.50-1.65
-SAS @ MIL,SAS win + Brayden Burries 4+ reb,2,0.6462,0.602,1.66,1.74,1.56,-0.0634,0.999,1.50-1.65
-SAS @ MIL,SAS win + Stephon Castle 4+ reb,2,0.5933,0.5934,1.69,1.77,1.55,-0.0808,1.002,1.50-1.65
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Devin Vassell 1+ 3pm,3,0.5497,0.5135,1.95,2.04,1.74,-0.1053,1.023,1.65-1.85
-SAS @ MIL,SAS win + Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm,3,0.5712,0.4911,2.04,2.14,1.82,-0.1063,0.997,1.65-1.85
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 1+ 3pm,3,0.5376,0.5047,1.98,2.08,1.77,-0.1072,1.022,1.65-1.85
+SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Julian Champagnie 10+ pts,3,0.6313,0.5012,2.0,2.1,1.75,-0.1253,1.001,1.65-1.85
+SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Kyle Kuzma 1+ 3pm,3,0.6367,0.5176,1.93,2.03,1.68,-0.1322,1.001,1.65-1.85
+SAS @ MIL,Brayden Burries 4+ reb + Julian Champagnie 10+ pts + Stephon Castle 4+ reb,3,0.5752,0.4847,2.06,2.17,1.78,-0.1387,1.004,1.65-1.85
+SAS @ MIL,Julian Champagnie 10+ pts + Kyle Kuzma 1+ 3pm + Tyler Herro 15+ pr,3,0.606,0.5331,1.88,1.97,1.59,-0.1498,1.004,1.50-1.65
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 15+ pra,2,0.6115,0.4572,2.19,2.3,2.1,-0.0379,1.002,2.10-2.50
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 10+ pa,2,0.6246,0.4687,2.13,2.24,2.05,-0.0387,1.003,1.85-2.10
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Domantas Sabonis 10+ reb,2,0.5475,0.4031,2.48,2.61,2.38,-0.0392,0.997,2.10-2.50
