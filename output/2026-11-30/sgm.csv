@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pr,2,0.5431,0.4081,2.45,2.57,2.36,-0.0381,1.006,2.10-2.50
+WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pr,2,0.5431,0.406,2.46,2.59,2.37,-0.0366,1.006,2.10-2.50
 WAS @ CHA,Christian Anderson 7+ pts + Bilal Coulibaly 5+ pr,2,0.5947,0.4456,2.24,2.36,2.15,-0.0404,1.003,2.10-2.50
 WAS @ CHA,Christian Anderson 7+ pts + Alex Sarr 10+ pr,2,0.542,0.4075,2.45,2.58,2.35,-0.0406,1.004,2.10-2.50
 WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.5127,1.95,2.05,1.86,-0.0453,1.005,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Alex Sarr 10+ pr,2,0.6117,0.4683,2.14,2.24,2.04,-0.0465,1.005,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pr,2,0.6108,0.4673,2.14,2.25,2.04,-0.0474,1.003,1.85-2.10
+WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pr,2,0.6108,0.465,2.15,2.26,2.05,-0.0459,1.003,1.85-2.10
+WAS @ CHA,CHA win + Grayson Allen 10+ pr,2,0.5792,0.4636,2.16,2.26,2.06,-0.0459,1.018,1.85-2.10
 WAS @ CHA,Anthony Davis 2+ ast + Trae Young 10+ pr,2,0.6672,0.52,1.92,2.02,1.82,-0.0531,1.003,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5392,1.85,1.95,1.75,-0.054,1.002,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5385,1.86,1.95,1.76,-0.0536,1.002,1.65-1.85
 WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6839,0.5319,1.88,1.97,1.78,-0.054,1.001,1.65-1.85
-WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Alex Sarr 10+ pr,3,0.6878,0.5575,1.79,1.88,1.56,-0.1297,1.003,1.50-1.65
-WAS @ CHA,Grayson Allen 10+ pr + Alex Sarr 10+ pr + Kyshawn George 15+ pra,3,0.6725,0.556,1.8,1.89,1.56,-0.132,1.006,1.50-1.65
-WAS @ CHA,Grayson Allen 10+ pr + Alex Sarr 10+ pr + Trae Young 1+ 3pm,3,0.6622,0.5443,1.84,1.93,1.59,-0.133,1.003,1.50-1.65
+WAS @ CHA,Grayson Allen 10+ pr + Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr,3,0.6878,0.5546,1.8,1.89,1.57,-0.1284,1.003,1.50-1.65
+WAS @ CHA,Alex Sarr 5+ pa + Grayson Allen 10+ pr + Kyshawn George 10+ pts,3,0.6872,0.5597,1.79,1.88,1.56,-0.1297,1.004,1.50-1.65
+WAS @ CHA,Grayson Allen 10+ pr + Alex Sarr 10+ pr + Trae Young 1+ 3pm,3,0.6622,0.5415,1.85,1.94,1.6,-0.1316,1.003,1.50-1.65
 DEN @ DET,DEN +2.5 + Cameron Johnson 10+ pa,2,0.477,0.4135,2.42,2.54,2.33,-0.0366,1.028,2.10-2.50
 DEN @ DET,Cameron Johnson 19+ pra + Javonte Green 1+ 3pm,2,0.5166,0.3931,2.54,2.67,2.44,-0.0421,1.004,2.10-2.50
 DEN @ DET,Ausar Thompson 6+ ast + Javonte Green 10+ pra,2,0.5383,0.41,2.44,2.56,2.33,-0.0433,1.008,2.10-2.50
@@ -25,28 +25,28 @@ DEN @ DET,Cameron Johnson 10+ pa + Ausar Thompson 4+ ast + Javonte Green 5+ pa,3
 DEN @ DET,Javonte Green 1+ 3pm + Cameron Johnson 10+ pr + Nikola Jokic 6+ ast,3,0.6932,0.5442,1.84,1.93,1.62,-0.1185,1.006,1.50-1.65
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 3pm under 2.5,2,0.5526,0.3997,2.5,2.63,2.43,-0.0271,1.007,2.10-2.50
 OKC @ BKN,Bennett Stirtz 3pm under 1.5 + Julius Randle 4+ reb,2,0.5539,0.4188,2.39,2.51,2.28,-0.0462,1.001,2.10-2.50
+OKC @ BKN,Shai Gilgeous-Alexander 37+ pa + Julius Randle 4+ reb,2,0.5483,0.4259,2.35,2.47,2.24,-0.0468,1.004,2.10-2.50
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Julius Randle 4+ reb,2,0.6661,0.5045,1.98,2.08,1.88,-0.0504,0.998,1.85-2.10
-OKC @ BKN,Shai Gilgeous-Alexander 31+ pts + Julius Randle 4+ reb,2,0.5434,0.4236,2.36,2.48,2.24,-0.0518,1.004,2.10-2.50
+OKC @ BKN,Shai Gilgeous-Alexander 37+ pa + Kenrich Williams 5+ pa,2,0.5751,0.4655,2.15,2.26,2.03,-0.055,1.008,1.85-2.10
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Bennett Stirtz 5+ pr,2,0.661,0.5147,1.94,2.04,1.83,-0.0567,0.999,1.65-1.85
+OKC @ BKN,Bennett Stirtz 3pm under 1.5 + Day'Ron Sharpe 10+ pr,2,0.5902,0.4612,2.17,2.28,2.04,-0.057,1.0,1.85-2.10
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 10+ pr,2,0.7126,0.5578,1.79,1.88,1.69,-0.0574,1.0,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 1+ 3pm,2,0.6922,0.5449,1.84,1.93,1.73,-0.0579,1.001,1.65-1.85
-OKC @ BKN,Bennett Stirtz 3pm under 1.5 + Jared McCain 1+ 3pm,2,0.573,0.4502,2.22,2.33,2.09,-0.0582,1.0,1.85-2.10
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pr,2,0.7231,0.5722,1.75,1.83,1.64,-0.0598,1.001,1.50-1.65
-OKC @ BKN,Bennett Stirtz 3pm under 1.5 + Egor Demin 5+ pr,2,0.5987,0.4729,2.11,2.22,1.99,-0.0599,1.0,1.85-2.10
-OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 10+ pr,2,0.6855,0.5393,1.85,1.95,1.74,-0.0607,0.998,1.65-1.85
-OKC @ BKN,Egor Demin 3pm under 2.5 + Isaiah Hartenstein 15+ pra,2,0.6857,0.5761,1.74,1.82,1.6,-0.0807,0.999,1.50-1.65
-OKC @ BKN,Egor Demin 3pm under 2.5 + Bennett Stirtz 5+ pra,2,0.675,0.5673,1.76,1.85,1.62,-0.0815,0.998,1.50-1.65
+OKC @ BKN,Egor Demin 3pm under 2.5 + Kenrich Williams 5+ pa,2,0.6749,0.563,1.78,1.86,1.64,-0.0767,1.001,1.50-1.65
+OKC @ BKN,Egor Demin 3pm under 2.5 + Day'Ron Sharpe 10+ pr,2,0.687,0.5683,1.76,1.85,1.62,-0.0774,0.998,1.50-1.65
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + HOU win,2,0.5651,0.4568,2.19,2.3,2.2,0.006,1.016,2.10-2.50
-LAL @ HOU,HOU win + Luka Doncic 3pm under 4.5,2,0.488,0.4206,2.38,2.5,2.36,-0.0063,1.026,2.10-2.50
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Luka Doncic 3pm under 4.5,2,0.5745,0.4019,2.49,2.61,2.44,-0.02,1.002,2.10-2.50
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Luka Doncic 4+ reb,2,0.6924,0.5209,1.92,2.02,1.83,-0.0455,0.999,1.65-1.85
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7691,0.5844,1.71,1.8,1.63,-0.0501,0.998,1.50-1.65
-LAL @ HOU,HOU win + Kevin Durant 20+ pra,2,0.6226,0.5983,1.67,1.75,1.58,-0.0518,1.014,1.50-1.65
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.7088,0.5461,1.83,1.92,1.74,-0.0519,1.0,1.65-1.85
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.7033,0.5381,1.86,1.95,1.76,-0.052,0.998,1.65-1.85
-LAL @ HOU,HOU -6.5 + Alperen Sengun 10+ pts,2,0.4794,0.4627,2.16,2.27,2.05,-0.0534,1.014,1.85-2.10
-LAL @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.6408,0.615,1.63,1.71,1.54,-0.0543,1.011,1.50-1.65
-LAL @ HOU,HOU -6.5 + Quentin Grimes 5+ pr,2,0.4736,0.4459,2.24,2.35,2.1,-0.0658,0.993,1.85-2.10
-LAL @ HOU,HOU -6.5 + Alperen Sengun 4+ reb,2,0.4905,0.4691,2.13,2.24,1.99,-0.0661,0.998,1.85-2.10
+LAL @ HOU,Kevin Durant 9+ ra + Luka Doncic 4+ reb,2,0.5304,0.3933,2.54,2.67,2.45,-0.0361,1.002,2.10-2.50
+LAL @ HOU,Kevin Durant 9+ ra + Quentin Grimes 5+ pr,2,0.5898,0.4386,2.28,2.39,2.19,-0.0376,1.001,2.10-2.50
+LAL @ HOU,HOU -6.5 + Alperen Sengun 10+ pts,2,0.4794,0.4619,2.16,2.27,2.08,-0.0396,1.014,1.85-2.10
+LAL @ HOU,Kevin Durant 9+ ra + Jabari Smith Jr. 10+ pr,2,0.604,0.4626,2.16,2.27,2.06,-0.0453,1.002,1.85-2.10
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Luka Doncic 4+ reb,2,0.6924,0.5216,1.92,2.01,1.83,-0.046,0.999,1.65-1.85
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7691,0.581,1.72,1.81,1.64,-0.0485,0.998,1.50-1.65
+LAL @ HOU,HOU -6.5 + Jabari Smith Jr. 10+ pr,2,0.4902,0.4725,2.12,2.22,2.01,-0.0485,1.005,1.85-2.10
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.7302,0.5583,1.79,1.88,1.7,-0.0518,0.998,1.65-1.85
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.7033,0.5378,1.86,1.95,1.76,-0.0518,0.998,1.65-1.85
+LAL @ HOU,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.6104,0.5749,1.74,1.83,1.65,-0.0538,1.005,1.50-1.65
+LAL @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.6408,0.6139,1.63,1.71,1.54,-0.0539,1.011,1.50-1.65
 BOS @ DAL,BOS win + Payton Pritchard 10+ pts,2,0.4724,0.4618,2.17,2.27,2.2,0.0175,1.028,2.10-2.50
 BOS @ DAL,BOS win + Jayson Tatum 4+ ast,2,0.5055,0.5043,1.98,2.08,1.99,0.0026,1.019,1.85-2.10
 BOS @ DAL,BOS win + P.J. Washington 4+ reb,2,0.4765,0.4557,2.19,2.3,2.19,-0.0029,1.001,2.10-2.50
@@ -59,8 +59,18 @@ BOS @ DAL,Sam Hauser 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6813,0.5232,1.91,2.
 BOS @ DAL,Kyrie Irving stl under 1.5 + P.J. Washington 10+ pr,2,0.6727,0.5644,1.77,1.86,1.63,-0.0795,1.0,1.50-1.65
 BOS @ DAL,Kyrie Irving stl under 1.5 + Jayson Tatum 4+ reb,2,0.6842,0.5822,1.72,1.8,1.58,-0.0825,1.001,1.50-1.65
 BOS @ DAL,Kyrie Irving stl under 1.5 + Payton Pritchard 1+ 3pm,2,0.6636,0.5634,1.77,1.86,1.63,-0.0828,1.0,1.50-1.65
-SAS @ MIL,SAS win + game under 227.5,2,0.4105,0.4212,2.37,2.49,2.45,0.0325,1.007,2.10-2.50
-SAS @ MIL,SAS win + game over 223.5,2,0.3904,0.4297,2.33,2.44,2.37,0.0195,0.998,2.10-2.50
+SAS @ MIL,Luke Kornet pra under 20.5 + SAS win,2,0.6499,0.5007,2.0,2.1,2.3,0.1531,0.996,2.10-2.50
+SAS @ MIL,SAS win + Luke Kornet ra under 10.5,2,0.5874,0.4951,2.02,2.12,2.25,0.1139,1.0,2.10-2.50
+SAS @ MIL,Luke Kornet pra under 20.5 + SAS win + Stephon Castle 15+ pr,3,0.6246,0.4625,2.16,2.27,2.37,0.0941,1.0,2.10-2.50
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts,2,0.6038,0.6586,1.52,1.59,1.57,0.0329,1.017,1.50-1.65
+SAS @ MIL,SAS win + Luke Kornet ast under 2.5,2,0.5064,0.5251,1.9,2.0,1.95,0.0237,0.992,1.85-2.10
+SAS @ MIL,Luke Kornet pra under 20.5 + Stephon Castle 1+ 3pm,2,0.7864,0.5076,1.97,2.07,2.01,0.0216,1.0,1.85-2.10
+SAS @ MIL,Luke Kornet pra under 20.5 + Stephon Castle 15+ pr,2,0.8487,0.5522,1.81,1.9,1.84,0.0173,0.998,1.65-1.85
+SAS @ MIL,Luke Kornet pra under 20.5 + Devin Vassell 1+ 3pm,2,0.8021,0.526,1.9,2.0,1.93,0.015,0.998,1.85-2.10
+SAS @ MIL,SAS win + Stephon Castle 4+ reb,2,0.5933,0.6545,1.53,1.6,1.55,0.0145,1.002,1.50-1.65
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 20+ pr,3,0.519,0.5541,1.8,1.89,1.78,-0.0136,1.033,1.65-1.85
+SAS @ MIL,SAS win + Stephon Castle 1+ 3pm + Julian Champagnie 10+ pts,3,0.5376,0.5593,1.79,1.88,1.76,-0.016,1.022,1.65-1.85
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 4+ ast,3,0.5599,0.5962,1.68,1.76,1.64,-0.0225,1.023,1.50-1.65
 NOP @ SAC,Yves Missi pr under 13.5 + Trey Murphy III 1+ 3pm,2,0.6216,0.4662,2.15,2.25,2.05,-0.0425,0.999,1.85-2.10
 NOP @ SAC,Yves Missi pr under 13.5 + Darius Acuff Jr. 1+ 3pm,2,0.6305,0.4811,2.08,2.18,1.98,-0.0454,1.001,1.85-2.10
 NOP @ SAC,Yves Missi pr under 13.5 + Trey Murphy III 10+ pa,2,0.6281,0.4766,2.1,2.2,2.0,-0.0473,0.997,1.85-2.10
