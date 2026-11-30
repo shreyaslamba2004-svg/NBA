@@ -2248,15 +2248,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910060,MIN @ SAC,MIN,1626168,Trey Lyles,ra,8.5,False,0.304,,model only,0.304
 401910060,MIN @ SAC,MIN,1626168,Trey Lyles,ra,9.5,False,0.2182,,model only,0.2182
 401910060,MIN @ SAC,MIN,1626168,Trey Lyles,ra,10.5,False,0.1506,,model only,0.1506
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,15.5,False,0.7251,0.7191,est,0.7202
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,16.5,False,0.6748,0.6683,est,0.6695
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,15.5,False,0.7251,0.7199,est,0.7208
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,16.5,False,0.6748,0.6691,est,0.6701
 401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,17.5,False,0.6292,0.6188,book,0.6207
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,18.5,False,0.5792,0.5719,est,0.5732
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,19.5,True,0.5276,0.5201,book,0.5214
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,20.5,False,0.4792,0.4717,est,0.4731
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,21.5,False,0.4326,0.4253,est,0.4266
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,22.5,False,0.3871,0.3801,est,0.3814
-401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,23.5,False,0.3443,0.3376,est,0.3388
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,18.5,False,0.5792,0.5727,est,0.5739
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,19.5,True,0.5276,0.521,book,0.5222
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,20.5,False,0.4792,0.4726,est,0.4738
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,21.5,False,0.4326,0.4261,est,0.4273
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,22.5,False,0.3871,0.3809,est,0.382
+401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,pts,23.5,False,0.3443,0.3384,est,0.3395
 401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,reb,2.5,False,0.9302,0.8879,book,0.8956
 401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,reb,3.5,False,0.8433,0.81,book,0.816
 401910060,MIN @ SAC,MIN,1630183,Jaden McDaniels,reb,4.5,False,0.7202,0.6931,book,0.698
@@ -2410,17 +2410,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,stl,2.5,False,0.0488,0.0963,book,0.0877
 401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,blk,0.5,False,0.1058,,model only,0.1058
 401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,blk,1.5,False,0.0058,,model only,0.0058
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,20.5,False,0.6732,0.7066,est,0.7006
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,21.5,False,0.628,0.6637,est,0.6573
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,22.5,False,0.5813,0.6189,est,0.6121
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,23.5,False,0.5358,0.5744,est,0.5674
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,24.5,False,0.4896,0.5287,est,0.5216
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,25.5,True,0.4453,0.4842,book,0.4772
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,26.5,False,0.4002,0.4382,est,0.4313
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,27.5,False,0.3587,0.3954,est,0.3888
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,28.5,False,0.3203,0.3553,est,0.349
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,29.5,False,0.2863,0.3193,est,0.3133
-401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,30.5,False,0.2521,0.2827,est,0.2772
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,20.5,False,0.6732,0.7102,est,0.7035
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,21.5,False,0.628,0.6676,est,0.6604
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,22.5,False,0.5813,0.6229,est,0.6154
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,23.5,False,0.5358,0.5786,est,0.5709
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,24.5,False,0.4896,0.5329,est,0.5251
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,25.5,True,0.4453,0.4885,book,0.4807
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,26.5,False,0.4002,0.4425,est,0.4348
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,27.5,False,0.3587,0.3995,est,0.3921
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,28.5,False,0.3203,0.3592,est,0.3522
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,29.5,False,0.2863,0.323,est,0.3164
+401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pra,30.5,False,0.2521,0.2862,est,0.2801
 401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pr,17.5,False,0.6526,0.6828,est,0.6774
 401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pr,18.5,False,0.5988,0.6312,est,0.6253
 401910060,MIN @ SAC,MIN,1630545,Terrence Shannon Jr.,pr,19.5,False,0.55,0.5835,est,0.5774
