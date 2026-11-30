@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pr,2,0.5431,0.4105,2.44,2.56,2.34,-0.0402,1.006,2.10-2.50
+WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.5046,1.98,2.08,1.91,-0.0385,1.005,1.85-2.10
+WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pr,2,0.5431,0.4106,2.44,2.56,2.34,-0.0403,1.006,2.10-2.50
+WAS @ CHA,Anthony Davis 2+ ast + Alex Sarr 10+ pr,2,0.6117,0.4632,2.16,2.27,2.07,-0.0412,1.005,1.85-2.10
+WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pr,2,0.6108,0.4614,2.17,2.28,2.08,-0.0415,1.003,1.85-2.10
 WAS @ CHA,Christian Anderson 7+ pts + Bilal Coulibaly 5+ pr,2,0.5947,0.447,2.24,2.35,2.14,-0.0418,1.003,2.10-2.50
-WAS @ CHA,WAS +3.5 + Kyshawn George 10+ pts,2,0.3689,0.4184,2.39,2.51,2.29,-0.043,1.036,2.10-2.50
-WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.5108,1.96,2.06,1.87,-0.0442,1.005,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pr,2,0.6108,0.4669,2.14,2.25,2.04,-0.0471,1.003,1.85-2.10
-WAS @ CHA,CHA win + Grayson Allen 10+ pr,2,0.5792,0.4655,2.15,2.26,2.05,-0.0471,1.018,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5385,1.86,1.95,1.76,-0.0536,1.002,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pra,2,0.6681,0.5192,1.93,2.02,1.82,-0.0545,1.001,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6839,0.5333,1.88,1.97,1.77,-0.0547,1.001,1.65-1.85
-WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Alex Sarr 10+ pr,3,0.6878,0.5561,1.8,1.89,1.57,-0.1292,1.003,1.50-1.65
-WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Kyshawn George 10+ pts,3,0.6785,0.5557,1.8,1.89,1.56,-0.1321,1.003,1.50-1.65
-WAS @ CHA,Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr + Kyshawn George 10+ pts,3,0.6792,0.5585,1.79,1.88,1.55,-0.1326,1.004,1.50-1.65
+WAS @ CHA,WAS +3.5 + Kyshawn George 10+ pts,2,0.3689,0.4185,2.39,2.51,2.29,-0.043,1.036,2.10-2.50
+WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5307,1.88,1.98,1.8,-0.0473,1.002,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6839,0.5269,1.9,1.99,1.8,-0.0491,1.001,1.65-1.85
+WAS @ CHA,CHA win + Grayson Allen 10+ pra,2,0.629,0.5143,1.94,2.04,1.82,-0.0616,1.008,1.65-1.85
+WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Alex Sarr 10+ pr,3,0.6878,0.5555,1.8,1.89,1.57,-0.129,1.003,1.50-1.65
+WAS @ CHA,Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr + Grayson Allen 10+ pa,3,0.7008,0.571,1.75,1.84,1.52,-0.1316,1.002,1.50-1.65
+WAS @ CHA,Bilal Coulibaly 5+ pr + Grayson Allen 10+ pr + Kyshawn George 10+ pts,3,0.6785,0.556,1.8,1.89,1.56,-0.1323,1.003,1.50-1.65
 DEN @ DET,game over 218.5 + Javonte Green 10+ pra,2,0.445,0.4045,2.47,2.6,2.44,-0.0128,1.034,2.10-2.50
 DEN @ DET,game over 218.5 + John Collins 15+ pra,2,0.4354,0.4154,2.41,2.53,2.37,-0.0168,1.045,2.10-2.50
 DEN @ DET,game over 218.5 + Javonte Green 1+ 3pm,2,0.4366,0.4016,2.49,2.61,2.42,-0.0297,1.02,2.10-2.50
