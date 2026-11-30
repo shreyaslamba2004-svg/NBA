@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MIN @ SAC,MIN win + Keegan Murray pts under 14.5,2,0.4814,0.4215,2.37,2.49,2.39,0.008,1.04,2.10-2.50
-MIN @ SAC,MIN win + Terrence Shannon Jr. 17+ pts,2,0.421,0.4043,2.47,2.6,2.49,0.0068,1.04,2.10-2.50
+MIN @ SAC,MIN win + Jonathan Kuminga 16+ pts,2,0.4336,0.4032,2.48,2.6,2.49,0.0042,1.038,2.10-2.50
 MIN @ SAC,MIN win + Emanuel Sharp 3pm under 1.5,2,0.5844,0.47,2.13,2.23,2.11,-0.0084,1.017,2.10-2.50
-MIN @ SAC,MIN win + Jonathan Kuminga 10+ pts,2,0.6773,0.6313,1.58,1.66,1.51,-0.0497,1.013,1.50-1.65
+MIN @ SAC,MIN win + Rudy Gobert 15+ pr,2,0.6662,0.6139,1.63,1.71,1.55,-0.0504,1.01,1.50-1.65
 MIN @ SAC,Malik Monk 8+ pts + Trey Lyles 5+ pr,2,0.5454,0.4616,2.17,2.27,2.04,-0.0574,0.999,1.85-2.10
-MIN @ SAC,Malik Monk 8+ pts + Jonathan Kuminga 10+ pa,2,0.5426,0.4642,2.15,2.26,2.03,-0.0579,1.001,1.85-2.10
-MIN @ SAC,Ayo Dosunmu 20+ pts + Jonathan Kuminga 10+ pa,2,0.5466,0.4634,2.16,2.27,2.03,-0.0596,1.005,1.85-2.10
+MIN @ SAC,Malik Monk 8+ pts + Ayo Dosunmu 15+ pr,2,0.5286,0.4518,2.21,2.32,2.08,-0.0596,0.999,1.85-2.10
+MIN @ SAC,Ayo Dosunmu 20+ pts + Trey Lyles 5+ pr,2,0.5488,0.4602,2.17,2.28,2.04,-0.0603,1.002,1.85-2.10
 MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Trey Lyles 5+ pr,2,0.7132,0.5442,1.84,1.93,1.71,-0.0669,0.999,1.65-1.85
-MIN @ SAC,Emanuel Sharp 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7217,0.555,1.8,1.89,1.68,-0.0679,1.0,1.65-1.85
-MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Jonathan Kuminga 10+ pa,2,0.709,0.5469,1.83,1.92,1.7,-0.068,1.001,1.65-1.85
-MIN @ SAC,MIN win + Domantas Sabonis 10+ pts,2,0.6381,0.5972,1.67,1.76,1.55,-0.0754,0.987,1.50-1.65
-MIN @ SAC,MIN win + De'Andre Hunter 10+ pts,2,0.625,0.5862,1.71,1.79,1.57,-0.0789,0.984,1.50-1.65
+MIN @ SAC,Emanuel Sharp 3pm under 1.5 + Ayo Dosunmu 15+ pr,2,0.6922,0.5334,1.87,1.97,1.75,-0.0677,1.001,1.65-1.85
+MIN @ SAC,Emanuel Sharp 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7217,0.5562,1.8,1.89,1.68,-0.0683,1.0,1.65-1.85
+MIN @ SAC,MIN win + Domantas Sabonis 10+ pts,2,0.6381,0.5976,1.67,1.76,1.55,-0.0756,0.987,1.50-1.65
+MIN @ SAC,MIN win + De'Andre Hunter 15+ pr,2,0.609,0.5703,1.75,1.84,1.61,-0.0806,0.981,1.50-1.65
