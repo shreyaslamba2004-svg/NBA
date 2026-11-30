@@ -7,11 +7,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910060,MIN @ SAC,prop_reb,over,Trey Lyles,1626168.0,7.5,draftkings,569.0,6.69,0.2159,4.63,0.1397,0.1397,0.0762,,0.4441,0.1535,0.0268,0.0012,False,True,False,Rudy Gobert,0.2732,0.1689
 401910060,MIN @ SAC,moneyline,SAC,,,,sportsbet,325.0,4.25,0.255,3.92,0.2258,0.2411,0.0139,4.19,0.0837,0.2411,0.0248,0.0019,False,True,True,Rudy Gobert,0.2791,0.2326
 401910060,MIN @ SAC,prop_ast,over,Darius Acuff Jr.,905142620.0,9.5,draftkings,443.0,5.43,0.2629,3.8,0.1721,0.1721,0.0907,,0.4273,0.1885,0.0238,0.0013,False,True,False,,,
-401910059,LAC @ GSW,prop_ast,over,Draymond Green,203110.0,9.5,draftkings,1240.0,13.4,0.1042,9.6,0.0697,0.0697,0.0344,,0.3957,0.076,0.018,0.0004,False,True,False,,,
 401910060,MIN @ SAC,prop_pr,over,Ayo Dosunmu,1630245.0,34.5,draftkings,550.0,6.5,0.2147,4.66,0.1438,0.1438,0.0709,,0.3953,0.1566,0.018,0.0008,False,True,False,,,
 401910060,MIN @ SAC,prop_reb,over,Trey Lyles,1626168.0,9.5,draftkings,1520.0,16.2,0.0851,11.75,0.0577,0.0577,0.0274,,0.3784,0.0626,0.0149,0.0002,False,True,False,Rudy Gobert,0.1176,0.0606
 401910060,MIN @ SAC,prop_ast,over,Darius Acuff Jr.,905142620.0,13.5,draftkings,2800.0,29.0,0.0475,21.05,0.0322,0.0322,0.0153,,0.3774,0.035,0.0147,0.0001,False,True,False,,,
 401910060,MIN @ SAC,prop_reb,over,Trey Lyles,1626168.0,6.5,draftkings,329.0,4.29,0.3182,3.14,0.2179,0.2179,0.1004,,0.3652,0.236,0.0125,0.001,False,False,False,Rudy Gobert,0.3892,0.2632
-401910059,LAC @ GSW,prop_ast,over,Draymond Green,203110.0,8.5,draftkings,720.0,8.2,0.1626,6.15,0.114,0.114,0.0486,,0.3332,0.1228,0.0067,0.0002,False,False,False,,,
 401910060,MIN @ SAC,prop_ast,over,Darius Acuff Jr.,905142620.0,8.5,draftkings,257.0,3.57,0.3645,2.74,0.2618,0.2618,0.1027,,0.3012,0.2804,0.0009,0.0001,False,False,False,,,
 401910060,MIN @ SAC,prop_pts,over,Domantas Sabonis,1627734.0,24.5,draftkings,860.0,9.6,0.1354,7.39,0.0974,0.0974,0.038,,0.2998,0.1042,0.0007,0.0,False,True,False,,,
