@@ -60,24 +60,26 @@ BOS @ DAL,Kyrie Irving stl under 1.5 + P.J. Washington 10+ pr,2,0.6727,0.5632,1.
 BOS @ DAL,Kyrie Irving stl under 1.5 + Jayson Tatum 4+ reb,2,0.6842,0.5783,1.73,1.82,1.59,-0.0807,1.001,1.50-1.65
 BOS @ DAL,Kyrie Irving stl under 1.5 + Payton Pritchard 1+ 3pm,2,0.6636,0.5648,1.77,1.86,1.62,-0.0836,1.0,1.50-1.65
 SAS @ MIL,Luke Kornet pra under 18.5 + SAS win,2,0.6041,0.4649,2.15,2.26,2.46,0.1414,0.993,2.10-2.50
-SAS @ MIL,SAS win + Luke Kornet reb under 7.5,2,0.5594,0.4634,2.16,2.27,2.41,0.118,1.005,2.10-2.50
-SAS @ MIL,SAS win + Luke Kornet ra under 9.5,2,0.5368,0.4533,2.21,2.32,2.43,0.1032,0.999,2.10-2.50
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts,2,0.6038,0.6404,1.56,1.64,1.61,0.034,1.017,1.50-1.65
-SAS @ MIL,Luke Kornet pra under 18.5 + Tyler Herro 1+ 3pm,2,0.7641,0.4996,2.0,2.1,2.04,0.0182,1.0,1.85-2.10
+SAS @ MIL,SAS win + Luke Kornet reb under 7.5,2,0.5594,0.4578,2.18,2.29,2.46,0.124,1.005,2.10-2.50
+SAS @ MIL,SAS win + Luke Kornet ra under 9.5,2,0.5368,0.448,2.23,2.34,2.48,0.1098,0.999,2.10-2.50
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts,2,0.6038,0.6393,1.56,1.64,1.62,0.0346,1.017,1.50-1.65
+SAS @ MIL,Luke Kornet pra under 18.5 + Tyler Herro 1+ 3pm,2,0.7641,0.5001,2.0,2.1,2.04,0.0179,1.0,1.85-2.10
 SAS @ MIL,Luke Kornet pra under 18.5 + Stephon Castle 15+ pr,2,0.7911,0.5161,1.94,2.03,1.97,0.0161,0.998,1.85-2.10
-SAS @ MIL,Luke Kornet pra under 18.5 + Stephon Castle 4+ ast,2,0.7631,0.5037,1.99,2.08,2.01,0.0143,0.999,1.85-2.10
+SAS @ MIL,Luke Kornet pra under 18.5 + Stephon Castle 4+ ast,2,0.7631,0.5045,1.98,2.08,2.01,0.0138,0.999,1.85-2.10
 SAS @ MIL,SAS win + Stephon Castle 4+ reb,2,0.5933,0.6603,1.51,1.59,1.52,0.0045,1.002,1.50-1.65
-SAS @ MIL,SAS win + Kyle Kuzma 1+ 3pm,2,0.593,0.6547,1.53,1.6,1.52,-0.0059,0.989,1.50-1.65
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 1+ 3pm,3,0.5376,0.5449,1.84,1.93,1.81,-0.0155,1.022,1.65-1.85
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 15+ pr,3,0.5814,0.5949,1.68,1.76,1.65,-0.018,1.023,1.65-1.85
-SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Brayden Burries 4+ reb,3,0.5309,0.532,1.88,1.97,1.85,-0.0184,1.016,1.65-1.85
-NOP @ SAC,NOP win + Jeremiah Fears 4+ ast,2,0.3928,0.4593,2.18,2.29,2.14,-0.019,1.028,2.10-2.50
-NOP @ SAC,NOP win + Jeremiah Fears 1+ 3pm,2,0.379,0.4464,2.24,2.35,2.18,-0.0256,1.023,2.10-2.50
-NOP @ SAC,NOP win + Jeremiah Fears 10+ pts,2,0.4263,0.5102,1.96,2.06,1.89,-0.0338,1.019,1.85-2.10
-NOP @ SAC,NOP -1.5 + Jeremiah Fears 4+ ast,2,0.3679,0.4334,2.31,2.42,2.23,-0.0346,1.028,2.10-2.50
-NOP @ SAC,NOP -1.5 + Jeremiah Fears 10+ pts,2,0.3995,0.4818,2.08,2.18,1.97,-0.0485,1.02,1.85-2.10
-NOP @ SAC,NOP win + Domantas Sabonis 20+ pra,2,0.4246,0.5103,1.96,2.06,1.84,-0.0615,0.991,1.65-1.85
-NOP @ SAC,NOP win + Keegan Murray 10+ pra,2,0.4156,0.4992,2.0,2.1,1.88,-0.064,0.988,1.85-2.10
-NOP @ SAC,Keegan Murray 3pm under 1.5 + Domantas Sabonis 20+ pra,2,0.5767,0.5006,2.0,2.1,1.81,-0.0921,0.996,1.65-1.85
-NOP @ SAC,Darius Acuff Jr. 3pm under 3.5 + Jeremiah Fears 10+ pts,2,0.6053,0.5342,1.87,1.97,1.7,-0.0932,1.001,1.65-1.85
-NOP @ SAC,Darius Acuff Jr. 3pm under 3.5 + Domantas Sabonis 20+ pra,2,0.6172,0.5468,1.83,1.92,1.65,-0.0985,0.996,1.50-1.65
+SAS @ MIL,SAS win + Kyle Kuzma 1+ 3pm,2,0.593,0.6518,1.53,1.61,1.53,-0.0047,0.989,1.50-1.65
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 1+ 3pm,3,0.5376,0.5445,1.84,1.93,1.81,-0.0152,1.022,1.65-1.85
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Stephon Castle 15+ pr,3,0.5814,0.5939,1.68,1.77,1.65,-0.0175,1.023,1.65-1.85
+SAS @ MIL,SAS win + Julian Champagnie 10+ pts + Brayden Burries 4+ reb,3,0.5309,0.5325,1.88,1.97,1.84,-0.0186,1.016,1.65-1.85
+NOP @ SAC,NOP win + Jeremiah Fears 4+ ast,2,0.4555,0.458,2.18,2.29,2.14,-0.0218,1.024,2.10-2.50
+NOP @ SAC,NOP -1.5 + Jeremiah Fears 4+ ast,2,0.4308,0.4328,2.31,2.43,2.23,-0.036,1.026,2.10-2.50
+NOP @ SAC,NOP win + Jeremiah Fears 1+ 3pm,2,0.4355,0.4414,2.27,2.38,2.18,-0.0363,1.011,2.10-2.50
+NOP @ SAC,NOP win + Domantas Sabonis 20+ pra,2,0.5127,0.5165,1.94,2.03,1.84,-0.0501,0.995,1.65-1.85
+NOP @ SAC,NOP win + Keegan Murray 10+ pra,2,0.5063,0.5063,1.98,2.07,1.88,-0.0507,0.992,1.85-2.10
+NOP @ SAC,NOP win + Darius Acuff Jr. 15+ pr,2,0.503,0.512,1.95,2.05,1.84,-0.0559,0.992,1.65-1.85
+NOP @ SAC,NOP -1.5 + Keegan Murray 10+ pra,2,0.4779,0.4775,2.09,2.2,1.96,-0.0664,0.992,1.85-2.10
+NOP @ SAC,NOP -1.5 + Domantas Sabonis 20+ pra,2,0.4837,0.4868,2.05,2.16,1.92,-0.0664,0.994,1.85-2.10
+NOP @ SAC,Domantas Sabonis 5+ ast + Keegan Murray 10+ pra,2,0.6318,0.5422,1.84,1.94,1.69,-0.0843,1.001,1.65-1.85
+NOP @ SAC,Keegan Murray 10+ pa + Jeremiah Fears 1+ 3pm,2,0.6578,0.5944,1.68,1.77,1.51,-0.1015,0.999,1.50-1.65
+NOP @ SAC,Keegan Murray 10+ pa + Jeremiah Fears 4+ ast + Domantas Sabonis 20+ pra,3,0.6659,0.5686,1.76,1.85,1.51,-0.1409,1.006,1.50-1.65
+NOP @ SAC,Keegan Murray 10+ pa + Jeremiah Fears 4+ ast + Darius Acuff Jr. 15+ pr,3,0.6557,0.5657,1.77,1.86,1.51,-0.143,1.006,1.50-1.65
