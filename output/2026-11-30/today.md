@@ -1,6 +1,6 @@
 # NBA model · Mon 30 Nov 2026 (US date)
 
-Updated **Tue 01 Dec, 08:06 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 01 Dec, 08:11 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -74,7 +74,7 @@ Game lines below assume every questionable player sits; each game's section show
 |---|--:|--:|--:|--:|--:|--:|--:|
 | WAS @ CHA | Tue 01 Dec 11:00 | 107.2–113.2 | WAS 33% | 2.99 / 1.50 | CHA -6.5 | 220.5 | CHA -3.5 covers 58%; o213.5 64% |
 | DEN @ DET | Tue 01 Dec 11:00 | 107.6–108.9 | DEN 46% | 2.16 / 1.86 | DET -1.5 | 216.5 | DET -2.5 covers 48%; o219.5 43% |
-| OKC @ BKN | Tue 01 Dec 11:30 | 117.2–108.6 | OKC 73% | 1.37 / 3.69 | BKN +8.5 | 225.5 | BKN +9.5 covers 52%; o224.5 53% |
+| OKC @ BKN | Tue 01 Dec 11:30 | 117.2–108.6 | OKC 73% | 1.37 / 3.69 | BKN +8.5 | 225.5 | BKN +9.5 covers 52%; o225.5 50% |
 | LAL @ HOU | Tue 01 Dec 11:30 | 108.0–114.6 | LAL 32% | 3.12 / 1.47 | HOU -6.5 | 222.5 | HOU -6.5 covers 51%; o221.5 52% |
 | BOS @ DAL | Tue 01 Dec 12:00 | 110.2–108.0 | BOS 56% | 1.77 / 2.29 | DAL +2.5 | 218.5 | DAL +1.5 covers 47%; o218.5 49% |
 | SAS @ MIL | Tue 01 Dec 12:00 | 115.7–107.5 | SAS 72% | 1.38 / 3.62 | MIL +8.5 | 223.5 | MIL +8.5 covers 51%; o227.5 41% |

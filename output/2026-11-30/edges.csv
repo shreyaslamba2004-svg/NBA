@@ -1,8 +1,8 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
 401910063,OKC @ BKN,prop_pr,over,Shai Gilgeous-Alexander,1628983.0,54.5,draftkings,2200.0,23.0,0.1425,7.02,0.0406,0.0406,0.1018,,2.2771,0.0628,0.4452,0.0051,False,True,False,,,
 401910063,OKC @ BKN,prop_pr,over,Shai Gilgeous-Alexander,1628983.0,49.5,draftkings,1140.0,12.4,0.2199,4.55,0.0754,0.0754,0.1445,,1.7266,0.1069,0.3252,0.0071,False,True,False,,,
-401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,7.5,draftkings,1960.0,20.6,0.0972,10.29,0.0454,0.0454,0.0518,,1.0023,0.0567,0.1673,0.0021,False,True,False,,,
 401910064,LAL @ HOU,prop_ast,over,Amen Thompson,1641708.0,6.5,draftkings,1140.0,12.4,0.1615,6.19,0.0754,0.0754,0.0861,,1.0022,0.0941,0.1673,0.0037,False,False,False,,,
+401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,7.5,draftkings,1960.0,20.6,0.0972,10.29,0.0454,0.0454,0.0518,,1.0023,0.0567,0.1673,0.0021,False,True,False,,,
 401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,6.5,draftkings,1040.0,11.4,0.1755,5.7,0.082,0.082,0.0935,,1.0004,0.1024,0.1669,0.004,False,False,False,,,
 401910063,OKC @ BKN,prop_pr,over,Shai Gilgeous-Alexander,1628983.0,44.5,draftkings,487.0,5.87,0.3231,3.09,0.1592,0.1592,0.1639,,0.8967,0.1949,0.1443,0.0074,True,True,False,,,
 401910061,WAS @ CHA,prop_ast,over,Anthony Davis,203076.0,4.5,draftkings,1340.0,14.4,0.1304,7.67,0.0649,0.0649,0.0655,,0.8773,0.0792,0.1401,0.0026,False,False,False,,,
@@ -32,8 +32,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910067,NOP @ SAC,prop_pts,over,Darius Acuff Jr.,905142620.0,44.5,draftkings,2500.0,26.0,0.0604,16.56,0.0359,0.0359,0.0244,,0.57,0.0413,0.0731,0.0007,False,True,False,,,
 401910067,NOP @ SAC,prop_ast,over,Domantas Sabonis,1627734.0,9.5,draftkings,1500.0,16.0,0.098,10.2,0.0584,0.0584,0.0396,,0.5686,0.067,0.0728,0.0012,False,True,False,,,
 401910067,NOP @ SAC,prop_pra,over,Darius Acuff Jr.,905142620.0,54.5,draftkings,1580.0,16.8,0.0933,10.72,0.0556,0.0556,0.0377,,0.5677,0.0638,0.0726,0.0011,False,True,False,,,
-401910067,NOP @ SAC,prop_pa,over,Darius Acuff Jr.,905142620.0,49.5,draftkings,1440.0,15.4,0.1009,9.91,0.0607,0.0607,0.0402,,0.554,0.0695,0.0696,0.0012,False,True,False,,,
 401910066,SAS @ MIL,prop_pa,under,Luke Kornet,1628436.0,10.5,draftkings,-104.0,1.96,0.7923,1.26,0.4765,0.4765,0.3159,,0.5541,0.5453,0.0696,0.0181,True,False,True,Keldon Johnson,0.7571,0.8307
+401910067,NOP @ SAC,prop_pa,over,Darius Acuff Jr.,905142620.0,49.5,draftkings,1440.0,15.4,0.1009,9.91,0.0607,0.0607,0.0402,,0.554,0.0695,0.0696,0.0012,False,True,False,,,
 401910062,DEN @ DET,prop_ast,over,Ausar Thompson,1641709.0,11.5,draftkings,2300.0,24.0,0.0647,15.45,0.0389,0.0389,0.0258,,0.553,0.0446,0.0694,0.0008,False,True,False,,,
 401910062,DEN @ DET,prop_ast,over,Kevin Huerter,1628989.0,8.5,draftkings,2400.0,25.0,0.062,16.14,0.0374,0.0374,0.0246,,0.549,0.0427,0.0685,0.0007,False,False,False,,,
 401910061,WAS @ CHA,prop_pa,over,Anthony Davis,203076.0,39.5,draftkings,1680.0,17.8,0.0865,11.57,0.0525,0.0525,0.034,,0.5389,0.0599,0.0663,0.001,False,True,False,,,
@@ -70,11 +70,11 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910067,NOP @ SAC,prop_pra,over,Domantas Sabonis,1627734.0,54.5,draftkings,2500.0,26.0,0.055,18.2,0.0359,0.0359,0.019,,0.429,0.0401,0.0424,0.0004,False,True,False,,,
 401910065,BOS @ DAL,prop_reb,over,P.J. Washington,1629023.0,9.5,draftkings,790.0,8.9,0.1605,6.23,0.105,0.105,0.0555,,0.4288,0.1171,0.0423,0.0013,False,True,False,Caleb Martin,0.17,0.1256
 401910066,SAS @ MIL,prop_ra,under,Luke Kornet,1628436.0,9.5,draftkings,-106.0,1.94,0.731,1.37,0.4817,0.4817,0.2493,6.81,0.4207,0.5361,0.0418,0.0111,True,True,True,Keldon Johnson,0.6929,0.7662
-401910066,SAS @ MIL,prop_pra,over,Jaime Jaquez Jr.,1631170.0,29.5,draftkings,568.0,6.68,0.2125,4.7,0.1399,0.1399,0.0726,,0.4198,0.1557,0.0404,0.0018,False,True,False,Jaime Jaquez Jr.,0.0,0.2126
 401910062,DEN @ DET,prop_pr,over,Paul Reed,1630194.0,24.5,draftkings,304.0,4.04,0.3515,2.85,0.2313,0.2313,0.1202,,0.42,0.2575,0.0404,0.0033,False,True,False,Duncan Robinson,0.3985,0.3107
+401910066,SAS @ MIL,prop_pra,over,Jaime Jaquez Jr.,1631170.0,29.5,draftkings,568.0,6.68,0.2125,4.7,0.1399,0.1399,0.0726,,0.4198,0.1557,0.0404,0.0018,False,True,False,Jaime Jaquez Jr.,0.0,0.2126
 401910065,BOS @ DAL,prop_ast,over,Payton Pritchard,1630202.0,7.5,draftkings,770.0,8.7,0.1631,6.13,0.1074,0.1074,0.0557,,0.4189,0.1196,0.0402,0.0013,False,True,False,,,
-401910062,DEN @ DET,prop_ast,over,Nikola Jokic,203999.0,15.5,draftkings,1880.0,19.8,0.0717,13.96,0.0472,0.0472,0.0245,,0.4188,0.0525,0.0401,0.0005,False,True,False,,,
 401910065,BOS @ DAL,prop_reb,over,P.J. Washington,1629023.0,10.5,draftkings,1280.0,13.8,0.1028,9.73,0.0677,0.0677,0.0351,,0.4188,0.0754,0.0401,0.0008,False,False,False,,,
+401910062,DEN @ DET,prop_ast,over,Nikola Jokic,203999.0,15.5,draftkings,1880.0,19.8,0.0717,13.96,0.0472,0.0472,0.0245,,0.4188,0.0525,0.0401,0.0005,False,True,False,,,
 401910064,LAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,8.5,draftkings,910.0,10.1,0.1403,7.13,0.0925,0.0925,0.0477,,0.4168,0.1029,0.0397,0.0011,False,False,False,,,
 401910064,LAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,7.5,draftkings,519.0,6.19,0.2281,4.38,0.151,0.151,0.0771,,0.412,0.1678,0.0387,0.0019,False,True,False,,,
 401910067,NOP @ SAC,prop_pa,over,Darius Acuff Jr.,905142620.0,54.5,draftkings,2500.0,26.0,0.0543,18.41,0.0359,0.0359,0.0184,,0.412,0.0399,0.0386,0.0004,False,True,False,,,
@@ -84,8 +84,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910066,SAS @ MIL,prop_ast,over,Jaime Jaquez Jr.,1631170.0,7.5,draftkings,2500.0,26.0,0.0539,18.55,0.0359,0.0359,0.018,,0.4016,0.0399,0.0364,0.0004,False,True,False,Jaime Jaquez Jr.,0.0,0.0564
 401910062,DEN @ DET,prop_ast,over,Ausar Thompson,1641709.0,7.5,draftkings,287.0,3.87,0.3615,2.77,0.2415,0.2415,0.12,,0.399,0.2677,0.0358,0.0031,False,True,False,,,
 401910062,DEN @ DET,prop_pts,over,Paul Reed,1630194.0,17.5,draftkings,419.0,5.19,0.2695,3.71,0.1801,0.1801,0.0894,,0.3986,0.1996,0.0357,0.0021,False,False,False,Duncan Robinson,0.3137,0.2321
-401910067,NOP @ SAC,prop_pr,over,Darius Acuff Jr.,905142620.0,44.5,draftkings,1240.0,13.4,0.1042,9.6,0.0697,0.0697,0.0344,,0.3957,0.0772,0.0351,0.0007,False,True,False,,,
 401910067,NOP @ SAC,prop_ast,over,Zion Williamson,1629627.0,5.5,draftkings,660.0,7.6,0.1836,5.45,0.123,0.123,0.0607,,0.3956,0.1362,0.0351,0.0013,False,True,False,,,
+401910067,NOP @ SAC,prop_pr,over,Darius Acuff Jr.,905142620.0,44.5,draftkings,1240.0,13.4,0.1042,9.6,0.0697,0.0697,0.0344,,0.3957,0.0772,0.0351,0.0007,False,True,False,,,
 401910064,LAL @ HOU,prop_pa,over,Amen Thompson,1641708.0,29.5,draftkings,970.0,10.7,0.1302,7.68,0.0873,0.0873,0.0428,,0.3929,0.0967,0.0345,0.0009,False,True,False,,,
 401910062,DEN @ DET,prop_pr,over,Paul Reed,1630194.0,34.5,draftkings,1660.0,17.6,0.0789,12.67,0.0531,0.0531,0.0258,,0.3894,0.0587,0.0337,0.0005,False,True,False,,,
 401910065,BOS @ DAL,moneyline,BOS,,,,draftkings,-125.0,1.8,0.561,1.78,0.5337,0.5742,-0.0132,4.1,0.0097,0.5742,0.0335,0.0105,False,True,True,,,
@@ -107,8 +107,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910061,WAS @ CHA,prop_pts,over,Christian Anderson,905060701.0,14.5,draftkings,960.0,10.6,0.1284,7.79,0.0882,0.0882,0.0403,,0.3615,0.0969,0.0277,0.0007,False,True,False,,,
 401910067,NOP @ SAC,prop_reb,over,Domantas Sabonis,1627734.0,19.5,draftkings,970.0,10.7,0.1265,7.9,0.0873,0.0873,0.0392,,0.3536,0.0959,0.0259,0.0007,False,True,False,,,
 401910066,SAS @ MIL,prop_ast,over,Brayden Burries,905082206.0,5.5,draftkings,660.0,7.6,0.1777,5.63,0.123,0.123,0.0547,,0.3502,0.1349,0.0252,0.001,False,True,False,Jaime Jaquez Jr.,0.2162,0.1433
-401910067,NOP @ SAC,prop_pra,over,Darius Acuff Jr.,905142620.0,59.5,draftkings,2600.0,27.0,0.05,20.0,0.0346,0.0346,0.0154,,0.35,0.038,0.0251,0.0002,False,True,False,,,
 401910064,LAL @ HOU,prop_ast,over,Amen Thompson,1641708.0,3.5,draftkings,125.0,2.25,0.6032,1.66,0.4154,0.4144,0.1888,,0.3572,0.4556,0.0251,0.005,True,True,True,,,
+401910067,NOP @ SAC,prop_pra,over,Darius Acuff Jr.,905142620.0,59.5,draftkings,2600.0,27.0,0.05,20.0,0.0346,0.0346,0.0154,,0.35,0.038,0.0251,0.0002,False,True,False,,,
 401910061,WAS @ CHA,prop_pts,over,Christian Anderson,905060701.0,9.5,draftkings,249.0,3.49,0.3855,2.59,0.2678,0.2678,0.1177,,0.3454,0.2934,0.0241,0.0024,False,True,False,,,
 401910063,OKC @ BKN,prop_ast,over,Ajay Mitchell,1642349.0,7.5,draftkings,1020.0,11.2,0.1198,8.34,0.0834,0.0834,0.0364,,0.3422,0.0914,0.0234,0.0006,False,True,False,,,
 401910066,SAS @ MIL,prop_pts,over,Brayden Burries,905082206.0,17.5,draftkings,364.0,4.64,0.2888,3.46,0.2014,0.2014,0.0874,,0.3402,0.2205,0.023,0.0016,False,False,False,Jaime Jaquez Jr.,0.3368,0.2556
@@ -121,8 +121,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910067,NOP @ SAC,prop_ast,over,Zion Williamson,1629627.0,4.5,draftkings,317.0,4.17,0.3185,3.14,0.2241,0.2241,0.0944,,0.3281,0.2447,0.0204,0.0016,False,False,False,,,
 401910064,LAL @ HOU,prop_pra,over,Kevin Durant,201142.0,49.5,draftkings,2500.0,26.0,0.0511,19.59,0.0359,0.0359,0.0151,,0.3274,0.0392,0.0202,0.0002,False,True,False,,,
 401910063,OKC @ BKN,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,9.5,draftkings,830.0,9.3,0.1426,7.01,0.1005,0.1005,0.0421,,0.326,0.1097,0.0199,0.0006,False,True,False,,,
-401910067,NOP @ SAC,prop_pr,over,Darius Acuff Jr.,905142620.0,49.5,draftkings,2300.0,24.0,0.0552,18.13,0.0389,0.0389,0.0162,,0.324,0.0425,0.0195,0.0002,False,True,False,,,
 401910061,WAS @ CHA,prop_pra,over,Anthony Davis,203076.0,49.5,draftkings,1060.0,11.6,0.1142,8.76,0.0806,0.0806,0.0336,,0.3243,0.0879,0.0195,0.0005,False,True,False,,,
+401910067,NOP @ SAC,prop_pr,over,Darius Acuff Jr.,905142620.0,49.5,draftkings,2300.0,24.0,0.0552,18.13,0.0389,0.0389,0.0162,,0.324,0.0425,0.0195,0.0002,False,True,False,,,
 401910065,BOS @ DAL,prop_ast,over,Payton Pritchard,1630202.0,6.5,draftkings,407.0,5.07,0.2609,3.83,0.1843,0.1843,0.0766,,0.3228,0.201,0.0192,0.0012,False,False,False,,,
 401910061,WAS @ CHA,prop_pa,over,Anthony Davis,203076.0,34.5,draftkings,680.0,7.8,0.1695,5.9,0.1198,0.1198,0.0497,,0.3223,0.1307,0.0191,0.0007,False,True,False,,,
 401910067,NOP @ SAC,prop_reb,over,Keegan Murray,1631099.0,8.5,draftkings,920.0,10.2,0.1295,7.72,0.0916,0.0916,0.0379,,0.3207,0.0999,0.0188,0.0005,False,False,False,,,
@@ -130,15 +130,15 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910061,WAS @ CHA,prop_pa,over,Trae Young,1629027.0,39.5,draftkings,1800.0,19.0,0.0693,14.42,0.0492,0.0492,0.0201,,0.3173,0.0536,0.018,0.0003,False,True,False,,,
 401910063,OKC @ BKN,prop_ast,over,Ajay Mitchell,1642349.0,6.5,draftkings,544.0,6.44,0.2044,4.89,0.1451,0.1451,0.0593,,0.3166,0.1581,0.0179,0.0008,False,False,False,,,
 401910062,DEN @ DET,prop_reb,over,Paul Reed,1630194.0,8.5,draftkings,216.0,3.16,0.4164,2.4,0.2958,0.2958,0.1207,,0.3159,0.3221,0.0177,0.002,False,False,False,,,
-401910066,SAS @ MIL,prop_pra,over,Jaime Jaquez Jr.,1631170.0,24.5,draftkings,220.0,3.2,0.4099,2.44,0.2921,0.2921,0.1179,,0.3117,0.3177,0.0168,0.0019,False,True,False,Jaime Jaquez Jr.,0.0,0.407
 401910063,OKC @ BKN,prop_reb,over,Julius Randle,203944.0,9.5,draftkings,620.0,7.2,0.1822,5.49,0.1298,0.1298,0.0524,,0.3119,0.1412,0.0168,0.0007,False,True,False,,,
+401910066,SAS @ MIL,prop_pra,over,Jaime Jaquez Jr.,1631170.0,24.5,draftkings,220.0,3.2,0.4099,2.44,0.2921,0.2921,0.1179,,0.3117,0.3177,0.0168,0.0019,False,True,False,Jaime Jaquez Jr.,0.0,0.407
 401910062,DEN @ DET,prop_pts,over,Cameron Johnson,1629661.0,19.5,draftkings,567.0,6.67,0.1962,5.1,0.1401,0.1401,0.0561,,0.3086,0.1523,0.0161,0.0007,False,True,False,Jamal Murray,0.2728,0.2017
 401910062,DEN @ DET,prop_pra,over,John Collins,1628381.0,29.5,draftkings,670.0,7.7,0.1698,5.89,0.1214,0.1214,0.0484,,0.3074,0.1319,0.0158,0.0006,False,True,False,Duncan Robinson,0.1952,0.1453
 401910065,BOS @ DAL,prop_reb,over,Kyrie Irving,202681.0,6.5,draftkings,770.0,8.7,0.1501,6.66,0.1074,0.1074,0.0426,,0.3056,0.1167,0.0155,0.0005,False,False,False,,,
 401910064,LAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,6.5,draftkings,277.0,3.77,0.3453,2.9,0.2479,0.2479,0.0974,,0.3017,0.2691,0.0146,0.0013,False,False,False,,,
 401910063,OKC @ BKN,prop_ast,over,Ajay Mitchell,1642349.0,8.5,draftkings,1820.0,19.2,0.0677,14.76,0.0487,0.0487,0.0191,,0.3004,0.0528,0.0143,0.0002,False,False,False,,,
-401910067,NOP @ SAC,prop_pr,over,Darius Acuff Jr.,905142620.0,39.5,draftkings,582.0,6.82,0.1905,5.25,0.137,0.137,0.0535,,0.2994,0.1487,0.0141,0.0006,False,True,False,,,
 401910064,LAL @ HOU,prop_pa,over,Amen Thompson,1641708.0,34.5,draftkings,2300.0,24.0,0.0541,18.47,0.0389,0.0389,0.0152,,0.2992,0.0423,0.0141,0.0002,False,True,False,,,
+401910067,NOP @ SAC,prop_pr,over,Darius Acuff Jr.,905142620.0,39.5,draftkings,582.0,6.82,0.1905,5.25,0.137,0.137,0.0535,,0.2994,0.1487,0.0141,0.0006,False,True,False,,,
 401910062,DEN @ DET,prop_ast,over,Nikola Jokic,203999.0,11.5,draftkings,340.0,4.4,0.2952,3.39,0.2124,0.2124,0.0828,,0.299,0.2305,0.014,0.001,False,True,False,,,
 401910063,OKC @ BKN,prop_reb,over,Julius Randle,203944.0,8.5,draftkings,373.0,4.73,0.2738,3.65,0.1976,0.1976,0.0762,,0.2951,0.2142,0.0132,0.0009,False,False,False,,,
 401910066,SAS @ MIL,prop_reb,over,Jaime Jaquez Jr.,1631170.0,7.5,draftkings,710.0,8.1,0.1599,6.25,0.1154,0.1154,0.0445,,0.2953,0.1251,0.0132,0.0005,False,True,False,Jaime Jaquez Jr.,0.0,0.1517
@@ -152,9 +152,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910062,DEN @ DET,prop_pa,over,Cameron Johnson,1629661.0,19.5,draftkings,300.0,4.0,0.3225,3.1,0.2336,0.2336,0.0889,,0.29,0.253,0.0121,0.001,False,True,False,Jamal Murray,0.433,0.3264
 401910062,DEN @ DET,prop_pra,over,John Collins,1628381.0,34.5,draftkings,1660.0,17.6,0.0732,13.66,0.0531,0.0531,0.0201,,0.2888,0.0575,0.0118,0.0002,False,True,False,,,
 401910061,WAS @ CHA,prop_pts,over,Grant Williams,1629684.0,9.5,draftkings,310.0,4.1,0.3141,3.18,0.2279,0.2279,0.0862,,0.2878,0.2467,0.0116,0.0009,False,True,False,,,
-401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,3.5,draftkings,109.0,2.09,0.6161,1.62,0.4472,0.4472,0.169,,0.2877,0.484,0.0116,0.0027,True,True,True,,,
-401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,3.5,draftkings,109.0,2.09,0.6161,1.62,0.4472,0.4472,0.169,,0.2877,0.484,0.0116,0.0027,True,True,True,,,
 401910067,NOP @ SAC,prop_pts,over,Darius Acuff Jr.,905142620.0,34.5,draftkings,509.0,6.09,0.2115,4.73,0.1535,0.1535,0.058,,0.288,0.1661,0.0116,0.0006,False,True,False,,,
+401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,3.5,draftkings,109.0,2.09,0.6161,1.62,0.4472,0.4472,0.169,,0.2877,0.484,0.0116,0.0027,True,True,True,,,
+401910064,LAL @ HOU,prop_ast,over,Kevin Durant,201142.0,3.5,draftkings,109.0,2.09,0.6161,1.62,0.4472,0.4472,0.169,,0.2877,0.484,0.0116,0.0027,True,True,True,,,
 401910061,WAS @ CHA,prop_ast,over,Trae Young,1629027.0,15.5,draftkings,2700.0,28.0,0.046,21.76,0.0334,0.0334,0.0126,,0.2866,0.0361,0.0113,0.0001,False,True,False,,,
 401910065,BOS @ DAL,prop_reb,over,P.J. Washington,1629023.0,7.5,draftkings,273.0,3.73,0.3447,2.9,0.2506,0.2506,0.0941,,0.2857,0.2711,0.0111,0.001,False,True,False,Caleb Martin,0.36,0.2938
 401910064,LAL @ HOU,prop_fg3m,under,Matisse Thybulle,1629680.0,1.5,draftkings,-176.0,1.57,0.8187,1.22,0.596,0.596,0.2228,,0.2839,0.6445,0.0107,0.0047,True,True,True,,,
@@ -164,9 +164,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910061,WAS @ CHA,prop_ast,over,Sion James,1642883.0,4.5,draftkings,463.0,5.63,0.2266,4.41,0.166,0.166,0.0606,,0.2758,0.1792,0.009,0.0005,False,False,False,,,
 401910063,OKC @ BKN,prop_reb,over,Julius Randle,203944.0,10.5,draftkings,1000.0,11.0,0.116,8.62,0.085,0.085,0.031,,0.2757,0.0917,0.009,0.0002,False,False,False,,,
 401910061,WAS @ CHA,prop_pts,over,Grant Williams,1629684.0,7.5,draftkings,166.0,2.66,0.4795,2.09,0.3513,0.3513,0.1282,,0.2756,0.3793,0.0089,0.0013,False,False,False,,,
-401910061,WAS @ CHA,prop_ast,over,Trae Young,1629027.0,11.5,draftkings,477.0,5.77,0.221,4.52,0.162,0.162,0.059,,0.2752,0.1748,0.0088,0.0005,False,True,False,,,
-401910062,DEN @ DET,prop_pr,over,Paul Reed,1630194.0,19.5,draftkings,113.0,2.13,0.5985,1.67,0.4388,0.4388,0.1597,,0.2748,0.4736,0.0088,0.0019,True,True,False,Duncan Robinson,0.6436,0.5611
 401910062,DEN @ DET,prop_ast,over,Ausar Thompson,1641709.0,6.5,draftkings,161.0,2.61,0.4886,2.05,0.3581,0.3581,0.1305,,0.2752,0.3865,0.0088,0.0014,False,False,False,,,
+401910062,DEN @ DET,prop_pr,over,Paul Reed,1630194.0,19.5,draftkings,113.0,2.13,0.5985,1.67,0.4388,0.4388,0.1597,,0.2748,0.4736,0.0088,0.0019,True,True,False,Duncan Robinson,0.6436,0.5611
+401910061,WAS @ CHA,prop_ast,over,Trae Young,1629027.0,11.5,draftkings,477.0,5.77,0.221,4.52,0.162,0.162,0.059,,0.2752,0.1748,0.0088,0.0005,False,True,False,,,
 401910062,DEN @ DET,prop_pts,over,Jamal Murray,1627750.0,44.5,draftkings,3000.0,31.0,0.0411,24.33,0.0301,0.0301,0.011,,0.274,0.0325,0.0086,0.0001,False,True,False,Jamal Murray,0.0,0.0504
 401910062,DEN @ DET,prop_pts,over,Paul Reed,1630194.0,14.5,draftkings,200.0,3.0,0.4247,2.35,0.3115,0.3115,0.1131,,0.274,0.3362,0.0086,0.0011,False,True,False,Duncan Robinson,0.4721,0.3819
 401910065,BOS @ DAL,prop_reb,over,Kyrie Irving,202681.0,5.5,draftkings,385.0,4.85,0.2625,3.81,0.1927,0.1927,0.0698,,0.2731,0.2079,0.0084,0.0005,False,True,False,,,
@@ -177,47 +177,47 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910064,LAL @ HOU,prop_ra,over,Kevin Durant,201142.0,8.5,draftkings,102.0,2.02,0.6259,1.6,0.4637,0.4637,0.1622,6.77,0.2643,0.499,0.008,0.002,True,True,True,,,
 401910061,WAS @ CHA,prop_pts,over,Grant Williams,1629684.0,5.5,draftkings,-113.0,1.88,0.6742,1.48,0.4958,0.4958,0.1784,,0.2708,0.5347,0.0079,0.0022,True,False,True,,,
 401910061,WAS @ CHA,prop_pts,over,Grant Williams,1629684.0,5.5,draftkings,-113.0,1.88,0.6742,1.48,0.4958,0.4958,0.1784,,0.2708,0.5347,0.0079,0.0022,True,False,True,,,
-401910065,BOS @ DAL,prop_reb,over,Neemias Queta,1629674.0,14.5,draftkings,1060.0,11.6,0.1094,9.14,0.0806,0.0806,0.0288,,0.2687,0.0868,0.0074,0.0002,False,False,False,,,
 401910067,NOP @ SAC,moneyline,NOP,,,,draftkings,-125.0,1.8,0.5294,1.89,0.5337,0.5597,-0.0303,4.1,-0.0472,0.5597,0.0074,0.0023,False,True,True,,,
+401910065,BOS @ DAL,prop_reb,over,Neemias Queta,1629674.0,14.5,draftkings,1060.0,11.6,0.1094,9.14,0.0806,0.0806,0.0288,,0.2687,0.0868,0.0074,0.0002,False,False,False,,,
 401910065,BOS @ DAL,prop_fg3m,under,Sam Hauser,1630573.0,2.5,draftkings,-133.0,1.75,0.7238,1.38,0.5335,0.5335,0.1903,,0.268,0.575,0.0073,0.0024,True,True,True,,,
-401910062,DEN @ DET,prop_reb,over,Javonte Green,1629750.0,5.5,draftkings,350.0,4.5,0.2813,3.55,0.2077,0.2077,0.0736,,0.2659,0.2237,0.0068,0.0005,False,True,False,,,
 401910062,DEN @ DET,prop_reb,over,Javonte Green,1629750.0,6.5,draftkings,640.0,7.4,0.1711,5.85,0.1263,0.1263,0.0448,,0.2659,0.1361,0.0068,0.0003,False,False,False,,,
+401910062,DEN @ DET,prop_reb,over,Javonte Green,1629750.0,5.5,draftkings,350.0,4.5,0.2813,3.55,0.2077,0.2077,0.0736,,0.2659,0.2237,0.0068,0.0005,False,True,False,,,
 401910062,DEN @ DET,prop_ra,over,Paul Reed,1630194.0,8.5,draftkings,-132.0,1.76,0.7182,1.39,0.5323,0.5323,0.1859,6.9,0.2623,0.5728,0.0067,0.0022,True,True,True,Duncan Robinson,0.7441,0.6883
 401910061,WAS @ CHA,prop_ast,over,Alex Sarr,1642259.0,1.5,draftkings,130.0,2.3,0.5435,1.84,0.4063,0.4081,0.1353,,0.25,0.4376,0.0065,0.0013,False,True,True,,,
-401910062,DEN @ DET,prop_reb,over,Paul Reed,1630194.0,7.5,draftkings,138.0,2.38,0.5313,1.88,0.3927,0.3927,0.1386,,0.2644,0.4229,0.0065,0.0012,False,True,False,Duncan Robinson,0.5593,0.5123
 401910066,SAS @ MIL,moneyline,MIL,,,,sportsbet,515.0,6.15,0.2652,3.77,0.1564,0.1637,0.1015,3.98,0.631,0.1637,0.0065,0.0003,False,True,True,,,
+401910062,DEN @ DET,prop_reb,over,Paul Reed,1630194.0,7.5,draftkings,138.0,2.38,0.5313,1.88,0.3927,0.3927,0.1386,,0.2644,0.4229,0.0065,0.0012,False,True,False,Duncan Robinson,0.5593,0.5123
 401910062,DEN @ DET,prop_ast,over,Paul Reed,1630194.0,2.5,draftkings,127.0,2.27,0.5568,1.8,0.4117,0.4117,0.1451,,0.2639,0.4433,0.0064,0.0013,False,True,True,Duncan Robinson,0.5819,0.5296
 401910062,DEN @ DET,prop_ast,over,Paul Reed,1630194.0,2.5,draftkings,127.0,2.27,0.5568,1.8,0.4117,0.4117,0.1451,,0.2639,0.4433,0.0064,0.0013,False,True,True,Duncan Robinson,0.5819,0.5296
-401910061,WAS @ CHA,moneyline,WAS,,,,draftkings,136.0,2.36,0.3346,2.99,0.4072,0.4262,-0.0916,4.06,-0.2105,0.4262,0.0058,0.0011,False,True,True,,,
 401910061,WAS @ CHA,prop_pts,over,Christian Anderson,905060701.0,7.5,draftkings,132.0,2.32,0.5436,1.84,0.4028,0.4028,0.1407,,0.2611,0.4335,0.0058,0.0011,False,False,False,,,
+401910061,WAS @ CHA,moneyline,WAS,,,,draftkings,136.0,2.36,0.3346,2.99,0.4072,0.4262,-0.0916,4.06,-0.2105,0.4262,0.0058,0.0011,False,True,True,,,
 401910066,SAS @ MIL,prop_ra,over,Jaime Jaquez Jr.,1631170.0,7.5,draftkings,106.0,2.06,0.61,1.64,0.4542,0.4542,0.1558,6.88,0.2566,0.4882,0.0056,0.0013,True,False,True,Jaime Jaquez Jr.,0.0,0.6102
 401910061,WAS @ CHA,prop_pa,over,Alex Sarr,1642259.0,14.5,draftkings,323.0,4.23,0.2971,3.37,0.2209,0.2209,0.0762,,0.2569,0.2376,0.0049,0.0004,False,True,False,,,
-401910066,SAS @ MIL,prop_ast,over,Ryan Rollins,1631157.0,8.5,draftkings,1020.0,11.2,0.1122,8.91,0.0834,0.0834,0.0287,,0.2565,0.0897,0.0047,0.0001,False,False,False,Jaime Jaquez Jr.,0.1487,0.0847
 401910065,BOS @ DAL,prop_reb,under,Morez Johnson Jr.,1642358.0,5.5,draftkings,-138.0,1.72,0.7285,1.37,0.5419,0.5419,0.1866,,0.2565,0.5826,0.0047,0.0016,True,True,True,Caleb Martin,0.7142,0.794
+401910066,SAS @ MIL,prop_ast,over,Ryan Rollins,1631157.0,8.5,draftkings,1020.0,11.2,0.1122,8.91,0.0834,0.0834,0.0287,,0.2565,0.0897,0.0047,0.0001,False,False,False,Jaime Jaquez Jr.,0.1487,0.0847
 401910067,NOP @ SAC,prop_reb,over,Domantas Sabonis,1627734.0,18.5,draftkings,650.0,7.5,0.1674,5.98,0.1246,0.1246,0.0427,,0.2552,0.1339,0.0045,0.0002,False,False,False,,,
 401910062,DEN @ DET,prop_ast,over,Kevin Huerter,1628989.0,3.5,draftkings,101.0,2.01,0.6241,1.6,0.465,0.465,0.1592,,0.2545,0.4997,0.0043,0.0011,True,True,True,Duncan Robinson,0.677,0.5659
 401910062,DEN @ DET,prop_ast,over,Kevin Huerter,1628989.0,3.5,draftkings,101.0,2.01,0.6241,1.6,0.465,0.465,0.1592,,0.2545,0.4997,0.0043,0.0011,True,True,True,Duncan Robinson,0.677,0.5659
 401910062,DEN @ DET,prop_pa,over,Kevin Huerter,1628989.0,24.5,draftkings,750.0,8.5,0.1474,6.78,0.11,0.11,0.0374,,0.2529,0.1181,0.004,0.0001,False,True,False,Duncan Robinson,0.1808,0.1094
-401910062,DEN @ DET,prop_ra,over,Kevin Huerter,1628989.0,6.5,draftkings,-114.0,1.88,0.663,1.51,0.499,0.499,0.164,6.76,0.2446,0.5347,0.0038,0.0011,True,True,True,Duncan Robinson,0.7161,0.6037
 401910063,OKC @ BKN,prop_reb,over,Michael Porter Jr.,1629008.0,9.5,draftkings,509.0,6.09,0.2056,4.86,0.1535,0.1535,0.0521,,0.252,0.1648,0.0038,0.0002,False,True,False,,,
+401910062,DEN @ DET,prop_ra,over,Kevin Huerter,1628989.0,6.5,draftkings,-114.0,1.88,0.663,1.51,0.499,0.499,0.164,6.76,0.2446,0.5347,0.0038,0.0011,True,True,True,Duncan Robinson,0.7161,0.6037
 401910065,BOS @ DAL,prop_reb,over,Neemias Queta,1629674.0,13.5,draftkings,710.0,8.1,0.1545,6.47,0.1154,0.1154,0.0392,,0.2518,0.1239,0.0037,0.0001,False,True,False,,,
 401910067,NOP @ SAC,prop_ast,over,Domantas Sabonis,1627734.0,6.5,draftkings,241.0,3.41,0.367,2.72,0.2741,0.2741,0.0929,,0.2514,0.2943,0.0036,0.0004,False,False,False,,,
-401910065,BOS @ DAL,prop_reb,over,Cooper Flagg,1642843.0,10.5,draftkings,910.0,10.1,0.1239,8.07,0.0925,0.0925,0.0313,,0.2509,0.0994,0.0035,0.0001,False,False,False,,,
 401910065,BOS @ DAL,prop_reb,over,Jayson Tatum,1628369.0,11.5,draftkings,680.0,7.8,0.1604,6.24,0.1198,0.1198,0.0406,,0.2509,0.1287,0.0035,0.0001,False,True,False,,,
+401910065,BOS @ DAL,prop_reb,over,Cooper Flagg,1642843.0,10.5,draftkings,910.0,10.1,0.1239,8.07,0.0925,0.0925,0.0313,,0.2509,0.0994,0.0035,0.0001,False,False,False,,,
 401910066,SAS @ MIL,moneyline,MIL,,,,betfair_ex_au,513.0,6.13,0.2652,3.77,0.1593,0.1637,0.1015,2.4,0.6257,0.1637,0.0032,0.0002,False,True,True,,,
+401910063,OKC @ BKN,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,8.5,draftkings,462.0,5.62,0.2221,4.5,0.1663,0.1663,0.0558,,0.248,0.1785,0.0029,0.0002,False,False,False,,,
 401910062,DEN @ DET,prop_pr,over,Paul Reed,1630194.0,18.5,draftkings,-108.0,1.93,0.648,1.54,0.4853,0.4853,0.1627,,0.2479,0.5207,0.0029,0.0008,True,True,True,Duncan Robinson,0.6937,0.6117
 401910062,DEN @ DET,prop_pa,over,Jamal Murray,1627750.0,49.5,draftkings,2400.0,25.0,0.0499,20.03,0.0374,0.0374,0.0125,,0.248,0.0401,0.0029,0.0,False,True,False,Jamal Murray,0.0,0.0641
 401910062,DEN @ DET,prop_pr,over,Paul Reed,1630194.0,18.5,draftkings,-108.0,1.93,0.648,1.54,0.4853,0.4853,0.1627,,0.2479,0.5207,0.0029,0.0008,True,True,True,Duncan Robinson,0.6937,0.6117
-401910063,OKC @ BKN,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,8.5,draftkings,462.0,5.62,0.2221,4.5,0.1663,0.1663,0.0558,,0.248,0.1785,0.0029,0.0002,False,False,False,,,
 401910061,WAS @ CHA,prop_pa,over,Alex Sarr,1642259.0,19.5,draftkings,1140.0,12.4,0.1004,9.96,0.0754,0.0754,0.025,,0.245,0.0808,0.0022,0.0,False,True,False,,,
 401910061,WAS @ CHA,prop_pts,over,Christian Anderson,905060701.0,6.5,draftkings,-103.0,1.97,0.6314,1.58,0.4742,0.4742,0.1572,,0.2443,0.5085,0.0021,0.0005,True,True,True,,,
 401910061,WAS @ CHA,prop_pts,over,Christian Anderson,905060701.0,6.5,draftkings,-103.0,1.97,0.6314,1.58,0.4742,0.4742,0.1572,,0.2443,0.5085,0.0021,0.0005,True,True,True,,,
 401910065,BOS @ DAL,prop_reb,over,Cooper Flagg,1642843.0,9.5,draftkings,548.0,6.48,0.192,5.21,0.1442,0.1442,0.0478,,0.2442,0.1546,0.0021,0.0001,False,True,False,,,
-401910061,WAS @ CHA,prop_pts,over,Grant Williams,1629684.0,11.5,draftkings,550.0,6.5,0.1913,5.23,0.1438,0.1438,0.0475,,0.2435,0.1541,0.0019,0.0001,False,False,False,,,
 401910063,OKC @ BKN,prop_reb,over,Michael Porter Jr.,1629008.0,10.5,draftkings,820.0,9.2,0.1351,7.4,0.1016,0.1016,0.0336,,0.2434,0.1089,0.0019,0.0001,False,False,False,,,
-401910066,SAS @ MIL,prop_ast,over,Ryan Rollins,1631157.0,7.5,draftkings,577.0,6.77,0.1836,5.45,0.138,0.138,0.0455,,0.2428,0.148,0.0018,0.0001,False,True,False,Jaime Jaquez Jr.,0.2372,0.1484
+401910061,WAS @ CHA,prop_pts,over,Grant Williams,1629684.0,11.5,draftkings,550.0,6.5,0.1913,5.23,0.1438,0.1438,0.0475,,0.2435,0.1541,0.0019,0.0001,False,False,False,,,
 401910062,DEN @ DET,prop_ast,over,Cameron Johnson,1629661.0,4.5,draftkings,720.0,8.2,0.1516,6.6,0.114,0.114,0.0376,,0.2428,0.1222,0.0018,0.0001,False,False,False,Jamal Murray,0.2122,0.1294
 401910064,LAL @ HOU,spread,HOU,,,-6.5,draftkings,-103.0,1.97,0.5065,1.97,0.4838,0.5083,-0.0018,4.87,-0.0018,0.5083,0.0018,0.0005,False,True,True,,,
+401910066,SAS @ MIL,prop_ast,over,Ryan Rollins,1631157.0,7.5,draftkings,577.0,6.77,0.1836,5.45,0.138,0.138,0.0455,,0.2428,0.148,0.0018,0.0001,False,True,False,Jaime Jaquez Jr.,0.2372,0.1484
 401910067,NOP @ SAC,prop_ast,over,Zion Williamson,1629627.0,7.5,draftkings,2400.0,25.0,0.0497,20.13,0.0374,0.0374,0.0123,,0.2419,0.0401,0.0016,0.0,False,True,False,,,
 401910063,OKC @ BKN,prop_stl,over,Shai Gilgeous-Alexander,1628983.0,2.5,draftkings,590.0,6.9,0.1799,5.56,0.1354,0.1354,0.0445,,0.2415,0.1451,0.0015,0.0001,False,True,False,,,
 401910065,BOS @ DAL,prop_reb,over,Kyrie Irving,202681.0,7.5,draftkings,1400.0,15.0,0.0827,12.09,0.0623,0.0623,0.0204,,0.2412,0.0668,0.0014,0.0,False,True,False,,,
