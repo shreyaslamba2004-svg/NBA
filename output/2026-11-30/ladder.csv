@@ -3728,7 +3728,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,16.5,False,0.5679,0.5764,est,0.5746
 401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,17.5,True,0.5142,0.5229,book,0.521
 401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,18.5,False,0.4578,0.4664,est,0.4645
-401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,19.5,False,0.4029,0.421,book,0.417
+401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,19.5,False,0.4029,0.4113,est,0.4094
 401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,20.5,False,0.3562,0.3642,est,0.3624
 401910063,OKC @ BKN,OKC,1642272,Jared McCain,pr,21.5,False,0.3088,0.3162,est,0.3146
 401910063,OKC @ BKN,OKC,1642272,Jared McCain,pa,13.5,False,0.6733,,model only,0.6733
