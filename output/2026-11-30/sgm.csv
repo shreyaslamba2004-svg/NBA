@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ CHA,Christian Anderson 7+ pts + Bilal Coulibaly 5+ pr,2,0.5947,0.4477,2.23,2.35,2.14,-0.0419,1.003,2.10-2.50
-WAS @ CHA,Christian Anderson 7+ pts + Alex Sarr 10+ pr,2,0.542,0.4103,2.44,2.56,2.33,-0.0427,1.004,2.10-2.50
-WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pa,2,0.5532,0.4218,2.37,2.49,2.27,-0.0433,1.006,2.10-2.50
-WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.5139,1.95,2.04,1.86,-0.0446,1.005,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Alex Sarr 10+ pr,2,0.6117,0.4704,2.13,2.23,2.03,-0.0465,1.005,1.85-2.10
-WAS @ CHA,Christian Anderson 7+ pts + Sion James 5+ pra,2,0.6145,0.4694,2.13,2.24,2.03,-0.0475,1.002,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Trae Young 10+ pr,2,0.6672,0.5174,1.93,2.03,1.84,-0.0505,1.003,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5378,1.86,1.95,1.76,-0.0519,1.002,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 1+ 3pm,2,0.6492,0.5133,1.95,2.05,1.84,-0.0536,1.005,1.65-1.85
-WAS @ CHA,Sion James 10+ pra + Bilal Coulibaly 5+ pr,2,0.6951,0.5715,1.75,1.84,1.62,-0.0739,1.0,1.50-1.65
-WAS @ CHA,Sion James 10+ pra + Trae Young 10+ pr,2,0.6924,0.5771,1.73,1.82,1.6,-0.0768,1.001,1.50-1.65
-WAS @ CHA,Sion James 10+ pra + Anthony Davis 6+ reb,2,0.6758,0.5702,1.75,1.84,1.62,-0.0787,1.003,1.50-1.65
-DEN @ DET,DET win + Paul Reed 15+ pra,2,0.5177,0.4588,2.18,2.29,2.15,-0.0141,1.014,2.10-2.50
-DEN @ DET,DET win + Kevin Huerter 15+ pra,2,0.4577,0.4351,2.3,2.41,2.26,-0.0175,1.033,2.10-2.50
-DEN @ DET,DET win + Ausar Thompson 4+ ast,2,0.4729,0.4379,2.28,2.4,2.24,-0.0195,1.022,2.10-2.50
+WAS @ CHA,Anthony Davis 2+ ast + Bilal Coulibaly 5+ pr,2,0.6719,0.4987,2.01,2.11,1.93,-0.0359,1.005,1.85-2.10
+WAS @ CHA,Anthony Davis 2+ ast + Alex Sarr 10+ pr,2,0.6117,0.4579,2.18,2.29,2.1,-0.0387,1.005,1.85-2.10
+WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pa,2,0.6224,0.4684,2.13,2.24,2.05,-0.0418,1.003,1.85-2.10
+WAS @ CHA,Christian Anderson 7+ pts + Bilal Coulibaly 5+ pr,2,0.5947,0.4433,2.26,2.37,2.16,-0.0435,1.003,2.10-2.50
+WAS @ CHA,Christian Anderson 7+ pts + Alex Sarr 10+ pr,2,0.542,0.4075,2.45,2.58,2.34,-0.0451,1.004,2.10-2.50
+WAS @ CHA,Christian Anderson 7+ pts + Grayson Allen 10+ pa,2,0.5532,0.4182,2.39,2.51,2.28,-0.0453,1.006,2.10-2.50
+WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5268,1.9,1.99,1.81,-0.046,1.002,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pa,2,0.6785,0.521,1.92,2.02,1.83,-0.0491,1.001,1.65-1.85
+WAS @ CHA,CHA win + Sion James 5+ pra,2,0.6476,0.5294,1.89,1.98,1.76,-0.0676,1.002,1.65-1.85
+WAS @ CHA,Sion James 10+ pra + Bilal Coulibaly 5+ pr,2,0.6951,0.5712,1.75,1.84,1.62,-0.0739,1.0,1.50-1.65
+WAS @ CHA,Sion James 10+ pra + Trae Young 10+ pr,2,0.6924,0.5819,1.72,1.8,1.58,-0.0792,1.001,1.50-1.65
+WAS @ CHA,Sion James 10+ pra + Kyshawn George 15+ pra,2,0.6792,0.5777,1.73,1.82,1.59,-0.0809,1.003,1.50-1.65
+DEN @ DET,DET win + Paul Reed 15+ pra,2,0.5177,0.4583,2.18,2.29,2.15,-0.0138,1.014,2.10-2.50
+DEN @ DET,DET win + Kevin Huerter 10+ pa,2,0.509,0.4657,2.15,2.25,2.11,-0.0158,1.022,2.10-2.50
+DEN @ DET,DET win + Ausar Thompson 4+ ast,2,0.4729,0.442,2.26,2.38,2.21,-0.0223,1.022,2.10-2.50
 DEN @ DET,DET win + John Collins 10+ pra,2,0.5397,0.5063,1.98,2.07,1.91,-0.0338,1.011,1.85-2.10
-DEN @ DET,DET win + Paul Reed 10+ pr,2,0.5479,0.506,1.98,2.08,1.9,-0.0368,1.003,1.85-2.10
-DEN @ DET,DET win + Javonte Green 5+ pr,2,0.5396,0.5093,1.96,2.06,1.88,-0.0416,1.005,1.85-2.10
-DEN @ DET,Isaiah Joe 3pm under 3.5 + Paul Reed 10+ pr,2,0.7018,0.5513,1.81,1.9,1.7,-0.0615,0.998,1.65-1.85
-DEN @ DET,Paul Reed 9+ ra + John Collins 10+ pra,2,0.6393,0.5162,1.94,2.03,1.81,-0.0646,1.002,1.65-1.85
-DEN @ DET,Isaiah Joe 3pm under 3.5 + Jamal Murray 1+ 3pm,2,0.6537,0.5242,1.91,2.0,1.78,-0.0654,1.0,1.65-1.85
-DEN @ DET,Ausar Thompson 4+ ast + Kevin Huerter 15+ pra,2,0.6511,0.5803,1.72,1.81,1.56,-0.0945,1.003,1.50-1.65
-DEN @ DET,Paul Reed 10+ pr + Ausar Thompson 4+ ast + Daniss Jenkins 4+ ast,3,0.6741,0.5533,1.81,1.9,1.57,-0.1319,1.004,1.50-1.65
-DEN @ DET,Ausar Thompson 4+ ast + John Collins 10+ pra + Daniss Jenkins 4+ ast,3,0.6598,0.5501,1.82,1.91,1.57,-0.1347,1.006,1.50-1.65
+DEN @ DET,DET win + Kevin Huerter 10+ pra,2,0.5405,0.505,1.98,2.08,1.91,-0.0362,1.007,1.85-2.10
+DEN @ DET,DET win + Paul Reed 10+ pr,2,0.5479,0.5055,1.98,2.08,1.91,-0.0365,1.003,1.85-2.10
+DEN @ DET,Isaiah Joe 3pm under 3.5 + Paul Reed 10+ pr,2,0.7018,0.544,1.84,1.93,1.73,-0.0572,0.998,1.65-1.85
+DEN @ DET,Isaiah Joe 3pm under 3.5 + Jamal Murray 1+ 3pm,2,0.6537,0.5173,1.93,2.03,1.81,-0.0611,1.0,1.65-1.85
+DEN @ DET,Isaiah Joe 3pm under 3.5 + Paul Reed 4+ reb,2,0.6619,0.5187,1.93,2.02,1.81,-0.0615,0.997,1.65-1.85
+DEN @ DET,Kevin Huerter 10+ pa + Paul Reed 10+ pr + Ausar Thompson 4+ ast,3,0.7112,0.5715,1.75,1.84,1.53,-0.1268,1.003,1.50-1.65
+DEN @ DET,Paul Reed 10+ pr + Kevin Huerter 10+ pr + Ausar Thompson 4+ ast,3,0.6893,0.562,1.78,1.87,1.55,-0.1289,1.005,1.50-1.65
+DEN @ DET,Kevin Huerter 10+ pa + Ausar Thompson 4+ ast + John Collins 10+ pra,3,0.6964,0.569,1.76,1.85,1.53,-0.1296,1.005,1.50-1.65
 OKC @ BKN,Shai Gilgeous-Alexander 37+ pa + OKC win,2,0.4745,0.4142,2.41,2.54,2.43,0.0065,1.056,2.10-2.50
 OKC @ BKN,Mikel Brown Jr. pa under 17.5 + OKC win,2,0.494,0.4127,2.42,2.54,2.43,0.0031,1.039,2.10-2.50
 OKC @ BKN,Mikel Brown Jr. pts under 13.5 + OKC win,2,0.4903,0.4059,2.46,2.59,2.47,0.0022,1.034,2.10-2.50
@@ -30,11 +30,11 @@ OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + OKC win,2,0.5598,0.4768,2.1,2.2,2.05,-
 OKC @ BKN,Mikel Brown Jr. pts under 13.5 + Day'Ron Sharpe 10+ pr,2,0.615,0.4743,2.11,2.21,2.0,-0.0525,1.0,1.85-2.10
 OKC @ BKN,Mikel Brown Jr. pra under 19.5 + Day'Ron Sharpe 10+ pr,2,0.5974,0.46,2.17,2.28,2.06,-0.0535,0.999,1.85-2.10
 OKC @ BKN,OKC win + Jared McCain 10+ pts,2,0.5929,0.5687,1.76,1.85,1.66,-0.0574,1.021,1.65-1.85
-OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 15+ pra,2,0.6696,0.5288,1.89,1.99,1.78,-0.0601,1.001,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Julius Randle 4+ reb,2,0.6661,0.521,1.92,2.02,1.8,-0.0606,0.998,1.65-1.85
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 10+ pr,2,0.7126,0.5654,1.77,1.86,1.66,-0.0621,1.0,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pr,2,0.7231,0.5818,1.72,1.8,1.61,-0.0656,1.001,1.50-1.65
-OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 4+ reb,2,0.7136,0.5821,1.72,1.8,1.6,-0.068,1.002,1.50-1.65
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Isaiah Hartenstein 15+ pra,2,0.7094,0.576,1.74,1.82,1.61,-0.0699,0.999,1.50-1.65
+OKC @ BKN,OKC win + Day'Ron Sharpe 6+ reb,2,0.5967,0.5821,1.72,1.8,1.57,-0.0847,0.997,1.50-1.65
 LAL @ HOU,Quentin Grimes pra under 19.5 + Reed Sheppard 5+ pr,2,0.7191,0.4508,2.22,2.33,2.29,0.031,0.999,2.10-2.50
 LAL @ HOU,Quentin Grimes pra under 19.5 + Reed Sheppard 5+ pa,2,0.735,0.4653,2.15,2.26,2.21,0.0287,1.0,2.10-2.50
 LAL @ HOU,Quentin Grimes pra under 19.5 + Jabari Smith Jr. 1+ 3pm,2,0.7493,0.4725,2.12,2.22,2.18,0.0284,0.998,2.10-2.50
@@ -47,18 +47,18 @@ LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 10+ pts,2,0.7549,0.556
 LAL @ HOU,Reed Sheppard 5+ pr + Jabari Smith Jr. 1+ 3pm + Alperen Sengun 6+ reb,3,0.6781,0.5682,1.76,1.85,1.52,-0.1348,1.007,1.50-1.65
 LAL @ HOU,Reed Sheppard 5+ pr + Alperen Sengun 6+ reb + Jabari Smith Jr. 4+ reb,3,0.6431,0.5502,1.82,1.91,1.56,-0.139,1.008,1.50-1.65
 LAL @ HOU,Reed Sheppard 5+ pr + Jabari Smith Jr. 1+ 3pm + Luka Doncic 4+ reb,3,0.6591,0.5572,1.79,1.88,1.54,-0.1395,1.004,1.50-1.65
-BOS @ DAL,Naji Marshall 14+ pa + P.J. Washington 15+ pra,2,0.4336,0.3927,2.55,2.67,2.48,-0.0249,1.025,2.10-2.50
-BOS @ DAL,Naji Marshall 14+ pa + P.J. Washington 4+ reb,2,0.4648,0.4054,2.47,2.59,2.4,-0.026,1.012,2.10-2.50
 BOS @ DAL,game over 217.5 + P.J. Washington 15+ pra,2,0.448,0.4045,2.47,2.6,2.38,-0.0359,1.049,2.10-2.50
-BOS @ DAL,Naji Marshall 14+ pa + Jayson Tatum 4+ reb,2,0.5011,0.4635,2.16,2.27,2.05,-0.0505,1.004,1.85-2.10
-BOS @ DAL,Naji Marshall 14+ pa + Paul George 1+ 3pm,2,0.4948,0.4588,2.18,2.29,2.07,-0.0518,1.004,1.85-2.10
-BOS @ DAL,BOS win + Payton Pritchard 10+ pr,2,0.5438,0.4922,2.03,2.13,1.92,-0.0536,1.019,1.85-2.10
-BOS @ DAL,BOS win + Paul George 1+ 3pm,2,0.5699,0.5232,1.91,2.01,1.78,-0.0669,1.009,1.65-1.85
+BOS @ DAL,game over 217.5 + Naji Marshall 10+ pr,2,0.4552,0.4087,2.45,2.57,2.35,-0.0389,1.044,2.10-2.50
+BOS @ DAL,game over 217.5 + Zaccharie Risacher 10+ pr,2,0.4623,0.4269,2.34,2.46,2.23,-0.0472,1.044,2.10-2.50
+BOS @ DAL,BOS win + Payton Pritchard 10+ pr,2,0.5438,0.4917,2.03,2.14,1.93,-0.0533,1.019,1.85-2.10
+BOS @ DAL,BOS win + P.J. Washington 4+ reb,2,0.5251,0.4534,2.21,2.32,2.07,-0.0597,0.998,1.85-2.10
+BOS @ DAL,BOS win + Cooper Flagg 4+ reb,2,0.5449,0.4818,2.08,2.18,1.95,-0.0621,1.003,1.85-2.10
+BOS @ DAL,BOS win + Paul George 1+ 3pm,2,0.5699,0.5224,1.91,2.01,1.79,-0.0665,1.009,1.65-1.85
+BOS @ DAL,Kyrie Irving 8+ ra + P.J. Washington 10+ pr,2,0.6008,0.5035,1.99,2.09,1.84,-0.0731,1.005,1.65-1.85
 BOS @ DAL,BOS win + P.J. Washington 10+ pra,2,0.5828,0.5246,1.91,2.0,1.77,-0.0734,0.996,1.65-1.85
-BOS @ DAL,BOS win + P.J. Washington 10+ pr,2,0.5696,0.5084,1.97,2.07,1.82,-0.0738,0.993,1.65-1.85
-BOS @ DAL,Naji Marshall 10+ pr + P.J. Washington 15+ pra,2,0.6546,0.5851,1.71,1.79,1.56,-0.0888,1.01,1.50-1.65
+BOS @ DAL,Naji Marshall 10+ pr + P.J. Washington 15+ pra,2,0.6546,0.5869,1.7,1.79,1.55,-0.0898,1.01,1.50-1.65
 BOS @ DAL,P.J. Washington 4+ reb + Cooper Flagg 4+ reb + Zaccharie Risacher 10+ pr,3,0.6437,0.5351,1.87,1.96,1.62,-0.1318,1.008,1.50-1.65
-BOS @ DAL,Cooper Flagg 4+ reb + Naji Marshall 10+ pr + P.J. Washington 10+ pr,3,0.6901,0.5749,1.74,1.83,1.51,-0.1333,1.007,1.50-1.65
+BOS @ DAL,Cooper Flagg 4+ reb + Naji Marshall 10+ pr + Payton Pritchard 10+ pr,3,0.6417,0.5431,1.84,1.93,1.59,-0.138,1.006,1.50-1.65
 SAS @ MIL,Kel'el Ware pr under 20.5 + SAS win,2,0.5535,0.453,2.21,2.32,2.28,0.032,1.023,2.10-2.50
 SAS @ MIL,Kel'el Ware reb under 8.5 + SAS win,2,0.5498,0.4448,2.25,2.36,2.28,0.0134,1.0,2.10-2.50
 SAS @ MIL,Kyle Kuzma pts under 13.5 + SAS win,2,0.5409,0.4724,2.12,2.22,2.14,0.0098,1.028,2.10-2.50
