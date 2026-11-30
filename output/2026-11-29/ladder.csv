@@ -80,13 +80,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910059,LAC @ GSW,GSW,203110,Draymond Green,reb,5.5,False,0.3762,0.3513,book,0.3558
 401910059,LAC @ GSW,GSW,203110,Draymond Green,reb,6.5,False,0.251,0.2331,book,0.2363
 401910059,LAC @ GSW,GSW,203110,Draymond Green,reb,7.5,False,0.1604,0.1493,book,0.1513
-401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,1.5,False,0.9501,0.9416,est,0.9432
+401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,1.5,False,0.9501,0.9415,est,0.943
 401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,2.5,False,0.8721,0.8402,book,0.846
-401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,3.5,False,0.7533,0.7217,book,0.7274
-401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,4.5,True,0.6102,0.5702,book,0.5774
-401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,5.5,False,0.4657,0.4191,book,0.4275
-401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,6.5,False,0.3397,0.2849,book,0.2948
-401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,7.5,False,0.2338,0.1801,book,0.1898
+401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,3.5,False,0.7533,0.7207,book,0.7266
+401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,4.5,True,0.6102,0.5695,book,0.5769
+401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,5.5,False,0.4657,0.4172,book,0.426
+401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,6.5,False,0.3397,0.2832,book,0.2934
+401910059,LAC @ GSW,GSW,203110,Draymond Green,ast,7.5,False,0.2338,0.1794,book,0.1892
 401910059,LAC @ GSW,GSW,203110,Draymond Green,fg3m,0.5,True,0.5357,0.5839,book,0.5752
 401910059,LAC @ GSW,GSW,203110,Draymond Green,fg3m,1.5,False,0.1467,0.2533,book,0.234
 401910059,LAC @ GSW,GSW,203110,Draymond Green,fg3m,2.5,False,0.0242,0.0925,book,0.0801
@@ -207,11 +207,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pts,22.5,False,0.2874,0.3609,est,0.3476
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pts,23.5,False,0.2512,0.3196,est,0.3072
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,3.5,False,0.9012,0.8688,book,0.8747
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,4.5,False,0.8074,0.7811,book,0.7859
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,5.5,False,0.6906,0.6691,book,0.673
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,6.5,True,0.5618,0.5402,book,0.5441
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,7.5,False,0.4417,0.4135,book,0.4186
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,8.5,False,0.3275,0.2976,book,0.303
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,4.5,False,0.8074,0.7809,book,0.7857
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,5.5,False,0.6906,0.6683,book,0.6723
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,6.5,True,0.5618,0.5394,book,0.5435
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,7.5,False,0.4417,0.4117,book,0.4171
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,8.5,False,0.3275,0.2967,book,0.3023
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,reb,9.5,False,0.2316,0.2059,book,0.2106
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,ast,0.5,False,0.9588,0.9637,est,0.9628
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,ast,1.5,False,0.8458,0.8621,est,0.8591
@@ -230,17 +230,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,blk,0.5,False,0.5198,,model only,0.5198
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,blk,1.5,False,0.1722,,model only,0.1722
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,blk,2.5,False,0.0434,,model only,0.0434
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,25.5,False,0.6433,0.6957,est,0.6863
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,26.5,False,0.5986,0.654,est,0.644
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,27.5,False,0.5574,0.6149,est,0.6045
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,28.5,False,0.511,0.5698,est,0.5592
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,29.5,False,0.4693,0.53,book,0.519
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,30.5,True,0.4286,0.4874,book,0.4768
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,31.5,False,0.3886,0.4462,est,0.4358
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,32.5,False,0.3513,0.407,est,0.397
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,33.5,False,0.316,0.3693,est,0.3597
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,34.5,False,0.2842,0.319,book,0.3127
-401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,35.5,False,0.2537,0.3012,est,0.2926
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,25.5,False,0.6433,0.693,est,0.684
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,26.5,False,0.5986,0.6511,est,0.6416
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,27.5,False,0.5574,0.6118,est,0.602
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,28.5,False,0.511,0.5667,est,0.5566
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,29.5,False,0.4693,0.5229,book,0.5132
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,30.5,True,0.4286,0.4842,book,0.4741
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,31.5,False,0.3886,0.443,est,0.4332
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,32.5,False,0.3513,0.404,est,0.3944
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,33.5,False,0.316,0.3664,est,0.3572
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,34.5,False,0.2842,0.3126,book,0.3075
+401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pra,35.5,False,0.2537,0.2985,est,0.2904
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pr,22.5,False,0.6261,0.6781,est,0.6687
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pr,23.5,False,0.579,0.6337,est,0.6238
 401910059,LAC @ GSW,GSW,905175737,Yaxel Lendeborg,pr,24.5,False,0.533,0.5859,book,0.5763
@@ -507,24 +507,24 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pra,28.5,False,0.3343,0.3491,est,0.3464
 401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pra,29.5,False,0.2939,0.3076,est,0.3051
 401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pra,30.5,False,0.2593,0.2721,est,0.2698
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,17.5,False,0.6802,0.6968,est,0.6938
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,18.5,False,0.6284,0.6464,est,0.6431
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,19.5,False,0.5756,0.5945,est,0.5911
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,20.5,False,0.5232,0.5425,est,0.539
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,21.5,True,0.4723,0.4917,book,0.4882
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,22.5,False,0.4204,0.4395,est,0.436
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,23.5,False,0.3714,0.3897,est,0.3864
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,24.5,False,0.3277,0.345,est,0.3419
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,25.5,False,0.2864,0.3026,est,0.2997
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,15.5,False,0.738,0.7371,est,0.7373
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,16.5,False,0.6835,0.6825,est,0.6826
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,17.5,False,0.6303,0.6293,est,0.6295
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,18.5,False,0.5745,0.5734,est,0.5736
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,19.5,True,0.5222,0.521,book,0.5212
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,20.5,False,0.4697,0.4686,est,0.4688
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,21.5,False,0.4177,0.4165,est,0.4167
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,22.5,False,0.371,0.3699,est,0.3701
-401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,23.5,False,0.3265,0.3254,est,0.3256
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,17.5,False,0.6802,0.695,est,0.6923
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,18.5,False,0.6284,0.6443,est,0.6415
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,19.5,False,0.5756,0.5924,est,0.5894
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,20.5,False,0.5232,0.5404,est,0.5373
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,21.5,True,0.4723,0.4895,book,0.4864
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,22.5,False,0.4204,0.4373,est,0.4343
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,23.5,False,0.3714,0.3876,est,0.3846
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,24.5,False,0.3277,0.3431,est,0.3403
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pr,25.5,False,0.2864,0.3007,est,0.2982
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,15.5,False,0.738,0.735,est,0.7355
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,16.5,False,0.6835,0.6801,est,0.6807
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,17.5,False,0.6303,0.6267,est,0.6274
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,18.5,False,0.5745,0.5707,est,0.5714
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,19.5,True,0.5222,0.5183,book,0.519
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,20.5,False,0.4697,0.4659,est,0.4666
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,21.5,False,0.4177,0.4139,est,0.4146
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,22.5,False,0.371,0.3674,est,0.3681
+401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,pa,23.5,False,0.3265,0.3231,est,0.3237
 401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,ra,5.5,False,0.8357,0.8542,est,0.8509
 401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,ra,6.5,False,0.74,0.7663,est,0.7616
 401910059,LAC @ GSW,GSW,1641764,Brandin Podziemski,ra,7.5,False,0.6264,0.6589,est,0.653
@@ -571,15 +571,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910059,LAC @ GSW,GSW,1642954,Will Richard,pra,12.5,False,0.277,,model only,0.277
 401910059,LAC @ GSW,GSW,1642954,Will Richard,pra,13.5,False,0.2215,,model only,0.2215
 401910059,LAC @ GSW,GSW,1642954,Will Richard,pra,14.5,False,0.1733,,model only,0.1733
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,4.5,False,0.8245,0.8417,est,0.8386
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,5.5,False,0.7458,0.7686,est,0.7645
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,6.5,False,0.6556,0.6831,est,0.6781
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,7.5,False,0.5636,0.5939,est,0.5884
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,8.5,True,0.4728,0.5039,book,0.4983
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,9.5,False,0.3881,0.418,est,0.4126
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,10.5,False,0.3105,0.3378,est,0.3328
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,11.5,False,0.2442,0.2678,est,0.2636
-401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,12.5,False,0.1897,0.2095,est,0.2059
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,4.5,False,0.8245,0.8407,est,0.8377
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,5.5,False,0.7458,0.7672,est,0.7633
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,6.5,False,0.6556,0.6814,est,0.6767
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,7.5,False,0.5636,0.5919,est,0.5868
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,8.5,True,0.4728,0.5019,book,0.4966
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,9.5,False,0.3881,0.4161,est,0.411
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,10.5,False,0.3105,0.336,est,0.3314
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,11.5,False,0.2442,0.2663,est,0.2623
+401910059,LAC @ GSW,GSW,1642954,Will Richard,pr,12.5,False,0.1897,0.2082,est,0.2048
 401910059,LAC @ GSW,GSW,1642954,Will Richard,pa,3.5,False,0.8455,,model only,0.8455
 401910059,LAC @ GSW,GSW,1642954,Will Richard,pa,4.5,False,0.7618,,model only,0.7618
 401910059,LAC @ GSW,GSW,1642954,Will Richard,pa,5.5,False,0.6656,,model only,0.6656
@@ -635,15 +635,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910059,LAC @ GSW,GSW,1630611,Gui Santos,pra,15.5,False,0.2869,,model only,0.2869
 401910059,LAC @ GSW,GSW,1630611,Gui Santos,pra,16.5,False,0.2431,,model only,0.2431
 401910059,LAC @ GSW,GSW,1630611,Gui Santos,pra,17.5,False,0.2067,,model only,0.2067
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,8.5,False,0.61,0.7429,est,0.7188
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,9.5,False,0.5387,0.6833,est,0.6571
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,10.5,False,0.4716,0.6224,est,0.5951
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,11.5,False,0.4035,0.5555,est,0.528
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,12.5,True,0.3437,0.4917,book,0.4649
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,13.5,False,0.2874,0.427,est,0.4018
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,14.5,False,0.2393,0.3676,est,0.3444
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,15.5,False,0.1973,0.3123,est,0.2915
-401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,16.5,False,0.1602,0.2605,est,0.2424
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,8.5,False,0.61,0.7521,est,0.7264
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,9.5,False,0.5387,0.6938,est,0.6657
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,10.5,False,0.4716,0.6338,est,0.6045
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,11.5,False,0.4035,0.5675,est,0.5378
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,12.5,True,0.3437,0.5039,book,0.4749
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,13.5,False,0.2874,0.439,est,0.4116
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,14.5,False,0.2393,0.379,est,0.3537
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,15.5,False,0.1973,0.3229,est,0.3002
+401910059,LAC @ GSW,GSW,1630611,Gui Santos,pr,16.5,False,0.1602,0.27,est,0.2502
 401910059,LAC @ GSW,GSW,1630611,Gui Santos,pa,4.5,False,0.8023,,model only,0.8023
 401910059,LAC @ GSW,GSW,1630611,Gui Santos,pa,5.5,False,0.7307,,model only,0.7307
 401910059,LAC @ GSW,GSW,1630611,Gui Santos,pa,6.5,False,0.6506,,model only,0.6506

@@ -1,6 +1,6 @@
 # NBA model · Sun 29 Nov 2026 (US date)
 
-Updated **Mon 30 Nov, 12:21 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 30 Nov, 12:31 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -22,8 +22,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Ayo Dosunmu PA over 39.5 (40+) | MIN @ SAC | draftkings | 15.80 | 14.25 | 8.32 | 12.0% | 5.9% | 7.0% | +10.9% | +89.8% | 0.2% |
 | Ayo Dosunmu PRA over 44.5 (45+) | MIN @ SAC | draftkings | 14.40 | 13.30 | 8.19 | 12.2% | 6.5% | 7.5% | +8.4% | +75.8% | 0.2% |
 | Ayo Dosunmu PTS over 29.5 (30+) | MIN @ SAC | draftkings | 8.20 | 7.59 | 4.71 | 21.2% | 11.4% | 13.2% | +8.1% | +74.3% | 0.3% |
-| Ayo Dosunmu PA over 34.5 (35+) | MIN @ SAC | draftkings | 7.30 | 6.86 | 4.42 | 22.6% | 12.8% | 14.6% | +6.4% | +65.2% | 0.3% |
 | Darius Acuff Jr. AST over 11.5 (12+) | MIN @ SAC | draftkings | 14.20 | 13.33 | 8.60 | 11.6% | 6.6% | 7.5% | +6.4% | +65.2% | 0.1% |
+| Ayo Dosunmu PA over 34.5 (35+) | MIN @ SAC | draftkings | 7.30 | 6.86 | 4.42 | 22.6% | 12.8% | 14.6% | +6.4% | +65.2% | 0.3% |
 | Ayo Dosunmu PRA over 39.5 (40+) | MIN @ SAC | draftkings | 7.00 | 6.66 | 4.43 | 22.6% | 13.4% | 15.0% | +5.2% | +58.1% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
@@ -41,7 +41,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | LAC @ GSW | Mon 30 Nov 12:30 | 108.9–112.7 | LAC 39% | 2.54 / 1.65 | GSW -3.5 | 221.5 | GSW -3.5 covers 51%; o215.5 63% |
-| MIN @ SAC | Mon 30 Nov 13:00 | 119.6–109.2 | MIN 77% | 1.30 / 4.30 | SAC +10.5 | 228.5 | SAC +9.5 covers 47%; o218.5 71% |
+| MIN @ SAC | Mon 30 Nov 13:00 | 119.6–109.2 | MIN 77% | 1.30 / 4.30 | SAC +10.5 | 228.5 | SAC +9.5 covers 47%; o217.5 73% |
 
 ### LAC @ GSW
 Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Moses Moody (GSW), Kristaps Porzingis (GSW), Bradley Beal (LAC), Yanic Konan Niederhauser (LAC)
