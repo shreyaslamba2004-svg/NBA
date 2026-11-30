@@ -1,20 +1,20 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910060,SAC,1630173,Precious Achiuwa,,,1.0,,,
-401910060,SAC,905142620,Darius Acuff Jr.,Starting,,1.0,,,1.0
+401910060,SAC,905142620,Darius Acuff Jr.,,,1.0,,,
 401910060,SAC,1641778,Leaky Black,,,1.0,,,
 401910060,SAC,1642928,Dylan Cardwell,,,1.0,,,
-401910060,SAC,1629631,De'Andre Hunter,Starting,,1.0,,,1.0
+401910060,SAC,1629631,De'Andre Hunter,,,1.0,,,
 401910060,SAC,904917149,Alex Karaban,,,1.0,,,
 401910060,SAC,203897,Zach LaVine,Out,Injury/Illness-RightKneeSoreness,0.0,LaVine (knee) has been ruled out for Sunday's game against Minnesota.,,
 401910060,SAC,905107897,Jonathan Mogbo,Out,GLeague-Two-Way,0.0,,,
 401910060,SAC,1628370,Malik Monk,,,1.0,,,
-401910060,SAC,1631099,Keegan Murray,Starting,,1.0,,,1.0
+401910060,SAC,1631099,Keegan Murray,,,1.0,,,
 401910060,SAC,904709131,Sean Pedulla,Out,GLeague-Two-Way,0.0,,,
 401910060,SAC,1631342,Daeqwon Plowden,,,1.0,,,
 401910060,SAC,203486,Mason Plumlee,,,1.0,,,
 401910060,SAC,1642875,Maxime Raynaud,Out,,0.0,"Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.",,
-401910060,SAC,1627734,Domantas Sabonis,Starting,,1.0,,,1.0
-401910060,SAC,905106058,Emanuel Sharp,Starting,,1.0,,,1.0
+401910060,SAC,1627734,Domantas Sabonis,,,1.0,,,
+401910060,SAC,905106058,Emanuel Sharp,,,1.0,,,
 401910060,SAC,1627732,Ben Simmons,Out,,0.0,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,
 401910060,SAC,1629216,Gabe Vincent,,,1.0,,,
 401910060,MIN,1630163,LaMelo Ball,Out,Injury/Illness-LeftAnkleSprain,0.0,Ball (ankle) is out for Sunday's game against the Kings.,,
@@ -22,15 +22,15 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910060,MIN,1641780,Johni Broome,,,1.0,,,
 401910060,MIN,1641740,Jaylen Clark,Out,Injury/Illness-RightHamstringStrain,0.0,Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.,,
 401910060,MIN,1628978,Donte DiVincenzo,Out,,0.0,"DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",,
-401910060,MIN,1630245,Ayo Dosunmu,Starting,,1.0,,,1.0
+401910060,MIN,1630245,Ayo Dosunmu,,,1.0,,,
 401910060,MIN,1630162,Anthony Edwards,Out,,0.0,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,
 401910060,MIN,905061585,Isaiah Evans,,,1.0,,,
-401910060,MIN,203497,Rudy Gobert,Starting,,1.0,,,1.0
+401910060,MIN,203497,Rudy Gobert,Available,,1.0,,,
 401910060,MIN,1630538,Bones Hyland,,,1.0,,,
-401910060,MIN,1630228,Jonathan Kuminga,Starting,,1.0,,,1.0
+401910060,MIN,1630228,Jonathan Kuminga,,,1.0,,,
 401910060,MIN,1626168,Trey Lyles,,,1.0,,,
-401910060,MIN,1630183,Jaden McDaniels,Starting,,1.0,,,1.0
+401910060,MIN,1630183,Jaden McDaniels,,,1.0,,,
 401910060,MIN,1642389,Zyon Pullin,,,1.0,,,
-401910060,MIN,1630545,Terrence Shannon Jr.,Starting,,1.0,,,1.0
+401910060,MIN,1630545,Terrence Shannon Jr.,,,1.0,,,
 401910060,MIN,904895758,Cody Williams,,,1.0,,,
 401910060,MIN,1642911,Rocco Zikarsky,Out,GLeague-Two-Way,0.0,Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.,,
