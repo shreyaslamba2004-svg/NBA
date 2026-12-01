@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ CLE,Tyrese Proctor ra under 8.5 + Andrew Nembhard 4+ ast,2,0.6992,0.4923,2.03,2.13,1.99,-0.0193,0.999,1.85-2.10
-IND @ CLE,Tyrese Proctor ra under 8.5 + Donovan Mitchell 1+ 3pm,2,0.7458,0.5391,1.85,1.95,1.81,-0.0268,0.999,1.65-1.85
-IND @ CLE,Tyrese Proctor ra under 8.5 + Tyrese Haliburton 1+ 3pm,2,0.6917,0.4975,2.01,2.11,1.95,-0.0277,0.997,1.85-2.10
-IND @ CLE,Pascal Siakam pts under 21.5 + Andrew Nembhard 4+ ast,2,0.5589,0.4383,2.28,2.4,2.22,-0.028,0.998,2.10-2.50
-IND @ CLE,Tyrese Proctor ra under 8.5 + Donovan Mitchell 1+ stl,2,0.6107,0.447,2.24,2.35,2.17,-0.0289,1.001,2.10-2.50
-IND @ CLE,Tyrese Proctor ra under 8.5 + Tyrese Haliburton 4+ ast,2,0.7094,0.5111,1.96,2.05,1.9,-0.0292,0.996,1.85-2.10
-IND @ CLE,Tyrese Proctor ra under 8.5 + Donovan Mitchell 20+ pr,2,0.7341,0.5418,1.85,1.94,1.78,-0.0334,0.998,1.65-1.85
-IND @ CLE,Pascal Siakam pts under 21.5 + Tyrese Haliburton 1+ 3pm,2,0.5537,0.4435,2.25,2.37,2.18,-0.0349,0.998,2.10-2.50
-IND @ CLE,Tyrese Proctor ast under 4.5 + Donovan Mitchell 1+ 3pm,2,0.7577,0.5659,1.77,1.86,1.7,-0.0404,1.0,1.65-1.85
-IND @ CLE,Andrew Nembhard 4+ ast + Donovan Mitchell 2+ 3pm + Tyrese Haliburton 4+ ast,3,0.6392,0.5418,1.85,1.94,1.59,-0.1384,1.006,1.50-1.65
-IND @ CLE,Andrew Nembhard 4+ ast + Donovan Mitchell 2+ 3pm + Tyrese Haliburton 1+ 3pm,3,0.6207,0.5252,1.9,2.0,1.64,-0.1406,1.003,1.50-1.65
-IND @ CLE,Andrew Nembhard 4+ ast + Tyrese Haliburton 4+ ast + Donovan Mitchell 1+ stl,3,0.6205,0.5376,1.86,1.95,1.59,-0.1465,1.003,1.50-1.65
+IND @ CLE,Aaron Nesmith pts under 12.5 + Tyrese Haliburton 4+ ast,2,0.6388,0.4805,2.08,2.19,2.09,0.0029,0.998,1.85-2.10
+IND @ CLE,Aaron Nesmith pts under 12.5 + Peyton Watson 10+ pa,2,0.5884,0.4415,2.26,2.38,2.27,0.0011,0.996,2.10-2.50
+IND @ CLE,Aaron Nesmith pts under 12.5 + Tyrese Haliburton 1+ 3pm,2,0.6162,0.4658,2.15,2.25,2.15,0.0005,0.997,2.10-2.50
+IND @ CLE,Aaron Nesmith pts under 12.5 + Donovan Mitchell 2+ 3pm,2,0.546,0.4182,2.39,2.51,2.39,-0.0001,1.001,2.10-2.50
+IND @ CLE,Aaron Nesmith pts under 12.5 + Peyton Watson 10+ pra,2,0.667,0.5081,1.97,2.07,1.97,-0.0008,0.999,1.85-2.10
+IND @ CLE,Aaron Nesmith pts under 12.5 + Peyton Watson 10+ pr,2,0.639,0.4866,2.06,2.16,2.05,-0.0017,0.997,1.85-2.10
+IND @ CLE,Tyrese Proctor ra under 8.5 + Jaylon Tyson 10+ pra,2,0.7562,0.5411,1.85,1.94,1.81,-0.0232,0.998,1.65-1.85
+IND @ CLE,Tyrese Proctor ast under 4.5 + Tyrese Haliburton 1+ 3pm,2,0.7261,0.5283,1.89,1.99,1.84,-0.03,1.002,1.65-1.85
+IND @ CLE,Tyrese Proctor ast under 4.5 + Tyrese Haliburton 4+ ast,2,0.7494,0.5425,1.84,1.94,1.78,-0.032,0.998,1.65-1.85
+IND @ CLE,Peyton Watson 10+ pa + Donovan Mitchell 2+ 3pm,2,0.6755,0.6032,1.66,1.74,1.5,-0.0952,1.002,1.50-1.65
+IND @ CLE,Peyton Watson 15+ pra + Donovan Mitchell 2+ 3pm,2,0.6506,0.5832,1.71,1.8,1.55,-0.0963,1.002,1.50-1.65
+IND @ CLE,Peyton Watson 10+ pa + Tyrese Haliburton 4+ ast + Andrew Nembhard 4+ ast,3,0.6972,0.5741,1.74,1.83,1.51,-0.1342,1.002,1.50-1.65
 MEM @ PHI,Isaiah Stewart 9+ pts + Jaylen Wells 10+ pra,2,0.5938,0.439,2.28,2.39,2.28,-0.0008,1.003,2.10-2.50
 MEM @ PHI,Isaiah Stewart 9+ pts + Tyrese Maxey 4+ ast,2,0.5594,0.4156,2.41,2.53,2.4,-0.0033,1.002,2.10-2.50
 MEM @ PHI,Isaiah Stewart 9+ pts + Kris Murray 5+ pa,2,0.598,0.4482,2.23,2.34,2.22,-0.0037,1.005,2.10-2.50
@@ -60,16 +60,16 @@ TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6146,1.63,1.71,1.
 TOR @ HOU,Scottie Barnes 4+ ast + Jabari Smith Jr. 15+ pr,2,0.732,0.5983,1.67,1.75,1.55,-0.071,1.002,1.50-1.65
 TOR @ HOU,Scottie Barnes 4+ ast + Jakob Poeltl 15+ pra,2,0.7112,0.5906,1.69,1.78,1.56,-0.0768,1.0,1.50-1.65
 LAC @ PHX,Brandon Ingram 3pm under 1.5 + PHX win,2,0.4495,0.4112,2.43,2.55,2.37,-0.0242,1.028,2.10-2.50
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pr,2,0.6259,0.4768,2.1,2.2,1.99,-0.0514,0.999,1.85-2.10
-LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Kris Dunn 5+ pr,2,0.5658,0.4324,2.31,2.43,2.19,-0.0522,0.999,2.10-2.50
-LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Kris Dunn 5+ pa,2,0.5634,0.4363,2.29,2.41,2.17,-0.0544,1.001,2.10-2.50
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pa,2,0.6223,0.4804,2.08,2.19,1.97,-0.055,0.999,1.85-2.10
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pr,2,0.6259,0.4786,2.09,2.19,1.98,-0.0525,0.999,1.85-2.10
+LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Kris Dunn 5+ pr,2,0.5658,0.4341,2.3,2.42,2.18,-0.0533,0.999,2.10-2.50
+LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Kris Dunn 5+ pa,2,0.5634,0.4371,2.29,2.4,2.16,-0.0548,1.001,2.10-2.50
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pa,2,0.6223,0.4813,2.08,2.18,1.96,-0.0554,0.999,1.85-2.10
 LAC @ PHX,PHX win + Dillon Brooks 10+ pts,2,0.5403,0.5383,1.86,1.95,1.75,-0.0557,1.022,1.65-1.85
 LAC @ PHX,PHX win + Dillon Brooks 15+ pra,2,0.5441,0.5408,1.85,1.94,1.75,-0.0563,1.021,1.65-1.85
 LAC @ PHX,PHX win + Devin Booker 4+ ast,2,0.5502,0.5444,1.84,1.93,1.73,-0.0563,1.019,1.65-1.85
 LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Darius Garland 10+ pts,2,0.6062,0.4764,2.1,2.2,1.98,-0.0574,1.002,1.85-2.10
 LAC @ PHX,PHX win + Darius Garland 10+ pts,2,0.6026,0.597,1.67,1.76,1.54,-0.0814,0.992,1.50-1.65
-LAC @ PHX,PHX win + Derrick Jones Jr. 5+ pa,2,0.578,0.5781,1.73,1.82,1.58,-0.0878,0.988,1.50-1.65
+LAC @ PHX,PHX win + Derrick Jones Jr. 5+ pa,2,0.578,0.5776,1.73,1.82,1.58,-0.0876,0.988,1.50-1.65
 LAC @ PHX,Devin Booker 4+ ast + Dillon Brooks 10+ pts,2,0.6776,0.6026,1.66,1.74,1.51,-0.0913,1.006,1.50-1.65
 MIN @ POR,Scoot Henderson 6+ ra + Jrue Holiday 20+ pra,2,0.6118,0.4098,2.44,2.56,2.46,0.0098,1.013,2.10-2.50
 MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 20+ pra,2,0.6224,0.4202,2.38,2.5,2.39,0.0058,1.014,2.10-2.50
