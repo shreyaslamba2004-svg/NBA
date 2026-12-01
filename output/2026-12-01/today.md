@@ -1,6 +1,6 @@
 # NBA model · Tue 01 Dec 2026 (US date)
 
-Updated **Wed 02 Dec, 08:20 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 02 Dec, 08:25 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -27,7 +27,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Scottie Barnes AST over 9.5 (10+) | TOR @ HOU | draftkings | 13.80 | 11.83 | 6.92 | 14.5% | 6.8% | 8.5% | +16.6% | +99.6% | 0.3% |
 | Tre Jones PRA over 29.5 (30+) | NYK @ CHI | draftkings | 10.90 | 9.35 | 5.47 | 18.3% | 8.6% | 10.7% | +16.5% | +99.1% | 0.4% |
-| Tre Jones PA over 29.5 (30+) | NYK @ CHI | draftkings | 19.20 | 16.50 | 9.66 | 10.3% | 4.9% | 6.1% | +16.4% | +98.8% | 0.2% |
 | Tyrese Maxey AST over 9.5 (10+) | MEM @ PHI | draftkings | 14.80 | 12.94 | 7.82 | 12.8% | 6.3% | 7.7% | +14.4% | +89.3% | 0.3% |
 | Tyrese Maxey PA over 44.5 (45+) | MEM @ PHI | draftkings | 15.80 | 13.83 | 8.38 | 11.9% | 5.9% | 7.2% | +14.2% | +88.5% | 0.2% |
 | Tre Jones AST over 7.5 (8+) | NYK @ CHI | draftkings | 8.30 | 7.29 | 4.45 | 22.5% | 11.3% | 13.7% | +13.8% | +86.6% | 0.5% |
@@ -50,6 +49,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Charles Bassey BLK over 2.5 (3+) | UTA @ GSW | draftkings | 8.30 | 7.70 | 5.21 | 19.2% | 11.3% | 13.0% | +7.8% | +59.4% | 0.3% |
 | Devin Booker PRA over 54.5 (55+) | LAC @ PHX | draftkings | 23.00 | 21.41 | 14.61 | 6.9% | 4.1% | 4.7% | +7.4% | +57.5% | 0.1% |
 | Alperen Sengun PTS over 29.5 (30+) | TOR @ HOU | draftkings | 8.60 | 8.01 | 5.47 | 18.3% | 10.9% | 12.5% | +7.4% | +57.3% | 0.2% |
+| Devin Booker AST over 9.5 (10+) | LAC @ PHX | draftkings | 13.20 | 12.33 | 8.46 | 11.8% | 7.1% | 8.1% | +7.1% | +56.0% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -65,8 +65,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 |---|--:|--:|--:|--:|--:|--:|--:|
 | ATL to win | ATL @ MIA | draftkings | 2.43 | Nickeil Alexander-Walker | 35.6% | 46.5% | +14.8% |
 | Scoot Henderson PRA over 24.5 (25+) | MIN @ POR | draftkings | 3.73 | Deni Avdija | 60.1% | 40.5% | +12.7% |
-| Scoot Henderson PA over 19.5 (20+) | MIN @ POR | draftkings | 3.06 | Deni Avdija | 65.4% | 47.0% | +9.4% |
-| Tre Jones PA over 19.5 (20+) | NYK @ CHI | draftkings | 3.58 | Leonard Miller | 47.9% | 42.1% | +7.8% |
+| Scoot Henderson PA over 19.5 (20+) | MIN @ POR | draftkings | 2.87 | Deni Avdija | 65.4% | 47.0% | +7.1% |
 
 ## Check news first
 
@@ -370,7 +369,7 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Matas Buzelis | 99% | 31.3<br><sub>25,38,27,34,35</sub> | 17.2<br><sub>9,21,15,24,22</sub> | 17.5 · –<br><sub>o 46% · u 54%</sub> | 5.7<br><sub>5,5,6,5,7</sub> | 5.5<br><sub>o 48% · u 52%</sub> | 1.8<br><sub>1,3,0,0,0</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 2.3<br><sub>1,4,4,0,2</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.6 | 1.1 | 2.0 | 24.6 |
-| Josh Giddey | 99% | 30.0<br><sub>23,41,22,34,-</sub> | 13.0<br><sub>2,23,4,12,-</sub> | 12.5 · –<br><sub>o 49% · u 51%</sub> | 7.0<br><sub>6,14,2,11,-</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 8.6<br><sub>7,22,11,7,-</sub> | 8.5<br><sub>o 46% · u 54%</sub> | 1.6<br><sub>0,2,0,0,-</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.7 | 0.5 | 3.0 | 28.7 |
+| Josh Giddey | 99% | 30.0<br><sub>23,41,22,34,-</sub> | 13.0<br><sub>2,23,4,12,-</sub> | 12.5 · –<br><sub>o 48% · u 52%</sub> | 7.0<br><sub>6,14,2,11,-</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 8.6<br><sub>7,22,11,7,-</sub> | 8.5<br><sub>o 46% · u 54%</sub> | 1.6<br><sub>0,2,0,0,-</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.7 | 0.5 | 3.0 | 28.7 |
 | Jalen Smith | 99% | 28.5<br><sub>-,34,25,-,30</sub> | 13.6<br><sub>-,26,11,-,9</sub> | 12.5 · –<br><sub>o 51% · u 49%</sub> | 8.3<br><sub>-,4,6,-,12</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 2.1<br><sub>-,1,4,-,3</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 2.0<br><sub>-,6,1,-,2</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 0.6 | 1.1 | 1.1 | 24.0 |
 | Isaac Okoro | 99% | 27.4<br><sub>29,42,27,31,24</sub> | 9.3<br><sub>9,11,12,10,4</sub> | 9.5 · –<br><sub>o 46% · u 54%</sub> | 2.9<br><sub>7,1,4,3,2</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.6<br><sub>1,2,3,0,1</sub> |  | 1.2<br><sub>1,2,3,1,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.7 | 0.4 | 0.9 | 13.8 |
 | Tre Jones | 99% | 26.4<br><sub>25,12,27,20,36</sub> | 14.3<br><sub>12,9,16,10,19</sub> | 10.5 · –<br><sub>o 54% · u 46%</sub> | 3.0<br><sub>1,2,4,4,2</sub> |  | 5.6<br><sub>7,4,9,8,8</sub> | 3.5<br><sub>o 61% · u 39%</sub> | 0.6<br><sub>0,0,1,0,0</sub> |  | 1.0 | 0.2 | 1.6 | 22.9 |
