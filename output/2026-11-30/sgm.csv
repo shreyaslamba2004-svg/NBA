@@ -13,10 +13,10 @@ OKC @ BKN,Bennett Stirtz 5+ pr + Danny Wolf 5+ pa + Julius Randle 4+ reb,3,0.764
 OKC @ BKN,Bennett Stirtz 5+ pa + Danny Wolf 5+ pa + Julius Randle 4+ reb,3,0.7534,0.5741,1.74,1.83,1.54,-0.1157,1.0,1.50-1.65
 LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 15+ pra,2,0.5529,0.4253,2.35,2.47,2.26,-0.0384,0.998,2.10-2.50
 LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 10+ pr,2,0.5648,0.4378,2.28,2.4,2.19,-0.0394,1.0,2.10-2.50
-LAL @ HOU,Luka Doncic pts under 31.5 + Reed Sheppard 5+ pa,2,0.5064,0.4244,2.36,2.47,2.26,-0.04,1.001,2.10-2.50
+LAL @ HOU,Amen Thompson 16+ pts + Fred VanVleet 15+ pra,2,0.4268,0.402,2.49,2.61,2.39,-0.0402,1.016,2.10-2.50
 LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 10+ pa,2,0.6086,0.4747,2.11,2.21,2.02,-0.0423,0.998,1.85-2.10
-LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 20+ pra,2,0.5654,0.475,2.11,2.21,2.02,-0.0428,0.999,1.85-2.10
-LAL @ HOU,Luka Doncic pts under 31.5 + Quentin Grimes 5+ pr,2,0.5478,0.4563,2.19,2.3,2.1,-0.043,0.996,1.85-2.10
+LAL @ HOU,Walker Kessler pts under 11.5 + Quentin Grimes 5+ pr,2,0.6058,0.47,2.13,2.23,2.03,-0.0437,0.995,1.85-2.10
+LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pra,2,0.625,0.4891,2.04,2.15,1.95,-0.0438,0.998,1.85-2.10
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.6778,0.5336,1.87,1.97,1.76,-0.0594,1.001,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Reed Sheppard 5+ pa,2,0.6737,0.5343,1.87,1.97,1.76,-0.0609,1.001,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Fred VanVleet 15+ pra,2,0.6629,0.5178,1.93,2.03,1.81,-0.062,0.995,1.65-1.85
@@ -34,19 +34,19 @@ BOS @ DAL,Morez Johnson Jr. reb under 5.5 + Payton Pritchard 10+ pa,2,0.6779,0.5
 BOS @ DAL,Morez Johnson Jr. reb under 5.5 + P.J. Washington 10+ pra,2,0.6804,0.5391,1.86,1.95,1.74,-0.062,0.999,1.65-1.85
 BOS @ DAL,Kyrie Irving 3pm under 3.5 + Payton Pritchard 10+ pa,2,0.7137,0.5698,1.75,1.84,1.64,-0.0656,0.998,1.50-1.65
 BOS @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 10+ pra,2,0.7166,0.5725,1.75,1.83,1.63,-0.0657,0.998,1.50-1.65
-BOS @ DAL,Baylor Scheierman 3pm under 1.5 + P.J. Washington 10+ pr,2,0.7057,0.5894,1.7,1.78,1.56,-0.0795,0.999,1.50-1.65
+BOS @ DAL,Daniel Gafford 10+ pr + Jayson Tatum 6+ reb,2,0.6759,0.5936,1.68,1.77,1.53,-0.0913,1.002,1.50-1.65
 SAS @ MIL,Luke Kornet reb under 7.5 + Brayden Burries 4+ reb,2,0.7053,0.4587,2.18,2.29,2.2,0.0078,0.998,2.10-2.50
 SAS @ MIL,Luke Kornet ra under 9.5 + Brayden Burries 4+ reb,2,0.6872,0.4494,2.23,2.34,2.24,0.0075,0.998,2.10-2.50
 SAS @ MIL,Luke Kornet ra under 9.5 + Keldon Johnson 4+ reb,2,0.6341,0.416,2.4,2.52,2.42,0.0075,0.999,2.10-2.50
 SAS @ MIL,Luke Kornet reb under 7.5 + Harrison Barnes 5+ pra,2,0.7138,0.4829,2.07,2.17,2.07,-0.0002,1.002,1.85-2.10
 SAS @ MIL,Luke Kornet ra under 9.5 + Tyler Herro 1+ 3pm,2,0.7079,0.4949,2.02,2.12,2.0,-0.0101,1.0,1.85-2.10
 SAS @ MIL,Luke Kornet reb under 7.5 + Tyler Herro 1+ 3pm,2,0.7256,0.5046,1.98,2.08,1.96,-0.011,0.999,1.85-2.10
-SAS @ MIL,Ryan Rollins 4+ reb + Harrison Barnes 5+ pra,2,0.6538,0.5155,1.94,2.04,1.84,-0.0534,1.004,1.65-1.85
 SAS @ MIL,Brayden Burries 9+ ra + Tyler Herro 1+ 3pm,2,0.6714,0.5263,1.9,2.0,1.8,-0.0548,0.999,1.65-1.85
 SAS @ MIL,Brayden Burries 9+ ra + Devin Vassell 1+ 3pm,2,0.6515,0.516,1.94,2.03,1.83,-0.0557,1.001,1.65-1.85
+SAS @ MIL,Brayden Burries 4+ reb + Keldon Johnson 4+ reb,2,0.7458,0.612,1.63,1.72,1.52,-0.0727,1.001,1.50-1.65
 SAS @ MIL,Keldon Johnson 4+ reb + Kyle Kuzma 1+ 3pm,2,0.6915,0.6022,1.66,1.74,1.51,-0.09,1.001,1.50-1.65
-SAS @ MIL,Keldon Johnson 4+ reb + Harrison Barnes 5+ pra + Tyler Herro 1+ 3pm,3,0.6952,0.5737,1.74,1.83,1.51,-0.1341,1.003,1.50-1.65
-SAS @ MIL,Keldon Johnson 4+ reb + Harrison Barnes 5+ pra + Stephon Castle 1+ 3pm,3,0.6615,0.5503,1.82,1.91,1.57,-0.1355,1.004,1.50-1.65
+SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Keldon Johnson 4+ reb,3,0.6734,0.5013,1.99,2.09,1.78,-0.1074,1.002,1.65-1.85
+SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Harrison Barnes 5+ pra,3,0.7348,0.5671,1.76,1.85,1.55,-0.1189,1.0,1.50-1.65
 NOP @ SAC,game over 230.5 + Domantas Sabonis 4+ ast,2,0.3599,0.405,2.47,2.59,2.37,-0.041,1.044,2.10-2.50
 NOP @ SAC,game over 230.5 + Domantas Sabonis 25+ pra,2,0.4056,0.4543,2.2,2.31,2.11,-0.0415,1.042,2.10-2.50
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 10+ pa,2,0.6246,0.4755,2.1,2.21,2.01,-0.044,1.003,1.85-2.10
