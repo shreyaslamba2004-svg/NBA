@@ -1,28 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ DAL,P.J. Washington 7+ ra + Neemias Queta 15+ pra,2,0.5684,0.4223,2.37,2.49,2.29,-0.0324,1.006,2.10-2.50
-BOS @ DAL,P.J. Washington 7+ ra + Neemias Queta 6+ reb,2,0.5478,0.4094,2.44,2.56,2.36,-0.0335,1.006,2.10-2.50
-BOS @ DAL,Baylor Scheierman 3pm under 1.5 + Daniel Gafford 10+ pr,2,0.6525,0.4757,2.1,2.21,2.03,-0.0339,0.999,1.85-2.10
-BOS @ DAL,Baylor Scheierman 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6872,0.5053,1.98,2.08,1.91,-0.0351,1.001,1.85-2.10
-BOS @ DAL,P.J. Washington 7+ ra + Payton Pritchard 10+ pts,2,0.5317,0.4006,2.5,2.62,2.41,-0.0352,1.007,2.10-2.50
-BOS @ DAL,P.J. Washington 7+ ra + Neemias Queta 10+ pr,2,0.629,0.4726,2.12,2.22,2.04,-0.0371,1.004,1.85-2.10
-BOS @ DAL,Baylor Scheierman 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7068,0.5237,1.91,2.01,1.84,-0.0374,1.001,1.65-1.85
-BOS @ DAL,Baylor Scheierman 3pm under 1.5 + Neemias Queta 10+ pr,2,0.7357,0.5461,1.83,1.92,1.76,-0.0398,0.999,1.65-1.85
-BOS @ DAL,Baylor Scheierman 3pm under 1.5 + Neemias Queta 5+ pa,2,0.748,0.5573,1.79,1.88,1.72,-0.0401,0.999,1.65-1.85
-BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 5+ pa,2,0.7175,0.5735,1.74,1.83,1.63,-0.0646,1.0,1.50-1.65
-BOS @ DAL,Sam Hauser 3pm under 2.5 + Neemias Queta 5+ pa,2,0.716,0.5742,1.74,1.83,1.62,-0.0677,0.997,1.50-1.65
-BOS @ DAL,Daniel Gafford 10+ pr + Neemias Queta 15+ pra + Cooper Flagg 4+ reb,3,0.6521,0.539,1.86,1.95,1.6,-0.1358,1.002,1.50-1.65
-SAS @ MIL,Luke Kornet reb under 7.5 + Brayden Burries 4+ reb,2,0.7053,0.4516,2.21,2.32,2.24,0.0129,0.998,2.10-2.50
-SAS @ MIL,Luke Kornet ra under 9.5 + Brayden Burries 4+ reb,2,0.6872,0.4418,2.26,2.38,2.29,0.0112,0.998,2.10-2.50
-SAS @ MIL,Luke Kornet reb under 7.5 + Ryan Rollins 1+ 3pm,2,0.7079,0.4588,2.18,2.29,2.2,0.0088,0.998,2.10-2.50
-SAS @ MIL,Luke Kornet reb under 7.5 + Harrison Barnes 5+ pra,2,0.7138,0.4806,2.08,2.18,2.08,0.0014,1.002,1.85-2.10
-SAS @ MIL,Luke Kornet reb under 7.5 + Tyler Herro 1+ 3pm,2,0.7256,0.5046,1.98,2.08,1.96,-0.011,0.999,1.85-2.10
-SAS @ MIL,Luke Kornet ra under 9.5 + Tyler Herro 1+ 3pm,2,0.7079,0.4942,2.02,2.12,2.0,-0.0115,1.0,1.85-2.10
-SAS @ MIL,Luke Kornet blk under 1.5 + Brayden Burries 4+ reb,2,0.7766,0.5508,1.82,1.91,1.77,-0.0257,1.001,1.65-1.85
-SAS @ MIL,Luke Kornet blk under 1.5 + Ryan Rollins 1+ 3pm,2,0.7796,0.5596,1.79,1.88,1.73,-0.0295,1.0,1.65-1.85
-SAS @ MIL,Luke Kornet blk under 1.5 + Harrison Barnes 5+ pra,2,0.7824,0.5835,1.71,1.8,1.64,-0.041,1.0,1.50-1.65
-SAS @ MIL,Luke Kornet blk under 1.5 + Keldon Johnson 15+ pra,2,0.7247,0.5463,1.83,1.92,1.75,-0.0459,0.998,1.65-1.85
-SAS @ MIL,Luke Kornet blk under 1.5 + Tyler Herro 1+ 3pm,2,0.797,0.6138,1.63,1.71,1.55,-0.051,1.0,1.50-1.65
-SAS @ MIL,Luke Kornet blk under 1.5 + Devin Vassell 1+ 3pm,2,0.7729,0.6019,1.66,1.74,1.57,-0.0527,1.001,1.50-1.65
 NOP @ SAC,game over 230.5 + Domantas Sabonis 4+ ast,2,0.3599,0.405,2.47,2.59,2.37,-0.041,1.044,2.10-2.50
 NOP @ SAC,game over 230.5 + Domantas Sabonis 25+ pra,2,0.4056,0.4543,2.2,2.31,2.11,-0.0415,1.042,2.10-2.50
 NOP @ SAC,game over 230.5 + Domantas Sabonis 10+ reb,2,0.3755,0.4183,2.39,2.51,2.28,-0.0443,1.037,2.10-2.50
