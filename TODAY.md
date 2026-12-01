@@ -1,6 +1,6 @@
 # NBA model · Mon 30 Nov 2026 (US date)
 
-Updated **Tue 01 Dec, 11:26 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 01 Dec, 11:31 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-11-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,9 +18,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Shai Gilgeous-Alexander PR over 54.5 (55+) | OKC @ BKN | draftkings | 22.00 | 16.26 | 7.70 | 13.0% | 4.2% | 6.2% | +35.4% | +185.7% | 0.4% |
-| Shai Gilgeous-Alexander PR over 49.5 (50+) | OKC @ BKN | draftkings | 12.00 | 9.54 | 4.96 | 20.1% | 7.8% | 10.5% | +25.8% | +141.7% | 0.6% |
-| Shai Gilgeous-Alexander PR over 44.5 (45+) | OKC @ BKN | draftkings | 5.78 | 5.20 | 3.31 | 30.2% | 16.2% | 19.2% | +11.2% | +74.9% | 0.6% |
 | Brayden Burries REB over 11.5 (12+) | SAS @ MIL | draftkings | 18.80 | 17.09 | 11.09 | 9.0% | 5.0% | 5.9% | +10.0% | +69.5% | 0.1% |
 | Brayden Burries REB over 9.5 (10+) | SAS @ MIL | draftkings | 7.90 | 7.19 | 4.69 | 21.3% | 11.8% | 13.9% | +9.8% | +68.3% | 0.4% |
 | Ryan Rollins AST over 7.5 (8+) | SAS @ MIL | draftkings | 6.74 | 6.23 | 4.19 | 23.9% | 13.9% | 16.1% | +8.2% | +60.9% | 0.4% |
@@ -61,18 +58,17 @@ Out: Nolan Traore (BKN), Moritz Wagner (BKN), Chet Holmgren (OKC), Aday Mara (OK
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Ajay Mitchell PTS under 18.5 | OKC @ BKN | pointsbetau | 1.95 | 1.92 | 1.62 | 61.8% | 49.4% | 52.1% | +1.8% | +20.6% | 0.5% |
+| Ajay Mitchell PTS under 18.5 | OKC @ BKN | draftkings | 1.96 | 1.93 | 1.62 | 61.8% | 49.0% | 51.8% | +1.5% | +21.2% | 0.4% |
 | Bennett Stirtz PTS over 7.5 (8+) | OKC @ BKN | draftkings | 1.99 | 1.98 | 1.65 | 60.5% | 47.6% | 50.4% | +0.3% | +20.4% | 0.1% |
 | Isaiah Hartenstein PTS under 9.5 | OKC @ BKN | draftkings | 2.05 | 2.05 | 1.91 | 52.3% | 47.9% | 48.8% | +0.1% | +7.1% | 0.0% |
-| Ajay Mitchell PTS under 19.5 | OKC @ BKN | draftkings | 1.81 | 1.81 | 1.50 | 66.5% | 52.0% | 55.2% | +0.0% | +20.5% | 0.0% |
 
 <details><summary>OKC players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Shai Gilgeous-Alexander | 100% | 34.9<br><sub>37,-,38,37,35</sub> | 34.9<br><sub>40,-,38,32,31</sub> | 30.5 · 30.5<br><sub>o 52% · u 48%</sub> | 4.0<br><sub>3,-,5,3,1</sub> | 4.5<br><sub>o 41% · u 59%</sub> | 6.4<br><sub>8,-,7,5,8</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 2.2<br><sub>4,-,4,1,4</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.4 | 0.9 | 2.8 | 45.3 |
-| Ajay Mitchell | 100% | 30.7<br><sub>31,22,35,31,33</sub> | 17.3<br><sub>8,17,12,25,24</sub> | 19.5 · 18.5<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>2,3,4,3,4</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 4.5<br><sub>4,3,3,3,6</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 1.2<br><sub>1,2,2,2,2</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 1.4 | 0.3 | 1.9 | 25.8 |
-| Jared McCain | 99% | 30.0<br><sub>30,29,36,28,31</sub> | 15.2<br><sub>18,20,13,9,9</sub> | 14.5 · 14.5<br><sub>o 50% · u 50%</sub> | 3.3<br><sub>3,2,5,1,4</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>0,3,0,1,1</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 2.5<br><sub>3,2,1,1,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.2 | 1.5 | 20.6 |
+| Ajay Mitchell | 100% | 30.7<br><sub>31,22,35,31,33</sub> | 17.3<br><sub>8,17,12,25,24</sub> | 18.5 · 18.5<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>2,3,4,3,4</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 4.5<br><sub>4,3,3,3,6</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 1.2<br><sub>1,2,2,2,2</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 1.4 | 0.3 | 1.9 | 25.8 |
+| Jared McCain | 99% | 30.0<br><sub>30,29,36,28,31</sub> | 15.2<br><sub>18,20,13,9,9</sub> | 15.5 · 14.5<br><sub>o 50% · u 50%</sub> | 3.3<br><sub>3,2,5,1,4</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>0,3,0,1,1</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 2.5<br><sub>3,2,1,1,1</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.9 | 0.2 | 1.5 | 20.6 |
 | Isaiah Hartenstein | 100% | 29.4<br><sub>28,23,30,31,32</sub> | 9.9<br><sub>5,2,18,8,2</sub> | 9.5 · 9.5<br><sub>o 46% · u 54%</sub> | 11.6<br><sub>8,8,9,16,12</sub> | 11.5<br><sub>o 46% · u 54%</sub> | 4.4<br><sub>4,4,3,6,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 1.1 | 0.8 | 1.8 | 25.9 |
 | Bennett Stirtz | 100% | 24.7<br><sub>25,32,19,24,17</sub> | 9.4<br><sub>18,21,5,6,6</sub> | 7.5 · 6.5<br><sub>o 56% · u 44%</sub> | 2.4<br><sub>2,3,9,1,1</sub> |  | 2.0<br><sub>2,5,3,2,0</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.6<br><sub>4,5,1,1,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.3 | 0.8 | 13.9 |
 | Micah Peavy | 100% | 24.3<br><sub>9,31,24,25,24</sub> | 6.4<br><sub>2,9,7,2,6</sub> |  | 5.1<br><sub>2,6,3,7,9</sub> |  | 1.0<br><sub>0,1,2,0,1</sub> |  | 0.7<br><sub>0,1,1,0,2</sub> |  | 0.9 | 0.3 | 0.8 | 12.6 |
