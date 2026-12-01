@@ -34,42 +34,42 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910068,IND,1630167,Obi Toppin,,,1.0,,,
 401910068,IND,1641716,Jarace Walker,,,1.0,,,
 401910068,IND,1627826,Ivica Zubac,,,1.0,,,
-401910069,PHI,1631230,Dominick Barlow,Available,,1.0,,,
+401910069,PHI,1631230,Dominick Barlow,Starting,,1.0,,,1.0
 401910069,PHI,1641737,Adem Bona,,,1.0,,,
 401910069,PHI,1627759,Jaylen Brown,Out,,0.0,Brown (hamstring) won't play Tuesday against Memphis.,,
 401910069,PHI,203484,Kentavious Caldwell-Pope,,,1.0,,,
-401910069,PHI,1642845,VJ Edgecombe,,,1.0,,,
+401910069,PHI,1642845,VJ Edgecombe,Starting,,1.0,,,1.0
 401910069,PHI,1642348,Justin Edwards,Out,GLeague-OnAssignment,0.0,,,
-401910069,PHI,203954,Joel Embiid,,,1.0,,,
+401910069,PHI,203954,Joel Embiid,Starting,,1.0,,,1.0
 401910069,PHI,1629605,Tacko Fall,,,1.0,,,
 401910069,PHI,1630574,Ariel Hukporti,Out,,0.0,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,
-401910069,PHI,2544,LeBron James,,,1.0,,,
+401910069,PHI,2544,LeBron James,Starting,,1.0,,,1.0
 401910069,PHI,904433144,Caleb Love,,,1.0,,,
-401910069,PHI,1630178,Tyrese Maxey,,,1.0,,,
+401910069,PHI,1630178,Tyrese Maxey,Starting,,1.0,,,1.0
 401910069,PHI,904873090,Labaron Philon Jr.,,,1.0,,,
 401910069,PHI,1641712,Rayan Rupert,,,1.0,,,
 401910069,PHI,1629014,Anfernee Simons,,,1.0,,,
 401910069,PHI,1629731,Dean Wade,Out,,0.0,Wade (hamstring) won't play in Tuesday's game against the Grizzlies.,,
 401910069,PHI,1631133,Jabari Walker,,,1.0,,,
 401910069,MEM,905041935,Cameron Boozer,Out,,0.0,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,
-401910069,MEM,1642907,Cedric Coward,,,1.0,,,
+401910069,MEM,1642907,Cedric Coward,Starting,,1.0,,,1.0
 401910069,MEM,1641744,Zach Edey,Out,,0.0,Edey (ankle) has been ruled out for Tuesday's game against the 76ers.,,
 401910069,MEM,203924,Jerami Grant,Out,Injury/Illness-LeftCalfStrain,0.0,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,,
 401910069,MEM,1641707,Taylor Hendricks,,,1.0,,,
 401910069,MEM,1641713,GG Jackson,Out,,0.0,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,
-401910069,MEM,1629660,Ty Jerome,,,1.0,,,
+401910069,MEM,1629660,Ty Jerome,Starting,,1.0,,,1.0
 401910069,MEM,905231919,Karim Lopez,Out,GLeague-OnAssignment,0.0,,,
 401910069,MEM,1643133,Lawson Lovering,,,1.0,,,
 401910069,MEM,1642942,Jahmai Mashack,,,1.0,,,
-401910069,MEM,1631200,Kris Murray,,,1.0,,,
+401910069,MEM,1631200,Kris Murray,Starting,,1.0,,,1.0
 401910069,MEM,1630590,Scotty Pippen Jr.,Out,,0.0,Pippen (back) is out for Wednesday's game against the Clippers.,,
 401910069,MEM,904593016,Quinten Post,,,1.0,,,
 401910069,MEM,1641765,Olivier-Maxence Prosper,,,1.0,,,
 401910069,MEM,905105462,Richie Saunders,Out,Injury/Illness-RightKneeSurgery,0.0,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,
 401910069,MEM,1642914,Javon Small,,,1.0,,,
 401910069,MEM,1642285,Cam Spencer,,,1.0,,,
-401910069,MEM,1630191,Isaiah Stewart,Questionable,,0.55,Stewart (hip) is questionable for Tuesday's game against the 76ers.,,
-401910069,MEM,1642377,Jaylen Wells,,,1.0,,,
+401910069,MEM,1630191,Isaiah Stewart,Starting,,1.0,Stewart (hip) is questionable for Tuesday's game against the 76ers.,,1.0
+401910069,MEM,1642377,Jaylen Wells,Starting,,1.0,,,1.0
 401910070,MIA,1628389,Bam Adebayo,Active,,1.0,,,
 401910070,MIA,203507,Giannis Antetokounmpo,Available,,1.0,,,
 401910070,MIA,905107157,Ryan Conwell,Active,,1.0,,,
