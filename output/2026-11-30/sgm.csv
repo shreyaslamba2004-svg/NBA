@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ CHA,Brandon Miller pts under 20.5 + Sion James 5+ pra,2,0.5818,0.473,2.11,2.22,2.1,-0.0075,0.996,1.85-2.10
-WAS @ CHA,Brandon Miller pts under 20.5 + Bilal Coulibaly 5+ pr,2,0.5667,0.4631,2.16,2.27,2.14,-0.009,0.996,2.10-2.50
-WAS @ CHA,Brandon Miller pts under 20.5 + Grayson Allen 10+ pra,2,0.5816,0.4865,2.06,2.16,2.03,-0.0136,0.999,1.85-2.10
-WAS @ CHA,Brandon Miller pts under 20.5 + Trae Young 1+ 3pm,2,0.544,0.4569,2.19,2.3,2.16,-0.0141,1.0,2.10-2.50
-WAS @ CHA,Brandon Miller pts under 20.5 + Kyshawn George 10+ pr,2,0.5795,0.4845,2.06,2.17,2.03,-0.0146,0.998,1.85-2.10
-WAS @ CHA,Brandon Miller pts under 20.5 + Alex Sarr 10+ pr,2,0.5178,0.4282,2.34,2.45,2.3,-0.0149,0.994,2.10-2.50
-WAS @ CHA,Sion James 10+ pra + Kyshawn George 10+ pr,2,0.6878,0.5258,1.9,2.0,1.81,-0.0466,1.001,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.6858,0.5213,1.92,2.01,1.83,-0.0481,0.999,1.65-1.85
-WAS @ CHA,Sion James 10+ pra + Kyshawn George 10+ pa,2,0.6809,0.5238,1.91,2.0,1.82,-0.0485,1.001,1.65-1.85
-WAS @ CHA,Grayson Allen 15+ pra + Kyshawn George 10+ pts,2,0.6787,0.6023,1.66,1.74,1.5,-0.0954,1.0,1.50-1.65
-WAS @ CHA,Grayson Allen 15+ pra + Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr,3,0.6561,0.5306,1.88,1.98,1.64,-0.1305,1.001,1.50-1.65
-WAS @ CHA,Sion James 5+ pra + Grayson Allen 15+ pra + Alex Sarr 10+ pr,3,0.672,0.5408,1.85,1.94,1.61,-0.1312,0.999,1.50-1.65
-DEN @ DET,John Collins 12+ pts + Duncan Robinson 10+ pr,2,0.5984,0.4694,2.13,2.24,2.26,0.061,1.005,2.10-2.50
-DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 10+ pr,2,0.7906,0.4566,2.19,2.3,2.32,0.0593,0.999,2.10-2.50
-DEN @ DET,Marvin Bagley III 7+ pts + Julian Strawther 10+ pts,2,0.7068,0.4427,2.26,2.37,2.34,0.0365,1.004,2.10-2.50
-DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 1+ 3pm,2,0.8239,0.5237,1.91,2.01,1.96,0.0279,1.0,1.85-2.10
-DEN @ DET,John Collins 12+ pts + Isaiah Joe 15+ pra,2,0.5628,0.4904,2.04,2.14,2.1,0.0273,1.007,1.85-2.10
-DEN @ DET,John Collins 12+ pts + Duncan Robinson 1+ 3pm,2,0.6222,0.5371,1.86,1.96,1.91,0.0272,1.004,1.85-2.10
-DEN @ DET,Julian Strawther 10+ pts + Javonte Green 10+ pr,2,0.6685,0.5715,1.75,1.84,1.6,-0.0831,1.003,1.50-1.65
-DEN @ DET,Julian Strawther 10+ pts + Isaiah Joe 2+ 3pm,2,0.6982,0.6009,1.66,1.75,1.52,-0.0857,1.002,1.50-1.65
-DEN @ DET,Javonte Green 10+ pr + Isaiah Joe 2+ 3pm,2,0.6908,0.6013,1.66,1.75,1.52,-0.0862,1.005,1.50-1.65
-DEN @ DET,Duncan Robinson 10+ pr + Julian Strawther 10+ pts + Daniss Jenkins 1+ 3pm,3,0.6785,0.5017,1.99,2.09,1.79,-0.1042,1.002,1.65-1.85
-DEN @ DET,Duncan Robinson 10+ pr + Javonte Green 10+ pr + Isaiah Joe 10+ pr,3,0.7153,0.5385,1.86,1.95,1.66,-0.105,1.006,1.65-1.85
-DEN @ DET,Duncan Robinson 10+ pr + Javonte Green 10+ pr + Daniss Jenkins 1+ 3pm,3,0.671,0.5017,1.99,2.09,1.78,-0.1051,1.004,1.65-1.85
+WAS @ CHA,Brandon Miller pts under 20.5 + Sion James 5+ pra,2,0.557,0.4685,2.13,2.24,2.1,-0.017,0.998,1.85-2.10
+WAS @ CHA,Alex Sarr 9+ pts + Sion James 5+ pra,2,0.5752,0.4644,2.15,2.26,2.11,-0.0211,1.002,2.10-2.50
+WAS @ CHA,Brandon Miller pts under 20.5 + Trae Young 1+ 3pm,2,0.5204,0.453,2.21,2.32,2.16,-0.0226,1.002,2.10-2.50
+WAS @ CHA,Brandon Miller pts under 20.5 + Bilal Coulibaly 5+ pr,2,0.5365,0.4563,2.19,2.3,2.14,-0.0234,0.995,2.10-2.50
+WAS @ CHA,Brandon Miller pts under 20.5 + Kyshawn George 10+ pr,2,0.5511,0.4796,2.09,2.19,2.03,-0.0246,1.0,1.85-2.10
+WAS @ CHA,Brandon Miller pts under 20.5 + Kyshawn George 10+ pa,2,0.5469,0.4782,2.09,2.2,2.04,-0.0259,1.0,1.85-2.10
+WAS @ CHA,Sion James 10+ pra + Kyshawn George 10+ pr,2,0.7106,0.5304,1.89,1.98,1.81,-0.0382,1.001,1.65-1.85
+WAS @ CHA,Sion James 10+ pra + Kyshawn George 10+ pa,2,0.7052,0.5288,1.89,1.99,1.82,-0.0395,1.001,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.693,0.5235,1.91,2.01,1.83,-0.0441,1.002,1.65-1.85
+WAS @ CHA,Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr + Kyshawn George 10+ pts,3,0.6792,0.5653,1.77,1.86,1.53,-0.1356,1.004,1.50-1.65
+WAS @ CHA,Alex Sarr 10+ pr + Kyshawn George 10+ pts + Anthony Davis 6+ reb,3,0.6609,0.5646,1.77,1.86,1.52,-0.1395,1.007,1.50-1.65
+WAS @ CHA,Alex Sarr 10+ pr + Trae Young 1+ 3pm + Kyshawn George 10+ pts,3,0.6541,0.5572,1.79,1.88,1.54,-0.1409,1.005,1.50-1.65
+DEN @ DET,John Collins 12+ pts + Duncan Robinson 10+ pa,2,0.6115,0.481,2.08,2.18,2.25,0.0813,1.011,2.10-2.50
+DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 10+ pa,2,0.8247,0.4649,2.15,2.26,2.31,0.0726,1.0,2.10-2.50
+DEN @ DET,John Collins 12+ pts + Duncan Robinson 10+ pr,2,0.6038,0.4836,2.07,2.17,2.22,0.0714,1.008,2.10-2.50
+DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 1+ 3pm,2,0.8587,0.5302,1.89,1.98,1.97,0.0423,1.001,1.85-2.10
+DEN @ DET,John Collins 12+ pts + Duncan Robinson 1+ 3pm,2,0.6299,0.5427,1.84,1.93,1.92,0.0396,1.001,1.85-2.10
+DEN @ DET,John Collins 12+ pts + Daniss Jenkins 10+ pts,2,0.5899,0.5261,1.9,2.0,1.97,0.0363,1.009,1.85-2.10
+DEN @ DET,Isaiah Joe 2+ ast + Duncan Robinson 1+ 3pm,2,0.6614,0.5494,1.82,1.91,1.73,-0.0522,1.0,1.65-1.85
+DEN @ DET,Isaiah Joe 2+ ast + Nikola Jokic 6+ ast,2,0.6044,0.5112,1.96,2.05,1.85,-0.0545,1.003,1.65-1.85
+DEN @ DET,Isaiah Joe 2+ ast + Daniss Jenkins 1+ 3pm,2,0.6165,0.5265,1.9,1.99,1.79,-0.0558,1.004,1.65-1.85
+DEN @ DET,Javonte Green 1+ 3pm + Cameron Johnson 15+ pr,2,0.6584,0.5919,1.69,1.77,1.53,-0.0954,1.004,1.50-1.65
+DEN @ DET,Duncan Robinson 10+ pr + Javonte Green 1+ 3pm + Daniss Jenkins 10+ pts,3,0.6971,0.5426,1.84,1.94,1.63,-0.1133,1.008,1.50-1.65
+DEN @ DET,Javonte Green 1+ 3pm + Nikola Jokic 6+ ast + Daniss Jenkins 1+ 3pm,3,0.6641,0.5622,1.78,1.87,1.53,-0.1391,1.005,1.50-1.65
 OKC @ BKN,Day'Ron Sharpe 10+ pts + Julius Randle 4+ reb,2,0.5025,0.4122,2.43,2.55,2.35,-0.0316,1.004,2.10-2.50
 OKC @ BKN,Day'Ron Sharpe 10+ pts + Noah Clowney 5+ pa,2,0.5115,0.4339,2.3,2.42,2.22,-0.0359,1.01,2.10-2.50
 OKC @ BKN,Ajay Mitchell pts under 18.5 + Julius Randle 4+ reb,2,0.523,0.415,2.41,2.53,2.32,-0.0389,0.994,2.10-2.50
@@ -35,18 +35,18 @@ OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pr,2,0.7231,0.576,1.74,1
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Noah Clowney 5+ pa,2,0.6747,0.5338,1.87,1.97,1.76,-0.0627,0.999,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pa,2,0.7251,0.5795,1.73,1.81,1.61,-0.0648,0.999,1.50-1.65
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Isaiah Hartenstein 15+ pra,2,0.7094,0.572,1.75,1.84,1.63,-0.0676,0.999,1.50-1.65
-LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 10+ pr,2,0.5648,0.4378,2.28,2.4,2.27,-0.005,1.0,2.10-2.50
-LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 15+ pra,2,0.5529,0.4314,2.32,2.43,2.3,-0.0084,0.998,2.10-2.50
-LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pra,2,0.625,0.4875,2.05,2.15,2.03,-0.0086,0.998,1.85-2.10
-LAL @ HOU,Walker Kessler pts under 11.5 + Quentin Grimes 5+ pr,2,0.6058,0.4687,2.13,2.24,2.12,-0.0086,0.995,2.10-2.50
-LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 15+ pr,2,0.6282,0.4912,2.04,2.14,2.02,-0.0091,0.998,1.85-2.10
-LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 20+ pra,2,0.5654,0.4733,2.11,2.22,2.03,-0.0374,0.999,1.85-2.10
+LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 15+ pra,2,0.5529,0.4253,2.35,2.47,2.26,-0.0384,0.998,2.10-2.50
+LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 10+ pr,2,0.5648,0.4378,2.28,2.4,2.19,-0.0394,1.0,2.10-2.50
+LAL @ HOU,Luka Doncic pts under 31.5 + Reed Sheppard 5+ pa,2,0.5064,0.4244,2.36,2.47,2.26,-0.04,1.001,2.10-2.50
+LAL @ HOU,Walker Kessler pts under 11.5 + Fred VanVleet 10+ pa,2,0.6086,0.4747,2.11,2.21,2.02,-0.0423,0.998,1.85-2.10
+LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 15+ pr,2,0.5681,0.4768,2.1,2.2,2.01,-0.0426,0.999,1.85-2.10
+LAL @ HOU,Walker Kessler pts under 11.5 + Quentin Grimes 5+ pr,2,0.6058,0.4687,2.13,2.24,2.04,-0.0429,0.995,1.85-2.10
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.6778,0.5336,1.87,1.97,1.76,-0.0594,1.001,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Reed Sheppard 5+ pa,2,0.6737,0.5343,1.87,1.97,1.76,-0.0609,1.001,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7303,0.5738,1.74,1.83,1.64,-0.0612,0.998,1.50-1.65
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 20+ pra,2,0.7521,0.5958,1.68,1.76,1.57,-0.0627,0.999,1.50-1.65
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Fred VanVleet 15+ pra,2,0.6629,0.5178,1.93,2.03,1.81,-0.062,0.995,1.65-1.85
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Fred VanVleet 10+ pa,2,0.732,0.5799,1.72,1.81,1.62,-0.0626,0.999,1.50-1.65
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7194,0.5704,1.75,1.84,1.64,-0.063,0.999,1.50-1.65
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Fred VanVleet 10+ pr,2,0.6765,0.5327,1.88,1.97,1.76,-0.0637,0.996,1.65-1.85
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 4+ reb,2,0.6124,0.4301,2.33,2.44,2.27,-0.023,0.997,2.10-2.50
 BOS @ DAL,Sam Hauser 3pm under 2.5 + Cooper Flagg 4+ reb,2,0.6422,0.4607,2.17,2.28,2.11,-0.0268,1.0,2.10-2.50
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 10+ pra,2,0.6888,0.5028,1.99,2.09,1.93,-0.0315,1.0,1.85-2.10
