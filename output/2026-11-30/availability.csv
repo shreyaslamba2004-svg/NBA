@@ -21,7 +21,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910065,BOS,905142621,Chris Cenac Jr.,,,1.0,,,
 401910065,BOS,201144,Mike Conley,,,1.0,,,
 401910065,BOS,1630568,Luka Garza,,,1.0,,,
-401910065,BOS,202331,Paul George,Out,Rest,0.0,"George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",,
+401910065,BOS,202331,Paul George,Out,Rest,0.0,"George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",,0.0
 401910065,BOS,1642864,Hugo Gonzalez,,,1.0,,,
 401910065,BOS,1631199,Ron Harper Jr.,,,1.0,,,
 401910065,BOS,1630573,Sam Hauser,,,1.0,,,

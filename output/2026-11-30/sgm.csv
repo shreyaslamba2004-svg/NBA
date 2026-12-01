@@ -1,37 +1,37 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ DAL,Derrick White pts under 15.5 + P.J. Washington 4+ reb,2,0.5538,0.4109,2.43,2.56,2.39,-0.0196,0.995,2.10-2.50
-BOS @ DAL,Max Christie 5+ pts + P.J. Washington 4+ reb,2,0.5966,0.4226,2.37,2.48,2.32,-0.0215,1.003,2.10-2.50
-BOS @ DAL,Derrick White pts under 15.5 + Baylor Scheierman 5+ pr,2,0.6128,0.4662,2.14,2.25,2.1,-0.023,0.999,1.85-2.10
-BOS @ DAL,Baylor Scheierman 6+ pts + P.J. Washington 4+ reb,2,0.5527,0.4138,2.42,2.54,2.36,-0.024,1.002,2.10-2.50
-BOS @ DAL,Max Christie 5+ pts + Baylor Scheierman 5+ pr,2,0.656,0.4765,2.1,2.2,2.03,-0.0309,1.001,1.85-2.10
-BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 4+ reb,2,0.6517,0.4707,2.12,2.23,2.05,-0.0341,0.999,1.85-2.10
-BOS @ DAL,Sam Hauser 3pm under 2.5 + Baylor Scheierman 5+ pr,2,0.7173,0.5313,1.88,1.98,1.8,-0.0425,0.998,1.65-1.85
-BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 5+ pa,2,0.739,0.5755,1.74,1.82,1.65,-0.0533,1.002,1.50-1.65
-BOS @ DAL,Sam Hauser 3pm under 2.5 + Daniel Gafford 5+ pa,2,0.703,0.5444,1.84,1.93,1.74,-0.054,1.0,1.65-1.85
-BOS @ DAL,Sam Hauser 3pm under 2.5 + Zaccharie Risacher 10+ pra,2,0.6825,0.5323,1.88,1.97,1.77,-0.0576,0.998,1.65-1.85
-BOS @ DAL,P.J. Washington 4+ reb + Daniel Gafford 10+ pr,2,0.7377,0.601,1.66,1.75,1.55,-0.0709,1.001,1.50-1.65
-BOS @ DAL,P.J. Washington 4+ reb + Zaccharie Risacher 10+ pr,2,0.7357,0.6134,1.63,1.71,1.51,-0.0744,1.004,1.50-1.65
-SAS @ MIL,Nate Ament 8+ pts + Brayden Burries 4+ reb,2,0.5212,0.427,2.34,2.46,2.37,0.0138,1.004,2.10-2.50
-SAS @ MIL,Nate Ament 8+ pts + Ryan Rollins 1+ 3pm,2,0.5274,0.4375,2.29,2.4,2.31,0.0095,1.004,2.10-2.50
+BOS @ DAL,P.J. Washington 7+ ra + Daniel Gafford 10+ pr,2,0.5601,0.4116,2.43,2.55,2.35,-0.0313,1.004,2.10-2.50
+BOS @ DAL,Max Christie 5+ pts + Daniel Gafford 10+ pr,2,0.6015,0.4455,2.24,2.36,2.17,-0.0334,1.005,2.10-2.50
+BOS @ DAL,Max Christie 5+ pts + Neemias Queta 6+ reb,2,0.5831,0.4422,2.26,2.37,2.18,-0.0375,1.008,2.10-2.50
+BOS @ DAL,Max Christie 5+ pts + Zaccharie Risacher 10+ pra,2,0.6271,0.4792,2.09,2.19,2.0,-0.0416,1.006,1.85-2.10
+BOS @ DAL,Max Christie 5+ pts + Daniel Gafford 5+ pa,2,0.643,0.4878,2.05,2.15,1.96,-0.0422,1.003,1.85-2.10
+BOS @ DAL,Max Christie 5+ pts + Cooper Flagg 4+ reb,2,0.6173,0.4691,2.13,2.24,2.04,-0.0431,1.002,1.85-2.10
+BOS @ DAL,Max Christie 5+ pts + P.J. Washington 5+ pa,2,0.674,0.5164,1.94,2.03,1.85,-0.0454,1.002,1.65-1.85
+BOS @ DAL,Sam Hauser 3pm under 2.5 + Daniel Gafford 5+ pa,2,0.703,0.5455,1.83,1.92,1.73,-0.0549,1.0,1.65-1.85
+BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 5+ pa,2,0.739,0.5791,1.73,1.81,1.63,-0.0554,1.002,1.50-1.65
+BOS @ DAL,Sam Hauser 3pm under 2.5 + Neemias Queta 10+ pr,2,0.7284,0.569,1.76,1.85,1.66,-0.0571,1.0,1.65-1.85
+BOS @ DAL,Daniel Gafford 10+ pr + Neemias Queta 15+ pra + Cooper Flagg 4+ reb,3,0.6639,0.5425,1.84,1.94,1.6,-0.1303,1.005,1.50-1.65
+BOS @ DAL,Daniel Gafford 10+ pr + Neemias Queta 15+ pra + Zaccharie Risacher 10+ pra,3,0.6727,0.5528,1.81,1.9,1.57,-0.1311,1.005,1.50-1.65
+SAS @ MIL,Nate Ament 8+ pts + Brayden Burries 4+ reb,2,0.5212,0.4288,2.33,2.45,2.36,0.0124,1.004,2.10-2.50
+SAS @ MIL,Nate Ament 8+ pts + Ryan Rollins 1+ 3pm,2,0.5274,0.4365,2.29,2.41,2.31,0.0102,1.004,2.10-2.50
 SAS @ MIL,Nate Ament 8+ pts + Kyle Kuzma 1+ 3pm,2,0.4924,0.4292,2.33,2.45,2.33,-0.0019,1.008,2.10-2.50
 SAS @ MIL,Nate Ament 8+ pts + Tyler Herro 1+ 3pm,2,0.5353,0.4773,2.1,2.2,2.06,-0.0152,1.001,1.85-2.10
-SAS @ MIL,Brayden Burries 9+ ra + Ryan Rollins 1+ 3pm,2,0.6618,0.4691,2.13,2.24,2.08,-0.0224,1.001,1.85-2.10
-SAS @ MIL,Ryan Rollins 9+ ra + Harrison Barnes 5+ pra,2,0.6481,0.4792,2.09,2.19,2.02,-0.0345,1.003,1.85-2.10
-SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Nate Ament 10+ pra,3,0.6688,0.4994,2.0,2.1,1.79,-0.1055,1.004,1.65-1.85
-SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Harrison Barnes 5+ pra,3,0.7381,0.552,1.81,1.9,1.61,-0.1088,1.001,1.50-1.65
-SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Kyle Kuzma 1+ 3pm,3,0.6905,0.5198,1.92,2.02,1.71,-0.1102,1.002,1.65-1.85
-SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Kel'el Ware 6+ reb,3,0.7063,0.5464,1.83,1.92,1.62,-0.1166,1.002,1.50-1.65
-SAS @ MIL,Brayden Burries 4+ reb + Nate Ament 10+ pra + Kyle Kuzma 1+ 3pm,3,0.6218,0.4878,2.05,2.15,1.81,-0.1193,1.004,1.65-1.85
-SAS @ MIL,Brayden Burries 4+ reb + Harrison Barnes 5+ pra + Kyle Kuzma 1+ 3pm,3,0.6852,0.5384,1.86,1.95,1.63,-0.1238,0.999,1.50-1.65
+SAS @ MIL,Brayden Burries 9+ ra + Ryan Rollins 1+ 3pm,2,0.6618,0.468,2.14,2.24,2.09,-0.0216,1.001,1.85-2.10
+SAS @ MIL,Julian Champagnie 3pm under 3.5 + Brayden Burries 4+ reb,2,0.6498,0.4724,2.12,2.22,2.05,-0.032,1.003,1.85-2.10
+SAS @ MIL,Julian Champagnie 3pm under 3.5 + Keldon Johnson 10+ pra,2,0.6984,0.5444,1.84,1.93,1.74,-0.055,1.001,1.65-1.85
+SAS @ MIL,Julian Champagnie 3pm under 3.5 + Kel'el Ware 15+ pra,2,0.6556,0.5131,1.95,2.05,1.84,-0.0569,1.0,1.65-1.85
+SAS @ MIL,Julian Champagnie 3pm under 3.5 + Tyler Herro 1+ 3pm,2,0.6657,0.5245,1.91,2.0,1.79,-0.0608,0.998,1.65-1.85
+SAS @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Harrison Barnes 5+ pra,3,0.7381,0.553,1.81,1.9,1.61,-0.1094,1.001,1.50-1.65
+SAS @ MIL,Brayden Burries 4+ reb + Nate Ament 10+ pra + Kel'el Ware 15+ pra,3,0.6706,0.5413,1.85,1.94,1.62,-0.1246,1.007,1.50-1.65
+SAS @ MIL,Brayden Burries 4+ reb + Harrison Barnes 5+ pra + Kyle Kuzma 1+ 3pm,3,0.6852,0.5407,1.85,1.94,1.62,-0.1251,0.999,1.50-1.65
 NOP @ SAC,game over 230.5 + Domantas Sabonis 4+ ast,2,0.3599,0.405,2.47,2.59,2.37,-0.041,1.044,2.10-2.50
 NOP @ SAC,game over 230.5 + Domantas Sabonis 25+ pra,2,0.4056,0.4543,2.2,2.31,2.11,-0.0415,1.042,2.10-2.50
-NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 10+ pa,2,0.6246,0.4755,2.1,2.21,2.01,-0.044,1.003,1.85-2.10
-NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 15+ pra,2,0.6115,0.4657,2.15,2.25,2.05,-0.0442,1.002,1.85-2.10
 NOP @ SAC,game over 230.5 + Domantas Sabonis 10+ reb,2,0.3755,0.4183,2.39,2.51,2.28,-0.0443,1.037,2.10-2.50
+NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 10+ pa,2,0.6246,0.4767,2.1,2.2,2.0,-0.0447,1.003,1.85-2.10
+NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 15+ pra,2,0.6115,0.4671,2.14,2.25,2.04,-0.0451,1.002,1.85-2.10
 NOP @ SAC,game over 230.5 + Domantas Sabonis 20+ pr,2,0.4067,0.4576,2.19,2.29,2.08,-0.0481,1.036,1.85-2.10
 NOP @ SAC,Keegan Murray 5+ reb + Derik Queen 4+ reb,2,0.581,0.498,2.01,2.11,1.85,-0.0788,1.004,1.65-1.85
-NOP @ SAC,Precious Achiuwa 5+ reb + Saddiq Bey 10+ pa,2,0.5925,0.499,2.0,2.1,1.84,-0.0805,1.003,1.65-1.85
-NOP @ SAC,Precious Achiuwa 5+ reb + Derik Queen 4+ reb,2,0.5903,0.4991,2.0,2.1,1.84,-0.0832,1.001,1.65-1.85
+NOP @ SAC,Precious Achiuwa 5+ reb + Saddiq Bey 10+ pa,2,0.5925,0.5002,2.0,2.1,1.84,-0.0811,1.003,1.65-1.85
+NOP @ SAC,Keegan Murray 5+ reb + Saddiq Bey 10+ pa,2,0.5802,0.4966,2.01,2.11,1.85,-0.0814,1.0,1.65-1.85
 NOP @ SAC,Jeremiah Fears 1+ stl + Domantas Sabonis 4+ ast,2,0.6397,0.5846,1.71,1.8,1.53,-0.1033,1.001,1.50-1.65
-NOP @ SAC,Domantas Sabonis 10+ reb + Jeremiah Fears 1+ stl + Saddiq Bey 10+ pa,3,0.637,0.5562,1.8,1.89,1.53,-0.1482,1.004,1.50-1.65
-NOP @ SAC,Domantas Sabonis 10+ reb + Jeremiah Fears 1+ stl + Saddiq Bey 15+ pra,3,0.6234,0.5445,1.84,1.93,1.56,-0.1487,1.003,1.50-1.65
+NOP @ SAC,Domantas Sabonis 10+ reb + Jeremiah Fears 1+ stl + Saddiq Bey 10+ pa,3,0.637,0.5576,1.79,1.88,1.53,-0.1488,1.004,1.50-1.65
+NOP @ SAC,Domantas Sabonis 10+ reb + Jeremiah Fears 1+ stl + Saddiq Bey 15+ pra,3,0.6234,0.5461,1.83,1.92,1.56,-0.1495,1.003,1.50-1.65
