@@ -23,15 +23,15 @@ MEM @ PHI,Anfernee Simons 3pm under 2.5 + Jaylen Wells 10+ pra,2,0.6214,0.4563,2
 MEM @ PHI,PHI win + Kris Murray 5+ pa,2,0.5073,0.5266,1.9,1.99,1.8,-0.051,0.983,1.65-1.85
 MEM @ PHI,Jaylen Wells 10+ pa + VJ Edgecombe 10+ pa,2,0.7216,0.585,1.71,1.79,1.59,-0.07,0.999,1.50-1.65
 MEM @ PHI,VJ Edgecombe 15+ pr + Jaylen Wells 1+ 3pm,2,0.7017,0.603,1.66,1.74,1.52,-0.085,1.002,1.50-1.65
+ATL @ MIA,game over 235.5 + Dyson Daniels 20+ pra,2,0.4512,0.4018,2.49,2.61,2.46,-0.0101,1.051,2.10-2.50
 ATL @ MIA,game over 235.5 + Onyeka Okongwu 20+ pra,2,0.4471,0.4024,2.48,2.61,2.46,-0.0102,1.055,2.10-2.50
-ATL @ MIA,game over 235.5 + Dyson Daniels 20+ pra,2,0.4512,0.4042,2.47,2.6,2.44,-0.012,1.051,2.10-2.50
 ATL @ MIA,game over 235.5 + Onyeka Okongwu 10+ pts,2,0.4434,0.4059,2.46,2.59,2.41,-0.0233,1.046,2.10-2.50
-ATL @ MIA,Luguentz Dort 15+ pra + Aaron Wiggins 10+ pa,2,0.5862,0.4586,2.18,2.29,2.09,-0.0425,1.016,1.85-2.10
-ATL @ MIA,Luguentz Dort 15+ pra + Onyeka Okongwu 15+ pr,2,0.6128,0.4752,2.1,2.21,2.0,-0.0478,1.008,1.85-2.10
-ATL @ MIA,Luguentz Dort 10+ pa + Dyson Daniels 20+ pra,2,0.6372,0.5006,2.0,2.1,1.9,-0.0487,1.012,1.85-2.10
+ATL @ MIA,Luguentz Dort 10+ pa + Dyson Daniels 20+ pra,2,0.6372,0.4976,2.01,2.11,1.92,-0.0468,1.012,1.85-2.10
+ATL @ MIA,Luguentz Dort 10+ pts + Aaron Wiggins 10+ pr,2,0.579,0.4639,2.16,2.26,2.05,-0.0487,1.013,1.85-2.10
+ATL @ MIA,game over 235.5 + Dyson Daniels 10+ pa,2,0.4952,0.4532,2.21,2.32,2.1,-0.0502,1.017,1.85-2.10
 ATL @ MIA,Luguentz Dort 10+ pa + Aaron Wiggins 10+ pa,2,0.6585,0.5306,1.88,1.98,1.78,-0.0559,1.012,1.65-1.85
 ATL @ MIA,Luguentz Dort 10+ pa + Onyeka Okongwu 15+ pr,2,0.6902,0.5512,1.81,1.91,1.71,-0.0586,1.007,1.65-1.85
-ATL @ MIA,Luguentz Dort 10+ pa + Jalen Johnson 4+ ast,2,0.6899,0.5516,1.81,1.9,1.7,-0.0605,1.005,1.65-1.85
+ATL @ MIA,Luguentz Dort 10+ pa + Aaron Wiggins 10+ pr,2,0.6759,0.5454,1.83,1.93,1.72,-0.0601,1.008,1.65-1.85
 ATL @ MIA,Luguentz Dort 10+ pa + Dyson Daniels 10+ pa,2,0.7173,0.5755,1.74,1.82,1.63,-0.0621,1.004,1.50-1.65
 ATL @ MIA,Onyeka Okongwu 20+ pra + Luguentz Dort 5+ pa + Aaron Wiggins 10+ pa,3,0.695,0.5573,1.79,1.88,1.57,-0.1229,1.007,1.50-1.65
 ATL @ MIA,Onyeka Okongwu 20+ pra + Luguentz Dort 5+ pa + Jalen Johnson 4+ ast,3,0.7311,0.5817,1.72,1.81,1.51,-0.1238,1.004,1.50-1.65
@@ -47,18 +47,18 @@ NYK @ CHI,Tre Jones 15+ pra + Jalen Smith 4+ reb,2,0.7585,0.5661,1.77,1.85,1.7,-
 NYK @ CHI,Tre Jones 15+ pra + Isaac Okoro 5+ pr,2,0.7791,0.5913,1.69,1.78,1.62,-0.0438,1.002,1.50-1.65
 NYK @ CHI,Tre Jones 15+ pra + Josh Giddey 10+ pr,2,0.7762,0.5887,1.7,1.78,1.62,-0.0445,1.002,1.50-1.65
 NYK @ CHI,Tre Jones 10+ pa + OG Anunoby 15+ pr + Josh Giddey 4+ reb,3,0.7132,0.5516,1.81,1.9,1.61,-0.1133,1.006,1.50-1.65
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 10+ pa,2,0.5584,0.3983,2.51,2.64,2.43,-0.0323,0.997,2.10-2.50
-TOR @ HOU,Jamal Shead 12+ pa + Scottie Barnes 4+ ast,2,0.5207,0.3935,2.54,2.67,2.45,-0.0367,1.012,2.10-2.50
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Scottie Barnes 4+ ast,2,0.6476,0.4737,2.11,2.22,2.03,-0.0375,0.999,1.85-2.10
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 5+ pr,2,0.664,0.4917,2.03,2.14,1.95,-0.0434,0.997,1.85-2.10
-TOR @ HOU,Reed Sheppard pra under 15.5 + Scottie Barnes 4+ ast,2,0.5145,0.3825,2.61,2.75,2.49,-0.0463,0.996,2.10-2.50
-TOR @ HOU,HOU win + Jabari Smith Jr. 10+ pts,2,0.5175,0.5239,1.91,2.0,1.82,-0.0476,1.03,1.65-1.85
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Ja'Kobe Walter 10+ pa,2,0.6191,0.4757,2.1,2.21,1.99,-0.051,1.001,1.85-2.10
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Ja'Kobe Walter 10+ pra,2,0.7122,0.5533,1.81,1.9,1.71,-0.0544,1.001,1.65-1.85
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 10+ pts,2,0.7212,0.557,1.8,1.88,1.7,-0.0551,0.998,1.65-1.85
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jakob Poeltl 5+ pa,2,0.7358,0.5733,1.74,1.83,1.65,-0.0562,1.0,1.50-1.65
-TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6089,1.64,1.72,1.53,-0.0667,1.003,1.50-1.65
-TOR @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.5838,0.6006,1.66,1.75,1.55,-0.0702,1.01,1.50-1.65
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Scottie Barnes 4+ ast,2,0.6476,0.4639,2.16,2.26,2.09,-0.03,0.999,1.85-2.10
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 5+ pr,2,0.664,0.4806,2.08,2.18,2.01,-0.0354,0.997,1.85-2.10
+TOR @ HOU,Jamal Shead 12+ pa + Scottie Barnes 4+ ast,2,0.5207,0.3958,2.53,2.65,2.43,-0.0386,1.012,2.10-2.50
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jabari Smith Jr. 15+ pr,2,0.6452,0.4724,2.12,2.22,2.03,-0.0428,0.993,1.85-2.10
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 5+ pa,2,0.7302,0.5502,1.82,1.91,1.74,-0.0444,1.0,1.65-1.85
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 20+ pra,2,0.7377,0.5571,1.8,1.88,1.71,-0.0466,0.998,1.65-1.85
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 10+ pts,2,0.7212,0.544,1.84,1.93,1.75,-0.0469,0.998,1.65-1.85
+TOR @ HOU,Scottie Barnes 12+ ra + Jabari Smith Jr. 15+ pr,2,0.5643,0.4509,2.22,2.33,2.1,-0.0525,1.011,2.10-2.50
+TOR @ HOU,Jamal Shead 12+ pa + Ja'Kobe Walter 10+ pa,2,0.4971,0.3974,2.52,2.64,2.38,-0.0538,1.012,2.10-2.50
+TOR @ HOU,HOU win + Alperen Sengun 25+ pra,2,0.5596,0.5718,1.75,1.84,1.65,-0.0584,1.021,1.50-1.65
+TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6107,1.64,1.72,1.53,-0.0677,1.003,1.50-1.65
+TOR @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.5838,0.6003,1.67,1.75,1.55,-0.0701,1.01,1.50-1.65
 LAC @ PHX,Collin Gillespie 3pm under 2.5 + Jalen Green stl under 1.5,2,0.5536,0.408,2.45,2.57,2.35,-0.0402,1.0,2.10-2.50
 LAC @ PHX,Brandon Ingram 3pm under 1.5 + Jalen Green stl under 1.5,2,0.519,0.3985,2.51,2.64,2.38,-0.0523,1.001,2.10-2.50
 LAC @ PHX,LAC +6.5 + Darius Garland 20+ pra,2,0.4698,0.4166,2.4,2.52,2.27,-0.0534,1.029,2.10-2.50
@@ -71,18 +71,18 @@ LAC @ PHX,Collin Gillespie 3pm under 2.5 + Max Strus 5+ pa,2,0.6545,0.513,1.95,2
 LAC @ PHX,Jalen Green stl under 1.5 + Darius Garland 10+ pts,2,0.7189,0.599,1.67,1.75,1.54,-0.079,0.999,1.50-1.65
 LAC @ PHX,Jalen Green stl under 1.5 + Max Strus 5+ pa,2,0.7047,0.5925,1.69,1.77,1.55,-0.0793,1.001,1.50-1.65
 LAC @ PHX,Jalen Green stl under 1.5 + Derrick Jones Jr. 5+ pa,2,0.6927,0.5814,1.72,1.81,1.58,-0.0805,0.999,1.50-1.65
-MIN @ POR,Scoot Henderson 20+ pra + Sidy Cissoko 10+ pra,2,0.6204,0.4246,2.35,2.47,2.35,-0.0006,1.011,2.10-2.50
-MIN @ POR,Scoot Henderson 20+ pra + Toumani Camara 10+ pr,2,0.6225,0.4373,2.29,2.4,2.26,-0.0098,1.009,2.10-2.50
-MIN @ POR,Sidy Cissoko 15+ pra + Scoot Henderson 15+ pra,2,0.5654,0.4128,2.42,2.54,2.39,-0.0146,1.016,2.10-2.50
-MIN @ POR,Scoot Henderson 20+ pra + Toumani Camara 5+ pa,2,0.6657,0.4747,2.11,2.21,2.06,-0.0207,1.003,1.85-2.10
-MIN @ POR,Scoot Henderson 15+ pa + Sidy Cissoko 10+ pra,2,0.6945,0.4992,2.0,2.1,1.96,-0.0232,1.007,1.85-2.10
+MIN @ POR,Scoot Henderson 20+ pra + Sidy Cissoko 10+ pra,2,0.6204,0.4276,2.34,2.46,2.33,-0.0035,1.011,2.10-2.50
+MIN @ POR,Scoot Henderson 20+ pra + Toumani Camara 10+ pr,2,0.6225,0.4403,2.27,2.38,2.24,-0.0127,1.009,2.10-2.50
+MIN @ POR,Sidy Cissoko 15+ pra + Scoot Henderson 15+ pra,2,0.5654,0.4143,2.41,2.53,2.38,-0.0158,1.016,2.10-2.50
+MIN @ POR,Scoot Henderson 20+ pra + Toumani Camara 5+ pa,2,0.6657,0.4781,2.09,2.2,2.04,-0.0235,1.003,1.85-2.10
+MIN @ POR,Scoot Henderson 15+ pa + Sidy Cissoko 10+ pra,2,0.6945,0.5031,1.99,2.09,1.94,-0.0259,1.007,1.85-2.10
 MIN @ POR,Scoot Henderson 13+ pts + Toumani Camara 10+ pr,2,0.6474,0.4766,2.1,2.2,2.04,-0.0266,1.007,1.85-2.10
-MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pra,2,0.7257,0.5403,1.85,1.94,1.78,-0.0369,1.004,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 5+ pa,2,0.747,0.5595,1.79,1.88,1.72,-0.0404,1.002,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pa + Ayo Dosunmu 15+ pr,2,0.6967,0.5256,1.9,2.0,1.82,-0.0445,1.0,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pra,2,0.7257,0.5445,1.84,1.93,1.76,-0.0396,1.004,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 5+ pa,2,0.747,0.5638,1.77,1.86,1.7,-0.0431,1.002,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pa + Ayo Dosunmu 15+ pr,2,0.6967,0.5259,1.9,2.0,1.82,-0.0451,1.0,1.65-1.85
 MIN @ POR,Donovan Clingan 2+ blk + Toumani Camara 5+ pa,2,0.6887,0.5684,1.76,1.85,1.64,-0.0673,1.0,1.50-1.65
-MIN @ POR,Scoot Henderson 15+ pra + Sidy Cissoko 10+ pra + Toumani Camara 10+ pra,3,0.7653,0.557,1.8,1.89,1.63,-0.0941,1.008,1.50-1.65
-MIN @ POR,Scoot Henderson 15+ pra + Toumani Camara 10+ pr + Donovan Clingan 1+ blk,3,0.7316,0.5444,1.84,1.93,1.65,-0.104,1.004,1.50-1.65
+MIN @ POR,Scoot Henderson 15+ pra + Toumani Camara 10+ pr + Donovan Clingan 1+ blk,3,0.7316,0.5464,1.83,1.92,1.64,-0.1051,1.004,1.50-1.65
+MIN @ POR,Toumani Camara 10+ pr + Ayo Dosunmu 20+ pra + Scoot Henderson 1+ 3pm,3,0.6936,0.5728,1.75,1.83,1.51,-0.1347,1.003,1.50-1.65
 UTA @ GSW,Darryn Peterson 3pm under 2.5 + GSW win,2,0.5014,0.3952,2.53,2.66,2.46,-0.0292,1.022,2.10-2.50
 UTA @ GSW,Darryn Peterson 8+ ra + Draymond Green 4+ ast,2,0.5359,0.4079,2.45,2.57,2.35,-0.0423,1.007,2.10-2.50
 UTA @ GSW,Darryn Peterson 4+ ast + Draymond Green 4+ ast,2,0.5074,0.3911,2.56,2.68,2.44,-0.0446,1.005,2.10-2.50
