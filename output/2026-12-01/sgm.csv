@@ -33,8 +33,8 @@ ATL @ MIA,Luguentz Dort 10+ pa + Dyson Daniels 10+ pa,2,0.7173,0.577,1.73,1.82,1
 ATL @ MIA,Jalen Johnson 4+ ast + Onyeka Okongwu 10+ pts + Aaron Wiggins 10+ pa,3,0.6556,0.5339,1.87,1.97,1.65,-0.1213,1.014,1.50-1.65
 ATL @ MIA,Onyeka Okongwu 20+ pra + Luguentz Dort 5+ pa + Aaron Wiggins 10+ pa,3,0.695,0.5559,1.8,1.89,1.58,-0.1222,1.007,1.50-1.65
 NYK @ CHI,NYK win + Isaac Okoro pts under 9.5,2,0.4378,0.4055,2.47,2.59,2.38,-0.0342,1.04,2.10-2.50
+NYK @ CHI,NYK win + OG Anunoby 22+ pr,2,0.4244,0.3993,2.5,2.63,2.42,-0.0351,1.04,2.10-2.50
 NYK @ CHI,Tre Jones 15+ pa + Jalen Smith 15+ pr,2,0.5866,0.4363,2.29,2.41,2.21,-0.0356,1.005,2.10-2.50
-NYK @ CHI,NYK win + OG Anunoby 16+ pts,2,0.4341,0.4049,2.47,2.59,2.38,-0.0357,1.04,2.10-2.50
 NYK @ CHI,Tre Jones 15+ pa + Jalen Smith 15+ pra,2,0.6268,0.4691,2.13,2.24,2.05,-0.0378,1.005,1.85-2.10
 NYK @ CHI,Tre Jones 15+ pa + OG Anunoby 15+ pr,2,0.6295,0.473,2.11,2.22,2.03,-0.0404,1.003,1.85-2.10
 NYK @ CHI,Tre Jones 15+ pa + OG Anunoby 10+ pts,2,0.6302,0.4728,2.11,2.22,2.03,-0.0408,1.003,1.85-2.10
@@ -68,17 +68,18 @@ LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pra,2,0.6857,0.541,1.85,
 LAC @ PHX,Jalen Green stl under 1.5 + Darius Garland 10+ pts,2,0.7189,0.599,1.67,1.75,1.54,-0.079,0.999,1.50-1.65
 LAC @ PHX,Jalen Green stl under 1.5 + Max Strus 5+ pa,2,0.7047,0.5925,1.69,1.77,1.55,-0.0793,1.001,1.50-1.65
 LAC @ PHX,Jalen Green stl under 1.5 + Derrick Jones Jr. 5+ pa,2,0.6927,0.5802,1.72,1.81,1.59,-0.0799,0.999,1.50-1.65
+MIN @ POR,Sidy Cissoko 11+ pa + Scoot Henderson 15+ pra,2,0.5937,0.4159,2.4,2.52,2.47,0.029,1.015,2.10-2.50
 MIN @ POR,Scoot Henderson 20+ pra + Sidy Cissoko 10+ pra,2,0.6654,0.434,2.3,2.42,2.34,0.0149,1.008,2.10-2.50
-MIN @ POR,Sidy Cissoko 15+ pra + Scoot Henderson 15+ pra,2,0.6122,0.4188,2.39,2.51,2.39,0.0027,1.014,2.10-2.50
-MIN @ POR,Sidy Cissoko 11+ pa + Scoot Henderson 15+ pra,2,0.5937,0.4048,2.47,2.59,2.47,0.0013,1.015,2.10-2.50
-MIN @ POR,Scoot Henderson 15+ pa + Sidy Cissoko 10+ pra,2,0.7339,0.5079,1.97,2.07,1.94,-0.013,1.004,1.85-2.10
-MIN @ POR,Scoot Henderson 13+ pts + Toumani Camara 10+ pra,2,0.7052,0.507,1.97,2.07,1.93,-0.0234,1.002,1.85-2.10
-MIN @ POR,Scoot Henderson 13+ pts + Donovan Clingan 1+ blk,2,0.6721,0.4798,2.08,2.19,2.03,-0.0241,1.0,1.85-2.10
-MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pra,2,0.7569,0.5518,1.81,1.9,1.76,-0.0304,1.002,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pa + Ayo Dosunmu 15+ pa,2,0.7196,0.5291,1.89,1.98,1.83,-0.034,1.001,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pa + Ayo Dosunmu 10+ pts,2,0.7464,0.548,1.82,1.92,1.76,-0.0342,1.001,1.65-1.85
-MIN @ POR,Sidy Cissoko 10+ pra + Ayo Dosunmu 20+ pra + Scoot Henderson 1+ 3pm,3,0.705,0.5509,1.82,1.91,1.6,-0.1212,1.001,1.50-1.65
-MIN @ POR,Scoot Henderson 15+ pra + Donovan Clingan 1+ blk + Toumani Camara 10+ pra + Ayo Dosunmu 10+ pts,4,0.7439,0.5179,1.93,2.03,1.65,-0.1473,1.002,1.50-1.65
+MIN @ POR,Scoot Henderson 20+ pra + Donovan Clingan 10+ pa,2,0.6269,0.4171,2.4,2.52,2.42,0.0108,1.01,2.10-2.50
+MIN @ POR,Sidy Cissoko 11+ pa + Donovan Clingan 15+ pr,2,0.6168,0.4806,2.08,2.18,2.05,-0.015,1.006,1.85-2.10
+MIN @ POR,Sidy Cissoko 11+ pa + Toumani Camara 10+ pra,2,0.6215,0.4848,2.06,2.17,2.03,-0.0167,1.005,1.85-2.10
+MIN @ POR,Scoot Henderson 13+ pts + Toumani Camara 10+ pr,2,0.6805,0.4844,2.06,2.17,2.03,-0.0173,1.006,1.85-2.10
+MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pr,2,0.7302,0.5337,1.87,1.97,1.82,-0.0294,1.005,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pra,2,0.7569,0.5588,1.79,1.88,1.73,-0.0352,1.002,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pa + Donovan Clingan 1+ blk,2,0.7217,0.529,1.89,1.98,1.82,-0.0355,1.0,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pra + Sidy Cissoko 10+ pra + Donovan Clingan 15+ pr,3,0.7924,0.5575,1.79,1.88,1.63,-0.0886,1.003,1.50-1.65
+MIN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 10+ pa + Donovan Clingan 10+ pa,3,0.7687,0.5592,1.79,1.88,1.61,-0.0971,1.006,1.50-1.65
+MIN @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 10+ pa + Toumani Camara 10+ pr,3,0.7436,0.5591,1.79,1.88,1.6,-0.1047,1.008,1.50-1.65
 UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 4+ ast,2,0.5967,0.471,2.12,2.23,2.02,-0.0509,1.008,1.85-2.10
 UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5638,0.3936,2.54,2.67,2.41,-0.0533,1.037,2.10-2.50
 UTA @ GSW,Darryn Peterson 8+ ra + Ace Bailey 10+ pts,2,0.5496,0.4447,2.25,2.36,2.12,-0.0552,1.011,2.10-2.50
