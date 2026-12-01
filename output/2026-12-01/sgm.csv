@@ -23,18 +23,18 @@ MEM @ PHI,Jaylen Wells 10+ pra + VJ Edgecombe 15+ pr,2,0.7047,0.6009,1.66,1.75,1
 MEM @ PHI,Tyrese Maxey 4+ ast + Jaylen Wells 1+ 3pm,2,0.6966,0.5957,1.68,1.76,1.54,-0.085,1.001,1.50-1.65
 MEM @ PHI,Jaylen Wells 10+ pra + Isaiah Stewart 10+ pra + Tyrese Maxey 4+ ast,3,0.6633,0.5004,2.0,2.1,1.79,-0.1068,1.007,1.65-1.85
 MEM @ PHI,Isaiah Stewart 10+ pr + Jaylen Wells 10+ pra + Kris Murray 5+ pa,3,0.6802,0.5137,1.95,2.04,1.74,-0.1073,1.006,1.65-1.85
+ATL @ MIA,Luguentz Dort 9+ pts + Dyson Daniels 20+ pra,2,0.5401,0.4198,2.38,2.5,2.33,-0.0213,1.011,2.10-2.50
 ATL @ MIA,Nickeil Alexander-Walker 6+ ra + Luguentz Dort 10+ pr,2,0.5707,0.4034,2.48,2.6,2.42,-0.0223,1.003,2.10-2.50
-ATL @ MIA,Nickeil Alexander-Walker 3+ ast + Luguentz Dort 10+ pra,2,0.59,0.422,2.37,2.49,2.31,-0.0259,1.002,2.10-2.50
-ATL @ MIA,Nickeil Alexander-Walker 6+ ra + Luguentz Dort 10+ pra,2,0.6128,0.4434,2.26,2.37,2.19,-0.0302,1.002,2.10-2.50
-ATL @ MIA,Nickeil Alexander-Walker 3+ ast + Luguentz Dort 5+ pa,2,0.6439,0.4769,2.1,2.2,2.02,-0.0378,1.001,1.85-2.10
-ATL @ MIA,Nickeil Alexander-Walker 3+ ast + Jalen Johnson 4+ ast,2,0.6082,0.4572,2.19,2.3,2.1,-0.0404,1.003,1.85-2.10
-ATL @ MIA,Nickeil Alexander-Walker 6+ ra + Luguentz Dort 5+ pa,2,0.6693,0.5015,1.99,2.09,1.91,-0.0413,1.002,1.85-2.10
+ATL @ MIA,Jalen Johnson 20+ pts + Luguentz Dort 10+ pra,2,0.5364,0.4199,2.38,2.5,2.33,-0.023,1.006,2.10-2.50
+ATL @ MIA,Luguentz Dort 9+ pts + Jalen Johnson 4+ ast,2,0.601,0.4676,2.14,2.25,2.07,-0.0299,1.002,1.85-2.10
+ATL @ MIA,Luguentz Dort 9+ pts + Dyson Daniels 10+ pa,2,0.6196,0.4882,2.05,2.15,1.98,-0.0316,1.004,1.85-2.10
+ATL @ MIA,Luguentz Dort 9+ pts + Onyeka Okongwu 15+ pra,2,0.6296,0.4942,2.02,2.12,1.96,-0.0327,1.002,1.85-2.10
 ATL @ MIA,Luguentz Dort 10+ pa + Onyeka Okongwu 15+ pra,2,0.6671,0.5287,1.89,1.99,1.78,-0.0594,1.003,1.65-1.85
 ATL @ MIA,Luguentz Dort 10+ pa + Dyson Daniels 10+ pa,2,0.6552,0.5212,1.92,2.01,1.8,-0.0602,1.003,1.65-1.85
-ATL @ MIA,MIA win + Luguentz Dort 5+ pa,2,0.5587,0.5016,1.99,2.09,1.85,-0.0728,0.995,1.65-1.85
-ATL @ MIA,Dyson Daniels 20+ pra + Aaron Wiggins 10+ pa,2,0.6617,0.5824,1.72,1.8,1.57,-0.0876,1.007,1.50-1.65
 ATL @ MIA,Dyson Daniels 20+ pra + Onyeka Okongwu 6+ reb,2,0.662,0.5777,1.73,1.82,1.58,-0.0882,1.003,1.50-1.65
 ATL @ MIA,Dyson Daniels 20+ pra + Giannis Antetokounmpo 10+ reb,2,0.6608,0.5774,1.73,1.82,1.58,-0.0888,1.003,1.50-1.65
+ATL @ MIA,Onyeka Okongwu 6+ reb + Giannis Antetokounmpo 10+ reb,2,0.6691,0.5897,1.7,1.78,1.54,-0.0919,1.002,1.50-1.65
+ATL @ MIA,Luguentz Dort 10+ pra + Dyson Daniels 20+ pra + Jalen Johnson 4+ ast,3,0.6497,0.4985,2.01,2.11,1.79,-0.1072,1.011,1.65-1.85
 NYK @ CHI,Tre Jones 19+ pra + Jalen Smith 15+ pr,2,0.5705,0.4142,2.41,2.54,2.37,-0.0183,1.008,2.10-2.50
 NYK @ CHI,Tre Jones 19+ pra + Jalen Smith 15+ pra,2,0.6077,0.4418,2.26,2.38,2.22,-0.0193,1.008,2.10-2.50
 NYK @ CHI,Tre Jones 19+ pra + OG Anunoby 15+ pr,2,0.6031,0.4402,2.27,2.39,2.22,-0.023,1.005,2.10-2.50
@@ -60,28 +60,28 @@ TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6146,1.63,1.71,1.
 TOR @ HOU,Scottie Barnes 4+ ast + Jabari Smith Jr. 15+ pr,2,0.732,0.5983,1.67,1.75,1.55,-0.071,1.002,1.50-1.65
 TOR @ HOU,Scottie Barnes 4+ ast + Jakob Poeltl 15+ pra,2,0.7112,0.5906,1.69,1.78,1.56,-0.0768,1.0,1.50-1.65
 LAC @ PHX,Brandon Ingram 3pm under 1.5 + PHX win,2,0.4495,0.4112,2.43,2.55,2.37,-0.0242,1.028,2.10-2.50
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pr,2,0.6259,0.4786,2.09,2.19,1.98,-0.0525,0.999,1.85-2.10
-LAC @ PHX,Devin Booker 6+ ast + Kris Dunn 5+ pr,2,0.4868,0.3869,2.58,2.71,2.45,-0.0528,1.004,2.10-2.50
-LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Kris Dunn 5+ pr,2,0.5658,0.4341,2.3,2.42,2.18,-0.0533,0.999,2.10-2.50
+LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Kris Dunn 5+ pa,2,0.5634,0.4366,2.29,2.41,2.17,-0.0545,1.001,2.10-2.50
 LAC @ PHX,PHX win + Devin Booker 4+ ast,2,0.5502,0.5409,1.85,1.94,1.75,-0.0545,1.019,1.65-1.85
 LAC @ PHX,PHX win + Dillon Brooks 10+ pts,2,0.5403,0.5363,1.86,1.96,1.76,-0.0548,1.022,1.65-1.85
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pa,2,0.6223,0.4813,2.08,2.18,1.96,-0.0554,0.999,1.85-2.10
+LAC @ PHX,LAC +6.5 + Darius Garland 20+ pra,2,0.4698,0.4184,2.39,2.51,2.26,-0.0549,1.029,2.10-2.50
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pa,2,0.6223,0.4806,2.08,2.18,1.97,-0.0551,0.999,1.85-2.10
 LAC @ PHX,PHX win + Dillon Brooks 15+ pra,2,0.5441,0.5408,1.85,1.94,1.75,-0.0563,1.021,1.65-1.85
 LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Darius Garland 10+ pts,2,0.6062,0.4764,2.1,2.2,1.98,-0.0574,1.002,1.85-2.10
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 4+ ast,2,0.5934,0.4612,2.17,2.28,2.04,-0.0589,0.997,1.85-2.10
 LAC @ PHX,PHX win + Darius Garland 10+ pts,2,0.6026,0.597,1.67,1.76,1.54,-0.0814,0.992,1.50-1.65
 LAC @ PHX,PHX win + Derrick Jones Jr. 5+ pa,2,0.578,0.5776,1.73,1.82,1.58,-0.0876,0.988,1.50-1.65
 LAC @ PHX,Devin Booker 4+ ast + Dillon Brooks 10+ pts,2,0.6776,0.5966,1.68,1.76,1.53,-0.0886,1.006,1.50-1.65
 MIN @ POR,Scoot Henderson 6+ ra + Jrue Holiday 20+ pra,2,0.6118,0.4098,2.44,2.56,2.46,0.0098,1.013,2.10-2.50
 MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 20+ pra,2,0.6224,0.4202,2.38,2.5,2.39,0.0058,1.014,2.10-2.50
-MIN @ POR,Scoot Henderson 17+ pa + Jrue Holiday 20+ pra,2,0.6057,0.415,2.41,2.53,2.41,0.0013,1.016,2.10-2.50
+MIN @ POR,Scoot Henderson 17+ pa + Jrue Holiday 20+ pra,2,0.6057,0.4144,2.41,2.53,2.41,-0.0001,1.016,2.10-2.50
 MIN @ POR,Scoot Henderson 3+ ast + Jrue Holiday 15+ pra,2,0.6493,0.4687,2.13,2.24,2.08,-0.0239,1.004,1.85-2.10
 MIN @ POR,Scoot Henderson 6+ ra + Ayo Dosunmu 15+ pr,2,0.6444,0.468,2.14,2.24,2.08,-0.0267,1.001,1.85-2.10
 MIN @ POR,Scoot Henderson 20+ pra + Donovan Clingan 1+ blk,2,0.6521,0.4727,2.12,2.22,2.05,-0.03,1.0,1.85-2.10
 MIN @ POR,Scoot Henderson 3+ reb + Ayo Dosunmu 15+ pr,2,0.6434,0.5201,1.92,2.02,1.8,-0.0657,1.003,1.65-1.85
 MIN @ POR,Scoot Henderson 3+ reb + Donovan Clingan 1+ blk,2,0.639,0.5116,1.95,2.05,1.82,-0.0664,0.999,1.65-1.85
 MIN @ POR,Scoot Henderson 15+ pra + Jrue Holiday 15+ pr + Donovan Clingan 1+ blk,3,0.72,0.5221,1.92,2.01,1.73,-0.0956,1.006,1.65-1.85
-MIN @ POR,Scoot Henderson 1+ 3pm + Donovan Clingan 1+ blk + Rudy Gobert 15+ pr,3,0.6609,0.5489,1.82,1.91,1.57,-0.1375,1.001,1.50-1.65
-MIN @ POR,Scoot Henderson 1+ 3pm + Rudy Gobert 15+ pr + Ayo Dosunmu 15+ pr,3,0.6644,0.5572,1.79,1.88,1.55,-0.1381,1.003,1.50-1.65
+MIN @ POR,Scoot Henderson 1+ 3pm + Donovan Clingan 1+ blk + Rudy Gobert 15+ pr,3,0.6609,0.5519,1.81,1.9,1.56,-0.1388,1.001,1.50-1.65
+MIN @ POR,Scoot Henderson 1+ 3pm + Ayo Dosunmu 15+ pr + Rudy Gobert 15+ pr,3,0.6644,0.5602,1.79,1.87,1.54,-0.1394,1.003,1.50-1.65
 UTA @ GSW,Josh Green 3pm under 1.5 + GSW win,2,0.5412,0.4382,2.28,2.4,2.23,-0.023,1.023,2.10-2.50
 UTA @ GSW,Darryn Peterson 8+ ra + Josh Green 3pm under 1.5,2,0.5387,0.3904,2.56,2.69,2.48,-0.0331,0.998,2.10-2.50
 UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5638,0.393,2.54,2.67,2.46,-0.0341,1.037,2.10-2.50
