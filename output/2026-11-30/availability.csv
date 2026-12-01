@@ -41,7 +41,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910062,DET,1629750,Javonte Green,,,1.0,,,
 401910062,DET,904397449,Elijah Harkless,,,1.0,,,
 401910062,DET,1641842,Ronald Holland II,,,1.0,,,
-401910062,DET,1628989,Kevin Huerter,Out,Injury/Illness-LeftCalfContusion,0.0,Huerter (calf) is questionable for Monday's game against Denver.,,
+401910062,DET,1628989,Kevin Huerter,Out,Injury/Illness-LeftCalfContusion,0.0,Huerter (calf) is out for Monday's meeting with the Nuggets.,,
 401910062,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
 401910062,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
 401910062,DET,905107818,Isaac Jones,,,1.0,,,
@@ -49,8 +49,8 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910062,DET,905258459,Ebuka Okorie,Out,Injury/Illness-LeftObliqueStrain,0.0,"The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",,
 401910062,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401910062,DET,1627752,Taurean Prince,Out,,0.0,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,
-401910062,DET,1630194,Paul Reed,Out,Injury/Illness-RightWristSprain,0.0,Reed (wrist) is listed as questionable for Monday's game against the Nuggets.,,
-401910062,DET,1629130,Duncan Robinson,Starting,Injury/Illness-LeftQuadricepsStrain,1.0,Robinson (quadriceps) is listed as questionable for Monday's game against Denver.,,1.0
+401910062,DET,1630194,Paul Reed,Out,Injury/Illness-RightWristSprain,0.0,Reed (wrist) has been ruled out for Monday's game against the Nuggets.,,
+401910062,DET,1629130,Duncan Robinson,Starting,Injury/Illness-LeftQuadricepsStrain,1.0,,,1.0
 401910062,DET,1642449,Tolu Smith,,,1.0,,,
 401910062,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
 401910062,DEN,1628963,Marvin Bagley III,,,1.0,,,

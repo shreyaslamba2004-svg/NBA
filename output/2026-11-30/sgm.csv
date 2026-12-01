@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ CHA,Brandon Miller pts under 20.5 + Grayson Allen 10+ pr,2,0.5397,0.4269,2.34,2.46,2.35,0.0023,0.998,2.10-2.50
-WAS @ CHA,Brandon Miller pts under 20.5 + Grayson Allen 10+ pa,2,0.5472,0.4369,2.29,2.4,2.28,-0.0034,0.995,2.10-2.50
-WAS @ CHA,Brandon Miller pts under 20.5 + Grayson Allen 10+ pra,2,0.5816,0.475,2.11,2.21,2.09,-0.0064,0.999,1.85-2.10
-WAS @ CHA,Brandon Miller pts under 20.5 + Bilal Coulibaly 5+ pr,2,0.5667,0.4636,2.16,2.26,2.14,-0.0094,0.996,2.10-2.50
-WAS @ CHA,Brandon Miller pts under 20.5 + Kyshawn George 10+ pr,2,0.5795,0.4851,2.06,2.16,2.03,-0.015,0.998,1.85-2.10
-WAS @ CHA,Brandon Miller pts under 20.5 + Sion James 5+ pra,2,0.5818,0.4866,2.05,2.16,2.02,-0.016,0.996,1.85-2.10
-WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 10+ pra,2,0.6848,0.5223,1.91,2.01,1.82,-0.0491,1.001,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Grayson Allen 1+ 3pm,2,0.6652,0.5175,1.93,2.03,1.83,-0.0541,1.001,1.65-1.85
-WAS @ CHA,Anthony Davis 2+ ast + Kyshawn George 10+ pr,2,0.6842,0.5349,1.87,1.96,1.77,-0.0547,1.002,1.65-1.85
-WAS @ CHA,Grayson Allen 10+ pa + Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr,3,0.7318,0.5777,1.73,1.82,1.52,-0.1235,1.002,1.50-1.65
-WAS @ CHA,Grayson Allen 10+ pa + Alex Sarr 10+ pr + Anthony Davis 6+ reb,3,0.711,0.576,1.74,1.82,1.51,-0.1289,1.003,1.50-1.65
-WAS @ CHA,Grayson Allen 10+ pa + Alex Sarr 10+ pr + Trae Young 1+ 3pm,3,0.6989,0.5651,1.77,1.86,1.54,-0.1314,1.0,1.50-1.65
+WAS @ CHA,Brandon Miller pts under 20.5 + Sion James 5+ pra,2,0.5818,0.473,2.11,2.22,2.1,-0.0075,0.996,1.85-2.10
+WAS @ CHA,Brandon Miller pts under 20.5 + Bilal Coulibaly 5+ pr,2,0.5667,0.4631,2.16,2.27,2.14,-0.009,0.996,2.10-2.50
+WAS @ CHA,Brandon Miller pts under 20.5 + Grayson Allen 10+ pra,2,0.5816,0.4865,2.06,2.16,2.03,-0.0136,0.999,1.85-2.10
+WAS @ CHA,Brandon Miller pts under 20.5 + Trae Young 1+ 3pm,2,0.544,0.4569,2.19,2.3,2.16,-0.0141,1.0,2.10-2.50
+WAS @ CHA,Brandon Miller pts under 20.5 + Kyshawn George 10+ pr,2,0.5795,0.4845,2.06,2.17,2.03,-0.0146,0.998,1.85-2.10
+WAS @ CHA,Brandon Miller pts under 20.5 + Alex Sarr 10+ pr,2,0.5178,0.4282,2.34,2.45,2.3,-0.0149,0.994,2.10-2.50
+WAS @ CHA,Sion James 10+ pra + Kyshawn George 10+ pr,2,0.6878,0.5258,1.9,2.0,1.81,-0.0466,1.001,1.65-1.85
+WAS @ CHA,Anthony Davis 2+ ast + Sion James 5+ pra,2,0.6858,0.5213,1.92,2.01,1.83,-0.0481,0.999,1.65-1.85
+WAS @ CHA,Sion James 10+ pra + Kyshawn George 10+ pa,2,0.6809,0.5238,1.91,2.0,1.82,-0.0485,1.001,1.65-1.85
+WAS @ CHA,Grayson Allen 15+ pra + Kyshawn George 10+ pts,2,0.6787,0.6023,1.66,1.74,1.5,-0.0954,1.0,1.50-1.65
+WAS @ CHA,Grayson Allen 15+ pra + Bilal Coulibaly 5+ pr + Alex Sarr 10+ pr,3,0.6561,0.5306,1.88,1.98,1.64,-0.1305,1.001,1.50-1.65
+WAS @ CHA,Sion James 5+ pra + Grayson Allen 15+ pra + Alex Sarr 10+ pr,3,0.672,0.5408,1.85,1.94,1.61,-0.1312,0.999,1.50-1.65
 DEN @ DET,John Collins 12+ pts + Duncan Robinson 10+ pr,2,0.5984,0.4694,2.13,2.24,2.26,0.061,1.005,2.10-2.50
 DEN @ DET,Marvin Bagley III 7+ pts + Duncan Robinson 10+ pr,2,0.7906,0.4566,2.19,2.3,2.32,0.0593,0.999,2.10-2.50
 DEN @ DET,Marvin Bagley III 7+ pts + Julian Strawther 10+ pts,2,0.7068,0.4427,2.26,2.37,2.34,0.0365,1.004,2.10-2.50
@@ -29,24 +29,24 @@ OKC @ BKN,Ajay Mitchell pts under 18.5 + Julius Randle 4+ reb,2,0.523,0.415,2.41
 OKC @ BKN,Day'Ron Sharpe 10+ pts + Egor Demin 5+ pa,2,0.5457,0.4676,2.14,2.25,2.04,-0.045,1.003,1.85-2.10
 OKC @ BKN,Day'Ron Sharpe 10+ pts + Egor Demin 5+ pr,2,0.5428,0.4637,2.16,2.26,2.06,-0.045,1.002,1.85-2.10
 OKC @ BKN,Day'Ron Sharpe 10+ pts + Isaiah Hartenstein 15+ pra,2,0.5336,0.4613,2.17,2.28,2.06,-0.0483,1.003,1.85-2.10
+OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 1+ 3pm,2,0.6922,0.5506,1.82,1.91,1.7,-0.0615,1.001,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Bennett Stirtz 5+ pr,2,0.661,0.5234,1.91,2.01,1.79,-0.0621,0.999,1.65-1.85
-OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Jared McCain 1+ 3pm,2,0.6922,0.5523,1.81,1.9,1.7,-0.0624,1.001,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pr,2,0.7231,0.576,1.74,1.82,1.63,-0.0625,1.001,1.50-1.65
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Noah Clowney 5+ pa,2,0.6747,0.5338,1.87,1.97,1.76,-0.0627,0.999,1.65-1.85
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Egor Demin 5+ pa,2,0.7251,0.5795,1.73,1.81,1.61,-0.0648,0.999,1.50-1.65
 OKC @ BKN,Mikel Brown Jr. 3pm under 2.5 + Isaiah Hartenstein 15+ pra,2,0.7094,0.572,1.75,1.84,1.63,-0.0676,0.999,1.50-1.65
 LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 6+ reb,2,0.5542,0.4355,2.3,2.41,2.28,-0.0076,1.002,2.10-2.50
 LAL @ HOU,Walker Kessler pts under 11.5 + Reed Sheppard 5+ pa,2,0.5531,0.4365,2.29,2.41,2.27,-0.008,1.003,2.10-2.50
-LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pr,2,0.5588,0.437,2.29,2.4,2.27,-0.0092,0.999,2.10-2.50
 LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pra,2,0.6192,0.4869,2.05,2.16,2.03,-0.0098,1.0,1.85-2.10
+LAL @ HOU,Walker Kessler pts under 11.5 + Alperen Sengun 20+ pr,2,0.5588,0.4385,2.28,2.39,2.26,-0.0102,0.999,2.10-2.50
 LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 20+ pra,2,0.5645,0.4739,2.11,2.22,2.03,-0.0362,1.001,1.85-2.10
-LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 15+ pr,2,0.565,0.4753,2.1,2.21,2.02,-0.0377,1.0,1.85-2.10
+LAL @ HOU,Luka Doncic pts under 31.5 + Alperen Sengun 15+ pr,2,0.565,0.4766,2.1,2.2,2.02,-0.0385,1.0,1.85-2.10
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Reed Sheppard 5+ pa,2,0.7081,0.5416,1.85,1.94,1.76,-0.048,1.002,1.65-1.85
-LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 20+ pr,2,0.7163,0.5428,1.84,1.93,1.75,-0.0481,0.999,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 25+ pra,2,0.7272,0.5513,1.81,1.9,1.73,-0.0485,0.999,1.65-1.85
+LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.7088,0.5397,1.85,1.95,1.76,-0.0486,1.0,1.65-1.85
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.7691,0.5815,1.72,1.81,1.64,-0.0487,0.998,1.50-1.65
 LAL @ HOU,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7599,0.5784,1.73,1.82,1.64,-0.0499,0.999,1.50-1.65
-LAL @ HOU,Alperen Sengun 20+ pr + Quentin Grimes 5+ pa + Luka Doncic 4+ reb,3,0.6929,0.5768,1.73,1.82,1.5,-0.1339,1.006,1.50-1.65
+LAL @ HOU,Quentin Grimes 5+ pr + Alperen Sengun 6+ reb + Luka Doncic 4+ reb,3,0.6933,0.5761,1.74,1.82,1.5,-0.1341,1.005,1.50-1.65
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 4+ reb,2,0.6124,0.4301,2.33,2.44,2.27,-0.023,0.997,2.10-2.50
 BOS @ DAL,Sam Hauser 3pm under 2.5 + Cooper Flagg 4+ reb,2,0.6422,0.4607,2.17,2.28,2.11,-0.0268,1.0,2.10-2.50
 BOS @ DAL,Sam Hauser 3pm under 2.5 + P.J. Washington 10+ pra,2,0.6888,0.5028,1.99,2.09,1.93,-0.0315,1.0,1.85-2.10
@@ -72,9 +72,9 @@ SAS @ MIL,Julian Champagnie 10+ pts + Kyle Kuzma 1+ 3pm + Tyler Herro 15+ pr,3,0
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 15+ pra,2,0.6115,0.4572,2.19,2.3,2.1,-0.0379,1.002,2.10-2.50
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Saddiq Bey 10+ pa,2,0.6246,0.4687,2.13,2.24,2.05,-0.0387,1.003,1.85-2.10
 NOP @ SAC,Emanuel Sharp 3pm under 1.5 + Domantas Sabonis 10+ reb,2,0.5475,0.4031,2.48,2.61,2.38,-0.0392,0.997,2.10-2.50
-NOP @ SAC,game over 230.5 + Domantas Sabonis 4+ ast,2,0.3599,0.4048,2.47,2.59,2.37,-0.0414,1.044,2.10-2.50
-NOP @ SAC,game over 230.5 + Domantas Sabonis 20+ pr,2,0.4067,0.4568,2.19,2.3,2.08,-0.0481,1.036,1.85-2.10
-NOP @ SAC,game over 230.5 + Saddiq Bey 15+ pra,2,0.4141,0.4678,2.14,2.24,2.02,-0.0552,1.03,1.85-2.10
+NOP @ SAC,game over 230.5 + Domantas Sabonis 4+ ast,2,0.3599,0.405,2.47,2.59,2.37,-0.041,1.044,2.10-2.50
+NOP @ SAC,game over 230.5 + Domantas Sabonis 20+ pr,2,0.4067,0.457,2.19,2.3,2.08,-0.0478,1.036,1.85-2.10
+NOP @ SAC,game over 230.5 + Saddiq Bey 15+ pra,2,0.4141,0.468,2.14,2.24,2.02,-0.0549,1.03,1.85-2.10
 NOP @ SAC,Precious Achiuwa 5+ reb + Saddiq Bey 10+ pa,2,0.5925,0.5024,1.99,2.09,1.83,-0.0794,1.003,1.65-1.85
 NOP @ SAC,Jeremiah Fears 1+ stl + Domantas Sabonis 4+ ast,2,0.6397,0.5846,1.71,1.8,1.53,-0.1033,1.001,1.50-1.65
 NOP @ SAC,Domantas Sabonis 4+ ast + Derik Queen 6+ reb,2,0.646,0.5967,1.68,1.76,1.5,-0.1041,1.003,1.50-1.65
