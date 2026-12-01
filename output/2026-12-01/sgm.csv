@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 IND @ CLE,Andrew Nembhard 9+ ra + Meleek Thomas 10+ pra,2,0.5287,0.3904,2.56,2.69,2.46,-0.0402,0.998,2.10-2.50
 IND @ CLE,Andrew Nembhard 9+ ra + Sam Merrill 5+ pa,2,0.5756,0.438,2.28,2.4,2.19,-0.0429,1.004,2.10-2.50
-IND @ CLE,Andrew Nembhard 9+ ra + Kelly Oubre Jr. 10+ pr,2,0.5157,0.4009,2.49,2.62,2.38,-0.0452,1.008,2.10-2.50
+IND @ CLE,CLE win + Meleek Thomas 10+ pra,2,0.518,0.4531,2.21,2.32,2.11,-0.0433,1.014,2.10-2.50
 IND @ CLE,Andrew Nembhard 9+ ra + Donovan Mitchell 1+ 3pm,2,0.5955,0.4552,2.2,2.31,2.09,-0.0464,1.002,1.85-2.10
 IND @ CLE,Jaylon Tyson pra under 18.5 + Andrew Nembhard 4+ ast,2,0.6174,0.4708,2.12,2.23,2.01,-0.052,0.997,1.85-2.10
-IND @ CLE,CLE win + Meleek Thomas 10+ pra,2,0.518,0.4543,2.2,2.31,2.08,-0.0553,1.014,1.85-2.10
-IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5784,0.525,1.9,2.0,1.77,-0.0696,1.009,1.65-1.85
-IND @ CLE,CLE win + Sam Merrill 5+ pa,2,0.5568,0.5032,1.99,2.09,1.85,-0.0699,1.007,1.65-1.85
+IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5784,0.5237,1.91,2.01,1.8,-0.0578,1.009,1.65-1.85
+IND @ CLE,CLE win + Sam Merrill 5+ pa,2,0.5568,0.5019,1.99,2.09,1.88,-0.0581,1.007,1.85-2.10
 IND @ CLE,Pascal Siakam reb under 6.5 + Sam Merrill 5+ pa,2,0.6085,0.5027,1.99,2.09,1.84,-0.075,1.0,1.65-1.85
+IND @ CLE,Pascal Siakam reb under 6.5 + Donovan Mitchell 1+ 3pm,2,0.6305,0.5233,1.91,2.01,1.76,-0.077,0.999,1.65-1.85
 IND @ CLE,Meleek Thomas 10+ pra + Donovan Mitchell 1+ stl,2,0.6441,0.5841,1.71,1.8,1.54,-0.1007,1.001,1.50-1.65
 IND @ CLE,Meleek Thomas 10+ pra + Andrew Nembhard 4+ ast + Sam Merrill 5+ pa,3,0.6786,0.5661,1.77,1.85,1.53,-0.1349,1.005,1.50-1.65
 IND @ CLE,Meleek Thomas 10+ pra + Andrew Nembhard 4+ ast + Kelly Oubre Jr. 10+ pra,3,0.6368,0.5412,1.85,1.94,1.58,-0.1422,1.002,1.50-1.65
@@ -47,18 +47,18 @@ NYK @ CHI,Tre Jones 4+ ast + OG Anunoby 15+ pra,2,0.6936,0.5549,1.8,1.89,1.69,-0
 NYK @ CHI,Tre Jones 4+ ast + Isaac Okoro 5+ pr,2,0.7092,0.5687,1.76,1.85,1.64,-0.0652,1.0,1.50-1.65
 NYK @ CHI,Tre Jones 15+ pra + Jalen Smith 15+ pra,2,0.7238,0.599,1.67,1.75,1.55,-0.0715,1.004,1.50-1.65
 NYK @ CHI,Tre Jones 15+ pra + OG Anunoby 15+ pr,2,0.7261,0.6006,1.67,1.75,1.54,-0.0737,1.002,1.50-1.65
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 10+ pa,2,0.5584,0.3909,2.56,2.69,2.49,-0.0255,0.997,2.10-2.50
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Scottie Barnes 4+ ast,2,0.6476,0.4664,2.14,2.25,2.08,-0.0319,0.999,1.85-2.10
-TOR @ HOU,Jamal Shead 12+ pa + Scottie Barnes 4+ ast,2,0.5207,0.393,2.54,2.67,2.45,-0.0363,1.012,2.10-2.50
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 5+ pr,2,0.664,0.4848,2.06,2.17,1.98,-0.0382,0.997,1.85-2.10
-TOR @ HOU,Scottie Barnes 12+ ra + Jabari Smith Jr. 15+ pr,2,0.5643,0.4304,2.32,2.44,2.23,-0.0389,1.011,2.10-2.50
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jabari Smith Jr. 15+ pr,2,0.6452,0.4723,2.12,2.22,2.03,-0.0431,0.993,1.85-2.10
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 25+ pra,2,0.6829,0.5147,1.94,2.04,1.85,-0.0487,0.996,1.65-1.85
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 10+ pts,2,0.7212,0.5471,1.83,1.92,1.74,-0.0488,0.998,1.65-1.85
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jakob Poeltl 5+ pa,2,0.7358,0.5622,1.78,1.87,1.69,-0.0494,1.0,1.65-1.85
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 10+ pa,2,0.5584,0.3916,2.55,2.68,2.49,-0.0262,0.997,2.10-2.50
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Scottie Barnes 4+ ast,2,0.6476,0.4651,2.15,2.26,2.08,-0.0311,0.999,1.85-2.10
+TOR @ HOU,Jamal Shead 12+ pa + Scottie Barnes 4+ ast,2,0.5207,0.3912,2.56,2.68,2.47,-0.0348,1.012,2.10-2.50
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jamal Shead 5+ pr,2,0.664,0.4857,2.06,2.16,1.98,-0.0389,0.997,1.85-2.10
+TOR @ HOU,Scottie Barnes 12+ ra + Jabari Smith Jr. 15+ pr,2,0.5643,0.4339,2.3,2.42,2.21,-0.0413,1.011,2.10-2.50
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Ja'Kobe Walter 10+ pa,2,0.6191,0.4686,2.13,2.24,2.04,-0.0458,1.001,1.85-2.10
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 25+ pra,2,0.6829,0.5156,1.94,2.04,1.84,-0.0494,0.996,1.65-1.85
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jakob Poeltl 5+ pa,2,0.7358,0.5621,1.78,1.87,1.69,-0.0496,1.0,1.65-1.85
+TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 10+ pts,2,0.7212,0.5488,1.82,1.91,1.73,-0.0499,0.998,1.65-1.85
 TOR @ HOU,HOU win + Alperen Sengun 25+ pra,2,0.5596,0.5718,1.75,1.84,1.65,-0.0584,1.021,1.50-1.65
-TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6123,1.63,1.71,1.52,-0.0684,1.003,1.50-1.65
-TOR @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.5838,0.6003,1.67,1.75,1.55,-0.0701,1.01,1.50-1.65
+TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6095,1.64,1.72,1.53,-0.067,1.003,1.50-1.65
+TOR @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.5838,0.6012,1.66,1.75,1.55,-0.0705,1.01,1.50-1.65
 LAC @ PHX,Brandon Ingram 3pm under 1.5 + PHX win,2,0.4495,0.4062,2.46,2.59,2.39,-0.0281,1.028,2.10-2.50
 LAC @ PHX,LAC +6.5 + Darius Garland 20+ pra,2,0.4698,0.4209,2.38,2.49,2.27,-0.0456,1.029,2.10-2.50
 LAC @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 4+ ast,2,0.5934,0.455,2.2,2.31,2.08,-0.0547,0.997,1.85-2.10
