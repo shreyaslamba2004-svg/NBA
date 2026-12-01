@@ -1,13 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ CLE,Jaylon Tyson 3pm under 1.5 + Andrew Nembhard 4+ ast,2,0.6142,0.4245,2.36,2.47,2.33,-0.012,1.0,2.10-2.50
-IND @ CLE,Jaylon Tyson 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6156,0.4334,2.31,2.42,2.27,-0.0152,1.002,2.10-2.50
-IND @ CLE,Jaylon Tyson pr under 14.5 + Andrew Nembhard 4+ ast,2,0.6303,0.44,2.27,2.39,2.24,-0.0154,1.001,2.10-2.50
-IND @ CLE,Jaylon Tyson pr under 14.5 + Donovan Mitchell 1+ 3pm,2,0.6515,0.4675,2.14,2.25,2.09,-0.0244,1.0,1.85-2.10
-IND @ CLE,Jaylon Tyson pra under 17.5 + Andrew Nembhard 4+ ast,2,0.6606,0.4737,2.11,2.22,2.06,-0.0261,1.001,1.85-2.10
-IND @ CLE,Jaylon Tyson pr under 14.5 + James Harden 1+ 3pm,2,0.6502,0.4712,2.12,2.23,2.06,-0.0279,0.999,1.85-2.10
-IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.6021,0.5219,1.92,2.01,1.77,-0.0742,1.004,1.65-1.85
-IND @ CLE,CLE win + James Harden 1+ 3pm,2,0.6015,0.5265,1.9,1.99,1.75,-0.0767,1.004,1.65-1.85
-IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm + James Harden 1+ 3pm,3,0.5625,0.4741,2.11,2.21,1.85,-0.124,1.009,1.65-1.85
+IND @ CLE,Andrew Nembhard 9+ ra + Meleek Thomas 10+ pra,2,0.5287,0.3904,2.56,2.69,2.46,-0.0402,0.998,2.10-2.50
+IND @ CLE,Andrew Nembhard 9+ ra + Sam Merrill 5+ pa,2,0.5756,0.438,2.28,2.4,2.19,-0.0429,1.004,2.10-2.50
+IND @ CLE,Andrew Nembhard 9+ ra + Kelly Oubre Jr. 10+ pr,2,0.5157,0.4009,2.49,2.62,2.38,-0.0452,1.008,2.10-2.50
+IND @ CLE,Andrew Nembhard 9+ ra + Donovan Mitchell 1+ 3pm,2,0.5955,0.4552,2.2,2.31,2.09,-0.0464,1.002,1.85-2.10
+IND @ CLE,Jaylon Tyson pra under 18.5 + Andrew Nembhard 4+ ast,2,0.6174,0.4708,2.12,2.23,2.01,-0.052,0.997,1.85-2.10
+IND @ CLE,CLE win + Meleek Thomas 10+ pra,2,0.518,0.4543,2.2,2.31,2.08,-0.0553,1.014,1.85-2.10
+IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.5784,0.525,1.9,2.0,1.77,-0.0696,1.009,1.65-1.85
+IND @ CLE,CLE win + Sam Merrill 5+ pa,2,0.5568,0.5032,1.99,2.09,1.85,-0.0699,1.007,1.65-1.85
+IND @ CLE,Pascal Siakam reb under 6.5 + Sam Merrill 5+ pa,2,0.6085,0.5027,1.99,2.09,1.84,-0.075,1.0,1.65-1.85
+IND @ CLE,Meleek Thomas 10+ pra + Donovan Mitchell 1+ stl,2,0.6441,0.5841,1.71,1.8,1.54,-0.1007,1.001,1.50-1.65
+IND @ CLE,Meleek Thomas 10+ pra + Andrew Nembhard 4+ ast + Sam Merrill 5+ pa,3,0.6786,0.5661,1.77,1.85,1.53,-0.1349,1.005,1.50-1.65
+IND @ CLE,Meleek Thomas 10+ pra + Andrew Nembhard 4+ ast + Kelly Oubre Jr. 10+ pra,3,0.6368,0.5412,1.85,1.94,1.58,-0.1422,1.002,1.50-1.65
 MEM @ PHI,PHI win + VJ Edgecombe 15+ pr,2,0.4976,0.5072,1.97,2.07,1.96,-0.0079,1.022,1.85-2.10
 MEM @ PHI,PHI win + Ty Jerome 3+ reb,2,0.3982,0.3934,2.54,2.67,2.49,-0.0197,0.995,2.10-2.50
 MEM @ PHI,PHI win + VJ Edgecombe 1+ 3pm,2,0.4935,0.509,1.96,2.06,1.92,-0.0239,1.009,1.85-2.10
@@ -58,16 +61,16 @@ TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.7515,0.6123,1.63,1.71,1.
 TOR @ HOU,HOU win + Alperen Sengun 10+ pts,2,0.5838,0.6003,1.67,1.75,1.55,-0.0701,1.01,1.50-1.65
 LAC @ PHX,Brandon Ingram 3pm under 1.5 + PHX win,2,0.4495,0.4062,2.46,2.59,2.39,-0.0281,1.028,2.10-2.50
 LAC @ PHX,LAC +6.5 + Darius Garland 20+ pra,2,0.4698,0.4209,2.38,2.49,2.27,-0.0456,1.029,2.10-2.50
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 4+ ast,2,0.5934,0.4558,2.19,2.3,2.07,-0.0552,0.997,1.85-2.10
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Darius Garland 10+ pts,2,0.669,0.5187,1.93,2.02,1.82,-0.0557,0.999,1.65-1.85
-LAC @ PHX,LAC +6.5 + Derrick Jones Jr. 5+ pa,2,0.4817,0.4299,2.33,2.44,2.19,-0.057,1.016,2.10-2.50
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.6444,0.5023,1.99,2.09,1.88,-0.057,0.999,1.85-2.10
-LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Darius Garland 10+ pts,2,0.6062,0.4757,2.1,2.21,1.98,-0.0571,1.002,1.85-2.10
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Max Strus 5+ pa,2,0.6545,0.512,1.95,2.05,1.84,-0.058,1.0,1.65-1.85
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pra,2,0.6857,0.541,1.85,1.94,1.74,-0.0583,1.002,1.65-1.85
-LAC @ PHX,PHX win + Darius Garland 10+ pts,2,0.6026,0.5909,1.69,1.78,1.55,-0.0859,0.992,1.50-1.65
-LAC @ PHX,Devin Booker 4+ ast + Dillon Brooks 10+ pts,2,0.6776,0.594,1.68,1.77,1.54,-0.0873,1.006,1.50-1.65
-LAC @ PHX,PHX win + Max Strus 5+ pa,2,0.5884,0.5822,1.72,1.8,1.56,-0.0897,0.991,1.50-1.65
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 4+ ast,2,0.5934,0.455,2.2,2.31,2.08,-0.0547,0.997,1.85-2.10
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Darius Garland 10+ pts,2,0.669,0.5175,1.93,2.03,1.83,-0.055,0.999,1.65-1.85
+LAC @ PHX,Jordan Goodwin 3pm under 1.5 + Darius Garland 10+ pts,2,0.6062,0.4759,2.1,2.21,1.98,-0.0574,1.002,1.85-2.10
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Max Strus 5+ pa,2,0.6545,0.5116,1.95,2.05,1.84,-0.0578,1.0,1.65-1.85
+LAC @ PHX,LAC +6.5 + Darius Garland 10+ pts,2,0.4987,0.4417,2.26,2.38,2.13,-0.0578,1.013,2.10-2.50
+LAC @ PHX,PHX win + Devin Booker 4+ ast,2,0.5502,0.5335,1.87,1.97,1.77,-0.058,1.019,1.65-1.85
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.6444,0.5047,1.98,2.08,1.87,-0.0585,0.999,1.85-2.10
+LAC @ PHX,PHX win + Darius Garland 10+ pts,2,0.6026,0.5895,1.7,1.78,1.55,-0.0853,0.992,1.50-1.65
+LAC @ PHX,Devin Booker 4+ ast + Dillon Brooks 10+ pts,2,0.6776,0.5929,1.69,1.77,1.54,-0.0868,1.006,1.50-1.65
+LAC @ PHX,PHX win + Max Strus 5+ pa,2,0.5884,0.5818,1.72,1.8,1.57,-0.0895,0.991,1.50-1.65
 MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 15+ pr,2,0.6279,0.4195,2.38,2.5,2.41,0.0091,1.012,2.10-2.50
 MIN @ POR,Jrue Holiday 25+ pra + Scoot Henderson 15+ pra,2,0.6116,0.4212,2.37,2.49,2.37,0.0004,1.014,2.10-2.50
 MIN @ POR,Scoot Henderson 14+ pts + Jrue Holiday 20+ pra,2,0.5947,0.4007,2.5,2.62,2.5,0.0001,1.015,2.10-2.50
