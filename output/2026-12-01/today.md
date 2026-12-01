@@ -1,6 +1,6 @@
 # NBA model · Tue 01 Dec 2026 (US date)
 
-Updated **Wed 02 Dec, 09:20 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 02 Dec, 09:25 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -41,8 +41,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Tre Jones AST over 7.5 (8+) | NYK @ CHI | draftkings | 7.70 | 6.95 | 4.45 | 22.5% | 12.1% | 14.4% | +10.8% | +73.1% | 0.4% |
 | Alperen Sengun PA over 44.5 (45+) | TOR @ HOU | draftkings | 26.00 | 23.64 | 15.38 | 6.5% | 3.6% | 4.2% | +10.0% | +69.1% | 0.1% |
 | Scottie Barnes AST over 7.5 (8+) | TOR @ HOU | draftkings | 5.05 | 4.60 | 3.01 | 33.3% | 18.5% | 21.7% | +9.7% | +68.0% | 0.6% |
-| Scottie Barnes PA over 49.5 (50+) | TOR @ HOU | draftkings | 24.00 | 21.88 | 14.29 | 7.0% | 3.9% | 4.6% | +9.7% | +68.0% | 0.1% |
 | Kevin Durant PTS over 39.5 (40+) | TOR @ HOU | draftkings | 31.00 | 28.25 | 18.45 | 5.4% | 3.0% | 3.5% | +9.7% | +68.0% | 0.1% |
+| Scottie Barnes PA over 49.5 (50+) | TOR @ HOU | draftkings | 24.00 | 21.88 | 14.29 | 7.0% | 3.9% | 4.6% | +9.7% | +68.0% | 0.1% |
 | Kevin Durant PRA over 44.5 (45+) | TOR @ HOU | draftkings | 13.20 | 12.05 | 7.90 | 12.7% | 7.1% | 8.3% | +9.5% | +67.1% | 0.2% |
 | Donovan Clingan AST over 5.5 (6+) | MIN @ POR | draftkings | 18.80 | 17.21 | 11.32 | 8.8% | 5.0% | 5.8% | +9.3% | +66.1% | 0.1% |
 | Kevin Durant PRA over 49.5 (50+) | TOR @ HOU | draftkings | 25.00 | 22.88 | 15.10 | 6.6% | 3.7% | 4.4% | +9.2% | +65.6% | 0.1% |
@@ -73,7 +73,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| IND @ CLE | Wed 02 Dec 11:00 | 114.5–117.2 | IND 42% | 2.36 / 1.74 | CLE -2.5 | 231.5 | CLE -2.5 covers 51%; o237.5 37% |
+| IND @ CLE | Wed 02 Dec 11:00 | 114.5–117.2 | IND 42% | 2.36 / 1.74 | CLE -2.5 | 231.5 | CLE -2.5 covers 51%; o235.5 41% |
 | MEM @ PHI | Wed 02 Dec 11:00 | 114.0–117.4 | MEM 40% | 2.49 / 1.67 | PHI -3.5 | 231.5 | PHI -3.5 covers 51%; o225.5 62% |
 | ATL @ MIA | Wed 02 Dec 11:30 | 115.0–120.1 | ATL 36% | 2.81 / 1.55 | MIA -5.5 | 234.5 | MIA -4.5 covers 52%; o235.5 49% |
 | NYK @ CHI | Wed 02 Dec 12:00 | 117.8–109.7 | NYK 71% | 1.40 / 3.50 | CHI +8.5 | 227.5 | CHI +8.5 covers 51%; o221.5 62% |
@@ -87,9 +87,9 @@ Out: Evan Mobley (CLE), Norchad Omier (CLE), Nae'Qwan Tomlin (CLE), Johnny Furph
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 114.5–117.2 | IND 42% | 2.36 / 1.74 | CLE -2.5 | 231.5 | CLE -2.5 covers 51%; o237.5 37% |
-| Expected (weighted by chance each plays) | 114.9–119.0 | IND 39% | 2.59 / 1.63 | CLE -4.5 | 233.5 | CLE -2.5 covers 55%; o237.5 42% |
-| if James Harden plays | 114.2–119.7 | IND 35% | 2.88 / 1.53 | CLE -5.5 | 233.5 | CLE -2.5 covers 59%; o237.5 42% |
+| Confirmed players only | 114.5–117.2 | IND 42% | 2.36 / 1.74 | CLE -2.5 | 231.5 | CLE -2.5 covers 51%; o235.5 41% |
+| Expected (weighted by chance each plays) | 114.9–119.0 | IND 39% | 2.59 / 1.63 | CLE -4.5 | 233.5 | CLE -2.5 covers 55%; o235.5 46% |
+| if James Harden plays | 114.2–119.7 | IND 35% | 2.88 / 1.53 | CLE -5.5 | 233.5 | CLE -2.5 covers 59%; o235.5 46% |
 
 **Questionable players: chance to play, and their projection if they do**
 
