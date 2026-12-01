@@ -1,14 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ CLE,Jaylon Tyson 3pm under 1.5 + Andrew Nembhard 4+ ast,2,0.6142,0.4288,2.33,2.45,2.3,-0.016,1.0,2.10-2.50
-IND @ CLE,Jaylon Tyson 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6156,0.4357,2.3,2.41,2.25,-0.0176,1.002,2.10-2.50
-IND @ CLE,Jaylon Tyson pr under 15.5 + Andrew Nembhard 4+ ast,2,0.679,0.4821,2.07,2.18,2.03,-0.0203,1.001,1.85-2.10
-IND @ CLE,Jaylon Tyson 3pm under 1.5 + Sam Merrill 5+ pa,2,0.5947,0.4222,2.37,2.49,2.32,-0.0207,1.0,2.10-2.50
-IND @ CLE,Jaylon Tyson pra under 17.5 + Andrew Nembhard 4+ ast,2,0.6606,0.4701,2.13,2.23,2.08,-0.0229,1.001,1.85-2.10
-IND @ CLE,Jaylon Tyson pr under 15.5 + Sam Merrill 5+ pr,2,0.6782,0.4882,2.05,2.15,2.0,-0.0252,0.999,1.85-2.10
-IND @ CLE,CLE win + James Harden 15+ pr,2,0.5925,0.5188,1.93,2.02,1.8,-0.0675,1.015,1.65-1.85
+IND @ CLE,Jaylon Tyson 3pm under 1.5 + Andrew Nembhard 4+ ast,2,0.6142,0.4245,2.36,2.47,2.33,-0.012,1.0,2.10-2.50
+IND @ CLE,Jaylon Tyson 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6156,0.4334,2.31,2.42,2.27,-0.0152,1.002,2.10-2.50
+IND @ CLE,Jaylon Tyson pr under 14.5 + Andrew Nembhard 4+ ast,2,0.6303,0.44,2.27,2.39,2.24,-0.0154,1.001,2.10-2.50
+IND @ CLE,Jaylon Tyson pr under 14.5 + Donovan Mitchell 1+ 3pm,2,0.6515,0.4675,2.14,2.25,2.09,-0.0244,1.0,1.85-2.10
+IND @ CLE,Jaylon Tyson pra under 17.5 + Andrew Nembhard 4+ ast,2,0.6606,0.4737,2.11,2.22,2.06,-0.0261,1.001,1.85-2.10
+IND @ CLE,Jaylon Tyson pr under 14.5 + James Harden 1+ 3pm,2,0.6502,0.4712,2.12,2.23,2.06,-0.0279,0.999,1.85-2.10
 IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm,2,0.6021,0.5219,1.92,2.01,1.77,-0.0742,1.004,1.65-1.85
-IND @ CLE,Pascal Siakam reb under 6.5 + Sam Merrill 5+ pr,2,0.6123,0.5049,1.98,2.08,1.83,-0.0748,0.999,1.65-1.85
-IND @ CLE,Andrew Nembhard 4+ ast + Sam Merrill 5+ pa + Meleek Thomas 1+ 3pm,3,0.6351,0.5537,1.81,1.9,1.54,-0.146,1.006,1.50-1.65
+IND @ CLE,CLE win + James Harden 1+ 3pm,2,0.6015,0.5265,1.9,1.99,1.75,-0.0767,1.004,1.65-1.85
+IND @ CLE,CLE win + Donovan Mitchell 1+ 3pm + James Harden 1+ 3pm,3,0.5625,0.4741,2.11,2.21,1.85,-0.124,1.009,1.65-1.85
 MEM @ PHI,PHI win + VJ Edgecombe 15+ pr,2,0.4976,0.506,1.98,2.08,1.96,-0.0071,1.022,1.85-2.10
 MEM @ PHI,PHI win + Ty Jerome 3+ reb,2,0.3982,0.3931,2.54,2.67,2.49,-0.0205,0.995,2.10-2.50
 MEM @ PHI,PHI win + VJ Edgecombe 1+ 3pm,2,0.4935,0.509,1.96,2.06,1.92,-0.0239,1.009,1.85-2.10
