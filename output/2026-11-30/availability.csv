@@ -111,35 +111,35 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910064,HOU,203991,Clint Capela,,,1.0,,,
 401910064,HOU,904683860,Quadir Copeland,Out,GLeague-Two-Way,0.0,,,
 401910064,HOU,1642384,Isaiah Crawford,Out,,0.0,Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.,,
-401910064,HOU,201142,Kevin Durant,,,1.0,,,
+401910064,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
 401910064,HOU,1631106,Tari Eason,,,1.0,,,
 401910064,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,,,
-401910064,HOU,1630578,Alperen Sengun,,,1.0,,,
+401910064,HOU,1630578,Alperen Sengun,Starting,,1.0,,,1.0
 401910064,HOU,1642263,Reed Sheppard,,,1.0,,,
 401910064,HOU,203935,Marcus Smart,,,1.0,,,
-401910064,HOU,1631095,Jabari Smith Jr.,,,1.0,,,
+401910064,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
 401910064,HOU,1630256,Jae'Sean Tate,,,1.0,,,
-401910064,HOU,1641708,Amen Thompson,,,1.0,,,
+401910064,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
 401910064,HOU,905105837,Bruce Thornton,,,1.0,,,
 401910064,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
-401910064,HOU,1627832,Fred VanVleet,,,1.0,,,
+401910064,HOU,1627832,Fred VanVleet,Starting,,1.0,,,1.0
 401910064,LAL,905113969,Cameron Carr,Active,,1.0,,,
 401910064,LAL,905105817,Carson Cooper,Active,,1.0,,,
-401910064,LAL,1629029,Luka Doncic,Active,,1.0,,,
+401910064,LAL,1629029,Luka Doncic,Starting,,1.0,,,1.0
 401910064,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
 401910064,LAL,1630702,Jaden Hardy,Active,,1.0,,,
 401910064,LAL,904683774,Bronny James,Out,GLeague-OnAssignment,0.0,,,
 401910064,LAL,904433599,Arthur Kaluma,Active,,1.0,,,
-401910064,LAL,1631117,Walker Kessler,Active,,1.0,,,
-401910064,LAL,1631222,Jake LaRavia,Active,,1.0,,,
+401910064,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
+401910064,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
 401910064,LAL,1626172,Kevon Looney,Active,,1.0,,,
 401910064,LAL,1630572,Sandro Mamukelashvili,Active,,1.0,,,
 401910064,LAL,1643024,Chris Manon,Active,,1.0,,,
 401910064,LAL,905114350,AK Okereke,Active,,1.0,,,
-401910064,LAL,1630559,Austin Reaves,Active,,1.0,,,
+401910064,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
 401910064,LAL,1629012,Collin Sexton,Active,,1.0,,,
 401910064,LAL,1642876,Adou Thiero,Active,,1.0,,,
-401910064,LAL,1629680,Matisse Thybulle,Active,,1.0,,,
+401910064,LAL,1629680,Matisse Thybulle,Starting,,1.0,,,1.0
 401910064,LAL,1629020,Jarred Vanderbilt,Active,,1.0,,,
 401910064,LAL,1630533,Ziaire Williams,Active,,1.0,,,
 401910065,DAL,1630583,Santi Aldama,,,1.0,,,
@@ -204,7 +204,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910066,SAS,905107968,Ja'Kobi Gillespie,,,1.0,,,
 401910066,SAS,1642844,Dylan Harper,Out,,0.0,Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.,,
 401910066,SAS,202699,Tobias Harris,Out,Injury/Illness-LeftCalfStrain,0.0,"Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action ""soon,"" NBA reporter Matthew Tynan reports.",,
-401910066,SAS,1629640,Keldon Johnson,Questionable,Injury/Illness-LeftKneeSoreness,0.55,Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.,,
+401910066,SAS,1629640,Keldon Johnson,Available,-,1.0,Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.,,
 401910066,SAS,1642357,David Jones Garcia,,,1.0,,,
 401910066,SAS,1628436,Luke Kornet,,,1.0,,,
 401910066,SAS,1629162,Jordan McLaughlin,,,1.0,,,
