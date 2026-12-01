@@ -68,27 +68,27 @@ LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pra,2,0.6857,0.541,1.85,
 LAC @ PHX,Jalen Green stl under 1.5 + Darius Garland 10+ pts,2,0.7189,0.599,1.67,1.75,1.54,-0.079,0.999,1.50-1.65
 LAC @ PHX,Jalen Green stl under 1.5 + Max Strus 5+ pa,2,0.7047,0.5925,1.69,1.77,1.55,-0.0793,1.001,1.50-1.65
 LAC @ PHX,Jalen Green stl under 1.5 + Derrick Jones Jr. 5+ pa,2,0.6927,0.5802,1.72,1.81,1.59,-0.0799,0.999,1.50-1.65
-MIN @ POR,Sidy Cissoko 11+ pa + Scoot Henderson 15+ pra,2,0.5937,0.4159,2.4,2.52,2.47,0.029,1.015,2.10-2.50
-MIN @ POR,Scoot Henderson 20+ pra + Sidy Cissoko 10+ pra,2,0.6654,0.434,2.3,2.42,2.34,0.0149,1.008,2.10-2.50
-MIN @ POR,Scoot Henderson 20+ pra + Donovan Clingan 10+ pa,2,0.6269,0.4171,2.4,2.52,2.42,0.0108,1.01,2.10-2.50
-MIN @ POR,Sidy Cissoko 11+ pa + Donovan Clingan 15+ pr,2,0.6168,0.4806,2.08,2.18,2.05,-0.015,1.006,1.85-2.10
-MIN @ POR,Sidy Cissoko 11+ pa + Toumani Camara 10+ pra,2,0.6215,0.4848,2.06,2.17,2.03,-0.0167,1.005,1.85-2.10
-MIN @ POR,Scoot Henderson 13+ pts + Toumani Camara 10+ pr,2,0.6805,0.4844,2.06,2.17,2.03,-0.0173,1.006,1.85-2.10
+MIN @ POR,Sidy Cissoko 15+ pra + Jrue Holiday 20+ pra,2,0.584,0.4158,2.41,2.53,2.48,0.0317,1.016,2.10-2.50
+MIN @ POR,Sidy Cissoko 15+ pra + Scoot Henderson 10+ pa,2,0.6423,0.4634,2.16,2.27,2.2,0.0207,1.009,2.10-2.50
+MIN @ POR,Sidy Cissoko 15+ pra + Donovan Clingan 10+ pa,2,0.5873,0.4282,2.34,2.45,2.38,0.0181,1.01,2.10-2.50
+MIN @ POR,Sidy Cissoko 15+ pra + Donovan Clingan 15+ pr,2,0.637,0.4791,2.09,2.19,2.1,0.0041,1.006,1.85-2.10
+MIN @ POR,Sidy Cissoko 15+ pra + Scoot Henderson 10+ pra,2,0.6609,0.4934,2.03,2.13,2.03,0.0035,1.003,1.85-2.10
+MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 15+ pra,2,0.6933,0.4768,2.1,2.2,2.09,-0.0055,1.005,1.85-2.10
 MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pr,2,0.7302,0.5337,1.87,1.97,1.82,-0.0294,1.005,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pa + Toumani Camara 10+ pra,2,0.7569,0.5588,1.79,1.88,1.73,-0.0352,1.002,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pa + Donovan Clingan 1+ blk,2,0.7217,0.529,1.89,1.98,1.82,-0.0355,1.0,1.65-1.85
-MIN @ POR,Scoot Henderson 15+ pra + Sidy Cissoko 10+ pra + Donovan Clingan 15+ pr,3,0.7924,0.5575,1.79,1.88,1.63,-0.0886,1.003,1.50-1.65
-MIN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 10+ pa + Donovan Clingan 10+ pa,3,0.7687,0.5592,1.79,1.88,1.61,-0.0971,1.006,1.50-1.65
-MIN @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 10+ pa + Toumani Camara 10+ pr,3,0.7436,0.5591,1.79,1.88,1.6,-0.1047,1.008,1.50-1.65
-UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 4+ ast,2,0.5967,0.471,2.12,2.23,2.02,-0.0509,1.008,1.85-2.10
-UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5638,0.3936,2.54,2.67,2.41,-0.0533,1.037,2.10-2.50
-UTA @ GSW,Darryn Peterson 8+ ra + Ace Bailey 10+ pts,2,0.5496,0.4447,2.25,2.36,2.12,-0.0552,1.011,2.10-2.50
-UTA @ GSW,Darryn Peterson 8+ ra + Ace Bailey 15+ pr,2,0.5421,0.4375,2.29,2.4,2.16,-0.0561,1.009,2.10-2.50
-UTA @ GSW,Darryn Peterson 4+ ast + Keyonte George 4+ ast,2,0.565,0.4544,2.2,2.31,2.07,-0.0601,1.006,1.85-2.10
-UTA @ GSW,Darryn Peterson 8+ ra + Yaxel Lendeborg 1+ 3pm,2,0.5548,0.4475,2.23,2.35,2.09,-0.0626,1.002,1.85-2.10
-UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 1+ 3pm,2,0.6213,0.5055,1.98,2.08,1.85,-0.0651,1.002,1.65-1.85
-UTA @ GSW,Darryn Peterson 8+ ra + Yaxel Lendeborg 4+ reb,2,0.6177,0.5088,1.97,2.06,1.83,-0.0674,1.003,1.65-1.85
-UTA @ GSW,Darryn Peterson 8+ ra + Yaxel Lendeborg 20+ pra,2,0.6257,0.5173,1.93,2.03,1.8,-0.0703,1.001,1.65-1.85
-UTA @ GSW,GSW win + Yaxel Lendeborg 20+ pra,2,0.6183,0.5571,1.8,1.88,1.65,-0.0817,1.008,1.50-1.65
-UTA @ GSW,Charles Bassey 1+ blk + Brice Sensabaugh 10+ pra,2,0.658,0.5621,1.78,1.87,1.63,-0.082,1.003,1.50-1.65
-UTA @ GSW,Charles Bassey 1+ blk + Keyonte George 1+ 3pm,2,0.6867,0.5833,1.71,1.8,1.57,-0.0823,1.001,1.50-1.65
+MIN @ POR,Scoot Henderson 15+ pa + Ayo Dosunmu 15+ pr,2,0.7247,0.5335,1.87,1.97,1.81,-0.0357,1.001,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pa + Donovan Clingan 15+ pr,2,0.7491,0.5524,1.81,1.9,1.74,-0.0364,1.001,1.65-1.85
+MIN @ POR,Scoot Henderson 15+ pra + Donovan Clingan 10+ pa + Jrue Holiday 15+ pra,3,0.7641,0.5517,1.81,1.9,1.65,-0.0919,1.008,1.50-1.65
+MIN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 10+ pa + Donovan Clingan 10+ pa,3,0.7687,0.5632,1.78,1.86,1.6,-0.0992,1.006,1.50-1.65
+MIN @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 10+ pa + Toumani Camara 10+ pr,3,0.7436,0.5631,1.78,1.86,1.59,-0.1068,1.008,1.50-1.65
+UTA @ GSW,Josh Green 3pm under 1.5 + GSW win,2,0.5412,0.427,2.34,2.46,2.27,-0.0287,1.023,2.10-2.50
+UTA @ GSW,Darryn Peterson 8+ ra + Josh Green 3pm under 1.5,2,0.5387,0.39,2.56,2.69,2.48,-0.0328,0.998,2.10-2.50
+UTA @ GSW,Josh Green 3pm under 1.5 + Draymond Green 5+ ast,2,0.5355,0.3989,2.51,2.63,2.4,-0.042,0.999,2.10-2.50
+UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 4+ ast,2,0.5967,0.4718,2.12,2.23,2.01,-0.0514,1.008,1.85-2.10
+UTA @ GSW,Darryn Peterson 4+ ast + Keyonte George 4+ ast,2,0.565,0.4516,2.21,2.33,2.09,-0.0581,1.006,1.85-2.10
+UTA @ GSW,Keyonte George 6+ ast + Ace Bailey 10+ pts,2,0.5426,0.448,2.23,2.34,2.1,-0.0614,1.013,1.85-2.10
+UTA @ GSW,Darryn Peterson 8+ ra + Brice Sensabaugh 5+ pa,2,0.6473,0.527,1.9,1.99,1.77,-0.0651,1.002,1.65-1.85
+UTA @ GSW,Darryn Peterson 8+ ra + Yaxel Lendeborg 4+ reb,2,0.6177,0.5081,1.97,2.07,1.84,-0.0671,1.003,1.65-1.85
+UTA @ GSW,Josh Green 3pm under 1.5 + Yaxel Lendeborg 1+ 3pm,2,0.6673,0.5385,1.86,1.95,1.73,-0.0673,1.0,1.65-1.85
+UTA @ GSW,Josh Green 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.7023,0.5722,1.75,1.83,1.62,-0.0716,0.999,1.50-1.65
+UTA @ GSW,Josh Green 3pm under 1.5 + Keyonte George 1+ 3pm,2,0.746,0.6088,1.64,1.72,1.52,-0.0719,0.999,1.50-1.65
+UTA @ GSW,Josh Green 3pm under 1.5 + Yaxel Lendeborg 4+ reb,2,0.7407,0.6114,1.64,1.72,1.51,-0.0754,0.998,1.50-1.65
