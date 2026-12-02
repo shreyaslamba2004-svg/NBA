@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ DET,DET win + Duncan Robinson 10+ pa,2,0.5729,0.5569,1.8,1.89,1.97,0.0964,1.019,1.85-2.10
-MEM @ DET,DET win + Duncan Robinson 10+ pr,2,0.5688,0.5592,1.79,1.88,1.95,0.0917,1.018,1.85-2.10
-MEM @ DET,DET win + Daniss Jenkins 10+ pts,2,0.5415,0.5678,1.76,1.85,1.89,0.0752,1.023,1.85-2.10
-MEM @ DET,DET win + John Collins 10+ pra,2,0.6141,0.6315,1.58,1.66,1.69,0.066,1.008,1.65-1.85
-MEM @ DET,DET win + Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,3,0.4775,0.4399,2.27,2.39,2.41,0.0621,1.04,2.10-2.50
-MEM @ DET,DET win + Duncan Robinson 10+ pa + Daniss Jenkins 10+ pts,3,0.4825,0.4537,2.2,2.31,2.34,0.0603,1.045,2.10-2.50
-MEM @ DET,DET win + Duncan Robinson 10+ pr + Ausar Thompson 4+ ast,3,0.4746,0.4423,2.26,2.37,2.39,0.0588,1.041,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pa,2,0.5729,0.5572,1.79,1.88,1.97,0.0962,1.019,1.85-2.10
+MEM @ DET,DET win + Duncan Robinson 10+ pr,2,0.5688,0.5586,1.79,1.88,1.96,0.0922,1.018,1.85-2.10
+MEM @ DET,DET win + Daniss Jenkins 10+ pts,2,0.5415,0.5648,1.77,1.86,1.91,0.0769,1.023,1.85-2.10
+MEM @ DET,DET win + John Collins 10+ pra,2,0.6141,0.6312,1.58,1.66,1.69,0.0662,1.008,1.65-1.85
+MEM @ DET,DET win + Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,3,0.4775,0.4402,2.27,2.39,2.41,0.0619,1.04,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pa + Daniss Jenkins 10+ pts,3,0.4825,0.4516,2.21,2.33,2.35,0.0618,1.045,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pr + Daniss Jenkins 10+ pts,3,0.4803,0.4538,2.2,2.31,2.34,0.0606,1.047,2.10-2.50
+MEM @ DET,DET win + Ausar Thompson 10+ pa,2,0.5992,0.6323,1.58,1.66,1.68,0.0602,1.01,1.65-1.85
 MEM @ DET,DET win + Duncan Robinson 1+ 3pm,2,0.6072,0.6329,1.58,1.66,1.67,0.0577,1.004,1.65-1.85
-MEM @ DET,DET win + Ausar Thompson 4+ reb,2,0.5956,0.6277,1.59,1.67,1.67,0.049,0.999,1.65-1.85
-MEM @ DET,Ausar Thompson 4+ ast + John Collins 4+ reb,2,0.6517,0.5966,1.68,1.76,1.5,-0.1025,1.002,1.50-1.65
-MEM @ DET,Duncan Robinson 10+ pr + Daniss Jenkins 1+ 3pm + Cedric Coward 10+ pts,3,0.6226,0.5232,1.91,2.01,1.65,-0.1384,1.003,1.50-1.65
-MEM @ DET,Ausar Thompson 4+ ast + John Collins 10+ pra + Daniss Jenkins 10+ pts,3,0.6405,0.5571,1.8,1.88,1.54,-0.142,1.01,1.50-1.65
+MEM @ DET,John Collins 10+ pra + Ausar Thompson 4+ ast + Daniss Jenkins 10+ pts,3,0.6405,0.5538,1.81,1.9,1.55,-0.1405,1.01,1.50-1.65
+MEM @ DET,John Collins 10+ pra + Ausar Thompson 4+ ast + Daniss Jenkins 1+ 3pm,3,0.6628,0.5677,1.76,1.85,1.51,-0.1441,1.003,1.50-1.65
+MEM @ DET,Ausar Thompson 4+ ast + Duncan Robinson 1+ 3pm + Daniss Jenkins 10+ pts,3,0.635,0.5567,1.8,1.89,1.54,-0.1451,1.009,1.50-1.65
 DEN @ PHI,DEN win + Jamal Murray 5+ ast,2,0.4621,0.4125,2.42,2.55,2.37,-0.0223,1.031,2.10-2.50
 DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jabari Walker 4+ reb,2,0.6041,0.4474,2.24,2.35,2.15,-0.0362,1.002,2.10-2.50
 DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jabari Walker 5+ pa,2,0.6614,0.487,2.05,2.16,1.98,-0.0372,0.999,1.85-2.10
@@ -38,7 +38,7 @@ CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.7167,0.585
 ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 4+ reb,2,0.5906,0.415,2.41,2.53,2.35,-0.0253,0.996,2.10-2.50
 ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pr,2,0.6664,0.4782,2.09,2.2,2.03,-0.0302,0.998,1.85-2.10
 ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 5+ pa,2,0.7043,0.515,1.94,2.04,1.88,-0.0344,0.999,1.85-2.10
-ORL @ DAL,Max Christie 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6394,0.469,2.13,2.24,2.06,-0.0352,0.999,1.85-2.10
+ORL @ DAL,Max Christie 3pm under 1.5 + Anthony Black 10+ pra,2,0.7008,0.5162,1.94,2.03,1.87,-0.0364,0.999,1.85-2.10
 ORL @ DAL,Max Christie 3pm under 1.5 + Jalen Suggs 1+ 3pm,2,0.6082,0.4497,2.22,2.34,2.14,-0.0373,0.999,2.10-2.50
 ORL @ DAL,DAL -1.5 + Naji Marshall 10+ pra,2,0.3957,0.4157,2.41,2.53,2.31,-0.0389,1.019,2.10-2.50
 ORL @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 10+ pr,2,0.6461,0.5235,1.91,2.01,1.77,-0.0713,0.998,1.65-1.85
@@ -95,27 +95,15 @@ SAC @ PHX,PHX win + Dillon Brooks 15+ pr,2,0.6049,0.5825,1.72,1.8,1.61,-0.0594,1
 SAC @ PHX,PHX win + Precious Achiuwa 10+ pra,2,0.6939,0.6204,1.61,1.69,1.52,-0.0598,0.993,1.50-1.65
 SAC @ PHX,Collin Gillespie 3pm under 2.5 + Precious Achiuwa 5+ pa,2,0.652,0.5148,1.94,2.04,1.82,-0.0639,0.998,1.65-1.85
 SAC @ PHX,Collin Gillespie 3pm under 2.5 + Keegan Murray 10+ pra,2,0.6577,0.5462,1.83,1.92,1.69,-0.0764,1.0,1.65-1.85
-MIN @ LAC,MIN win + Rui Hachimura 3pm under 2.5,2,0.3853,0.4278,2.34,2.45,2.33,-0.0048,1.03,2.10-2.50
-MIN @ LAC,MIN win + Trey Lyles 5+ pa,2,0.4327,0.5204,1.92,2.02,1.85,-0.0383,1.022,1.65-1.85
-MIN @ LAC,MIN win + Jaden McDaniels 15+ pa,2,0.4238,0.5247,1.91,2.0,1.83,-0.0389,1.03,1.65-1.85
-MIN @ LAC,MIN win + Jaden McDaniels 20+ pra,2,0.4238,0.5256,1.9,2.0,1.82,-0.0412,1.028,1.65-1.85
-MIN @ LAC,Rui Hachimura pra under 22.5 + Trey Lyles 5+ pa,2,0.5825,0.4401,2.27,2.39,2.16,-0.0497,0.997,2.10-2.50
-MIN @ LAC,Brook Lopez reb under 4.5 + Trey Lyles 5+ pa,2,0.5214,0.3934,2.54,2.67,2.41,-0.0514,0.995,2.10-2.50
-MIN @ LAC,Rui Hachimura ra under 7.5 + Trey Lyles 5+ pa,2,0.5939,0.4583,2.18,2.29,2.06,-0.0547,0.999,1.85-2.10
-MIN @ LAC,Rui Hachimura pra under 22.5 + Derrick Jones Jr. 5+ pa,2,0.6021,0.4637,2.16,2.26,2.04,-0.0556,0.997,1.85-2.10
-MIN @ LAC,Rui Hachimura pra under 22.5 + Trey Lyles 5+ pr,2,0.65,0.5018,1.99,2.09,1.88,-0.0557,0.997,1.85-2.10
-MIN @ LAC,MIN win + Trey Lyles 5+ pr,2,0.473,0.5813,1.72,1.81,1.61,-0.0638,1.001,1.50-1.65
-MIN @ LAC,MIN win + Bones Hyland 10+ pra,2,0.4684,0.5885,1.7,1.78,1.59,-0.066,1.005,1.50-1.65
-MIN @ LAC,Rui Hachimura 3pm under 2.5 + Trey Lyles 5+ pr,2,0.7338,0.5903,1.69,1.78,1.58,-0.068,0.999,1.50-1.65
 IND @ ATL,ATL -6.5 + Luguentz Dort 10+ pra,2,0.488,0.4013,2.49,2.62,2.41,-0.0344,1.017,2.10-2.50
 IND @ ATL,ATL -6.5 + Dyson Daniels 10+ pa,2,0.5168,0.4497,2.22,2.33,2.12,-0.0467,1.021,2.10-2.50
-IND @ ATL,ATL -6.5 + Jalen Johnson 4+ ast,2,0.496,0.4268,2.34,2.46,2.22,-0.0529,1.011,2.10-2.50
+IND @ ATL,ATL -6.5 + Jalen Johnson 4+ ast,2,0.496,0.4277,2.34,2.46,2.21,-0.0534,1.011,2.10-2.50
 IND @ ATL,ATL -6.5 + Dyson Daniels 15+ pra,2,0.528,0.4593,2.18,2.29,2.05,-0.0566,1.011,1.85-2.10
 IND @ ATL,ATL -6.5 + Dyson Daniels 10+ pr,2,0.5338,0.462,2.16,2.27,2.04,-0.0574,1.008,1.85-2.10
 IND @ ATL,ATL win + Luguentz Dort 10+ pra,2,0.6343,0.5335,1.87,1.97,1.76,-0.0597,1.01,1.65-1.85
-IND @ ATL,Pascal Siakam 4+ ast + Andrew Nembhard 15+ pra,2,0.5515,0.4663,2.14,2.25,1.99,-0.0715,1.005,1.85-2.10
-IND @ ATL,ATL win + Jalen Johnson 4+ ast,2,0.648,0.5704,1.75,1.84,1.63,-0.0729,1.01,1.50-1.65
+IND @ ATL,Pascal Siakam 4+ ast + Andrew Nembhard 15+ pra,2,0.5515,0.466,2.15,2.25,1.99,-0.0714,1.005,1.85-2.10
 IND @ ATL,Onyeka Okongwu blk under 1.5 + Luguentz Dort 10+ pra,2,0.6453,0.5266,1.9,1.99,1.76,-0.0732,0.999,1.65-1.85
+IND @ ATL,ATL win + Jalen Johnson 4+ ast,2,0.648,0.5715,1.75,1.84,1.62,-0.0735,1.01,1.50-1.65
 IND @ ATL,ATL win + Dyson Daniels 10+ pa,2,0.6705,0.5967,1.68,1.76,1.55,-0.0735,1.013,1.50-1.65
 IND @ ATL,Nickeil Alexander-Walker 6+ ra + Dyson Daniels 10+ pr,2,0.6094,0.5148,1.94,2.04,1.79,-0.0768,1.004,1.65-1.85
 IND @ ATL,ATL win + Dyson Daniels 15+ pra,2,0.6877,0.612,1.63,1.72,1.5,-0.0795,1.006,1.50-1.65
