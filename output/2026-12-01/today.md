@@ -1,6 +1,6 @@
 # NBA model · Tue 01 Dec 2026 (US date)
 
-Updated **Wed 02 Dec, 11:30 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 02 Dec, 11:35 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -29,9 +29,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Draymond Green AST over 9.5 (10+) | UTA @ GSW | draftkings | 16.20 | 14.03 | 8.31 | 12.0% | 5.8% | 7.1% | +15.6% | +95.0% | 0.3% |
 | Alperen Sengun PTS over 34.5 (35+) | TOR @ HOU | draftkings | 22.00 | 19.08 | 11.36 | 8.8% | 4.2% | 5.2% | +15.3% | +93.7% | 0.2% |
 | Scottie Barnes AST over 9.5 (10+) | TOR @ HOU | draftkings | 13.40 | 11.71 | 7.07 | 14.1% | 7.0% | 8.5% | +14.4% | +89.5% | 0.3% |
-| Jalen Brunson PR over 49.5 (50+) | NYK @ CHI | draftkings | 25.00 | 21.88 | 13.21 | 7.6% | 3.7% | 4.6% | +14.3% | +89.2% | 0.1% |
 | Tre Jones AST over 7.5 (8+) | NYK @ CHI | draftkings | 7.60 | 6.81 | 4.30 | 23.3% | 12.3% | 14.7% | +11.6% | +76.9% | 0.4% |
-| Jalen Brunson PR over 44.5 (45+) | NYK @ CHI | draftkings | 13.00 | 11.70 | 7.46 | 13.4% | 7.2% | 8.6% | +11.1% | +74.4% | 0.2% |
 | Tre Jones AST over 9.5 (10+) | NYK @ CHI | draftkings | 18.80 | 16.95 | 10.85 | 9.2% | 5.0% | 5.9% | +10.8% | +73.2% | 0.1% |
 | Donovan Clingan AST over 5.5 (6+) | MIN @ POR | draftkings | 19.00 | 17.33 | 11.32 | 8.8% | 4.9% | 5.8% | +9.7% | +67.8% | 0.1% |
 | Alperen Sengun PA over 44.5 (45+) | TOR @ HOU | draftkings | 26.00 | 23.75 | 15.60 | 6.4% | 3.6% | 4.2% | +9.4% | +66.6% | 0.1% |
@@ -45,7 +43,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Giannis Antetokounmpo PTS over 49.5 (50+) | ATL @ MIA | draftkings | 28.00 | 26.25 | 18.21 | 5.5% | 3.3% | 3.8% | +6.6% | +53.7% | 0.1% |
 | Ayo Dosunmu PTS over 34.5 (35+) | MIN @ POR | draftkings | 20.40 | 19.19 | 13.37 | 7.5% | 4.6% | 5.2% | +6.3% | +52.6% | 0.1% |
 | Charles Bassey BLK over 3.5 (4+) | UTA @ GSW | draftkings | 20.40 | 19.19 | 13.43 | 7.4% | 4.6% | 5.2% | +6.2% | +51.9% | 0.1% |
-| Khaman Maluach 3PM over 0.5 (1+) | LAC @ PHX | draftkings | 14.20 | 13.40 | 10.71 | 9.3% | 6.9% | 7.5% | +6.0% | +32.6% | 0.1% |
 | Ayo Dosunmu PRA over 44.5 (45+) | MIN @ POR | draftkings | 18.00 | 17.04 | 12.03 | 8.3% | 5.2% | 5.9% | +5.7% | +49.7% | 0.1% |
 | Alperen Sengun PRA over 54.5 (55+) | TOR @ HOU | draftkings | 21.00 | 19.92 | 14.13 | 7.1% | 4.5% | 5.0% | +5.5% | +48.6% | 0.1% |
 | Alperen Sengun PRA over 49.5 (50+) | TOR @ HOU | draftkings | 11.00 | 10.47 | 7.49 | 13.4% | 8.5% | 9.6% | +5.1% | +46.8% | 0.1% |
@@ -271,7 +268,7 @@ Out: Mark Williams (PHX), Bradley Beal (LAC), Yanic Konan Niederhauser (LAC)
 | Oso Ighodaro | 99% | 25.2<br><sub>27,30,20,33,27</sub> | 7.1<br><sub>3,7,13,5,10</sub> | 7.5 · –<br><sub>o 47% · u 53%</sub> | 5.8<br><sub>7,4,2,5,6</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 3.3<br><sub>3,1,2,7,5</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.8 | 0.7 | 1.3 | 16.3 |
 | Collin Gillespie | 99% | 25.2<br><sub>27,30,22,30,28</sub> | 10.7<br><sub>16,18,5,14,10</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 3.5<br><sub>4,3,4,9,6</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 3.9<br><sub>5,3,2,3,5</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 1.9<br><sub>3,3,0,2,2</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.1 | 0.1 | 1.3 | 18.1 |
 | Jordan Goodwin | 99% | 20.0<br><sub>28,18,17,25,22</sub> | 8.0<br><sub>5,6,11,8,13</sub> | 8.5 · –<br><sub>o 46% · u 54%</sub> | 4.2<br><sub>9,2,5,4,4</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>4,2,0,5,3</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2<br><sub>1,2,2,2,3</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 1.1 | 0.2 | 0.7 | 14.6 |
-| Khaman Maluach | 99% | 17.4<br><sub>18,16,25,15,21</sub> | 7.1<br><sub>9,8,12,6,7</sub> | 6.5 · –<br><sub>o 52% · u 48%</sub> | 5.5<br><sub>6,6,6,4,7</sub> | 5.5<br><sub>o 49% · u 51%</sub> | 0.6<br><sub>1,0,0,0,0</sub> |  | 0.1<br><sub>0,0,0,0,0</sub> | 0.5<br><sub>o 7% · u 93%</sub> | 0.3 | 0.9 | 1.0 | 13.3 |
+| Khaman Maluach | 99% | 17.4<br><sub>18,16,25,15,21</sub> | 7.1<br><sub>9,8,12,6,7</sub> | 6.5 · –<br><sub>o 52% · u 48%</sub> | 5.5<br><sub>6,6,6,4,7</sub> | 5.5<br><sub>o 49% · u 51%</sub> | 0.6<br><sub>1,0,0,0,0</sub> |  | 0.1<br><sub>0,0,0,0,0</sub> | 0.5<br><sub>o 9% · u 91%</sub> | 0.3 | 0.9 | 1.0 | 13.3 |
 | Luke Kennard | 99% | 15.0<br><sub>15,14,19,11,14</sub> | 5.8<br><sub>5,4,8,6,0</sub> |  | 1.6<br><sub>0,1,1,2,0</sub> |  | 1.5<br><sub>0,2,2,1,1</sub> |  | 0.8<br><sub>1,0,1,2,0</sub> |  | 0.4 | 0.1 | 0.6 | 8.9 |
 | Ryan Dunn | 99% | 12.8<br><sub>9,9,10,12,11</sub> | 3.7<br><sub>0,3,0,9,0</sub> |  | 3.1<br><sub>5,2,2,5,2</sub> |  | 0.9<br><sub>0,0,1,2,2</sub> |  | 0.3<br><sub>0,1,0,2,0</sub> |  | 0.5 | 0.3 | 0.5 | 7.8 |
 | Pat Spencer | 38% | 7.0<br><sub>-,-,-,-,-</sub> | 2.5<br><sub>-,-,-,-,-</sub> |  | 0.9<br><sub>-,-,-,-,-</sub> |  | 1.3<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.1 | 0.5 | 4.7 |
