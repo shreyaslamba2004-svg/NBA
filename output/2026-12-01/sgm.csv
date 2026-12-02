@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-TOR @ HOU,Reed Sheppard pts under 10.5 + Jamal Shead 5+ pr,2,0.5375,0.416,2.4,2.52,2.4,-0.0023,1.007,2.10-2.50
-TOR @ HOU,Reed Sheppard pts under 10.5 + Scottie Barnes 4+ ast,2,0.5254,0.3992,2.51,2.63,2.49,-0.006,0.997,2.10-2.50
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Scottie Barnes 4+ ast,2,0.6475,0.4453,2.25,2.36,2.22,-0.0127,1.002,2.10-2.50
-TOR @ HOU,Reed Sheppard pts under 10.5 + Alperen Sengun 20+ pra,2,0.6001,0.4819,2.07,2.18,2.03,-0.022,0.998,1.85-2.10
-TOR @ HOU,Reed Sheppard pts under 10.5 + Alperen Sengun 10+ pts,2,0.5856,0.4711,2.12,2.23,2.07,-0.0234,0.997,1.85-2.10
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Jabari Smith Jr. 4+ reb,2,0.6562,0.4706,2.13,2.23,2.07,-0.0267,1.001,1.85-2.10
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 20+ pra,2,0.7355,0.5348,1.87,1.96,1.81,-0.0339,0.997,1.65-1.85
-TOR @ HOU,Reed Sheppard 3pm under 2.5 + Alperen Sengun 10+ pts,2,0.7179,0.5228,1.91,2.01,1.85,-0.0352,0.996,1.65-1.85
-TOR @ HOU,Reed Sheppard pr under 13.5 + Alperen Sengun 20+ pra,2,0.6483,0.512,1.95,2.05,1.83,-0.063,0.998,1.65-1.85
-TOR @ HOU,Allen Graves 3pm under 1.5 + Alperen Sengun 10+ pts,2,0.7048,0.5734,1.74,1.83,1.62,-0.0682,1.002,1.50-1.65
-TOR @ HOU,Scottie Barnes 4+ ast + Jabari Smith Jr. 15+ pr,2,0.73,0.5901,1.69,1.78,1.58,-0.0685,1.001,1.50-1.65
-TOR @ HOU,Scottie Barnes 4+ ast + Jamal Shead 5+ pr,2,0.738,0.5998,1.67,1.75,1.55,-0.069,1.002,1.50-1.65
 LAC @ PHX,Brandon Ingram pts under 18.5 + Jalen Green 1+ 3pm,2,0.552,0.4237,2.36,2.48,2.32,-0.0188,1.001,2.10-2.50
 LAC @ PHX,Brandon Ingram pts under 18.5 + Devin Booker 4+ ast,2,0.5456,0.4296,2.33,2.44,2.27,-0.0244,1.003,2.10-2.50
 LAC @ PHX,Brandon Ingram pts under 18.5 + Dillon Brooks 1+ 3pm,2,0.5548,0.4355,2.3,2.41,2.24,-0.0261,1.0,2.10-2.50
@@ -26,24 +14,24 @@ LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Darius Garland 10+ pts,3,0
 MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 20+ pra,2,0.6224,0.4204,2.38,2.5,2.4,0.0077,1.014,2.10-2.50
 MIN @ POR,Scoot Henderson 6+ ra + Jrue Holiday 20+ pra,2,0.6118,0.4155,2.41,2.53,2.42,0.0042,1.013,2.10-2.50
 MIN @ POR,Scoot Henderson 17+ pa + Jrue Holiday 20+ pra,2,0.6057,0.4133,2.42,2.54,2.43,0.0029,1.016,2.10-2.50
+MIN @ POR,Scoot Henderson 3+ ast + Jrue Holiday 15+ pra,2,0.6493,0.4706,2.12,2.23,2.08,-0.0231,1.004,1.85-2.10
 MIN @ POR,Scoot Henderson 20+ pra + Donovan Clingan 1+ blk,2,0.6521,0.4688,2.13,2.24,2.08,-0.0255,1.0,1.85-2.10
 MIN @ POR,Scoot Henderson 20+ pra + Ayo Dosunmu 15+ pr,2,0.6553,0.4747,2.11,2.21,2.05,-0.0259,1.002,1.85-2.10
-MIN @ POR,Scoot Henderson 3+ ast + Jrue Holiday 15+ pra,2,0.6493,0.4683,2.14,2.24,2.08,-0.0279,1.004,1.85-2.10
-MIN @ POR,Scoot Henderson 3+ reb + Ayo Dosunmu 15+ pr,2,0.6434,0.5173,1.93,2.03,1.82,-0.0597,1.003,1.65-1.85
-MIN @ POR,Scoot Henderson 3+ reb + Donovan Clingan 1+ blk,2,0.639,0.51,1.96,2.06,1.84,-0.061,0.999,1.65-1.85
-MIN @ POR,Scoot Henderson 3+ reb + Ayo Dosunmu 10+ pts,2,0.6621,0.5364,1.86,1.96,1.75,-0.0627,1.001,1.65-1.85
-MIN @ POR,Scoot Henderson 1+ 3pm + Jrue Holiday 15+ pra + Rudy Gobert 15+ pr,3,0.7026,0.5718,1.75,1.84,1.52,-0.1288,1.005,1.50-1.65
-MIN @ POR,Scoot Henderson 1+ 3pm + Donovan Clingan 1+ blk + Rudy Gobert 15+ pr,3,0.6609,0.5415,1.85,1.94,1.6,-0.1339,1.001,1.50-1.65
-MIN @ POR,Scoot Henderson 1+ 3pm + Ayo Dosunmu 15+ pr + Rudy Gobert 15+ pr,3,0.6644,0.5484,1.82,1.91,1.58,-0.134,1.003,1.50-1.65
+MIN @ POR,Scoot Henderson 3+ reb + Ayo Dosunmu 15+ pr,2,0.6434,0.5178,1.93,2.03,1.82,-0.0588,1.003,1.65-1.85
+MIN @ POR,Scoot Henderson 3+ reb + Donovan Clingan 1+ blk,2,0.639,0.5105,1.96,2.06,1.84,-0.0601,0.999,1.65-1.85
+MIN @ POR,Scoot Henderson 3+ reb + Ayo Dosunmu 10+ pts,2,0.6621,0.5368,1.86,1.96,1.75,-0.0618,1.001,1.65-1.85
+MIN @ POR,Scoot Henderson 1+ 3pm + Jrue Holiday 15+ pra + Rudy Gobert 15+ pr,3,0.7026,0.5698,1.75,1.84,1.53,-0.1279,1.005,1.50-1.65
+MIN @ POR,Scoot Henderson 1+ 3pm + Donovan Clingan 1+ blk + Rudy Gobert 15+ pr,3,0.6609,0.5396,1.85,1.95,1.61,-0.133,1.001,1.50-1.65
+MIN @ POR,Scoot Henderson 1+ 3pm + Ayo Dosunmu 15+ pr + Rudy Gobert 15+ pr,3,0.6644,0.5465,1.83,1.92,1.59,-0.1331,1.003,1.50-1.65
 UTA @ GSW,Josh Green 3pm under 1.5 + GSW win,2,0.5412,0.439,2.28,2.39,2.22,-0.0237,1.023,2.10-2.50
-UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5638,0.3955,2.53,2.65,2.45,-0.0304,1.037,2.10-2.50
+UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5638,0.3978,2.51,2.64,2.43,-0.032,1.037,2.10-2.50
 UTA @ GSW,game over 216.5 + Ace Bailey 10+ pts,2,0.5692,0.3998,2.5,2.63,2.42,-0.0331,1.035,2.10-2.50
-UTA @ GSW,game over 216.5 + Yaxel Lendeborg 20+ pra,2,0.6429,0.4612,2.17,2.28,2.05,-0.0561,1.016,1.85-2.10
-UTA @ GSW,Draymond Green 11+ pa + Yaxel Lendeborg 20+ pra,2,0.5862,0.4757,2.1,2.21,1.98,-0.0568,1.006,1.85-2.10
-UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 4+ ast,2,0.5967,0.4801,2.08,2.19,1.96,-0.0579,1.008,1.85-2.10
-UTA @ GSW,Josh Green 3pm under 1.5 + Yaxel Lendeborg 1+ 3pm,2,0.6673,0.5399,1.85,1.94,1.73,-0.0681,1.0,1.65-1.85
-UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 1+ 3pm,2,0.6213,0.512,1.95,2.05,1.82,-0.0701,1.002,1.65-1.85
-UTA @ GSW,Darryn Peterson 8+ ra + Brice Sensabaugh 5+ pa,2,0.6473,0.5335,1.87,1.97,1.74,-0.0701,1.002,1.65-1.85
-UTA @ GSW,Josh Green 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.7023,0.5746,1.74,1.83,1.61,-0.0729,0.999,1.50-1.65
+UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 4+ ast,2,0.5967,0.4766,2.1,2.2,1.98,-0.0561,1.008,1.85-2.10
+UTA @ GSW,Darryn Peterson 8+ ra + Yaxel Lendeborg 1+ 3pm,2,0.5548,0.4466,2.24,2.35,2.1,-0.0637,1.002,1.85-2.10
+UTA @ GSW,Keyonte George 6+ ast + Ace Bailey 10+ pts,2,0.5426,0.4588,2.18,2.29,2.04,-0.0641,1.013,1.85-2.10
+UTA @ GSW,Darryn Peterson 8+ ra + Brice Sensabaugh 5+ pa,2,0.6473,0.5269,1.9,1.99,1.77,-0.0669,1.002,1.65-1.85
+UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 1+ 3pm,2,0.6213,0.506,1.98,2.08,1.84,-0.0671,1.002,1.65-1.85
+UTA @ GSW,Josh Green 3pm under 1.5 + Yaxel Lendeborg 1+ 3pm,2,0.6673,0.5401,1.85,1.94,1.73,-0.0682,1.0,1.65-1.85
+UTA @ GSW,Josh Green 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.7023,0.5739,1.74,1.83,1.62,-0.0725,0.999,1.50-1.65
 UTA @ GSW,Josh Green 3pm under 1.5 + Keyonte George 1+ 3pm,2,0.746,0.6109,1.64,1.72,1.52,-0.073,0.999,1.50-1.65
-UTA @ GSW,GSW win + Yaxel Lendeborg 20+ pra,2,0.6183,0.5699,1.75,1.84,1.62,-0.0755,1.008,1.50-1.65
+UTA @ GSW,Charles Bassey 1+ blk + Brice Sensabaugh 5+ pa,2,0.7156,0.6017,1.66,1.75,1.53,-0.0791,1.001,1.50-1.65
