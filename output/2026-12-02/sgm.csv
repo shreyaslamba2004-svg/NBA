@@ -1,0 +1,11 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+CHA @ BOS,BOS win + game under 206.5,2,0.3167,0.4207,2.38,2.5,2.18,-0.0808,1.003,2.10-2.50
+CHA @ BOS,BOS win + game over 206.5,2,0.4488,0.4045,2.47,2.6,2.26,-0.0851,0.998,2.10-2.50
+LAL @ NOP,LAL win + game under 229.5,2,0.3344,0.391,2.56,2.69,2.41,-0.056,1.029,2.10-2.50
+LAL @ NOP,LAL win + game over 229.5,2,0.4,0.3711,2.69,2.83,2.41,-0.1042,0.977,2.10-2.50
+BKN @ OKC,OKC win + game under 222.5,2,0.4482,0.4167,2.4,2.52,2.22,-0.076,1.007,2.10-2.50
+BKN @ OKC,OKC win + game over 222.5,2,0.3988,0.3965,2.52,2.65,2.3,-0.09,0.992,2.10-2.50
+SAC @ PHX,PHX win + game under 225.5,2,0.4624,0.3856,2.59,2.72,2.39,-0.0798,1.003,2.10-2.50
+SAC @ PHX,PHX win + game over 225.5,2,0.3658,0.3826,2.61,2.74,2.39,-0.0871,0.996,2.10-2.50
+TOR @ SAS,SAS win + game over 217.5,2,0.3832,0.4029,2.48,2.61,2.28,-0.0794,1.003,2.10-2.50
+TOR @ SAS,SAS win + game under 217.5,2,0.2594,0.4137,2.42,2.54,2.21,-0.0869,0.995,2.10-2.50
