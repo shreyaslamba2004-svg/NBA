@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAC @ PHX,Brandon Ingram pts under 18.5 + Jalen Green 1+ 3pm,2,0.552,0.4234,2.36,2.48,2.32,-0.0194,1.001,2.10-2.50
-LAC @ PHX,Brandon Ingram pts under 18.5 + Devin Booker 4+ ast,2,0.5456,0.4294,2.33,2.45,2.27,-0.025,1.003,2.10-2.50
-LAC @ PHX,Brandon Ingram pts under 18.5 + Dillon Brooks 1+ 3pm,2,0.5548,0.4353,2.3,2.41,2.24,-0.0267,1.0,2.10-2.50
+LAC @ PHX,Brandon Ingram pts under 18.5 + Jalen Green 1+ 3pm,2,0.552,0.4212,2.37,2.49,2.33,-0.0178,1.001,2.10-2.50
+LAC @ PHX,Brandon Ingram pts under 18.5 + Devin Booker 4+ ast,2,0.5456,0.4283,2.33,2.45,2.28,-0.0244,1.003,2.10-2.50
+LAC @ PHX,Brandon Ingram pts under 18.5 + Dillon Brooks 1+ 3pm,2,0.5548,0.4367,2.29,2.4,2.23,-0.0277,1.0,2.10-2.50
 LAC @ PHX,Brandon Ingram pts under 18.5 + Oso Ighodaro 5+ pa,2,0.6087,0.4835,2.07,2.17,2.01,-0.0299,1.0,1.85-2.10
+LAC @ PHX,Brandon Ingram pts under 18.5 + Darius Garland 1+ 3pm,2,0.5972,0.4737,2.11,2.22,2.04,-0.0313,0.999,1.85-2.10
 LAC @ PHX,Brandon Ingram pts under 18.5 + Kris Dunn 5+ pra,2,0.6175,0.4871,2.05,2.16,1.99,-0.0319,0.996,1.85-2.10
-LAC @ PHX,Brandon Ingram pts under 18.5 + Darius Garland 10+ pr,2,0.6254,0.4978,2.01,2.11,1.94,-0.0336,0.997,1.85-2.10
 LAC @ PHX,Kris Dunn 5+ pts + Darius Garland 10+ pr,2,0.6118,0.5118,1.95,2.05,1.84,-0.0592,1.003,1.65-1.85
-LAC @ PHX,Kris Dunn 5+ pts + Derrick Jones Jr. 5+ pr,2,0.6065,0.5075,1.97,2.07,1.84,-0.0636,0.999,1.65-1.85
-LAC @ PHX,Collin Gillespie 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.6229,0.507,1.97,2.07,1.83,-0.0714,0.999,1.65-1.85
-LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Derrick Jones Jr. 5+ pa,3,0.6534,0.5405,1.85,1.94,1.6,-0.1332,1.005,1.50-1.65
-LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Oso Ighodaro 5+ pa,3,0.6832,0.5715,1.75,1.84,1.51,-0.1354,1.006,1.50-1.65
-LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Darius Garland 10+ pts,3,0.6738,0.5614,1.78,1.87,1.54,-0.1354,1.004,1.50-1.65
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Darius Garland 10+ pts,2,0.6429,0.5208,1.92,2.02,1.79,-0.0692,0.999,1.65-1.85
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Kris Dunn 5+ pra,2,0.6625,0.5365,1.86,1.96,1.73,-0.0701,0.998,1.65-1.85
+LAC @ PHX,Jalen Green 1+ 3pm + Derrick Jones Jr. 5+ pa + Dillon Brooks 1+ 3pm,3,0.6534,0.5394,1.85,1.95,1.61,-0.1327,1.005,1.50-1.65
+LAC @ PHX,Jalen Green 1+ 3pm + Devin Booker 4+ ast + Derrick Jones Jr. 5+ pa,3,0.6398,0.5267,1.9,1.99,1.65,-0.1334,1.003,1.50-1.65
+LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Darius Garland 10+ pts,3,0.6738,0.5589,1.79,1.88,1.55,-0.1343,1.004,1.50-1.65
 MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 20+ pra,2,0.6224,0.4196,2.38,2.5,2.4,0.0083,1.014,2.10-2.50
 MIN @ POR,Scoot Henderson 17+ pa + Jrue Holiday 20+ pra,2,0.6057,0.4131,2.42,2.54,2.43,0.005,1.016,2.10-2.50
 MIN @ POR,Scoot Henderson 6+ ra + Jrue Holiday 20+ pra,2,0.6118,0.4147,2.41,2.53,2.42,0.0048,1.013,2.10-2.50
