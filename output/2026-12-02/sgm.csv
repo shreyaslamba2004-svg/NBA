@@ -23,30 +23,30 @@ DEN @ PHI,Cameron Johnson 10+ pa + Nikola Jokic 6+ ast + Aaron Gordon 10+ pa,3,0
 DEN @ PHI,Cameron Johnson 10+ pa + Nikola Jokic 6+ ast + VJ Edgecombe 1+ 3pm,3,0.6569,0.5435,1.84,1.93,1.6,-0.1329,1.005,1.50-1.65
 DEN @ PHI,Cameron Johnson 10+ pa + Nikola Jokic 8+ reb + VJ Edgecombe 1+ 3pm,3,0.6476,0.5382,1.86,1.95,1.61,-0.1362,1.003,1.50-1.65
 DEN @ PHI,Cameron Johnson 10+ pa + VJ Edgecombe 1+ 3pm + Aaron Gordon 10+ pa,3,0.6112,0.5191,1.93,2.02,1.66,-0.1374,1.008,1.65-1.85
-CHA @ BOS,Coby White pa under 20.5 + BOS win,2,0.494,0.4504,2.22,2.33,2.19,-0.0118,1.046,2.10-2.50
+CHA @ BOS,Coby White pa under 20.5 + BOS win,2,0.494,0.4559,2.19,2.3,2.16,-0.0159,1.046,2.10-2.50
 CHA @ BOS,Coby White pra under 23.5 + BOS win,2,0.4839,0.4458,2.24,2.36,2.2,-0.0179,1.043,2.10-2.50
 CHA @ BOS,Coby White pr under 19.5 + BOS win,2,0.4807,0.4502,2.22,2.33,2.17,-0.0244,1.042,2.10-2.50
 CHA @ BOS,Coby White 3pm under 2.5 + BOS win,2,0.5459,0.4915,2.03,2.14,1.97,-0.0307,1.021,1.85-2.10
 CHA @ BOS,Grayson Allen 3pm under 2.5 + BOS win,2,0.5389,0.4959,2.02,2.12,1.95,-0.0328,1.027,1.85-2.10
-CHA @ BOS,Coby White ast under 4.5 + BOS win,2,0.5447,0.508,1.97,2.07,1.89,-0.0414,1.022,1.85-2.10
+CHA @ BOS,Coby White ast under 4.5 + BOS win,2,0.5447,0.5025,1.99,2.09,1.91,-0.0378,1.022,1.85-2.10
+CHA @ BOS,BOS win + Naz Reid 3pm under 2.5,2,0.5193,0.513,1.95,2.05,1.83,-0.0598,1.021,1.65-1.85
 CHA @ BOS,Coby White 3pm under 2.5 + Neemias Queta 5+ pa,2,0.6579,0.5271,1.9,1.99,1.78,-0.0643,1.0,1.65-1.85
 CHA @ BOS,Coby White 3pm under 2.5 + Payton Pritchard 1+ 3pm,2,0.6256,0.5079,1.97,2.07,1.84,-0.0652,1.003,1.65-1.85
-CHA @ BOS,Coby White 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.6338,0.5143,1.94,2.04,1.82,-0.0653,1.003,1.65-1.85
-CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Naz Reid 15+ pra,2,0.7174,0.5763,1.74,1.82,1.62,-0.0675,0.999,1.50-1.65
-CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Brandon Miller 15+ pra,2,0.6946,0.5751,1.74,1.83,1.61,-0.0725,1.002,1.50-1.65
-CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Neemias Queta 5+ pa,2,0.7297,0.5987,1.67,1.75,1.55,-0.0742,0.998,1.50-1.65
-ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 4+ reb,2,0.5899,0.4216,2.37,2.49,2.3,-0.03,0.997,2.10-2.50
-ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pr,2,0.6672,0.4859,2.06,2.16,1.98,-0.0359,0.997,1.85-2.10
-ORL @ DAL,Max Christie 3pm under 1.5 + Naji Marshall 5+ pr,2,0.7101,0.5254,1.9,2.0,1.83,-0.0382,0.999,1.65-1.85
-ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 5+ pa,2,0.7057,0.5235,1.91,2.01,1.83,-0.0397,0.998,1.65-1.85
-ORL @ DAL,Max Christie 3pm under 1.5 + Naji Marshall 5+ pa,2,0.7089,0.5293,1.89,1.98,1.81,-0.0399,1.0,1.65-1.85
-ORL @ DAL,Max Christie 3pm under 1.5 + Naji Marshall 10+ pra,2,0.6418,0.4757,2.1,2.21,2.02,-0.04,0.998,1.85-2.10
-ORL @ DAL,Max Christie 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6377,0.4745,2.11,2.21,2.02,-0.0406,0.998,1.85-2.10
-ORL @ DAL,Max Christie 3pm under 1.5 + Zaccharie Risacher 10+ pra,2,0.5795,0.4281,2.34,2.45,2.24,-0.0426,0.994,2.10-2.50
-ORL @ DAL,Kyrie Irving pa under 27.5 + P.J. Washington 4+ reb,2,0.4872,0.3839,2.6,2.73,2.43,-0.0661,0.995,2.10-2.50
-ORL @ DAL,Kyrie Irving 3pm under 3.5 + Naji Marshall 5+ pa,2,0.6834,0.5615,1.78,1.87,1.65,-0.0743,0.999,1.50-1.65
-ORL @ DAL,P.J. Washington 4+ reb + Zaccharie Risacher 10+ pra,2,0.6468,0.5608,1.78,1.87,1.63,-0.0844,1.005,1.50-1.65
-ORL @ DAL,P.J. Washington 15+ pr + Naji Marshall 5+ pr,2,0.6557,0.5666,1.76,1.85,1.61,-0.0875,1.001,1.50-1.65
+CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Brandon Miller 15+ pra,2,0.6946,0.573,1.75,1.83,1.62,-0.0712,1.002,1.50-1.65
+CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Neemias Queta 5+ pa,2,0.7297,0.5945,1.68,1.77,1.56,-0.0719,0.998,1.50-1.65
+CHA @ BOS,Baylor Scheierman 3pm under 1.5 + Jayson Tatum 1+ 3pm,2,0.7279,0.597,1.68,1.76,1.55,-0.0733,0.998,1.50-1.65
+ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pr,2,0.6672,0.4759,2.1,2.21,2.04,-0.0286,0.997,1.85-2.10
+ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 5+ pa,2,0.7057,0.5144,1.94,2.04,1.88,-0.0335,0.998,1.85-2.10
+ORL @ DAL,Max Christie 3pm under 1.5 + Naji Marshall 5+ pr,2,0.7101,0.5192,1.93,2.02,1.86,-0.0336,0.999,1.85-2.10
+ORL @ DAL,Max Christie 3pm under 1.5 + Jalen Suggs 1+ 3pm,2,0.6102,0.4492,2.23,2.34,2.15,-0.0349,1.0,2.10-2.50
+ORL @ DAL,Goga Bitadze reb under 6.5 + P.J. Washington 10+ pr,2,0.563,0.4176,2.39,2.51,2.29,-0.0421,0.998,2.10-2.50
+ORL @ DAL,Goga Bitadze reb under 6.5 + Anthony Black 10+ pra,2,0.591,0.4498,2.22,2.33,2.12,-0.0472,1.001,2.10-2.50
+ORL @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 10+ pr,2,0.6435,0.5087,1.97,2.06,1.84,-0.0659,0.996,1.65-1.85
+ORL @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 5+ pa,2,0.6813,0.5504,1.82,1.91,1.69,-0.0698,0.998,1.65-1.85
+ORL @ DAL,Kyrie Irving 3pm under 3.5 + Naji Marshall 5+ pr,2,0.6852,0.5553,1.8,1.89,1.67,-0.0703,0.999,1.65-1.85
+ORL @ DAL,P.J. Washington 10+ pr + Naji Marshall 10+ pra + Jalen Suggs 1+ 3pm,3,0.6698,0.5617,1.78,1.87,1.53,-0.1403,1.001,1.50-1.65
+ORL @ DAL,P.J. Washington 10+ pr + Jalen Suggs 1+ 3pm + Cooper Flagg 4+ reb,3,0.6666,0.5642,1.77,1.86,1.52,-0.1407,1.003,1.50-1.65
+ORL @ DAL,Naji Marshall 10+ pra + Jalen Suggs 1+ 3pm + Cooper Flagg 4+ reb,3,0.6411,0.556,1.8,1.89,1.54,-0.1465,1.004,1.50-1.65
 NYK @ MIL,Kel'el Ware reb under 9.5 + OG Anunoby 1+ 3pm,2,0.6647,0.4532,2.21,2.32,2.2,-0.0051,0.999,2.10-2.50
 NYK @ MIL,Kel'el Ware reb under 9.5 + OG Anunoby 4+ reb,2,0.6004,0.4086,2.45,2.57,2.43,-0.0063,0.997,2.10-2.50
 NYK @ MIL,Kel'el Ware reb under 9.5 + Karl-Anthony Towns 8+ reb,2,0.6898,0.472,2.12,2.22,2.1,-0.0071,0.998,2.10-2.50
@@ -80,39 +80,39 @@ BKN @ OKC,Keon Ellis 5+ pa + Bennett Stirtz 5+ pa,2,0.6598,0.5202,1.92,2.02,1.81
 BKN @ OKC,Keon Ellis 5+ pr + Bennett Stirtz 5+ pr,2,0.706,0.5667,1.76,1.85,1.65,-0.0652,1.001,1.50-1.65
 BKN @ OKC,Keon Ellis 5+ pra + OKC win,2,0.7316,0.6179,1.62,1.7,1.51,-0.0657,0.995,1.50-1.65
 BKN @ OKC,Keon Ellis 5+ pr + Jared McCain 10+ pra,2,0.7298,0.593,1.69,1.77,1.57,-0.0671,1.002,1.50-1.65
-SAC @ PHX,Darius Acuff Jr. ast under 7.5 + PHX win,2,0.4747,0.3967,2.52,2.65,2.41,-0.045,1.031,2.10-2.50
-SAC @ PHX,Oso Ighodaro 3+ ast + Jalen Green 1+ 3pm,2,0.5388,0.4089,2.45,2.57,2.33,-0.0463,1.004,2.10-2.50
-SAC @ PHX,PHX win + Keegan Murray pts under 12.5,2,0.459,0.3921,2.55,2.68,2.43,-0.0474,1.036,2.10-2.50
-SAC @ PHX,Jalen Green 1+ 3pm + PHX win,2,0.7076,0.5839,1.71,1.8,1.6,-0.0646,1.006,1.50-1.65
-SAC @ PHX,Oso Ighodaro 3+ ast + Collin Gillespie 1+ 3pm,2,0.5609,0.4636,2.16,2.26,2.01,-0.0703,1.004,1.85-2.10
-SAC @ PHX,Oso Ighodaro 3+ ast + Devin Booker 1+ 3pm,2,0.5644,0.4663,2.14,2.25,1.99,-0.0714,1.003,1.85-2.10
-SAC @ PHX,Oso Ighodaro 3+ ast + Dillon Brooks 1+ 3pm,2,0.5477,0.4522,2.21,2.32,2.05,-0.073,1.001,1.85-2.10
-SAC @ PHX,Jalen Green 1+ 3pm + Darius Acuff Jr. 2+ 3pm,2,0.6539,0.5682,1.76,1.85,1.6,-0.0919,0.997,1.50-1.65
-SAC @ PHX,Collin Gillespie 3pm under 2.5 + Darius Acuff Jr. 1+ 3pm,2,0.6238,0.5535,1.81,1.9,1.63,-0.0963,0.999,1.50-1.65
-SAC @ PHX,Jalen Green ast under 3.5 + Collin Gillespie 1+ 3pm,2,0.5781,0.5196,1.92,2.02,1.74,-0.0964,1.003,1.65-1.85
-SAC @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.5931,0.5285,1.89,1.99,1.71,-0.0968,1.0,1.65-1.85
-SAC @ PHX,Collin Gillespie 3pm under 2.5 + Dillon Brooks 1+ 3pm,2,0.5762,0.513,1.95,2.05,1.76,-0.0973,0.999,1.65-1.85
-IND @ ATL,Nickeil Alexander-Walker 6+ ra + Dyson Daniels 20+ pra,2,0.5579,0.441,2.27,2.38,2.15,-0.0513,1.007,2.10-2.50
-IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Nickeil Alexander-Walker 15+ pra,2,0.6189,0.478,2.09,2.2,1.98,-0.0515,1.001,1.85-2.10
-IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Dyson Daniels 20+ pra,2,0.5198,0.3972,2.52,2.64,2.39,-0.0516,0.997,2.10-2.50
-IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Jalen Johnson 4+ ast,2,0.576,0.4412,2.27,2.38,2.15,-0.0526,0.997,2.10-2.50
-IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Dyson Daniels 10+ pr,2,0.62,0.4761,2.1,2.21,1.99,-0.0535,0.997,1.85-2.10
-IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Dyson Daniels 10+ pa,2,0.5964,0.4607,2.17,2.28,2.05,-0.0543,0.998,1.85-2.10
-IND @ ATL,Nickeil Alexander-Walker 6+ ra + Dyson Daniels 10+ pr,2,0.6624,0.5261,1.9,2.0,1.79,-0.0576,1.001,1.65-1.85
-IND @ ATL,Nickeil Alexander-Walker 6+ ra + Dyson Daniels 10+ pa,2,0.6359,0.5081,1.97,2.07,1.85,-0.0603,1.0,1.65-1.85
-IND @ ATL,Nickeil Alexander-Walker 3+ ast + Dyson Daniels 10+ pr,2,0.631,0.5139,1.95,2.04,1.81,-0.0677,1.003,1.65-1.85
-IND @ ATL,Onyeka Okongwu 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6788,0.5808,1.72,1.81,1.58,-0.0849,1.001,1.50-1.65
-IND @ ATL,Onyeka Okongwu 3pm under 2.5 + Dyson Daniels 10+ pa,2,0.6524,0.5615,1.78,1.87,1.63,-0.0866,1.0,1.50-1.65
-IND @ ATL,Onyeka Okongwu 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6715,0.578,1.73,1.82,1.58,-0.0874,1.0,1.50-1.65
+SAC @ PHX,Darius Acuff Jr. pa under 33.5 + PHX win,2,0.4736,0.3996,2.5,2.63,2.41,-0.0379,1.042,2.10-2.50
+SAC @ PHX,Devin Booker 6+ ast + PHX win,2,0.4642,0.3892,2.57,2.7,2.44,-0.0502,1.026,2.10-2.50
+SAC @ PHX,Oso Ighodaro 3+ ast + Jalen Green 1+ 3pm,2,0.5388,0.41,2.44,2.56,2.31,-0.0524,1.004,2.10-2.50
+SAC @ PHX,Jalen Green 1+ 3pm + PHX win,2,0.7076,0.5878,1.7,1.79,1.59,-0.0667,1.006,1.50-1.65
+SAC @ PHX,Oso Ighodaro 3+ ast + Keegan Murray 10+ pr,2,0.5831,0.474,2.11,2.22,1.96,-0.0721,1.003,1.85-2.10
+SAC @ PHX,Oso Ighodaro 3+ ast + Domantas Sabonis 15+ pr,2,0.5906,0.4833,2.07,2.17,1.92,-0.0723,1.005,1.85-2.10
+SAC @ PHX,Miles Bridges pts under 14.5 + Darius Acuff Jr. 15+ pr,2,0.5605,0.464,2.16,2.26,2.0,-0.0735,1.001,1.85-2.10
+SAC @ PHX,PHX win + Devin Booker 4+ ast,2,0.6867,0.6095,1.64,1.72,1.51,-0.0801,1.012,1.50-1.65
+SAC @ PHX,Jalen Green 1+ 3pm + Domantas Sabonis 20+ pr,2,0.6591,0.5728,1.75,1.83,1.59,-0.0886,1.001,1.50-1.65
+SAC @ PHX,Keegan Murray 3pm under 1.5 + Darius Acuff Jr. 15+ pr,2,0.5584,0.4904,2.04,2.14,1.85,-0.0941,0.998,1.65-1.85
+SAC @ PHX,Jalen Green 1+ 3pm + PHX win + Oso Ighodaro 5+ pa,3,0.6543,0.524,1.91,2.0,1.69,-0.1146,1.01,1.65-1.85
+SAC @ PHX,Jalen Green 1+ 3pm + PHX win + Domantas Sabonis 6+ reb,3,0.6706,0.5347,1.87,1.96,1.65,-0.117,1.006,1.65-1.85
+IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Dyson Daniels 20+ pra,2,0.5198,0.385,2.6,2.73,2.49,-0.0415,0.997,2.10-2.50
+IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Jalen Johnson 4+ ast,2,0.576,0.4299,2.33,2.44,2.22,-0.044,0.997,2.10-2.50
+IND @ ATL,Nickeil Alexander-Walker 6+ ra + Dyson Daniels 20+ pra,2,0.5579,0.4299,2.33,2.44,2.22,-0.0456,1.007,2.10-2.50
+IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Nickeil Alexander-Walker 15+ pra,2,0.6189,0.4709,2.12,2.23,2.03,-0.0461,1.001,1.85-2.10
+IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Dyson Daniels 10+ pr,2,0.62,0.4678,2.14,2.24,2.04,-0.0474,0.997,1.85-2.10
+IND @ ATL,Kelly Oubre Jr. pr under 17.5 + Dyson Daniels 4+ reb,2,0.6062,0.4639,2.16,2.26,2.04,-0.0518,0.996,1.85-2.10
+IND @ ATL,Nickeil Alexander-Walker 6+ ra + Dyson Daniels 10+ pr,2,0.6624,0.5199,1.92,2.02,1.82,-0.0558,1.001,1.65-1.85
+IND @ ATL,Jalen Johnson 6+ ast + Dyson Daniels 10+ pa,2,0.6405,0.5327,1.88,1.97,1.74,-0.071,1.006,1.65-1.85
+IND @ ATL,Jalen Johnson 16+ ra + Dyson Daniels 10+ pr,2,0.6075,0.5043,1.98,2.08,1.84,-0.0718,1.004,1.65-1.85
+IND @ ATL,Nickeil Alexander-Walker 3+ reb + Dyson Daniels 10+ pr,2,0.6605,0.562,1.78,1.87,1.63,-0.0817,1.0,1.50-1.65
+IND @ ATL,Onyeka Okongwu 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6788,0.5746,1.74,1.83,1.6,-0.0818,1.001,1.50-1.65
+IND @ ATL,Onyeka Okongwu 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6715,0.5693,1.76,1.84,1.61,-0.083,1.0,1.50-1.65
 TOR @ SAS,Immanuel Quickley pts under 18.5 + SAS win,2,0.3901,0.4437,2.25,2.37,2.24,-0.005,1.066,2.10-2.50
+TOR @ SAS,Immanuel Quickley pr under 22.5 + SAS win,2,0.3846,0.4457,2.24,2.36,2.21,-0.0139,1.063,2.10-2.50
+TOR @ SAS,Ja'Kobe Walter pr under 16.5 + SAS win,2,0.3998,0.4562,2.19,2.3,2.16,-0.016,1.056,2.10-2.50
 TOR @ SAS,Ja'Kobe Walter pts under 12.5 + SAS win,2,0.4085,0.4701,2.13,2.23,2.09,-0.0166,1.058,1.85-2.10
-TOR @ SAS,Scottie Barnes pts under 24.5 + SAS win,2,0.3785,0.4452,2.25,2.36,2.2,-0.0194,1.063,2.10-2.50
-TOR @ SAS,SAS win + Jakob Poeltl pts under 11.5,2,0.3858,0.462,2.16,2.27,2.11,-0.0264,1.061,2.10-2.50
+TOR @ SAS,Victor Wembanyama 3+ ast + SAS win,2,0.4584,0.4945,2.02,2.12,1.97,-0.0247,1.027,1.85-2.10
 TOR @ SAS,Ja'Kobe Walter 3pm under 2.5 + SAS win,2,0.4543,0.5059,1.98,2.08,1.92,-0.0297,1.033,1.85-2.10
-TOR @ SAS,Devin Vassell 12+ pts + SAS win,2,0.3971,0.4676,2.14,2.25,2.07,-0.0322,1.049,1.85-2.10
-TOR @ SAS,SAS win + Devin Vassell 10+ pts,2,0.4848,0.5775,1.73,1.82,1.65,-0.0476,1.036,1.50-1.65
-TOR @ SAS,SAS win + Dylan Harper 1+ 3pm,2,0.4548,0.558,1.79,1.88,1.66,-0.0712,1.015,1.65-1.85
-TOR @ SAS,Ja'Kobe Walter 3pm under 2.5 + Victor Wembanyama 1+ 3pm,2,0.5948,0.5009,2.0,2.1,1.83,-0.0815,0.998,1.65-1.85
-TOR @ SAS,Dylan Harper 1+ 3pm + Devin Vassell 1+ 3pm,2,0.6129,0.5499,1.82,1.91,1.65,-0.0918,1.003,1.65-1.85
-TOR @ SAS,Dylan Harper 1+ 3pm + Victor Wembanyama 8+ reb,2,0.6177,0.5595,1.79,1.88,1.62,-0.0921,1.006,1.50-1.65
-TOR @ SAS,Dylan Harper 1+ 3pm + Victor Wembanyama 1+ 3pm,2,0.608,0.5641,1.77,1.86,1.59,-0.1025,1.001,1.50-1.65
+TOR @ SAS,Allen Graves 3pm under 1.5 + SAS win,2,0.4895,0.5515,1.81,1.9,1.74,-0.0407,1.025,1.65-1.85
+TOR @ SAS,Scottie Barnes 5+ ast + Immanuel Quickley 1+ 3pm,2,0.6759,0.5356,1.87,1.96,1.77,-0.052,1.004,1.65-1.85
+TOR @ SAS,Scottie Barnes 5+ ast + Ja'Kobe Walter 1+ 3pm,2,0.6563,0.5177,1.93,2.03,1.83,-0.0523,1.002,1.65-1.85
+TOR @ SAS,Allen Graves 3pm under 1.5 + Jakob Poeltl 4+ reb,2,0.6784,0.5749,1.74,1.83,1.6,-0.0811,1.001,1.50-1.65
+TOR @ SAS,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.6625,0.5622,1.78,1.87,1.63,-0.0817,1.0,1.50-1.65
+TOR @ SAS,Allen Graves 3pm under 1.5 + Immanuel Quickley 1+ 3pm,2,0.6801,0.5798,1.72,1.81,1.58,-0.0843,0.999,1.50-1.65
