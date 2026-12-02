@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ DET,DET win + Duncan Robinson 10+ pa,2,0.5729,0.5572,1.79,1.88,1.97,0.0962,1.019,1.85-2.10
-MEM @ DET,DET win + Duncan Robinson 10+ pr,2,0.5688,0.5586,1.79,1.88,1.96,0.0922,1.018,1.85-2.10
-MEM @ DET,DET win + Daniss Jenkins 10+ pts,2,0.5415,0.5648,1.77,1.86,1.91,0.0769,1.023,1.85-2.10
-MEM @ DET,DET win + John Collins 10+ pra,2,0.6141,0.6312,1.58,1.66,1.69,0.0662,1.008,1.65-1.85
-MEM @ DET,DET win + Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,3,0.4775,0.4402,2.27,2.39,2.41,0.0619,1.04,2.10-2.50
-MEM @ DET,DET win + Duncan Robinson 10+ pa + Daniss Jenkins 10+ pts,3,0.4825,0.4516,2.21,2.33,2.35,0.0618,1.045,2.10-2.50
-MEM @ DET,DET win + Duncan Robinson 10+ pr + Daniss Jenkins 10+ pts,3,0.4803,0.4538,2.2,2.31,2.34,0.0606,1.047,2.10-2.50
-MEM @ DET,DET win + Ausar Thompson 10+ pa,2,0.5992,0.6323,1.58,1.66,1.68,0.0602,1.01,1.65-1.85
-MEM @ DET,DET win + Duncan Robinson 1+ 3pm,2,0.6072,0.6329,1.58,1.66,1.67,0.0577,1.004,1.65-1.85
+MEM @ DET,DET win + Duncan Robinson 10+ pa,2,0.5729,0.5572,1.79,1.88,2.0,0.1139,1.019,1.85-2.10
+MEM @ DET,DET win + Duncan Robinson 10+ pr,2,0.5688,0.5586,1.79,1.88,1.99,0.1099,1.018,1.85-2.10
+MEM @ DET,DET win + Daniss Jenkins 10+ pts,2,0.5415,0.5648,1.77,1.86,1.94,0.0944,1.023,1.85-2.10
+MEM @ DET,DET win + John Collins 10+ pra,2,0.6141,0.6312,1.58,1.66,1.72,0.0835,1.008,1.65-1.85
+MEM @ DET,DET win + Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,3,0.4775,0.4402,2.27,2.39,2.45,0.0791,1.04,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pa + Daniss Jenkins 10+ pts,3,0.4825,0.4516,2.21,2.33,2.39,0.079,1.045,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pr + Daniss Jenkins 10+ pts,3,0.4803,0.4538,2.2,2.31,2.38,0.0778,1.047,2.10-2.50
+MEM @ DET,DET win + Ausar Thompson 10+ pa,2,0.5992,0.6323,1.58,1.66,1.7,0.0774,1.01,1.65-1.85
+MEM @ DET,DET win + Duncan Robinson 1+ 3pm,2,0.6072,0.6329,1.58,1.66,1.7,0.0749,1.004,1.65-1.85
 MEM @ DET,John Collins 10+ pra + Ausar Thompson 4+ ast + Daniss Jenkins 10+ pts,3,0.6405,0.5538,1.81,1.9,1.55,-0.1405,1.01,1.50-1.65
 MEM @ DET,John Collins 10+ pra + Ausar Thompson 4+ ast + Daniss Jenkins 1+ 3pm,3,0.6628,0.5677,1.76,1.85,1.51,-0.1441,1.003,1.50-1.65
 MEM @ DET,Ausar Thompson 4+ ast + Duncan Robinson 1+ 3pm + Daniss Jenkins 10+ pts,3,0.635,0.5567,1.8,1.89,1.54,-0.1451,1.009,1.50-1.65
@@ -60,14 +60,14 @@ NYK @ MIL,NYK win + OG Anunoby 1+ 3pm,2,0.6733,0.6168,1.62,1.7,1.52,-0.0616,1.00
 NYK @ MIL,Jalen Brunson ra under 10.5 + Landry Shamet 5+ pra,2,0.6497,0.5254,1.9,2.0,1.77,-0.0689,0.998,1.65-1.85
 NYK @ MIL,Kel'el Ware 3pm under 1.5 + Landry Shamet 1+ 3pm,2,0.6327,0.5169,1.93,2.03,1.8,-0.0689,1.002,1.65-1.85
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Sandro Mamukelashvili 3pm under 1.5,2,0.587,0.4101,2.44,2.56,2.4,-0.0163,1.006,2.10-2.50
-LAL @ NOP,Walker Kessler 2+ blk + LAL win,2,0.5152,0.4413,2.27,2.38,2.21,-0.0229,0.998,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + LAL win,2,0.5591,0.4642,2.15,2.26,2.1,-0.0236,0.988,2.10-2.50
+LAL @ NOP,Walker Kessler 2+ blk + LAL win,2,0.5152,0.4409,2.27,2.38,2.21,-0.0238,0.998,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.6955,0.5182,1.93,2.03,1.85,-0.0432,0.999,1.65-1.85
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Luka Doncic 1+ stl,2,0.6362,0.4742,2.11,2.21,2.02,-0.0433,0.999,1.85-2.10
 LAL @ NOP,LAL win + Sandro Mamukelashvili 3pm under 1.5,2,0.5521,0.4899,2.04,2.14,1.95,-0.046,0.988,1.85-2.10
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Jeremiah Fears 4+ ast,2,0.6145,0.467,2.14,2.25,2.04,-0.0468,1.001,1.85-2.10
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Saddiq Bey 1+ 3pm,2,0.6731,0.5211,1.92,2.01,1.82,-0.0507,1.003,1.65-1.85
-LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.6851,0.5281,1.89,1.99,1.79,-0.0532,0.999,1.65-1.85
+LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.6851,0.53,1.89,1.98,1.78,-0.0541,0.999,1.65-1.85
 LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6077,0.5754,1.74,1.82,1.64,-0.0577,0.997,1.50-1.65
 LAL @ NOP,LAL win + Saddiq Bey 10+ pts,2,0.5841,0.567,1.76,1.85,1.63,-0.0783,0.982,1.50-1.65
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7024,0.5883,1.7,1.78,1.57,-0.079,0.999,1.50-1.65
