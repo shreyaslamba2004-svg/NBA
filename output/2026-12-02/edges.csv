@@ -20,8 +20,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910088,TOR @ SAS,prop_pra,over,Victor Wembanyama,1641705.0,64.5,draftkings,1380.0,14.8,0.1194,8.37,0.0631,0.0631,0.0563,,0.7673,0.0754,0.1161,0.0021,False,True,False,Julian Champagnie,0.1486,0.0954
 401910088,TOR @ SAS,prop_ast,over,Scottie Barnes,1630567.0,7.5,draftkings,452.0,5.52,0.316,3.17,0.1693,0.1693,0.1466,,0.7441,0.2013,0.111,0.0061,False,True,False,,,
 401910083,SAC @ PHX,prop_ast,over,Oso Ighodaro,1642345.0,5.5,draftkings,1160.0,12.6,0.1375,7.27,0.0742,0.0742,0.0633,,0.7323,0.088,0.1085,0.0023,False,True,False,,,
-401910076,MEM @ DET,prop_ast,over,Cade Cunningham,1630595.0,9.5,draftkings,370.0,4.7,0.3602,2.78,0.1988,0.1988,0.1613,,0.6927,0.234,0.0999,0.0067,True,True,False,Cade Cunningham,0.0,0.3818
 401910088,TOR @ SAS,prop_ast,over,Victor Wembanyama,1641705.0,4.5,draftkings,414.0,5.14,0.3294,3.04,0.1818,0.1818,0.1475,,0.693,0.214,0.0999,0.006,False,False,False,Julian Champagnie,0.3632,0.296
+401910076,MEM @ DET,prop_ast,over,Cade Cunningham,1630595.0,9.5,draftkings,370.0,4.7,0.3602,2.78,0.1988,0.1988,0.1613,,0.6927,0.234,0.0999,0.0067,True,True,False,Cade Cunningham,0.0,0.3818
 401910081,LAL @ NOP,prop_stl,over,Luka Doncic,1629029.0,3.5,draftkings,1180.0,12.8,0.1315,7.61,0.073,0.073,0.0584,,0.6826,0.0858,0.0977,0.0021,False,True,False,,,
 401910077,DEN @ PHI,prop_reb,over,Adem Bona,1641737.0,3.5,draftkings,278.0,3.78,0.4435,2.25,0.2472,0.2472,0.1963,,0.6766,0.29,0.0963,0.0087,True,True,False,,,
 401910077,DEN @ PHI,prop_ast,over,Nikola Jokic,203999.0,16.5,draftkings,2900.0,30.0,0.0555,18.03,0.0312,0.0312,0.0243,,0.6642,0.0365,0.0936,0.0008,False,False,False,,,
@@ -71,8 +71,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910076,MEM @ DET,prop_pra,over,Cade Cunningham,1630595.0,27.5,draftkings,-112.0,1.89,0.7427,1.35,0.4937,0.4927,0.25,,0.4058,0.5472,0.0358,0.01,True,False,True,Cade Cunningham,0.0,0.8138
 401910088,TOR @ SAS,prop_ast,over,Victor Wembanyama,1641705.0,3.5,draftkings,177.0,2.77,0.5039,1.98,0.3374,0.3374,0.1666,,0.3959,0.3737,0.0352,0.005,True,True,False,Julian Champagnie,0.5424,0.4752
 401910083,SAC @ PHX,prop_pts,over,Maxime Raynaud,1642875.0,9.5,draftkings,179.0,2.79,0.4974,2.01,0.335,0.335,0.1624,,0.3877,0.3704,0.0334,0.0047,True,True,False,,,
-401910076,MEM @ DET,prop_pr,over,Cade Cunningham,1630595.0,20.5,draftkings,-109.0,1.92,0.7231,1.38,0.4874,0.4874,0.2357,,0.3866,0.5388,0.0331,0.009,True,False,True,Cade Cunningham,0.0,0.7919
 401910083,SAC @ PHX,prop_ast,over,Oso Ighodaro,1642345.0,3.5,draftkings,239.0,3.39,0.409,2.44,0.2757,0.2757,0.1333,,0.3865,0.3048,0.0331,0.0035,False,True,False,,,
+401910076,MEM @ DET,prop_pr,over,Cade Cunningham,1630595.0,20.5,draftkings,-109.0,1.92,0.7231,1.38,0.4874,0.4874,0.2357,,0.3866,0.5388,0.0331,0.009,True,False,True,Cade Cunningham,0.0,0.7919
 401910076,MEM @ DET,prop_pr,over,Cade Cunningham,1630595.0,20.5,draftkings,-109.0,1.92,0.7231,1.38,0.4874,0.4874,0.2357,,0.3866,0.5388,0.0331,0.009,True,False,True,Cade Cunningham,0.0,0.7919
 401910088,TOR @ SAS,prop_ast,over,Devin Vassell,1630170.0,4.5,draftkings,505.0,6.05,0.2285,4.38,0.1545,0.1545,0.074,,0.3824,0.1706,0.0322,0.0016,False,False,False,Julian Champagnie,0.2525,0.2122
 401910083,SAC @ PHX,prop_ast,over,Devin Booker,1626164.0,8.5,draftkings,650.0,7.5,0.1833,5.46,0.1246,0.1246,0.0587,,0.3747,0.1374,0.0305,0.0012,False,False,False,,,
@@ -93,10 +93,10 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910085,IND @ ATL,prop_pts,under,Kingston Flemings,905149077.0,9.5,draftkings,-109.0,1.92,0.6976,1.43,0.4874,0.4874,0.2102,,0.3375,0.5332,0.0224,0.0061,True,False,True,,,
 401910084,MIN @ LAC,prop_ast,over,Jonathan Kuminga,1630228.0,4.5,draftkings,670.0,7.7,0.1736,5.76,0.1214,0.1214,0.0522,,0.3364,0.1327,0.0222,0.0008,False,False,False,,,
 401910077,DEN @ PHI,prop_pra,under,Tyrese Maxey,1630178.0,37.5,draftkings,-112.0,1.89,0.7058,1.42,0.4937,0.4937,0.212,,0.3359,0.54,0.0221,0.0062,True,True,True,,,
-401910077,DEN @ PHI,prop_pts,under,Tyrese Maxey,1630178.0,27.5,draftkings,-113.0,1.88,0.7084,1.41,0.4958,0.4958,0.2125,,0.3352,0.5421,0.0219,0.0062,True,True,True,,,
 401910083,SAC @ PHX,prop_fg3m,over,Jalen Green,1630224.0,2.5,draftkings,392.0,4.92,0.2714,3.68,0.19,0.19,0.0814,,0.3353,0.2077,0.0219,0.0014,False,True,False,,,
-401910085,IND @ ATL,prop_pra,under,Kingston Flemings,905149077.0,17.5,draftkings,-111.0,1.9,0.7017,1.43,0.4917,0.4917,0.2101,,0.3339,0.5374,0.0216,0.006,True,False,True,,,
+401910077,DEN @ PHI,prop_pts,under,Tyrese Maxey,1630178.0,27.5,draftkings,-113.0,1.88,0.7084,1.41,0.4958,0.4958,0.2125,,0.3352,0.5421,0.0219,0.0062,True,True,True,,,
 401910079,ORL @ DAL,prop_fg3m,under,Max Christie,1631108.0,1.5,draftkings,-121.0,1.83,0.7303,1.37,0.5117,0.5117,0.2186,,0.3338,0.5593,0.0216,0.0065,True,True,True,,,
+401910085,IND @ ATL,prop_pra,under,Kingston Flemings,905149077.0,17.5,draftkings,-111.0,1.9,0.7017,1.43,0.4917,0.4917,0.2101,,0.3339,0.5374,0.0216,0.006,True,False,True,,,
 401910088,TOR @ SAS,prop_ast,over,Devin Vassell,1630170.0,6.5,draftkings,2200.0,23.0,0.058,17.25,0.0406,0.0406,0.0173,,0.333,0.0444,0.0214,0.0002,False,False,False,,,
 401910079,ORL @ DAL,prop_reb,over,P.J. Washington,1629023.0,10.5,draftkings,1720.0,18.2,0.0731,13.68,0.0514,0.0514,0.0218,,0.3307,0.0561,0.0209,0.0003,False,False,False,,,
 401910077,DEN @ PHI,prop_pr,under,Tyrese Maxey,1630178.0,30.5,draftkings,-109.0,1.92,0.6897,1.45,0.4874,0.4874,0.2023,,0.3225,0.5315,0.0191,0.0052,True,True,True,,,
@@ -118,15 +118,15 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910088,TOR @ SAS,prop_pr,over,Victor Wembanyama,1641705.0,54.5,draftkings,549.0,6.49,0.2016,4.96,0.144,0.144,0.0576,,0.3082,0.1566,0.016,0.0007,False,True,False,Julian Champagnie,0.2364,0.1729
 401910084,MIN @ LAC,prop_ast,over,Jonathan Kuminga,1630228.0,5.5,draftkings,1460.0,15.6,0.0838,11.93,0.0599,0.0599,0.0239,,0.3078,0.0651,0.0159,0.0003,False,True,False,,,
 401910077,DEN @ PHI,prop_pa,under,Tyrese Maxey,1630178.0,34.5,draftkings,-123.0,1.81,0.721,1.39,0.5155,0.5155,0.2055,,0.3072,0.5603,0.0158,0.0049,True,True,True,,,
-401910088,TOR @ SAS,moneyline,TOR,,,,sportsbet,485.0,5.85,0.2971,3.37,0.1643,0.1735,0.1236,4.06,0.738,0.1735,0.0153,0.0008,False,True,True,,,
 401910076,MEM @ DET,prop_ast,over,Cade Cunningham,1630595.0,7.5,draftkings,125.0,2.25,0.58,1.72,0.4154,0.4154,0.1646,,0.305,0.4513,0.0153,0.0031,True,True,False,Cade Cunningham,0.0,0.6121
 401910076,MEM @ DET,prop_pts,over,Duncan Robinson,1629130.0,19.5,draftkings,670.0,7.7,0.1695,5.9,0.1214,0.1214,0.0481,,0.3049,0.1319,0.0153,0.0006,False,True,False,Cade Cunningham,0.2959,0.1681
+401910088,TOR @ SAS,moneyline,TOR,,,,sportsbet,485.0,5.85,0.2971,3.37,0.1643,0.1735,0.1236,4.06,0.738,0.1735,0.0153,0.0008,False,True,True,,,
 401910084,MIN @ LAC,prop_ast,over,Bones Hyland,1630538.0,7.5,draftkings,1020.0,11.2,0.1164,8.59,0.0834,0.0834,0.0329,,0.3035,0.0906,0.015,0.0004,False,True,False,,,
 401910079,ORL @ DAL,prop_ast,over,Anthony Black,1641710.0,6.5,draftkings,850.0,9.5,0.1372,7.29,0.0984,0.0984,0.0388,,0.3033,0.1068,0.015,0.0004,False,False,False,,,
-401910082,BKN @ OKC,prop_ast,over,Egor Demin,1642856.0,3.5,draftkings,235.0,3.35,0.3888,2.57,0.279,0.279,0.1098,,0.3024,0.3029,0.0148,0.0016,False,True,False,,,
 401910076,MEM @ DET,prop_fg3m,over,Cade Cunningham,1630595.0,4.5,draftkings,2400.0,25.0,0.0521,19.19,0.0374,0.0374,0.0147,,0.3025,0.0406,0.0148,0.0002,False,True,False,Cade Cunningham,0.0,0.0518
-401910077,DEN @ PHI,prop_pts,under,VJ Edgecombe,1642845.0,16.5,draftkings,-108.0,1.93,0.6755,1.48,0.4853,0.4853,0.1902,,0.3009,0.5267,0.0144,0.0039,True,True,True,,,
+401910082,BKN @ OKC,prop_ast,over,Egor Demin,1642856.0,3.5,draftkings,235.0,3.35,0.3888,2.57,0.279,0.279,0.1098,,0.3024,0.3029,0.0148,0.0016,False,True,False,,,
 401910081,LAL @ NOP,prop_pr,under,Yves Missi,1642274.0,12.5,draftkings,-108.0,1.93,0.6753,1.48,0.4853,0.4853,0.19,,0.3006,0.5267,0.0144,0.0039,True,False,True,Yves Missi,0.0,0.6174
+401910077,DEN @ PHI,prop_pts,under,VJ Edgecombe,1642845.0,16.5,draftkings,-108.0,1.93,0.6755,1.48,0.4853,0.4853,0.1902,,0.3009,0.5267,0.0144,0.0039,True,True,True,,,
 401910077,DEN @ PHI,prop_reb,over,Nikola Jokic,203999.0,17.5,draftkings,910.0,10.1,0.1286,7.78,0.0925,0.0925,0.036,,0.2986,0.1004,0.0139,0.0004,False,True,False,,,
 401910077,DEN @ PHI,prop_pr,under,VJ Edgecombe,1642845.0,23.5,draftkings,-122.0,1.82,0.7133,1.4,0.5136,0.5136,0.1997,,0.2979,0.5571,0.0138,0.0042,True,True,True,,,
 401910077,DEN @ PHI,prop_reb,over,Nikola Jokic,203999.0,18.5,draftkings,1320.0,14.2,0.0913,10.95,0.0658,0.0658,0.0255,,0.2971,0.0714,0.0136,0.0003,False,False,False,,,
@@ -149,22 +149,22 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910083,SAC @ PHX,prop_pts,over,Maxime Raynaud,1642875.0,7.5,draftkings,-107.0,1.93,0.6602,1.51,0.4831,0.4831,0.1772,,0.2773,0.5217,0.0093,0.0025,True,False,True,,,
 401910077,DEN @ PHI,prop_pts,over,Jamal Murray,1627750.0,44.5,draftkings,2900.0,30.0,0.0424,23.57,0.0312,0.0312,0.0113,,0.2727,0.0336,0.0083,0.0001,False,True,False,,,
 401910088,TOR @ SAS,prop_reb,over,Victor Wembanyama,1641705.0,16.5,draftkings,630.0,7.3,0.1743,5.74,0.128,0.128,0.0462,,0.2721,0.1381,0.0082,0.0003,False,False,False,Julian Champagnie,0.2011,0.1541
-401910077,DEN @ PHI,prop_reb,over,Adem Bona,1641737.0,2.5,draftkings,111.0,2.11,0.6029,1.66,0.4429,0.4429,0.1599,,0.272,0.4778,0.0081,0.0018,True,False,False,,,
 401910079,ORL @ DAL,prop_pr,under,Max Christie,1631108.0,10.5,draftkings,-116.0,1.86,0.6831,1.46,0.5019,0.5019,0.1812,,0.272,0.5414,0.0081,0.0024,True,False,True,,,
+401910077,DEN @ PHI,prop_reb,over,Adem Bona,1641737.0,2.5,draftkings,111.0,2.11,0.6029,1.66,0.4429,0.4429,0.1599,,0.272,0.4778,0.0081,0.0018,True,False,False,,,
 401910083,SAC @ PHX,moneyline,SAC,,,,draftkings,320.0,4.2,0.2301,4.35,0.2287,0.2399,-0.0098,4.12,-0.0336,0.2399,0.0078,0.0006,False,True,True,,,
 401910076,MEM @ DET,prop_ra,over,Cade Cunningham,1630595.0,10.5,draftkings,-128.0,1.78,0.7109,1.41,0.5253,0.5253,0.1857,6.88,0.2664,0.5657,0.0077,0.0025,True,False,True,Cade Cunningham,0.0,0.75
 401910085,IND @ ATL,prop_pra,under,Pascal Siakam,1627783.0,33.5,draftkings,-108.0,1.93,0.6589,1.52,0.4853,0.4853,0.1737,,0.2691,0.5231,0.0075,0.002,True,True,True,,,
-401910082,BKN @ OKC,moneyline,BKN,,,,betr_au,450.0,5.5,0.1531,6.53,0.1742,0.1832,-0.0301,4.39,-0.1579,0.1832,0.0074,0.0004,False,True,True,,,
 401910082,BKN @ OKC,moneyline,BKN,,,,pointsbetau,450.0,5.5,0.1531,6.53,0.1742,0.1832,-0.0301,4.39,-0.1579,0.1832,0.0074,0.0004,False,True,True,,,
 401910088,TOR @ SAS,prop_pra,over,Victor Wembanyama,1641705.0,54.5,draftkings,354.0,4.54,0.2794,3.58,0.2059,0.2059,0.0736,,0.2686,0.2219,0.0074,0.0005,False,True,False,Julian Champagnie,0.3298,0.2407
+401910082,BKN @ OKC,moneyline,BKN,,,,betr_au,450.0,5.5,0.1531,6.53,0.1742,0.1832,-0.0301,4.39,-0.1579,0.1832,0.0074,0.0004,False,True,True,,,
 401910076,MEM @ DET,prop_fg3m,over,Cade Cunningham,1630595.0,1.5,draftkings,123.0,2.23,0.5634,1.78,0.4191,0.42,0.1433,,0.2563,0.4513,0.0064,0.0013,False,True,True,Cade Cunningham,0.0,0.5749
 401910085,IND @ ATL,prop_pra,under,Ivica Zubac,1627826.0,26.5,draftkings,-110.0,1.91,0.6618,1.51,0.4895,0.4895,0.1723,,0.2635,0.5271,0.0063,0.0017,True,True,True,,,
 401910081,LAL @ NOP,moneyline,NOP,,,,betr_au,315.0,4.15,0.2656,3.77,0.2315,0.2424,0.0232,4.1,0.1023,0.2424,0.006,0.0005,False,True,True,,,
 401910079,ORL @ DAL,prop_reb,over,Naji Marshall,1630230.0,5.5,draftkings,920.0,10.2,0.1237,8.08,0.0916,0.0916,0.0321,,0.2619,0.0986,0.0059,0.0002,False,True,False,,,
-401910079,ORL @ DAL,prop_reb,over,P.J. Washington,1629023.0,6.5,draftkings,211.0,3.11,0.4051,2.47,0.3005,0.3005,0.1046,,0.26,0.3233,0.0055,0.0007,False,False,False,Caleb Martin,0.4176,0.3538
 401910083,SAC @ PHX,prop_ast,over,Devin Booker,1626164.0,7.5,draftkings,354.0,4.54,0.2775,3.6,0.2059,0.2059,0.0716,,0.2597,0.2215,0.0055,0.0004,False,True,False,,,
-401910076,MEM @ DET,prop_pts,over,Duncan Robinson,1629130.0,17.5,draftkings,422.0,5.22,0.2406,4.16,0.179,0.179,0.0615,,0.2557,0.1924,0.0046,0.0003,False,False,False,Cade Cunningham,0.3921,0.2411
+401910079,ORL @ DAL,prop_reb,over,P.J. Washington,1629023.0,6.5,draftkings,211.0,3.11,0.4051,2.47,0.3005,0.3005,0.1046,,0.26,0.3233,0.0055,0.0007,False,False,False,Caleb Martin,0.4176,0.3538
 401910088,TOR @ SAS,prop_ast,under,Allen Graves,905149115.0,1.5,draftkings,-120.0,1.83,0.6849,1.46,0.5098,0.5098,0.1751,,0.2556,0.5479,0.0046,0.0014,True,False,True,,,
+401910076,MEM @ DET,prop_pts,over,Duncan Robinson,1629130.0,17.5,draftkings,422.0,5.22,0.2406,4.16,0.179,0.179,0.0615,,0.2557,0.1924,0.0046,0.0003,False,False,False,Cade Cunningham,0.3921,0.2411
 401910080,NYK @ MIL,prop_stl,over,OG Anunoby,1628384.0,2.5,draftkings,488.0,5.88,0.2134,4.69,0.1589,0.1589,0.0545,,0.2548,0.1708,0.0044,0.0002,False,True,False,,,
 401910088,TOR @ SAS,prop_ast,over,Devin Vassell,1630170.0,3.5,draftkings,220.0,3.2,0.392,2.55,0.2921,0.2921,0.1,,0.2546,0.3139,0.0043,0.0005,False,True,False,Julian Champagnie,0.4277,0.3715
 401910088,TOR @ SAS,prop_reb,over,Victor Wembanyama,1641705.0,15.5,draftkings,438.0,5.38,0.2331,4.29,0.1737,0.1737,0.0594,,0.2542,0.1867,0.0042,0.0002,False,True,False,Julian Champagnie,0.2626,0.2086
@@ -174,9 +174,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910085,IND @ ATL,prop_pr,under,Pascal Siakam,1627783.0,29.5,draftkings,-109.0,1.92,0.6501,1.54,0.4874,0.4874,0.1627,,0.2465,0.5229,0.0026,0.0007,True,True,True,,,
 401910085,IND @ ATL,prop_pr,under,Ivica Zubac,1627826.0,24.5,draftkings,-116.0,1.86,0.6691,1.49,0.5019,0.5019,0.1672,,0.2458,0.5383,0.0024,0.0007,True,True,True,,,
 401910077,DEN @ PHI,prop_ast,over,Aaron Gordon,203932.0,4.5,draftkings,810.0,9.1,0.1369,7.3,0.1027,0.1027,0.0342,,0.2457,0.1102,0.0024,0.0001,False,False,False,,,
+401910077,DEN @ PHI,prop_reb,over,Nikola Jokic,203999.0,15.5,draftkings,425.0,5.25,0.2371,4.22,0.178,0.178,0.0591,,0.245,0.1909,0.0023,0.0001,False,True,False,,,
 401910079,ORL @ DAL,prop_reb,under,Goga Bitadze,1629048.0,6.5,draftkings,103.0,2.03,0.6135,1.63,0.4604,0.4604,0.1531,,0.2454,0.4938,0.0023,0.0006,True,True,True,,,
 401910079,ORL @ DAL,prop_pts,over,Cooper Flagg,1642843.0,39.5,draftkings,1340.0,14.4,0.0865,11.56,0.0649,0.0649,0.0216,,0.2454,0.0696,0.0023,0.0,False,True,False,,,
-401910077,DEN @ PHI,prop_reb,over,Nikola Jokic,203999.0,15.5,draftkings,425.0,5.25,0.2371,4.22,0.178,0.178,0.0591,,0.245,0.1909,0.0023,0.0001,False,True,False,,,
 401910082,BKN @ OKC,prop_pra,over,Keon Ellis,1631165.0,7.5,draftkings,100.0,2.0,0.6222,1.61,0.4673,0.4673,0.1549,,0.2443,0.5011,0.0021,0.0005,True,False,True,,,
 401910082,BKN @ OKC,prop_pra,over,Keon Ellis,1631165.0,7.5,draftkings,100.0,2.0,0.6222,1.61,0.4673,0.4673,0.1549,,0.2443,0.5011,0.0021,0.0005,True,False,True,,,
 401910076,MEM @ DET,prop_fg3m,over,Cade Cunningham,1630595.0,1.5,draftkings,122.0,2.22,0.5634,1.78,0.421,0.42,0.1433,,0.2507,0.4513,0.0019,0.0004,False,True,True,Cade Cunningham,0.0,0.5749
