@@ -1,17 +1,17 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ DET,DET win + Duncan Robinson 10+ pa,2,0.5729,0.5561,1.8,1.89,2.0,0.1147,1.019,1.85-2.10
-MEM @ DET,DET win + Duncan Robinson 10+ pr,2,0.5688,0.5586,1.79,1.88,1.99,0.1099,1.018,1.85-2.10
-MEM @ DET,DET win + Daniss Jenkins 10+ pts,2,0.5415,0.5648,1.77,1.86,1.94,0.0944,1.023,1.85-2.10
-MEM @ DET,DET win + Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,3,0.4775,0.4388,2.28,2.39,2.46,0.0804,1.04,2.10-2.50
-MEM @ DET,DET win + Duncan Robinson 10+ pa + Daniss Jenkins 10+ pts,3,0.4825,0.4507,2.22,2.33,2.4,0.0797,1.045,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pa,2,0.5729,0.5511,1.81,1.91,2.03,0.1179,1.019,1.85-2.10
+MEM @ DET,DET win + Duncan Robinson 10+ pr,2,0.5688,0.5524,1.81,1.9,2.02,0.1138,1.018,1.85-2.10
+MEM @ DET,DET win + Daniss Jenkins 10+ pts,2,0.5415,0.5621,1.78,1.87,1.95,0.0958,1.023,1.85-2.10
+MEM @ DET,DET win + Duncan Robinson 10+ pa + Daniss Jenkins 10+ pts,3,0.4825,0.4445,2.25,2.36,2.44,0.0843,1.045,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,3,0.4775,0.4343,2.3,2.42,2.5,0.0839,1.04,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 10+ pr + Daniss Jenkins 10+ pts,3,0.4803,0.4466,2.24,2.35,2.42,0.083,1.047,2.10-2.50
 MEM @ DET,DET win + Ausar Thompson 10+ pa,2,0.5992,0.6311,1.58,1.66,1.71,0.0781,1.01,1.65-1.85
-MEM @ DET,DET win + Duncan Robinson 10+ pr + Daniss Jenkins 10+ pts,3,0.4803,0.4538,2.2,2.31,2.38,0.0778,1.047,2.10-2.50
-MEM @ DET,DET win + Duncan Robinson 1+ 3pm,2,0.6072,0.63,1.59,1.67,1.71,0.0763,1.004,1.65-1.85
-MEM @ DET,DET win + Ausar Thompson 4+ reb,2,0.5956,0.6266,1.6,1.68,1.7,0.0666,0.999,1.65-1.85
-MEM @ DET,Duncan Robinson 10+ pr + Daniss Jenkins 1+ 3pm + Cedric Coward 10+ pts,3,0.6226,0.5243,1.91,2.0,1.64,-0.1389,1.003,1.50-1.65
-MEM @ DET,Ausar Thompson 4+ ast + Duncan Robinson 1+ 3pm + Daniss Jenkins 10+ pts,3,0.635,0.5535,1.81,1.9,1.55,-0.1436,1.009,1.50-1.65
-MEM @ DET,Ausar Thompson 4+ ast + Daniss Jenkins 1+ 3pm + Duncan Robinson 1+ 3pm,3,0.659,0.5691,1.76,1.85,1.5,-0.1446,1.004,1.50-1.65
-DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jabari Walker 4+ reb,2,0.6041,0.4433,2.26,2.37,2.18,-0.0325,1.002,2.10-2.50
+MEM @ DET,DET win + Duncan Robinson 1+ 3pm,2,0.6072,0.6298,1.59,1.67,1.71,0.0764,1.004,1.65-1.85
+MEM @ DET,DET win + Ausar Thompson 4+ reb,2,0.5956,0.6277,1.59,1.67,1.7,0.0661,0.999,1.65-1.85
+MEM @ DET,Ausar Thompson 4+ ast + John Collins 4+ reb,2,0.6517,0.5909,1.69,1.78,1.52,-0.0998,1.002,1.50-1.65
+MEM @ DET,Duncan Robinson 10+ pa + John Collins 4+ reb + Ausar Thompson 10+ pa,3,0.6434,0.532,1.88,1.97,1.63,-0.1315,1.006,1.50-1.65
+MEM @ DET,Ausar Thompson 4+ ast + Duncan Robinson 1+ 3pm + Daniss Jenkins 10+ pts,3,0.635,0.55,1.82,1.91,1.56,-0.142,1.009,1.50-1.65
+DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jabari Walker 4+ reb,2,0.6041,0.4417,2.26,2.38,2.19,-0.0315,1.002,2.10-2.50
 DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jabari Walker 5+ pa,2,0.6614,0.4809,2.08,2.18,2.01,-0.0325,0.999,1.85-2.10
 DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jamal Murray 4+ ast,2,0.5441,0.3939,2.54,2.67,2.45,-0.0353,0.995,2.10-2.50
 DEN @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jamal Murray 1+ 3pm,2,0.6381,0.4721,2.12,2.22,2.04,-0.0365,1.0,1.85-2.10
@@ -22,7 +22,7 @@ DEN @ PHI,DEN win + Cameron Johnson 10+ pa,2,0.597,0.5676,1.76,1.85,1.68,-0.0493
 DEN @ PHI,DEN win + Nikola Jokic 6+ ast,2,0.6172,0.5864,1.71,1.79,1.6,-0.0594,1.012,1.50-1.65
 DEN @ PHI,DEN win + Jamal Murray 1+ 3pm,2,0.6351,0.6041,1.66,1.74,1.55,-0.0659,1.005,1.50-1.65
 DEN @ PHI,DEN win + Nikola Jokic 8+ reb,2,0.6032,0.569,1.76,1.85,1.64,-0.0668,1.002,1.50-1.65
-DEN @ PHI,Jabari Walker 10+ pa + Anfernee Simons 10+ pts,2,0.6304,0.5282,1.89,1.99,1.76,-0.0682,1.012,1.65-1.85
+DEN @ PHI,DEN win + Jabari Walker 4+ reb,2,0.597,0.5613,1.78,1.87,1.66,-0.0677,1.0,1.65-1.85
 CHA @ BOS,Coby White pa under 20.5 + BOS win,2,0.4956,0.4376,2.29,2.4,2.32,0.0166,1.043,2.10-2.50
 CHA @ BOS,Coby White pts under 16.5 + BOS win,2,0.4888,0.4364,2.29,2.41,2.32,0.014,1.045,2.10-2.50
 CHA @ BOS,Coby White pra under 24.5 + BOS win,2,0.5212,0.4686,2.13,2.24,2.15,0.0074,1.04,2.10-2.50
@@ -71,18 +71,18 @@ LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Derik Queen 4+ reb,2,0.6216,0.475,2.1
 LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6077,0.5763,1.74,1.82,1.63,-0.0582,0.997,1.50-1.65
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7174,0.585,1.71,1.79,1.59,-0.071,1.0,1.50-1.65
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7024,0.5847,1.71,1.8,1.58,-0.0772,0.999,1.50-1.65
-BKN @ OKC,Keon Ellis 5+ pra + Danny Wolf 14+ pra,2,0.5447,0.4062,2.46,2.58,2.36,-0.0403,1.008,2.10-2.50
-BKN @ OKC,Keon Ellis 5+ pra + Danny Wolf 12+ pr,2,0.5398,0.4101,2.44,2.56,2.34,-0.0415,1.009,2.10-2.50
-BKN @ OKC,game over 222.5 + Julius Randle 20+ pra,2,0.4444,0.4413,2.27,2.38,2.16,-0.0448,1.044,2.10-2.50
-BKN @ OKC,Keon Ellis 5+ pa + Danny Wolf 5+ pa,2,0.6764,0.5156,1.94,2.04,1.85,-0.048,1.002,1.65-1.85
-BKN @ OKC,Keon Ellis 5+ pa + OKC win,2,0.6142,0.4939,2.02,2.13,1.92,-0.0538,0.984,1.85-2.10
-BKN @ OKC,Keon Ellis 5+ pra + Kenrich Williams 3pm under 1.5,2,0.5911,0.4563,2.19,2.3,2.07,-0.0557,0.999,1.85-2.10
-BKN @ OKC,Keon Ellis 5+ pa + Julius Randle 4+ reb,2,0.6388,0.5027,1.99,2.09,1.88,-0.0559,1.004,1.85-2.10
-BKN @ OKC,Keon Ellis 5+ pa + Noah Clowney 5+ pa,2,0.6598,0.5193,1.93,2.02,1.82,-0.0569,1.003,1.65-1.85
-BKN @ OKC,Keon Ellis 5+ pra + OKC win,2,0.7287,0.608,1.64,1.73,1.55,-0.0572,0.994,1.50-1.65
-BKN @ OKC,Keon Ellis 5+ pa + Julius Randle 20+ pra,2,0.664,0.5278,1.89,1.99,1.78,-0.0581,1.004,1.65-1.85
-BKN @ OKC,Keon Ellis 5+ pra + Julius Randle 4+ reb,2,0.7493,0.6119,1.63,1.72,1.52,-0.0697,1.002,1.50-1.65
-BKN @ OKC,Keon Ellis 5+ pra + OKC win + Jared McCain 10+ pra,3,0.6812,0.549,1.82,1.91,1.63,-0.1052,0.999,1.50-1.65
+BKN @ OKC,Danny Wolf 14+ pra + Keon Ellis 5+ pra,2,0.5447,0.4113,2.43,2.55,2.32,-0.0442,1.008,2.10-2.50
+BKN @ OKC,Keon Ellis 5+ pra + Danny Wolf 12+ pr,2,0.5398,0.4153,2.41,2.53,2.3,-0.0453,1.009,2.10-2.50
+BKN @ OKC,Keon Ellis 5+ pa + Kenrich Williams 3pm under 1.5,2,0.503,0.3815,2.62,2.75,2.49,-0.0496,1.0,2.10-2.50
+BKN @ OKC,Keon Ellis 5+ pa + Danny Wolf 5+ pa,2,0.6764,0.5272,1.9,1.99,1.79,-0.0554,1.002,1.65-1.85
+BKN @ OKC,Keon Ellis 5+ pra + Kenrich Williams 3pm under 1.5,2,0.5911,0.4613,2.17,2.28,2.04,-0.0589,0.999,1.85-2.10
+BKN @ OKC,Keon Ellis 5+ pa + OKC win,2,0.6142,0.5043,1.98,2.08,1.86,-0.0607,0.984,1.85-2.10
+BKN @ OKC,Keon Ellis 5+ pra + OKC win,2,0.7287,0.6156,1.62,1.71,1.53,-0.061,0.994,1.50-1.65
+BKN @ OKC,BKN +11.5 + Julius Randle 15+ pr,2,0.3943,0.4478,2.23,2.35,2.09,-0.0632,1.02,1.85-2.10
+BKN @ OKC,Keon Ellis 5+ pa + Noah Clowney 5+ pa,2,0.6598,0.529,1.89,1.98,1.77,-0.0632,1.003,1.65-1.85
+BKN @ OKC,Keon Ellis 5+ pa + Julius Randle 4+ reb,2,0.6388,0.5151,1.94,2.04,1.82,-0.0638,1.004,1.65-1.85
+BKN @ OKC,Keon Ellis 5+ pa + Jared McCain 10+ pra,2,0.6852,0.5638,1.77,1.86,1.64,-0.0726,1.0,1.50-1.65
+BKN @ OKC,Keon Ellis 5+ pra + OKC win + Jared McCain 10+ pra,3,0.6812,0.5559,1.8,1.89,1.6,-0.1089,0.999,1.50-1.65
 SAC @ PHX,Oso Ighodaro 3+ ast + PHX win,2,0.4759,0.4076,2.45,2.58,2.41,-0.0171,1.021,2.10-2.50
 SAC @ PHX,Precious Achiuwa 7+ ra + PHX win,2,0.4909,0.3965,2.52,2.65,2.46,-0.0236,0.993,2.10-2.50
 SAC @ PHX,Precious Achiuwa 14+ pr + PHX win,2,0.5201,0.4053,2.47,2.59,2.39,-0.0304,0.975,2.10-2.50
