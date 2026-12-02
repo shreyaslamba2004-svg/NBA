@@ -1,12 +1,12 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIN @ POR,Scoot Henderson 19+ pra + Sidy Cissoko 10+ pra,2,0.6702,0.4417,2.26,2.38,2.29,0.0103,1.004,2.10-2.50
 MIN @ POR,Jrue Holiday 23+ pra + Sidy Cissoko 10+ pra,2,0.6528,0.4278,2.34,2.45,2.36,0.0096,1.005,2.10-2.50
-MIN @ POR,Jrue Holiday 18+ pr + Sidy Cissoko 10+ pra,2,0.6562,0.4458,2.24,2.36,2.25,0.0028,1.005,2.10-2.50
-MIN @ POR,Scoot Henderson 19+ pra + Jrue Holiday 10+ pr,2,0.719,0.4913,2.04,2.14,2.03,-0.0029,1.002,1.85-2.10
-MIN @ POR,Scoot Henderson 19+ pra + Toumani Camara 5+ pa,2,0.7172,0.5037,1.99,2.08,1.96,-0.0116,1.002,1.85-2.10
-MIN @ POR,Jrue Holiday 23+ pra + Toumani Camara 5+ pa,2,0.6978,0.4872,2.05,2.16,2.02,-0.0135,1.001,1.85-2.10
+MIN @ POR,Scoot Henderson 19+ pra + Sidy Cissoko 10+ pra,2,0.6702,0.4444,2.25,2.36,2.25,-0.0004,1.004,2.10-2.50
+MIN @ POR,Jrue Holiday 14+ pts + Sidy Cissoko 10+ pra,2,0.6323,0.436,2.29,2.41,2.29,-0.0029,1.005,2.10-2.50
+MIN @ POR,Scoot Henderson 19+ pra + Jrue Holiday 10+ pr,2,0.719,0.4943,2.02,2.12,2.0,-0.0135,1.002,1.85-2.10
+MIN @ POR,Scoot Henderson 19+ pra + Toumani Camara 10+ pra,2,0.6943,0.4889,2.05,2.15,2.01,-0.0167,1.006,1.85-2.10
+MIN @ POR,Scoot Henderson 19+ pra + Donovan Clingan 1+ blk,2,0.6748,0.4703,2.13,2.23,2.09,-0.0185,1.001,1.85-2.10
 MIN @ POR,Scoot Henderson 3+ reb + Jrue Holiday 10+ pr,2,0.6725,0.517,1.93,2.03,1.84,-0.0509,1.002,1.65-1.85
-MIN @ POR,Scoot Henderson 3+ reb + Toumani Camara 5+ pa,2,0.6707,0.53,1.89,1.98,1.77,-0.0594,1.002,1.65-1.85
+MIN @ POR,Scoot Henderson 3+ reb + Toumani Camara 10+ pra,2,0.6476,0.51,1.96,2.06,1.85,-0.0567,1.003,1.65-1.85
 MIN @ POR,Sidy Cissoko 10+ pra + Jrue Holiday 10+ pr + Rudy Gobert 15+ pr,3,0.7394,0.5643,1.77,1.86,1.57,-0.1144,1.001,1.50-1.65
 MIN @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 1+ blk + Toumani Camara 10+ pr,3,0.7452,0.5764,1.73,1.82,1.54,-0.1152,1.005,1.50-1.65
 MIN @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 1+ blk + Ayo Dosunmu 20+ pra,3,0.7343,0.5713,1.75,1.84,1.55,-0.1165,1.005,1.50-1.65
