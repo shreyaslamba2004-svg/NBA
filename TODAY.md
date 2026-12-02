@@ -1,6 +1,6 @@
 # NBA model · Tue 01 Dec 2026 (US date)
 
-Updated **Wed 02 Dec, 01:35 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 02 Dec, 01:40 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,22 +18,20 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Ja Morant PA over 39.5 (40+) | MIN @ POR | draftkings | 17.40 | 14.49 | 8.09 | 12.4% | 5.4% | 6.9% | +20.0% | +115.2% | 0.3% |
 | Scoot Henderson AST over 5.5 (6+) | MIN @ POR | draftkings | 15.40 | 13.12 | 7.58 | 13.2% | 6.1% | 7.6% | +17.4% | +103.3% | 0.3% |
-| Ja Morant PA over 39.5 (40+) | MIN @ POR | draftkings | 15.60 | 13.55 | 8.09 | 12.4% | 6.0% | 7.4% | +15.1% | +92.9% | 0.3% |
 | Ja Morant PTS over 34.5 (35+) | MIN @ POR | draftkings | 24.00 | 20.92 | 12.58 | 8.0% | 3.9% | 4.8% | +14.7% | +90.8% | 0.2% |
+| Ja Morant PA over 34.5 (35+) | MIN @ POR | draftkings | 7.90 | 6.99 | 4.32 | 23.2% | 11.8% | 14.3% | +13.0% | +83.0% | 0.5% |
 | Jrue Holiday PTS over 24.5 (25+) | MIN @ POR | draftkings | 10.20 | 9.13 | 5.76 | 17.4% | 9.2% | 10.9% | +11.7% | +77.1% | 0.3% |
 | Ja Morant PTS over 29.5 (30+) | MIN @ POR | draftkings | 10.80 | 9.68 | 6.12 | 16.4% | 8.6% | 10.3% | +11.6% | +76.6% | 0.3% |
 | Jrue Holiday PTS over 29.5 (30+) | MIN @ POR | draftkings | 24.00 | 21.60 | 13.76 | 7.3% | 3.9% | 4.6% | +11.1% | +74.4% | 0.1% |
 | Jrue Holiday AST over 7.5 (8+) | MIN @ POR | draftkings | 8.50 | 7.72 | 5.00 | 20.0% | 11.0% | 13.0% | +10.1% | +69.9% | 0.3% |
-| Ja Morant PA over 44.5 (45+) | MIN @ POR | draftkings | 27.00 | 24.63 | 16.06 | 6.2% | 3.5% | 4.1% | +9.7% | +68.1% | 0.1% |
-| Ja Morant PA over 34.5 (35+) | MIN @ POR | draftkings | 7.20 | 6.58 | 4.32 | 23.2% | 13.0% | 15.2% | +9.4% | +66.8% | 0.4% |
 | Draymond Green AST over 9.5 (10+) | UTA @ GSW | draftkings | 17.40 | 15.95 | 10.51 | 9.5% | 5.4% | 6.3% | +9.2% | +65.6% | 0.1% |
 | Jrue Holiday AST over 9.5 (10+) | MIN @ POR | draftkings | 24.00 | 22.08 | 14.66 | 6.8% | 3.9% | 4.5% | +8.8% | +63.7% | 0.1% |
+| Deni Avdija PA over 44.5 (45+) | MIN @ POR | draftkings | 17.00 | 15.67 | 10.45 | 9.6% | 5.5% | 6.4% | +8.5% | +62.6% | 0.1% |
 | Donovan Clingan BLK over 4.5 (5+) | MIN @ POR | draftkings | 11.20 | 10.37 | 7.01 | 14.3% | 8.3% | 9.6% | +7.9% | +59.9% | 0.2% |
 | Ja Morant REB over 5.5 (6+) | MIN @ POR | draftkings | 8.10 | 7.57 | 5.21 | 19.2% | 11.5% | 13.2% | +7.0% | +55.4% | 0.2% |
 | Charles Bassey BLK over 2.5 (3+) | UTA @ GSW | draftkings | 8.80 | 8.26 | 5.75 | 17.4% | 10.6% | 12.1% | +6.5% | +53.0% | 0.2% |
-| Jrue Holiday PR over 29.5 (30+) | MIN @ POR | draftkings | 8.10 | 7.62 | 5.31 | 18.8% | 11.5% | 13.1% | +6.3% | +52.5% | 0.2% |
-| Jrue Holiday PR over 34.5 (35+) | MIN @ POR | draftkings | 18.20 | 17.15 | 12.05 | 8.3% | 5.1% | 5.8% | +6.0% | +51.1% | 0.1% |
 | Donovan Clingan AST over 5.5 (6+) | MIN @ POR | draftkings | 19.40 | 18.32 | 12.86 | 7.8% | 4.8% | 5.5% | +6.0% | +50.9% | 0.1% |
 | Donovan Clingan BLK over 3.5 (4+) | MIN @ POR | draftkings | 5.40 | 5.11 | 3.61 | 27.7% | 17.3% | 19.6% | +5.7% | +49.5% | 0.3% |
 | Donovan Clingan AST over 3.5 (4+) | MIN @ POR | draftkings | 4.70 | 4.46 | 3.17 | 31.6% | 19.9% | 22.4% | +5.4% | +48.4% | 0.4% |
@@ -72,6 +70,7 @@ Out: Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe (POR), Robert Willia
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Donovan Clingan AST over 2.5 (3+) | MIN @ POR | draftkings | 2.47 | 2.44 | 1.92 | 52.0% | 38.0% | 41.0% | +1.4% | +28.3% | 0.2% |
+| Ja Morant PA over 24.5 (25+) | MIN @ POR | draftkings | 2.02 | 2.02 | 1.71 | 58.6% | 47.1% | 49.6% | +0.1% | +18.3% | 0.0% |
 
 <details><summary>MIN players (confirmed only)</summary>
 
@@ -121,7 +120,7 @@ Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Moses Moody (GSW), Kristaps Po
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Yaxel Lendeborg PTS under 21.5 | UTA @ GSW | pointsbetau | 1.90 | 1.85 | 1.58 | 63.3% | 51.3% | 53.9% | +2.5% | +20.3% | 0.7% |
 | Darryn Peterson PTS under 17.5 | UTA @ GSW | tab | 1.95 | 1.93 | 1.75 | 57.2% | 50.4% | 51.9% | +1.3% | +11.7% | 0.3% |
-| Charles Bassey PTS under 11.5 | UTA @ GSW | pointsbetau | 1.95 | 1.94 | 1.68 | 59.4% | 49.3% | 51.5% | +0.5% | +16.0% | 0.1% |
+| Charles Bassey PTS under 11.5 | UTA @ GSW | betright | 1.95 | 1.94 | 1.68 | 59.4% | 49.3% | 51.5% | +0.5% | +16.0% | 0.1% |
 | Brandon Williams PTS under 9.5 | UTA @ GSW | tab | 2.00 | 1.99 | 1.96 | 51.0% | 50.0% | 50.2% | +0.4% | +1.9% | 0.1% |
 | Jaxson Hayes PTS over 6.5 (7+) | UTA @ GSW | sportsbet | 1.93 | 1.92 | 1.72 | 58.2% | 50.4% | 52.1% | +0.4% | +12.1% | 0.1% |
 | Jusuf Nurkic PTS over 8.5 (9+) | UTA @ GSW | sportsbet | 1.91 | 1.91 | 1.65 | 60.6% | 50.1% | 52.4% | +0.0% | +15.6% | 0.0% |

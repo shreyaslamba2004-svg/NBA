@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MIN @ POR,Scoot Henderson 19+ pra + Jrue Holiday 10+ pts,2,0.6577,0.4449,2.25,2.36,2.25,0.0007,1.009,2.10-2.50
-MIN @ POR,Scoot Henderson 19+ pra + Jrue Holiday 15+ pr,2,0.6301,0.4285,2.33,2.45,2.33,-0.0026,1.007,2.10-2.50
 MIN @ POR,Scoot Henderson 19+ pra + Sidy Cissoko 10+ pra,2,0.6702,0.4554,2.2,2.31,2.18,-0.0057,1.004,2.10-2.50
+MIN @ POR,Scoot Henderson 17+ pr + Jrue Holiday 10+ pts,2,0.6098,0.4223,2.37,2.49,2.35,-0.0066,1.01,2.10-2.50
+MIN @ POR,Scoot Henderson 19+ pra + Toumani Camara 10+ pr,2,0.6621,0.4733,2.11,2.22,2.08,-0.0167,1.009,1.85-2.10
 MIN @ POR,Scoot Henderson 19+ pra + Donovan Clingan 1+ blk,2,0.6748,0.4787,2.09,2.19,2.04,-0.0215,1.001,1.85-2.10
 MIN @ POR,Scoot Henderson 19+ pra + Ayo Dosunmu 20+ pra,2,0.65,0.4676,2.14,2.25,2.09,-0.022,1.005,1.85-2.10
-MIN @ POR,Scoot Henderson 19+ pra + Ayo Dosunmu 15+ pr,2,0.6727,0.4802,2.08,2.19,2.03,-0.0229,1.002,1.85-2.10
+MIN @ POR,Scoot Henderson 3+ reb + Toumani Camara 5+ pa,2,0.6707,0.5306,1.88,1.98,1.78,-0.0537,1.002,1.65-1.85
+MIN @ POR,Donovan Clingan 14+ ra + Toumani Camara 5+ pa,2,0.6321,0.5137,1.95,2.04,1.81,-0.0691,1.0,1.65-1.85
 MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Donovan Clingan 1+ blk,3,0.7414,0.551,1.81,1.91,1.63,-0.1025,1.006,1.50-1.65
+MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Rudy Gobert 15+ pr,3,0.6748,0.5023,1.99,2.09,1.78,-0.1036,1.006,1.65-1.85
 MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Donovan Clingan 8+ reb,3,0.7271,0.5456,1.83,1.92,1.64,-0.1045,1.007,1.50-1.65
-MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Rudy Gobert 15+ pr,3,0.6748,0.5049,1.98,2.08,1.77,-0.1051,1.006,1.65-1.85
-MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Ayo Dosunmu 15+ pr,3,0.7378,0.5518,1.81,1.9,1.62,-0.1054,1.005,1.50-1.65
-MIN @ POR,Sidy Cissoko 10+ pra + Jrue Holiday 15+ pr + Donovan Clingan 1+ blk,3,0.7103,0.5307,1.88,1.98,1.69,-0.1054,1.005,1.65-1.85
-MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Scoot Henderson 1+ 3pm,3,0.6947,0.5223,1.91,2.01,1.71,-0.106,1.006,1.65-1.85
+MIN @ POR,Jrue Holiday 10+ pts + Sidy Cissoko 10+ pra + Ayo Dosunmu 15+ pr,3,0.7378,0.5527,1.81,1.9,1.62,-0.1058,1.005,1.50-1.65
 UTA @ GSW,Yaxel Lendeborg pts under 21.5 + Jusuf Nurkic 6+ reb,2,0.534,0.428,2.34,2.45,2.28,-0.0247,1.0,2.10-2.50
 UTA @ GSW,Yaxel Lendeborg pts under 21.5 + Keyonte George 4+ ast,2,0.5578,0.4466,2.24,2.35,2.18,-0.0261,0.998,2.10-2.50
 UTA @ GSW,Yaxel Lendeborg pts under 21.5 + Ace Bailey 10+ pts,2,0.5108,0.4129,2.42,2.54,2.36,-0.0275,1.0,2.10-2.50
