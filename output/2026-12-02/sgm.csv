@@ -59,18 +59,18 @@ NYK @ MIL,NYK win + OG Anunoby 10+ pts,2,0.6727,0.6176,1.62,1.7,1.53,-0.0568,1.0
 NYK @ MIL,NYK win + Landry Shamet 1+ 3pm,2,0.6806,0.6191,1.62,1.7,1.52,-0.0593,1.008,1.50-1.65
 NYK @ MIL,NYK win + OG Anunoby 1+ 3pm,2,0.6733,0.6201,1.61,1.69,1.51,-0.0631,1.007,1.50-1.65
 NYK @ MIL,Jalen Brunson ra under 10.5 + Landry Shamet 5+ pra,2,0.6497,0.5226,1.91,2.01,1.79,-0.0666,0.998,1.65-1.85
-LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Sandro Mamukelashvili 3pm under 1.5,2,0.587,0.4075,2.45,2.58,2.42,-0.0144,1.006,2.10-2.50
+LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Sandro Mamukelashvili 3pm under 1.5,2,0.587,0.4085,2.45,2.57,2.41,-0.0152,1.006,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + LAL win,2,0.5591,0.4642,2.15,2.26,2.1,-0.0236,0.988,2.10-2.50
 LAL @ NOP,Walker Kessler 2+ blk + LAL win,2,0.5152,0.4409,2.27,2.38,2.21,-0.0238,0.998,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.6955,0.5182,1.93,2.03,1.85,-0.0432,0.999,1.65-1.85
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Luka Doncic 1+ stl,2,0.6362,0.475,2.11,2.21,2.01,-0.0438,0.999,1.85-2.10
-LAL @ NOP,LAL win + Sandro Mamukelashvili 3pm under 1.5,2,0.5521,0.4869,2.05,2.16,1.96,-0.0441,0.988,1.85-2.10
+LAL @ NOP,LAL win + Sandro Mamukelashvili 3pm under 1.5,2,0.5521,0.4881,2.05,2.15,1.96,-0.0449,0.988,1.85-2.10
+LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Jeremiah Fears 4+ ast,2,0.6145,0.4692,2.13,2.24,2.03,-0.0481,1.001,1.85-2.10
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7273,0.5584,1.79,1.88,1.7,-0.05,1.001,1.65-1.85
-LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Saddiq Bey 1+ 3pm,2,0.6731,0.5218,1.92,2.01,1.82,-0.051,1.003,1.65-1.85
-LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Derik Queen 4+ reb,2,0.6216,0.475,2.11,2.21,2.0,-0.0511,0.998,1.85-2.10
+LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Saddiq Bey 1+ 3pm,2,0.6731,0.5205,1.92,2.02,1.82,-0.0504,1.003,1.65-1.85
 LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6077,0.5763,1.74,1.82,1.63,-0.0582,0.997,1.50-1.65
-LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7174,0.585,1.71,1.79,1.59,-0.071,1.0,1.50-1.65
-LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7024,0.5847,1.71,1.8,1.58,-0.0772,0.999,1.50-1.65
+LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7174,0.5865,1.71,1.79,1.58,-0.0718,1.0,1.50-1.65
+LAL @ NOP,LAL win + Saddiq Bey 10+ pts,2,0.5841,0.5666,1.76,1.85,1.63,-0.0781,0.982,1.50-1.65
 BKN @ OKC,Danny Wolf 14+ pra + Keon Ellis 5+ pra,2,0.5447,0.4113,2.43,2.55,2.32,-0.0442,1.008,2.10-2.50
 BKN @ OKC,Keon Ellis 5+ pra + Danny Wolf 12+ pr,2,0.5398,0.4153,2.41,2.53,2.3,-0.0453,1.009,2.10-2.50
 BKN @ OKC,Keon Ellis 5+ pa + Kenrich Williams 3pm under 1.5,2,0.503,0.3815,2.62,2.75,2.49,-0.0496,1.0,2.10-2.50
@@ -95,18 +95,18 @@ SAC @ PHX,PHX win + Dillon Brooks 15+ pr,2,0.6049,0.5825,1.72,1.8,1.61,-0.0594,1
 SAC @ PHX,PHX win + Precious Achiuwa 10+ pra,2,0.6939,0.6204,1.61,1.69,1.52,-0.0598,0.993,1.50-1.65
 SAC @ PHX,Collin Gillespie 3pm under 2.5 + Precious Achiuwa 5+ pa,2,0.652,0.5148,1.94,2.04,1.82,-0.0639,0.998,1.65-1.85
 SAC @ PHX,Collin Gillespie 3pm under 2.5 + Keegan Murray 10+ pra,2,0.6577,0.5462,1.83,1.92,1.69,-0.0764,1.0,1.65-1.85
-MIN @ LAC,Derrick Jones Jr. 13+ pr + Darius Garland 15+ pr,2,0.5957,0.4759,2.1,2.21,1.98,-0.0557,1.008,1.85-2.10
+MIN @ LAC,Derrick Jones Jr. 10+ pra + game over 216.5,2,0.5663,0.4074,2.45,2.58,2.34,-0.0462,1.026,2.10-2.50
+MIN @ LAC,Derrick Jones Jr. 15+ pra + Darius Garland 15+ pr,2,0.551,0.4405,2.27,2.38,2.15,-0.0548,1.009,2.10-2.50
+MIN @ LAC,Derrick Jones Jr. 13+ pr + Darius Garland 15+ pr,2,0.5957,0.4779,2.09,2.2,1.98,-0.0553,1.008,1.85-2.10
 MIN @ LAC,Derrick Jones Jr. 9+ pts + Darius Garland 15+ pr,2,0.6022,0.4844,2.06,2.17,1.95,-0.0567,1.009,1.85-2.10
-MIN @ LAC,Derrick Jones Jr. 11+ pa + Darius Garland 15+ pr,2,0.5505,0.4439,2.25,2.37,2.12,-0.0567,1.01,2.10-2.50
-MIN @ LAC,Derrick Jones Jr. 13+ pr + Darius Garland 1+ 3pm,2,0.6033,0.4795,2.09,2.19,1.96,-0.0578,1.004,1.85-2.10
-MIN @ LAC,Derrick Jones Jr. 11+ pa + Darius Garland 1+ 3pm,2,0.5568,0.4468,2.24,2.35,2.1,-0.06,1.005,2.10-2.50
-MIN @ LAC,Derrick Jones Jr. 11+ pa + Jaden McDaniels 10+ pts,2,0.549,0.4384,2.28,2.4,2.14,-0.0616,1.002,2.10-2.50
-MIN @ LAC,MIN win + Jaden McDaniels 10+ pts,2,0.4982,0.5653,1.77,1.86,1.64,-0.0706,1.016,1.50-1.65
-MIN @ LAC,MIN win + Bones Hyland 10+ pa,2,0.4998,0.5758,1.74,1.82,1.61,-0.0747,1.016,1.50-1.65
-MIN @ LAC,MIN win + Jaden McDaniels 15+ pr,2,0.4923,0.562,1.78,1.87,1.65,-0.0748,1.013,1.50-1.65
-MIN @ LAC,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4843,0.5577,1.79,1.88,1.65,-0.0792,1.011,1.65-1.85
-MIN @ LAC,MIN win + Terrence Shannon Jr. 1+ 3pm,2,0.4306,0.4992,2.0,2.1,1.84,-0.0803,1.012,1.65-1.85
-MIN @ LAC,Brook Lopez reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.596,0.4985,2.01,2.11,1.84,-0.0819,0.997,1.65-1.85
+MIN @ LAC,Derrick Jones Jr. 15+ pra + Darius Garland 1+ 3pm,2,0.5578,0.4437,2.25,2.37,2.12,-0.0574,1.005,2.10-2.50
+MIN @ LAC,Derrick Jones Jr. 13+ pr + Darius Garland 1+ 3pm,2,0.6033,0.4816,2.08,2.18,1.96,-0.0575,1.004,1.85-2.10
+MIN @ LAC,MIN win + Jaden McDaniels 10+ pts,2,0.4982,0.5659,1.77,1.86,1.64,-0.0709,1.016,1.50-1.65
+MIN @ LAC,MIN win + Bones Hyland 10+ pa,2,0.4998,0.5768,1.73,1.82,1.6,-0.0751,1.016,1.50-1.65
+MIN @ LAC,MIN win + Jaden McDaniels 15+ pr,2,0.4923,0.5637,1.77,1.86,1.64,-0.0757,1.013,1.50-1.65
+MIN @ LAC,MIN win + Terrence Shannon Jr. 1+ 3pm,2,0.4306,0.4984,2.01,2.11,1.85,-0.0799,1.012,1.65-1.85
+MIN @ LAC,Brook Lopez reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.596,0.4976,2.01,2.11,1.85,-0.0813,0.997,1.65-1.85
+MIN @ LAC,MIN win + Derrick Jones Jr. 10+ pra,2,0.4687,0.4989,2.0,2.1,1.84,-0.0822,0.984,1.65-1.85
 IND @ ATL,ATL win + Nickeil Alexander-Walker 6+ ra,2,0.471,0.3851,2.6,2.73,2.47,-0.048,1.012,2.10-2.50
 IND @ ATL,ATL -6.5 + Luguentz Dort 10+ pra,2,0.488,0.4013,2.49,2.62,2.36,-0.0525,1.017,2.10-2.50
 IND @ ATL,Nickeil Alexander-Walker 6+ ra + Onyeka Okongwu blk under 1.5,2,0.4811,0.3817,2.62,2.75,2.47,-0.0579,1.004,2.10-2.50
