@@ -1,33 +1,33 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910076,DET,1628381,John Collins,,,1.0,,,
+401910076,DET,1628381,John Collins,Starting,,1.0,,,1.0
 401910076,DET,1630595,Cade Cunningham,Out,,0.0,Cunningham (knee) is listed as out for Wednesday's game versus Memphis.,,
 401910076,DET,1631105,Jalen Duren,Out,Injury/Illness-RightHamstringStrain,0.0,"Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",,
 401910076,DET,1629750,Javonte Green,,,1.0,,,
 401910076,DET,904397449,Elijah Harkless,,,1.0,,,
 401910076,DET,1641842,Ronald Holland II,,,1.0,,,
 401910076,DET,1628989,Kevin Huerter,Available,Injury/Illness-LeftCalfContusion,1.0,,,
-401910076,DET,1642450,Daniss Jenkins,,,1.0,,,
-401910076,DET,1630198,Isaiah Joe,,,1.0,,,
+401910076,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
+401910076,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
 401910076,DET,905107818,Isaac Jones,Out,GLeague-Two-Way,0.0,,,
 401910076,DET,1642404,Chaz Lanier,,,1.0,,,
 401910076,DET,905258459,Ebuka Okorie,Out,Injury/Illness-LeftObliqueStrain,0.0,"The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",,
 401910076,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401910076,DET,1627752,Taurean Prince,Out,,0.0,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,
 401910076,DET,1630194,Paul Reed,Available,Injury/Illness-RightWristSprain,1.0,,,
-401910076,DET,1629130,Duncan Robinson,,,1.0,,,
+401910076,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
 401910076,DET,1642449,Tolu Smith,,,1.0,,,
-401910076,DET,1641709,Ausar Thompson,,,1.0,,,
+401910076,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
 401910076,MEM,905041935,Cameron Boozer,Out,,0.0,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,
-401910076,MEM,1642907,Cedric Coward,,,1.0,,,
-401910076,MEM,1641744,Zach Edey,,,1.0,,,
+401910076,MEM,1642907,Cedric Coward,Starting,,1.0,,,1.0
+401910076,MEM,1641744,Zach Edey,Starting,,1.0,,,1.0
 401910076,MEM,203924,Jerami Grant,Out,Injury/Illness-LeftCalfStrain,0.0,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,,
 401910076,MEM,1641707,Taylor Hendricks,,,1.0,,,
 401910076,MEM,1641713,GG Jackson,Out,,0.0,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,
-401910076,MEM,1629660,Ty Jerome,,,1.0,,,
+401910076,MEM,1629660,Ty Jerome,Starting,,1.0,,,1.0
 401910076,MEM,905231919,Karim Lopez,Out,GLeague-OnAssignment,0.0,,,
 401910076,MEM,1643133,Lawson Lovering,,,1.0,,,
 401910076,MEM,1642942,Jahmai Mashack,,,1.0,,,
-401910076,MEM,1631200,Kris Murray,,,1.0,,,
+401910076,MEM,1631200,Kris Murray,Starting,,1.0,,,1.0
 401910076,MEM,1630590,Scotty Pippen Jr.,Out,,0.0,Pippen (back) is out for Wednesday's game against the Clippers.,,
 401910076,MEM,904593016,Quinten Post,,,1.0,,,
 401910076,MEM,1641765,Olivier-Maxence Prosper,,,1.0,,,
@@ -35,7 +35,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910076,MEM,1642914,Javon Small,,,1.0,,,
 401910076,MEM,1642285,Cam Spencer,,,1.0,,,
 401910076,MEM,1630191,Isaiah Stewart,,,1.0,,,
-401910076,MEM,1642377,Jaylen Wells,,,1.0,,,
+401910076,MEM,1642377,Jaylen Wells,Starting,,1.0,,,1.0
 401910077,PHI,1631230,Dominick Barlow,Out,,0.0,"Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",,
 401910077,PHI,1641737,Adem Bona,Starting,,1.0,,,1.0
 401910077,PHI,1627759,Jaylen Brown,Out,,0.0,"Brown (hamstring) has been ruled out for Wednesday's game against Denver,",,
@@ -119,7 +119,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910079,DAL,905106040,Tobi Lawal,Out,Injury/Illness-RightGroinStrain,0.0,Lawal (groin) won't play Wednesday versus the Magic.,,
 401910079,DAL,1641726,Dereck Lively II,Out,Injury/Illness-RightFootSurgery,0.0,Lively (foot) has been ruled out for Monday's game against Boston.,,
 401910079,DAL,1630230,Naji Marshall,,,1.0,,,
-401910079,DAL,1628997,Caleb Martin,Doubtful,Injury/Illness-LeftAnkleSprain,0.2,Martin (ankle) is doubtful for Wednesday's game against the Magic.,,
+401910079,DAL,1628997,Caleb Martin,Doubtful,Injury/Illness-LeftAnkleSprain,0.2,Martin (ankle) has been ruled out for Wednesday's game against the Magic.,,
 401910079,DAL,905211175,Zaccharie Risacher,,,1.0,,,
 401910079,DAL,1631204,Marcus Sasser,Out,,0.0,Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.,,
 401910079,DAL,1629023,P.J. Washington,,,1.0,,,
