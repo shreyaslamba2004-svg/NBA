@@ -1,1 +1,11 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
+401910082,BKN @ OKC,prop_pa,over,Shai Gilgeous-Alexander,1628983.0,54.5,draftkings,1660.0,17.6,0.1332,7.51,0.0531,0.0531,0.0801,,1.3439,0.0706,0.2418,0.0036,False,True,False,,,
+401910082,BKN @ OKC,prop_pr,over,Shai Gilgeous-Alexander,1628983.0,54.5,draftkings,2100.0,22.0,0.0997,10.03,0.0425,0.0425,0.0573,,1.1941,0.055,0.2092,0.0025,False,True,False,,,
+401910082,BKN @ OKC,prop_pa,over,Shai Gilgeous-Alexander,1628983.0,49.5,draftkings,780.0,8.8,0.2106,4.75,0.1062,0.1062,0.1044,,0.8532,0.129,0.1348,0.0043,False,True,False,,,
+401910082,BKN @ OKC,prop_pts,over,Aday Mara,905174983.0,14.5,draftkings,770.0,8.7,0.1766,5.66,0.1074,0.1074,0.0691,,0.5361,0.1225,0.0657,0.0021,False,True,False,,,
+401910082,BKN @ OKC,prop_pr,over,Shai Gilgeous-Alexander,1628983.0,44.5,draftkings,471.0,5.71,0.2562,3.9,0.1637,0.1637,0.0926,,0.4631,0.1839,0.0498,0.0026,False,True,False,,,
+401910082,BKN @ OKC,prop_pts,over,Aday Mara,905174983.0,19.5,draftkings,2600.0,27.0,0.0542,18.46,0.0346,0.0346,0.0196,,0.4629,0.0389,0.0498,0.0005,False,True,False,,,
+401910082,BKN @ OKC,prop_ast,over,Mikel Brown Jr.,905101761.0,7.5,draftkings,1280.0,13.8,0.1045,9.57,0.0677,0.0677,0.0367,,0.4417,0.0757,0.0451,0.0009,False,True,False,,,
+401910082,BKN @ OKC,prop_pa,over,Shai Gilgeous-Alexander,1628983.0,44.5,draftkings,328.0,4.28,0.3145,3.18,0.2184,0.2184,0.0962,,0.3462,0.2393,0.0243,0.0019,False,True,False,,,
+401910082,BKN @ OKC,prop_ast,over,Michael Porter Jr.,1629008.0,3.5,draftkings,387.0,4.87,0.2698,3.71,0.1919,0.1919,0.0779,,0.3141,0.2089,0.0173,0.0011,False,True,False,,,
+401910082,BKN @ OKC,prop_pa,over,Danny Wolf,1642874.0,14.5,draftkings,430.0,5.3,0.2344,4.27,0.1763,0.1763,0.0581,,0.2426,0.189,0.0017,0.0001,False,True,False,,,

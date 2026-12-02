@@ -7857,34 +7857,33 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1642363,Nique Clifford,ra,4.5,False,0.2943,,model only,0.2943
 401910082,BKN @ OKC,OKC,1642363,Nique Clifford,ra,5.5,False,0.1859,,model only,0.1859
 401910082,BKN @ OKC,OKC,1642363,Nique Clifford,ra,6.5,False,0.1091,,model only,0.1091
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,27.5,False,0.6266,,model only,0.6266
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,28.5,False,0.5922,,model only,0.5922
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,29.5,False,0.5615,,model only,0.5615
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,30.5,False,0.53,,model only,0.53
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,31.5,False,0.4986,,model only,0.4986
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,32.5,False,0.4667,,model only,0.4667
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,33.5,False,0.4365,,model only,0.4365
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,34.5,False,0.4075,,model only,0.4075
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,35.5,False,0.3768,,model only,0.3768
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,26.5,False,0.6607,0.6404,est,0.6448
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,27.5,False,0.6266,0.6055,est,0.6101
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,28.5,False,0.5922,0.5705,est,0.5752
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,29.5,False,0.5615,0.5395,est,0.5443
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,30.5,True,0.53,0.5078,book,0.5126
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,31.5,False,0.4986,0.4763,est,0.4812
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,32.5,False,0.4667,0.4446,est,0.4495
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,33.5,False,0.4365,0.4147,est,0.4194
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pts,34.5,False,0.4075,0.3862,est,0.3909
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,1.5,False,0.8794,,model only,0.8794
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,2.5,False,0.7199,,model only,0.7199
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,3.5,False,0.5244,,model only,0.5244
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,2.5,False,0.7199,0.7147,book,0.7158
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,3.5,False,0.5244,0.5369,book,0.5342
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,4.5,False,0.3463,,model only,0.3463
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,5.5,False,0.2073,,model only,0.2073
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,6.5,False,0.1124,,model only,0.1124
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,7.5,False,0.0571,,model only,0.0571
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,3.5,False,0.84,,model only,0.84
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,4.5,False,0.721,,model only,0.721
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,5.5,False,0.5768,,model only,0.5768
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,6.5,False,0.4363,,model only,0.4363
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,7.5,False,0.3101,,model only,0.3101
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,8.5,False,0.2089,,model only,0.2089
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,9.5,False,0.1333,,model only,0.1333
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,0.5,False,0.8597,,model only,0.8597
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,1.5,False,0.5972,,model only,0.5972
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,2.5,False,0.3448,,model only,0.3448
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,3.5,False,0.1636,,model only,0.1636
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,4.5,False,0.0689,,model only,0.0689
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,5.5,False,0.2073,0.2225,book,0.2192
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,6.5,False,0.1124,0.1298,book,0.126
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,reb,7.5,False,0.0571,0.0742,book,0.0705
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,2.5,False,0.9294,0.9034,book,0.9091
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,3.5,False,0.84,0.8259,book,0.829
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,4.5,False,0.721,0.7083,book,0.7111
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,5.5,True,0.5768,0.5644,book,0.5671
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,6.5,False,0.4363,0.421,book,0.4243
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,7.5,False,0.3101,0.2876,book,0.2925
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ast,8.5,False,0.2089,0.1865,book,0.1914
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,0.5,False,0.8597,0.8698,est,0.8676
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,1.5,True,0.5972,0.6178,book,0.6133
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,2.5,False,0.3448,0.3723,book,0.3663
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,fg3m,3.5,False,0.1636,0.1935,book,0.187
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,stl,0.5,False,0.7564,,model only,0.7564
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,stl,1.5,False,0.4268,,model only,0.4268
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,stl,2.5,False,0.1942,,model only,0.1942
@@ -7905,18 +7904,18 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,31.5,False,0.6193,,model only,0.6193
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,32.5,False,0.5858,,model only,0.5858
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,33.5,False,0.555,,model only,0.555
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,34.5,False,0.5234,,model only,0.5234
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,34.5,False,0.5234,0.5078,book,0.5112
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,35.5,False,0.4927,,model only,0.4927
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,36.5,False,0.4624,,model only,0.4624
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,37.5,False,0.4341,,model only,0.4341
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,38.5,False,0.4051,,model only,0.4051
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pr,39.5,False,0.3773,,model only,0.3773
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,34.5,False,0.5976,,model only,0.5976
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,34.5,False,0.5976,0.6043,book,0.6028
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,35.5,False,0.5682,,model only,0.5682
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,36.5,False,0.5362,,model only,0.5362
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,37.5,False,0.5072,,model only,0.5072
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,38.5,False,0.477,,model only,0.477
-401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,39.5,False,0.4467,,model only,0.4467
+401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,39.5,False,0.4467,0.396,book,0.4071
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,40.5,False,0.4179,,model only,0.4179
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,41.5,False,0.3913,,model only,0.3913
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,pa,42.5,False,0.365,,model only,0.365
@@ -7927,29 +7926,29 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ra,11.5,False,0.3319,,model only,0.3319
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ra,12.5,False,0.2476,,model only,0.2476
 401910082,BKN @ OKC,OKC,1628983,Shai Gilgeous-Alexander,ra,13.5,False,0.1803,,model only,0.1803
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,4.5,False,0.849,,model only,0.849
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,5.5,False,0.7687,,model only,0.7687
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,6.5,False,0.6756,,model only,0.6756
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,7.5,False,0.5835,,model only,0.5835
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,8.5,False,0.4927,,model only,0.4927
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,9.5,False,0.4054,,model only,0.4054
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,10.5,False,0.3263,,model only,0.3263
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,11.5,False,0.2587,,model only,0.2587
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,12.5,False,0.2034,,model only,0.2034
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,7.5,False,0.7642,,model only,0.7642
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,8.5,False,0.6737,,model only,0.6737
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,9.5,False,0.5785,,model only,0.5785
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,10.5,False,0.4828,,model only,0.4828
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,11.5,False,0.3918,,model only,0.3918
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,12.5,False,0.3072,,model only,0.3072
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,13.5,False,0.2381,,model only,0.2381
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,1.5,False,0.8708,,model only,0.8708
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,2.5,False,0.7153,,model only,0.7153
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,3.5,False,0.527,,model only,0.527
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,4.5,False,0.3581,,model only,0.3581
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,5.5,False,0.2175,,model only,0.2175
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,6.5,False,0.1213,,model only,0.1213
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,7.5,False,0.0673,,model only,0.0673
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,4.5,False,0.849,0.8505,est,0.8502
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,5.5,False,0.7687,0.7625,book,0.7639
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,6.5,False,0.6756,0.6783,est,0.6777
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,7.5,False,0.5835,0.6101,book,0.6043
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,8.5,True,0.4927,0.4958,book,0.4951
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,9.5,False,0.4054,0.4472,book,0.4381
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,10.5,False,0.3263,0.329,est,0.3284
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,11.5,False,0.2587,0.2986,book,0.2899
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pts,12.5,False,0.2034,0.2054,est,0.2049
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,6.5,False,0.8403,0.824,est,0.8275
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,7.5,False,0.7642,0.7425,est,0.7472
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,8.5,False,0.6737,0.6452,book,0.6514
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,9.5,True,0.5785,0.5497,book,0.556
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,10.5,False,0.4828,0.4493,book,0.4566
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,11.5,False,0.3918,0.3643,est,0.3703
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,reb,12.5,False,0.3072,0.2829,est,0.2882
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,1.5,False,0.8708,0.9016,est,0.8949
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,2.5,False,0.7153,0.7735,est,0.7608
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,3.5,False,0.527,0.6023,est,0.5858
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,4.5,True,0.3581,0.4312,book,0.4153
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,5.5,False,0.2175,0.2742,est,0.2618
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,6.5,False,0.1213,0.158,est,0.15
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ast,7.5,False,0.0673,0.0893,est,0.0845
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,fg3m,0.5,False,0.0,,model only,0.0
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,fg3m,1.5,False,0.0,,model only,0.0
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,fg3m,2.5,False,0.0,,model only,0.0
@@ -7974,7 +7973,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,16.5,False,0.6483,,model only,0.6483
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,17.5,False,0.5903,,model only,0.5903
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,18.5,False,0.5314,,model only,0.5314
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,19.5,False,0.4729,,model only,0.4729
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,19.5,False,0.4729,0.4673,book,0.4685
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,20.5,False,0.4188,,model only,0.4188
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,21.5,False,0.3623,,model only,0.3623
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pr,22.5,False,0.3155,,model only,0.3155
@@ -7985,7 +7984,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,11.5,False,0.5604,,model only,0.5604
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,12.5,False,0.484,,model only,0.484
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,13.5,False,0.4119,,model only,0.4119
-401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,14.5,False,0.3475,,model only,0.3475
+401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,14.5,False,0.3475,0.3977,book,0.3867
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,15.5,False,0.2882,,model only,0.2882
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,pa,16.5,False,0.2329,,model only,0.2329
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ra,11.5,False,0.7118,,model only,0.7118
@@ -7995,28 +7994,27 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ra,15.5,False,0.3998,,model only,0.3998
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ra,16.5,False,0.3295,,model only,0.3295
 401910082,BKN @ OKC,OKC,1628392,Isaiah Hartenstein,ra,17.5,False,0.2697,,model only,0.2697
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,5.5,False,0.7829,,model only,0.7829
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,6.5,False,0.7045,,model only,0.7045
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,7.5,False,0.6187,,model only,0.6187
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,8.5,False,0.5375,,model only,0.5375
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,9.5,False,0.4614,,model only,0.4614
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,10.5,False,0.3904,,model only,0.3904
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,11.5,False,0.3239,,model only,0.3239
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,12.5,False,0.266,,model only,0.266
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,13.5,False,0.218,,model only,0.218
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,3.5,False,0.8275,,model only,0.8275
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,4.5,False,0.715,,model only,0.715
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,5.5,False,0.5919,,model only,0.5919
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,6.5,False,0.4691,,model only,0.4691
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,7.5,False,0.3563,,model only,0.3563
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,8.5,False,0.2623,,model only,0.2623
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,9.5,False,0.1864,,model only,0.1864
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,0.5,False,0.8103,,model only,0.8103
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,1.5,False,0.5274,,model only,0.5274
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,2.5,False,0.2916,,model only,0.2916
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,3.5,False,0.1404,,model only,0.1404
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,4.5,False,0.0581,,model only,0.0581
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,5.5,False,0.022,,model only,0.022
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,3.5,False,0.9128,0.8806,est,0.8876
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,4.5,False,0.8526,0.803,est,0.8138
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,5.5,False,0.7829,0.7061,book,0.7228
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,6.5,False,0.7045,0.6268,est,0.6438
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,7.5,True,0.6187,0.5335,book,0.5521
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,8.5,False,0.5375,0.4502,est,0.4692
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,9.5,False,0.4614,0.3651,book,0.3861
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,10.5,False,0.3904,0.3109,est,0.3283
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pts,11.5,False,0.3239,0.2523,est,0.2679
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,3.5,False,0.8275,0.8083,book,0.8125
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,4.5,False,0.715,0.6968,book,0.7008
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,5.5,False,0.5919,0.558,est,0.5653
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,6.5,True,0.4691,0.4347,book,0.4422
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,7.5,False,0.3563,0.3179,book,0.3263
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,8.5,False,0.2623,0.2363,est,0.242
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,reb,9.5,False,0.1864,0.1503,book,0.1582
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,0.5,False,0.8103,0.8028,est,0.8044
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,1.5,True,0.5274,0.5155,book,0.5181
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,2.5,False,0.2916,0.2818,est,0.2839
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,3.5,False,0.1404,0.128,book,0.1307
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,ast,4.5,False,0.0581,0.0592,book,0.059
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,fg3m,0.5,False,0.0207,,model only,0.0207
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,fg3m,1.5,False,0.0002,,model only,0.0002
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,fg3m,2.5,False,0.0,,model only,0.0
@@ -8037,8 +8035,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pra,21.5,False,0.3075,,model only,0.3075
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pra,22.5,False,0.2653,,model only,0.2653
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,12.5,False,0.6803,,model only,0.6803
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,13.5,False,0.6209,,model only,0.6209
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,14.5,False,0.5633,,model only,0.5633
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,13.5,False,0.6209,0.5317,book,0.5512
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,14.5,False,0.5633,0.4673,book,0.4882
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,15.5,False,0.5059,,model only,0.5059
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,16.5,False,0.4536,,model only,0.4536
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,17.5,False,0.3992,,model only,0.3992
@@ -8047,7 +8045,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pr,20.5,False,0.2574,,model only,0.2574
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,7.5,False,0.7459,,model only,0.7459
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,8.5,False,0.6702,,model only,0.6702
-401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,9.5,False,0.5956,,model only,0.5956
+401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,9.5,False,0.5956,0.4999,book,0.5208
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,10.5,False,0.5222,,model only,0.5222
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,11.5,False,0.4545,,model only,0.4545
 401910082,BKN @ OKC,OKC,905174983,Aday Mara,pa,12.5,False,0.3917,,model only,0.3917
@@ -8131,31 +8129,31 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1642272,Jared McCain,ra,8.5,False,0.0835,,model only,0.0835
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,12.5,False,0.6952,,model only,0.6952
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,13.5,False,0.6385,,model only,0.6385
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,14.5,False,0.5803,,model only,0.5803
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,14.5,False,0.5803,0.7202,book,0.6897
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,15.5,False,0.5223,,model only,0.5223
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,16.5,False,0.4664,,model only,0.4664
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,17.5,False,0.4128,,model only,0.4128
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,18.5,False,0.3625,,model only,0.3625
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,19.5,False,0.3173,,model only,0.3173
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,17.5,False,0.4128,0.5737,book,0.5386
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,18.5,False,0.3625,0.5192,book,0.485
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,19.5,False,0.3173,0.465,book,0.4328
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pts,20.5,False,0.2759,,model only,0.2759
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,1.5,False,0.8733,,model only,0.8733
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,2.5,False,0.7096,,model only,0.7096
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,3.5,False,0.5223,,model only,0.5223
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,4.5,False,0.3473,,model only,0.3473
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,5.5,False,0.2095,,model only,0.2095
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,6.5,False,0.119,,model only,0.119
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,7.5,False,0.0612,,model only,0.0612
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,1.5,False,0.9096,,model only,0.9096
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,2.5,False,0.7816,,model only,0.7816
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,3.5,False,0.6165,,model only,0.6165
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,4.5,False,0.4523,,model only,0.4523
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,5.5,False,0.2998,,model only,0.2998
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,6.5,False,0.1859,,model only,0.1859
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,7.5,False,0.1107,,model only,0.1107
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,0.5,False,0.666,,model only,0.666
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,1.5,False,0.3099,,model only,0.3099
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,2.5,False,0.1096,,model only,0.1096
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,3.5,False,0.0325,,model only,0.0325
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,0.5,False,0.97,0.9693,est,0.9694
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,1.5,False,0.8733,0.8705,est,0.8711
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,2.5,False,0.7096,0.7045,est,0.7056
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,3.5,True,0.5223,0.5162,book,0.5175
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,4.5,False,0.3473,0.3418,est,0.343
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,5.5,False,0.2095,0.2055,est,0.2064
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,reb,6.5,False,0.119,0.1165,est,0.117
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,1.5,False,0.9096,0.8961,est,0.8991
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,2.5,False,0.7816,0.7541,est,0.7601
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,3.5,False,0.6165,0.5947,book,0.5994
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,4.5,True,0.4523,0.4144,book,0.4227
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,5.5,False,0.2998,0.2618,book,0.2701
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,6.5,False,0.1859,0.1637,est,0.1685
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,ast,7.5,False,0.1107,0.0964,est,0.0996
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,0.5,False,0.666,0.7292,est,0.7155
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,1.5,True,0.3099,0.3776,book,0.3628
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,2.5,False,0.1096,0.1426,est,0.1354
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,fg3m,3.5,False,0.0325,0.0658,book,0.0585
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,stl,0.5,False,0.7212,,model only,0.7212
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,stl,1.5,False,0.3924,,model only,0.3924
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,stl,2.5,False,0.1708,,model only,0.1708
@@ -8178,9 +8176,9 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,19.5,False,0.513,,model only,0.513
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,20.5,False,0.4623,,model only,0.4623
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,21.5,False,0.4145,,model only,0.4145
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,22.5,False,0.3691,,model only,0.3691
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,22.5,False,0.3691,0.5098,book,0.4791
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,23.5,False,0.3271,,model only,0.3271
-401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,24.5,False,0.2864,,model only,0.2864
+401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pr,24.5,False,0.2864,0.4135,book,0.3858
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pa,16.5,False,0.699,,model only,0.699
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pa,17.5,False,0.6475,,model only,0.6475
 401910082,BKN @ OKC,OKC,1642349,Ajay Mitchell,pa,18.5,False,0.5952,,model only,0.5952
@@ -8260,31 +8258,30 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,904432185,Micah Peavy,ra,5.5,False,0.2714,,model only,0.2714
 401910082,BKN @ OKC,OKC,904432185,Micah Peavy,ra,6.5,False,0.1769,,model only,0.1769
 401910082,BKN @ OKC,OKC,904432185,Micah Peavy,ra,7.5,False,0.1108,,model only,0.1108
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,4.5,False,0.8082,,model only,0.8082
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,5.5,False,0.7251,,model only,0.7251
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,6.5,False,0.6301,,model only,0.6301
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,7.5,False,0.5363,,model only,0.5363
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,8.5,False,0.4476,,model only,0.4476
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,9.5,False,0.3696,,model only,0.3696
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,10.5,False,0.2999,,model only,0.2999
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,11.5,False,0.2406,,model only,0.2406
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,12.5,False,0.1883,,model only,0.1883
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,0.5,False,0.8436,,model only,0.8436
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,1.5,False,0.587,,model only,0.587
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,2.5,False,0.3402,,model only,0.3402
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,3.5,False,0.1715,,model only,0.1715
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,4.5,False,0.0794,,model only,0.0794
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,5.5,False,0.0337,,model only,0.0337
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,0.5,False,0.8087,,model only,0.8087
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,1.5,False,0.5239,,model only,0.5239
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,2.5,False,0.282,,model only,0.282
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,3.5,False,0.1282,,model only,0.1282
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,4.5,False,0.0513,,model only,0.0513
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,5.5,False,0.0187,,model only,0.0187
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,0.5,False,0.778,,model only,0.778
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,1.5,False,0.4239,,model only,0.4239
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,2.5,False,0.1654,,model only,0.1654
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,3.5,False,0.0518,,model only,0.0518
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,3.5,False,0.8811,0.8682,est,0.871
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,4.5,False,0.8082,0.7892,est,0.7934
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,5.5,False,0.7251,0.701,est,0.7063
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,6.5,False,0.6301,0.6022,est,0.6083
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,7.5,True,0.5363,0.5069,book,0.5133
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,8.5,False,0.4476,0.4187,est,0.425
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,9.5,False,0.3696,0.3554,book,0.3585
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,10.5,False,0.2999,0.2757,est,0.281
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pts,11.5,False,0.2406,0.2409,book,0.2408
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,0.5,False,0.8436,0.8685,est,0.863
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,1.5,False,0.587,0.6351,est,0.6246
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,2.5,True,0.3402,0.387,book,0.3768
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,3.5,False,0.1715,0.2023,est,0.1956
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,4.5,False,0.0794,0.0955,est,0.092
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,reb,5.5,False,0.0337,0.0409,est,0.0394
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,0.5,False,0.8087,0.8247,est,0.8212
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,1.5,True,0.5239,0.5504,book,0.5446
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,2.5,False,0.282,0.304,est,0.2992
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,3.5,False,0.1282,0.1405,est,0.1378
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,ast,4.5,False,0.0513,0.0567,est,0.0556
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,0.5,False,0.778,0.7819,book,0.7811
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,1.5,True,0.4239,0.4999,book,0.4833
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,2.5,False,0.1654,0.2596,book,0.2391
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,fg3m,3.5,False,0.0518,0.123,book,0.1075
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,stl,0.5,False,0.5458,,model only,0.5458
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,stl,1.5,False,0.2059,,model only,0.2059
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,stl,2.5,False,0.062,,model only,0.062
@@ -8304,16 +8301,16 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,6.5,False,0.7783,,model only,0.7783
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,7.5,False,0.7029,,model only,0.7029
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,8.5,False,0.6202,,model only,0.6202
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,9.5,False,0.5377,,model only,0.5377
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,9.5,False,0.5377,0.521,book,0.5246
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,10.5,False,0.4579,,model only,0.4579
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,11.5,False,0.3857,,model only,0.3857
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,12.5,False,0.3211,,model only,0.3211
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,13.5,False,0.2663,,model only,0.2663
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,14.5,False,0.2162,,model only,0.2162
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pr,14.5,False,0.2162,0.2279,book,0.2254
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,6.5,False,0.7645,,model only,0.7645
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,7.5,False,0.6835,,model only,0.6835
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,8.5,False,0.6019,,model only,0.6019
-401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,9.5,False,0.5193,,model only,0.5193
+401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,9.5,False,0.5193,0.4958,book,0.5009
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,10.5,False,0.4418,,model only,0.4418
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,11.5,False,0.3716,,model only,0.3716
 401910082,BKN @ OKC,OKC,905241364,Bennett Stirtz,pa,12.5,False,0.3065,,model only,0.3065
@@ -8393,31 +8390,31 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,OKC,1629026,Kenrich Williams,ra,7.5,False,0.2873,,model only,0.2873
 401910082,BKN @ OKC,OKC,1629026,Kenrich Williams,ra,8.5,False,0.1975,,model only,0.1975
 401910082,BKN @ OKC,OKC,1629026,Kenrich Williams,ra,9.5,False,0.131,,model only,0.131
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,8.5,False,0.762,,model only,0.762
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,9.5,False,0.6944,,model only,0.6944
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,10.5,False,0.6253,,model only,0.6253
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,11.5,False,0.5558,,model only,0.5558
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,12.5,False,0.4878,,model only,0.4878
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,13.5,False,0.4213,,model only,0.4213
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,14.5,False,0.3619,,model only,0.3619
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,15.5,False,0.3115,,model only,0.3115
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,16.5,False,0.2639,,model only,0.2639
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,0.5,False,0.8809,,model only,0.8809
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,1.5,False,0.6433,,model only,0.6433
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,2.5,False,0.3953,,model only,0.3953
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,3.5,False,0.2033,,model only,0.2033
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,4.5,False,0.0898,,model only,0.0898
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,5.5,False,0.0353,,model only,0.0353
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,1.5,False,0.9065,,model only,0.9065
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,2.5,False,0.7756,,model only,0.7756
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,3.5,False,0.6079,,model only,0.6079
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,4.5,False,0.4392,,model only,0.4392
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,5.5,False,0.293,,model only,0.293
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,6.5,False,0.1807,,model only,0.1807
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,7.5,False,0.1045,,model only,0.1045
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,9.5,False,0.6944,0.7589,est,0.7448
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,10.5,False,0.6253,0.698,est,0.6822
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,11.5,False,0.5558,0.6341,est,0.617
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,12.5,False,0.4878,0.5687,est,0.5511
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,13.5,True,0.4213,0.5021,book,0.4845
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,14.5,False,0.3619,0.4388,book,0.422
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,15.5,False,0.3115,0.3852,est,0.3691
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,16.5,False,0.2639,0.3318,est,0.317
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pts,17.5,False,0.2208,0.2819,est,0.2686
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,0.5,False,0.8809,0.9108,est,0.9042
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,1.5,False,0.6433,0.7133,est,0.6981
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,2.5,True,0.3953,0.4742,book,0.457
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,3.5,False,0.2033,0.2603,est,0.2479
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,4.5,False,0.0898,0.1199,est,0.1133
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,reb,5.5,False,0.0353,0.0481,est,0.0453
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,0.5,False,0.9781,0.9686,est,0.9707
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,1.5,False,0.9065,0.8702,est,0.8781
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,2.5,False,0.7756,0.705,est,0.7204
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,3.5,True,0.6079,0.5174,book,0.5371
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,4.5,False,0.4392,0.3449,book,0.3655
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,5.5,False,0.293,0.2227,est,0.238
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,ast,6.5,False,0.1807,0.1323,est,0.1428
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,fg3m,0.5,False,0.8818,,model only,0.8818
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,fg3m,1.5,False,0.6207,,model only,0.6207
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,fg3m,2.5,False,0.3376,,model only,0.3376
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,fg3m,2.5,False,0.3376,0.4327,book,0.412
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,fg3m,3.5,False,0.1486,,model only,0.1486
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,fg3m,4.5,False,0.053,,model only,0.053
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,stl,0.5,False,0.4929,,model only,0.4929
@@ -8440,7 +8437,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,13.5,False,0.569,,model only,0.569
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,14.5,False,0.5057,,model only,0.5057
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,15.5,False,0.4408,,model only,0.4408
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,16.5,False,0.3879,,model only,0.3879
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,16.5,False,0.3879,0.4809,book,0.4606
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,17.5,False,0.3351,,model only,0.3351
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,18.5,False,0.2884,,model only,0.2884
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pr,19.5,False,0.2452,,model only,0.2452
@@ -8448,7 +8445,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,14.5,False,0.6327,,model only,0.6327
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,15.5,False,0.574,,model only,0.574
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,16.5,False,0.5142,,model only,0.5142
-401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,17.5,False,0.4573,,model only,0.4573
+401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,17.5,False,0.4573,0.4937,book,0.4858
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,18.5,False,0.4005,,model only,0.4005
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,19.5,False,0.3507,,model only,0.3507
 401910082,BKN @ OKC,BKN,905101761,Mikel Brown Jr.,pa,20.5,False,0.3043,,model only,0.3043
@@ -8722,33 +8719,32 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,1641761,Grant Nelson,ra,6.5,False,0.3277,,model only,0.3277
 401910082,BKN @ OKC,BKN,1641761,Grant Nelson,ra,7.5,False,0.2337,,model only,0.2337
 401910082,BKN @ OKC,BKN,1641761,Grant Nelson,ra,8.5,False,0.1584,,model only,0.1584
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,15.5,False,0.6659,,model only,0.6659
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,16.5,False,0.6131,,model only,0.6131
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,17.5,False,0.5611,,model only,0.5611
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,18.5,False,0.5095,,model only,0.5095
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,19.5,False,0.4594,,model only,0.4594
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,20.5,False,0.4112,,model only,0.4112
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,21.5,False,0.369,,model only,0.369
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,22.5,False,0.3247,,model only,0.3247
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,23.5,False,0.2859,,model only,0.2859
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,4.5,False,0.8025,,model only,0.8025
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,5.5,False,0.6777,,model only,0.6777
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,6.5,False,0.5438,,model only,0.5438
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,7.5,False,0.4108,,model only,0.4108
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,8.5,False,0.2939,,model only,0.2939
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,9.5,False,0.2018,,model only,0.2018
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,10.5,False,0.1335,,model only,0.1335
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,0.5,False,0.9149,,model only,0.9149
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,1.5,False,0.7154,,model only,0.7154
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,2.5,False,0.4753,,model only,0.4753
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,3.5,False,0.2698,,model only,0.2698
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,4.5,False,0.1386,,model only,0.1386
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,5.5,False,0.0626,,model only,0.0626
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,1.5,False,0.7939,,model only,0.7939
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,2.5,False,0.5696,,model only,0.5696
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,3.5,False,0.3435,,model only,0.3435
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,4.5,False,0.1814,,model only,0.1814
-401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,5.5,False,0.0786,,model only,0.0786
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,15.5,False,0.6659,0.701,est,0.6933
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,16.5,False,0.6131,0.6509,est,0.6427
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,17.5,False,0.5611,0.6006,est,0.592
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,18.5,False,0.5095,0.5499,est,0.5411
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,19.5,True,0.4594,0.4999,book,0.4911
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,20.5,False,0.4112,0.451,est,0.4423
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,21.5,False,0.369,0.4076,est,0.3992
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,22.5,False,0.3247,0.3612,est,0.3533
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,pts,23.5,False,0.2859,0.3201,est,0.3127
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,3.5,False,0.8975,0.8806,est,0.8843
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,4.5,False,0.8025,0.7738,est,0.7801
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,5.5,False,0.6777,0.639,est,0.6474
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,6.5,True,0.5438,0.5009,book,0.5102
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,7.5,False,0.4108,0.3738,book,0.3819
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,8.5,False,0.2939,0.2596,est,0.2671
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,reb,9.5,False,0.2018,0.1755,est,0.1813
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,0.5,False,0.9149,0.8741,est,0.883
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,1.5,True,0.7154,0.6188,book,0.6399
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,2.5,False,0.4753,0.3679,book,0.3913
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,3.5,False,0.2698,0.1919,book,0.2089
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ast,4.5,False,0.1386,0.0942,est,0.1039
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,1.5,False,0.7939,0.838,est,0.8284
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,2.5,False,0.5696,0.6399,est,0.6246
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,3.5,True,0.3435,0.4127,book,0.3976
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,4.5,False,0.1814,0.2293,est,0.2188
+401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,fg3m,5.5,False,0.0786,0.1028,est,0.0975
 401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,stl,0.5,False,0.5989,,model only,0.5989
 401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,stl,1.5,False,0.2435,,model only,0.2435
 401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,stl,2.5,False,0.0758,,model only,0.0758
@@ -8790,33 +8786,33 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ra,10.5,False,0.3827,,model only,0.3827
 401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ra,11.5,False,0.2877,,model only,0.2877
 401910082,BKN @ OKC,BKN,1629008,Michael Porter Jr.,ra,12.5,False,0.2108,,model only,0.2108
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,15.5,False,0.6679,,model only,0.6679
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,16.5,False,0.6145,,model only,0.6145
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,17.5,False,0.5632,,model only,0.5632
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,18.5,False,0.5094,,model only,0.5094
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,19.5,False,0.4604,,model only,0.4604
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,20.5,False,0.4134,,model only,0.4134
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,21.5,False,0.3667,,model only,0.3667
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,22.5,False,0.3261,,model only,0.3261
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,23.5,False,0.2863,,model only,0.2863
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,3.5,False,0.8645,,model only,0.8645
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,4.5,False,0.7541,,model only,0.7541
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,5.5,False,0.6187,,model only,0.6187
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,6.5,False,0.4785,,model only,0.4785
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,7.5,False,0.3482,,model only,0.3482
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,8.5,False,0.2393,,model only,0.2393
-401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,9.5,False,0.1562,,model only,0.1562
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,2.5,False,0.8298,,model only,0.8298
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,3.5,False,0.6799,,model only,0.6799
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,4.5,False,0.5124,,model only,0.5124
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,5.5,False,0.3574,,model only,0.3574
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,6.5,False,0.23,,model only,0.23
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,7.5,False,0.1374,,model only,0.1374
-401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,8.5,False,0.0769,,model only,0.0769
-401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,0.5,False,0.8078,,model only,0.8078
-401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,1.5,False,0.4986,,model only,0.4986
-401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,2.5,False,0.2433,,model only,0.2433
-401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,3.5,False,0.096,,model only,0.096
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,16.5,False,0.6145,0.6881,est,0.6721
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,17.5,False,0.5632,0.6409,est,0.624
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,18.5,False,0.5094,0.5898,est,0.5723
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,19.5,False,0.4604,0.5415,est,0.5238
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,20.5,True,0.4134,0.4938,book,0.4763
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,21.5,False,0.3667,0.445,est,0.4279
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,22.5,False,0.3261,0.4012,est,0.3848
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,23.5,False,0.2863,0.3571,est,0.3417
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pts,24.5,False,0.2522,0.3183,est,0.3039
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,3.5,False,0.8645,0.8524,est,0.855
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,4.5,False,0.7541,0.711,book,0.7204
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,5.5,False,0.6187,0.5948,est,0.6
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,6.5,True,0.4785,0.4537,book,0.4591
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,7.5,False,0.3482,0.3259,est,0.3308
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,8.5,False,0.2393,0.2296,book,0.2317
+401910082,BKN @ OKC,BKN,203944,Julius Randle,reb,9.5,False,0.1562,0.1568,book,0.1567
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,1.5,False,0.9377,0.9212,est,0.9248
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,2.5,False,0.8298,0.791,est,0.7995
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,3.5,False,0.6799,0.6167,book,0.6305
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,4.5,True,0.5124,0.4493,book,0.463
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,5.5,False,0.3574,0.3016,est,0.3137
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,6.5,False,0.23,0.1854,book,0.1951
+401910082,BKN @ OKC,BKN,203944,Julius Randle,ast,7.5,False,0.1374,0.1101,est,0.116
+401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,0.5,False,0.8078,0.8365,est,0.8302
+401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,1.5,True,0.4986,0.5476,book,0.5369
+401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,2.5,False,0.2433,0.2814,est,0.2731
+401910082,BKN @ OKC,BKN,203944,Julius Randle,fg3m,3.5,False,0.096,0.1498,book,0.1381
 401910082,BKN @ OKC,BKN,203944,Julius Randle,stl,0.5,False,0.6031,,model only,0.6031
 401910082,BKN @ OKC,BKN,203944,Julius Randle,stl,1.5,False,0.2516,,model only,0.2516
 401910082,BKN @ OKC,BKN,203944,Julius Randle,stl,2.5,False,0.0803,,model only,0.0803
@@ -8838,7 +8834,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,23.5,False,0.5864,,model only,0.5864
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,24.5,False,0.5412,,model only,0.5412
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,25.5,False,0.4922,,model only,0.4922
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,26.5,False,0.4475,,model only,0.4475
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,26.5,False,0.4475,0.5117,book,0.4977
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,27.5,False,0.4063,,model only,0.4063
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,28.5,False,0.3661,,model only,0.3661
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pr,29.5,False,0.3258,,model only,0.3258
@@ -8846,7 +8842,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,21.5,False,0.5968,,model only,0.5968
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,22.5,False,0.5487,,model only,0.5487
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,23.5,False,0.5025,,model only,0.5025
-401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,24.5,False,0.455,,model only,0.455
+401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,24.5,False,0.455,0.5136,book,0.5008
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,25.5,False,0.4117,,model only,0.4117
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,26.5,False,0.3697,,model only,0.3697
 401910082,BKN @ OKC,BKN,203944,Julius Randle,pa,27.5,False,0.3304,,model only,0.3304
@@ -8858,31 +8854,31 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,203944,Julius Randle,ra,12.5,False,0.3686,,model only,0.3686
 401910082,BKN @ OKC,BKN,203944,Julius Randle,ra,13.5,False,0.282,,model only,0.282
 401910082,BKN @ OKC,BKN,203944,Julius Randle,ra,14.5,False,0.2114,,model only,0.2114
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,6.5,False,0.7773,,model only,0.7773
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,7.5,False,0.702,,model only,0.702
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,8.5,False,0.6189,,model only,0.6189
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,9.5,False,0.5399,,model only,0.5399
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,10.5,False,0.4607,,model only,0.4607
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,11.5,False,0.3913,,model only,0.3913
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,12.5,False,0.3247,,model only,0.3247
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,13.5,False,0.2679,,model only,0.2679
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,14.5,False,0.2199,,model only,0.2199
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,5.5,False,0.7817,,model only,0.7817
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,6.5,False,0.6799,,model only,0.6799
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,7.5,False,0.5695,,model only,0.5695
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,8.5,False,0.4606,,model only,0.4606
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,9.5,False,0.3604,,model only,0.3604
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,10.5,False,0.2742,,model only,0.2742
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,11.5,False,0.2027,,model only,0.2027
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,5.5,False,0.8453,0.7888,book,0.8011
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,6.5,False,0.7773,0.7513,est,0.757
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,7.5,False,0.702,0.6573,book,0.667
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,8.5,False,0.6189,0.5843,est,0.5918
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,9.5,True,0.5399,0.5039,book,0.5118
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,10.5,False,0.4607,0.4251,est,0.4329
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,11.5,False,0.3913,0.3608,book,0.3674
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,12.5,False,0.3247,0.2939,est,0.3006
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pts,13.5,False,0.2679,0.2406,est,0.2465
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,5.5,False,0.7817,0.7862,book,0.7852
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,6.5,False,0.6799,0.7011,est,0.6964
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,7.5,False,0.5695,0.5936,est,0.5884
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,8.5,True,0.4606,0.4853,book,0.4799
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,9.5,False,0.3604,0.3836,est,0.3786
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,10.5,False,0.2742,0.2944,est,0.29
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,reb,11.5,False,0.2027,0.2139,book,0.2115
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,0.5,False,0.9581,,model only,0.9581
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,1.5,False,0.8409,,model only,0.8409
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,2.5,False,0.6696,,model only,0.6696
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,3.5,False,0.4815,,model only,0.4815
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,2.5,False,0.6696,0.7131,book,0.7036
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,3.5,False,0.4815,0.5317,book,0.5207
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,4.5,False,0.3141,,model only,0.3141
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,5.5,False,0.1861,,model only,0.1861
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,6.5,False,0.1032,,model only,0.1032
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,fg3m,0.5,False,0.3035,,model only,0.3035
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,fg3m,1.5,False,0.052,,model only,0.052
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,5.5,False,0.1861,0.2236,book,0.2154
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ast,6.5,False,0.1032,0.1316,book,0.1254
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,fg3m,0.5,False,0.3035,0.2921,book,0.2946
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,fg3m,1.5,False,0.052,0.0649,book,0.0621
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,fg3m,2.5,False,0.0052,,model only,0.0052
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,stl,0.5,False,0.6566,,model only,0.6566
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,stl,1.5,False,0.3052,,model only,0.3052
@@ -8904,7 +8900,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,15.5,False,0.6729,,model only,0.6729
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,16.5,False,0.6166,,model only,0.6166
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,17.5,False,0.5596,,model only,0.5596
-401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,18.5,False,0.5027,,model only,0.5027
+401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,18.5,False,0.5027,0.4874,book,0.4907
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,19.5,False,0.4485,,model only,0.4485
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,20.5,False,0.3956,,model only,0.3956
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,pr,21.5,False,0.349,,model only,0.349
@@ -8926,32 +8922,31 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ra,13.5,False,0.3589,,model only,0.3589
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ra,14.5,False,0.2874,,model only,0.2874
 401910082,BKN @ OKC,BKN,1630549,Day'Ron Sharpe,ra,15.5,False,0.2263,,model only,0.2263
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,4.5,False,0.8192,,model only,0.8192
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,5.5,False,0.7344,,model only,0.7344
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,6.5,False,0.642,,model only,0.642
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,7.5,False,0.5495,,model only,0.5495
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,8.5,False,0.4584,,model only,0.4584
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,9.5,False,0.379,,model only,0.379
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,10.5,False,0.308,,model only,0.308
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,11.5,False,0.2488,,model only,0.2488
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,12.5,False,0.1975,,model only,0.1975
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,2.5,False,0.8248,,model only,0.8248
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,3.5,False,0.691,,model only,0.691
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,4.5,False,0.5413,,model only,0.5413
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,5.5,False,0.3954,,model only,0.3954
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,6.5,False,0.2734,,model only,0.2734
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,7.5,False,0.1799,,model only,0.1799
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,8.5,False,0.1128,,model only,0.1128
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,0.5,False,0.8758,,model only,0.8758
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,1.5,False,0.6447,,model only,0.6447
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,2.5,False,0.4,,model only,0.4
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,3.5,False,0.2154,,model only,0.2154
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,4.5,False,0.1062,,model only,0.1062
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,5.5,False,0.0486,,model only,0.0486
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,0.5,False,0.7482,,model only,0.7482
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,1.5,False,0.3779,,model only,0.3779
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,2.5,False,0.1352,,model only,0.1352
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,3.5,False,0.0377,,model only,0.0377
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,2.5,False,0.9452,0.9144,est,0.9211
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,3.5,False,0.8929,0.8379,est,0.8499
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,4.5,False,0.8192,0.7374,est,0.7553
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,5.5,False,0.7344,0.6316,est,0.654
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,6.5,True,0.642,0.5265,book,0.5517
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,7.5,False,0.5495,0.4306,est,0.4565
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,8.5,False,0.4584,0.3442,est,0.3691
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,9.5,False,0.379,0.2745,est,0.2973
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pts,10.5,False,0.308,0.2162,est,0.2362
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,1.5,False,0.9243,0.8983,est,0.904
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,2.5,False,0.8248,0.773,est,0.7843
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,3.5,False,0.691,0.6156,book,0.632
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,4.5,True,0.5413,0.4604,book,0.478
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,5.5,False,0.3954,0.321,est,0.3372
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,6.5,False,0.2734,0.2138,est,0.2268
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,reb,7.5,False,0.1799,0.1385,book,0.1475
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,0.5,False,0.8758,0.8256,est,0.8365
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,1.5,True,0.6447,0.5492,book,0.57
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,2.5,False,0.4,0.3092,est,0.329
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,3.5,False,0.2154,0.1556,est,0.1687
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ast,4.5,False,0.1062,0.0739,est,0.0809
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,0.5,False,0.7482,0.7403,book,0.742
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,1.5,True,0.3779,0.4347,book,0.4223
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,2.5,False,0.1352,0.211,book,0.1945
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,fg3m,3.5,False,0.0377,0.0935,book,0.0813
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,stl,0.5,False,0.375,,model only,0.375
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,stl,1.5,False,0.0896,,model only,0.0896
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,blk,0.5,False,0.3939,,model only,0.3939
@@ -8969,7 +8964,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pra,21.5,False,0.1977,,model only,0.1977
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,9.5,False,0.7465,,model only,0.7465
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,10.5,False,0.6822,,model only,0.6822
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,11.5,False,0.6151,,model only,0.6151
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,11.5,False,0.6151,0.4937,book,0.5202
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,12.5,False,0.5466,,model only,0.5466
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,13.5,False,0.4785,,model only,0.4785
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pr,14.5,False,0.4123,,model only,0.4123
@@ -8979,12 +8974,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,6.5,False,0.8019,,model only,0.8019
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,7.5,False,0.7307,,model only,0.7307
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,8.5,False,0.6493,,model only,0.6493
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,9.5,False,0.5704,,model only,0.5704
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,9.5,False,0.5704,0.4559,book,0.4809
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,10.5,False,0.4922,,model only,0.4922
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,11.5,False,0.4164,,model only,0.4164
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,12.5,False,0.3497,,model only,0.3497
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,13.5,False,0.2901,,model only,0.2901
-401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,14.5,False,0.2344,,model only,0.2344
+401910082,BKN @ OKC,BKN,1642874,Danny Wolf,pa,14.5,False,0.2344,0.1763,book,0.189
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ra,4.5,False,0.7899,,model only,0.7899
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ra,5.5,False,0.6816,,model only,0.6816
 401910082,BKN @ OKC,BKN,1642874,Danny Wolf,ra,6.5,False,0.567,,model only,0.567
