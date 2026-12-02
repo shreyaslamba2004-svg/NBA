@@ -1,6 +1,6 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910070,MIA,1628389,Bam Adebayo,Starting,,1.0,,,1.0
-401910070,MIA,203507,Giannis Antetokounmpo,Starting,,1.0,,,1.0
+401910070,MIA,1628389,Bam Adebayo,Active,,1.0,,,
+401910070,MIA,203507,Giannis Antetokounmpo,Available,,1.0,,,
 401910070,MIA,905107157,Ryan Conwell,Active,,1.0,,,
 401910070,MIA,904837356,Tre Donaldson,Available,GLeague-Two-Way,1.0,,,
 401910070,MIA,1631323,Simone Fontecchio,Available,,1.0,,,
@@ -9,54 +9,54 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910070,MIA,203501,Tim Hardaway Jr.,Active,,1.0,,,
 401910070,MIA,1642352,Keshad Johnson,Active,,1.0,,,
 401910070,MIA,1631107,Nikola Jovic,Active,,1.0,,,
-401910070,MIA,1641796,Pelle Larsson,Starting,Injury/Illness-LeftHipInflammation,1.0,,,1.0
-401910070,MIA,1630558,Davion Mitchell,Starting,,1.0,,,1.0
+401910070,MIA,1641796,Pelle Larsson,Available,Injury/Illness-LeftHipInflammation,1.0,,,
+401910070,MIA,1630558,Davion Mitchell,Active,,1.0,,,
 401910070,MIA,1626171,Bobby Portis,Active,,1.0,,,
 401910070,MIA,1630208,Nick Richards,Active,,1.0,,,
 401910070,MIA,1630696,Dru Smith,Active,,1.0,,,
-401910070,MIA,202691,Klay Thompson,Starting,,1.0,,,1.0
+401910070,MIA,202691,Klay Thompson,Active,,1.0,,,
 401910070,MIA,203952,Andrew Wiggins,Available,,1.0,,,
-401910070,ATL,1629638,Nickeil Alexander-Walker,Starting,Injury/Illness-Illness,1.0,,,1.0
+401910070,ATL,1629638,Nickeil Alexander-Walker,Available,Injury/Illness-Illness,1.0,,,
 401910070,ATL,904684443,Rafael Castro,Out,GLeague-Two-Way,0.0,,,
-401910070,ATL,1630700,Dyson Daniels,Starting,,1.0,,,1.0
+401910070,ATL,1630700,Dyson Daniels,,,1.0,,,
 401910070,ATL,1642484,RayJ Dennis,,,1.0,,,
 401910070,ATL,1629652,Luguentz Dort,,,1.0,,,
 401910070,ATL,905106262,Zuby Ejiofor,,,1.0,,,
 401910070,ATL,1627827,Dorian Finney-Smith,,,1.0,,,
-401910070,ATL,905149077,Kingston Flemings,Starting,,1.0,,,1.0
+401910070,ATL,905149077,Kingston Flemings,,,1.0,,,
 401910070,ATL,1631243,Mouhamed Gueye,Out,Injury/Illness-LeftFootFracture,0.0,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",,
-401910070,ATL,1630552,Jalen Johnson,Starting,,1.0,,,1.0
+401910070,ATL,1630552,Jalen Johnson,,,1.0,,,
 401910070,ATL,1630557,Corey Kispert,,,1.0,,,
-401910070,ATL,1629111,Jock Landale,Out,Injury/Illness-RightGreatToeSprain,0.0,Landale (toe) is out for Tuesday's game against Miami.,,0.0
+401910070,ATL,1629111,Jock Landale,Out,Injury/Illness-RightGreatToeSprain,0.0,Landale (toe) is out for Tuesday's game against Miami.,,
 401910070,ATL,203468,CJ McCollum,Out,Injury/Illness-LeftCalfStrain,0.0,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",,
 401910070,ATL,1642854,Asa Newell,Out,Injury/Illness-LeftGreatToeSurgery,0.0,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,
-401910070,ATL,1630168,Onyeka Okongwu,Starting,,1.0,,,1.0
+401910070,ATL,1630168,Onyeka Okongwu,,,1.0,,,
 401910070,ATL,905105571,Henri Veesaar,Out,Injury/Illness-RightACLRepair/,0.0,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,
 401910070,ATL,1630598,Aaron Wiggins,,,1.0,,,
 401910070,ATL,1630592,Jalen Wilson,Out,GLeague-Two-Way,0.0,,,
 401910071,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
-401910071,CHI,1641824,Matas Buzelis,,,1.0,,,
+401910071,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
 401910071,CHI,1629651,Nic Claxton,,,1.0,,,
 401910071,CHI,1628380,Zach Collins,,,1.0,,,
 401910071,CHI,1642855,Noa Essengue,,,1.0,,,
-401910071,CHI,1630581,Josh Giddey,Available,-,1.0,,,
+401910071,CHI,1630581,Josh Giddey,Starting,-,1.0,,,1.0
 401910071,CHI,1641722,Jordan Hawkins,,,1.0,,,
-401910071,CHI,1627741,Buddy Hield,,,1.0,,,
+401910071,CHI,1627741,Buddy Hield,Starting,,1.0,,,1.0
 401910071,CHI,1630200,Tre Jones,,,1.0,,,
 401910071,CHI,1631159,Leonard Miller,Out,,0.0,Miller (hamstring) is out for Tuesday's game against the Knicks.,,
-401910071,CHI,1630171,Isaac Okoro,,,1.0,,,
+401910071,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
 401910071,CHI,1626181,Norman Powell,Out,Injury/Illness-RightHamstringStrain,0.0,Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.,,
 401910071,CHI,1631115,Orlando Robinson,,,1.0,,,
 401910071,CHI,904898010,Jaylin Sellers,Out,GLeague-Two-Way,0.0,,,
-401910071,CHI,1630188,Jalen Smith,,,1.0,,,
+401910071,CHI,1630188,Jalen Smith,Starting,,1.0,,,1.0
 401910071,CHI,904848625,Dailyn Swain,,,1.0,,,
 401910071,CHI,1630172,Patrick Williams,,,1.0,,,
 401910071,CHI,905095151,Caleb Wilson,Out,Injury/Illness-RightMetacarpal,0.0,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",,
 401910071,NYK,904683730,Jaden Akins,,,1.0,,,
 401910071,NYK,1630631,Jose Alvarado,,,1.0,,,
-401910071,NYK,1628384,OG Anunoby,,,1.0,,,
-401910071,NYK,1628969,Mikal Bridges,,,1.0,,,
-401910071,NYK,1628973,Jalen Brunson,,,1.0,,,
+401910071,NYK,1628384,OG Anunoby,Starting,,1.0,,,1.0
+401910071,NYK,1628969,Mikal Bridges,Starting,,1.0,,,1.0
+401910071,NYK,1628973,Jalen Brunson,Starting,,1.0,,,1.0
 401910071,NYK,203903,Jordan Clarkson,Out,Injury/Illness-RightPlantarFasciitis,0.0,Clarkson (foot) has been ruled out for Tuesday's game against Chicago.,,
 401910071,NYK,1642359,Pacome Dadiet,,,1.0,,,
 401910071,NYK,1642885,Mohamed Diawara,,,1.0,,,
@@ -66,8 +66,8 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910071,NYK,1642278,Tyler Kolek,,,1.0,,,
 401910071,NYK,1630540,Miles McBride,,,1.0,,,
 401910071,NYK,904838721,Tyler Nickel,,,1.0,,,
-401910071,NYK,1629013,Landry Shamet,,,1.0,,,
-401910071,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
+401910071,NYK,1629013,Landry Shamet,Starting,,1.0,,,1.0
+401910071,NYK,1626157,Karl-Anthony Towns,Starting,,1.0,,,1.0
 401910071,NYK,1630164,James Wiseman,,,1.0,,,
 401910072,HOU,203500,Steven Adams,,,1.0,,,
 401910072,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
