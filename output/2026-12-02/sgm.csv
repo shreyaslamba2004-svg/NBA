@@ -47,18 +47,18 @@ ORL @ DAL,P.J. Washington 5+ reb + Daniel Gafford 5+ pa,2,0.6167,0.5144,1.94,2.0
 ORL @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 5+ pa,2,0.683,0.5658,1.77,1.86,1.63,-0.076,1.0,1.50-1.65
 ORL @ DAL,Kyrie Irving 3pm under 3.5 + Naji Marshall 5+ pr,2,0.6853,0.5703,1.75,1.84,1.62,-0.0783,0.999,1.50-1.65
 ORL @ DAL,Kyrie Irving 3pm under 3.5 + Anthony Black 10+ pra,2,0.6783,0.5648,1.77,1.86,1.63,-0.0789,0.998,1.50-1.65
-NYK @ MIL,Kel'el Ware pr under 23.5 + NYK win,2,0.5909,0.4227,2.37,2.48,2.44,0.032,1.017,2.10-2.50
-NYK @ MIL,Kel'el Ware pts under 13.5 + NYK win,2,0.5655,0.4162,2.4,2.52,2.48,0.031,1.027,2.10-2.50
-NYK @ MIL,NYK win + Landry Shamet 11+ pa,2,0.4884,0.4094,2.44,2.56,2.42,-0.0108,1.031,2.10-2.50
-NYK @ MIL,Kel'el Ware pra under 24.5 + Landry Shamet 5+ pra,2,0.723,0.5055,1.98,2.08,1.94,-0.0173,0.999,1.85-2.10
-NYK @ MIL,Kel'el Ware reb under 9.5 + Landry Shamet 5+ pra,2,0.6936,0.4906,2.04,2.14,2.0,-0.0212,1.0,1.85-2.10
-NYK @ MIL,Kel'el Ware pr under 23.5 + Landry Shamet 5+ pra,2,0.749,0.5291,1.89,1.98,1.85,-0.0214,0.999,1.65-1.85
-NYK @ MIL,Kel'el Ware pr under 23.5 + Landry Shamet 1+ 3pm,2,0.6741,0.4806,2.08,2.18,2.03,-0.026,0.997,1.85-2.10
-NYK @ MIL,Kel'el Ware pr under 23.5 + Kyle Kuzma 10+ pra,2,0.7197,0.5244,1.91,2.0,1.85,-0.0309,0.999,1.65-1.85
-NYK @ MIL,NYK win + Mikal Bridges 10+ pa,2,0.6373,0.5892,1.7,1.78,1.61,-0.0506,1.022,1.50-1.65
-NYK @ MIL,NYK win + OG Anunoby 10+ pts,2,0.6727,0.615,1.63,1.71,1.54,-0.0556,1.013,1.50-1.65
-NYK @ MIL,NYK win + Landry Shamet 1+ 3pm,2,0.6806,0.6134,1.63,1.71,1.54,-0.0566,1.008,1.50-1.65
-NYK @ MIL,Jalen Brunson ra under 10.5 + Landry Shamet 5+ pra,2,0.6497,0.5308,1.88,1.98,1.75,-0.0724,0.998,1.65-1.85
+NYK @ MIL,Kel'el Ware pr under 23.5 + NYK win,2,0.6055,0.4257,2.35,2.47,2.44,0.0393,1.023,2.10-2.50
+NYK @ MIL,Kel'el Ware pts under 13.5 + NYK win,2,0.5775,0.4173,2.4,2.52,2.48,0.0337,1.029,2.10-2.50
+NYK @ MIL,Kel'el Ware pra under 24.5 + Landry Shamet 5+ pra,2,0.7208,0.5055,1.98,2.08,1.94,-0.0174,1.0,1.85-2.10
+NYK @ MIL,Kel'el Ware pr under 23.5 + Landry Shamet 5+ pra,2,0.7489,0.5294,1.89,1.98,1.85,-0.0209,1.0,1.65-1.85
+NYK @ MIL,Kel'el Ware reb under 9.5 + Landry Shamet 5+ pra,2,0.6929,0.4906,2.04,2.14,2.0,-0.0212,1.0,1.85-2.10
+NYK @ MIL,Kel'el Ware pra under 24.5 + Landry Shamet 1+ 3pm,2,0.642,0.4576,2.19,2.29,2.13,-0.0254,0.997,2.10-2.50
+NYK @ MIL,Kel'el Ware pra under 24.5 + OG Anunoby 10+ pa,2,0.6772,0.4891,2.04,2.15,1.99,-0.0268,0.999,1.85-2.10
+NYK @ MIL,Kel'el Ware pr under 23.5 + Kyle Kuzma 10+ pra,2,0.7182,0.523,1.91,2.01,1.85,-0.0336,0.995,1.65-1.85
+NYK @ MIL,Jalen Brunson ra under 10.5 + Landry Shamet 5+ pra,2,0.6906,0.5393,1.85,1.95,1.75,-0.0576,0.998,1.65-1.85
+NYK @ MIL,NYK win + OG Anunoby 10+ pts,2,0.6787,0.6136,1.63,1.71,1.54,-0.0577,1.012,1.50-1.65
+NYK @ MIL,NYK win + OG Anunoby 1+ 3pm,2,0.6815,0.6163,1.62,1.7,1.52,-0.0636,1.006,1.50-1.65
+NYK @ MIL,NYK win + Landry Shamet 1+ 3pm,2,0.6792,0.6083,1.64,1.73,1.54,-0.0645,1.002,1.50-1.65
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Sandro Mamukelashvili 3pm under 1.5,2,0.587,0.4095,2.44,2.56,2.4,-0.0158,1.006,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + LAL win,2,0.5591,0.4593,2.18,2.29,2.13,-0.0199,0.988,2.10-2.50
 LAL @ NOP,Walker Kessler 2+ blk + LAL win,2,0.5152,0.4409,2.27,2.38,2.21,-0.0238,0.998,2.10-2.50
@@ -67,8 +67,8 @@ LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.6955,0.5127
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Jeremiah Fears 4+ ast,2,0.6145,0.4646,2.15,2.26,2.06,-0.0447,1.001,1.85-2.10
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7273,0.5564,1.8,1.89,1.71,-0.0483,1.001,1.65-1.85
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.6851,0.524,1.91,2.0,1.81,-0.0504,0.999,1.65-1.85
-LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Derik Queen 10+ pra,2,0.7018,0.5431,1.84,1.93,1.75,-0.0516,1.001,1.65-1.85
 LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6077,0.5726,1.75,1.83,1.65,-0.0563,0.997,1.50-1.65
+LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7085,0.5495,1.82,1.91,1.72,-0.0574,0.995,1.65-1.85
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.6779,0.5652,1.77,1.86,1.63,-0.0769,1.001,1.50-1.65
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7174,0.5982,1.67,1.76,1.54,-0.0777,1.0,1.50-1.65
 BKN @ OKC,Danny Wolf 14+ pra + Keon Ellis 5+ pra,2,0.5447,0.4113,2.43,2.55,2.32,-0.0442,1.008,2.10-2.50
@@ -107,13 +107,13 @@ MIN @ LAC,MIN win + Jaden McDaniels 15+ pr,2,0.4923,0.5637,1.77,1.86,1.64,-0.075
 MIN @ LAC,MIN win + Terrence Shannon Jr. 1+ 3pm,2,0.4306,0.4984,2.01,2.11,1.85,-0.0799,1.012,1.65-1.85
 MIN @ LAC,Brook Lopez reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.596,0.4976,2.01,2.11,1.85,-0.0813,0.997,1.65-1.85
 MIN @ LAC,MIN win + Derrick Jones Jr. 10+ pra,2,0.4687,0.4989,2.0,2.1,1.84,-0.0822,0.984,1.65-1.85
+IND @ ATL,ATL -6.5 + Luguentz Dort 10+ pra,2,0.488,0.392,2.55,2.68,2.49,-0.0225,1.017,2.10-2.50
 IND @ ATL,ATL win + Luguentz Dort 10+ pa,2,0.4987,0.4053,2.47,2.59,2.39,-0.0328,1.028,2.10-2.50
-IND @ ATL,Nickeil Alexander-Walker 3+ ast + Luguentz Dort 10+ pra,2,0.5376,0.4062,2.46,2.58,2.35,-0.0444,1.002,2.10-2.50
-IND @ ATL,ATL -6.5 + Luguentz Dort 10+ pra,2,0.488,0.392,2.55,2.68,2.44,-0.0454,1.017,2.10-2.50
+IND @ ATL,ATL -6.5 + Luguentz Dort 5+ pa,2,0.5374,0.4439,2.25,2.37,2.17,-0.0377,1.01,2.10-2.50
 IND @ ATL,ATL win + Luguentz Dort 10+ pra,2,0.6343,0.5212,1.92,2.01,1.82,-0.0527,1.01,1.65-1.85
+IND @ ATL,ATL -6.5 + Dyson Daniels 10+ pr,2,0.5338,0.4628,2.16,2.27,2.05,-0.0533,1.008,1.85-2.10
 IND @ ATL,Nickeil Alexander-Walker 3+ ast + Luguentz Dort 5+ pa,2,0.5955,0.4628,2.16,2.27,2.04,-0.0537,1.001,1.85-2.10
 IND @ ATL,Nickeil Alexander-Walker 6+ ra + Luguentz Dort 5+ pa,2,0.611,0.4782,2.09,2.2,1.97,-0.0556,1.002,1.85-2.10
-IND @ ATL,Nickeil Alexander-Walker 3+ ast + Quenton Jackson 5+ pra,2,0.6053,0.4875,2.05,2.15,1.92,-0.0632,1.002,1.85-2.10
 IND @ ATL,ATL win + Aaron Wiggins 10+ pr,2,0.5936,0.5227,1.91,2.01,1.78,-0.0688,1.015,1.65-1.85
 IND @ ATL,ATL win + Luguentz Dort 1+ 3pm,2,0.6114,0.5333,1.88,1.97,1.74,-0.0711,1.009,1.65-1.85
 IND @ ATL,ATL win + Jalen Johnson 4+ ast,2,0.648,0.5686,1.76,1.85,1.63,-0.0721,1.01,1.50-1.65
