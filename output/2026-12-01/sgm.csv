@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIN @ POR,Jrue Holiday 14+ pts + Sidy Cissoko 10+ pra,2,0.4872,0.4126,2.42,2.54,2.35,-0.0306,1.014,2.10-2.50
 MIN @ POR,Jrue Holiday 14+ pts + Jonathan Kuminga 15+ pr,2,0.4767,0.3965,2.52,2.65,2.44,-0.0308,1.008,2.10-2.50
+MIN @ POR,Jrue Holiday 14+ pts + Sidy Cissoko 10+ pra,2,0.4872,0.4132,2.42,2.54,2.35,-0.031,1.014,2.10-2.50
 MIN @ POR,Jrue Holiday 14+ pts + Ja Morant 10+ pts,2,0.5332,0.4551,2.2,2.31,2.12,-0.0361,1.01,2.10-2.50
 MIN @ POR,Jrue Holiday 14+ pts + Toumani Camara 5+ pa,2,0.5572,0.4762,2.1,2.2,2.01,-0.0429,1.003,1.85-2.10
 MIN @ POR,Bones Hyland pts under 13.5 + Jrue Holiday 10+ pr,2,0.5468,0.4677,2.14,2.25,2.03,-0.0493,0.996,1.85-2.10
 MIN @ POR,Bones Hyland pts under 13.5 + Jonathan Kuminga 10+ pr,2,0.5586,0.484,2.07,2.17,1.96,-0.0502,0.999,1.85-2.10
+MIN @ POR,Toumani Camara 3pm under 2.5 + Donovan Clingan 1+ blk,2,0.6615,0.5284,1.89,1.99,1.77,-0.065,1.0,1.65-1.85
 MIN @ POR,Toumani Camara 3pm under 2.5 + Jrue Holiday 10+ pr,2,0.6935,0.5527,1.81,1.9,1.69,-0.0653,0.999,1.65-1.85
-MIN @ POR,Toumani Camara 3pm under 2.5 + Donovan Clingan 1+ blk,2,0.6615,0.5293,1.89,1.98,1.77,-0.0656,1.0,1.65-1.85
-MIN @ POR,Trey Lyles 3pm under 1.5 + Donovan Clingan 1+ blk,2,0.7186,0.5837,1.71,1.8,1.6,-0.0676,1.003,1.50-1.65
-MIN @ POR,Trey Lyles 3pm under 1.5 + Jrue Holiday 10+ pr,2,0.7527,0.6089,1.64,1.72,1.53,-0.0681,1.001,1.50-1.65
-MIN @ POR,Trey Lyles 3pm under 1.5 + Jonathan Kuminga 15+ pr,2,0.649,0.5196,1.92,2.02,1.79,-0.0692,0.996,1.65-1.85
-MIN @ POR,Trey Lyles 3pm under 1.5 + Ja Morant 10+ pts,2,0.7271,0.5972,1.67,1.76,1.55,-0.0729,1.0,1.50-1.65
+MIN @ POR,Trey Lyles 3pm under 1.5 + Donovan Clingan 1+ blk,2,0.7186,0.5809,1.72,1.81,1.61,-0.0661,1.003,1.50-1.65
+MIN @ POR,Trey Lyles 3pm under 1.5 + Jrue Holiday 10+ pr,2,0.7527,0.6071,1.65,1.73,1.54,-0.0672,1.001,1.50-1.65
+MIN @ POR,Trey Lyles 3pm under 1.5 + Jonathan Kuminga 15+ pr,2,0.649,0.518,1.93,2.03,1.8,-0.0683,0.996,1.65-1.85
+MIN @ POR,Trey Lyles 3pm under 1.5 + Ja Morant 10+ pts,2,0.7271,0.5954,1.68,1.76,1.56,-0.072,1.0,1.50-1.65
