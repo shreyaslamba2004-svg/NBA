@@ -1,6 +1,6 @@
 # NBA model · Tue 01 Dec 2026 (US date)
 
-Updated **Wed 02 Dec, 12:50 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 02 Dec, 12:55 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -29,7 +29,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Ayo Dosunmu PTS over 34.5 (35+) | MIN @ POR | draftkings | 20.60 | 19.31 | 13.37 | 7.5% | 4.5% | 5.2% | +6.7% | +54.1% | 0.1% |
 | Ayo Dosunmu PRA over 44.5 (45+) | MIN @ POR | draftkings | 18.40 | 17.30 | 12.03 | 8.3% | 5.1% | 5.8% | +6.4% | +53.0% | 0.1% |
 | Donovan Clingan BLK over 4.5 (5+) | MIN @ POR | draftkings | 10.70 | 10.17 | 7.26 | 13.8% | 8.7% | 9.8% | +5.2% | +47.5% | 0.1% |
-| Ayo Dosunmu PR over 39.5 (40+) | MIN @ POR | draftkings | 18.20 | 17.30 | 12.35 | 8.1% | 5.1% | 5.8% | +5.2% | +47.4% | 0.1% |
 | Ayo Dosunmu PTS over 29.5 (30+) | MIN @ POR | draftkings | 9.10 | 8.67 | 6.21 | 16.1% | 10.3% | 11.5% | +5.0% | +46.5% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
