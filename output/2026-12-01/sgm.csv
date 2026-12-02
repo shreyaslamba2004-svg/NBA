@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAC @ PHX,Brandon Ingram pts under 18.5 + Jalen Green 1+ 3pm,2,0.552,0.4237,2.36,2.48,2.32,-0.0188,1.001,2.10-2.50
-LAC @ PHX,Brandon Ingram pts under 18.5 + Devin Booker 4+ ast,2,0.5456,0.4296,2.33,2.44,2.27,-0.0244,1.003,2.10-2.50
-LAC @ PHX,Brandon Ingram pts under 18.5 + Dillon Brooks 1+ 3pm,2,0.5548,0.4355,2.3,2.41,2.24,-0.0261,1.0,2.10-2.50
-LAC @ PHX,Brandon Ingram pts under 18.5 + Oso Ighodaro 5+ pa,2,0.6087,0.4838,2.07,2.17,2.01,-0.0293,1.0,1.85-2.10
-LAC @ PHX,Brandon Ingram pts under 18.5 + Darius Garland 10+ pts,2,0.5976,0.4726,2.12,2.22,2.04,-0.0335,0.995,1.85-2.10
-LAC @ PHX,Brandon Ingram pts under 18.5 + Derrick Jones Jr. 5+ pr,2,0.6224,0.4956,2.02,2.12,1.95,-0.0337,0.997,1.85-2.10
-LAC @ PHX,Kris Dunn 5+ pts + Derrick Jones Jr. 5+ pr,2,0.6065,0.506,1.98,2.07,1.85,-0.0658,0.999,1.65-1.85
-LAC @ PHX,Brandon Ingram pra under 27.5 + Derrick Jones Jr. 5+ pr,2,0.6217,0.5031,1.99,2.09,1.85,-0.0711,0.997,1.65-1.85
-LAC @ PHX,Jalen Green 1+ 3pm + Derrick Jones Jr. 10+ pra,2,0.6597,0.5907,1.69,1.78,1.53,-0.0977,1.0,1.50-1.65
-LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Devin Booker 4+ ast,3,0.6127,0.5078,1.97,2.07,1.71,-0.1306,1.008,1.65-1.85
+LAC @ PHX,Brandon Ingram pts under 18.5 + Jalen Green 1+ 3pm,2,0.552,0.4234,2.36,2.48,2.32,-0.0194,1.001,2.10-2.50
+LAC @ PHX,Brandon Ingram pts under 18.5 + Devin Booker 4+ ast,2,0.5456,0.4294,2.33,2.45,2.27,-0.025,1.003,2.10-2.50
+LAC @ PHX,Brandon Ingram pts under 18.5 + Dillon Brooks 1+ 3pm,2,0.5548,0.4353,2.3,2.41,2.24,-0.0267,1.0,2.10-2.50
+LAC @ PHX,Brandon Ingram pts under 18.5 + Oso Ighodaro 5+ pa,2,0.6087,0.4835,2.07,2.17,2.01,-0.0299,1.0,1.85-2.10
+LAC @ PHX,Brandon Ingram pts under 18.5 + Kris Dunn 5+ pra,2,0.6175,0.4871,2.05,2.16,1.99,-0.0319,0.996,1.85-2.10
+LAC @ PHX,Brandon Ingram pts under 18.5 + Darius Garland 10+ pr,2,0.6254,0.4976,2.01,2.11,1.94,-0.0335,0.997,1.85-2.10
+LAC @ PHX,Kris Dunn 5+ pts + Darius Garland 10+ pr,2,0.6118,0.5116,1.95,2.05,1.84,-0.0591,1.003,1.65-1.85
+LAC @ PHX,Kris Dunn 5+ pts + Derrick Jones Jr. 5+ pr,2,0.6065,0.5073,1.97,2.07,1.85,-0.0635,0.999,1.65-1.85
+LAC @ PHX,Collin Gillespie 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.6229,0.507,1.97,2.07,1.83,-0.0714,0.999,1.65-1.85
 LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Derrick Jones Jr. 5+ pa,3,0.6534,0.5405,1.85,1.94,1.6,-0.1332,1.005,1.50-1.65
-LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Darius Garland 10+ pts,3,0.6738,0.5609,1.78,1.87,1.54,-0.1352,1.004,1.50-1.65
+LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Oso Ighodaro 5+ pa,3,0.6832,0.5715,1.75,1.84,1.51,-0.1354,1.006,1.50-1.65
+LAC @ PHX,Jalen Green 1+ 3pm + Dillon Brooks 1+ 3pm + Darius Garland 10+ pts,3,0.6738,0.5614,1.78,1.87,1.54,-0.1354,1.004,1.50-1.65
 MIN @ POR,Scoot Henderson 20+ pra + Jrue Holiday 20+ pra,2,0.6224,0.4204,2.38,2.5,2.4,0.0077,1.014,2.10-2.50
 MIN @ POR,Scoot Henderson 6+ ra + Jrue Holiday 20+ pra,2,0.6118,0.4155,2.41,2.53,2.42,0.0042,1.013,2.10-2.50
 MIN @ POR,Scoot Henderson 17+ pa + Jrue Holiday 20+ pra,2,0.6057,0.4133,2.42,2.54,2.43,0.0029,1.016,2.10-2.50
@@ -23,15 +23,15 @@ MIN @ POR,Scoot Henderson 3+ reb + Ayo Dosunmu 10+ pts,2,0.6621,0.5368,1.86,1.96
 MIN @ POR,Scoot Henderson 1+ 3pm + Jrue Holiday 15+ pra + Rudy Gobert 15+ pr,3,0.7026,0.5698,1.75,1.84,1.53,-0.1279,1.005,1.50-1.65
 MIN @ POR,Scoot Henderson 1+ 3pm + Donovan Clingan 1+ blk + Rudy Gobert 15+ pr,3,0.6609,0.5396,1.85,1.95,1.61,-0.133,1.001,1.50-1.65
 MIN @ POR,Scoot Henderson 1+ 3pm + Ayo Dosunmu 15+ pr + Rudy Gobert 15+ pr,3,0.6644,0.5465,1.83,1.92,1.59,-0.1331,1.003,1.50-1.65
-UTA @ GSW,Josh Green 3pm under 1.5 + GSW win,2,0.5412,0.439,2.28,2.39,2.22,-0.0237,1.023,2.10-2.50
-UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5638,0.3978,2.51,2.64,2.43,-0.032,1.037,2.10-2.50
-UTA @ GSW,game over 216.5 + Ace Bailey 10+ pts,2,0.5692,0.3998,2.5,2.63,2.42,-0.0331,1.035,2.10-2.50
-UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 4+ ast,2,0.5967,0.4766,2.1,2.2,1.98,-0.0561,1.008,1.85-2.10
-UTA @ GSW,Darryn Peterson 8+ ra + Yaxel Lendeborg 1+ 3pm,2,0.5548,0.4466,2.24,2.35,2.1,-0.0637,1.002,1.85-2.10
-UTA @ GSW,Keyonte George 6+ ast + Ace Bailey 10+ pts,2,0.5426,0.4588,2.18,2.29,2.04,-0.0641,1.013,1.85-2.10
-UTA @ GSW,Darryn Peterson 8+ ra + Brice Sensabaugh 5+ pa,2,0.6473,0.5269,1.9,1.99,1.77,-0.0669,1.002,1.65-1.85
-UTA @ GSW,Darryn Peterson 8+ ra + Keyonte George 1+ 3pm,2,0.6213,0.506,1.98,2.08,1.84,-0.0671,1.002,1.65-1.85
-UTA @ GSW,Josh Green 3pm under 1.5 + Yaxel Lendeborg 1+ 3pm,2,0.6673,0.5401,1.85,1.94,1.73,-0.0682,1.0,1.65-1.85
-UTA @ GSW,Josh Green 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.7023,0.5739,1.74,1.83,1.62,-0.0725,0.999,1.50-1.65
-UTA @ GSW,Josh Green 3pm under 1.5 + Keyonte George 1+ 3pm,2,0.746,0.6109,1.64,1.72,1.52,-0.073,0.999,1.50-1.65
-UTA @ GSW,Charles Bassey 1+ blk + Brice Sensabaugh 5+ pa,2,0.7156,0.6017,1.66,1.75,1.53,-0.0791,1.001,1.50-1.65
+UTA @ GSW,Josh Green 3pm under 1.5 + GSW win,2,0.5826,0.4369,2.29,2.4,2.22,-0.0284,1.018,2.10-2.50
+UTA @ GSW,game over 216.5 + Ace Bailey 15+ pr,2,0.5947,0.3982,2.51,2.64,2.43,-0.0309,1.038,2.10-2.50
+UTA @ GSW,Charles Bassey pa under 13.5 + Keyonte George 4+ ast,2,0.6078,0.4427,2.26,2.37,2.19,-0.0325,1.0,2.10-2.50
+UTA @ GSW,Charles Bassey pa under 13.5 + Ace Bailey 10+ pr,2,0.6659,0.4907,2.04,2.14,1.96,-0.0364,0.999,1.85-2.10
+UTA @ GSW,Charles Bassey pa under 13.5 + Keyonte George 1+ 3pm,2,0.6404,0.4731,2.11,2.22,2.03,-0.0373,0.999,1.85-2.10
+UTA @ GSW,Charles Bassey pa under 13.5 + Brice Sensabaugh 5+ pa,2,0.6645,0.4918,2.03,2.13,1.95,-0.0387,0.998,1.85-2.10
+UTA @ GSW,Darryn Peterson 8+ ra + Brice Sensabaugh 5+ pa,2,0.6427,0.5255,1.9,2.0,1.77,-0.0692,1.001,1.65-1.85
+UTA @ GSW,Darryn Peterson 8+ ra + Brandin Podziemski 15+ pra,2,0.6322,0.5202,1.92,2.02,1.79,-0.0701,1.002,1.65-1.85
+UTA @ GSW,GSW win + Brandin Podziemski 10+ pts,2,0.6432,0.5456,1.83,1.92,1.7,-0.0702,1.013,1.65-1.85
+UTA @ GSW,Josh Green 3pm under 1.5 + Ace Bailey 1+ 3pm,2,0.703,0.5744,1.74,1.83,1.62,-0.0716,1.0,1.50-1.65
+UTA @ GSW,Josh Green 3pm under 1.5 + Keyonte George 1+ 3pm,2,0.7473,0.6118,1.63,1.72,1.52,-0.0717,1.0,1.50-1.65
+UTA @ GSW,GSW win + Brandin Podziemski 15+ pra,2,0.6786,0.5737,1.74,1.83,1.61,-0.074,1.008,1.50-1.65
