@@ -1,6 +1,6 @@
 # NBA model · Wed 02 Dec 2026 (US date)
 
-Updated **Thu 03 Dec, 12:24 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 03 Dec, 12:34 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -52,7 +52,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| SAC @ PHX | Thu 03 Dec 13:00 | 105.8–115.1 | SAC 25% | 3.95 / 1.34 | PHX -9.5 | 220.5 | PHX -9.5 covers 49%; o220.5 51% |
+| SAC @ PHX | Thu 03 Dec 13:00 | 105.8–115.1 | SAC 25% | 3.95 / 1.34 | PHX -9.5 | 220.5 | PHX -9.5 covers 49%; o221.5 48% |
 | MIN @ LAC | Thu 03 Dec 14:30 | 111.7–110.2 | MIN 54% | 1.85 / 2.17 | LAC +1.5 | 221.5 | LAC +4.5 covers 58%; o216.5 61% |
 
 ### SAC @ PHX
@@ -155,7 +155,7 @@ Out: Bradley Beal (LAC), Brandon Ingram (LAC), Yanic Konan Niederhauser (LAC), L
 | Derrick Jones Jr. | 99% | 30.3<br><sub>23,23,29,26,28</sub> | 11.9<br><sub>7,4,12,16,11</sub> | 8.5 · –<br><sub>o 54% · u 46%</sub> | 4.4<br><sub>4,2,3,7,3</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 1.4<br><sub>3,1,0,2,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.2<br><sub>1,0,1,1,0</sub> |  | 1.1 | 0.9 | 1.2 | 17.6 |
 | Max Strus | 98% | 29.6<br><sub>26,21,23,25,30</sub> | 11.4<br><sub>8,0,9,12,3</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>0,6,6,3,5</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 3.2<br><sub>2,0,3,4,4</sub> |  | 1.8<br><sub>1,0,3,4,1</sub> | 2.5<br><sub>o 35% · u 65%</sub> | 0.8 | 0.2 | 1.2 | 19.2 |
 | Kris Dunn | 99% | 26.7<br><sub>23,22,22,21,24</sub> | 7.5<br><sub>9,12,2,9,2</sub> |  | 4.2<br><sub>5,6,7,2,7</sub> |  | 3.6<br><sub>4,4,4,3,1</sub> |  | 0.7<br><sub>0,0,0,1,0</sub> |  | 1.7 | 0.4 | 1.4 | 15.3 |
-| Brook Lopez | 99% | 26.5<br><sub>21,18,28,28,15</sub> | 13.6<br><sub>3,6,17,14,6</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 5.1<br><sub>4,3,6,6,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>1,1,1,3,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.5<br><sub>1,1,2,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.7 | 1.2 | 1.3 | 20.6 |
+| Brook Lopez | 99% | 26.5<br><sub>21,18,28,28,15</sub> | 13.6<br><sub>3,6,17,14,6</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 5.1<br><sub>4,3,6,6,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>1,1,1,3,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 1.5<br><sub>1,1,2,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.7 | 1.2 | 1.3 | 20.6 |
 | Keaton Wagler | 99% | 21.9<br><sub>17,21,14,19,15</sub> | 10.8<br><sub>2,12,5,4,9</sub> |  | 3.2<br><sub>1,2,4,2,2</sub> |  | 2.4<br><sub>2,0,0,4,1</sub> |  | 1.1<br><sub>0,0,0,0,1</sub> |  | 0.7 | 0.2 | 1.6 | 16.4 |
 | Isaiah Jackson | 99% | 21.5<br><sub>18,7,10,17,17</sub> | 9.3<br><sub>6,4,9,11,10</sub> |  | 6.2<br><sub>6,1,5,4,6</sub> |  | 1.6<br><sub>2,0,1,2,0</sub> |  | 0.2<br><sub>0,0,0,1,0</sub> |  | 1.0 | 1.2 | 1.4 | 17.1 |
 | Kobe Sanders | 76% | 18.5<br><sub>12,5,3,6,-</sub> | 7.0<br><sub>6,0,0,0,-</sub> |  | 2.3<br><sub>0,0,0,2,-</sub> |  | 1.6<br><sub>0,0,0,0,-</sub> |  | 0.9<br><sub>2,0,0,0,-</sub> |  | 0.7 | 0.2 | 0.9 | 10.8 |
@@ -176,7 +176,7 @@ Out: Bradley Beal (LAC), Brandon Ingram (LAC), Yanic Konan Niederhauser (LAC), L
 | Rui Hachimura (LAC) | 100% | 32.6<br><sub>29,37,38,33,32</sub> | 15.6<br><sub>19,14,14,19,17</sub> | 14.5 · – | 5.3<br><sub>3,12,7,7,2</sub> | 5.5 | 1.8<br><sub>3,5,4,2,1</sub> | 1.5 | 2.0<br><sub>2,1,4,3,3</sub> | 1.5 | 0.8 | 0.4 | 1.4 | 22.6 |
 | Derrick Jones Jr. (LAC) | 99% | 28.6<br><sub>23,23,29,26,28</sub> | 10.6<br><sub>7,4,12,16,11</sub> | 8.5 · –<br><sub>o 54% · u 46%</sub> | 4.2<br><sub>4,2,3,7,3</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 1.3<br><sub>3,1,0,2,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.1<br><sub>1,0,1,1,0</sub> |  | 1.0 | 0.9 | 1.0 | 16.0 |
 | Max Strus (LAC) | 98% | 27.1<br><sub>26,21,23,25,30</sub> | 9.8<br><sub>8,0,9,12,3</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 4.3<br><sub>0,6,6,3,5</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 2.8<br><sub>2,0,3,4,4</sub> |  | 1.6<br><sub>1,0,3,4,1</sub> | 2.5<br><sub>o 35% · u 65%</sub> | 0.7 | 0.2 | 1.1 | 17.0 |
-| Brook Lopez (LAC) | 99% | 25.1<br><sub>21,18,28,28,15</sub> | 12.2<br><sub>3,6,17,14,6</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 4.8<br><sub>4,3,6,6,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.8<br><sub>1,1,1,3,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.4<br><sub>1,1,2,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.6 | 1.2 | 1.2 | 18.8 |
+| Brook Lopez (LAC) | 99% | 25.1<br><sub>21,18,28,28,15</sub> | 12.2<br><sub>3,6,17,14,6</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 4.8<br><sub>4,3,6,6,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.8<br><sub>1,1,1,3,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 1.4<br><sub>1,1,2,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.6 | 1.2 | 1.2 | 18.8 |
 | Kris Dunn (LAC) | 99% | 24.6<br><sub>23,22,22,21,24</sub> | 6.8<br><sub>9,12,2,9,2</sub> |  | 3.8<br><sub>5,6,7,2,7</sub> |  | 3.3<br><sub>4,4,4,3,1</sub> |  | 0.6<br><sub>0,0,0,1,0</sub> |  | 1.6 | 0.3 | 1.2 | 13.9 |
 | Keaton Wagler (LAC) | 99% | 19.1<br><sub>17,21,14,19,15</sub> | 9.1<br><sub>2,12,5,4,9</sub> |  | 2.8<br><sub>1,2,4,2,2</sub> |  | 2.2<br><sub>2,0,0,4,1</sub> |  | 0.9<br><sub>0,0,0,0,1</sub> |  | 0.6 | 0.2 | 1.5 | 14.1 |
 | Isaiah Jackson (LAC) | 99% | 18.2<br><sub>18,7,10,17,17</sub> | 8.1<br><sub>6,4,9,11,10</sub> |  | 5.3<br><sub>6,1,5,4,6</sub> |  | 1.4<br><sub>2,0,1,2,0</sub> |  | 0.1<br><sub>0,0,0,1,0</sub> |  | 0.8 | 1.1 | 1.3 | 14.8 |
@@ -210,7 +210,7 @@ Out: Bradley Beal (LAC), Brandon Ingram (LAC), Yanic Konan Niederhauser (LAC), L
 | Derrick Jones Jr. (LAC) | 99% | 30.3<br><sub>23,23,29,26,28</sub> | 11.8<br><sub>7,4,12,16,11</sub> | 8.5 · –<br><sub>o 54% · u 46%</sub> | 4.4<br><sub>4,2,3,7,3</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 1.4<br><sub>3,1,0,2,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.2<br><sub>1,0,1,1,0</sub> |  | 1.1 | 0.9 | 1.2 | 17.6 |
 | Max Strus (LAC) | 98% | 29.6<br><sub>26,21,23,25,30</sub> | 11.2<br><sub>8,0,9,12,3</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>0,6,6,3,5</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>2,0,3,4,4</sub> |  | 1.8<br><sub>1,0,3,4,1</sub> | 2.5<br><sub>o 35% · u 65%</sub> | 0.8 | 0.2 | 1.2 | 19.0 |
 | Kris Dunn (LAC) | 99% | 26.8<br><sub>23,22,22,21,24</sub> | 7.6<br><sub>9,12,2,9,2</sub> |  | 4.2<br><sub>5,6,7,2,7</sub> |  | 3.6<br><sub>4,4,4,3,1</sub> |  | 0.7<br><sub>0,0,0,1,0</sub> |  | 1.7 | 0.4 | 1.4 | 15.3 |
-| Brook Lopez (LAC) | 99% | 26.6<br><sub>21,18,28,28,15</sub> | 13.6<br><sub>3,6,17,14,6</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 5.1<br><sub>4,3,6,6,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>1,1,1,3,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.5<br><sub>1,1,2,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.7 | 1.2 | 1.3 | 20.6 |
+| Brook Lopez (LAC) | 99% | 26.6<br><sub>21,18,28,28,15</sub> | 13.6<br><sub>3,6,17,14,6</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 5.1<br><sub>4,3,6,6,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>1,1,1,3,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 1.5<br><sub>1,1,2,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.7 | 1.2 | 1.3 | 20.6 |
 | Keaton Wagler (LAC) | 99% | 21.9<br><sub>17,21,14,19,15</sub> | 10.8<br><sub>2,12,5,4,9</sub> |  | 3.2<br><sub>1,2,4,2,2</sub> |  | 2.4<br><sub>2,0,0,4,1</sub> |  | 1.1<br><sub>0,0,0,0,1</sub> |  | 0.7 | 0.2 | 1.6 | 16.4 |
 | Isaiah Jackson (LAC) | 99% | 21.5<br><sub>18,7,10,17,17</sub> | 9.2<br><sub>6,4,9,11,10</sub> |  | 6.2<br><sub>6,1,5,4,6</sub> |  | 1.6<br><sub>2,0,1,2,0</sub> |  | 0.2<br><sub>0,0,0,1,0</sub> |  | 1.0 | 1.2 | 1.4 | 17.1 |
 | Kobe Sanders (LAC) | 76% | 18.4<br><sub>12,5,3,6,-</sub> | 6.9<br><sub>6,0,0,0,-</sub> |  | 2.3<br><sub>0,0,0,2,-</sub> |  | 1.6<br><sub>0,0,0,0,-</sub> |  | 0.9<br><sub>2,0,0,0,-</sub> |  | 0.7 | 0.2 | 0.9 | 10.8 |

@@ -1,6 +1,6 @@
 # Line ladders · Wed 02 Dec 2026 (US date)
 
-Updated **Thu 03 Dec, 12:24 PM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Thu 03 Dec, 12:34 PM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -975,7 +975,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | AST | 3.5 | 86% | 1.16 | 14% | 7.26 | book |
 | AST | 4.5 | 77% | 1.30 | 23% | 4.30 | book |
 | AST | 5.5 | 64% | 1.55 | 36% | 2.81 | book |
-| AST | 6.5 ★ | 50% | 2.01 | 50% | 1.99 | book |
+| AST | 6.5 ★ | 50% | 1.99 | 50% | 2.01 | book |
 | AST | 7.5 | 37% | 2.73 | 63% | 1.58 | book |
 | AST | 8.5 | 25% | 3.94 | 75% | 1.34 | book |
 | AST | 9.5 | 17% | 6.00 | 83% | 1.20 | book |
@@ -1120,11 +1120,11 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | REB | 5.5 | 41% | 2.44 | 59% | 1.69 | book |
 | REB | 6.5 | 28% | 3.54 | 72% | 1.39 | book |
 | REB | 7.5 | 19% | 5.39 | 81% | 1.23 | book |
-| AST | 0.5 | 82% | 1.22 | 18% | 5.45 | est |
-| AST | 1.5 ★ | 52% | 1.91 | 48% | 2.10 | book |
-| AST | 2.5 | 28% | 3.57 | 72% | 1.39 | book |
-| AST | 3.5 | 13% | 7.60 | 87% | 1.15 | book |
-| AST | 4.5 | 6% | 17.39 | 94% | 1.06 | book |
+| AST | 0.5 | 81% | 1.24 | 19% | 5.25 | est |
+| AST | 1.5 ★ | 51% | 1.95 | 49% | 2.05 | book |
+| AST | 2.5 | 27% | 3.73 | 73% | 1.37 | book |
+| AST | 3.5 | 12% | 8.03 | 88% | 1.14 | book |
+| AST | 4.5 | 5% | 18.45 | 95% | 1.06 | book |
 | 3PM | 0.5 | 73% | 1.37 | 27% | 3.71 | book |
 | 3PM | 1.5 ★ | 42% | 2.39 | 58% | 1.72 | book |
 | 3PM | 2.5 | 19% | 5.25 | 81% | 1.24 | book |
@@ -1356,15 +1356,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 11.5 | 75% | 1.33 | 25% | 4.04 | est |
-| PTS | 12.5 | 69% | 1.44 | 31% | 3.27 | est |
-| PTS | 13.5 | 63% | 1.58 | 37% | 2.72 | est |
+| PTS | 11.5 | 75% | 1.33 | 25% | 4.03 | est |
+| PTS | 12.5 | 69% | 1.44 | 31% | 3.26 | est |
+| PTS | 13.5 | 63% | 1.58 | 37% | 2.71 | est |
 | PTS | 14.5 | 57% | 1.75 | 43% | 2.33 | est |
-| PTS | 15.5 ★ | 51% | 1.96 | 49% | 2.04 | book |
-| PTS | 16.5 | 45% | 2.21 | 55% | 1.82 | est |
+| PTS | 15.5 ★ | 51% | 1.97 | 49% | 2.03 | book |
+| PTS | 16.5 | 45% | 2.22 | 55% | 1.82 | est |
 | PTS | 17.5 | 40% | 2.52 | 60% | 1.66 | est |
-| PTS | 18.5 | 35% | 2.89 | 65% | 1.53 | est |
-| PTS | 19.5 | 30% | 3.35 | 70% | 1.43 | est |
+| PTS | 18.5 | 34% | 2.90 | 66% | 1.53 | est |
+| PTS | 19.5 | 30% | 3.36 | 70% | 1.42 | est |
 | REB | 3.5 | 83% | 1.20 | 17% | 5.94 | book |
 | REB | 4.5 | 72% | 1.39 | 28% | 3.59 | book |
 | REB | 5.5 | 59% | 1.69 | 41% | 2.44 | book |
