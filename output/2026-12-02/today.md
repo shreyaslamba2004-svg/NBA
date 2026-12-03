@@ -1,6 +1,6 @@
 # NBA model · Wed 02 Dec 2026 (US date)
 
-Updated **Thu 03 Dec, 11:24 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 03 Dec, 11:29 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -34,15 +34,15 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jalen Brunson PA over 49.5 (50+) | NYK @ MIL | draftkings | 12.20 | 11.24 | 7.50 | 13.3% | 7.7% | 8.9% | +8.6% | +62.8% | 0.2% |
 | Precious Achiuwa PRA over 29.5 (30+) | SAC @ PHX | draftkings | 17.80 | 16.53 | 11.20 | 8.9% | 5.2% | 6.0% | +7.7% | +58.9% | 0.1% |
 | Precious Achiuwa REB over 11.5 (12+) | SAC @ PHX | draftkings | 20.20 | 18.76 | 12.73 | 7.8% | 4.6% | 5.3% | +7.7% | +58.7% | 0.1% |
+| Andrew Nembhard AST over 13.5 (14+) | IND @ ATL | draftkings | 20.00 | 18.62 | 12.69 | 7.9% | 4.7% | 5.4% | +7.4% | +57.6% | 0.1% |
 | OG Anunoby PTS over 29.5 (30+) | NYK @ MIL | draftkings | 13.60 | 12.66 | 8.63 | 11.6% | 6.9% | 7.9% | +7.4% | +57.5% | 0.1% |
 | Victor Wembanyama PA over 54.5 (55+) | TOR @ SAS | draftkings | 26.00 | 24.21 | 16.51 | 6.1% | 3.6% | 4.1% | +7.4% | +57.5% | 0.1% |
 | Devin Booker AST over 9.5 (10+) | SAC @ PHX | draftkings | 13.40 | 12.48 | 8.53 | 11.7% | 7.0% | 8.0% | +7.3% | +57.0% | 0.1% |
 | Egor Demin AST over 5.5 (6+) | BKN @ OKC | draftkings | 12.20 | 11.39 | 7.80 | 12.8% | 7.7% | 8.8% | +7.2% | +56.3% | 0.2% |
 | Precious Achiuwa REB over 7.5 (8+) | SAC @ PHX | draftkings | 4.21 | 3.93 | 2.70 | 37.0% | 22.2% | 25.4% | +7.1% | +55.9% | 0.5% |
 | Precious Achiuwa PA over 19.5 (20+) | SAC @ PHX | draftkings | 13.00 | 12.18 | 8.43 | 11.9% | 7.2% | 8.2% | +6.7% | +54.2% | 0.1% |
-| Andrew Nembhard AST over 13.5 (14+) | IND @ ATL | draftkings | 19.20 | 18.12 | 12.69 | 7.9% | 4.9% | 5.5% | +6.1% | +51.3% | 0.1% |
+| Andrew Nembhard AST over 11.5 (12+) | IND @ ATL | draftkings | 8.80 | 8.30 | 5.82 | 17.2% | 10.6% | 12.0% | +6.0% | +51.2% | 0.2% |
 | Victor Wembanyama PTS over 44.5 (45+) | TOR @ SAS | draftkings | 12.80 | 12.15 | 8.64 | 11.6% | 7.3% | 8.2% | +5.4% | +48.1% | 0.1% |
-| Shai Gilgeous-Alexander PR over 44.5 (45+) | BKN @ OKC | draftkings | 5.79 | 5.50 | 3.92 | 25.5% | 16.1% | 18.2% | +5.3% | +47.9% | 0.3% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -587,8 +587,9 @@ Out: Mouhamed Gueye (ATL), CJ McCollum (ATL), Asa Newell (ATL), Johnny Furphy (I
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Luguentz Dort PTS over 9.5 (10+) | IND @ ATL | draftkings | 2.01 | 1.98 | 1.78 | 56.3% | 49.0% | 50.6% | +1.8% | +13.2% | 0.4% |
+| Luguentz Dort PTS over 9.5 (10+) | IND @ ATL | draftkings | 2.02 | 1.98 | 1.78 | 56.3% | 49.0% | 50.6% | +2.3% | +13.8% | 0.6% |
 | Ivica Zubac PTS under 13.5 | IND @ ATL | pointsbetau | 1.87 | 1.85 | 1.56 | 64.1% | 51.2% | 54.0% | +1.0% | +19.9% | 0.3% |
+| Aaron Wiggins PTS over 11.5 (12+) | IND @ ATL | draftkings | 2.00 | 1.98 | 1.92 | 52.2% | 49.9% | 50.4% | +0.8% | +4.3% | 0.2% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
@@ -632,7 +633,7 @@ Out: Mouhamed Gueye (ATL), CJ McCollum (ATL), Asa Newell (ATL), Johnny Furphy (I
 | Nickeil Alexander-Walker | 99% | 32.2<br><sub>32,28,32,27,31</sub> | 21.1<br><sub>17,27,20,19,17</sub> | 20.5 · 20.5<br><sub>o 49% · u 51%</sub> | 3.4<br><sub>4,2,4,2,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.2<br><sub>3,1,3,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 3.1<br><sub>2,6,2,3,2</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 1.1 | 0.4 | 2.0 | 27.7 |
 | Luguentz Dort | 99% | 28.5<br><sub>23,31,29,28,32</sub> | 11.2<br><sub>2,16,14,16,17</sub> | 9.5 · 9.5<br><sub>o 51% · u 49%</sub> | 3.7<br><sub>1,7,2,6,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>0,1,1,1,1</sub> |  | 1.7<br><sub>0,2,2,3,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.2 | 0.3 | 1.0 | 16.4 |
 | Aaron Wiggins | 98% | 24.1<br><sub>34,19,21,22,21</sub> | 12.9<br><sub>19,9,11,15,11</sub> | 11.5 · 11.5<br><sub>o 50% · u 50%</sub> | 3.0<br><sub>2,6,0,1,3</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 2.0<br><sub>3,1,2,4,1</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 2.0<br><sub>4,1,3,3,2</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 0.8 | 0.3 | 1.2 | 17.9 |
-| Kingston Flemings | 76% | 23.2<br><sub>-,27,25,30,21</sub> | 7.7<br><sub>-,10,2,4,2</sub> | 8.5 · 8.5<br><sub>o 48% · u 52%</sub> | 2.9<br><sub>-,5,3,2,4</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 3.9<br><sub>-,6,2,7,3</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 0.6<br><sub>-,1,0,0,0</sub> |  | 0.8 | 0.2 | 1.9 | 14.5 |
+| Kingston Flemings | 76% | 23.2<br><sub>-,27,25,30,21</sub> | 7.7<br><sub>-,10,2,4,2</sub> | 8.5 · 8.5<br><sub>o 48% · u 52%</sub> | 2.9<br><sub>-,5,3,2,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 3.9<br><sub>-,6,2,7,3</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 0.6<br><sub>-,1,0,0,0</sub> |  | 0.8 | 0.2 | 1.9 | 14.5 |
 | Corey Kispert | 88% | 14.9<br><sub>16,19,12,19,14</sub> | 8.1<br><sub>7,18,4,12,3</sub> |  | 2.2<br><sub>3,4,0,10,0</sub> |  | 1.2<br><sub>0,3,1,3,1</sub> |  | 1.1<br><sub>1,4,0,2,1</sub> |  | 0.3 | 0.1 | 0.6 | 11.5 |
 | Zuby Ejiofor | 91% | 14.6<br><sub>14,19,15,21,14</sub> | 5.2<br><sub>5,4,3,10,6</sub> |  | 3.3<br><sub>2,4,1,5,5</sub> |  | 1.1<br><sub>2,1,2,1,1</sub> |  | 0.5<br><sub>0,0,1,1,0</sub> |  | 0.5 | 0.3 | 0.6 | 9.7 |
 | Jock Landale | 48% | 12.0<br><sub>-,-,-,-,-</sub> | 5.8<br><sub>-,-,-,-,-</sub> |  | 3.4<br><sub>-,-,-,-,-</sub> |  | 1.0<br><sub>-,-,-,-,-</sub> |  | 0.4<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.3 | 0.6 | 10.2 |
