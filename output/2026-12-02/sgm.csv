@@ -23,18 +23,18 @@ NYK @ MIL,Landry Shamet 10+ pts + Mikal Bridges 10+ pra,2,0.6026,0.484,2.07,2.17
 NYK @ MIL,Landry Shamet 10+ pts + OG Anunoby 10+ pa,2,0.5981,0.483,2.07,2.17,2.06,-0.0048,1.001,1.85-2.10
 NYK @ MIL,Landry Shamet 10+ pts + Josh Hart 4+ reb,2,0.5836,0.4726,2.12,2.22,2.11,-0.0051,1.002,2.10-2.50
 NYK @ MIL,Landry Shamet 10+ pts + Jalen Brunson 1+ 3pm,2,0.5895,0.4802,2.08,2.19,2.07,-0.0065,1.002,1.85-2.10
+LAL @ NOP,NOP +8.5 + Saddiq Bey 10+ pts,2,0.4025,0.394,2.54,2.66,2.45,-0.0335,1.041,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Sandro Mamukelashvili 3pm under 1.5,2,0.558,0.4039,2.48,2.6,2.39,-0.0337,1.001,2.10-2.50
-LAL @ NOP,NOP +8.5 + Saddiq Bey 10+ pts,2,0.4025,0.3996,2.5,2.63,2.41,-0.0375,1.041,2.10-2.50
 LAL @ NOP,Walker Kessler 2+ blk + Sandro Mamukelashvili 3pm under 1.5,2,0.5337,0.3929,2.55,2.67,2.45,-0.0381,1.0,2.10-2.50
 LAL @ NOP,Walker Kessler 2+ blk + Zion Williamson 4+ reb,2,0.5833,0.4544,2.2,2.31,2.09,-0.0507,1.005,1.85-2.10
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.6605,0.5072,1.97,2.07,1.87,-0.0518,1.001,1.85-2.10
-LAL @ NOP,Walker Kessler pts under 12.5 + Saddiq Bey 10+ pr,2,0.5466,0.4587,2.18,2.29,2.07,-0.0519,0.996,1.85-2.10
+LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Luka Doncic 1+ stl,2,0.6016,0.4626,2.16,2.27,2.05,-0.0519,1.001,1.85-2.10
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Trey Murphy III 1+ 3pm,2,0.6824,0.5348,1.87,1.96,1.76,-0.0596,0.999,1.65-1.85
-LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.6912,0.5464,1.83,1.92,1.72,-0.0598,1.001,1.65-1.85
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Trey Murphy III 15+ pra,2,0.6775,0.5357,1.87,1.96,1.75,-0.0618,0.999,1.65-1.85
+LAL @ NOP,Walker Kessler 2+ blk + Trey Murphy III 1+ 3pm,2,0.6537,0.521,1.92,2.02,1.8,-0.0623,1.0,1.65-1.85
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Trey Murphy III 1+ 3pm,2,0.714,0.588,1.7,1.79,1.58,-0.0723,1.002,1.50-1.65
-LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.7197,0.5978,1.67,1.76,1.54,-0.0771,0.999,1.50-1.65
 LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Trey Murphy III 15+ pra,2,0.7065,0.587,1.7,1.79,1.57,-0.0777,0.999,1.50-1.65
+LAL @ NOP,Sandro Mamukelashvili 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.6791,0.5665,1.77,1.85,1.63,-0.0788,0.999,1.50-1.65
 BKN @ OKC,Bennett Stirtz 8+ pts + OKC win,2,0.5671,0.4468,2.24,2.35,2.27,0.0144,1.017,2.10-2.50
 BKN @ OKC,Mikel Brown Jr. pts under 13.5 + OKC win,2,0.4994,0.4407,2.27,2.38,2.28,0.005,1.028,2.10-2.50
 BKN @ OKC,Kenrich Williams 8+ pts + OKC win,2,0.568,0.4539,2.2,2.31,2.2,-0.0018,1.015,2.10-2.50
@@ -47,15 +47,15 @@ BKN @ OKC,Danny Wolf 9+ pa + Mikel Brown Jr. 10+ pra,2,0.6408,0.5148,1.94,2.04,1
 BKN @ OKC,OKC win + Keon Ellis 5+ pra,2,0.7188,0.6113,1.64,1.72,1.53,-0.0669,0.992,1.50-1.65
 BKN @ OKC,Egor Demin 3pm under 2.5 + Jared McCain 10+ pra,2,0.6917,0.5704,1.75,1.84,1.62,-0.0748,0.999,1.50-1.65
 BKN @ OKC,Keon Ellis 5+ pra + Bennett Stirtz 1+ 3pm,2,0.7259,0.602,1.66,1.74,1.53,-0.0779,0.999,1.50-1.65
-SAC @ PHX,Collin Gillespie pra under 22.5 + Precious Achiuwa 10+ pra,2,0.7089,0.4436,2.25,2.37,2.31,0.0251,1.001,2.10-2.50
-SAC @ PHX,Collin Gillespie pa under 18.5 + Precious Achiuwa 10+ pra,2,0.7037,0.4479,2.23,2.34,2.27,0.0166,1.0,2.10-2.50
-SAC @ PHX,Collin Gillespie ast under 4.5 + Precious Achiuwa 10+ pra,2,0.6456,0.4124,2.42,2.55,2.46,0.015,1.0,2.10-2.50
-SAC @ PHX,Collin Gillespie ra under 9.5 + Precious Achiuwa 10+ pra,2,0.7374,0.4912,2.04,2.14,2.03,-0.0018,0.999,1.85-2.10
-SAC @ PHX,Collin Gillespie pra under 22.5 + Keegan Murray 10+ pra,2,0.7318,0.4983,2.01,2.11,2.0,-0.0023,1.0,1.85-2.10
-SAC @ PHX,Collin Gillespie pra under 22.5 + Darius Acuff Jr. 1+ 3pm,2,0.7198,0.4933,2.03,2.13,2.02,-0.0031,1.001,1.85-2.10
-SAC @ PHX,Collin Gillespie ra under 9.5 + Oso Ighodaro 5+ pa,2,0.7353,0.5287,1.89,1.99,1.84,-0.0257,0.999,1.65-1.85
-SAC @ PHX,Collin Gillespie ra under 9.5 + Domantas Sabonis 15+ pr,2,0.745,0.5413,1.85,1.94,1.8,-0.0267,1.001,1.65-1.85
-SAC @ PHX,Collin Gillespie ra under 9.5 + Keegan Murray 10+ pra,2,0.7624,0.5524,1.81,1.9,1.76,-0.0271,0.999,1.65-1.85
+SAC @ PHX,Collin Gillespie pra under 22.5 + Precious Achiuwa 10+ pra,2,0.653,0.4316,2.32,2.43,2.31,-0.0027,0.997,2.10-2.50
+SAC @ PHX,Collin Gillespie ast under 4.5 + Precious Achiuwa 10+ pra,2,0.6059,0.4046,2.47,2.59,2.46,-0.004,1.0,2.10-2.50
+SAC @ PHX,Collin Gillespie ra under 9.5 + Precious Achiuwa 4+ reb,2,0.644,0.4327,2.31,2.43,2.3,-0.0064,1.0,2.10-2.50
+SAC @ PHX,Collin Gillespie ra under 9.5 + Precious Achiuwa 10+ pra,2,0.6985,0.4828,2.07,2.17,2.03,-0.0187,0.997,1.85-2.10
+SAC @ PHX,Collin Gillespie pra under 22.5 + Oso Ighodaro 5+ pa,2,0.6615,0.4668,2.14,2.25,2.1,-0.022,0.998,1.85-2.10
+SAC @ PHX,Precious Achiuwa 14+ pr + Oso Ighodaro 5+ pa,2,0.6629,0.4706,2.12,2.23,2.08,-0.0229,0.999,1.85-2.10
+SAC @ PHX,Collin Gillespie ra under 9.5 + Oso Ighodaro 5+ pa,2,0.7079,0.5224,1.91,2.01,1.84,-0.0373,0.998,1.65-1.85
+SAC @ PHX,Collin Gillespie ra under 9.5 + Dillon Brooks 10+ pa,2,0.7148,0.5368,1.86,1.96,1.79,-0.0408,1.0,1.65-1.85
+SAC @ PHX,Collin Gillespie ra under 9.5 + Domantas Sabonis 15+ pr,2,0.7034,0.5318,1.88,1.97,1.8,-0.0437,0.999,1.65-1.85
 MIN @ LAC,Max Strus 3pm under 2.5 + MIN win,2,0.4234,0.4101,2.44,2.56,2.41,-0.0138,1.026,2.10-2.50
 MIN @ LAC,Derrick Jones Jr. 11+ pa + Max Strus 10+ pr,2,0.501,0.3886,2.57,2.7,2.48,-0.0371,1.019,2.10-2.50
 MIN @ LAC,Derrick Jones Jr. 15+ pra + Max Strus 10+ pr,2,0.5013,0.3883,2.58,2.7,2.48,-0.0378,1.018,2.10-2.50
