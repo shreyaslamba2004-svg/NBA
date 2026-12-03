@@ -1,6 +1,6 @@
 # NBA model · Thu 03 Dec 2026 (US date)
 
-Updated **Fri 04 Dec, 07:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 04 Dec, 07:34 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -76,7 +76,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | WAS @ MIA | Fri 04 Dec 11:30 | 112.4–123.8 | WAS 21% | 4.82 / 1.26 | MIA -11.5 | 235.5 | MIA -10.5 covers 53%; o231.5 60% |
-| CLE @ CHI | Fri 04 Dec 12:00 | 118.5–120.3 | CLE 45% | 2.24 / 1.81 | CHI -2.5 | 238.5 | CHI +4.5 covers 67%; o237.5 52% |
+| CLE @ CHI | Fri 04 Dec 12:00 | 118.5–120.3 | CLE 45% | 2.24 / 1.81 | CHI -2.5 | 238.5 | CHI +4.5 covers 67%; o236.5 55% |
 | UTA @ POR | Fri 04 Dec 14:00 | 109.6–119.0 | UTA 25% | 3.95 / 1.34 | POR -9.5 | 228.5 | POR -10.5 covers 47%; o225.5 57% |
 
 ### WAS @ MIA
@@ -143,9 +143,9 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 118.5–120.3 | CLE 45% | 2.24 / 1.81 | CHI -2.5 | 238.5 | CHI +4.5 covers 67%; o237.5 52% |
-| Expected (weighted by chance each plays) | 119.5–119.7 | CLE 49% | 2.05 / 1.95 | CHI +0.5 | 239.5 | CHI +4.5 covers 63%; o237.5 53% |
-| if James Harden plays | 120.3–119.3 | CLE 52% | 1.92 / 2.09 | CHI +1.5 | 239.5 | CHI +4.5 covers 60%; o237.5 54% |
+| Confirmed players only | 118.5–120.3 | CLE 45% | 2.24 / 1.81 | CHI -2.5 | 238.5 | CHI +4.5 covers 67%; o236.5 55% |
+| Expected (weighted by chance each plays) | 119.5–119.7 | CLE 49% | 2.05 / 1.95 | CHI +0.5 | 239.5 | CHI +4.5 covers 63%; o236.5 56% |
+| if James Harden plays | 120.3–119.3 | CLE 52% | 1.92 / 2.09 | CHI +1.5 | 239.5 | CHI +4.5 covers 60%; o236.5 56% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -158,7 +158,7 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Donovan Mitchell | 99% | 35.7<br><sub>29,37,34,35,36</sub> | 29.9<br><sub>20,28,30,27,27</sub> |  | 4.7<br><sub>3,3,4,4,1</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 6.0<br><sub>3,5,4,9,3</sub> | 5.5<br><sub>o 46% · u 53%</sub> | 2.8<br><sub>2,1,1,2,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.7 | 0.4 | 3.1 | 40.6 |
-| Jarrett Allen | 91% | 31.0<br><sub>31,29,32,33,32</sub> | 15.2<br><sub>6,16,10,21,9</sub> |  | 9.9<br><sub>8,4,5,11,12</sub> | 9.5<br><sub>o 49% · u 51%</sub> | 2.1<br><sub>4,0,1,2,3</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.2 | 1.3 | 1.6 | 27.2 |
+| Jarrett Allen | 91% | 31.0<br><sub>31,29,32,33,32</sub> | 15.2<br><sub>6,16,10,21,9</sub> | 15.5 · –<br><sub>o 46% · u 54%</sub> | 9.9<br><sub>8,4,5,11,12</sub> | 9.5<br><sub>o 49% · u 51%</sub> | 2.1<br><sub>4,0,1,2,3</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.2 | 1.3 | 1.6 | 27.2 |
 | Peyton Watson | 91% | 29.3<br><sub>29,29,27,27,28</sub> | 13.6<br><sub>15,8,8,11,17</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.9<br><sub>4,10,5,2,2</sub> | 4.5<br><sub>o 51% · u 49%</sub> | 2.7<br><sub>3,3,2,1,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>3,1,2,2,1</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.9 | 1.6 | 1.7 | 21.2 |
 | Jaylon Tyson | 98% | 28.3<br><sub>-,12,29,25,31</sub> | 11.4<br><sub>-,0,6,4,10</sub> |  | 4.9<br><sub>-,2,6,4,6</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 2.9<br><sub>-,0,4,3,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.6<br><sub>-,0,2,0,2</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 0.9 | 0.4 | 1.4 | 19.2 |
 | Sam Merrill | 99% | 26.8<br><sub>25,25,24,20,29</sub> | 10.7<br><sub>6,12,5,3,20</sub> | 8.5 · –<br><sub>o 52% · u 48%</sub> | 3.0<br><sub>1,3,1,1,5</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 2.3<br><sub>1,2,0,2,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.9<br><sub>2,2,1,1,6</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.9 | 0.2 | 0.7 | 16.1 |
@@ -214,7 +214,7 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 | Dailyn Swain (CHI) | 52% | 7.1<br><sub>-,-,-,12,-</sub> | 3.1<br><sub>-,-,-,7,-</sub> |  | 1.1<br><sub>-,-,-,1,-</sub> |  | 0.8<br><sub>-,-,-,1,-</sub> |  | 0.2<br><sub>-,-,-,1,-</sub> |  | 0.3 | 0.1 | 0.5 | 4.9 |
 | James Harden (CLE) | 100% | 33.6<br><sub>40,37,36,34,-</sub> | 20.2<br><sub>51,21,28,20,-</sub> | 19.5 · – | 4.6<br><sub>6,6,1,4,-</sub> | 4.5 | 6.5<br><sub>6,5,5,9,-</sub> | 6.5 | 2.4<br><sub>7,3,1,2,-</sub> | 2.5 | 1.2 | 0.5 | 3.2 | 31.3 |
 | Donovan Mitchell (CLE) | 99% | 33.4<br><sub>29,37,34,35,36</sub> | 26.6<br><sub>20,28,30,27,27</sub> |  | 4.5<br><sub>3,3,4,4,1</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 5.1<br><sub>3,5,4,9,3</sub> | 5.5<br><sub>o 46% · u 53%</sub> | 2.7<br><sub>2,1,1,2,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.6 | 0.4 | 2.6 | 36.1 |
-| Jarrett Allen (CLE) | 91% | 28.6<br><sub>31,29,32,33,32</sub> | 14.2<br><sub>6,16,10,21,9</sub> |  | 9.0<br><sub>8,4,5,11,12</sub> | 9.5<br><sub>o 49% · u 51%</sub> | 1.8<br><sub>4,0,1,2,3</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.1 | 1.1 | 1.4 | 24.9 |
+| Jarrett Allen (CLE) | 91% | 28.6<br><sub>31,29,32,33,32</sub> | 14.2<br><sub>6,16,10,21,9</sub> | 15.5 · –<br><sub>o 46% · u 54%</sub> | 9.0<br><sub>8,4,5,11,12</sub> | 9.5<br><sub>o 49% · u 51%</sub> | 1.8<br><sub>4,0,1,2,3</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.1 | 1.1 | 1.4 | 24.9 |
 | Peyton Watson (CLE) | 91% | 26.4<br><sub>29,29,27,27,28</sub> | 11.9<br><sub>15,8,8,11,17</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.4<br><sub>4,10,5,2,2</sub> | 4.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>3,3,2,1,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.2<br><sub>3,1,2,2,1</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.8 | 1.5 | 1.4 | 18.6 |
 | Sam Merrill (CLE) | 99% | 23.3<br><sub>25,25,24,20,29</sub> | 8.8<br><sub>6,12,5,3,20</sub> | 8.5 · –<br><sub>o 52% · u 48%</sub> | 2.7<br><sub>1,3,1,1,5</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.9<br><sub>1,2,0,2,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.6<br><sub>2,2,1,1,6</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.8 | 0.2 | 0.6 | 13.3 |
 | Jaylon Tyson (CLE) | 98% | 23.3<br><sub>-,12,29,25,31</sub> | 8.8<br><sub>-,0,6,4,10</sub> |  | 4.2<br><sub>-,2,6,4,6</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>-,0,4,3,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.2<br><sub>-,0,2,0,2</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 0.8 | 0.3 | 1.0 | 15.1 |
