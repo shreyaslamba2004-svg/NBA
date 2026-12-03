@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ DET,John Collins 12+ pts + Duncan Robinson 10+ pa,2,0.471,0.4034,2.48,2.6,2.47,-0.0055,1.012,2.10-2.50
-MEM @ DET,John Collins 12+ pts + Duncan Robinson 10+ pr,2,0.469,0.4044,2.47,2.6,2.45,-0.0098,1.009,2.10-2.50
-MEM @ DET,Isaiah Joe pts under 16.5 + Duncan Robinson 10+ pa,2,0.5398,0.4093,2.44,2.57,2.4,-0.0195,0.992,2.10-2.50
-MEM @ DET,John Collins 12+ pts + Duncan Robinson 1+ 3pm,2,0.5094,0.464,2.16,2.26,2.09,-0.0299,1.005,1.85-2.10
-MEM @ DET,Isaiah Joe pts under 16.5 + Duncan Robinson 1+ 3pm,2,0.5904,0.4761,2.1,2.21,2.03,-0.0327,0.996,1.85-2.10
-MEM @ DET,Jaylen Wells 10+ pts + Duncan Robinson 1+ 3pm,2,0.527,0.4803,2.08,2.19,1.99,-0.0454,0.998,1.85-2.10
-MEM @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 1+ 3pm,2,0.642,0.515,1.94,2.04,1.81,-0.0657,0.999,1.65-1.85
-MEM @ DET,Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,2,0.6746,0.5968,1.68,1.76,1.52,-0.09,1.005,1.50-1.65
-MEM @ DET,Duncan Robinson 10+ pr + Ausar Thompson 4+ ast,2,0.6728,0.5992,1.67,1.75,1.51,-0.0926,1.004,1.50-1.65
-MEM @ DET,Duncan Robinson 10+ pa + Jaylen Wells 10+ pra + Ausar Thompson 4+ ast,3,0.5651,0.4733,2.11,2.22,1.83,-0.1331,1.009,1.65-1.85
-MEM @ DET,Duncan Robinson 10+ pr + Jaylen Wells 10+ pra + Ausar Thompson 4+ ast,3,0.5636,0.4753,2.1,2.21,1.82,-0.1355,1.008,1.65-1.85
-MEM @ DET,Duncan Robinson 10+ pa + Daniss Jenkins 1+ 3pm + Cedric Coward 1+ 3pm,3,0.6058,0.5266,1.9,1.99,1.62,-0.1444,1.006,1.50-1.65
+MEM @ DET,John Collins 12+ pts + Duncan Robinson 10+ pa,2,0.471,0.4044,2.47,2.6,2.46,-0.0062,1.012,2.10-2.50
+MEM @ DET,John Collins 12+ pts + Duncan Robinson 10+ pr,2,0.469,0.4023,2.49,2.61,2.47,-0.0082,1.009,2.10-2.50
+MEM @ DET,Isaiah Joe pts under 16.5 + Duncan Robinson 10+ pr,2,0.5388,0.4092,2.44,2.57,2.4,-0.0198,0.992,2.10-2.50
+MEM @ DET,John Collins 12+ pts + Duncan Robinson 1+ 3pm,2,0.5094,0.4632,2.16,2.27,2.1,-0.0294,1.005,1.85-2.10
+MEM @ DET,John Collins 12+ pts + Ausar Thompson 10+ pr,2,0.5162,0.4705,2.13,2.23,2.06,-0.0296,1.006,1.85-2.10
+MEM @ DET,Isaiah Joe pts under 16.5 + Ausar Thompson 10+ pr,2,0.599,0.4834,2.07,2.17,2.0,-0.0312,0.998,1.85-2.10
+MEM @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 1+ 3pm,2,0.642,0.5142,1.94,2.04,1.82,-0.0653,0.999,1.65-1.85
+MEM @ DET,Isaiah Joe 3pm under 3.5 + Ausar Thompson 10+ pr,2,0.6505,0.5222,1.92,2.01,1.79,-0.0656,0.999,1.65-1.85
+MEM @ DET,DET win + Duncan Robinson 1+ 3pm,2,0.634,0.5328,1.88,1.97,1.75,-0.0671,1.006,1.65-1.85
+MEM @ DET,Duncan Robinson 10+ pa + Kevin Huerter 1+ 3pm,2,0.6821,0.5931,1.69,1.77,1.54,-0.0881,1.002,1.50-1.65
+MEM @ DET,Duncan Robinson 10+ pr + Kevin Huerter 1+ 3pm,2,0.6801,0.5909,1.69,1.78,1.54,-0.0887,1.001,1.50-1.65
+MEM @ DET,Duncan Robinson 10+ pa + Ausar Thompson 4+ ast,2,0.6746,0.5943,1.68,1.77,1.53,-0.089,1.005,1.50-1.65
 DEN @ PHI,Jabari Walker 11+ pts + VJ Edgecombe 4+ ast,2,0.6199,0.4283,2.33,2.45,2.42,0.0378,1.008,2.10-2.50
 DEN @ PHI,Jabari Walker 11+ pts + Kentavious Caldwell-Pope 10+ pra,2,0.6314,0.4446,2.25,2.36,2.32,0.031,1.007,2.10-2.50
 DEN @ PHI,Jabari Walker 11+ pts + Adem Bona 4+ reb,2,0.6636,0.4695,2.13,2.24,2.18,0.0244,1.002,2.10-2.50
@@ -21,7 +21,7 @@ DEN @ PHI,Jabari Walker 10+ pa + VJ Edgecombe 4+ ast,2,0.7468,0.5637,1.77,1.86,1
 DEN @ PHI,Jabari Walker 15+ pra + DEN win,2,0.6233,0.5421,1.84,1.94,1.76,-0.0452,0.989,1.65-1.85
 DEN @ PHI,Jabari Walker 10+ pa + Kentavious Caldwell-Pope 10+ pra,2,0.7597,0.5843,1.71,1.8,1.63,-0.05,1.003,1.50-1.65
 DEN @ PHI,Jabari Walker 10+ pa + Adem Bona 4+ reb,2,0.8008,0.6188,1.62,1.7,1.53,-0.0532,1.001,1.50-1.65
-DEN @ PHI,Jabari Walker 10+ pa + Nikola Jokic 8+ reb,2,0.7852,0.6114,1.64,1.72,1.55,-0.0542,1.002,1.50-1.65
+DEN @ PHI,Jabari Walker 10+ pa + Nikola Jokic 8+ reb,2,0.7852,0.61,1.64,1.72,1.55,-0.0536,1.002,1.50-1.65
 DEN @ PHI,DEN win + VJ Edgecombe 4+ ast,2,0.5716,0.5404,1.85,1.94,1.71,-0.0746,0.986,1.65-1.85
 CHA @ BOS,Coby White pts under 16.5 + BOS win,2,0.4888,0.4433,2.26,2.37,2.32,0.0265,1.045,2.10-2.50
 CHA @ BOS,Coby White pra under 23.5 + BOS win,2,0.4894,0.4345,2.3,2.42,2.3,0.0015,1.042,2.10-2.50
