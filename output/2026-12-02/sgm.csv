@@ -1,16 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAC @ PHX,Precious Achiuwa 9+ pts + Oso Ighodaro 5+ pa,2,0.5944,0.4594,2.18,2.29,2.22,0.0202,0.997,2.10-2.50
-SAC @ PHX,Precious Achiuwa 9+ pts + Devin Booker 4+ ast,2,0.5303,0.4154,2.41,2.53,2.45,0.0196,1.001,2.10-2.50
-SAC @ PHX,Precious Achiuwa 9+ pts + Keegan Murray 10+ pra,2,0.6104,0.4826,2.07,2.18,2.11,0.0193,1.003,2.10-2.50
-SAC @ PHX,Precious Achiuwa 14+ pr + Oso Ighodaro 5+ pa,2,0.6629,0.4673,2.14,2.25,2.09,-0.0249,0.999,1.85-2.10
-SAC @ PHX,Collin Gillespie pa under 18.5 + Precious Achiuwa 5+ pa,2,0.6647,0.4708,2.12,2.23,2.07,-0.0254,0.999,1.85-2.10
-SAC @ PHX,Precious Achiuwa 15+ pra + Oso Ighodaro 5+ pa,2,0.6772,0.4881,2.05,2.15,1.99,-0.0269,1.0,1.85-2.10
-SAC @ PHX,Precious Achiuwa 5+ reb + Oso Ighodaro 5+ pa,2,0.6955,0.5253,1.9,2.0,1.83,-0.0411,1.001,1.65-1.85
-SAC @ PHX,Precious Achiuwa 5+ reb + Keegan Murray 10+ pra,2,0.7104,0.5489,1.82,1.91,1.74,-0.0472,1.001,1.65-1.85
-SAC @ PHX,Precious Achiuwa 5+ reb + Domantas Sabonis 15+ pr,2,0.6917,0.539,1.86,1.95,1.77,-0.0486,1.002,1.65-1.85
-SAC @ PHX,Precious Achiuwa 10+ pra + Oso Ighodaro 4+ reb + Dillon Brooks 1+ 3pm,3,0.6802,0.5383,1.86,1.95,1.63,-0.1252,1.0,1.50-1.65
-SAC @ PHX,Precious Achiuwa 5+ pa + Oso Ighodaro 4+ reb + Dillon Brooks 1+ 3pm,3,0.6948,0.5683,1.76,1.85,1.52,-0.1351,0.999,1.50-1.65
-SAC @ PHX,Oso Ighodaro 4+ reb + Devin Booker 4+ ast + Dillon Brooks 1+ 3pm,3,0.6165,0.5269,1.9,1.99,1.63,-0.1399,1.007,1.50-1.65
+SAC @ PHX,Precious Achiuwa 9+ pts + Keegan Murray 10+ pra,2,0.5771,0.4763,2.1,2.2,2.11,0.0061,1.005,2.10-2.50
+SAC @ PHX,Precious Achiuwa 9+ pts + Keegan Murray 10+ pr,2,0.5569,0.4615,2.17,2.27,2.18,0.006,1.006,2.10-2.50
+SAC @ PHX,Precious Achiuwa 9+ pts + Domantas Sabonis 15+ pr,2,0.5643,0.4679,2.14,2.24,2.15,0.0048,1.005,2.10-2.50
+SAC @ PHX,Khaman Maluach 8+ pts + Precious Achiuwa 5+ pa,2,0.602,0.4641,2.15,2.26,2.09,-0.0315,1.0,1.85-2.10
+SAC @ PHX,Precious Achiuwa 14+ pr + Keegan Murray 10+ pra,2,0.6401,0.4826,2.07,2.18,1.98,-0.0423,1.005,1.85-2.10
+SAC @ PHX,Precious Achiuwa 14+ pr + Keegan Murray 10+ pr,2,0.6176,0.4676,2.14,2.25,2.05,-0.0425,1.006,1.85-2.10
+SAC @ PHX,Precious Achiuwa 5+ reb + Darius Acuff Jr. 1+ 3pm,2,0.6723,0.5385,1.86,1.95,1.75,-0.0578,1.002,1.65-1.85
+SAC @ PHX,Precious Achiuwa 5+ reb + De'Andre Hunter 10+ pr,2,0.6766,0.5405,1.85,1.94,1.74,-0.0578,1.002,1.65-1.85
+SAC @ PHX,Precious Achiuwa 5+ reb + Domantas Sabonis 6+ reb,2,0.6805,0.5442,1.84,1.93,1.73,-0.0584,1.001,1.65-1.85
 MIN @ LAC,Max Strus 3pm under 2.5 + MIN win,2,0.4234,0.411,2.43,2.55,2.41,-0.0115,1.026,2.10-2.50
 MIN @ LAC,Derrick Jones Jr. 13+ pr + Max Strus 10+ pr,2,0.5425,0.416,2.4,2.52,2.33,-0.0312,1.018,2.10-2.50
 MIN @ LAC,Derrick Jones Jr. 9+ pts + Max Strus 10+ pr,2,0.5467,0.4158,2.4,2.53,2.32,-0.0355,1.016,2.10-2.50
