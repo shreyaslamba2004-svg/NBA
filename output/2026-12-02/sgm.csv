@@ -11,18 +11,18 @@ ORL @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.6558,0.5154,1.
 ORL @ DAL,Max Christie 3pm under 1.5 + Naji Marshall 5+ pr,2,0.7153,0.5792,1.73,1.81,1.61,-0.0692,0.999,1.50-1.65
 ORL @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pra,2,0.7013,0.5673,1.76,1.85,1.64,-0.0697,0.999,1.50-1.65
 ORL @ DAL,Zaccharie Risacher 10+ pra + Anthony Black 15+ pra,2,0.6663,0.5945,1.68,1.77,1.52,-0.0957,1.002,1.50-1.65
-NYK @ MIL,NYK win + Mikal Bridges 15+ pra,2,0.5752,0.5515,1.81,1.9,1.87,0.0321,1.024,1.85-2.10
-NYK @ MIL,NYK win + Mikal Bridges 10+ pa,2,0.629,0.5934,1.69,1.77,1.73,0.0292,1.016,1.65-1.85
-NYK @ MIL,NYK win + Landry Shamet 1+ 3pm,2,0.6517,0.6058,1.65,1.73,1.69,0.0231,1.005,1.65-1.85
-NYK @ MIL,NYK win + Mikal Bridges 10+ pr,2,0.6435,0.6176,1.62,1.7,1.65,0.0193,1.011,1.65-1.85
-NYK @ MIL,NYK win + OG Anunoby 10+ pts,2,0.6564,0.6271,1.59,1.67,1.62,0.018,1.008,1.50-1.65
-NYK @ MIL,NYK win + OG Anunoby 1+ 3pm,2,0.6444,0.6208,1.61,1.69,1.63,0.014,1.007,1.50-1.65
-NYK @ MIL,NYK win + OG Anunoby 10+ pa,2,0.6856,0.6584,1.52,1.59,1.54,0.0138,1.006,1.50-1.65
+NYK @ MIL,NYK win + Mikal Bridges 15+ pra,2,0.5752,0.5515,1.81,1.9,1.89,0.0442,1.024,1.85-2.10
+NYK @ MIL,NYK win + Mikal Bridges 10+ pa,2,0.629,0.5934,1.69,1.77,1.75,0.0413,1.016,1.65-1.85
+NYK @ MIL,NYK win + Landry Shamet 1+ 3pm,2,0.6517,0.6058,1.65,1.73,1.71,0.0351,1.005,1.65-1.85
+NYK @ MIL,NYK win + Mikal Bridges 10+ pr,2,0.6435,0.6176,1.62,1.7,1.67,0.0312,1.011,1.65-1.85
+NYK @ MIL,NYK win + OG Anunoby 10+ pts,2,0.6564,0.6271,1.59,1.67,1.64,0.0299,1.008,1.50-1.65
+NYK @ MIL,NYK win + OG Anunoby 10+ pa,2,0.6856,0.6584,1.52,1.59,1.56,0.0257,1.006,1.50-1.65
+NYK @ MIL,NYK win + Jalen Brunson 1+ 3pm,2,0.6732,0.6531,1.53,1.61,1.56,0.0199,1.003,1.50-1.65
 NYK @ MIL,Landry Shamet 10+ pts + Mikal Bridges 10+ pa,2,0.548,0.4351,2.3,2.41,2.33,0.0128,1.01,2.10-2.50
+NYK @ MIL,NYK win + Landry Shamet 1+ 3pm + Mikal Bridges 15+ pra,3,0.5251,0.469,2.13,2.24,2.15,0.0062,1.034,2.10-2.50
 NYK @ MIL,Landry Shamet 10+ pts + Mikal Bridges 10+ pr,2,0.561,0.453,2.21,2.32,2.22,0.0035,1.006,2.10-2.50
+NYK @ MIL,NYK win + Landry Shamet 1+ 3pm + Mikal Bridges 10+ pa,3,0.573,0.5036,1.99,2.09,1.99,0.0015,1.024,1.85-2.10
 NYK @ MIL,Landry Shamet 10+ pts + Mikal Bridges 10+ pra,2,0.6026,0.4854,2.06,2.16,2.06,0.0012,1.002,1.85-2.10
-NYK @ MIL,Landry Shamet 10+ pts + OG Anunoby 10+ pa,2,0.5981,0.4833,2.07,2.17,2.07,-0.0012,1.001,1.85-2.10
-NYK @ MIL,Landry Shamet 10+ pts + OG Anunoby 10+ pts,2,0.57,0.4583,2.18,2.29,2.18,-0.0016,0.999,2.10-2.50
 LAL @ NOP,NOP +8.5 + Saddiq Bey 10+ pts,2,0.4025,0.394,2.54,2.66,2.45,-0.0335,1.041,2.10-2.50
 LAL @ NOP,Matisse Thybulle 3pm under 1.5 + Sandro Mamukelashvili 3pm under 1.5,2,0.558,0.4039,2.48,2.6,2.39,-0.0337,1.001,2.10-2.50
 LAL @ NOP,Walker Kessler 2+ blk + Sandro Mamukelashvili 3pm under 1.5,2,0.5337,0.3929,2.55,2.67,2.45,-0.0381,1.0,2.10-2.50
@@ -60,14 +60,14 @@ SAC @ PHX,Precious Achiuwa 10+ pra + Oso Ighodaro 4+ reb + Dillon Brooks 1+ 3pm,
 SAC @ PHX,Precious Achiuwa 5+ pa + Oso Ighodaro 4+ reb + Dillon Brooks 1+ 3pm,3,0.6948,0.5692,1.76,1.84,1.52,-0.1356,0.999,1.50-1.65
 SAC @ PHX,Oso Ighodaro 4+ reb + Devin Booker 4+ ast + Dillon Brooks 1+ 3pm,3,0.6165,0.5242,1.91,2.0,1.64,-0.1386,1.007,1.50-1.65
 MIN @ LAC,Max Strus 3pm under 2.5 + MIN win,2,0.4234,0.4101,2.44,2.56,2.41,-0.0138,1.026,2.10-2.50
-MIN @ LAC,Derrick Jones Jr. 11+ pa + Max Strus 10+ pr,2,0.501,0.3886,2.57,2.7,2.48,-0.0371,1.019,2.10-2.50
-MIN @ LAC,Derrick Jones Jr. 15+ pra + Max Strus 10+ pr,2,0.5013,0.3883,2.58,2.7,2.48,-0.0378,1.018,2.10-2.50
+MIN @ LAC,Derrick Jones Jr. 11+ pa + Max Strus 10+ pr,2,0.501,0.3872,2.58,2.71,2.48,-0.0405,1.019,2.10-2.50
+MIN @ LAC,Derrick Jones Jr. 13+ pr + Max Strus 10+ pr,2,0.5425,0.4207,2.38,2.5,2.28,-0.0421,1.018,2.10-2.50
 MIN @ LAC,MIN win + Jaden McDaniels 15+ pa,2,0.4677,0.5142,1.94,2.04,1.86,-0.0437,1.036,1.85-2.10
-MIN @ LAC,Derrick Jones Jr. 9+ pts + Darius Garland 15+ pr,2,0.6022,0.4817,2.08,2.18,1.96,-0.0551,1.009,1.85-2.10
-MIN @ LAC,Derrick Jones Jr. 13+ pr + Darius Garland 15+ pr,2,0.5957,0.4792,2.09,2.19,1.97,-0.0565,1.008,1.85-2.10
-MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 10+ pra,2,0.673,0.5139,1.95,2.04,1.84,-0.0569,0.994,1.65-1.85
+MIN @ LAC,Derrick Jones Jr. 9+ pts + Darius Garland 15+ pr,2,0.6022,0.4788,2.09,2.19,1.97,-0.0584,1.009,1.85-2.10
+MIN @ LAC,Derrick Jones Jr. 13+ pr + Darius Garland 15+ pr,2,0.5957,0.4764,2.1,2.2,1.97,-0.0597,1.008,1.85-2.10
+MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.7283,0.568,1.76,1.85,1.65,-0.0604,0.997,1.65-1.85
 MIN @ LAC,MIN win + Jaden McDaniels 10+ pts,2,0.4982,0.5454,1.83,1.93,1.72,-0.0606,1.016,1.65-1.85
-MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.7283,0.5686,1.76,1.85,1.65,-0.0607,0.997,1.65-1.85
+MIN @ LAC,MIN win + Jaden McDaniels 15+ pr,2,0.4923,0.5445,1.84,1.93,1.72,-0.066,1.013,1.65-1.85
 MIN @ LAC,Max Strus 3pm under 2.5 + Jaden McDaniels 10+ pa,2,0.7425,0.6002,1.67,1.75,1.55,-0.0677,1.0,1.50-1.65
 MIN @ LAC,Max Strus 3pm under 2.5 + Bones Hyland 1+ 3pm,2,0.6899,0.568,1.76,1.85,1.64,-0.0698,1.003,1.50-1.65
 MIN @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.7039,0.5718,1.75,1.84,1.63,-0.07,0.999,1.50-1.65
