@@ -1,6 +1,6 @@
 # NBA model · Thu 03 Dec 2026 (US date)
 
-Updated **Fri 04 Dec, 10:09 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 04 Dec, 10:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -67,7 +67,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| WAS @ MIA | Fri 04 Dec 11:30 | 112.4–123.8 | WAS 21% | 4.82 / 1.26 | MIA -11.5 | 235.5 | MIA -10.5 covers 53%; o231.5 60% |
+| WAS @ MIA | Fri 04 Dec 11:30 | 112.4–123.8 | WAS 21% | 4.82 / 1.26 | MIA -11.5 | 235.5 | MIA -10.5 covers 53%; o232.5 57% |
 | CLE @ CHI | Fri 04 Dec 12:00 | 118.5–120.3 | CLE 45% | 2.24 / 1.81 | CHI -2.5 | 238.5 | CHI +4.5 covers 67%; o235.5 57% |
 | UTA @ POR | Fri 04 Dec 14:00 | 109.9–119.2 | UTA 25% | 3.94 / 1.34 | POR -9.5 | 229.5 | POR -10.5 covers 47%; o226.5 56% |
 
