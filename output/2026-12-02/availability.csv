@@ -3,34 +3,34 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910084,LAC,1642353,Cam Christie,,,1.0,,,
 401910084,LAC,1641711,Gradey Dick,,,1.0,,,
 401910084,LAC,1627739,Kris Dunn,,,1.0,,,
-401910084,LAC,1629636,Darius Garland,,,1.0,,,
+401910084,LAC,1629636,Darius Garland,Starting,,1.0,,,1.0
 401910084,LAC,1629060,Rui Hachimura,Out,,0.0,"Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",,
 401910084,LAC,1627742,Brandon Ingram,Out,,0.0,"Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",,
 401910084,LAC,1630543,Isaiah Jackson,,,1.0,,,
-401910084,LAC,1627884,Derrick Jones Jr.,,,1.0,,,
-401910084,LAC,201572,Brook Lopez,,,1.0,,,
+401910084,LAC,1627884,Derrick Jones Jr.,Starting,,1.0,,,1.0
+401910084,LAC,201572,Brook Lopez,Starting,,1.0,,,1.0
 401910084,LAC,905105832,Nick Martinelli,,,1.0,,,
 401910084,LAC,1641757,Baba Miller,,,1.0,,,
 401910084,LAC,905108024,Yanic Konan Niederhauser,Out,,0.0,"Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",,
 401910084,LAC,1629618,Jalen Pickett,,,1.0,,,
-401910084,LAC,1642920,Kobe Sanders,,,1.0,,,
-401910084,LAC,1629622,Max Strus,,,1.0,,,
+401910084,LAC,1642920,Kobe Sanders,Starting,,1.0,,,1.0
+401910084,LAC,1629622,Max Strus,Starting,,1.0,,,1.0
 401910084,LAC,905254165,Keaton Wagler,,,1.0,,,
 401910084,LAC,1631104,Blake Wesley,,,1.0,,,
 401910084,MIN,1630163,LaMelo Ball,Out,Injury/Illness-LeftAnkleSprain,0.0,"Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",,
-401910084,MIN,1642866,Joan Beringer,,,1.0,,,
+401910084,MIN,1642866,Joan Beringer,Starting,,1.0,,,1.0
 401910084,MIN,1641780,Johni Broome,,,1.0,,,
 401910084,MIN,1641740,Jaylen Clark,Out,Injury/Illness-RightHamstringStrain,0.0,Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.,,
 401910084,MIN,1628978,Donte DiVincenzo,Out,,0.0,"DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",,
-401910084,MIN,1630245,Ayo Dosunmu,,,1.0,,,
+401910084,MIN,1630245,Ayo Dosunmu,Starting,,1.0,,,1.0
 401910084,MIN,1630162,Anthony Edwards,Out,,0.0,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,
 401910084,MIN,905061585,Isaiah Evans,,,1.0,,,
 401910084,MIN,203497,Rudy Gobert,Out,,0.0,"Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",,
 401910084,MIN,1630538,Bones Hyland,,,1.0,,,
-401910084,MIN,1630228,Jonathan Kuminga,,,1.0,,,
+401910084,MIN,1630228,Jonathan Kuminga,Starting,,1.0,,,1.0
 401910084,MIN,1626168,Trey Lyles,,,1.0,,,
-401910084,MIN,1630183,Jaden McDaniels,,,1.0,,,
+401910084,MIN,1630183,Jaden McDaniels,Starting,,1.0,,,1.0
 401910084,MIN,1642389,Zyon Pullin,,,1.0,,,
-401910084,MIN,1630545,Terrence Shannon Jr.,,,1.0,,,
+401910084,MIN,1630545,Terrence Shannon Jr.,Starting,,1.0,,,1.0
 401910084,MIN,904895758,Cody Williams,,,1.0,,,
 401910084,MIN,1642911,Rocco Zikarsky,,,1.0,,,
