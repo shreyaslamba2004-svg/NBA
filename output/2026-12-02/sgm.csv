@@ -1,10 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 10+ pr,2,0.6364,0.472,2.12,2.22,2.01,-0.0498,0.991,1.85-2.10
-MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.7283,0.558,1.79,1.88,1.7,-0.0539,0.997,1.65-1.85
-MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 10+ pra,2,0.673,0.5125,1.95,2.05,1.84,-0.0547,0.994,1.65-1.85
-MIN @ LAC,Derrick Jones Jr. 10+ pts + Max Strus 10+ pr,2,0.484,0.403,2.48,2.61,2.34,-0.0553,1.02,2.10-2.50
-MIN @ LAC,Max Strus 3pm under 2.5 + Jaden McDaniels 10+ pts,2,0.697,0.5476,1.83,1.92,1.72,-0.0578,1.0,1.65-1.85
-MIN @ LAC,Derrick Jones Jr. 10+ pr + LAC +4.5,2,0.4951,0.3875,2.58,2.71,2.43,-0.0583,1.021,2.10-2.50
-MIN @ LAC,Derrick Jones Jr. 10+ pts + Darius Garland 15+ pr,2,0.5321,0.4427,2.26,2.37,2.12,-0.0632,1.011,2.10-2.50
-MIN @ LAC,Derrick Jones Jr. 10+ pts + Darius Garland 1+ 3pm,2,0.5375,0.4471,2.24,2.35,2.08,-0.069,1.005,1.85-2.10
-MIN @ LAC,Derrick Jones Jr. 14+ pr + Darius Garland 15+ pr,2,0.5361,0.4529,2.21,2.32,2.05,-0.0721,1.009,1.85-2.10
+MIN @ LAC,MIN win + Keaton Wagler 3pm under 1.5,2,0.3969,0.4079,2.45,2.57,2.38,-0.0276,1.029,2.10-2.50
+MIN @ LAC,MIN win + Bones Hyland 10+ pts,2,0.4566,0.4862,2.06,2.16,1.99,-0.0314,1.036,1.85-2.10
+MIN @ LAC,Max Strus 3pm under 2.5 + Keaton Wagler 3pm under 1.5,2,0.527,0.3992,2.51,2.63,2.41,-0.04,1.009,2.10-2.50
+MIN @ LAC,Kris Dunn 10+ pr + Derrick Jones Jr. 10+ pr,2,0.5528,0.4165,2.4,2.52,2.3,-0.0407,1.007,2.10-2.50
+MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 10+ pr,2,0.6315,0.4737,2.11,2.22,2.01,-0.047,0.999,1.85-2.10
+MIN @ LAC,Derrick Jones Jr. 10+ pts + Bones Hyland 10+ pa,2,0.5928,0.4579,2.18,2.29,2.07,-0.05,1.001,1.85-2.10
+MIN @ LAC,MIN win + Jaden McDaniels 10+ pts,2,0.5051,0.5493,1.82,1.91,1.72,-0.0551,1.017,1.65-1.85
+MIN @ LAC,MIN win + Bones Hyland 10+ pa,2,0.5175,0.5596,1.79,1.88,1.69,-0.0552,1.016,1.65-1.85
+MIN @ LAC,MIN win + Jaden McDaniels 15+ pr,2,0.5041,0.5489,1.82,1.91,1.72,-0.0571,1.016,1.65-1.85
+MIN @ LAC,Keaton Wagler 3pm under 1.5 + Kris Dunn 5+ pa,2,0.6717,0.5594,1.79,1.88,1.65,-0.0786,0.999,1.50-1.65
+MIN @ LAC,Keaton Wagler 3pm under 1.5 + Bones Hyland 10+ pa,2,0.6772,0.5717,1.75,1.84,1.61,-0.0799,1.002,1.50-1.65
+MIN @ LAC,MIN win + Brook Lopez 10+ pra,2,0.5074,0.5577,1.79,1.88,1.65,-0.0814,0.992,1.50-1.65
