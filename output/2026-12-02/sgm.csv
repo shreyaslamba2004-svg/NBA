@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAC @ PHX,Precious Achiuwa 10+ pr + Emanuel Sharp 3pm under 1.5,2,0.6994,0.4411,2.27,2.38,2.3,0.0125,0.998,2.10-2.50
-SAC @ PHX,Precious Achiuwa 9+ pts + Oso Ighodaro 10+ pra,2,0.5768,0.429,2.33,2.45,2.35,0.0085,0.998,2.10-2.50
-SAC @ PHX,Emanuel Sharp 3pm under 1.5 + Precious Achiuwa 4+ reb,2,0.6653,0.4286,2.33,2.45,2.35,0.0056,0.999,2.10-2.50
-SAC @ PHX,Precious Achiuwa 9+ pts + Keegan Murray 10+ pra,2,0.6104,0.4838,2.07,2.17,2.05,-0.0063,1.003,1.85-2.10
-SAC @ PHX,Precious Achiuwa 9+ pts + Darius Acuff Jr. 1+ 3pm,2,0.5961,0.4743,2.11,2.21,2.09,-0.0103,1.0,1.85-2.10
-SAC @ PHX,Collin Gillespie pts under 13.5 + Precious Achiuwa 5+ pr,2,0.6594,0.4965,2.01,2.11,1.97,-0.0216,0.999,1.85-2.10
-SAC @ PHX,Precious Achiuwa 10+ pr + Oso Ighodaro 10+ pra,2,0.8142,0.5797,1.73,1.81,1.68,-0.0262,1.001,1.65-1.85
-SAC @ PHX,Precious Achiuwa 10+ pr + Oso Ighodaro 5+ pa,2,0.8391,0.61,1.64,1.72,1.58,-0.0335,1.0,1.50-1.65
-SAC @ PHX,Precious Achiuwa 4+ reb + Oso Ighodaro 10+ pra,2,0.7739,0.5628,1.78,1.87,1.72,-0.0336,1.001,1.65-1.85
-SAC @ PHX,Khaman Maluach reb under 7.5 + Keegan Murray 10+ pra,2,0.7023,0.5223,1.91,2.01,1.84,-0.0378,1.0,1.65-1.85
-SAC @ PHX,Precious Achiuwa 4+ reb + Oso Ighodaro 5+ pa,2,0.7981,0.5926,1.69,1.77,1.62,-0.0402,1.001,1.50-1.65
-SAC @ PHX,Precious Achiuwa 10+ pr + Dillon Brooks 1+ 3pm,2,0.8027,0.6047,1.65,1.74,1.58,-0.0418,1.002,1.50-1.65
 MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 10+ pr,2,0.6364,0.472,2.12,2.22,2.01,-0.0498,0.991,1.85-2.10
 MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 5+ pa,2,0.7283,0.558,1.79,1.88,1.7,-0.0539,0.997,1.65-1.85
 MIN @ LAC,Max Strus 3pm under 2.5 + Derrick Jones Jr. 10+ pra,2,0.673,0.5125,1.95,2.05,1.84,-0.0547,0.994,1.65-1.85
