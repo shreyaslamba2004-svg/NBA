@@ -14,8 +14,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909451,SAS @ DAL,prop_pa,over,Daniel Gafford,1629655.0,14.5,draftkings,413.0,5.13,0.2669,3.75,0.1822,0.1822,0.0847,,0.3692,0.2006,0.0293,0.0018,False,True,False,Caleb Martin,0.2885,0.2281
 401909450,PHI @ ATL,prop_reb,under,Dominick Barlow,1631230.0,5.5,draftkings,109.0,2.09,0.6549,1.53,0.4472,0.4472,0.2078,,0.3688,0.4925,0.0292,0.0067,True,False,True,,,
 401909451,SAS @ DAL,prop_pts,over,Daniel Gafford,1629655.0,9.5,draftkings,194.0,2.94,0.4614,2.17,0.3179,0.3179,0.1435,,0.3565,0.3492,0.0266,0.0034,False,True,False,Caleb Martin,0.493,0.4227
-401909451,SAS @ DAL,moneyline,DAL,,,,betfair_ex_au,284.99999999999994,3.85,0.2644,3.78,0.2516,0.2642,0.0002,3.25,0.0179,0.2642,0.0171,0.0015,False,True,True,,,
 401909451,SAS @ DAL,moneyline,DAL,,,,sportsbet,285.0,3.85,0.2644,3.78,0.2495,0.2642,0.0002,4.09,0.0179,0.2642,0.0171,0.0015,False,True,True,,,
+401909451,SAS @ DAL,moneyline,DAL,,,,betfair_ex_au,284.99999999999994,3.85,0.2644,3.78,0.2516,0.2642,0.0002,3.25,0.0179,0.2642,0.0171,0.0015,False,True,True,,,
 401909451,SAS @ DAL,prop_pra,over,Daniel Gafford,1629655.0,19.5,draftkings,220.0,3.2,0.4095,2.44,0.2921,0.2921,0.1175,,0.3105,0.3177,0.0165,0.0019,False,True,False,Caleb Martin,0.4527,0.3557
 401909451,SAS @ DAL,prop_fg3m,under,Max Christie,1631108.0,1.5,draftkings,-163.0,1.61,0.7961,1.26,0.5792,0.5792,0.2168,,0.2844,0.6265,0.0109,0.0044,True,True,True,,,
 401909451,SAS @ DAL,prop_pr,over,Daniel Gafford,1629655.0,13.5,draftkings,-112.0,1.89,0.6611,1.51,0.4937,0.4958,0.1653,,0.2514,0.5318,0.0067,0.0019,True,True,True,Caleb Martin,0.7023,0.61
