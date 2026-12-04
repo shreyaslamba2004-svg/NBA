@@ -1,6 +1,6 @@
 # NBA model · Thu 03 Dec 2026 (US date)
 
-Updated **Fri 04 Dec, 11:44 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 04 Dec, 11:49 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -77,6 +77,7 @@ Out: Tobe Awaka (CHI), Norman Powell (CHI), Jaylin Sellers (CHI), Caleb Wilson (
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Sam Merrill PR over 9.5 (10+) | CLE @ CHI | draftkings | 1.90 | 1.87 | 1.67 | 60.0% | 51.7% | 53.5% | +1.7% | +14.0% | 0.5% |
 | Jalen Smith PTS under 15.5 | CLE @ CHI | unibet | 1.92 | 1.89 | 1.76 | 57.0% | 51.7% | 52.9% | +1.4% | +9.2% | 0.4% |
 | Peyton Watson PTS under 11.5 | CLE @ CHI | betright | 2.00 | 1.98 | 1.88 | 53.3% | 49.8% | 50.5% | +1.1% | +6.6% | 0.3% |
 
