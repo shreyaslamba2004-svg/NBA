@@ -1474,15 +1474,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pra,40.5,False,0.3681,0.4037,est,0.3959
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pra,41.5,False,0.3384,0.3729,est,0.3654
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pra,42.5,False,0.3071,0.34,est,0.3329
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,26.5,False,0.6404,0.6738,est,0.6665
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,27.5,False,0.6009,0.6359,est,0.6282
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,28.5,False,0.562,0.5981,est,0.5902
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,29.5,False,0.5206,0.5574,est,0.5494
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,30.5,True,0.4812,0.5183,book,0.5102
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,31.5,False,0.4428,0.4796,est,0.4716
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,32.5,False,0.4072,0.4435,est,0.4356
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,33.5,False,0.3706,0.4058,est,0.3981
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,34.5,False,0.3347,0.3685,est,0.3611
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,26.5,False,0.6404,0.6755,est,0.6679
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,27.5,False,0.6009,0.6377,est,0.6297
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,28.5,False,0.562,0.6,est,0.5917
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,29.5,False,0.5206,0.5607,book,0.5519
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,30.5,True,0.4812,0.5203,book,0.5118
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,31.5,False,0.4428,0.4816,est,0.4732
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,32.5,False,0.4072,0.4455,est,0.4371
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,33.5,False,0.3706,0.4077,est,0.3996
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,34.5,False,0.3347,0.3608,book,0.3551
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pa,26.5,False,0.618,0.6597,est,0.6506
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pa,27.5,False,0.5786,0.622,est,0.6125
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pa,28.5,False,0.5403,0.5848,est,0.5751
@@ -1674,15 +1674,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,14.5,False,0.2685,,model only,0.2685
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,15.5,False,0.221,,model only,0.221
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,16.5,False,0.1768,,model only,0.1768
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7836,0.793,est,0.791
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7096,0.7211,est,0.7186
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6309,0.644,est,0.6411
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5489,0.5629,est,0.5598
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4722,0.4863,book,0.4832
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.3997,0.4133,est,0.4103
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3316,0.3442,est,0.3415
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2686,0.2798,est,0.2774
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.2182,0.228,est,0.2258
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7836,0.7937,est,0.7915
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7096,0.7219,est,0.7193
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6309,0.645,est,0.6419
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5489,0.564,est,0.5607
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4722,0.4874,book,0.4841
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.3997,0.4143,est,0.4111
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3316,0.3452,est,0.3422
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2686,0.2807,est,0.2781
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.2182,0.2287,est,0.2264
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,3.5,False,0.8265,,model only,0.8265
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,4.5,False,0.7378,,model only,0.7378
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,5.5,False,0.6446,,model only,0.6446
@@ -2272,15 +2272,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,16.5,False,0.3029,,model only,0.3029
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,17.5,False,0.2537,,model only,0.2537
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,18.5,False,0.2111,,model only,0.2111
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,7.5,False,0.7782,0.7865,est,0.7847
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,8.5,False,0.7081,0.718,est,0.7159
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,9.5,False,0.6351,0.6463,est,0.6438
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,10.5,False,0.5655,0.5774,est,0.5748
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,11.5,True,0.4917,0.5039,book,0.5012
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,12.5,False,0.4224,0.4344,est,0.4318
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,13.5,False,0.3579,0.3692,est,0.3667
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,14.5,False,0.299,0.3094,est,0.3071
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,15.5,False,0.2479,0.2571,est,0.2551
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,7.5,False,0.7782,0.7852,est,0.7837
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,8.5,False,0.7081,0.7164,est,0.7146
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,9.5,False,0.6351,0.6445,est,0.6424
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,10.5,False,0.5655,0.5755,est,0.5733
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,11.5,True,0.4917,0.5019,book,0.4997
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,12.5,False,0.4224,0.4324,est,0.4303
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,13.5,False,0.3579,0.3673,est,0.3653
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,14.5,False,0.299,0.3077,est,0.3058
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,15.5,False,0.2479,0.2556,est,0.2539
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,5.5,False,0.7793,,model only,0.7793
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,6.5,False,0.6956,,model only,0.6956
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,7.5,False,0.6086,,model only,0.6086
