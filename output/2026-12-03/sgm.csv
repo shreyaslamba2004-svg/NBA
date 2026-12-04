@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+UTA @ POR,Brice Sensabaugh pts under 15.5 + POR win,2,0.4773,0.4282,2.34,2.45,2.45,0.0507,1.037,2.10-2.50
+UTA @ POR,Toumani Camara 12+ pts + POR win,2,0.4826,0.426,2.35,2.46,2.41,0.0265,1.036,2.10-2.50
 UTA @ POR,Jrue Holiday 19+ pa + POR win,2,0.5011,0.414,2.42,2.54,2.45,0.0158,1.037,2.10-2.50
-UTA @ POR,Jrue Holiday 23+ pra + POR win,2,0.5061,0.4153,2.41,2.53,2.44,0.0142,1.033,2.10-2.50
-UTA @ POR,Sidy Cissoko 10+ pa + POR win,2,0.4962,0.4093,2.44,2.57,2.47,0.0089,1.029,2.10-2.50
+UTA @ POR,Brice Sensabaugh pts under 15.5 + Scoot Henderson 10+ pra,2,0.5986,0.483,2.07,2.17,2.05,-0.0079,1.0,1.85-2.10
 UTA @ POR,Scoot Henderson 5+ ra + Sidy Cissoko 5+ pa,2,0.7146,0.5039,1.98,2.08,1.95,-0.0195,1.002,1.85-2.10
 UTA @ POR,Jrue Holiday 4+ ast + POR win,2,0.5944,0.5196,1.92,2.02,1.88,-0.0253,1.016,1.85-2.10
-UTA @ POR,Scoot Henderson 5+ ra + Donovan Clingan 20+ pra,2,0.664,0.4815,2.08,2.18,2.02,-0.0287,1.001,1.85-2.10
 UTA @ POR,POR win + Jrue Holiday 10+ pts,2,0.6395,0.599,1.67,1.75,1.59,-0.0475,1.015,1.50-1.65
 UTA @ POR,Jrue Holiday 4+ ast + Sidy Cissoko 5+ pa,2,0.7468,0.5651,1.77,1.86,1.68,-0.0485,1.0,1.65-1.85
 UTA @ POR,Jrue Holiday 4+ ast + Donovan Clingan 10+ pa,2,0.6821,0.53,1.89,1.98,1.79,-0.0501,1.007,1.65-1.85
-UTA @ POR,Jrue Holiday 4+ ast + Donovan Clingan 20+ pra,2,0.6959,0.5415,1.85,1.94,1.75,-0.0545,1.002,1.65-1.85
+UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pr,2,0.7274,0.5594,1.79,1.88,1.7,-0.0507,1.003,1.65-1.85
 UTA @ POR,POR win + Donovan Clingan 10+ pa,2,0.6528,0.625,1.6,1.68,1.51,-0.0568,1.013,1.50-1.65
 UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pra,2,0.7627,0.5996,1.67,1.75,1.57,-0.0584,1.002,1.50-1.65
