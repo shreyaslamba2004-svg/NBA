@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 WAS @ MIA,Bam Adebayo 19+ pts + MIA win,2,0.46,0.4247,2.35,2.47,2.36,0.0022,1.038,2.10-2.50
-WAS @ MIA,Anthony Davis 13+ ra + Trae Young 20+ pa,2,0.5911,0.4073,2.46,2.58,2.45,-0.0036,1.009,2.10-2.50
+WAS @ MIA,Anthony Davis 13+ ra + Trae Young 20+ pa,2,0.5911,0.4069,2.46,2.58,2.45,-0.0033,1.009,2.10-2.50
 WAS @ MIA,Anthony Davis 13+ ra + MIA win,2,0.5531,0.4139,2.42,2.54,2.4,-0.006,0.994,2.10-2.50
-WAS @ MIA,Tre Johnson 3pm under 1.5 + MIA win,2,0.6756,0.5451,1.83,1.93,1.81,-0.0143,1.015,1.65-1.85
+WAS @ MIA,Tre Johnson 3pm under 1.5 + MIA win,2,0.6756,0.544,1.84,1.93,1.81,-0.0136,1.015,1.65-1.85
 WAS @ MIA,Anthony Davis 13+ ra + Bilal Coulibaly 5+ pr,2,0.6671,0.4704,2.13,2.23,2.09,-0.0172,1.003,1.85-2.10
 WAS @ MIA,Ryan Conwell 3pm under 1.5 + Alex Sarr 10+ pra,2,0.6533,0.4685,2.13,2.24,2.07,-0.0287,1.0,1.85-2.10
 WAS @ MIA,Ryan Conwell 3pm under 1.5 + Alex Sarr 5+ pa,2,0.6683,0.4826,2.07,2.18,2.01,-0.031,1.0,1.85-2.10
-WAS @ MIA,Tre Johnson 3pm under 1.5 + Anthony Davis 8+ reb,2,0.7241,0.5281,1.89,1.99,1.82,-0.0366,0.999,1.65-1.85
-WAS @ MIA,Tre Johnson 3pm under 1.5 + Alex Sarr 10+ pr,2,0.7532,0.5541,1.8,1.89,1.73,-0.0386,1.0,1.65-1.85
-WAS @ MIA,Tre Johnson 3pm under 1.5 + Alex Sarr 10+ pra,2,0.7823,0.585,1.71,1.79,1.63,-0.0441,1.0,1.50-1.65
-WAS @ MIA,Tre Johnson 3pm under 1.5 + Alex Sarr 5+ pa,2,0.8005,0.6029,1.66,1.74,1.58,-0.046,1.0,1.50-1.65
-WAS @ MIA,Tre Johnson 3pm under 1.5 + Bilal Coulibaly 5+ pr,2,0.7956,0.6048,1.65,1.74,1.57,-0.0485,1.0,1.50-1.65
-CLE @ CHI,Sam Merrill 10+ pra + CLE win,2,0.3922,0.4328,2.31,2.43,2.24,-0.0312,1.024,2.10-2.50
-CLE @ CHI,game over 236.5 + Josh Giddey 15+ pr,2,0.4746,0.4084,2.45,2.57,2.36,-0.0345,1.045,2.10-2.50
-CLE @ CHI,CLE win + Isaac Okoro 3pm under 1.5,2,0.3531,0.4107,2.43,2.56,2.32,-0.0454,1.026,2.10-2.50
-CLE @ CHI,Sam Merrill 12+ pra + Meleek Thomas 1+ 3pm,2,0.5621,0.4495,2.22,2.34,2.1,-0.0569,1.008,1.85-2.10
+WAS @ MIA,Tre Johnson 3pm under 1.5 + Anthony Davis 8+ reb,2,0.7241,0.5276,1.9,1.99,1.83,-0.0363,0.999,1.65-1.85
+WAS @ MIA,Tre Johnson 3pm under 1.5 + Alex Sarr 10+ pr,2,0.7532,0.553,1.81,1.9,1.74,-0.0379,1.0,1.65-1.85
+WAS @ MIA,Tre Johnson 3pm under 1.5 + Alex Sarr 5+ pa,2,0.8005,0.6017,1.66,1.75,1.59,-0.0453,1.0,1.50-1.65
+WAS @ MIA,Tre Johnson 3pm under 1.5 + Bilal Coulibaly 5+ pr,2,0.7956,0.6035,1.66,1.74,1.58,-0.0477,1.0,1.50-1.65
+WAS @ MIA,Tre Johnson 3pm under 1.5 + AJ Dybantsa 4+ reb,2,0.7766,0.5892,1.7,1.78,1.61,-0.0489,0.999,1.50-1.65
+CLE @ CHI,Sam Merrill 8+ pts + Meleek Thomas 10+ pra,2,0.53,0.4278,2.34,2.45,2.28,-0.0242,1.011,2.10-2.50
+CLE @ CHI,Sam Merrill 8+ pts + Donovan Mitchell 1+ stl,2,0.4993,0.4026,2.48,2.61,2.41,-0.0306,1.004,2.10-2.50
+CLE @ CHI,Sam Merrill 8+ pts + Meleek Thomas 1+ 3pm,2,0.5287,0.4298,2.33,2.44,2.25,-0.0312,1.006,2.10-2.50
+CLE @ CHI,Sam Merrill 8+ pts + Isaac Okoro 5+ pr,2,0.6004,0.4885,2.05,2.15,1.97,-0.0371,1.0,1.85-2.10
+CLE @ CHI,Sam Merrill 8+ pts + Isaac Okoro 5+ pa,2,0.5866,0.4787,2.09,2.19,2.01,-0.0371,1.001,1.85-2.10
+CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pra,2,0.5281,0.4753,2.1,2.21,2.01,-0.0453,0.999,1.85-2.10
 CLE @ CHI,CLE win + Sam Merrill 5+ pa,2,0.4577,0.5272,1.9,1.99,1.78,-0.0605,1.007,1.65-1.85
-CLE @ CHI,Sam Merrill 11+ pr + Isaac Okoro 5+ pa,2,0.563,0.45,2.22,2.33,2.09,-0.0615,1.003,1.85-2.10
-CLE @ CHI,Sam Merrill 11+ pr + Isaac Okoro 5+ pr,2,0.576,0.4591,2.18,2.29,2.04,-0.0617,1.002,1.85-2.10
 CLE @ CHI,Sam Merrill 12+ pra + Isaac Okoro 5+ pr,2,0.638,0.5106,1.96,2.06,1.83,-0.0631,1.002,1.65-1.85
-CLE @ CHI,CLE win + Sam Merrill 1+ 3pm,2,0.4168,0.5089,1.97,2.06,1.82,-0.0748,1.009,1.65-1.85
 CLE @ CHI,CLE win + Sam Merrill 5+ pra,2,0.4752,0.5648,1.77,1.86,1.64,-0.0757,1.0,1.50-1.65
-CLE @ CHI,Isaac Okoro 3pm under 1.5 + Sam Merrill 5+ pra,2,0.6879,0.5871,1.7,1.79,1.56,-0.0849,1.0,1.50-1.65
 CLE @ CHI,CLE win + Isaac Okoro 5+ pr,2,0.4646,0.5633,1.78,1.86,1.62,-0.0875,0.993,1.50-1.65
+CLE @ CHI,CLE win + Josh Giddey 10+ pr,2,0.4675,0.5709,1.75,1.84,1.6,-0.0884,0.995,1.50-1.65
+CLE @ CHI,CLE win + Isaac Okoro 5+ pa,2,0.4515,0.549,1.82,1.91,1.65,-0.0925,0.989,1.65-1.85
 UTA @ POR,Jrue Holiday 23+ pra + POR win,2,0.5061,0.4206,2.38,2.5,2.4,0.0092,1.033,2.10-2.50
 UTA @ POR,Sidy Cissoko 10+ pa + POR win,2,0.4962,0.4134,2.42,2.54,2.43,0.0051,1.029,2.10-2.50
 UTA @ POR,Jrue Holiday 19+ pa + POR win,2,0.5011,0.4215,2.37,2.49,2.38,0.0026,1.037,2.10-2.50
@@ -32,6 +32,6 @@ UTA @ POR,Scoot Henderson 5+ ra + Donovan Clingan 20+ pra,2,0.664,0.4814,2.08,2.
 UTA @ POR,Scoot Henderson 5+ ra + Donovan Clingan 15+ pr,2,0.7118,0.525,1.9,2.0,1.84,-0.0351,1.0,1.65-1.85
 UTA @ POR,Jrue Holiday 4+ ast + Sidy Cissoko 5+ pa,2,0.7468,0.5647,1.77,1.86,1.69,-0.0481,1.0,1.65-1.85
 UTA @ POR,POR win + Jrue Holiday 10+ pts,2,0.6395,0.6017,1.66,1.74,1.58,-0.0489,1.015,1.50-1.65
-UTA @ POR,Jrue Holiday 4+ ast + Donovan Clingan 10+ pa,2,0.6821,0.5319,1.88,1.97,1.78,-0.051,1.007,1.65-1.85
+UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pr,2,0.7274,0.5594,1.79,1.88,1.7,-0.0504,1.003,1.65-1.85
 UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pra,2,0.7627,0.5965,1.68,1.76,1.58,-0.0566,1.002,1.50-1.65
 UTA @ POR,Jrue Holiday 4+ ast + Donovan Clingan 15+ pr,2,0.7476,0.5888,1.7,1.78,1.6,-0.0572,1.003,1.50-1.65
