@@ -35,41 +35,41 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910086,WAS,1642364,Jamir Watkins,Out,,0.0,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,
 401910086,WAS,1629027,Trae Young,Starting,,1.0,,,1.0
 401910087,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
-401910087,CHI,1641824,Matas Buzelis,,,1.0,,,
+401910087,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
 401910087,CHI,1629651,Nic Claxton,,,1.0,,,
 401910087,CHI,1628380,Zach Collins,,,1.0,,,
 401910087,CHI,1642855,Noa Essengue,,,1.0,,,
-401910087,CHI,1630581,Josh Giddey,,,1.0,,,
+401910087,CHI,1630581,Josh Giddey,Starting,,1.0,,,1.0
 401910087,CHI,1641722,Jordan Hawkins,,,1.0,,,
-401910087,CHI,1627741,Buddy Hield,,,1.0,,,
+401910087,CHI,1627741,Buddy Hield,Starting,,1.0,,,1.0
 401910087,CHI,1630200,Tre Jones,,,1.0,,,
 401910087,CHI,1631159,Leonard Miller,Available,-,1.0,,,
-401910087,CHI,1630171,Isaac Okoro,,,1.0,,,
+401910087,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
 401910087,CHI,1626181,Norman Powell,Out,Injury/Illness-RightHamstringStrain,0.0,Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.,,
 401910087,CHI,1631115,Orlando Robinson,,,1.0,,,
 401910087,CHI,904898010,Jaylin Sellers,Out,GLeague-Two-Way,0.0,,,
-401910087,CHI,1630188,Jalen Smith,,,1.0,,,
+401910087,CHI,1630188,Jalen Smith,Starting,,1.0,,,1.0
 401910087,CHI,904848625,Dailyn Swain,,,1.0,,,
 401910087,CHI,1630172,Patrick Williams,,,1.0,,,
 401910087,CHI,905095151,Caleb Wilson,Out,,0.0,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",,
-401910087,CLE,1628386,Jarrett Allen,,,1.0,,,
+401910087,CLE,1628386,Jarrett Allen,Starting,,1.0,,,1.0
 401910087,CLE,904702099,Zack Austin,,,1.0,,,
 401910087,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910087,CLE,904997530,Khalifa Diop,,,1.0,,,
-401910087,CLE,201935,James Harden,Questionable,Injury/Illness-Illness,0.55,Harden (illness) is questionable for Thursday's game against Chicago.,,
+401910087,CLE,201935,James Harden,Starting,Injury/Illness-Illness,1.0,,,1.0
 401910087,CLE,1626209,Mario Hezonja,,,1.0,,,
 401910087,CLE,1630241,Sam Merrill,,,1.0,,,
 401910087,CLE,1642434,Riley Minix,,,1.0,,,
-401910087,CLE,1628378,Donovan Mitchell,,,1.0,,,
+401910087,CLE,1628378,Donovan Mitchell,Starting,,1.0,,,1.0
 401910087,CLE,1630596,Evan Mobley,Out,Injury/Illness-LeftGreatToeSprain,0.0,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,,
 401910087,CLE,1641807,Norchad Omier,Out,GLeague-Two-Way,0.0,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",,
 401910087,CLE,1641854,Craig Porter Jr.,,,1.0,,,
 401910087,CLE,1642878,Tyrese Proctor,,,1.0,,,
 401910087,CLE,905041951,Meleek Thomas,,,1.0,,,
 401910087,CLE,1641772,Nae'Qwan Tomlin,Out,,0.0,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",,
-401910087,CLE,1642281,Jaylon Tyson,,,1.0,,,
+401910087,CLE,1642281,Jaylon Tyson,Starting,,1.0,,,1.0
 401910087,CLE,905106261,Ernest Udeh Jr.,Out,GLeague-Two-Way,0.0,,,
-401910087,CLE,1631212,Peyton Watson,,,1.0,,,
+401910087,CLE,1631212,Peyton Watson,Starting,,1.0,,,1.0
 401910089,POR,1630166,Deni Avdija,,,1.0,,,
 401910089,POR,1641739,Toumani Camara,,,1.0,,,
 401910089,POR,904592435,Branden Carlson,,,1.0,,,
