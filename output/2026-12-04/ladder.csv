@@ -2273,15 +2273,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,16.5,False,0.3029,,model only,0.3029
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,17.5,False,0.2537,,model only,0.2537
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,18.5,False,0.2111,,model only,0.2111
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,7.5,False,0.7782,0.7766,est,0.7769
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,8.5,False,0.7081,0.7061,est,0.7065
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,9.5,False,0.6351,0.6328,est,0.6333
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,10.5,False,0.5655,0.5631,est,0.5636
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,11.5,True,0.4917,0.4893,book,0.4898
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,12.5,False,0.4224,0.4201,est,0.4206
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,13.5,False,0.3579,0.3557,est,0.3562
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,14.5,False,0.299,0.297,est,0.2975
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,15.5,False,0.2479,0.2461,est,0.2465
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,7.5,False,0.7782,0.7691,est,0.7711
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,8.5,False,0.7081,0.6972,est,0.6996
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,9.5,False,0.6351,0.6229,est,0.6256
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,10.5,False,0.5655,0.5526,est,0.5554
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,11.5,True,0.4917,0.4787,book,0.4815
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,12.5,False,0.4224,0.4098,est,0.4126
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,13.5,False,0.3579,0.346,est,0.3486
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,14.5,False,0.299,0.2882,est,0.2906
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,15.5,False,0.2479,0.2383,est,0.2404
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,5.5,False,0.7793,,model only,0.7793
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,6.5,False,0.6956,,model only,0.6956
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,7.5,False,0.6086,,model only,0.6086
