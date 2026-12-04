@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ ATL,Aaron Wiggins 11+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.5849,0.448,2.23,2.34,2.22,-0.0046,1.001,2.10-2.50
-PHI @ ATL,Jabari Walker 5+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.6275,0.4267,2.34,2.46,2.32,-0.0111,1.0,2.10-2.50
-PHI @ ATL,Aaron Wiggins 11+ pts + Anfernee Simons 5+ pa,2,0.5673,0.4516,2.21,2.33,2.18,-0.0156,1.002,2.10-2.50
-PHI @ ATL,Aaron Wiggins 11+ pts + Dyson Daniels 10+ pr,2,0.6044,0.4971,2.01,2.11,1.96,-0.0246,1.003,1.85-2.10
-PHI @ ATL,Jabari Walker 5+ pts + Aaron Wiggins 5+ pr,2,0.6623,0.4754,2.1,2.21,2.05,-0.0271,1.0,1.85-2.10
+PHI @ ATL,Aaron Wiggins 11+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.5849,0.4492,2.23,2.34,2.21,-0.0062,1.001,2.10-2.50
+PHI @ ATL,Jabari Walker 5+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.6275,0.4281,2.34,2.45,2.31,-0.0121,1.0,2.10-2.50
+PHI @ ATL,Aaron Wiggins 11+ pts + Onyeka Okongwu 10+ pts,2,0.5051,0.4124,2.42,2.55,2.39,-0.0163,1.01,2.10-2.50
+PHI @ ATL,Aaron Wiggins 11+ pts + Dyson Daniels 10+ pr,2,0.6044,0.4968,2.01,2.11,1.96,-0.0252,1.003,1.85-2.10
+PHI @ ATL,Jabari Walker 5+ pts + Aaron Wiggins 5+ pr,2,0.6623,0.4752,2.1,2.21,2.05,-0.027,1.0,1.85-2.10
 PHI @ ATL,Jabari Walker 5+ pts + Dyson Daniels 10+ pr,2,0.6482,0.4733,2.11,2.22,2.05,-0.0314,1.001,1.85-2.10
 PHI @ ATL,LeBron James ast under 7.5 + Dyson Daniels 10+ pr,2,0.6407,0.5258,1.9,2.0,1.76,-0.0721,1.0,1.65-1.85
-PHI @ ATL,Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,2,0.7031,0.6027,1.66,1.74,1.52,-0.0815,1.005,1.50-1.65
-PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.679,0.5846,1.71,1.8,1.57,-0.0834,1.004,1.50-1.65
-PHI @ ATL,Aaron Wiggins 10+ pr + VJ Edgecombe 1+ 3pm,2,0.7112,0.6083,1.64,1.73,1.5,-0.0853,1.0,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Anfernee Simons 5+ pa,3,0.7152,0.5363,1.86,1.96,1.66,-0.1094,1.001,1.65-1.85
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,3,0.657,0.5034,1.99,2.09,1.77,-0.111,1.006,1.65-1.85
+PHI @ ATL,Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,2,0.7031,0.6032,1.66,1.74,1.52,-0.0817,1.005,1.50-1.65
+PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.679,0.5851,1.71,1.79,1.57,-0.0837,1.004,1.50-1.65
+PHI @ ATL,Luguentz Dort 10+ pra + Onyeka Okongwu 10+ pts,2,0.663,0.6,1.67,1.75,1.5,-0.0975,1.004,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,3,0.657,0.5054,1.98,2.08,1.76,-0.1122,1.006,1.65-1.85
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,3,0.6343,0.4901,2.04,2.14,1.81,-0.1143,1.005,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.7314,0.5265,1.9,1.99,1.84,-0.0317,0.998,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5378,1.86,1.95,1.8,-0.0334,0.998,1.65-1.85
 SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 15+ pr,2,0.5316,0.4087,2.45,2.57,2.36,-0.0341,1.015,2.10-2.50
