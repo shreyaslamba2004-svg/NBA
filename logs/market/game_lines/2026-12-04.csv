@@ -1,0 +1,3 @@
+snapshot_utc,game_id,date,matchup,book,spread_home,total,over_price,under_price,ml_home,ml_away,spread_home_price,spread_away_price,spread_home_open,total_open
+2026-12-04T13:21Z,401909450,2026-12-04,PHI @ ATL,DraftKings,1.5,226.5,-115.0,-105.0,102,-120,-110.0,-110.0,3.5,227.5
+2026-12-04T13:21Z,401909451,2026-12-04,SAS @ DAL,DraftKings,8.5,225.5,-105.0,-115.0,271,-337,-112.0,-108.0,9.5,221.5

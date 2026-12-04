@@ -344,3 +344,6 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910088,2026-12-02,SAS,TOR,DraftKings,-16.5,213.5,-110.0,-110.0,-1020,660,-105.0,-115.0,-12.5,217.5,"Courtney Kirkland, CJ Washington, Matt Kallio"
 401910083,2026-12-02,PHX,SAC,DraftKings,-9.5,220.5,-115.0,-105.0,-347,278,-108.0,-111.0,-10.5,225.5,"Jacyn Goble, Karl Lane, Suyash Mehta"
 401910084,2026-12-02,LAC,MIN,DraftKings,3.5,221.5,-113.0,-107.0,143,-170,-103.0,-117.0,4.5,216.5,"Phenizee Ransom, Tre Maddox, Mousa Dagher"
+401910086,2026-12-03,MIA,WAS,DraftKings,-10.5,231.5,-114.0,-106.0,-423,331,-105.0,-115.0,-10.5,232.5,"Brian Forte, Mark Lindsay, Sha'Rae Mitchell"
+401910087,2026-12-03,CHI,CLE,DraftKings,4.5,236.5,-110.0,-110.0,157,-188,-106.0,-114.0,4.5,240.5,"Zach Zarba, Brent Barnaky, Gina Catanzariti"
+401910089,2026-12-03,POR,UTA,DraftKings,-10.5,226.5,-114.0,-106.0,-423,331,-112.0,-108.0,-11.5,224.5,"Jacyn Goble, Phenizee Ransom, Mousa Dagher"
