@@ -1,6 +1,6 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401909450,ATL,1629638,Nickeil Alexander-Walker,,,1.0,,,
-401909450,ATL,904684443,Rafael Castro,Questionable,GLeague-Two-Way,0.55,,,
+401909450,ATL,904684443,Rafael Castro,Out,GLeague-Two-Way,0.0,,,
 401909450,ATL,1630700,Dyson Daniels,,,1.0,,,
 401909450,ATL,1642484,RayJ Dennis,,,1.0,,,
 401909450,ATL,1629652,Luguentz Dort,,,1.0,,,
@@ -16,7 +16,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401909450,ATL,1630168,Onyeka Okongwu,,,1.0,,,
 401909450,ATL,905105571,Henri Veesaar,Out,,0.0,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,
 401909450,ATL,1630598,Aaron Wiggins,,,1.0,,,
-401909450,ATL,1630592,Jalen Wilson,Questionable,GLeague-Two-Way,0.55,,,
+401909450,ATL,1630592,Jalen Wilson,Out,GLeague-Two-Way,0.0,,,
 401909450,PHI,1631230,Dominick Barlow,,,1.0,,,
 401909450,PHI,1641737,Adem Bona,,,1.0,,,
 401909450,PHI,1627759,Jaylen Brown,Out,,0.0,Brown (hamstring) is out for Friday's game against Atlanta.,,
