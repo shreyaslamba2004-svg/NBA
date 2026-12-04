@@ -1,24 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pa,2,0.5128,0.4406,2.27,2.38,2.2,-0.0328,0.998,2.10-2.50
-CLE @ CHI,Peyton Watson pts under 11.5 + Sam Merrill 5+ pa,2,0.4799,0.421,2.38,2.49,2.29,-0.0359,0.998,2.10-2.50
-CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pra,2,0.5472,0.4787,2.09,2.19,2.01,-0.0363,1.0,1.85-2.10
-CLE @ CHI,Peyton Watson pts under 11.5 + Sam Merrill 5+ pra,2,0.5122,0.4575,2.19,2.29,2.1,-0.0392,1.0,1.85-2.10
-CLE @ CHI,Jalen Smith pts under 15.5 + Isaac Okoro 5+ pr,2,0.5464,0.4824,2.07,2.18,1.99,-0.0408,0.998,1.85-2.10
-CLE @ CHI,game over 236.5 + Josh Giddey 15+ pr,2,0.4716,0.4048,2.47,2.59,2.37,-0.0419,1.04,2.10-2.50
-CLE @ CHI,Donovan Mitchell pts under 28.5 + Josh Giddey 10+ pr,2,0.6192,0.5153,1.94,2.04,1.83,-0.0593,1.0,1.65-1.85
-CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Isaac Okoro 10+ pra,3,0.6261,0.5383,1.86,1.95,1.59,-0.1421,1.006,1.50-1.65
-CLE @ CHI,Sam Merrill 5+ pa + Isaac Okoro 10+ pra + Josh Giddey 15+ pr,3,0.5799,0.5024,1.99,2.09,1.7,-0.1448,1.005,1.65-1.85
-CLE @ CHI,Sam Merrill 5+ pa + Matas Buzelis 1+ 3pm + Isaac Okoro 10+ pra,3,0.6541,0.5653,1.77,1.86,1.51,-0.1461,1.003,1.50-1.65
-CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Josh Giddey 15+ pr,3,0.6299,0.5418,1.85,1.94,1.58,-0.1464,1.001,1.50-1.65
-UTA @ POR,Jrue Holiday 19+ pa + POR win,2,0.5011,0.4188,2.39,2.51,2.42,0.0136,1.037,2.10-2.50
-UTA @ POR,Jrue Holiday 23+ pra + POR win,2,0.5061,0.4206,2.38,2.5,2.4,0.0092,1.033,2.10-2.50
-UTA @ POR,Sidy Cissoko 10+ pa + POR win,2,0.4962,0.4134,2.42,2.54,2.43,0.0051,1.029,2.10-2.50
-UTA @ POR,Scoot Henderson 5+ ra + Sidy Cissoko 5+ pa,2,0.7146,0.506,1.98,2.07,1.93,-0.0208,1.002,1.85-2.10
+CLE @ CHI,game over 236.5 + Josh Giddey 15+ pr,2,0.4815,0.4077,2.45,2.58,2.37,-0.035,1.044,2.10-2.50
+CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pa,2,0.4928,0.439,2.28,2.39,2.19,-0.0379,0.998,2.10-2.50
+CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pra,2,0.5218,0.4771,2.1,2.2,2.0,-0.0454,0.998,1.85-2.10
+CLE @ CHI,game over 236.5 + Meleek Thomas 10+ pra,2,0.463,0.3983,2.51,2.64,2.39,-0.0468,1.036,2.10-2.50
+CLE @ CHI,Jaylon Tyson pts under 9.5 + Sam Merrill 5+ pa,2,0.5578,0.4531,2.21,2.32,2.1,-0.0506,0.997,1.85-2.10
+CLE @ CHI,Jalen Smith pts under 15.5 + Matas Buzelis 1+ 3pm,2,0.4961,0.4601,2.17,2.28,2.06,-0.0509,0.996,1.85-2.10
+CLE @ CHI,Donovan Mitchell pts under 28.5 + Josh Giddey 10+ pr,2,0.5959,0.5102,1.96,2.06,1.83,-0.0687,1.0,1.65-1.85
+CLE @ CHI,Nic Claxton 10+ pra + Meleek Thomas 10+ pra,2,0.6295,0.5884,1.7,1.78,1.52,-0.1079,1.002,1.50-1.65
+CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Josh Giddey 15+ pr,3,0.6526,0.5469,1.83,1.92,1.58,-0.137,1.004,1.50-1.65
+CLE @ CHI,Sam Merrill 5+ pa + Josh Giddey 15+ pr + Nic Claxton 10+ pra,3,0.591,0.502,1.99,2.09,1.71,-0.1397,1.005,1.65-1.85
+CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Meleek Thomas 1+ 3pm,3,0.6529,0.5506,1.82,1.91,1.56,-0.1419,1.0,1.50-1.65
+CLE @ CHI,Sam Merrill 5+ pa + Josh Giddey 15+ pr + Meleek Thomas 10+ pra,3,0.5909,0.5051,1.98,2.08,1.7,-0.1422,1.004,1.65-1.85
+UTA @ POR,Jrue Holiday 23+ pra + POR win,2,0.5061,0.418,2.39,2.51,2.44,0.0208,1.033,2.10-2.50
+UTA @ POR,Jrue Holiday 19+ pa + POR win,2,0.5011,0.414,2.42,2.54,2.45,0.0158,1.037,2.10-2.50
+UTA @ POR,Sidy Cissoko 10+ pa + POR win,2,0.4962,0.4093,2.44,2.57,2.47,0.0089,1.029,2.10-2.50
+UTA @ POR,Scoot Henderson 5+ ra + Sidy Cissoko 5+ pa,2,0.7146,0.5039,1.98,2.08,1.95,-0.0195,1.002,1.85-2.10
 UTA @ POR,Jrue Holiday 4+ ast + POR win,2,0.5944,0.5171,1.93,2.03,1.89,-0.0236,1.016,1.85-2.10
-UTA @ POR,Scoot Henderson 5+ ra + Donovan Clingan 20+ pra,2,0.664,0.4842,2.07,2.17,2.0,-0.0303,1.001,1.85-2.10
-UTA @ POR,Scoot Henderson 5+ ra + Donovan Clingan 15+ pr,2,0.7118,0.525,1.9,2.0,1.84,-0.0351,1.0,1.65-1.85
-UTA @ POR,Jrue Holiday 4+ ast + Sidy Cissoko 5+ pa,2,0.7468,0.5647,1.77,1.86,1.69,-0.0481,1.0,1.65-1.85
-UTA @ POR,POR win + Jrue Holiday 10+ pts,2,0.6395,0.6017,1.66,1.74,1.58,-0.0489,1.015,1.50-1.65
-UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pr,2,0.7274,0.5594,1.79,1.88,1.7,-0.0504,1.003,1.65-1.85
-UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pra,2,0.7627,0.5976,1.67,1.76,1.58,-0.0572,1.002,1.50-1.65
-UTA @ POR,Jrue Holiday 4+ ast + Donovan Clingan 15+ pr,2,0.7476,0.5888,1.7,1.78,1.6,-0.0572,1.003,1.50-1.65
+UTA @ POR,Jrue Holiday 23+ pra + Scoot Henderson 10+ pra,2,0.6396,0.4751,2.1,2.21,2.04,-0.0287,1.003,1.85-2.10
+UTA @ POR,Scoot Henderson 5+ ra + Jrue Holiday 10+ pa,2,0.7258,0.535,1.87,1.96,1.81,-0.0335,1.001,1.65-1.85
+UTA @ POR,Jrue Holiday 4+ ast + Sidy Cissoko 5+ pa,2,0.7468,0.5623,1.78,1.87,1.7,-0.0468,1.0,1.65-1.85
+UTA @ POR,POR win + Jrue Holiday 10+ pts,2,0.6395,0.599,1.67,1.75,1.59,-0.0475,1.015,1.50-1.65
+UTA @ POR,Jrue Holiday 4+ ast + Donovan Clingan 10+ pa,2,0.6821,0.5274,1.9,1.99,1.8,-0.0485,1.007,1.65-1.85
+UTA @ POR,Jrue Holiday 4+ ast + Scoot Henderson 10+ pra,2,0.7627,0.5967,1.68,1.76,1.58,-0.0568,1.002,1.50-1.65
+UTA @ POR,POR win + Donovan Clingan 10+ pa,2,0.6528,0.625,1.6,1.68,1.51,-0.0568,1.013,1.50-1.65
