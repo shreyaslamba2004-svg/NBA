@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ ATL,PHI win + Kentavious Caldwell-Pope 5+ pra,2,0.3726,0.4351,2.3,2.41,2.19,-0.0472,1.01,2.10-2.50
-PHI @ ATL,Nickeil Alexander-Walker pts under 20.5 + Kentavious Caldwell-Pope 5+ pra,2,0.5571,0.4144,2.41,2.53,2.3,-0.0472,0.995,2.10-2.50
-PHI @ ATL,ATL win + Luguentz Dort 10+ pra,2,0.5033,0.382,2.62,2.75,2.49,-0.0474,1.021,2.10-2.50
-PHI @ ATL,VJ Edgecombe reb under 6.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6194,0.4728,2.12,2.22,2.01,-0.0516,1.0,1.85-2.10
-PHI @ ATL,LeBron James ast under 7.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6125,0.4697,2.13,2.24,2.01,-0.0549,0.998,1.85-2.10
-PHI @ ATL,VJ Edgecombe pra under 25.5 + Kentavious Caldwell-Pope 5+ pra,2,0.5798,0.4498,2.22,2.33,2.09,-0.0621,0.994,1.85-2.10
-PHI @ ATL,VJ Edgecombe reb under 6.5 + Dyson Daniels 4+ reb,2,0.6305,0.5225,1.91,2.01,1.77,-0.0767,0.998,1.65-1.85
-PHI @ ATL,LeBron James ast under 7.5 + Onyeka Okongwu 4+ reb,2,0.6198,0.5186,1.93,2.02,1.78,-0.0768,1.001,1.65-1.85
-PHI @ ATL,VJ Edgecombe reb under 6.5 + Onyeka Okongwu 4+ reb,2,0.6245,0.52,1.92,2.02,1.77,-0.077,0.999,1.65-1.85
-PHI @ ATL,Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,2,0.692,0.6006,1.67,1.75,1.52,-0.0854,1.004,1.50-1.65
-PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.6658,0.5903,1.69,1.78,1.54,-0.0896,1.006,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pa,3,0.7042,0.5525,1.81,1.9,1.6,-0.117,1.007,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pts + Aaron Wiggins 10+ pr,2,0.5446,0.416,2.4,2.52,2.29,-0.0464,1.005,2.10-2.50
+PHI @ ATL,PHI win + Kentavious Caldwell-Pope 5+ pra,2,0.3726,0.4373,2.29,2.4,2.18,-0.0487,1.01,2.10-2.50
+PHI @ ATL,Nickeil Alexander-Walker pts under 20.5 + Kentavious Caldwell-Pope 5+ pra,2,0.5571,0.4165,2.4,2.52,2.28,-0.0488,0.995,2.10-2.50
+PHI @ ATL,VJ Edgecombe reb under 6.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6194,0.4752,2.1,2.21,1.99,-0.0532,1.0,1.85-2.10
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pts + Anfernee Simons 5+ pa,2,0.5835,0.4572,2.19,2.3,2.07,-0.0536,1.005,1.85-2.10
+PHI @ ATL,LeBron James ast under 7.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6125,0.4722,2.12,2.22,2.0,-0.0564,0.998,1.85-2.10
+PHI @ ATL,VJ Edgecombe reb under 6.5 + Dyson Daniels 4+ reb,2,0.6305,0.5231,1.91,2.01,1.76,-0.077,0.998,1.65-1.85
+PHI @ ATL,LeBron James ast under 7.5 + Dyson Daniels 4+ reb,2,0.625,0.521,1.92,2.02,1.77,-0.0779,0.999,1.65-1.85
+PHI @ ATL,Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,2,0.692,0.5963,1.68,1.76,1.54,-0.0835,1.004,1.50-1.65
+PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.6658,0.5871,1.7,1.79,1.55,-0.0881,1.006,1.50-1.65
+PHI @ ATL,Luguentz Dort 10+ pra + Onyeka Okongwu 10+ pts,2,0.645,0.5931,1.69,1.77,1.52,-0.1011,1.005,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,3,0.6449,0.4983,2.01,2.11,1.78,-0.1124,1.007,1.65-1.85
 SAS @ DAL,Daniel Gafford 7+ pts + P.J. Washington 15+ pr,2,0.578,0.4256,2.35,2.47,2.29,-0.0248,1.011,2.10-2.50
 SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 15+ pr,2,0.5316,0.4003,2.5,2.62,2.42,-0.0299,1.015,2.10-2.50
 SAS @ DAL,Daniel Gafford 7+ pts + Julian Champagnie 10+ pr,2,0.6019,0.4375,2.29,2.4,2.22,-0.0309,1.001,2.10-2.50
@@ -18,7 +18,7 @@ SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.7314,0.5291,1.
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5385,1.86,1.95,1.79,-0.0342,0.998,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Julian Champagnie 10+ pr,2,0.6643,0.4875,2.05,2.15,1.98,-0.0345,1.001,1.85-2.10
 SAS @ DAL,Daniel Gafford 7+ pts + P.J. Washington 4+ reb,2,0.6383,0.4746,2.11,2.21,2.03,-0.0346,1.004,1.85-2.10
-SAS @ DAL,Daniel Gafford 7+ pts + Stephon Castle 4+ ast,2,0.6383,0.4765,2.1,2.2,2.02,-0.0369,1.003,1.85-2.10
+SAS @ DAL,Daniel Gafford 7+ pts + Stephon Castle 4+ ast,2,0.6383,0.4777,2.09,2.2,2.01,-0.0376,1.003,1.85-2.10
 SAS @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pr,2,0.7633,0.5691,1.76,1.85,1.69,-0.0405,1.0,1.65-1.85
 SAS @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 10+ pr,2,0.7122,0.5672,1.76,1.85,1.65,-0.0651,0.998,1.50-1.65
 SAS @ DAL,Julian Champagnie 10+ pr + P.J. Washington 15+ pr,2,0.6617,0.5868,1.7,1.79,1.54,-0.0939,1.002,1.50-1.65
