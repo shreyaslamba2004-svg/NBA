@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ ATL,Tyrese Maxey pts under 24.5 + Kentavious Caldwell-Pope 5+ pra,2,0.5935,0.4391,2.28,2.39,2.26,-0.0062,0.998,2.10-2.50
-PHI @ ATL,Tyrese Maxey pts under 24.5 + Kingston Flemings 10+ pra,2,0.5526,0.4142,2.41,2.54,2.4,-0.0066,1.001,2.10-2.50
-PHI @ ATL,Tyrese Maxey pts under 24.5 + Kingston Flemings 5+ pr,2,0.617,0.4634,2.16,2.27,2.14,-0.0085,1.0,2.10-2.50
-PHI @ ATL,Tyrese Maxey pts under 24.5 + Dyson Daniels 10+ pr,2,0.628,0.4889,2.05,2.15,2.01,-0.0187,1.0,1.85-2.10
-PHI @ ATL,VJ Edgecombe pts under 13.5 + Aaron Wiggins 5+ pr,2,0.5824,0.4761,2.1,2.21,2.05,-0.0251,1.001,1.85-2.10
-PHI @ ATL,Aaron Wiggins 11+ pts + Kingston Flemings 5+ pr,2,0.5702,0.4659,2.15,2.25,2.09,-0.0255,1.002,1.85-2.10
-PHI @ ATL,Aaron Wiggins 10+ pr + Kingston Flemings 10+ pra,2,0.7012,0.5971,1.67,1.76,1.54,-0.0808,1.004,1.50-1.65
-PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.66,0.5813,1.72,1.81,1.57,-0.0896,1.004,1.50-1.65
-PHI @ ATL,Kingston Flemings 10+ pra + Onyeka Okongwu 10+ pts,2,0.6679,0.5955,1.68,1.76,1.52,-0.0942,1.003,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Kingston Flemings 10+ pra,3,0.6376,0.4975,2.01,2.11,1.78,-0.1162,1.006,1.65-1.85
-PHI @ ATL,Aaron Wiggins 10+ pr + Kingston Flemings 10+ pra + Anfernee Simons 5+ pa,3,0.6354,0.5036,1.99,2.08,1.75,-0.1199,1.007,1.65-1.85
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,3,0.5999,0.4842,2.07,2.17,1.81,-0.1251,1.007,1.65-1.85
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Kentavious Caldwell-Pope 5+ pra,2,0.5935,0.4362,2.29,2.41,2.27,-0.0107,0.998,2.10-2.50
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Kingston Flemings 10+ pra,2,0.5526,0.4169,2.4,2.52,2.36,-0.015,1.001,2.10-2.50
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Anfernee Simons 5+ pa,2,0.5903,0.4397,2.27,2.39,2.24,-0.0161,0.996,2.10-2.50
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Onyeka Okongwu 15+ pra,2,0.614,0.4712,2.12,2.23,2.08,-0.0214,1.0,1.85-2.10
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Dyson Daniels 10+ pr,2,0.628,0.4869,2.05,2.16,2.01,-0.0238,1.0,1.85-2.10
+PHI @ ATL,Aaron Wiggins 11+ pts + Onyeka Okongwu 15+ pra,2,0.5698,0.4762,2.1,2.2,2.03,-0.0331,1.006,1.85-2.10
+PHI @ ATL,Kingston Flemings 10+ pra + Onyeka Okongwu 10+ pts,2,0.6679,0.6004,1.67,1.75,1.5,-0.0965,1.003,1.50-1.65
+PHI @ ATL,Onyeka Okongwu 10+ pts + Luguentz Dort 10+ pra,2,0.6348,0.5926,1.69,1.77,1.51,-0.1047,1.005,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Anfernee Simons 5+ pa + Kingston Flemings 10+ pra,3,0.6903,0.55,1.82,1.91,1.59,-0.1261,1.002,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Kingston Flemings 10+ pra + Onyeka Okongwu 10+ pts,3,0.6058,0.4982,2.01,2.11,1.74,-0.1331,1.003,1.65-1.85
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Kingston Flemings 10+ pra + Luguentz Dort 10+ pra,3,0.6126,0.5135,1.95,2.04,1.68,-0.1352,1.006,1.65-1.85
+PHI @ ATL,Anfernee Simons 5+ pa + Kingston Flemings 10+ pra + Luguentz Dort 10+ pra,3,0.6121,0.52,1.92,2.02,1.66,-0.136,1.01,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.7314,0.5265,1.9,1.99,1.84,-0.0317,0.998,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5378,1.86,1.95,1.8,-0.0334,0.998,1.65-1.85
 SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 15+ pr,2,0.5316,0.4087,2.45,2.57,2.36,-0.0341,1.015,2.10-2.50
