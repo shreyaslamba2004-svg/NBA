@@ -9,8 +9,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909450,PHI @ ATL,prop_pts,under,Dominick Barlow,1631230.0,8.5,draftkings,-101.0,1.99,0.7247,1.38,0.4696,0.4696,0.2551,,0.4423,0.5252,0.0453,0.0114,True,False,True,,,
 401909450,PHI @ ATL,prop_pr,under,Dominick Barlow,1631230.0,15.5,draftkings,-127.0,1.79,0.7915,1.26,0.5229,0.5229,0.2686,,0.4147,0.5814,0.0393,0.0125,True,False,True,,,
 401909451,SAS @ DAL,prop_pa,over,Daniel Gafford,1629655.0,14.5,draftkings,428.0,5.28,0.2669,3.75,0.177,0.177,0.0899,,0.4092,0.1966,0.038,0.0022,False,True,False,Caleb Martin,0.2885,0.2281
-401909451,SAS @ DAL,prop_ast,over,Stephon Castle,1642264.0,8.5,draftkings,328.0,4.28,0.3122,3.2,0.2184,0.2184,0.0938,,0.336,0.2388,0.0221,0.0017,False,False,False,,,
 401909450,PHI @ ATL,prop_reb,under,Dominick Barlow,1631230.0,5.5,draftkings,104.0,2.04,0.6549,1.53,0.4581,0.4581,0.1968,,0.3361,0.501,0.0221,0.0053,True,False,True,,,
+401909451,SAS @ DAL,prop_ast,over,Stephon Castle,1642264.0,8.5,draftkings,328.0,4.28,0.3122,3.2,0.2184,0.2184,0.0938,,0.336,0.2388,0.0221,0.0017,False,False,False,,,
 401909451,SAS @ DAL,prop_pra,over,Daniel Gafford,1629655.0,19.5,draftkings,222.0,3.22,0.4095,2.44,0.2902,0.2902,0.1193,,0.3187,0.3162,0.0183,0.0021,False,True,False,Caleb Martin,0.4527,0.3557
 401909451,SAS @ DAL,moneyline,DAL,,,,betfair_ex_au,284.99999999999994,3.85,0.2644,3.78,0.2516,0.2642,0.0002,3.25,0.0179,0.2642,0.0171,0.0015,False,True,True,,,
 401909451,SAS @ DAL,moneyline,DAL,,,,sportsbet,285.0,3.85,0.2644,3.78,0.2495,0.2642,0.0002,4.09,0.0179,0.2642,0.0171,0.0015,False,True,True,,,
@@ -20,4 +20,6 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909451,SAS @ DAL,prop_pr,over,Daniel Gafford,1629655.0,13.5,draftkings,-109.0,1.92,0.6611,1.51,0.4874,0.4874,0.1737,,0.2677,0.5253,0.0072,0.002,True,True,True,Caleb Martin,0.7023,0.61
 401909451,SAS @ DAL,prop_pr,over,Daniel Gafford,1629655.0,13.5,draftkings,-109.0,1.92,0.6611,1.51,0.4874,0.4874,0.1737,,0.2677,0.5253,0.0072,0.002,True,True,True,Caleb Martin,0.7023,0.61
 401909451,SAS @ DAL,prop_pa,under,Dylan Harper,1642844.0,22.5,draftkings,-108.0,1.93,0.6562,1.52,0.4853,0.4853,0.1709,,0.2638,0.5225,0.0063,0.0017,True,True,True,,,
+401909451,SAS @ DAL,prop_pts,under,Dylan Harper,1642844.0,17.5,draftkings,-101.0,1.99,0.6302,1.59,0.4696,0.4696,0.1606,,0.2543,0.5046,0.0043,0.0011,True,True,True,,,
 401909451,SAS @ DAL,prop_reb,over,Naji Marshall,1630230.0,4.5,draftkings,389.0,4.89,0.2564,3.9,0.1911,0.1911,0.0653,,0.2539,0.2054,0.0042,0.0003,False,False,False,,,
+401909451,SAS @ DAL,prop_pra,under,Dylan Harper,1642844.0,27.5,draftkings,-107.0,1.93,0.6417,1.56,0.4831,0.4831,0.1586,,0.2415,0.5177,0.0015,0.0004,True,True,True,,,
