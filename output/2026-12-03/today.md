@@ -1,6 +1,6 @@
 # NBA model · Thu 03 Dec 2026 (US date)
 
-Updated **Fri 04 Dec, 12:52 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 04 Dec, 01:07 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -10,7 +10,9 @@ All automatic checks passed (team minutes, player minutes vs recent games, team 
 
 DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Australian books are priced about 40 minutes before each tip. **A DraftKings bet is an early flag:** Aussie lines usually sit close, so check Sportsbet's line and price. **Min odds** is the break-even price on the Blend: any price at or above it is +EV, and the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) works out the stake at the price you actually find.
 
-_No bets clear the edge threshold right now._
+| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Scoot Henderson AST over 3.5 (4+) | UTA @ POR | draftkings | 3.71 | 3.51 | 2.49 | 40.2% | 25.2% | 28.5% | +5.6% | +49.1% | 0.5% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -18,15 +20,15 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Jrue Holiday AST over 9.5 (10+) | UTA @ POR | draftkings | 26.00 | 20.62 | 10.68 | 9.4% | 3.6% | 4.9% | +26.2% | +143.4% | 0.3% |
 | Ja Morant PA over 39.5 (40+) | UTA @ POR | draftkings | 17.20 | 13.72 | 7.16 | 14.0% | 5.4% | 7.3% | +25.5% | +140.3% | 0.4% |
-| Jrue Holiday AST over 9.5 (10+) | UTA @ POR | draftkings | 25.00 | 20.16 | 10.68 | 9.4% | 3.7% | 5.0% | +24.1% | +134.1% | 0.2% |
-| Jrue Holiday AST over 7.5 (8+) | UTA @ POR | draftkings | 9.30 | 7.64 | 4.16 | 24.0% | 10.1% | 13.1% | +21.8% | +123.4% | 0.7% |
+| Jrue Holiday AST over 7.5 (8+) | UTA @ POR | draftkings | 9.40 | 7.69 | 4.16 | 24.0% | 9.9% | 13.0% | +22.3% | +125.8% | 0.7% |
 | Ja Morant PTS over 34.5 (35+) | UTA @ POR | draftkings | 26.00 | 21.69 | 12.11 | 8.3% | 3.6% | 4.6% | +19.9% | +114.8% | 0.2% |
 | Ja Morant AST over 11.5 (12+) | UTA @ POR | draftkings | 19.00 | 16.21 | 9.37 | 10.7% | 4.9% | 6.2% | +17.3% | +102.8% | 0.2% |
 | Ja Morant PA over 34.5 (35+) | UTA @ POR | draftkings | 8.00 | 6.87 | 4.02 | 24.9% | 11.7% | 14.6% | +16.5% | +99.0% | 0.6% |
 | Jrue Holiday PA over 29.5 (30+) | UTA @ POR | draftkings | 11.00 | 9.50 | 5.61 | 17.8% | 8.5% | 10.5% | +15.8% | +96.0% | 0.4% |
 | Ja Morant PTS over 29.5 (30+) | UTA @ POR | draftkings | 11.60 | 10.14 | 6.12 | 16.4% | 8.1% | 9.9% | +14.4% | +89.6% | 0.3% |
-| Scoot Henderson AST over 5.5 (6+) | UTA @ POR | draftkings | 14.60 | 12.84 | 7.84 | 12.8% | 6.4% | 7.8% | +13.7% | +86.2% | 0.2% |
+| Scoot Henderson AST over 5.5 (6+) | UTA @ POR | draftkings | 14.40 | 12.74 | 7.84 | 12.8% | 6.5% | 7.8% | +13.1% | +83.6% | 0.2% |
 | Ja Morant PR over 39.5 (40+) | UTA @ POR | draftkings | 24.00 | 21.37 | 13.34 | 7.5% | 3.9% | 4.7% | +12.3% | +79.9% | 0.1% |
 | Scoot Henderson PRA over 29.5 (30+) | UTA @ POR | draftkings | 9.50 | 8.50 | 5.35 | 18.7% | 9.8% | 11.8% | +11.8% | +77.4% | 0.4% |
 | Donovan Clingan REB over 19.5 (20+) | UTA @ POR | draftkings | 15.40 | 13.85 | 8.82 | 11.3% | 6.1% | 7.2% | +11.2% | +74.6% | 0.2% |
@@ -37,12 +39,12 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Scoot Henderson PRA over 34.5 (35+) | UTA @ POR | draftkings | 19.60 | 17.83 | 11.60 | 8.6% | 4.8% | 5.6% | +9.9% | +68.9% | 0.1% |
 | Jrue Holiday PA over 24.5 (25+) | UTA @ POR | draftkings | 4.66 | 4.29 | 2.86 | 35.0% | 20.1% | 23.3% | +8.6% | +62.9% | 0.6% |
 | Donovan Clingan REB over 17.5 (18+) | UTA @ POR | draftkings | 8.20 | 7.59 | 5.12 | 19.5% | 11.4% | 13.2% | +8.0% | +60.3% | 0.3% |
+| Keyonte George PRA over 44.5 (45+) | UTA @ POR | draftkings | 12.20 | 11.30 | 7.62 | 13.1% | 7.7% | 8.8% | +8.0% | +60.1% | 0.2% |
 | Scoot Henderson PA over 29.5 (30+) | UTA @ POR | draftkings | 16.20 | 15.13 | 10.39 | 9.6% | 5.8% | 6.6% | +7.1% | +55.9% | 0.1% |
 | Jrue Holiday PTS over 24.5 (25+) | UTA @ POR | draftkings | 11.60 | 10.83 | 7.45 | 13.4% | 8.1% | 9.2% | +7.0% | +55.7% | 0.2% |
-| Keyonte George PRA over 44.5 (45+) | UTA @ POR | draftkings | 11.80 | 11.05 | 7.62 | 13.1% | 7.9% | 9.0% | +6.8% | +54.8% | 0.2% |
+| Keyonte George PRA over 49.5 (50+) | UTA @ POR | draftkings | 23.00 | 21.55 | 14.94 | 6.7% | 4.1% | 4.6% | +6.7% | +54.0% | 0.1% |
 | Scoot Henderson PR over 29.5 (30+) | UTA @ POR | draftkings | 15.00 | 14.10 | 9.85 | 10.2% | 6.2% | 7.1% | +6.3% | +52.3% | 0.1% |
 | Donovan Clingan PRA over 34.5 (35+) | UTA @ POR | draftkings | 5.32 | 5.01 | 3.50 | 28.6% | 17.6% | 20.0% | +6.2% | +52.1% | 0.4% |
-| Scoot Henderson PA over 24.5 (25+) | UTA @ POR | draftkings | 6.89 | 6.51 | 4.60 | 21.8% | 13.6% | 15.3% | +5.8% | +49.8% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -56,8 +58,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jrue Holiday AST over 5.5 (6+) | UTA @ POR | draftkings | 3.19 | 2.97 | 2.03 | 49.2% | 29.3% | 33.6% | +7.3% | +56.9% | 0.8% |
-| Scoot Henderson AST over 3.5 (4+) | UTA @ POR | draftkings | 3.77 | 3.55 | 2.49 | 40.2% | 24.8% | 28.1% | +6.1% | +51.5% | 0.5% |
+| Jrue Holiday AST over 5.5 (6+) | UTA @ POR | draftkings | 3.12 | 2.93 | 2.03 | 49.2% | 29.9% | 34.2% | +6.5% | +53.5% | 0.8% |
 
 ## Projections
 
