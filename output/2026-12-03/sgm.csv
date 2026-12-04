@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-UTA @ POR,Brice Sensabaugh pts under 15.5 + POR win,2,0.4141,0.4185,2.39,2.51,2.45,0.0268,1.052,2.10-2.50
-UTA @ POR,Jusuf Nurkic ast under 6.5 + POR win,2,0.5227,0.4194,2.38,2.5,2.43,0.0197,1.029,2.10-2.50
-UTA @ POR,Darryn Peterson pts under 18.5 + POR win,2,0.4792,0.4379,2.28,2.4,2.3,0.0089,1.045,2.10-2.50
-UTA @ POR,Jusuf Nurkic 9+ pts + Brice Sensabaugh 10+ pr,2,0.5769,0.4774,2.09,2.2,2.05,-0.0213,1.004,1.85-2.10
-UTA @ POR,Jusuf Nurkic 9+ pts + Scoot Henderson 10+ pra,2,0.5709,0.474,2.11,2.22,2.06,-0.0259,1.001,1.85-2.10
-UTA @ POR,Keyonte George 21+ pts + Brice Sensabaugh 10+ pr,2,0.509,0.4603,2.17,2.28,2.1,-0.0333,1.005,1.85-2.10
-UTA @ POR,Scoot Henderson 5+ ra + Brice Sensabaugh 10+ pr,2,0.6568,0.5203,1.92,2.02,1.81,-0.0577,1.002,1.65-1.85
-UTA @ POR,POR win + Jusuf Nurkic 6+ reb,2,0.6166,0.5943,1.68,1.77,1.56,-0.0714,0.999,1.50-1.65
-UTA @ POR,POR win + Sidy Cissoko 5+ pa + Ja Morant 4+ ast,3,0.6304,0.5745,1.74,1.83,1.56,-0.1012,1.018,1.50-1.65
-UTA @ POR,POR win + Sidy Cissoko 5+ pa + Scoot Henderson 10+ pr,3,0.615,0.5632,1.78,1.86,1.6,-0.1012,1.019,1.50-1.65
-UTA @ POR,POR win + Sidy Cissoko 5+ pa + Jusuf Nurkic 6+ reb,3,0.5762,0.5132,1.95,2.05,1.75,-0.1015,1.011,1.65-1.85
-UTA @ POR,POR win + Jusuf Nurkic 6+ reb + Ja Morant 4+ ast,3,0.5606,0.5134,1.95,2.05,1.74,-0.1087,1.011,1.65-1.85
+UTA @ POR,Brice Sensabaugh pts under 15.5 + POR win,2,0.4773,0.4282,2.34,2.45,2.45,0.0507,1.037,2.10-2.50
+UTA @ POR,Toumani Camara 12+ pts + POR win,2,0.4826,0.4278,2.34,2.45,2.41,0.0309,1.036,2.10-2.50
+UTA @ POR,Darryn Peterson pts under 18.5 + POR win,2,0.4652,0.4364,2.29,2.41,2.32,0.0132,1.051,2.10-2.50
+UTA @ POR,Brice Sensabaugh pts under 15.5 + Scoot Henderson 10+ pra,2,0.5986,0.4822,2.07,2.18,2.06,-0.0074,1.0,1.85-2.10
+UTA @ POR,Brice Sensabaugh pts under 15.5 + Jrue Holiday 10+ pa,2,0.5955,0.4823,2.07,2.18,2.05,-0.0108,0.998,1.85-2.10
+UTA @ POR,Scoot Henderson 5+ ra + Sidy Cissoko 5+ pa,2,0.7146,0.506,1.98,2.07,1.93,-0.0208,1.002,1.85-2.10
+UTA @ POR,Scoot Henderson 5+ ra + Jrue Holiday 10+ pa,2,0.7258,0.5338,1.87,1.97,1.81,-0.0329,1.001,1.65-1.85
+UTA @ POR,POR win + Jrue Holiday 10+ pts,2,0.6395,0.6005,1.67,1.75,1.58,-0.0483,1.015,1.50-1.65
+UTA @ POR,POR win + Donovan Clingan 10+ pa,2,0.6528,0.6238,1.6,1.68,1.51,-0.0563,1.013,1.50-1.65
+UTA @ POR,POR win + Scoot Henderson 1+ 3pm,2,0.6385,0.6199,1.61,1.69,1.51,-0.0645,1.009,1.50-1.65
+UTA @ POR,POR win + Sidy Cissoko 5+ pa + Jrue Holiday 10+ pts,3,0.6119,0.5184,1.93,2.03,1.78,-0.0782,1.021,1.65-1.85
+UTA @ POR,POR win + Jrue Holiday 10+ pts + Scoot Henderson 10+ pa,3,0.5957,0.5121,1.95,2.05,1.8,-0.0788,1.025,1.65-1.85
