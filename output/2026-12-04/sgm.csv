@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ ATL,LeBron James ast under 7.5 + Kentavious Caldwell-Pope 5+ pr,2,0.57,0.4058,2.46,2.59,2.39,-0.0309,0.998,2.10-2.50
-PHI @ ATL,LeBron James ra under 15.5 + Kentavious Caldwell-Pope 5+ pr,2,0.5959,0.4283,2.33,2.45,2.26,-0.0326,0.999,2.10-2.50
-PHI @ ATL,LeBron James ast under 7.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6125,0.4534,2.21,2.32,2.11,-0.0428,0.998,2.10-2.50
-PHI @ ATL,LeBron James ra under 15.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6397,0.478,2.09,2.2,2.0,-0.0455,0.998,1.85-2.10
-PHI @ ATL,VJ Edgecombe reb under 6.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6194,0.4745,2.11,2.21,2.0,-0.0525,1.0,1.85-2.10
-PHI @ ATL,Aaron Wiggins 11+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.5813,0.4612,2.17,2.28,2.04,-0.0577,1.006,1.85-2.10
+PHI @ ATL,LeBron James ast under 7.5 + Kentavious Caldwell-Pope 5+ pr,2,0.57,0.4033,2.48,2.6,2.41,-0.0288,0.998,2.10-2.50
+PHI @ ATL,LeBron James ra under 15.5 + Kentavious Caldwell-Pope 5+ pr,2,0.5959,0.4256,2.35,2.47,2.28,-0.0305,0.999,2.10-2.50
+PHI @ ATL,LeBron James pra under 34.5 + Kentavious Caldwell-Pope 5+ pr,2,0.5619,0.4086,2.45,2.57,2.35,-0.041,0.995,2.10-2.50
+PHI @ ATL,LeBron James ra under 15.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6397,0.4766,2.1,2.2,2.0,-0.0446,0.998,1.85-2.10
+PHI @ ATL,LeBron James pra under 34.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6048,0.4587,2.18,2.29,2.07,-0.0526,0.997,1.85-2.10
+PHI @ ATL,Aaron Wiggins 11+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.5813,0.4598,2.17,2.28,2.05,-0.0568,1.006,1.85-2.10
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pr + Aaron Wiggins 10+ pr,2,0.7301,0.5725,1.75,1.83,1.65,-0.0581,1.002,1.50-1.65
 PHI @ ATL,Kentavious Caldwell-Pope 3pm under 1.5 + Aaron Wiggins 10+ pr,2,0.6585,0.5116,1.95,2.05,1.84,-0.0591,0.998,1.65-1.85
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pr + Aaron Wiggins 10+ pr,2,0.7301,0.5761,1.74,1.82,1.63,-0.0602,1.002,1.50-1.65
 PHI @ ATL,LeBron James ra under 15.5 + Dyson Daniels 4+ reb,2,0.6523,0.5225,1.91,2.01,1.79,-0.0652,0.998,1.65-1.85
-PHI @ ATL,LeBron James ra under 15.5 + VJ Edgecombe 10+ pr,2,0.6493,0.5239,1.91,2.0,1.78,-0.0685,0.997,1.65-1.85
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pts + VJ Edgecombe 10+ pr,2,0.6104,0.5085,1.97,2.07,1.84,-0.0653,1.005,1.65-1.85
 PHI @ ATL,Kentavious Caldwell-Pope 3pm under 1.5 + Anfernee Simons 5+ pr,2,0.7143,0.5791,1.73,1.81,1.61,-0.0697,0.999,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 3pm under 1.5 + Dyson Daniels 4+ reb,2,0.7419,0.6149,1.63,1.71,1.5,-0.0754,1.0,1.50-1.65
-SAS @ DAL,Kyrie Irving 3pm under 3.5 + Daniel Gafford 10+ pr,2,0.648,0.4928,2.03,2.13,1.92,-0.0537,0.996,1.85-2.10
-SAS @ DAL,Dylan Harper pa under 22.5 + Daniel Gafford 10+ pr,2,0.5694,0.4308,2.32,2.44,2.19,-0.0556,0.992,2.10-2.50
-SAS @ DAL,Dylan Harper ast under 4.5 + Daniel Gafford 10+ pr,2,0.5369,0.4136,2.42,2.54,2.28,-0.0559,0.998,2.10-2.50
-SAS @ DAL,Victor Wembanyama pts under 30.5 + Daniel Gafford 10+ pr,2,0.5546,0.4274,2.34,2.46,2.21,-0.056,0.998,2.10-2.50
-SAS @ DAL,Dylan Harper pa under 22.5 + P.J. Washington 4+ reb,2,0.577,0.4506,2.22,2.33,2.09,-0.0591,0.998,1.85-2.10
-SAS @ DAL,Dylan Harper pa under 22.5 + Daniel Gafford 5+ pa,2,0.6115,0.4764,2.1,2.2,1.97,-0.0595,0.996,1.85-2.10
-SAS @ DAL,Kyrie Irving 3pm under 3.5 + Daniel Gafford 10+ pra,2,0.6835,0.5341,1.87,1.97,1.76,-0.0598,0.997,1.65-1.85
-SAS @ DAL,Kyrie Irving 3pm under 3.5 + P.J. Washington 4+ reb,2,0.6543,0.5135,1.95,2.04,1.83,-0.0607,0.998,1.65-1.85
-SAS @ DAL,Kyrie Irving 3pm under 3.5 + Stephon Castle 4+ ast,2,0.6551,0.5144,1.94,2.04,1.83,-0.0607,0.998,1.65-1.85
-SAS @ DAL,Daniel Gafford 10+ pra + Stephon Castle 4+ ast + Devin Vassell 10+ pa,3,0.6363,0.5556,1.8,1.89,1.54,-0.1439,1.009,1.50-1.65
-SAS @ DAL,Daniel Gafford 10+ pr + Cooper Flagg 4+ reb + Devin Vassell 10+ pa,3,0.6097,0.5279,1.89,1.99,1.62,-0.1445,1.005,1.50-1.65
-SAS @ DAL,P.J. Washington 4+ reb + Stephon Castle 4+ ast + Devin Vassell 10+ pa,3,0.6083,0.5335,1.87,1.97,1.6,-0.1459,1.007,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pr + Luguentz Dort 10+ pra,2,0.7072,0.5829,1.72,1.8,1.59,-0.0741,1.0,1.50-1.65
+SAS @ DAL,Kyrie Irving 3pm under 3.5 + Daniel Gafford 10+ pr,2,0.648,0.4861,2.06,2.16,1.96,-0.0496,0.996,1.85-2.10
+SAS @ DAL,Daniel Gafford 15+ pr + P.J. Washington 10+ pa,2,0.4926,0.3883,2.58,2.7,2.45,-0.0496,1.011,2.10-2.50
+SAS @ DAL,Dylan Harper ast under 4.5 + Daniel Gafford 10+ pr,2,0.5369,0.408,2.45,2.57,2.32,-0.0518,0.998,2.10-2.50
+SAS @ DAL,Victor Wembanyama pts under 30.5 + Daniel Gafford 10+ pr,2,0.5546,0.4216,2.37,2.49,2.25,-0.0519,0.998,2.10-2.50
+SAS @ DAL,Daniel Gafford 15+ pr + P.J. Washington 10+ pr,2,0.5765,0.4548,2.2,2.31,2.07,-0.0564,1.004,1.85-2.10
+SAS @ DAL,Kyrie Irving 3pm under 3.5 + Daniel Gafford 10+ pra,2,0.6835,0.5311,1.88,1.98,1.77,-0.0582,0.997,1.65-1.85
+SAS @ DAL,Kyrie Irving 3pm under 3.5 + Stephon Castle 4+ ast,2,0.6551,0.5117,1.95,2.05,1.84,-0.0592,0.998,1.65-1.85
+SAS @ DAL,Kyrie Irving 3pm under 3.5 + Daniel Gafford 5+ pa,2,0.693,0.5377,1.86,1.95,1.75,-0.0592,0.996,1.65-1.85
+SAS @ DAL,Dylan Harper pts under 17.5 + Daniel Gafford 5+ pa,2,0.5883,0.4599,2.17,2.28,2.04,-0.0596,0.998,1.85-2.10
+SAS @ DAL,Daniel Gafford 10+ pr + Stephon Castle 4+ ast + P.J. Washington 4+ reb,3,0.6831,0.5478,1.83,1.92,1.6,-0.1258,1.004,1.50-1.65
+SAS @ DAL,Daniel Gafford 10+ pr + P.J. Washington 10+ pa + Cooper Flagg 4+ reb,3,0.6409,0.5305,1.89,1.98,1.64,-0.1307,1.008,1.50-1.65
+SAS @ DAL,Daniel Gafford 10+ pr + P.J. Washington 4+ reb + Stephon Castle 1+ 3pm,3,0.6671,0.5553,1.8,1.89,1.56,-0.1349,1.004,1.50-1.65
