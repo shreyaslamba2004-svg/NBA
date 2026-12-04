@@ -1472,15 +1472,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pra,40.5,False,0.3681,0.3862,est,0.3822
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pra,41.5,False,0.3384,0.3559,est,0.3521
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pra,42.5,False,0.3071,0.3238,est,0.3202
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,26.5,False,0.6404,0.6679,est,0.6619
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,27.5,False,0.6009,0.6297,est,0.6234
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,28.5,False,0.562,0.5917,est,0.5853
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,29.5,False,0.5206,0.5509,est,0.5443
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,30.5,True,0.4812,0.5117,book,0.5051
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,31.5,False,0.4428,0.4731,est,0.4665
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,32.5,False,0.4072,0.437,est,0.4305
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,33.5,False,0.3706,0.3995,est,0.3932
-401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,34.5,False,0.3347,0.3624,est,0.3563
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,26.5,False,0.6404,0.6671,est,0.6612
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,27.5,False,0.6009,0.6288,est,0.6227
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,28.5,False,0.562,0.5908,est,0.5845
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,29.5,False,0.5206,0.5499,est,0.5435
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,30.5,True,0.4812,0.5107,book,0.5043
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,31.5,False,0.4428,0.4721,est,0.4657
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,32.5,False,0.4072,0.436,est,0.4297
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,33.5,False,0.3706,0.3985,est,0.3924
+401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pr,34.5,False,0.3347,0.3614,est,0.3556
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pa,26.5,False,0.618,0.647,est,0.6407
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pa,27.5,False,0.5786,0.6087,est,0.6022
 401909451,SAS @ DAL,DAL,1642843,Cooper Flagg,pa,28.5,False,0.5403,0.5711,est,0.5644
@@ -1672,15 +1672,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,14.5,False,0.2685,,model only,0.2685
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,15.5,False,0.221,,model only,0.221
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,16.5,False,0.1768,,model only,0.1768
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7836,0.7924,est,0.7905
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7096,0.7203,est,0.7179
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6309,0.643,est,0.6404
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5489,0.5619,est,0.5591
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4722,0.4853,book,0.4824
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.3997,0.4123,est,0.4095
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3316,0.3433,est,0.3408
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2686,0.279,est,0.2767
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.2182,0.2272,est,0.2253
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7836,0.7909,est,0.7893
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7096,0.7185,est,0.7165
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6309,0.641,est,0.6388
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5489,0.5597,est,0.5574
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4722,0.4831,book,0.4807
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.3997,0.4102,est,0.4079
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3316,0.3413,est,0.3392
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2686,0.2773,est,0.2754
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.2182,0.2257,est,0.2241
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,3.5,False,0.8265,,model only,0.8265
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,4.5,False,0.7378,,model only,0.7378
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,5.5,False,0.6446,,model only,0.6446
@@ -1803,15 +1803,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pra,16.5,False,0.2821,0.3335,est,0.3223
 401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pra,17.5,False,0.2341,0.2801,est,0.2701
 401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pra,18.5,False,0.1881,0.2277,est,0.2191
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,8.5,False,0.7477,0.792,est,0.7823
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,9.5,False,0.6731,0.7257,est,0.7142
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,10.5,False,0.6003,0.6586,est,0.6459
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,11.5,False,0.5259,0.5877,est,0.5742
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,12.5,True,0.452,0.5145,book,0.5009
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,13.5,False,0.3828,0.4435,est,0.4302
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,14.5,False,0.3189,0.3756,est,0.3632
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,15.5,False,0.2652,0.3167,est,0.3055
-401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,16.5,False,0.216,0.2614,est,0.2515
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,8.5,False,0.7477,0.7907,est,0.7813
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,9.5,False,0.6731,0.7242,est,0.713
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,10.5,False,0.6003,0.6569,est,0.6445
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,11.5,False,0.5259,0.5858,est,0.5728
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,12.5,True,0.452,0.5126,book,0.4994
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,13.5,False,0.3828,0.4416,est,0.4288
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,14.5,False,0.3189,0.3738,est,0.3619
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,15.5,False,0.2652,0.3151,est,0.3042
+401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pr,16.5,False,0.216,0.2599,est,0.2504
 401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pa,5.5,False,0.7642,0.8068,est,0.7975
 401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pa,6.5,False,0.6754,0.7284,est,0.7168
 401909451,SAS @ DAL,DAL,905211175,Zaccharie Risacher,pa,7.5,False,0.5839,0.6439,est,0.6309
@@ -2003,15 +2003,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pra,32.5,False,0.33,0.3734,est,0.3639
 401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pra,33.5,False,0.2964,0.3375,est,0.3286
 401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pra,34.5,False,0.2659,0.2858,book,0.2815
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,18.5,False,0.629,0.7025,est,0.6865
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,19.5,False,0.5775,0.6557,est,0.6387
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,20.5,False,0.5261,0.6073,est,0.5896
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,21.5,False,0.4768,0.5594,est,0.5414
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,22.5,True,0.4321,0.5145,book,0.4965
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,23.5,False,0.3855,0.4664,est,0.4487
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,24.5,False,0.3417,0.4197,est,0.4027
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,25.5,False,0.3038,0.3781,est,0.3619
-401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,26.5,False,0.2674,0.337,est,0.3218
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,18.5,False,0.629,0.7065,est,0.6896
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,19.5,False,0.5775,0.6599,est,0.642
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,20.5,False,0.5261,0.6118,est,0.5931
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,21.5,False,0.4768,0.5641,est,0.545
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,22.5,True,0.4321,0.5192,book,0.5002
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,23.5,False,0.3855,0.471,est,0.4524
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,24.5,False,0.3417,0.4243,est,0.4063
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,25.5,False,0.3038,0.3825,est,0.3654
+401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pr,26.5,False,0.2674,0.3412,est,0.3251
 401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pa,19.5,False,0.669,0.7003,est,0.6935
 401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pa,20.5,False,0.6178,0.6515,est,0.6441
 401909451,SAS @ DAL,SAS,1642264,Stephon Castle,pa,21.5,False,0.5692,0.6044,est,0.5967
@@ -2070,15 +2070,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pra,18.5,False,0.3911,0.3286,est,0.3422
 401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pra,19.5,False,0.3368,0.279,est,0.2916
 401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pra,20.5,False,0.2878,0.2354,est,0.2468
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,9.5,False,0.8336,0.7944,est,0.803
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,10.5,False,0.7818,0.7342,est,0.7446
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,11.5,False,0.7219,0.6669,est,0.6788
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,12.5,False,0.6583,0.5977,est,0.6109
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,13.5,True,0.5921,0.5282,book,0.5421
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,14.5,False,0.5292,0.4643,est,0.4785
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,15.5,False,0.4663,0.4026,est,0.4165
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,16.5,False,0.4052,0.3445,est,0.3577
-401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,17.5,False,0.3484,0.2919,est,0.3042
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,9.5,False,0.8336,0.7933,est,0.8021
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,10.5,False,0.7818,0.7329,est,0.7436
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,11.5,False,0.7219,0.6653,est,0.6777
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,12.5,False,0.6583,0.5961,est,0.6096
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,13.5,True,0.5921,0.5265,book,0.5408
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,14.5,False,0.5292,0.4626,est,0.4771
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,15.5,False,0.4663,0.4009,est,0.4152
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,16.5,False,0.4052,0.3429,est,0.3565
+401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pr,17.5,False,0.3484,0.2905,est,0.3031
 401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pa,6.5,False,0.8569,0.8198,est,0.8279
 401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pa,7.5,False,0.7968,0.7487,est,0.7592
 401909451,SAS @ DAL,SAS,1630577,Julian Champagnie,pa,8.5,False,0.7307,0.6734,est,0.6859
@@ -2205,15 +2205,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pra,30.5,False,0.2507,0.3784,est,0.3506
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pra,31.5,False,0.2194,0.3383,est,0.3124
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pra,32.5,False,0.1908,0.3003,est,0.2764
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,18.5,False,0.5781,0.705,est,0.6774
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,19.5,False,0.5247,0.6637,book,0.6334
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,20.5,False,0.4756,0.6127,est,0.5828
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,21.5,False,0.4297,0.5679,est,0.5378
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,22.5,True,0.3841,0.521,book,0.4912
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,23.5,False,0.34,0.4732,est,0.4442
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,24.5,False,0.302,0.4248,book,0.398
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,25.5,False,0.265,0.3861,est,0.3597
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,26.5,False,0.2315,0.3444,est,0.3197
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,18.5,False,0.5781,0.7035,est,0.6762
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,19.5,False,0.5247,0.6613,book,0.6315
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,20.5,False,0.4756,0.611,est,0.5815
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,21.5,False,0.4297,0.5661,est,0.5364
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,22.5,True,0.3841,0.5192,book,0.4898
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,23.5,False,0.34,0.4714,est,0.4427
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,24.5,False,0.302,0.4229,book,0.3965
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,25.5,False,0.265,0.3844,est,0.3584
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,26.5,False,0.2315,0.3427,est,0.3185
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pa,18.5,False,0.5362,0.688,est,0.6549
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pa,19.5,False,0.4836,0.6412,est,0.6068
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pa,20.5,False,0.4347,0.5947,est,0.5598
@@ -2270,15 +2270,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,16.5,False,0.3029,,model only,0.3029
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,17.5,False,0.2537,,model only,0.2537
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pra,18.5,False,0.2111,,model only,0.2111
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,7.5,False,0.7782,0.7699,est,0.7717
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,8.5,False,0.7081,0.6981,est,0.7003
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,9.5,False,0.6351,0.624,est,0.6264
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,10.5,False,0.5655,0.5537,est,0.5563
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,11.5,True,0.4917,0.4798,book,0.4824
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,12.5,False,0.4224,0.4109,est,0.4134
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,13.5,False,0.3579,0.347,est,0.3494
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,14.5,False,0.299,0.2892,est,0.2913
-401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,15.5,False,0.2479,0.2391,est,0.241
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,7.5,False,0.7782,0.7707,est,0.7723
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,8.5,False,0.7081,0.699,est,0.701
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,9.5,False,0.6351,0.625,est,0.6272
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,10.5,False,0.5655,0.5548,est,0.5571
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,11.5,True,0.4917,0.4809,book,0.4833
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,12.5,False,0.4224,0.4119,est,0.4142
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,13.5,False,0.3579,0.348,est,0.3502
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,14.5,False,0.299,0.2901,est,0.292
+401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pr,15.5,False,0.2479,0.2399,est,0.2416
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,5.5,False,0.7793,,model only,0.7793
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,6.5,False,0.6956,,model only,0.6956
 401909451,SAS @ DAL,SAS,1629640,Keldon Johnson,pa,7.5,False,0.6086,,model only,0.6086
@@ -2469,15 +2469,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pra,49.5,False,0.301,0.4056,est,0.3828
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pra,50.5,False,0.278,0.3789,est,0.3569
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pra,51.5,False,0.2577,0.3549,est,0.3337
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,38.5,False,0.5052,0.6229,est,0.5972
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,39.5,False,0.4758,0.5948,est,0.5689
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,40.5,False,0.4452,0.5649,est,0.5388
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,41.5,False,0.4167,0.5361,est,0.5101
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,42.5,True,0.3885,0.5068,book,0.481
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.3622,0.4788,est,0.4534
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.3377,0.452,est,0.427
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.3114,0.4224,est,0.3982
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,46.5,False,0.2882,0.3958,est,0.3723
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,38.5,False,0.5052,0.6183,est,0.5936
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,39.5,False,0.4758,0.5901,est,0.5652
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,40.5,False,0.4452,0.5601,est,0.535
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,41.5,False,0.4167,0.5312,est,0.5063
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,42.5,True,0.3885,0.5019,book,0.4772
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.3622,0.4739,est,0.4496
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.3377,0.4471,est,0.4232
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.3114,0.4176,est,0.3945
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,46.5,False,0.2882,0.3911,est,0.3687
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pa,29.5,False,0.5094,0.6202,est,0.5961
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pa,30.5,False,0.477,0.5893,est,0.5648
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pa,31.5,False,0.4434,0.5562,est,0.5316
