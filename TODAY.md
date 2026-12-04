@@ -1,6 +1,6 @@
 # NBA model · Thu 03 Dec 2026 (US date)
 
-Updated **Fri 04 Dec, 01:22 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 04 Dec, 01:37 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-03/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -20,31 +20,31 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jrue Holiday AST over 9.5 (10+) | UTA @ POR | draftkings | 26.00 | 20.62 | 10.68 | 9.4% | 3.6% | 4.9% | +26.2% | +143.4% | 0.3% |
-| Ja Morant PA over 39.5 (40+) | UTA @ POR | draftkings | 17.20 | 13.72 | 7.16 | 14.0% | 5.4% | 7.3% | +25.5% | +140.3% | 0.4% |
-| Jrue Holiday AST over 7.5 (8+) | UTA @ POR | draftkings | 9.40 | 7.69 | 4.16 | 24.0% | 9.9% | 13.0% | +22.3% | +125.8% | 0.7% |
+| Ja Morant PA over 39.5 (40+) | UTA @ POR | draftkings | 17.00 | 13.62 | 7.16 | 14.0% | 5.5% | 7.3% | +24.9% | +137.5% | 0.4% |
+| Jrue Holiday AST over 9.5 (10+) | UTA @ POR | draftkings | 25.00 | 20.16 | 10.68 | 9.4% | 3.7% | 5.0% | +24.1% | +134.1% | 0.2% |
+| Jrue Holiday AST over 7.5 (8+) | UTA @ POR | draftkings | 9.00 | 7.49 | 4.16 | 24.0% | 10.4% | 13.4% | +20.2% | +116.2% | 0.6% |
 | Ja Morant PTS over 34.5 (35+) | UTA @ POR | draftkings | 26.00 | 21.69 | 12.11 | 8.3% | 3.6% | 4.6% | +19.9% | +114.8% | 0.2% |
-| Ja Morant AST over 11.5 (12+) | UTA @ POR | draftkings | 19.00 | 16.21 | 9.37 | 10.7% | 4.9% | 6.2% | +17.3% | +102.8% | 0.2% |
-| Ja Morant PA over 34.5 (35+) | UTA @ POR | draftkings | 8.00 | 6.87 | 4.02 | 24.9% | 11.7% | 14.6% | +16.5% | +99.0% | 0.6% |
-| Jrue Holiday PA over 29.5 (30+) | UTA @ POR | draftkings | 11.00 | 9.50 | 5.61 | 17.8% | 8.5% | 10.5% | +15.8% | +96.0% | 0.4% |
-| Ja Morant PTS over 29.5 (30+) | UTA @ POR | draftkings | 11.60 | 10.14 | 6.12 | 16.4% | 8.1% | 9.9% | +14.4% | +89.6% | 0.3% |
+| Ja Morant PTS over 29.5 (30+) | UTA @ POR | draftkings | 12.00 | 10.36 | 6.12 | 16.4% | 7.8% | 9.7% | +15.8% | +96.2% | 0.4% |
+| Ja Morant PA over 34.5 (35+) | UTA @ POR | draftkings | 7.80 | 6.76 | 4.02 | 24.9% | 12.0% | 14.8% | +15.4% | +94.0% | 0.6% |
+| Jrue Holiday PA over 29.5 (30+) | UTA @ POR | draftkings | 10.80 | 9.39 | 5.61 | 17.8% | 8.6% | 10.7% | +15.0% | +92.4% | 0.4% |
+| Ja Morant AST over 11.5 (12+) | UTA @ POR | draftkings | 18.00 | 15.65 | 9.37 | 10.7% | 5.2% | 6.4% | +15.0% | +92.1% | 0.2% |
+| Donovan Clingan REB over 19.5 (20+) | UTA @ POR | draftkings | 16.40 | 14.43 | 8.82 | 11.3% | 5.7% | 6.9% | +13.6% | +85.9% | 0.2% |
 | Scoot Henderson AST over 5.5 (6+) | UTA @ POR | draftkings | 14.40 | 12.74 | 7.84 | 12.8% | 6.5% | 7.8% | +13.1% | +83.6% | 0.2% |
+| Jrue Holiday PA over 34.5 (35+) | UTA @ POR | draftkings | 23.00 | 20.41 | 12.63 | 7.9% | 4.1% | 4.9% | +12.8% | +82.0% | 0.1% |
 | Ja Morant PR over 39.5 (40+) | UTA @ POR | draftkings | 24.00 | 21.37 | 13.34 | 7.5% | 3.9% | 4.7% | +12.3% | +79.9% | 0.1% |
 | Scoot Henderson PRA over 29.5 (30+) | UTA @ POR | draftkings | 9.50 | 8.50 | 5.35 | 18.7% | 9.8% | 11.8% | +11.8% | +77.4% | 0.4% |
-| Donovan Clingan REB over 19.5 (20+) | UTA @ POR | draftkings | 15.40 | 13.85 | 8.82 | 11.3% | 6.1% | 7.2% | +11.2% | +74.6% | 0.2% |
-| Scoot Henderson REB over 5.5 (6+) | UTA @ POR | draftkings | 12.20 | 10.98 | 7.00 | 14.3% | 7.7% | 9.1% | +11.1% | +74.3% | 0.2% |
-| Jrue Holiday PA over 34.5 (35+) | UTA @ POR | draftkings | 22.00 | 19.80 | 12.63 | 7.9% | 4.2% | 5.1% | +11.0% | +74.1% | 0.1% |
-| Ja Morant AST over 9.5 (10+) | UTA @ POR | draftkings | 7.20 | 6.51 | 4.20 | 23.8% | 13.0% | 15.3% | +10.5% | +71.6% | 0.4% |
-| Donovan Clingan PRA over 39.5 (40+) | UTA @ POR | draftkings | 11.80 | 10.73 | 6.96 | 14.4% | 7.9% | 9.3% | +10.0% | +69.5% | 0.2% |
-| Scoot Henderson PRA over 34.5 (35+) | UTA @ POR | draftkings | 19.60 | 17.83 | 11.60 | 8.6% | 4.8% | 5.6% | +9.9% | +68.9% | 0.1% |
-| Jrue Holiday PA over 24.5 (25+) | UTA @ POR | draftkings | 4.66 | 4.29 | 2.86 | 35.0% | 20.1% | 23.3% | +8.6% | +62.9% | 0.6% |
-| Donovan Clingan REB over 17.5 (18+) | UTA @ POR | draftkings | 8.20 | 7.59 | 5.12 | 19.5% | 11.4% | 13.2% | +8.0% | +60.3% | 0.3% |
-| Keyonte George PRA over 44.5 (45+) | UTA @ POR | draftkings | 12.20 | 11.30 | 7.62 | 13.1% | 7.7% | 8.8% | +8.0% | +60.1% | 0.2% |
+| Scoot Henderson REB over 5.5 (6+) | UTA @ POR | draftkings | 12.40 | 11.10 | 7.00 | 14.3% | 7.5% | 9.0% | +11.7% | +77.2% | 0.3% |
+| Donovan Clingan PRA over 39.5 (40+) | UTA @ POR | draftkings | 12.20 | 10.96 | 6.96 | 14.4% | 7.7% | 9.1% | +11.3% | +75.2% | 0.2% |
+| Scoot Henderson PRA over 34.5 (35+) | UTA @ POR | draftkings | 20.00 | 18.08 | 11.60 | 8.6% | 4.7% | 5.5% | +10.7% | +72.4% | 0.1% |
+| Ja Morant AST over 9.5 (10+) | UTA @ POR | draftkings | 7.00 | 6.39 | 4.20 | 23.8% | 13.4% | 15.6% | +9.5% | +66.9% | 0.4% |
+| Donovan Clingan REB over 17.5 (18+) | UTA @ POR | draftkings | 8.40 | 7.72 | 5.12 | 19.5% | 11.1% | 13.0% | +8.9% | +64.2% | 0.3% |
+| Jrue Holiday PA over 24.5 (25+) | UTA @ POR | draftkings | 4.55 | 4.22 | 2.86 | 35.0% | 20.5% | 23.7% | +7.8% | +59.1% | 0.5% |
+| Donovan Clingan PRA over 44.5 (45+) | UTA @ POR | draftkings | 24.00 | 22.37 | 15.31 | 6.5% | 3.9% | 4.5% | +7.3% | +56.8% | 0.1% |
 | Scoot Henderson PA over 29.5 (30+) | UTA @ POR | draftkings | 16.20 | 15.13 | 10.39 | 9.6% | 5.8% | 6.6% | +7.1% | +55.9% | 0.1% |
 | Jrue Holiday PTS over 24.5 (25+) | UTA @ POR | draftkings | 11.60 | 10.83 | 7.45 | 13.4% | 8.1% | 9.2% | +7.0% | +55.7% | 0.2% |
-| Keyonte George PRA over 49.5 (50+) | UTA @ POR | draftkings | 23.00 | 21.55 | 14.94 | 6.7% | 4.1% | 4.6% | +6.7% | +54.0% | 0.1% |
-| Scoot Henderson PR over 29.5 (30+) | UTA @ POR | draftkings | 15.00 | 14.10 | 9.85 | 10.2% | 6.2% | 7.1% | +6.3% | +52.3% | 0.1% |
-| Donovan Clingan PRA over 34.5 (35+) | UTA @ POR | draftkings | 5.32 | 5.01 | 3.50 | 28.6% | 17.6% | 20.0% | +6.2% | +52.1% | 0.4% |
+| Donovan Clingan PRA over 34.5 (35+) | UTA @ POR | draftkings | 5.41 | 5.07 | 3.50 | 28.6% | 17.3% | 19.7% | +6.8% | +54.6% | 0.4% |
+| Keyonte George PRA over 44.5 (45+) | UTA @ POR | draftkings | 11.60 | 10.92 | 7.62 | 13.1% | 8.1% | 9.2% | +6.3% | +52.2% | 0.1% |
+| Scoot Henderson PA over 24.5 (25+) | UTA @ POR | draftkings | 6.89 | 6.51 | 4.60 | 21.8% | 13.6% | 15.3% | +5.8% | +49.8% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -58,7 +58,8 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jrue Holiday AST over 5.5 (6+) | UTA @ POR | draftkings | 3.12 | 2.93 | 2.03 | 49.2% | 29.9% | 34.2% | +6.5% | +53.5% | 0.8% |
+| Jrue Holiday AST over 5.5 (6+) | UTA @ POR | draftkings | 3.13 | 2.94 | 2.03 | 49.2% | 29.9% | 34.1% | +6.7% | +54.0% | 0.8% |
+| Scoot Henderson REB over 3.5 (4+) | UTA @ POR | draftkings | 3.44 | 3.27 | 2.33 | 42.9% | 27.2% | 30.6% | +5.3% | +47.7% | 0.5% |
 
 ## Projections
 
@@ -77,10 +78,10 @@ Out: Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe (POR), Robert Willia
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jrue Holiday PTS over 14.5 (15+) | UTA @ POR | draftkings | 2.10 | 2.01 | 1.78 | 56.3% | 47.8% | 49.7% | +4.3% | +18.1% | 1.0% |
 | Brice Sensabaugh PTS under 15.5 | UTA @ POR | tab | 1.95 | 1.88 | 1.62 | 61.7% | 51.0% | 53.3% | +4.1% | +20.4% | 1.1% |
+| Jrue Holiday PTS over 14.5 (15+) | UTA @ POR | draftkings | 2.07 | 2.01 | 1.78 | 56.3% | 47.8% | 49.7% | +2.8% | +16.4% | 0.7% |
+| Toumani Camara PTS over 11.5 (12+) | UTA @ POR | betright | 1.92 | 1.88 | 1.60 | 62.4% | 50.7% | 53.2% | +2.1% | +19.7% | 0.6% |
 | Keyonte George PTS over 20.5 (21+) | UTA @ POR | pointsbetau | 2.00 | 1.96 | 1.84 | 54.5% | 50.0% | 51.0% | +2.0% | +9.0% | 0.5% |
-| Toumani Camara PTS over 11.5 (12+) | UTA @ POR | betright | 1.92 | 1.88 | 1.60 | 62.4% | 50.5% | 53.1% | +1.8% | +19.7% | 0.5% |
 | Jusuf Nurkic PTS over 8.5 (9+) | UTA @ POR | pointsbetau | 1.95 | 1.93 | 1.75 | 57.1% | 50.4% | 51.9% | +1.3% | +11.5% | 0.3% |
 | Scoot Henderson PTS over 13.5 (14+) | UTA @ POR | pointsbetau | 2.00 | 1.98 | 1.71 | 58.6% | 48.4% | 50.6% | +1.2% | +17.2% | 0.3% |
 
@@ -89,9 +90,9 @@ Out: Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe (POR), Robert Willia
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Keyonte George | 99% | 36.5<br><sub>26,33,38,39,40</sub> | 22.7<br><sub>15,14,25,32,18</sub> | 20.5 · 20.5<br><sub>o 51% · u 49%</sub> | 4.0<br><sub>5,4,4,3,4</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 6.1<br><sub>7,2,4,5,5</sub> | 5.5<br><sub>o 48% · u 52%</sub> | 2.6<br><sub>2,2,5,7,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.2 | 0.2 | 3.4 | 32.8 |
-| Darryn Peterson | 99% | 34.6<br><sub>25,29,34,33,40</sub> | 17.7<br><sub>6,13,20,19,19</sub> | 18.5 · 18.5<br><sub>o 46% · u 54%</sub> | 4.7<br><sub>3,6,5,3,5</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>5,5,3,2,4</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.8<br><sub>0,0,1,2,2</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.3 | 0.7 | 2.4 | 26.4 |
-| Ace Bailey | 99% | 32.9<br><sub>33,33,24,34,34</sub> | 15.1<br><sub>16,18,8,18,26</sub> | 13.5 · 14.5<br><sub>o 48% · u 52%</sub> | 5.3<br><sub>5,5,3,6,6</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 1.9<br><sub>2,1,1,3,0</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.9<br><sub>3,1,1,4,3</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.2 | 0.9 | 1.9 | 22.4 |
-| Brice Sensabaugh | 99% | 26.8<br><sub>17,17,20,26,34</sub> | 14.4<br><sub>10,6,12,12,18</sub> | 15.5 · 14.5<br><sub>o 47% · u 53%</sub> | 4.2<br><sub>3,4,4,1,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>2,1,3,3,6</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>2,0,2,2,4</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.8 | 0.3 | 1.8 | 21.0 |
+| Darryn Peterson | 99% | 34.6<br><sub>25,29,34,33,40</sub> | 17.7<br><sub>6,13,20,19,19</sub> | 18.5 · 18.5<br><sub>o 46% · u 54%</sub> | 4.7<br><sub>3,6,5,3,5</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>5,5,3,2,4</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.8<br><sub>0,0,1,2,2</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 1.3 | 0.7 | 2.4 | 26.4 |
+| Ace Bailey | 99% | 32.9<br><sub>33,33,24,34,34</sub> | 15.1<br><sub>16,18,8,18,26</sub> | 14.5 · 14.5<br><sub>o 53% · u 47%</sub> | 5.3<br><sub>5,5,3,6,6</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 1.9<br><sub>2,1,1,3,0</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.9<br><sub>3,1,1,4,3</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.2 | 0.9 | 1.9 | 22.4 |
+| Brice Sensabaugh | 99% | 26.8<br><sub>17,17,20,26,34</sub> | 14.4<br><sub>10,6,12,12,18</sub> | 15.5 · 14.5<br><sub>o 47% · u 53%</sub> | 4.2<br><sub>3,4,4,1,4</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 2.4<br><sub>2,1,3,3,6</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>2,0,2,2,4</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.8 | 0.3 | 1.8 | 21.0 |
 | Jaxson Hayes | 91% | 25.0<br><sub>12,-,22,20,28</sub> | 8.8<br><sub>8,-,12,1,6</sub> | 8.5 · 7.5<br><sub>o 47% · u 53%</sub> | 6.7<br><sub>3,-,5,6,10</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 1.4<br><sub>1,-,1,2,3</sub> |  | 0.0<br><sub>0,-,0,0,0</sub> |  | 0.9 | 1.0 | 1.1 | 16.9 |
 | Jusuf Nurkic | 88% | 23.2<br><sub>-,-,18,21,20</sub> | 10.1<br><sub>-,-,5,10,9</sub> | 8.5 · 8.5<br><sub>o 52% · u 48%</sub> | 8.8<br><sub>-,-,6,13,7</sub> | 8.5<br><sub>o 46% · u 54%</sub> | 5.2<br><sub>-,-,11,13,9</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 0.7<br><sub>-,-,1,2,1</sub> |  | 1.1 | 0.6 | 2.0 | 24.1 |
 | Mo Bamba | 72% | 18.5<br><sub>23,29,-,4,-</sub> | 6.1<br><sub>6,6,-,2,-</sub> |  | 6.1<br><sub>10,7,-,2,-</sub> |  | 0.9<br><sub>1,2,-,0,-</sub> |  | 0.4<br><sub>0,0,-,0,-</sub> |  | 0.4 | 1.2 | 0.8 | 13.1 |
@@ -107,9 +108,9 @@ Out: Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe (POR), Robert Willia
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Toumani Camara | 99% | 33.7<br><sub>29,31,31,33,38</sub> | 14.0<br><sub>5,8,20,6,26</sub> | 11.5 · 11.5<br><sub>o 53% · u 47%</sub> | 5.0<br><sub>5,4,8,5,4</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 1.9<br><sub>3,2,2,1,0</sub> |  | 2.5<br><sub>1,1,4,0,6</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.3 | 0.6 | 1.2 | 21.0 |
-| Deni Avdija | 88% | 32.7<br><sub>30,36,37,15,35</sub> | 25.3<br><sub>31,33,26,7,20</sub> | 24.5 · 24.5<br><sub>o 49% · u 51%</sub> | 7.2<br><sub>3,12,7,7,15</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 6.0<br><sub>7,7,7,0,7</sub> | 5.5<br><sub>o 50% · u 50%</sub> | 2.1<br><sub>5,5,0,0,0</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.0 | 0.6 | 3.2 | 38.5 |
-| Jrue Holiday | 99% | 31.9<br><sub>28,32,34,34,30</sub> | 16.5<br><sub>18,11,12,20,10</sub> | 13.5 · 13.5<br><sub>o 53% · u 47%</sub> | 4.5<br><sub>2,6,4,3,3</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 5.7<br><sub>5,7,6,0,8</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 2.5<br><sub>4,3,2,2,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.4 | 0.3 | 2.2 | 26.8 |
-| Donovan Clingan | 99% | 31.5<br><sub>29,21,31,36,35</sub> | 13.7<br><sub>15,5,10,11,17</sub> | 11.5 · 11.5<br><sub>o 53% · u 47%</sub> | 13.5<br><sub>18,8,12,13,13</sub> | 11.5<br><sub>o 56% · u 44%</sub> | 2.7<br><sub>5,2,2,2,3</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.2<br><sub>1,0,1,2,0</sub> |  | 0.8 | 2.6 | 1.4 | 30.0 |
+| Deni Avdija | 88% | 32.7<br><sub>30,36,37,15,35</sub> | 25.3<br><sub>31,33,26,7,20</sub> | 24.5 · 24.5<br><sub>o 49% · u 51%</sub> | 7.2<br><sub>3,12,7,7,15</sub> | 7.5<br><sub>o 46% · u 54%</sub> | 6.0<br><sub>7,7,7,0,7</sub> | 5.5<br><sub>o 50% · u 50%</sub> | 2.1<br><sub>5,5,0,0,0</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.0 | 0.6 | 3.2 | 38.5 |
+| Jrue Holiday | 99% | 31.9<br><sub>28,32,34,34,30</sub> | 16.5<br><sub>18,11,12,20,10</sub> | 13.5 · 13.5<br><sub>o 54% · u 46%</sub> | 4.5<br><sub>2,6,4,3,3</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 5.7<br><sub>5,7,6,0,8</sub> | 4.5<br><sub>o 50% · u 50%</sub> | 2.5<br><sub>4,3,2,2,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.4 | 0.3 | 2.2 | 26.8 |
+| Donovan Clingan | 99% | 31.5<br><sub>29,21,31,36,35</sub> | 13.7<br><sub>15,5,10,11,17</sub> | 11.5 · 11.5<br><sub>o 53% · u 47%</sub> | 13.5<br><sub>18,8,12,13,13</sub> | 11.5<br><sub>o 55% · u 45%</sub> | 2.7<br><sub>5,2,2,2,3</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 1.2<br><sub>1,0,1,2,0</sub> |  | 0.8 | 2.6 | 1.4 | 30.0 |
 | Sidy Cissoko | 99% | 30.2<br><sub>24,30,30,36,25</sub> | 9.9<br><sub>5,16,4,18,4</sub> | 7.5 · 7.5<br><sub>o 52% · u 48%</sub> | 4.1<br><sub>4,4,3,6,3</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 2.1<br><sub>0,2,2,0,1</sub> |  | 1.4<br><sub>1,4,0,2,0</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 1.1 | 0.6 | 1.1 | 16.0 |
 | Scoot Henderson | 99% | 29.8<br><sub>26,23,31,34,28</sub> | 15.9<br><sub>17,10,18,20,11</sub> | 13.5 · 13.5<br><sub>o 51% · u 49%</sub> | 3.4<br><sub>3,5,6,5,3</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 3.2<br><sub>3,1,7,4,2</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.9<br><sub>3,1,2,2,0</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.3 | 2.0 | 22.5 |
 | Ja Morant | 58% | 29.4<br><sub>-,-,-,28,29</sub> | 21.0<br><sub>-,-,-,24,12</sub> | 17.5 · 17.5<br><sub>o 54% · u 46%</sub> | 3.6<br><sub>-,-,-,3,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 7.3<br><sub>-,-,-,10,3</sub> | 6.5<br><sub>o 47% · u 53%</sub> | 1.5<br><sub>-,-,-,2,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.1 | 0.4 | 3.3 | 31.9 |
