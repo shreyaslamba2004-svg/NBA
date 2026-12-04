@@ -3,13 +3,13 @@ CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pa,2,0.5128,0.4406,2.27,2.
 CLE @ CHI,Peyton Watson pts under 11.5 + Sam Merrill 5+ pa,2,0.4799,0.421,2.38,2.49,2.29,-0.0359,0.998,2.10-2.50
 CLE @ CHI,Jalen Smith pts under 15.5 + Sam Merrill 5+ pra,2,0.5472,0.4787,2.09,2.19,2.01,-0.0363,1.0,1.85-2.10
 CLE @ CHI,Peyton Watson pts under 11.5 + Sam Merrill 5+ pra,2,0.5122,0.4575,2.19,2.29,2.1,-0.0392,1.0,1.85-2.10
-CLE @ CHI,Jalen Smith pts under 15.5 + Isaac Okoro 5+ pr,2,0.5464,0.4829,2.07,2.17,1.99,-0.041,0.998,1.85-2.10
-CLE @ CHI,game over 236.5 + Isaac Okoro 10+ pra,2,0.4662,0.4,2.5,2.63,2.39,-0.0425,1.04,2.10-2.50
-CLE @ CHI,Donovan Mitchell pts under 28.5 + Josh Giddey 10+ pr,2,0.6192,0.5151,1.94,2.04,1.83,-0.0592,1.0,1.65-1.85
+CLE @ CHI,Jalen Smith pts under 15.5 + Isaac Okoro 5+ pr,2,0.5464,0.4824,2.07,2.18,1.99,-0.0408,0.998,1.85-2.10
+CLE @ CHI,game over 236.5 + Josh Giddey 15+ pr,2,0.4716,0.4048,2.47,2.59,2.37,-0.0419,1.04,2.10-2.50
+CLE @ CHI,Donovan Mitchell pts under 28.5 + Josh Giddey 10+ pr,2,0.6192,0.5153,1.94,2.04,1.83,-0.0593,1.0,1.65-1.85
 CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Isaac Okoro 10+ pra,3,0.6261,0.5383,1.86,1.95,1.59,-0.1421,1.006,1.50-1.65
-CLE @ CHI,Sam Merrill 5+ pa + Isaac Okoro 10+ pra + Josh Giddey 15+ pr,3,0.5799,0.5039,1.98,2.08,1.7,-0.1455,1.005,1.65-1.85
+CLE @ CHI,Sam Merrill 5+ pa + Isaac Okoro 10+ pra + Josh Giddey 15+ pr,3,0.5799,0.5024,1.99,2.09,1.7,-0.1448,1.005,1.65-1.85
 CLE @ CHI,Sam Merrill 5+ pa + Matas Buzelis 1+ 3pm + Isaac Okoro 10+ pra,3,0.6541,0.5653,1.77,1.86,1.51,-0.1461,1.003,1.50-1.65
-CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Josh Giddey 15+ pr,3,0.6299,0.5433,1.84,1.93,1.57,-0.1471,1.001,1.50-1.65
+CLE @ CHI,Sam Merrill 5+ pa + Nic Claxton 5+ pa + Josh Giddey 15+ pr,3,0.6299,0.5418,1.85,1.94,1.58,-0.1464,1.001,1.50-1.65
 UTA @ POR,Jrue Holiday 19+ pa + POR win,2,0.5011,0.4188,2.39,2.51,2.42,0.0136,1.037,2.10-2.50
 UTA @ POR,Jrue Holiday 23+ pra + POR win,2,0.5061,0.4206,2.38,2.5,2.4,0.0092,1.033,2.10-2.50
 UTA @ POR,Sidy Cissoko 10+ pa + POR win,2,0.4962,0.4134,2.42,2.54,2.43,0.0051,1.029,2.10-2.50
