@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ ATL,Aaron Wiggins 11+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.5849,0.4492,2.23,2.34,2.21,-0.0062,1.001,2.10-2.50
-PHI @ ATL,Jabari Walker 5+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.6275,0.4281,2.34,2.45,2.31,-0.0121,1.0,2.10-2.50
-PHI @ ATL,Aaron Wiggins 11+ pts + Onyeka Okongwu 10+ pts,2,0.5051,0.4124,2.42,2.55,2.39,-0.0163,1.01,2.10-2.50
-PHI @ ATL,Aaron Wiggins 11+ pts + Dyson Daniels 10+ pr,2,0.6044,0.4968,2.01,2.11,1.96,-0.0252,1.003,1.85-2.10
-PHI @ ATL,Jabari Walker 5+ pts + Aaron Wiggins 5+ pr,2,0.6623,0.4752,2.1,2.21,2.05,-0.027,1.0,1.85-2.10
-PHI @ ATL,Jabari Walker 5+ pts + Dyson Daniels 10+ pr,2,0.6482,0.4733,2.11,2.22,2.05,-0.0314,1.001,1.85-2.10
-PHI @ ATL,LeBron James ast under 7.5 + Dyson Daniels 10+ pr,2,0.6407,0.5258,1.9,2.0,1.76,-0.0721,1.0,1.65-1.85
-PHI @ ATL,Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,2,0.7031,0.6032,1.66,1.74,1.52,-0.0817,1.005,1.50-1.65
-PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.679,0.5851,1.71,1.79,1.57,-0.0837,1.004,1.50-1.65
-PHI @ ATL,Luguentz Dort 10+ pra + Onyeka Okongwu 10+ pts,2,0.663,0.6,1.67,1.75,1.5,-0.0975,1.004,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Luguentz Dort 10+ pra,3,0.657,0.5054,1.98,2.08,1.76,-0.1122,1.006,1.65-1.85
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,3,0.6343,0.4901,2.04,2.14,1.81,-0.1143,1.005,1.65-1.85
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Kentavious Caldwell-Pope 5+ pra,2,0.5935,0.4391,2.28,2.39,2.26,-0.0062,0.998,2.10-2.50
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Kingston Flemings 10+ pra,2,0.5526,0.4142,2.41,2.54,2.4,-0.0066,1.001,2.10-2.50
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Kingston Flemings 5+ pr,2,0.617,0.4634,2.16,2.27,2.14,-0.0085,1.0,2.10-2.50
+PHI @ ATL,Tyrese Maxey pts under 24.5 + Dyson Daniels 10+ pr,2,0.628,0.4889,2.05,2.15,2.01,-0.0187,1.0,1.85-2.10
+PHI @ ATL,VJ Edgecombe pts under 13.5 + Aaron Wiggins 5+ pr,2,0.5824,0.4761,2.1,2.21,2.05,-0.0251,1.001,1.85-2.10
+PHI @ ATL,Aaron Wiggins 11+ pts + Kingston Flemings 5+ pr,2,0.5702,0.4659,2.15,2.25,2.09,-0.0255,1.002,1.85-2.10
+PHI @ ATL,Aaron Wiggins 10+ pr + Kingston Flemings 10+ pra,2,0.7012,0.5971,1.67,1.76,1.54,-0.0808,1.004,1.50-1.65
+PHI @ ATL,Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,2,0.66,0.5813,1.72,1.81,1.57,-0.0896,1.004,1.50-1.65
+PHI @ ATL,Kingston Flemings 10+ pra + Onyeka Okongwu 10+ pts,2,0.6679,0.5955,1.68,1.76,1.52,-0.0942,1.003,1.50-1.65
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Kingston Flemings 10+ pra,3,0.6376,0.4975,2.01,2.11,1.78,-0.1162,1.006,1.65-1.85
+PHI @ ATL,Aaron Wiggins 10+ pr + Kingston Flemings 10+ pra + Anfernee Simons 5+ pa,3,0.6354,0.5036,1.99,2.08,1.75,-0.1199,1.007,1.65-1.85
+PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Aaron Wiggins 10+ pr + Onyeka Okongwu 10+ pts,3,0.5999,0.4842,2.07,2.17,1.81,-0.1251,1.007,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.7314,0.5265,1.9,1.99,1.84,-0.0317,0.998,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5378,1.86,1.95,1.8,-0.0334,0.998,1.65-1.85
 SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 15+ pr,2,0.5316,0.4087,2.45,2.57,2.36,-0.0341,1.015,2.10-2.50
@@ -22,4 +22,4 @@ SAS @ DAL,Daniel Gafford 8+ pts + P.J. Washington 15+ pr,2,0.5081,0.3955,2.53,2.
 SAS @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pa,2,0.644,0.4865,2.06,2.16,1.95,-0.049,0.994,1.85-2.10
 SAS @ DAL,Daniel Gafford 4+ reb + Stephon Castle 4+ ast + P.J. Washington 15+ pr,3,0.6091,0.5254,1.9,2.0,1.63,-0.1438,1.005,1.50-1.65
 SAS @ DAL,Daniel Gafford 4+ reb + Stephon Castle 4+ ast + P.J. Washington 10+ pa,3,0.6251,0.5431,1.84,1.93,1.57,-0.1464,1.004,1.50-1.65
-SAS @ DAL,Daniel Gafford 4+ reb + P.J. Washington 15+ pr + Zaccharie Risacher 5+ pa,3,0.5846,0.5189,1.93,2.02,1.64,-0.1474,1.009,1.50-1.65
+SAS @ DAL,Daniel Gafford 4+ reb + P.J. Washington 15+ pr + Cooper Flagg 4+ ast,3,0.5985,0.5313,1.88,1.98,1.6,-0.1473,1.01,1.50-1.65
