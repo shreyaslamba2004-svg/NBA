@@ -1,36 +1,36 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910089,POR,1630166,Deni Avdija,,,1.0,,,
-401910089,POR,1641739,Toumani Camara,,,1.0,,,
+401910089,POR,1630166,Deni Avdija,Starting,,1.0,,,1.0
+401910089,POR,1641739,Toumani Camara,Starting,,1.0,,,1.0
 401910089,POR,904592435,Branden Carlson,,,1.0,,,
-401910089,POR,1631321,Sidy Cissoko,,,1.0,,,
-401910089,POR,1642270,Donovan Clingan,,,1.0,,,
+401910089,POR,1631321,Sidy Cissoko,Starting,,1.0,,,1.0
+401910089,POR,1642270,Donovan Clingan,Starting,,1.0,,,1.0
 401910089,POR,1642905,Yang Hansen,Out,Hansen (ankle) is listed as out for Thursday's game versus Utah.,0.0,Hansen (ankle) is listed as out for Thursday's game versus Utah.,,
 401910089,POR,1630703,Scoot Henderson,,,1.0,,,
 401910089,POR,201950,Jrue Holiday,,,1.0,,,
 401910089,POR,1643257,Jayson Kent,,,1.0,,,
 401910089,POR,1630249,Vit Krejci,Out,Injury/Illness-LeftAnkleFracture,0.0,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,
 401910089,POR,203081,Damian Lillard,Out,,0.0,Lillard (calf) is listed as out for Thursday's game against Utah.,,
-401910089,POR,1629630,Ja Morant,,,1.0,,,
+401910089,POR,1629630,Ja Morant,Starting,,1.0,,,1.0
 401910089,POR,1630695,Micah Potter,,,1.0,,,
 401910089,POR,1631101,Shaedon Sharpe,Out,,0.0,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,
 401910089,POR,904593043,John Tonje,,,1.0,,,
 401910089,POR,1629057,Robert Williams III,Out,Injury/Illness-GastrointestinalIllness,0.0,Williams (illness) has been ruled out for Thursday's game against the Jazz.,,
 401910089,POR,1642959,Chris Youngblood,Available,,1.0,,,
 401910089,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401910089,UTA,1642846,Ace Bailey,,,1.0,,,
+401910089,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
 401910089,UTA,1628964,Mo Bamba,,,1.0,,,
 401910089,UTA,1641723,Kobe Bufkin,Out,GLeague-Two-Way,0.0,,,
 401910089,UTA,1642268,Isaiah Collier,,,1.0,,,
 401910089,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401910089,UTA,1641718,Keyonte George,,,1.0,,,
+401910089,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
 401910089,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.,,
 401910089,UTA,1629637,Jaxson Hayes,,,1.0,,,
 401910089,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
 401910089,UTA,1628991,Jaren Jackson Jr.,Out,Injury/Illness-RightMCLTear,0.0,"Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",,
 401910089,UTA,1628374,Lauri Markkanen,Out,Injury/Illness-RightHandFracture,0.0,"Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",,
 401910089,UTA,1629004,Svi Mykhailiuk,Out,Injury/Illness-LeftCalfStrain,0.0,Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.,,
-401910089,UTA,203994,Jusuf Nurkic,,,1.0,,,
+401910089,UTA,203994,Jusuf Nurkic,Starting,,1.0,,,1.0
 401910089,UTA,1629006,Josh Okogie,,,1.0,,,
-401910089,UTA,905041955,Darryn Peterson,,,1.0,,,
-401910089,UTA,1641729,Brice Sensabaugh,,,1.0,,,
+401910089,UTA,905041955,Darryn Peterson,Starting,,1.0,,,1.0
+401910089,UTA,1641729,Brice Sensabaugh,Starting,,1.0,,,1.0
 401910089,UTA,1630560,Cam Thomas,,,1.0,,,
