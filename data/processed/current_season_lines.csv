@@ -347,3 +347,5 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910086,2026-12-03,MIA,WAS,DraftKings,-10.5,231.5,-114.0,-106.0,-423,331,-105.0,-115.0,-10.5,232.5,"Brian Forte, Mark Lindsay, Sha'Rae Mitchell"
 401910087,2026-12-03,CHI,CLE,DraftKings,4.5,236.5,-110.0,-110.0,157,-188,-106.0,-114.0,4.5,240.5,"Zach Zarba, Brent Barnaky, Gina Catanzariti"
 401910089,2026-12-03,POR,UTA,DraftKings,-10.5,226.5,-114.0,-106.0,-423,331,-112.0,-108.0,-11.5,224.5,"Jacyn Goble, Phenizee Ransom, Mousa Dagher"
+401909450,2026-12-04,ATL,PHI,DraftKings,1.5,226.5,-105.0,-115.0,-103,-115,-115.0,-105.0,3.5,227.5,"Kevin Cutler, CJ Washington, Tyler Ford"
+401909451,2026-12-04,DAL,SAS,DraftKings,8.5,224.5,-113.0,-107.0,263,-327,-110.0,-110.0,9.5,221.5,"Scott Foster, Sean Corbin, Brandon Adair"
