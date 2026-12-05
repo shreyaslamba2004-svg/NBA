@@ -433,15 +433,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,14.5,False,0.2685,,model only,0.2685
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,15.5,False,0.221,,model only,0.221
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,16.5,False,0.1768,,model only,0.1768
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7836,0.7951,est,0.7926
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7096,0.7236,est,0.7206
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6309,0.6469,est,0.6434
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5489,0.566,est,0.5623
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4722,0.4895,book,0.4857
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.3997,0.4164,est,0.4127
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3316,0.3471,est,0.3437
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2686,0.2824,est,0.2794
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.2182,0.2302,est,0.2276
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7836,0.7937,est,0.7915
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7096,0.7219,est,0.7193
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6309,0.645,est,0.6419
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5489,0.564,est,0.5607
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4722,0.4874,book,0.4841
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.3997,0.4143,est,0.4111
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3316,0.3452,est,0.3422
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2686,0.2807,est,0.2781
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.2182,0.2287,est,0.2264
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,3.5,False,0.8265,,model only,0.8265
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,4.5,False,0.7378,,model only,0.7378
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,5.5,False,0.6446,,model only,0.6446
@@ -966,15 +966,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pra,30.5,False,0.2507,0.364,est,0.3393
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pra,31.5,False,0.2194,0.3247,est,0.3017
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pra,32.5,False,0.1908,0.2875,est,0.2664
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,18.5,False,0.5781,0.6931,est,0.668
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,19.5,False,0.5247,0.6505,book,0.6231
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,20.5,False,0.4756,0.5991,est,0.5722
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,21.5,False,0.4297,0.5539,est,0.5268
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,22.5,True,0.3841,0.5068,book,0.4801
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,23.5,False,0.34,0.4591,est,0.4331
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,24.5,False,0.302,0.4135,book,0.3892
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,25.5,False,0.265,0.3727,est,0.3492
-401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,26.5,False,0.2315,0.3316,est,0.3098
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,18.5,False,0.5781,0.6939,est,0.6687
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,19.5,False,0.5247,0.6573,book,0.6284
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,20.5,False,0.4756,0.6001,est,0.5729
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,21.5,False,0.4297,0.5549,est,0.5276
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,22.5,True,0.3841,0.5078,book,0.4808
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,23.5,False,0.34,0.46,est,0.4339
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,24.5,False,0.302,0.4172,book,0.3921
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,25.5,False,0.265,0.3737,est,0.35
+401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pr,26.5,False,0.2315,0.3325,est,0.3105
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pa,18.5,False,0.5362,0.6705,est,0.6412
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pa,19.5,False,0.4836,0.6225,est,0.5922
 401909451,SAS @ DAL,SAS,1642844,Dylan Harper,pa,20.5,False,0.4347,0.5752,est,0.5446
@@ -1231,15 +1231,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pra,49.5,False,0.301,0.4128,est,0.3884
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pra,50.5,False,0.278,0.3859,est,0.3624
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pra,51.5,False,0.2577,0.3617,est,0.339
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,38.5,False,0.5052,0.6292,est,0.6022
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,39.5,False,0.4758,0.6014,est,0.574
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,40.5,False,0.4452,0.5716,est,0.544
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,41.5,False,0.4167,0.5429,est,0.5154
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,42.5,True,0.3885,0.5136,book,0.4863
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.3622,0.4856,est,0.4587
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.3377,0.4587,est,0.4323
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.3114,0.4291,est,0.4034
-401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,46.5,False,0.2882,0.4023,est,0.3774
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,38.5,False,0.5052,0.6298,est,0.6026
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,39.5,False,0.4758,0.6199,book,0.5885
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,40.5,False,0.4452,0.5722,est,0.5445
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,41.5,False,0.4167,0.5435,est,0.5158
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,42.5,True,0.3885,0.5142,book,0.4868
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.3622,0.4862,est,0.4592
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.3377,0.4472,book,0.4233
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.3114,0.4297,est,0.4039
+401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pr,46.5,False,0.2882,0.4029,est,0.3779
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pa,29.5,False,0.5094,0.6271,est,0.6014
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pa,30.5,False,0.477,0.5964,est,0.5704
 401909451,SAS @ DAL,SAS,1641705,Victor Wembanyama,pa,31.5,False,0.4434,0.5634,est,0.5373
