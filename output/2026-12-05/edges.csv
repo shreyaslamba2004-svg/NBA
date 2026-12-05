@@ -47,8 +47,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,14.5,draftkings,240.0,3.4,0.3862,2.59,0.2749,0.2749,0.1113,,0.313,0.2991,0.0171,0.0018,False,False,False,Jrue Holiday,0.4366,0.3913
 401909453,MEM @ POR,prop_reb,over,Jrue Holiday,201950.0,7.5,draftkings,1160.0,12.6,0.1031,9.7,0.0742,0.0742,0.0289,,0.2989,0.0805,0.014,0.0003,False,True,False,Jrue Holiday,0.0,0.1112
 401909453,MEM @ POR,prop_pa,over,Donovan Clingan,1642270.0,24.5,draftkings,900.0,10.0,0.1297,7.71,0.0935,0.0935,0.0363,,0.2972,0.1014,0.0136,0.0004,False,True,False,Jrue Holiday,0.166,0.1248
-401909453,MEM @ POR,prop_ast,over,Donovan Clingan,1642270.0,3.5,draftkings,328.0,4.28,0.3028,3.3,0.2184,0.2184,0.0845,,0.2961,0.2368,0.0134,0.001,False,True,False,Jrue Holiday,0.3423,0.276
 401909453,MEM @ POR,prop_ast,over,Jrue Holiday,201950.0,4.5,draftkings,128.0,2.28,0.5685,1.76,0.4099,0.4099,0.1586,,0.2961,0.4445,0.0134,0.0026,True,False,False,Jrue Holiday,0.0,0.5677
+401909453,MEM @ POR,prop_ast,over,Donovan Clingan,1642270.0,3.5,draftkings,328.0,4.28,0.3028,3.3,0.2184,0.2184,0.0845,,0.2961,0.2368,0.0134,0.001,False,True,False,Jrue Holiday,0.3423,0.276
 401909453,MEM @ POR,prop_ra,over,Scoot Henderson,1630703.0,4.5,draftkings,-153.0,1.65,0.7782,1.28,0.5664,0.5664,0.2118,6.77,0.2869,0.6126,0.013,0.005,True,True,True,Jrue Holiday,0.8715,0.7381
 401909453,MEM @ POR,prop_pts,under,Kris Murray,1631200.0,7.5,draftkings,-131.0,1.76,0.734,1.36,0.53,0.53,0.204,,0.2943,0.5745,0.013,0.0043,True,False,True,,,
 401909452,BOS @ DET,prop_fg3m,under,Isaiah Joe,1630198.0,3.5,draftkings,-144.0,1.69,0.7596,1.32,0.5516,0.5516,0.208,,0.2871,0.5969,0.0114,0.0041,True,True,True,,,
@@ -76,3 +76,4 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909453,MEM @ POR,prop_reb,over,Scoot Henderson,1630703.0,3.5,draftkings,173.0,2.73,0.4549,2.2,0.3423,0.3423,0.1125,,0.2418,0.3669,0.0015,0.0002,False,True,False,Jrue Holiday,0.544,0.4427
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,13.5,draftkings,166.0,2.66,0.4664,2.14,0.3513,0.3513,0.115,,0.2405,0.3764,0.0013,0.0002,False,True,False,Jrue Holiday,0.5214,0.4746
 401909453,MEM @ POR,prop_pra,over,Sidy Cissoko,1631321.0,12.5,draftkings,-125.0,1.8,0.6806,1.47,0.5192,0.521,0.1595,,0.2251,0.5558,0.0005,0.0001,True,True,True,Jrue Holiday,0.799,0.6458
+401909452,BOS @ DET,prop_reb,over,Jayson Tatum,1628369.0,12.5,draftkings,860.0,9.6,0.1288,7.76,0.0974,0.0974,0.0315,,0.2368,0.1042,0.0005,0.0,False,False,False,,,
