@@ -1,6 +1,6 @@
 # NBA model · Sat 05 Dec 2026 (US date)
 
-Updated **Sun 06 Dec, 05:10 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-05/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 06 Dec, 06:10 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-05/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -49,8 +49,8 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| BOS @ DET | Sun 06 Dec 11:30 | 107.0–105.3 | BOS 55% | 1.83 / 2.21 | DET +2.5 | 212.5 | DET +5.5 covers 60%; o207.5 60% |
-| MEM @ POR | Sun 06 Dec 14:00 | 110.3–113.1 | MEM 42% | 2.39 / 1.72 | POR -3.5 | 223.5 | POR -4.5 covers 46%; o224.5 48% |
+| BOS @ DET | Sun 06 Dec 11:30 | 107.0–105.3 | BOS 55% | 1.83 / 2.21 | DET +2.5 | 212.5 | DET +5.5 covers 60%; o206.5 62% |
+| MEM @ POR | Sun 06 Dec 14:00 | 110.3–113.1 | MEM 42% | 2.39 / 1.72 | POR -3.5 | 223.5 | POR -4.5 covers 46%; o223.5 50% |
 
 ### BOS @ DET
 Out: Cade Cunningham (DET), Jalen Duren (DET), Taurean Prince (DET)
@@ -84,11 +84,11 @@ Out: Cade Cunningham (DET), Jalen Duren (DET), Taurean Prince (DET)
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Daniss Jenkins | 99% | 32.7<br><sub>35,28,34,33,35</sub> | 14.8<br><sub>15,13,9,4,24</sub> | 14.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>4,2,4,4,3</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 5.4<br><sub>10,3,4,2,4</sub> | 4.5<br><sub>o 58% · u 42%</sub> | 1.8<br><sub>1,3,1,0,2</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 0.9 | 0.2 | 2.3 | 23.8 |
-| Ausar Thompson | 99% | 30.6<br><sub>31,26,36,29,33</sub> | 10.8<br><sub>6,12,11,10,11</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 7.4<br><sub>10,6,7,3,4</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 5.5<br><sub>7,4,7,6,6</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.5 | 1.1 | 2.1 | 23.6 |
+| Ausar Thompson | 99% | 30.6<br><sub>31,26,36,29,33</sub> | 10.8<br><sub>6,12,11,10,11</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 7.4<br><sub>10,6,7,3,4</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 5.5<br><sub>7,4,7,6,6</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.5 | 1.1 | 2.1 | 23.6 |
 | Duncan Robinson | 98% | 27.5<br><sub>-,-,-,21,27</sub> | 12.7<br><sub>-,-,-,6,12</sub> | 12.5 · –<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>-,-,-,2,1</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 2.1<br><sub>-,-,-,2,1</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 2.3<br><sub>-,-,-,2,1</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 0.7 | 0.2 | 1.0 | 17.0 |
 | Kevin Huerter | 98% | 27.5<br><sub>32,24,27,-,26</sub> | 11.2<br><sub>13,6,12,-,6</sub> | 8.5 · –<br><sub>o 53% · u 47%</sub> | 3.4<br><sub>6,2,2,-,8</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 3.4<br><sub>5,5,3,-,5</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.5<br><sub>1,0,2,-,0</sub> | 1.5<br><sub>o 39% · u 61%</sub> | 0.8 | 0.6 | 1.5 | 17.9 |
 | Isaiah Joe | 98% | 26.5<br><sub>30,27,33,31,36</sub> | 13.8<br><sub>21,22,23,18,15</sub> | 14.5 · –<br><sub>o 48% · u 52%</sub> | 2.8<br><sub>4,1,2,8,0</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 2.4<br><sub>0,3,4,10,1</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 2.5<br><sub>5,5,4,4,4</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 1.0 | 0.2 | 1.0 | 18.9 |
-| John Collins | 99% | 25.0<br><sub>26,25,24,30,23</sub> | 11.3<br><sub>12,12,5,33,8</sub> | 9.5 · –<br><sub>o 54% · u 46%</sub> | 5.2<br><sub>4,8,3,4,3</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 1.0<br><sub>0,1,1,1,1</sub> |  | 1.2<br><sub>2,1,0,6,0</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.6 | 0.7 | 1.6 | 17.5 |
+| John Collins | 99% | 25.0<br><sub>26,25,24,30,23</sub> | 11.3<br><sub>12,12,5,33,8</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 5.2<br><sub>4,8,3,4,3</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 1.0<br><sub>0,1,1,1,1</sub> |  | 1.2<br><sub>2,1,0,6,0</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.6 | 0.7 | 1.6 | 17.5 |
 | Paul Reed | 84% | 24.2<br><sub>22,23,28,-,25</sub> | 11.5<br><sub>9,14,16,-,9</sub> | 9.5 · –<br><sub>o 50% · u 50%</sub> | 6.9<br><sub>6,7,4,-,7</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 2.0<br><sub>1,1,3,-,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 0.3<br><sub>0,2,1,-,0</sub> |  | 1.0 | 1.0 | 1.5 | 20.4 |
 | Javonte Green | 99% | 17.5<br><sub>27,28,18,20,8</sub> | 7.0<br><sub>6,10,9,14,0</sub> |  | 2.7<br><sub>2,11,1,3,3</sub> |  | 0.5<br><sub>1,0,0,1,0</sub> |  | 1.0<br><sub>2,1,1,2,0</sub> |  | 0.8 | 0.3 | 0.5 | 10.2 |
 | Ronald Holland II | 98% | 16.3<br><sub>17,20,20,22,13</sub> | 6.4<br><sub>13,7,16,3,6</sub> |  | 3.5<br><sub>3,7,3,2,3</sub> |  | 1.4<br><sub>1,1,0,6,2</sub> |  | 0.6<br><sub>2,1,2,0,0</sub> |  | 0.6 | 0.4 | 1.0 | 11.2 |
@@ -105,9 +105,9 @@ Out: Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe (POR), Cameron Booze
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 110.3–113.1 | MEM 42% | 2.39 / 1.72 | POR -3.5 | 223.5 | POR -4.5 covers 46%; o224.5 48% |
-| Expected (weighted by chance each plays) | 110.0–115.0 | MEM 36% | 2.80 / 1.56 | POR -5.5 | 224.5 | POR -4.5 covers 52%; o224.5 50% |
-| if Jrue Holiday plays | 110.5–115.9 | MEM 35% | 2.86 / 1.54 | POR -5.5 | 226.5 | POR -4.5 covers 53%; o224.5 54% |
+| Confirmed players only | 110.3–113.1 | MEM 42% | 2.39 / 1.72 | POR -3.5 | 223.5 | POR -4.5 covers 46%; o223.5 50% |
+| Expected (weighted by chance each plays) | 110.0–115.0 | MEM 36% | 2.80 / 1.56 | POR -5.5 | 224.5 | POR -4.5 covers 52%; o223.5 52% |
+| if Jrue Holiday plays | 110.5–115.9 | MEM 35% | 2.86 / 1.54 | POR -5.5 | 226.5 | POR -4.5 covers 53%; o223.5 56% |
 
 **Questionable players: chance to play, and their projection if they do**
 
