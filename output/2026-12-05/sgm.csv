@@ -1,25 +1,23 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 BOS @ DET,Isaiah Joe 3pm under 3.5 + Kevin Huerter 10+ pra,2,0.6814,0.4807,2.08,2.18,2.02,-0.0295,0.994,1.85-2.10
+BOS @ DET,Kevin Huerter 9+ pts + Jayson Tatum 6+ reb,2,0.5375,0.4054,2.47,2.59,2.37,-0.0373,1.009,2.10-2.50
+BOS @ DET,Kevin Huerter 12+ pa + Jayson Tatum 6+ reb,2,0.5486,0.4134,2.42,2.54,2.33,-0.0383,1.008,2.10-2.50
 BOS @ DET,Isaiah Joe pra under 20.5 + Kevin Huerter 10+ pra,2,0.5688,0.4145,2.41,2.53,2.32,-0.0402,0.995,2.10-2.50
-BOS @ DET,Kevin Huerter 9+ pts + Jayson Tatum 6+ reb,2,0.5375,0.4102,2.44,2.56,2.34,-0.0406,1.009,2.10-2.50
-BOS @ DET,Kevin Huerter 12+ pa + Jayson Tatum 6+ reb,2,0.5486,0.4183,2.39,2.51,2.29,-0.0416,1.008,2.10-2.50
 BOS @ DET,Isaiah Joe 3pm under 3.5 + Sam Hauser 5+ pr,2,0.6562,0.4957,2.02,2.12,1.93,-0.0434,1.001,1.85-2.10
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6131,0.4585,2.18,2.29,2.08,-0.0442,0.997,1.85-2.10
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Sam Hauser 5+ pra,2,0.6791,0.5163,1.94,2.03,1.85,-0.0456,1.001,1.65-1.85
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Sam Hauser 5+ pra,2,0.6791,0.5144,1.94,2.04,1.86,-0.0445,1.001,1.85-2.10
 BOS @ DET,Isaiah Joe 3pm under 3.5 + Ausar Thompson 4+ reb,2,0.6745,0.5193,1.93,2.02,1.83,-0.0514,0.998,1.65-1.85
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Neemias Queta 5+ pa,2,0.6912,0.5332,1.88,1.97,1.78,-0.0514,0.999,1.65-1.85
-BOS @ DET,Jayson Tatum 6+ reb + Sam Hauser 5+ pr + Daniss Jenkins 1+ 3pm,3,0.6047,0.5198,1.92,2.02,1.64,-0.1453,1.002,1.50-1.65
-BOS @ DET,Jayson Tatum 6+ reb + Sam Hauser 5+ pr + Neemias Queta 4+ reb,3,0.6391,0.5528,1.81,1.9,1.55,-0.1455,1.004,1.50-1.65
-BOS @ DET,Jayson Tatum 6+ reb + Daniss Jenkins 1+ 3pm + Sam Hauser 5+ pra,3,0.6257,0.5414,1.85,1.94,1.57,-0.1474,1.002,1.50-1.65
-MEM @ POR,Sidy Cissoko 13+ pra + Scoot Henderson 15+ pra,2,0.6077,0.4299,2.33,2.44,2.32,-0.004,1.018,2.10-2.50
-MEM @ POR,Scoot Henderson 20+ pra + Sidy Cissoko 5+ pa,2,0.6432,0.4472,2.24,2.35,2.22,-0.0089,1.009,2.10-2.50
-MEM @ POR,Scoot Henderson 20+ pra + Toumani Camara 15+ pra,2,0.5544,0.3975,2.52,2.64,2.49,-0.0097,1.018,2.10-2.50
-MEM @ POR,Scoot Henderson 5+ ra + Sidy Cissoko 5+ pa,2,0.7389,0.5179,1.93,2.03,1.9,-0.014,1.005,1.85-2.10
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pa,2,0.7138,0.5469,1.83,1.92,1.73,-0.0518,0.997,1.65-1.85
+BOS @ DET,Isaiah Joe pr under 18.5 + Daniss Jenkins 10+ pa,2,0.6176,0.5055,1.98,2.08,1.83,-0.0754,0.995,1.65-1.85
+BOS @ DET,Neemias Queta 10+ pr + Sam Hauser 5+ pr + Daniss Jenkins 1+ 3pm,3,0.6557,0.5665,1.77,1.85,1.51,-0.1472,1.002,1.50-1.65
+MEM @ POR,Sidy Cissoko 13+ pra + Scoot Henderson 15+ pra,2,0.6077,0.4189,2.39,2.51,2.39,0.0003,1.018,2.10-2.50
+MEM @ POR,Sidy Cissoko 11+ pr + Scoot Henderson 15+ pra,2,0.6105,0.4228,2.37,2.48,2.36,-0.0021,1.017,2.10-2.50
+MEM @ POR,Sidy Cissoko 7+ pts + Scoot Henderson 15+ pra,2,0.6285,0.4394,2.28,2.39,2.26,-0.0062,1.015,2.10-2.50
+MEM @ POR,Scoot Henderson 5+ ra + Toumani Camara 10+ pa,2,0.6587,0.4728,2.12,2.22,2.08,-0.0186,1.007,1.85-2.10
 MEM @ POR,Scoot Henderson 5+ ra + Donovan Clingan 10+ pa,2,0.6839,0.4917,2.03,2.14,1.99,-0.0194,1.007,1.85-2.10
-MEM @ POR,Scoot Henderson 5+ ra + Toumani Camara 10+ pa,2,0.6587,0.4749,2.11,2.21,2.06,-0.02,1.007,1.85-2.10
-MEM @ POR,Scoot Henderson 5+ ra + Donovan Clingan 15+ pr,2,0.7444,0.5391,1.86,1.95,1.81,-0.0268,1.002,1.65-1.85
-MEM @ POR,Scoot Henderson 1+ 3pm + Toumani Camara 15+ pra,2,0.7084,0.6094,1.64,1.72,1.5,-0.083,1.005,1.50-1.65
-MEM @ POR,Donovan Clingan 10+ pa + Toumani Camara 15+ pra,2,0.7063,0.6085,1.64,1.73,1.5,-0.0853,1.003,1.50-1.65
-MEM @ POR,Scoot Henderson 15+ pra + Sidy Cissoko 5+ pa + Toumani Camara 10+ pa,3,0.7052,0.5124,1.95,2.05,1.77,-0.0907,1.012,1.65-1.85
-MEM @ POR,Scoot Henderson 15+ pra + Sidy Cissoko 5+ pa + Donovan Clingan 10+ pa,3,0.7303,0.5292,1.89,1.98,1.71,-0.0925,1.009,1.65-1.85
-MEM @ POR,Sidy Cissoko 5+ pa + Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa,3,0.6988,0.5412,1.85,1.94,1.64,-0.113,1.008,1.50-1.65
+MEM @ POR,Scoot Henderson 20+ pra + Toumani Camara 10+ pra,2,0.6549,0.4761,2.1,2.21,2.04,-0.0269,1.004,1.85-2.10
+MEM @ POR,Scoot Henderson 5+ ra + Donovan Clingan 15+ pr,2,0.7444,0.5409,1.85,1.94,1.8,-0.0278,1.002,1.65-1.85
+MEM @ POR,Scoot Henderson 1+ 3pm + Toumani Camara 15+ pra,2,0.7084,0.6097,1.64,1.72,1.5,-0.0831,1.005,1.50-1.65
+MEM @ POR,Donovan Clingan 10+ pa + Toumani Camara 15+ pra,2,0.7063,0.6082,1.64,1.73,1.5,-0.0851,1.003,1.50-1.65
+MEM @ POR,Scoot Henderson 15+ pra + Toumani Camara 15+ pra + Donovan Clingan 15+ pr,3,0.6838,0.5161,1.94,2.03,1.74,-0.1026,1.011,1.65-1.85
+MEM @ POR,Scoot Henderson 15+ pra + Toumani Camara 10+ pa + Donovan Clingan 15+ pr,3,0.7098,0.5322,1.88,1.97,1.69,-0.103,1.008,1.65-1.85
+MEM @ POR,Toumani Camara 10+ pa + Donovan Clingan 10+ pa + Scoot Henderson 10+ pra,3,0.7236,0.5785,1.73,1.81,1.52,-0.1227,1.007,1.50-1.65
