@@ -11,14 +11,15 @@ BOS @ DET,Isaiah Joe 3pm under 3.5 + Jayson Tatum 4+ reb,2,0.7166,0.5479,1.83,1.
 BOS @ DET,Neemias Queta 4+ reb + Sam Hauser 5+ pr + Daniss Jenkins 1+ 3pm,3,0.6573,0.5655,1.77,1.86,1.51,-0.145,1.003,1.50-1.65
 BOS @ DET,Neemias Queta 4+ reb + Sam Hauser 5+ pr + Duncan Robinson 10+ pr,3,0.6274,0.5473,1.83,1.92,1.56,-0.1479,1.004,1.50-1.65
 BOS @ DET,Neemias Queta 4+ reb + Daniss Jenkins 1+ 3pm + Duncan Robinson 10+ pr,3,0.6053,0.53,1.89,1.98,1.6,-0.1499,1.003,1.50-1.65
-MEM @ POR,POR win + Donovan Clingan 10+ pa,2,0.5721,0.5142,1.94,2.04,1.97,0.0144,1.02,1.85-2.10
-MEM @ POR,POR win + Scoot Henderson 10+ pts,2,0.5618,0.5055,1.98,2.08,2.0,0.0108,1.017,1.85-2.10
-MEM @ POR,POR win + Toumani Camara 10+ pa,2,0.5515,0.5103,1.96,2.06,1.97,0.0064,1.021,1.85-2.10
-MEM @ POR,POR win + Donovan Clingan 10+ pa + Scoot Henderson 10+ pts,3,0.5014,0.4082,2.45,2.57,2.44,-0.0044,1.04,2.10-2.50
-MEM @ POR,POR win + Donovan Clingan 15+ pr,2,0.6172,0.5708,1.75,1.84,1.74,-0.0089,1.006,1.65-1.85
-MEM @ POR,POR win + Scoot Henderson 10+ pts + Toumani Camara 10+ pa,3,0.4846,0.4062,2.46,2.59,2.44,-0.0097,1.044,2.10-2.50
-MEM @ POR,POR win + Donovan Clingan 10+ pa + Toumani Camara 10+ pa,3,0.4913,0.4113,2.43,2.55,2.41,-0.0107,1.043,2.10-2.50
-MEM @ POR,POR win + Donovan Clingan 8+ reb,2,0.5833,0.5435,1.84,1.93,1.81,-0.0176,0.999,1.65-1.85
-MEM @ POR,POR win + Toumani Camara 1+ 3pm,2,0.5918,0.5702,1.75,1.84,1.72,-0.0202,1.006,1.65-1.85
-MEM @ POR,Scoot Henderson 10+ pts + Donovan Clingan 15+ pr + Toumani Camara 10+ pa,3,0.6964,0.547,1.83,1.92,1.62,-0.1148,1.01,1.50-1.65
-MEM @ POR,Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa + Donovan Clingan 8+ reb,3,0.669,0.5421,1.84,1.94,1.61,-0.1289,1.004,1.50-1.65
+MEM @ POR,POR win + Donovan Clingan 10+ pa,2,0.5721,0.5131,1.95,2.05,1.98,0.015,1.02,1.85-2.10
+MEM @ POR,POR win + Scoot Henderson 10+ pts,2,0.5618,0.5035,1.99,2.09,2.01,0.012,1.017,1.85-2.10
+MEM @ POR,POR win + Toumani Camara 10+ pa,2,0.5515,0.5091,1.96,2.06,1.98,0.0071,1.021,1.85-2.10
+MEM @ POR,POR win + Sidy Cissoko 5+ pa,2,0.6111,0.5438,1.84,1.93,1.85,0.0034,1.006,1.65-1.85
+MEM @ POR,POR win + Scoot Henderson 10+ pts + Donovan Clingan 10+ pa,3,0.5014,0.4057,2.46,2.59,2.46,-0.0026,1.04,2.10-2.50
+MEM @ POR,Scoot Henderson 20+ pra + Donovan Clingan 10+ pa,2,0.5971,0.4194,2.38,2.5,2.37,-0.0075,1.015,2.10-2.50
+MEM @ POR,POR win + Donovan Clingan 15+ pr,2,0.6172,0.5685,1.76,1.85,1.75,-0.0077,1.006,1.65-1.85
+MEM @ POR,POR win + Scoot Henderson 10+ pts + Toumani Camara 10+ pa,3,0.4846,0.4035,2.48,2.6,2.46,-0.0079,1.044,2.10-2.50
+MEM @ POR,POR win + Toumani Camara 10+ pra,2,0.6243,0.5868,1.7,1.79,1.68,-0.0145,1.005,1.65-1.85
+MEM @ POR,Sidy Cissoko 5+ pa + Scoot Henderson 10+ pts + Donovan Clingan 15+ pr,3,0.7789,0.5837,1.71,1.8,1.53,-0.1068,1.004,1.50-1.65
+MEM @ POR,Scoot Henderson 10+ pts + Donovan Clingan 15+ pr + Toumani Camara 10+ pa,3,0.6964,0.5412,1.85,1.94,1.64,-0.112,1.01,1.50-1.65
+MEM @ POR,Sidy Cissoko 5+ pa + Donovan Clingan 15+ pr + Toumani Camara 10+ pa,3,0.7625,0.5884,1.7,1.78,1.51,-0.1137,1.006,1.50-1.65
