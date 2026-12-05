@@ -13,7 +13,6 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909453,MEM @ POR,prop_ast,over,Jrue Holiday,201950.0,6.5,draftkings,466.0,5.66,0.2822,3.54,0.1651,0.1651,0.1171,,0.5971,0.1906,0.079,0.0042,False,False,False,Jrue Holiday,0.0,0.2822
 401909453,MEM @ POR,prop_pra,over,Scoot Henderson,1630703.0,24.5,draftkings,256.0,3.56,0.4439,2.25,0.2625,0.2625,0.1814,,0.5802,0.3021,0.0753,0.0074,True,True,False,Jrue Holiday,0.6023,0.3896
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,19.5,draftkings,1340.0,14.4,0.109,9.17,0.0649,0.0649,0.0441,,0.5695,0.0745,0.073,0.0014,False,True,False,,,
-401909453,MEM @ POR,prop_pts,over,Ja Morant,1629630.0,34.5,draftkings,2300.0,24.0,0.0654,15.29,0.0389,0.0389,0.0265,,0.5695,0.0447,0.073,0.0008,False,True,False,,,
 401909453,MEM @ POR,prop_ast,over,Toumani Camara,1641739.0,3.5,draftkings,960.0,10.6,0.1475,6.78,0.0882,0.0882,0.0593,,0.5633,0.1011,0.0716,0.0019,False,True,False,Jrue Holiday,0.1806,0.1172
 401909452,BOS @ DET,prop_pra,over,Kevin Huerter,1628989.0,24.5,draftkings,850.0,9.5,0.164,6.1,0.0984,0.0984,0.0656,,0.5577,0.1127,0.0704,0.0021,False,True,False,,,
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,18.5,draftkings,970.0,10.7,0.1455,6.87,0.0873,0.0873,0.0582,,0.5573,0.1,0.0703,0.0018,False,False,False,,,
@@ -27,9 +26,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909453,MEM @ POR,prop_ast,over,Ja Morant,1629630.0,10.5,draftkings,980.0,10.8,0.1328,7.53,0.0865,0.0865,0.0462,,0.4339,0.0966,0.0434,0.0011,False,False,False,Jrue Holiday,0.1962,0.1014
 401909453,MEM @ POR,prop_pa,over,Ja Morant,1629630.0,34.5,draftkings,591.0,6.91,0.2074,4.82,0.1353,0.1353,0.0722,,0.4333,0.151,0.0433,0.0018,False,True,False,Jrue Holiday,0.2756,0.1742
 401909453,MEM @ POR,prop_ast,over,Jrue Holiday,201950.0,5.5,draftkings,246.0,3.46,0.4106,2.44,0.2701,0.2701,0.1405,,0.4208,0.3007,0.0406,0.0041,False,True,False,Jrue Holiday,0.0,0.4127
-401909453,MEM @ POR,prop_pts,over,Ja Morant,1629630.0,29.5,draftkings,930.0,10.3,0.1372,7.29,0.0907,0.0907,0.0464,,0.4129,0.1009,0.0388,0.001,False,True,False,Jrue Holiday,0.177,0.1192
-401909453,MEM @ POR,prop_ast,over,Toumani Camara,1641739.0,2.5,draftkings,345.0,4.45,0.3163,3.16,0.21,0.21,0.1063,,0.4077,0.2332,0.0377,0.0027,False,False,False,Jrue Holiday,0.3636,0.2749
 401909452,BOS @ DET,prop_fg3m,under,Sam Hauser,1630573.0,1.5,draftkings,115.0,2.15,0.6548,1.53,0.4347,0.4347,0.2201,,0.4077,0.4827,0.0377,0.0082,True,True,True,,,
+401909453,MEM @ POR,prop_ast,over,Toumani Camara,1641739.0,2.5,draftkings,345.0,4.45,0.3163,3.16,0.21,0.21,0.1063,,0.4077,0.2332,0.0377,0.0027,False,False,False,Jrue Holiday,0.3636,0.2749
 401909453,MEM @ POR,prop_pts,over,Scoot Henderson,1630703.0,19.5,draftkings,311.0,4.11,0.3403,2.94,0.2274,0.2274,0.1129,,0.3987,0.252,0.0358,0.0029,False,True,False,Jrue Holiday,0.4554,0.3031
 401909453,MEM @ POR,prop_pr,over,Donovan Clingan,1642270.0,34.5,draftkings,584.0,6.84,0.2019,4.95,0.1366,0.1366,0.0653,,0.3811,0.1509,0.0319,0.0014,False,True,False,Jrue Holiday,0.2471,0.204
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,15.5,draftkings,341.0,4.41,0.313,3.2,0.2119,0.2119,0.1011,,0.3802,0.234,0.0317,0.0023,False,True,False,Jrue Holiday,0.3584,0.3182
@@ -38,35 +36,37 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909453,MEM @ POR,prop_ast,over,Ja Morant,1629630.0,9.5,draftkings,593.0,6.93,0.196,5.1,0.1349,0.1349,0.0612,,0.3585,0.1482,0.027,0.0011,False,True,False,Jrue Holiday,0.2759,0.1556
 401909453,MEM @ POR,prop_ast,over,Ja Morant,1629630.0,12.5,draftkings,2400.0,25.0,0.0542,18.44,0.0374,0.0374,0.0168,,0.3558,0.0411,0.0264,0.0003,False,False,False,Jrue Holiday,0.0907,0.0389
 401909453,MEM @ POR,prop_pr,under,Kris Murray,1631200.0,11.5,draftkings,-109.0,1.92,0.7036,1.42,0.4874,0.4874,0.2162,,0.349,0.5345,0.0249,0.0068,True,False,True,,,
-401909453,MEM @ POR,prop_ast,over,Donovan Clingan,1642270.0,4.5,draftkings,750.0,8.5,0.158,6.33,0.11,0.11,0.0481,,0.3433,0.1204,0.0237,0.0008,False,False,False,Jrue Holiday,0.19,0.1364
 401909452,BOS @ DET,prop_pts,over,Paul Reed,1630194.0,17.5,draftkings,860.0,9.6,0.1399,7.15,0.0974,0.0974,0.0426,,0.3432,0.1066,0.0237,0.0007,False,False,False,,,
+401909453,MEM @ POR,prop_ast,over,Donovan Clingan,1642270.0,4.5,draftkings,750.0,8.5,0.158,6.33,0.11,0.11,0.0481,,0.3433,0.1204,0.0237,0.0008,False,False,False,Jrue Holiday,0.19,0.1364
 401909453,MEM @ POR,prop_reb,over,Scoot Henderson,1630703.0,4.5,draftkings,375.0,4.75,0.2825,3.54,0.1968,0.1968,0.0857,,0.3418,0.2154,0.0233,0.0016,False,False,False,Jrue Holiday,0.3612,0.2696
 401909453,MEM @ POR,moneyline,MEM,,,,draftkings,160.0,2.6,0.3572,2.8,0.3691,0.3923,-0.0351,4.21,-0.0713,0.3923,0.0199,0.0031,False,True,True,Jrue Holiday,0.4177,0.35
+401909452,BOS @ DET,prop_ast,over,Kevin Huerter,1628989.0,5.5,draftkings,760.0,8.6,0.1537,6.51,0.1087,0.1087,0.045,,0.3215,0.1185,0.0189,0.0006,False,True,False,,,
 401909453,MEM @ POR,prop_ast,over,Toumani Camara,1641739.0,4.5,draftkings,2200.0,23.0,0.0573,17.44,0.0406,0.0406,0.0167,,0.3187,0.0443,0.0183,0.0002,False,False,False,,,
 401909453,MEM @ POR,prop_reb,over,Scoot Henderson,1630703.0,5.5,draftkings,750.0,8.5,0.1549,6.45,0.11,0.11,0.045,,0.317,0.1198,0.0179,0.0006,False,True,False,Jrue Holiday,0.2091,0.1451
 401909452,BOS @ DET,prop_pra,over,Kevin Huerter,1628989.0,29.5,draftkings,2100.0,22.0,0.0598,16.72,0.0425,0.0425,0.0173,,0.3156,0.0463,0.0176,0.0002,False,True,False,,,
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,14.5,draftkings,240.0,3.4,0.3862,2.59,0.2749,0.2749,0.1113,,0.313,0.2991,0.0171,0.0018,False,False,False,Jrue Holiday,0.4366,0.3913
 401909453,MEM @ POR,prop_reb,over,Jrue Holiday,201950.0,7.5,draftkings,1160.0,12.6,0.1031,9.7,0.0742,0.0742,0.0289,,0.2989,0.0805,0.014,0.0003,False,True,False,Jrue Holiday,0.0,0.1112
 401909453,MEM @ POR,prop_pa,over,Donovan Clingan,1642270.0,24.5,draftkings,900.0,10.0,0.1297,7.71,0.0935,0.0935,0.0363,,0.2972,0.1014,0.0136,0.0004,False,True,False,Jrue Holiday,0.166,0.1248
-401909453,MEM @ POR,prop_ast,over,Jrue Holiday,201950.0,4.5,draftkings,128.0,2.28,0.5685,1.76,0.4099,0.4099,0.1586,,0.2961,0.4445,0.0134,0.0026,True,False,False,Jrue Holiday,0.0,0.5677
 401909453,MEM @ POR,prop_ast,over,Donovan Clingan,1642270.0,3.5,draftkings,328.0,4.28,0.3028,3.3,0.2184,0.2184,0.0845,,0.2961,0.2368,0.0134,0.001,False,True,False,Jrue Holiday,0.3423,0.276
-401909453,MEM @ POR,prop_pts,under,Kris Murray,1631200.0,7.5,draftkings,-131.0,1.76,0.734,1.36,0.53,0.53,0.204,,0.2943,0.5745,0.013,0.0043,True,False,True,,,
+401909453,MEM @ POR,prop_ast,over,Jrue Holiday,201950.0,4.5,draftkings,128.0,2.28,0.5685,1.76,0.4099,0.4099,0.1586,,0.2961,0.4445,0.0134,0.0026,True,False,False,Jrue Holiday,0.0,0.5677
 401909453,MEM @ POR,prop_ra,over,Scoot Henderson,1630703.0,4.5,draftkings,-153.0,1.65,0.7782,1.28,0.5664,0.5664,0.2118,6.77,0.2869,0.6126,0.013,0.005,True,True,True,Jrue Holiday,0.8715,0.7381
+401909453,MEM @ POR,prop_pts,under,Kris Murray,1631200.0,7.5,draftkings,-131.0,1.76,0.734,1.36,0.53,0.53,0.204,,0.2943,0.5745,0.013,0.0043,True,False,True,,,
+401909452,BOS @ DET,prop_ast,over,Kevin Huerter,1628989.0,6.5,draftkings,1500.0,16.0,0.0808,12.38,0.0584,0.0584,0.0224,,0.2922,0.0633,0.0126,0.0002,False,False,False,,,
 401909453,MEM @ POR,prop_ast,over,Donovan Clingan,1642270.0,5.5,draftkings,1560.0,16.6,0.0774,12.91,0.0563,0.0563,0.0211,,0.2856,0.0609,0.0111,0.0002,False,True,False,,,
 401909453,MEM @ POR,prop_pts,over,Scoot Henderson,1630703.0,17.5,draftkings,195.0,2.95,0.4352,2.3,0.3168,0.3168,0.1184,,0.2838,0.3426,0.0107,0.0014,False,False,False,Jrue Holiday,0.5572,0.3975
 401909453,MEM @ POR,prop_reb,over,Jrue Holiday,201950.0,6.5,draftkings,610.0,7.1,0.1807,5.53,0.1316,0.1316,0.0491,,0.2832,0.1423,0.0106,0.0004,False,False,False,Jrue Holiday,0.0,0.1974
 401909453,MEM @ POR,prop_pa,over,Sidy Cissoko,1631321.0,14.5,draftkings,404.0,5.04,0.2531,3.95,0.1854,0.1854,0.0677,,0.2758,0.2002,0.009,0.0006,False,True,False,Jrue Holiday,0.3391,0.2185
-401909452,BOS @ DET,prop_ast,over,Kevin Huerter,1628989.0,5.5,draftkings,730.0,8.3,0.1537,6.51,0.1126,0.1126,0.0411,,0.2754,0.1216,0.0089,0.0003,False,True,False,,,
-401909452,BOS @ DET,prop_pts,over,Paul Reed,1630194.0,14.5,draftkings,400.0,5.0,0.2546,3.93,0.1869,0.1869,0.0677,,0.2731,0.2017,0.0084,0.0005,False,True,False,,,
 401909452,BOS @ DET,prop_pra,over,Kevin Huerter,1628989.0,14.5,draftkings,-113.0,1.88,0.6682,1.5,0.4958,0.4979,0.1704,,0.2595,0.535,0.0084,0.0024,True,True,True,,,
+401909452,BOS @ DET,prop_pts,over,Paul Reed,1630194.0,14.5,draftkings,400.0,5.0,0.2546,3.93,0.1869,0.1869,0.0677,,0.2731,0.2017,0.0084,0.0005,False,True,False,,,
 401909453,MEM @ POR,prop_ast,over,Ja Morant,1629630.0,8.5,draftkings,356.0,4.56,0.2789,3.59,0.205,0.205,0.0739,,0.2718,0.2211,0.0081,0.0006,False,False,False,Jrue Holiday,0.3724,0.2301
 401909452,BOS @ DET,prop_fg3m,under,Isaiah Joe,1630198.0,3.5,draftkings,-144.0,1.69,0.7504,1.33,0.5516,0.5516,0.1988,,0.2715,0.5949,0.008,0.0029,True,True,True,,,
 401909453,MEM @ POR,prop_ast,over,Cam Spencer,1642285.0,8.5,draftkings,770.0,8.7,0.146,6.85,0.1074,0.1074,0.0386,,0.2701,0.1158,0.0077,0.0003,False,False,False,,,
 401909453,MEM @ POR,prop_reb,over,Scoot Henderson,1630703.0,6.5,draftkings,1460.0,15.6,0.0813,12.29,0.0599,0.0599,0.0214,,0.2689,0.0646,0.0075,0.0001,False,False,False,Jrue Holiday,0.114,0.0725
-401909453,MEM @ POR,prop_pra,over,Scoot Henderson,1630703.0,19.5,draftkings,-114.0,1.88,0.6745,1.48,0.4979,0.4979,0.1766,,0.2662,0.5364,0.0069,0.002,True,True,True,Jrue Holiday,0.8117,0.6327
 401909453,MEM @ POR,prop_pa,over,Scoot Henderson,1630703.0,16.5,draftkings,-114.0,1.88,0.6637,1.51,0.4979,0.5009,0.1629,,0.246,0.5364,0.0069,0.002,True,True,True,Jrue Holiday,0.7939,0.619
 401909453,MEM @ POR,prop_pra,over,Scoot Henderson,1630703.0,19.5,draftkings,-114.0,1.88,0.6745,1.48,0.4979,0.4979,0.1766,,0.2662,0.5364,0.0069,0.002,True,True,True,Jrue Holiday,0.8117,0.6327
+401909453,MEM @ POR,prop_pra,over,Scoot Henderson,1630703.0,19.5,draftkings,-114.0,1.88,0.6745,1.48,0.4979,0.4979,0.1766,,0.2662,0.5364,0.0069,0.002,True,True,True,Jrue Holiday,0.8117,0.6327
 401909453,MEM @ POR,prop_pa,over,Sidy Cissoko,1631321.0,9.5,draftkings,-101.0,1.99,0.6213,1.61,0.4696,0.473,0.1483,,0.2365,0.5054,0.0057,0.0014,False,True,True,Jrue Holiday,0.7251,0.5808
+401909452,BOS @ DET,prop_ast,over,Kevin Huerter,1628989.0,4.5,draftkings,363.0,4.63,0.2723,3.67,0.2019,0.2019,0.0705,,0.261,0.2172,0.0057,0.0004,False,False,False,,,
 401909453,MEM @ POR,prop_ast,over,Cam Spencer,1642285.0,9.5,draftkings,1320.0,14.2,0.0885,11.29,0.0658,0.0658,0.0227,,0.2573,0.0708,0.0049,0.0001,False,True,False,,,
 401909453,MEM @ POR,prop_ast,over,Toumani Camara,1641739.0,1.5,draftkings,113.0,2.13,0.5783,1.73,0.4388,0.4419,0.1364,,0.2318,0.4716,0.0046,0.001,False,True,True,Jrue Holiday,0.6238,0.5377
 401909453,MEM @ POR,prop_pts,over,Sidy Cissoko,1631321.0,11.5,draftkings,337.0,4.37,0.2873,3.48,0.2139,0.2139,0.0734,,0.2554,0.2299,0.0045,0.0003,False,False,False,Jrue Holiday,0.3564,0.2591
@@ -76,7 +76,6 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909452,BOS @ DET,prop_pr,over,Kevin Huerter,1628989.0,11.5,draftkings,-112.0,1.89,0.659,1.52,0.4937,0.4937,0.1653,,0.2474,0.5298,0.0028,0.0008,True,False,True,,,
 401909452,BOS @ DET,moneyline,DET,,,,draftkings,181.0,2.81,0.46,2.17,0.3417,0.3569,0.1032,4.14,0.2927,0.3569,0.0028,0.0004,False,True,True,,,
 401909452,BOS @ DET,prop_pr,over,Kevin Huerter,1628989.0,11.5,draftkings,-112.0,1.89,0.659,1.52,0.4937,0.4937,0.1653,,0.2474,0.5298,0.0028,0.0008,True,False,True,,,
-401909452,BOS @ DET,prop_ast,over,Kevin Huerter,1628989.0,6.5,draftkings,1440.0,15.4,0.0808,12.38,0.0607,0.0607,0.0201,,0.2438,0.0651,0.002,0.0,False,False,False,,,
 401909452,BOS @ DET,prop_reb,over,Kevin Huerter,1628989.0,4.5,draftkings,362.0,4.62,0.2687,3.72,0.2023,0.2023,0.0664,,0.2414,0.2168,0.0015,0.0001,False,False,False,,,
 401909453,MEM @ POR,prop_reb,over,Scoot Henderson,1630703.0,3.5,draftkings,173.0,2.73,0.4549,2.2,0.3423,0.3423,0.1125,,0.2418,0.3669,0.0015,0.0002,False,True,False,Jrue Holiday,0.544,0.4427
 401909453,MEM @ POR,prop_reb,over,Donovan Clingan,1642270.0,13.5,draftkings,166.0,2.66,0.4664,2.14,0.3513,0.3513,0.115,,0.2405,0.3764,0.0013,0.0002,False,True,False,Jrue Holiday,0.5214,0.4746
