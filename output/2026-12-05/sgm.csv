@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ DET,Isaiah Joe pra under 22.5 + Kevin Huerter 10+ pra,2,0.6515,0.4436,2.25,2.37,2.23,-0.0126,0.997,2.10-2.50
-BOS @ DET,Isaiah Joe pr under 19.5 + Kevin Huerter 10+ pra,2,0.636,0.439,2.28,2.39,2.24,-0.0187,0.996,2.10-2.50
+BOS @ DET,Isaiah Joe pra under 22.5 + Neemias Queta 4+ reb,2,0.6357,0.452,2.21,2.32,2.16,-0.0246,0.998,2.10-2.50
 BOS @ DET,Isaiah Joe pra under 22.5 + Sam Hauser 5+ pr,2,0.6258,0.4509,2.22,2.33,2.16,-0.0254,1.001,2.10-2.50
 BOS @ DET,Isaiah Joe pra under 22.5 + Sam Hauser 5+ pra,2,0.6476,0.4685,2.13,2.24,2.08,-0.0269,1.001,1.85-2.10
-BOS @ DET,Isaiah Joe pra under 22.5 + Jayson Tatum 4+ reb,2,0.683,0.4967,2.01,2.11,1.95,-0.0302,0.999,1.85-2.10
+BOS @ DET,Isaiah Joe pr under 19.5 + Neemias Queta 4+ reb,2,0.6213,0.4478,2.23,2.34,2.17,-0.0295,0.999,2.10-2.50
+BOS @ DET,Isaiah Joe pra under 22.5 + Jayson Tatum 4+ reb,2,0.683,0.4975,2.01,2.11,1.95,-0.0306,0.999,1.85-2.10
 BOS @ DET,Isaiah Joe pr under 19.5 + Sam Hauser 5+ pra,2,0.6327,0.464,2.16,2.26,2.09,-0.0322,1.001,1.85-2.10
-BOS @ DET,Isaiah Joe pa under 19.5 + Jayson Tatum 4+ reb,2,0.6882,0.5189,1.93,2.02,1.84,-0.0441,0.999,1.65-1.85
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Jayson Tatum 4+ reb,2,0.7166,0.5471,1.83,1.92,1.74,-0.0479,1.0,1.65-1.85
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Payton Pritchard 10+ pra,2,0.6936,0.5327,1.88,1.97,1.78,-0.0509,0.998,1.65-1.85
-BOS @ DET,BOS win + Jayson Tatum 4+ reb,2,0.5157,0.5697,1.76,1.84,1.62,-0.0747,1.0,1.50-1.65
-BOS @ DET,Neemias Queta 4+ reb + Sam Hauser 5+ pr + Jayson Tatum 6+ reb,3,0.6391,0.5557,1.8,1.89,1.54,-0.1468,1.004,1.50-1.65
-BOS @ DET,Neemias Queta 4+ reb + Daniss Jenkins 1+ 3pm + Jayson Tatum 6+ reb,3,0.6158,0.5375,1.86,1.95,1.58,-0.1497,1.002,1.50-1.65
+BOS @ DET,Isaiah Joe pa under 19.5 + Jayson Tatum 4+ reb,2,0.6882,0.5197,1.92,2.02,1.84,-0.0445,0.999,1.65-1.85
+BOS @ DET,Isaiah Joe pa under 19.5 + Daniss Jenkins 10+ pa,2,0.6853,0.5186,1.93,2.02,1.84,-0.0481,0.996,1.65-1.85
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Jayson Tatum 4+ reb,2,0.7166,0.5479,1.83,1.92,1.74,-0.0484,1.0,1.65-1.85
+BOS @ DET,Neemias Queta 4+ reb + Sam Hauser 5+ pr + Daniss Jenkins 1+ 3pm,3,0.6573,0.5655,1.77,1.86,1.51,-0.145,1.003,1.50-1.65
+BOS @ DET,Neemias Queta 4+ reb + Sam Hauser 5+ pr + Duncan Robinson 10+ pr,3,0.6274,0.5473,1.83,1.92,1.56,-0.1479,1.004,1.50-1.65
+BOS @ DET,Neemias Queta 4+ reb + Daniss Jenkins 1+ 3pm + Duncan Robinson 10+ pr,3,0.6053,0.53,1.89,1.98,1.6,-0.1499,1.003,1.50-1.65
 MEM @ POR,POR win + Donovan Clingan 10+ pa,2,0.5721,0.5142,1.94,2.04,1.97,0.0144,1.02,1.85-2.10
 MEM @ POR,POR win + Toumani Camara 10+ pa,2,0.5515,0.5099,1.96,2.06,1.97,0.0067,1.021,1.85-2.10
 MEM @ POR,POR win + Toumani Camara 15+ pra,2,0.5295,0.4895,2.04,2.15,2.05,0.0056,1.02,1.85-2.10
