@@ -434,15 +434,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,14.5,False,0.2692,,model only,0.2692
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,15.5,False,0.2217,,model only,0.2217
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pra,16.5,False,0.1785,,model only,0.1785
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7945,0.7981,est,0.7973
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7209,0.7253,est,0.7244
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6429,0.6479,est,0.6468
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5582,0.5636,est,0.5625
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4798,0.4853,book,0.4841
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.4036,0.4089,est,0.4077
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3336,0.3385,est,0.3374
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2738,0.2781,est,0.2772
-401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.222,0.2259,est,0.225
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,5.5,False,0.7945,0.8014,est,0.7999
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,6.5,False,0.7209,0.7294,est,0.7276
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,7.5,False,0.6429,0.6527,est,0.6505
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,8.5,False,0.5582,0.5688,est,0.5665
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,9.5,True,0.4798,0.4905,book,0.4882
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,10.5,False,0.4036,0.4139,est,0.4117
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,11.5,False,0.3336,0.3432,est,0.3411
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,12.5,False,0.2738,0.2823,est,0.2805
+401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pr,13.5,False,0.222,0.2295,est,0.2279
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,3.5,False,0.8315,,model only,0.8315
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,4.5,False,0.7457,,model only,0.7457
 401909451,SAS @ DAL,DAL,1642358,Morez Johnson Jr.,pa,5.5,False,0.6474,,model only,0.6474
