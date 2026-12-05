@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Kevin Huerter 10+ pra,2,0.6887,0.484,2.07,2.17,2.01,-0.0275,0.996,1.85-2.10
-BOS @ DET,Jayson Tatum ast under 6.5 + Kevin Huerter 10+ pra,2,0.5633,0.4036,2.48,2.6,2.4,-0.0319,0.998,2.10-2.50
-BOS @ DET,Isaiah Joe ra under 6.5 + Kevin Huerter 10+ pra,2,0.6538,0.4716,2.12,2.23,2.05,-0.0333,0.997,1.85-2.10
-BOS @ DET,Isaiah Joe pra under 20.5 + Kevin Huerter 10+ pra,2,0.5663,0.4079,2.45,2.57,2.35,-0.0404,0.991,2.10-2.50
-BOS @ DET,Isaiah Joe ast under 2.5 + Kevin Huerter 10+ pra,2,0.5317,0.3935,2.54,2.67,2.43,-0.0421,0.999,2.10-2.50
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6251,0.4674,2.14,2.25,2.05,-0.0435,0.998,1.85-2.10
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Kevin Huerter 10+ pra,2,0.6887,0.4799,2.08,2.19,2.03,-0.0247,0.996,1.85-2.10
+BOS @ DET,Jayson Tatum ast under 6.5 + Kevin Huerter 10+ pra,2,0.5633,0.4002,2.5,2.62,2.43,-0.0292,0.998,2.10-2.50
+BOS @ DET,Isaiah Joe pra under 21.5 + Kevin Huerter 10+ pra,2,0.6094,0.4303,2.32,2.44,2.25,-0.0321,0.993,2.10-2.50
+BOS @ DET,Isaiah Joe ra under 6.5 + Kevin Huerter 10+ pra,2,0.6538,0.4767,2.1,2.2,2.02,-0.0365,0.997,1.85-2.10
+BOS @ DET,Kevin Huerter 9+ pts + Sam Hauser 5+ pr,2,0.5711,0.4228,2.37,2.48,2.28,-0.0365,1.002,2.10-2.50
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Sam Hauser 5+ pr,2,0.665,0.4951,2.02,2.12,1.94,-0.0408,1.0,1.85-2.10
 BOS @ DET,Isaiah Joe 3pm under 3.5 + Sam Hauser 5+ pra,2,0.6882,0.5214,1.92,2.01,1.83,-0.0454,1.0,1.65-1.85
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pa,2,0.7227,0.5519,1.81,1.9,1.72,-0.0489,0.999,1.65-1.85
-BOS @ DET,Isaiah Joe 3pm under 3.5 + Payton Pritchard 10+ pra,2,0.7048,0.5416,1.85,1.94,1.76,-0.0492,1.0,1.65-1.85
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Payton Pritchard 10+ pra,2,0.7048,0.5399,1.85,1.94,1.76,-0.0483,1.0,1.65-1.85
+BOS @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pa,2,0.7227,0.5515,1.81,1.9,1.72,-0.0486,0.999,1.65-1.85
 BOS @ DET,Jayson Tatum 6+ reb + Duncan Robinson 10+ pa,2,0.652,0.5981,1.67,1.76,1.5,-0.1029,1.002,1.50-1.65
-BOS @ DET,Kevin Huerter 10+ pra + Sam Hauser 5+ pr + Daniss Jenkins 1+ 3pm,3,0.676,0.5417,1.85,1.94,1.62,-0.1252,1.004,1.50-1.65
-BOS @ DET,Kevin Huerter 10+ pra + Jayson Tatum 6+ reb + Sam Hauser 5+ pra,3,0.6792,0.544,1.84,1.93,1.6,-0.1295,0.999,1.50-1.65
+BOS @ DET,Kevin Huerter 10+ pra + Daniss Jenkins 1+ 3pm + Sam Hauser 5+ pra,3,0.6987,0.5591,1.79,1.88,1.56,-0.1255,1.003,1.50-1.65
+BOS @ DET,Kevin Huerter 10+ pra + Jayson Tatum 6+ reb + Sam Hauser 5+ pra,3,0.6792,0.5394,1.85,1.95,1.62,-0.1271,0.999,1.50-1.65
 MEM @ POR,Scoot Henderson 23+ pra + Sidy Cissoko 10+ pra,2,0.5681,0.4096,2.44,2.56,2.39,-0.0196,1.013,2.10-2.50
 MEM @ POR,Scoot Henderson 19+ pa + Sidy Cissoko 10+ pra,2,0.5934,0.4371,2.29,2.4,2.24,-0.0229,1.014,2.10-2.50
 MEM @ POR,Scoot Henderson 23+ pra + Toumani Camara 15+ pra,2,0.5254,0.397,2.52,2.64,2.43,-0.0352,1.012,2.10-2.50
