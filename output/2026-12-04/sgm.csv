@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ ATL,Aaron Wiggins 11+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.5849,0.446,2.24,2.35,2.22,-0.0091,1.001,2.10-2.50
-PHI @ ATL,Jabari Walker 5+ pts + Kentavious Caldwell-Pope 5+ pra,2,0.6275,0.4267,2.34,2.46,2.32,-0.0111,1.0,2.10-2.50
-PHI @ ATL,Jabari Walker 5+ pts + Anfernee Simons 5+ pa,2,0.6106,0.4298,2.33,2.44,2.29,-0.0176,1.004,2.10-2.50
-PHI @ ATL,Aaron Wiggins 11+ pts + Dyson Daniels 10+ pr,2,0.6044,0.4953,2.02,2.12,1.96,-0.0292,1.003,1.85-2.10
-PHI @ ATL,Jabari Walker 5+ pts + VJ Edgecombe 10+ pr,2,0.6389,0.468,2.14,2.24,2.07,-0.0293,1.004,1.85-2.10
-PHI @ ATL,Aaron Wiggins 11+ pts + VJ Edgecombe 10+ pa,2,0.5801,0.4754,2.1,2.21,2.04,-0.0294,1.003,1.85-2.10
-PHI @ ATL,LeBron James ast under 7.5 + Dyson Daniels 10+ pr,2,0.6407,0.5263,1.9,2.0,1.76,-0.0722,1.0,1.65-1.85
-PHI @ ATL,LeBron James ast under 7.5 + VJ Edgecombe 10+ pr,2,0.6264,0.5158,1.94,2.04,1.79,-0.0776,0.995,1.65-1.85
-PHI @ ATL,LeBron James ast under 7.5 + VJ Edgecombe 10+ pa,2,0.611,0.5019,1.99,2.09,1.84,-0.0782,0.994,1.65-1.85
-PHI @ ATL,Luguentz Dort 10+ pra + Onyeka Okongwu 10+ pts,2,0.663,0.5978,1.67,1.76,1.51,-0.0964,1.004,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Anfernee Simons 5+ pa + Luguentz Dort 10+ pra,3,0.6987,0.5486,1.82,1.91,1.6,-0.1216,1.002,1.50-1.65
-PHI @ ATL,Kentavious Caldwell-Pope 5+ pra + Anfernee Simons 5+ pa + VJ Edgecombe 1+ 3pm,3,0.7102,0.5604,1.78,1.87,1.56,-0.1232,1.002,1.50-1.65
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.7314,0.5273,1.9,1.99,1.84,-0.0324,0.998,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5386,1.86,1.95,1.79,-0.0341,0.998,1.65-1.85
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.6897,0.508,1.97,2.07,1.9,-0.0368,1.0,1.85-2.10
