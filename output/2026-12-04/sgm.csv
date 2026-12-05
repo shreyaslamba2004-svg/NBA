@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 10+ pra,2,0.7314,0.5287,1.89,1.99,1.83,-0.0334,0.998,1.65-1.85
-SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5384,1.86,1.95,1.79,-0.034,0.998,1.65-1.85
-SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 15+ pr,2,0.5316,0.4066,2.46,2.58,2.37,-0.0366,1.015,2.10-2.50
-SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.6897,0.5089,1.96,2.06,1.89,-0.0374,1.0,1.85-2.10
-SAS @ DAL,Daniel Gafford 8+ pts + P.J. Washington 15+ pr,2,0.5081,0.394,2.54,2.66,2.43,-0.0408,1.016,2.10-2.50
-SAS @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pr,2,0.7633,0.5714,1.75,1.84,1.68,-0.0415,1.0,1.65-1.85
-SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 10+ pa,2,0.5444,0.4213,2.37,2.49,2.27,-0.0427,1.012,2.10-2.50
-SAS @ DAL,Max Christie 3pm under 1.5 + Zaccharie Risacher 5+ pa,2,0.6685,0.5116,1.95,2.05,1.85,-0.0515,0.996,1.85-2.10
-SAS @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pa,2,0.644,0.4904,2.04,2.14,1.93,-0.0517,0.994,1.85-2.10
-SAS @ DAL,Daniel Gafford 4+ reb + P.J. Washington 15+ pr + Stephon Castle 4+ ast,3,0.6091,0.5307,1.88,1.98,1.61,-0.1464,1.005,1.50-1.65
-SAS @ DAL,Daniel Gafford 4+ reb + P.J. Washington 15+ pr + Zaccharie Risacher 5+ pa,3,0.5846,0.5177,1.93,2.03,1.65,-0.147,1.009,1.50-1.65
-SAS @ DAL,Daniel Gafford 4+ reb + P.J. Washington 15+ pr + Cooper Flagg 4+ reb,3,0.6157,0.54,1.85,1.94,1.58,-0.1491,1.004,1.50-1.65
+SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 5+ pa,2,0.7428,0.5399,1.85,1.94,1.79,-0.0349,0.998,1.65-1.85
+SAS @ DAL,Max Christie 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.6897,0.5099,1.96,2.06,1.89,-0.0379,1.0,1.85-2.10
+SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 15+ pr,2,0.5316,0.4078,2.45,2.57,2.36,-0.0395,1.015,2.10-2.50
+SAS @ DAL,Max Christie 3pm under 1.5 + Stephon Castle 4+ ast,2,0.7013,0.5228,1.91,2.01,1.83,-0.0416,0.998,1.65-1.85
+SAS @ DAL,Daniel Gafford 8+ pts + P.J. Washington 15+ pr,2,0.5081,0.3959,2.53,2.65,2.42,-0.0421,1.016,2.10-2.50
+SAS @ DAL,Daniel Gafford 14+ pr + P.J. Washington 10+ pa,2,0.5444,0.4215,2.37,2.49,2.27,-0.0449,1.012,2.10-2.50
+SAS @ DAL,Max Christie 3pm under 1.5 + Zaccharie Risacher 5+ pa,2,0.6685,0.5123,1.95,2.05,1.85,-0.0518,0.996,1.85-2.10
+SAS @ DAL,Max Christie 3pm under 1.5 + P.J. Washington 10+ pa,2,0.644,0.4914,2.04,2.14,1.93,-0.0523,0.994,1.85-2.10
+SAS @ DAL,Daniel Gafford 4+ reb + Stephon Castle 4+ ast + P.J. Washington 15+ pr,3,0.6091,0.5288,1.89,1.99,1.62,-0.1454,1.005,1.50-1.65
+SAS @ DAL,Daniel Gafford 4+ reb + Stephon Castle 4+ ast + P.J. Washington 10+ pa,3,0.6251,0.5476,1.83,1.92,1.56,-0.1484,1.004,1.50-1.65
+SAS @ DAL,Daniel Gafford 4+ reb + P.J. Washington 15+ pr + Zaccharie Risacher 5+ pa,3,0.5846,0.5217,1.92,2.01,1.63,-0.1488,1.009,1.50-1.65
