@@ -1,6 +1,6 @@
 # NBA model · Sat 05 Dec 2026 (US date)
 
-Updated **Sun 06 Dec, 08:35 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-05/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 06 Dec, 08:40 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-05/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -108,7 +108,7 @@ Out: Jrue Holiday (POR), Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Cedric Coward | 99% | 30.5<br><sub>26,28,31,29,32</sub> | 17.0<br><sub>14,22,16,24,12</sub> | 17.5 · –<br><sub>o 46% · u 54%</sub> | 7.5<br><sub>10,3,13,3,10</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 3.3<br><sub>1,3,4,4,3</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 1.9<br><sub>0,2,1,4,2</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 1.3 | 0.5 | 2.1 | 27.8 |
-| Ty Jerome | 99% | 28.7<br><sub>25,27,27,27,28</sub> | 20.6<br><sub>17,18,11,12,17</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 3.2<br><sub>5,1,3,4,4</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 4.6<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 2.3<br><sub>1,2,1,0,1</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.3 | 0.2 | 2.6 | 28.4 |
+| Ty Jerome | 99% | 28.7<br><sub>25,27,27,27,28</sub> | 20.6<br><sub>17,18,11,12,17</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 3.2<br><sub>5,1,3,4,4</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 4.6<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 2.3<br><sub>1,2,1,0,1</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.3 | 0.2 | 2.6 | 28.4 |
 | Jaylen Wells | 99% | 26.6<br><sub>27,25,27,27,23</sub> | 10.9<br><sub>19,10,13,5,10</sub> | 9.5 · –<br><sub>o 50% · u 50%</sub> | 3.3<br><sub>6,3,4,4,3</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 1.3<br><sub>1,2,1,0,2</sub> |  | 1.5<br><sub>3,1,3,1,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.0 | 0.2 | 0.8 | 15.5 |
 | Cam Spencer | 99% | 26.3<br><sub>24,28,26,27,28</sub> | 12.6<br><sub>16,16,6,21,10</sub> | 12.5 · –<br><sub>o 49% · u 51%</sub> | 2.9<br><sub>0,6,4,0,7</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 5.5<br><sub>4,4,6,7,5</sub> | 4.5<br><sub>o 58% · u 42%</sub> | 1.6<br><sub>2,2,1,1,2</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 0.9 | 0.2 | 1.7 | 21.0 |
 | Kris Murray | 96% | 26.1<br><sub>32,29,33,30,30</sub> | 5.7<br><sub>8,6,15,7,3</sub> | 6.5 · –<br><sub>o 48% · u 52%</sub> | 3.8<br><sub>4,6,1,7,7</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 1.5<br><sub>3,2,3,3,0</sub> |  | 0.6<br><sub>0,0,1,1,0</sub> |  | 1.4 | 0.6 | 0.8 | 11.0 |
