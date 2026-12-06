@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ POR,Scoot Henderson 23+ pra + Sidy Cissoko 10+ pra,2,0.5681,0.4186,2.39,2.51,2.32,-0.0269,1.013,2.10-2.50
-MEM @ POR,Scoot Henderson 19+ pa + Sidy Cissoko 10+ pra,2,0.5934,0.4482,2.23,2.34,2.16,-0.0315,1.014,2.10-2.50
-MEM @ POR,Donovan Clingan 15+ ra + Sidy Cissoko 10+ pra,2,0.5894,0.4323,2.31,2.43,2.24,-0.0332,1.003,2.10-2.50
-MEM @ POR,Donovan Clingan 15+ ra + Sidy Cissoko 5+ pa,2,0.6309,0.4735,2.11,2.22,2.03,-0.0411,1.002,1.85-2.10
-MEM @ POR,Scoot Henderson 19+ pa + Sidy Cissoko 5+ pa,2,0.631,0.4877,2.05,2.15,1.96,-0.0456,1.006,1.85-2.10
-MEM @ POR,Kris Murray ra under 6.5 + Sidy Cissoko 10+ pra,2,0.6298,0.4763,2.1,2.2,2.0,-0.048,0.998,1.85-2.10
+MEM @ POR,Donovan Clingan 13+ pts + Sidy Cissoko 10+ pra,2,0.5212,0.4339,2.3,2.42,2.29,-0.0049,1.008,2.10-2.50
+MEM @ POR,Donovan Clingan 13+ pts + Sidy Cissoko 5+ pa,2,0.5559,0.4735,2.11,2.22,2.08,-0.0164,1.004,1.85-2.10
+MEM @ POR,Donovan Clingan 13+ pts + Toumani Camara 10+ pa,2,0.4981,0.4338,2.31,2.42,2.27,-0.0165,1.011,2.10-2.50
+MEM @ POR,Donovan Clingan 13+ pts + Scoot Henderson 1+ 3pm,2,0.5195,0.4491,2.23,2.34,2.18,-0.0209,1.004,2.10-2.50
+MEM @ POR,Donovan Clingan 13+ pts + Sidy Cissoko 5+ pr,2,0.5684,0.4939,2.02,2.13,1.97,-0.0259,1.0,1.85-2.10
+MEM @ POR,Scoot Henderson 16+ pts + Sidy Cissoko 5+ pa,2,0.5969,0.4678,2.14,2.24,2.06,-0.0366,1.007,1.85-2.10
 MEM @ POR,Kris Murray ra under 6.5 + Sidy Cissoko 5+ pa,2,0.6758,0.5229,1.91,2.01,1.81,-0.0534,1.0,1.65-1.85
-MEM @ POR,Donovan Clingan 2+ blk + Sidy Cissoko 10+ pra,2,0.6625,0.5202,1.92,2.02,1.82,-0.0554,1.001,1.65-1.85
 MEM @ POR,Kris Murray ra under 6.5 + Sidy Cissoko 5+ pr,2,0.6939,0.5477,1.83,1.92,1.72,-0.0586,1.0,1.65-1.85
-MEM @ POR,Donovan Clingan 2+ blk + Sidy Cissoko 5+ pa,2,0.7095,0.57,1.75,1.84,1.64,-0.0626,1.0,1.50-1.65
-MEM @ POR,Donovan Clingan 2+ blk + Sidy Cissoko 5+ pr,2,0.7275,0.5962,1.68,1.76,1.56,-0.069,1.0,1.50-1.65
-MEM @ POR,Donovan Clingan 2+ blk + Toumani Camara 1+ 3pm,2,0.6792,0.5746,1.74,1.83,1.61,-0.0763,1.001,1.50-1.65
+MEM @ POR,Kris Murray ra under 6.5 + Donovan Clingan 1+ blk,2,0.6446,0.5103,1.96,2.06,1.84,-0.0611,0.999,1.65-1.85
+MEM @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 10+ reb,2,0.7394,0.6066,1.65,1.73,1.53,-0.0724,1.001,1.50-1.65
+MEM @ POR,Donovan Clingan 10+ reb + Sidy Cissoko 5+ pa + Toumani Camara 10+ pa,3,0.6814,0.538,1.86,1.95,1.64,-0.1189,1.007,1.50-1.65
+MEM @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa,3,0.6914,0.5463,1.83,1.92,1.61,-0.1215,1.004,1.50-1.65
