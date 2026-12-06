@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Sun 06 Dec, 05:45 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 06 Dec, 06:10 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -28,7 +28,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Shai Gilgeous-Alexander PTS over 49.5 (50+) | LAL @ OKC | draftkings | 22.00 | 19.46 | 12.01 | 8.3% | 4.2% | 5.1% | +13.0% | +83.2% | 0.1% |
 | James Harden PA over 39.5 (40+) | ORL @ CLE | draftkings | 19.00 | 16.92 | 10.55 | 9.5% | 4.9% | 5.9% | +12.3% | +80.1% | 0.2% |
 | Kevin Durant PTS over 34.5 (35+) | PHX @ HOU | draftkings | 15.00 | 13.46 | 8.51 | 11.8% | 6.2% | 7.4% | +11.5% | +76.3% | 0.2% |
-| Shai Gilgeous-Alexander PA over 59.5 (60+) | LAL @ OKC | draftkings | 26.00 | 23.31 | 14.76 | 6.8% | 3.6% | 4.3% | +11.5% | +76.1% | 0.1% |
 | Anthony Davis AST over 5.5 (6+) | WAS @ NYK | draftkings | 18.20 | 16.34 | 10.36 | 9.7% | 5.1% | 6.1% | +11.4% | +75.6% | 0.2% |
 | Jamal Murray PTS over 39.5 (40+) | SAC @ DEN | draftkings | 16.40 | 14.93 | 9.71 | 10.3% | 5.7% | 6.7% | +9.9% | +68.9% | 0.2% |
 | Jamal Murray PA over 44.5 (45+) | SAC @ DEN | draftkings | 13.00 | 11.85 | 7.72 | 13.0% | 7.2% | 8.4% | +9.8% | +68.3% | 0.2% |
@@ -43,6 +42,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jamal Murray PRA over 49.5 (50+) | SAC @ DEN | draftkings | 12.40 | 11.52 | 7.82 | 12.8% | 7.5% | 8.7% | +7.7% | +58.6% | 0.2% |
 | Anthony Black PA over 24.5 (25+) | ORL @ CLE | draftkings | 8.50 | 7.92 | 5.41 | 18.5% | 11.0% | 12.6% | +7.3% | +57.0% | 0.2% |
 | Alperen Sengun PTS over 29.5 (30+) | PHX @ HOU | draftkings | 7.40 | 6.90 | 4.72 | 21.2% | 12.6% | 14.5% | +7.3% | +56.8% | 0.3% |
+| James Harden PTS over 34.5 (35+) | ORL @ CLE | draftkings | 27.00 | 25.19 | 17.28 | 5.8% | 3.5% | 4.0% | +7.1% | +56.2% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -59,7 +59,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | PHX @ HOU | Mon 07 Dec 07:30 | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o221.5 56% |
-| MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -3.5 covers 42%; o229.5 59% |
+| MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -2.5 covers 45%; o229.5 59% |
 | ORL @ CLE | Mon 07 Dec 10:00 | 115.6–113.5 | ORL 56% | 1.79 / 2.26 | CLE +2.5 | 228.5 | CLE -2.5 covers 38%; o222.5 63% |
 | WAS @ NYK | Mon 07 Dec 10:00 | 105.7–115.4 | WAS 25% | 4.07 / 1.33 | NYK -9.5 | 220.5 | NYK -10.5 covers 47%; o217.5 57% |
 | LAC @ MIN | Mon 07 Dec 11:00 | 109.8–117.0 | LAC 31% | 3.27 / 1.44 | MIN -7.5 | 226.5 | MIN -7.5 covers 50%; o218.5 67% |
@@ -476,9 +476,9 @@ Out: Chet Holmgren (OKC), Cason Wallace (OKC), Jalen Williams (OKC), Jaylin Will
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Luka Doncic | 99% | 36.6<br><sub>33,39,36,37,38</sub> | 30.4<br><sub>28,31,38,26,45</sub> | 33.5 · –<br><sub>o 46% · u 54%</sub> | 6.8<br><sub>4,6,7,1,12</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 7.6<br><sub>8,8,6,9,11</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 3.7<br><sub>3,1,6,2,7</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 1.7 | 0.5 | 4.7 | 44.8 |
-| Austin Reaves | 99% | 35.4<br><sub>-,36,37,40,38</sub> | 19.8<br><sub>-,21,27,18,19</sub> | 21.5 · –<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>-,8,8,0,4</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 4.5<br><sub>-,1,6,4,4</sub> | 4.5<br><sub>o 51% · u 49%</sub> | 2.2<br><sub>-,5,3,3,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 0.9 | 0.4 | 3.2 | 28.4 |
-| Walker Kessler | 99% | 30.5<br><sub>36,35,35,32,32</sub> | 11.1<br><sub>10,10,11,10,11</sub> | 11.5 · –<br><sub>o 48% · u 52%</sub> | 10.5<br><sub>12,13,16,12,10</sub> | 11.5<br><sub>o 46% · u 54%</sub> | 1.6<br><sub>0,4,2,1,0</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.8 | 1.7 | 1.6 | 23.2 |
+| Luka Doncic | 99% | 36.6<br><sub>33,39,36,37,38</sub> | 30.4<br><sub>28,31,38,26,45</sub> | 33.5 · –<br><sub>o 45% · u 55%</sub> | 6.8<br><sub>4,6,7,1,12</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 7.6<br><sub>8,8,6,9,11</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 3.7<br><sub>3,1,6,2,7</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 1.7 | 0.5 | 4.7 | 44.8 |
+| Austin Reaves | 99% | 35.4<br><sub>-,36,37,40,38</sub> | 19.8<br><sub>-,21,27,18,19</sub> | 21.5 · –<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>-,8,8,0,4</sub> | 4.5<br><sub>o 40% · u 60%</sub> | 4.5<br><sub>-,1,6,4,4</sub> | 4.5<br><sub>o 51% · u 49%</sub> | 2.2<br><sub>-,5,3,3,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 0.9 | 0.4 | 3.2 | 28.4 |
+| Walker Kessler | 99% | 30.5<br><sub>36,35,35,32,32</sub> | 11.1<br><sub>10,10,11,10,11</sub> | 11.5 · –<br><sub>o 48% · u 52%</sub> | 10.5<br><sub>12,13,16,12,10</sub> | 11.5<br><sub>o 46% · u 54%</sub> | 1.6<br><sub>0,4,2,1,0</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.8 | 1.7 | 1.6 | 23.2 |
 | Quentin Grimes | 99% | 26.2<br><sub>30,26,24,22,32</sub> | 10.2<br><sub>9,9,7,6,14</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 2.9<br><sub>3,0,1,1,2</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 2.4<br><sub>8,1,0,4,4</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.4<br><sub>1,2,1,1,2</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 0.6 | 0.3 | 1.5 | 15.4 |
 | Jake LaRavia | 99% | 22.8<br><sub>37,34,26,25,19</sub> | 6.4<br><sub>15,10,5,5,2</sub> | 6.5 · –<br><sub>o 47% · u 53%</sub> | 4.1<br><sub>10,3,6,7,4</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>1,0,2,2,2</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 0.7<br><sub>1,2,1,1,0</sub> | 0.5<br><sub>o 61% · u 39%</sub> | 0.9 | 0.5 | 1.0 | 12.0 |
 | Ziaire Williams | 99% | 18.6<br><sub>19,16,20,17,25</sub> | 6.7<br><sub>9,0,5,7,20</sub> |  | 2.4<br><sub>4,2,4,5,4</sub> |  | 1.0<br><sub>0,3,0,0,1</sub> |  | 0.9<br><sub>2,0,1,1,5</sub> |  | 0.8 | 0.2 | 0.8 | 10.1 |
