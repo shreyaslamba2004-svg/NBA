@@ -1,26 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ORL @ CLE,James Harden 18+ pts + Anthony Black 15+ pra,2,0.5284,0.4084,2.45,2.57,2.47,0.01,1.004,2.10-2.50
-ORL @ CLE,James Harden 18+ pts + Anthony Black 10+ pr,2,0.5622,0.4463,2.24,2.35,2.24,0.0004,1.003,2.10-2.50
-ORL @ CLE,James Harden 18+ pts + Anthony Black 10+ pa,2,0.5643,0.4498,2.22,2.33,2.22,-0.0028,1.001,2.10-2.50
-ORL @ CLE,Anthony Black 12+ pts + James Harden 15+ pa,2,0.5792,0.4701,2.13,2.23,2.1,-0.0148,1.002,1.85-2.10
-ORL @ CLE,James Harden 18+ pts + Wendell Carter Jr. 10+ pr,2,0.5949,0.4973,2.01,2.11,1.98,-0.0157,1.003,1.85-2.10
-ORL @ CLE,Anthony Black 12+ pts + Wendell Carter Jr. 10+ pr,2,0.5901,0.4831,2.07,2.17,2.03,-0.0172,1.002,1.85-2.10
-ORL @ CLE,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.6973,0.5439,1.84,1.93,1.73,-0.0602,0.996,1.65-1.85
-ORL @ CLE,Sam Merrill 3pm under 2.5 + James Harden 1+ 3pm,2,0.6919,0.5466,1.83,1.92,1.72,-0.0612,0.999,1.65-1.85
-ORL @ CLE,Sam Merrill 3pm under 2.5 + Wendell Carter Jr. 10+ pr,2,0.7173,0.5661,1.77,1.85,1.66,-0.0614,0.999,1.65-1.85
-ORL @ CLE,Anthony Black 10+ pr + James Harden 4+ ast + Franz Wagner 4+ reb,3,0.7033,0.5576,1.79,1.88,1.57,-0.1242,1.002,1.50-1.65
-WAS @ NYK,AJ Dybantsa pts under 17.5 + NYK win,2,0.4805,0.4355,2.3,2.41,2.5,0.0883,1.044,2.10-2.50
-WAS @ NYK,NYK win + Anthony Davis pts under 21.5,2,0.403,0.4156,2.41,2.53,2.5,0.0385,1.049,2.10-2.50
-WAS @ NYK,NYK win + Trae Young pts under 15.5,2,0.3639,0.4213,2.37,2.49,2.46,0.0379,1.054,2.10-2.50
-WAS @ NYK,AJ Dybantsa pts under 17.5 + Kyshawn George 10+ pa,2,0.585,0.4787,2.09,2.19,2.07,-0.0108,0.996,1.85-2.10
-WAS @ NYK,NYK win + Mikal Bridges reb under 4.5,2,0.5278,0.4718,2.12,2.23,2.07,-0.023,0.998,1.85-2.10
-WAS @ NYK,Trae Young 15+ pts + Kyshawn George 15+ pra,2,0.5628,0.4699,2.13,2.23,2.03,-0.0456,1.008,1.85-2.10
-WAS @ NYK,NYK win + Alex Sarr 10+ pr,2,0.6428,0.6274,1.59,1.67,1.5,-0.0573,0.991,1.50-1.65
-WAS @ NYK,Mikal Bridges reb under 4.5 + Anthony Davis 6+ reb,2,0.6662,0.5269,1.9,1.99,1.78,-0.062,1.0,1.65-1.85
-WAS @ NYK,Mikal Bridges reb under 4.5 + Alex Sarr 10+ pra,2,0.6449,0.5122,1.95,2.05,1.83,-0.0629,1.0,1.65-1.85
-WAS @ NYK,Mikal Bridges reb under 4.5 + Alex Sarr 5+ pa,2,0.6613,0.5241,1.91,2.0,1.79,-0.0632,0.999,1.65-1.85
-WAS @ NYK,NYK win + Anthony Davis 6+ reb + Trae Young 1+ 3pm,3,0.6335,0.5814,1.72,1.81,1.55,-0.0996,0.995,1.50-1.65
-WAS @ NYK,NYK win + Anthony Davis 6+ reb + Alex Sarr 10+ pra,3,0.6458,0.5898,1.7,1.78,1.53,-0.1,0.993,1.50-1.65
 LAC @ MIN,Joan Beringer 12+ pr + Bones Hyland 2+ 3pm,2,0.7599,0.437,2.29,2.4,2.47,0.0792,1.0,2.10-2.50
 LAC @ MIN,Joan Beringer 12+ pr + Bones Hyland 10+ pts,2,0.8304,0.4799,2.08,2.19,2.25,0.0791,1.002,2.10-2.50
 LAC @ MIN,Joan Beringer 12+ pr + Bones Hyland 15+ pra,2,0.8592,0.4967,2.01,2.11,2.17,0.0783,1.001,2.10-2.50
@@ -45,15 +23,15 @@ LAL @ OKC,OKC win + Kenrich Williams 10+ pra,2,0.4465,0.418,2.39,2.51,2.3,-0.037
 LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6783,0.6015,1.66,1.75,1.51,-0.0928,1.003,1.50-1.65
 LAL @ OKC,Isaiah Hartenstein 8+ reb + Kenrich Williams 10+ pra,2,0.6707,0.6009,1.66,1.75,1.5,-0.0979,1.001,1.50-1.65
 LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Quentin Grimes 10+ pra + Luka Doncic 4+ reb,3,0.662,0.5457,1.83,1.92,1.59,-0.1316,1.006,1.50-1.65
-SAC @ DEN,Darius Acuff Jr. pa under 32.5 + DEN win,2,0.5309,0.4655,2.15,2.26,2.11,-0.0165,1.038,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pra under 35.5 + DEN win,2,0.5111,0.4498,2.22,2.33,2.19,-0.0167,1.04,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pts under 24.5 + DEN win,2,0.5194,0.4545,2.2,2.31,2.16,-0.0194,1.035,2.10-2.50
-SAC @ DEN,DEN win + Darius Acuff Jr. pr under 28.5,2,0.5287,0.4718,2.12,2.23,2.06,-0.0262,1.034,1.85-2.10
-SAC @ DEN,Jamal Murray 3+ 3pm + DEN win,2,0.5388,0.4636,2.16,2.27,2.09,-0.0322,1.013,1.85-2.10
+SAC @ DEN,Darius Acuff Jr. pa under 32.5 + DEN win,2,0.5309,0.471,2.12,2.23,2.08,-0.0204,1.038,1.85-2.10
+SAC @ DEN,DEN win + Darius Acuff Jr. pr under 28.5,2,0.5287,0.4758,2.1,2.21,2.04,-0.0288,1.034,1.85-2.10
+SAC @ DEN,Jamal Murray 3+ 3pm + DEN win,2,0.5388,0.4655,2.15,2.26,2.08,-0.0318,1.013,1.85-2.10
+SAC @ DEN,Jamal Murray 3+ 3pm + Domantas Sabonis 25+ pra,2,0.5106,0.4048,2.47,2.59,2.34,-0.0522,1.007,2.10-2.50
 SAC @ DEN,DEN win + Aaron Gordon 2+ ast,2,0.5992,0.5521,1.81,1.9,1.71,-0.0546,1.012,1.65-1.85
-SAC @ DEN,Aaron Gordon 2+ ast + Jamal Murray 2+ 3pm,2,0.5798,0.4792,2.09,2.19,1.94,-0.0698,1.004,1.85-2.10
 SAC @ DEN,Aaron Gordon 2+ ast + Christian Braun 10+ pa,2,0.5858,0.5099,1.96,2.06,1.8,-0.0836,1.005,1.65-1.85
-SAC @ DEN,Aaron Gordon 2+ ast + Domantas Sabonis 6+ reb,2,0.6615,0.581,1.72,1.81,1.57,-0.0891,1.001,1.50-1.65
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Christian Braun 10+ pa,3,0.5998,0.5243,1.91,2.0,1.72,-0.1001,1.018,1.65-1.85
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6571,0.5698,1.75,1.84,1.56,-0.1127,1.001,1.50-1.65
+SAC @ DEN,Aaron Gordon 2+ ast + Domantas Sabonis 6+ reb,2,0.6615,0.582,1.72,1.8,1.56,-0.0895,1.001,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Christian Braun 10+ pa,3,0.5998,0.5248,1.91,2.0,1.71,-0.1003,1.018,1.65-1.85
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6571,0.5704,1.75,1.84,1.56,-0.1129,1.001,1.50-1.65
 SAC @ DEN,DEN win + Christian Braun 10+ pa + Domantas Sabonis 8+ reb,3,0.6113,0.5689,1.76,1.85,1.54,-0.1222,1.012,1.50-1.65
