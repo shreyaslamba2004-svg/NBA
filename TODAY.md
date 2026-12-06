@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 05:05 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 05:10 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -28,27 +28,27 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant PA over 39.5 (40+) | PHX @ HOU | draftkings | 16.20 | 13.74 | 7.86 | 12.7% | 5.8% | 7.3% | +18.0% | +106.1% | 0.3% |
 | James Harden PA over 39.5 (40+) | ORL @ CLE | draftkings | 19.00 | 16.16 | 9.32 | 10.7% | 4.9% | 6.2% | +17.5% | +103.9% | 0.2% |
 | James Harden PTS over 34.5 (35+) | ORL @ CLE | draftkings | 28.00 | 24.45 | 14.73 | 6.8% | 3.3% | 4.1% | +14.5% | +90.1% | 0.1% |
-| Keyonte George PA over 44.5 (45+) | MIL @ UTA | draftkings | 20.80 | 18.25 | 11.11 | 9.0% | 4.5% | 5.5% | +13.9% | +87.3% | 0.2% |
-| Keyonte George PA over 39.5 (40+) | MIL @ UTA | draftkings | 10.60 | 9.34 | 5.71 | 17.5% | 8.8% | 10.7% | +13.5% | +85.6% | 0.4% |
+| Shai Gilgeous-Alexander PA over 59.5 (60+) | LAL @ OKC | draftkings | 27.00 | 23.87 | 14.66 | 6.8% | 3.5% | 4.2% | +13.2% | +84.2% | 0.1% |
 | Anthony Davis AST over 5.5 (6+) | WAS @ NYK | draftkings | 18.00 | 15.97 | 9.91 | 10.1% | 5.2% | 6.3% | +12.7% | +81.7% | 0.2% |
-| Keyonte George PR over 39.5 (40+) | MIL @ UTA | draftkings | 14.20 | 12.74 | 8.06 | 12.4% | 6.6% | 7.8% | +11.5% | +76.2% | 0.2% |
 | Anthony Davis REB over 15.5 (16+) | WAS @ NYK | draftkings | 10.80 | 9.78 | 6.32 | 15.8% | 8.6% | 10.2% | +10.3% | +70.8% | 0.3% |
 | Jamal Murray PTS over 39.5 (40+) | SAC @ DEN | draftkings | 16.40 | 14.93 | 9.71 | 10.3% | 5.7% | 6.7% | +9.9% | +68.9% | 0.2% |
-| Jamal Murray PA over 49.5 (50+) | SAC @ DEN | draftkings | 24.00 | 21.93 | 14.37 | 7.0% | 3.9% | 4.6% | +9.5% | +67.0% | 0.1% |
 | Nikola Jokic PTS over 39.5 (40+) | SAC @ DEN | draftkings | 17.40 | 15.95 | 10.53 | 9.5% | 5.4% | 6.3% | +9.1% | +65.3% | 0.1% |
 | Kevin Durant PR over 44.5 (45+) | PHX @ HOU | draftkings | 22.00 | 20.24 | 13.48 | 7.4% | 4.2% | 4.9% | +8.7% | +63.2% | 0.1% |
-| Jamal Murray PA over 44.5 (45+) | SAC @ DEN | draftkings | 12.60 | 11.60 | 7.72 | 13.0% | 7.4% | 8.6% | +8.6% | +63.1% | 0.2% |
 | Brayden Burries REB over 9.5 (10+) | MIL @ UTA | draftkings | 14.80 | 13.62 | 9.08 | 11.0% | 6.3% | 7.3% | +8.6% | +63.0% | 0.2% |
 | Ajay Mitchell AST over 7.5 (8+) | LAL @ OKC | draftkings | 13.20 | 12.18 | 8.15 | 12.3% | 7.1% | 8.2% | +8.4% | +61.9% | 0.2% |
 | Donovan Mitchell PRA over 54.5 (55+) | ORL @ CLE | draftkings | 21.00 | 19.42 | 13.04 | 7.7% | 4.5% | 5.1% | +8.2% | +61.0% | 0.1% |
 | Jamal Murray PTS over 44.5 (45+) | SAC @ DEN | draftkings | 30.00 | 27.78 | 18.66 | 5.4% | 3.1% | 3.6% | +8.1% | +60.8% | 0.1% |
+| Nikola Jokic PA over 54.5 (55+) | SAC @ DEN | draftkings | 26.00 | 24.10 | 16.23 | 6.2% | 3.6% | 4.2% | +8.0% | +60.2% | 0.1% |
 | Alperen Sengun PR over 44.5 (45+) | PHX @ HOU | draftkings | 12.20 | 11.31 | 7.66 | 13.1% | 7.7% | 8.8% | +7.8% | +59.3% | 0.2% |
 | Anthony Davis REB over 17.5 (18+) | WAS @ NYK | draftkings | 20.40 | 19.01 | 12.96 | 7.7% | 4.6% | 5.3% | +7.4% | +57.4% | 0.1% |
 | Donovan Mitchell PR over 44.5 (45+) | ORL @ CLE | draftkings | 12.40 | 11.55 | 7.88 | 12.7% | 7.5% | 8.7% | +7.4% | +57.3% | 0.2% |
 | Anthony Davis REB over 13.5 (14+) | WAS @ NYK | draftkings | 5.43 | 5.07 | 3.47 | 28.8% | 17.2% | 19.7% | +7.2% | +56.4% | 0.4% |
 | Jamal Murray PRA over 54.5 (55+) | SAC @ DEN | draftkings | 22.00 | 20.58 | 14.19 | 7.0% | 4.2% | 4.9% | +6.9% | +55.1% | 0.1% |
-| Keyonte George PR over 34.5 (35+) | MIL @ UTA | draftkings | 6.65 | 6.22 | 4.29 | 23.3% | 14.1% | 16.1% | +6.9% | +54.9% | 0.3% |
 | Ace Bailey AST over 3.5 (4+) | MIL @ UTA | draftkings | 6.04 | 5.66 | 3.91 | 25.6% | 15.5% | 17.7% | +6.7% | +54.4% | 0.3% |
+| Jusuf Nurkic REB over 15.5 (16+) | MIL @ UTA | draftkings | 16.20 | 15.20 | 10.52 | 9.5% | 5.8% | 6.6% | +6.7% | +54.0% | 0.1% |
+| Trae Young AST over 13.5 (14+) | WAS @ NYK | draftkings | 15.60 | 14.64 | 10.14 | 9.9% | 6.0% | 6.8% | +6.6% | +53.8% | 0.1% |
+| Jamal Murray PRA over 49.5 (50+) | SAC @ DEN | draftkings | 11.80 | 11.14 | 7.82 | 12.8% | 7.9% | 9.0% | +6.0% | +50.9% | 0.1% |
+| Donovan Mitchell PR over 49.5 (50+) | ORL @ CLE | draftkings | 22.00 | 20.79 | 14.67 | 6.8% | 4.2% | 4.8% | +5.8% | +50.0% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -602,7 +602,7 @@ Out: Chet Holmgren (OKC), Nikola Topic (OKC), Cason Wallace (OKC), Jalen William
 | Jared McCain | 99% | 27.9<br><sub>36,28,31,25,27</sub> | 14.2<br><sub>13,9,9,20,12</sub> | 13.5 · –<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>5,1,4,3,0</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.7<br><sub>0,1,1,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 2.2<br><sub>1,1,1,2,2</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.8 | 0.2 | 1.4 | 18.8 |
 | Aday Mara | 52% | 22.6<br><sub>-,-,-,-,21</sub> | 10.2<br><sub>-,-,-,-,12</sub> | 9.5 · –<br><sub>o 48% · u 52%</sub> | 7.4<br><sub>-,-,-,-,8</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 1.9<br><sub>-,-,-,-,2</sub> |  | 0.0<br><sub>-,-,-,-,0</sub> |  | 0.4 | 1.4 | 1.5 | 19.5 |
 | Alex Caruso | 86% | 22.0<br><sub>-,26,24,25,27</sub> | 9.4<br><sub>-,11,13,16,19</sub> |  | 3.1<br><sub>-,2,3,3,4</sub> |  | 2.6<br><sub>-,2,4,0,4</sub> |  | 1.4<br><sub>-,3,3,3,2</sub> |  | 1.3 | 0.5 | 1.1 | 15.1 |
-| Kenrich Williams | 99% | 21.9<br><sub>26,25,22,21,23</sub> | 9.1<br><sub>20,13,8,9,10</sub> | 8.5 · –<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>9,5,4,6,1</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>2,1,1,0,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.2<br><sub>4,3,2,1,3</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.8 | 0.2 | 0.7 | 14.9 |
+| Kenrich Williams | 99% | 21.9<br><sub>26,25,22,21,23</sub> | 9.1<br><sub>20,13,8,9,10</sub> | 8.5 · –<br><sub>o 48% · u 52%</sub> | 4.1<br><sub>9,5,4,6,1</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>2,1,1,0,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.2<br><sub>4,3,2,1,3</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.8 | 0.2 | 0.7 | 14.9 |
 | Bennett Stirtz | 99% | 20.1<br><sub>19,24,17,27,20</sub> | 7.9<br><sub>5,6,6,9,6</sub> | 8.5 · –<br><sub>o 46% · u 54%</sub> | 1.9<br><sub>9,1,1,2,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 1.6<br><sub>3,2,0,3,1</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.3<br><sub>1,1,2,3,0</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.8 | 0.2 | 0.7 | 11.4 |
 | Micah Peavy | 97% | 17.0<br><sub>24,25,24,15,17</sub> | 4.1<br><sub>7,2,6,0,0</sub> |  | 3.4<br><sub>3,7,9,1,5</sub> |  | 0.8<br><sub>2,0,1,1,1</sub> |  | 0.4<br><sub>1,0,2,0,0</sub> |  | 0.6 | 0.2 | 0.6 | 8.3 |
 | Nique Clifford | 88% | 13.5<br><sub>6,12,16,17,11</sub> | 4.5<br><sub>0,0,9,2,2</sub> |  | 2.1<br><sub>0,2,2,6,5</sub> |  | 0.9<br><sub>0,0,1,0,1</sub> |  | 0.3<br><sub>0,0,1,0,0</sub> |  | 0.5 | 0.2 | 0.7 | 7.6 |
@@ -619,10 +619,10 @@ Out: Bryce Hopkins (DEN), Spencer Jones (DEN), Cam Whitmore (DEN), Alex Karaban 
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Darius Acuff Jr. | 99% | 36.6<br><sub>33,37,38,40,34</sub> | 23.6<br><sub>12,22,31,32,23</sub> | 25.5 · –<br><sub>o 47% · u 53%</sub> | 3.6<br><sub>1,4,6,2,3</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 7.4<br><sub>4,9,5,7,4</sub> | 7.5<br><sub>o 49% · u 51%</sub> | 2.6<br><sub>0,3,2,2,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.0 | 0.3 | 3.3 | 34.6 |
+| Darius Acuff Jr. | 99% | 36.6<br><sub>33,37,38,40,34</sub> | 23.6<br><sub>12,22,31,32,23</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 3.6<br><sub>1,4,6,2,3</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 7.4<br><sub>4,9,5,7,4</sub> | 7.5<br><sub>o 49% · u 51%</sub> | 2.6<br><sub>0,3,2,2,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.0 | 0.3 | 3.3 | 34.6 |
 | De'Andre Hunter | 93% | 33.8<br><sub>38,39,30,36,35</sub> | 14.7<br><sub>15,15,4,7,9</sub> | 14.5 · –<br><sub>o 51% · u 49%</sub> | 4.6<br><sub>7,7,3,1,2</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>8,3,1,3,2</sub> |  | 1.9<br><sub>1,3,0,0,1</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.9 | 0.2 | 1.6 | 21.6 |
 | Keegan Murray | 98% | 32.3<br><sub>39,42,18,34,30</sub> | 12.5<br><sub>14,18,2,14,6</sub> | 12.5 · –<br><sub>o 49% · u 51%</sub> | 5.0<br><sub>2,4,2,7,5</sub> | 4.5<br><sub>o 50% · u 50%</sub> | 1.7<br><sub>1,2,0,1,3</sub> |  | 1.4<br><sub>2,2,0,1,0</sub> |  | 0.8 | 0.9 | 1.1 | 19.2 |
-| Domantas Sabonis | 99% | 30.9<br><sub>30,37,31,16,33</sub> | 16.2<br><sub>20,27,14,6,21</sub> | 13.5 · –<br><sub>o 53% · u 47%</sub> | 11.9<br><sub>12,10,19,7,11</sub> | 11.5<br><sub>o 48% · u 52%</sub> | 5.4<br><sub>8,6,3,2,6</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 0.3<br><sub>0,1,0,0,0</sub> |  | 0.7 | 0.2 | 2.5 | 33.5 |
+| Domantas Sabonis | 99% | 30.9<br><sub>30,37,31,16,33</sub> | 16.2<br><sub>20,27,14,6,21</sub> | 13.5 · –<br><sub>o 54% · u 46%</sub> | 11.9<br><sub>12,10,19,7,11</sub> | 11.5<br><sub>o 49% · u 51%</sub> | 5.4<br><sub>8,6,3,2,6</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 0.3<br><sub>0,1,0,0,0</sub> |  | 0.7 | 0.2 | 2.5 | 33.5 |
 | Emanuel Sharp | 99% | 21.1<br><sub>13,25,28,12,29</sub> | 6.8<br><sub>0,9,9,6,17</sub> |  | 1.8<br><sub>1,2,2,0,4</sub> |  | 1.2<br><sub>2,3,2,0,1</sub> |  | 1.0<br><sub>0,3,2,2,3</sub> |  | 0.8 | 0.2 | 0.8 | 9.8 |
 | Precious Achiuwa | 99% | 18.9<br><sub>10,17,20,35,7</sub> | 8.8<br><sub>9,11,18,14,2</sub> |  | 5.0<br><sub>3,4,4,8,2</sub> |  | 1.1<br><sub>0,2,1,4,0</sub> |  | 0.3<br><sub>0,1,1,0,0</sub> |  | 0.7 | 0.5 | 0.8 | 14.9 |
 | Maxime Raynaud | 96% | 17.5<br><sub>-,-,-,-,11</sub> | 8.5<br><sub>-,-,-,-,6</sub> |  | 5.0<br><sub>-,-,-,-,2</sub> |  | 1.2<br><sub>-,-,-,-,2</sub> |  | 0.3<br><sub>-,-,-,-,0</sub> |  | 0.5 | 0.4 | 1.0 | 14.7 |
