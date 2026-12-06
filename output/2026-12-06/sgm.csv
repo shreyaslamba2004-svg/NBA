@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 PHX @ HOU,Kevin Durant 31+ pra + HOU win,2,0.4581,0.4177,2.39,2.51,2.41,0.0057,1.048,2.10-2.50
-PHX @ HOU,Kevin Durant 4+ ast + HOU win,2,0.5019,0.4295,2.33,2.44,2.33,-0.0003,1.019,2.10-2.50
+PHX @ HOU,Kevin Durant 4+ ast + HOU win,2,0.5019,0.4319,2.32,2.43,2.31,-0.0026,1.019,2.10-2.50
 PHX @ HOU,Kevin Durant 9+ ra + HOU win,2,0.5269,0.4481,2.23,2.34,2.21,-0.0089,1.012,2.10-2.50
 PHX @ HOU,Collin Gillespie 3pm under 2.5 + HOU win,2,0.5234,0.4816,2.08,2.18,2.03,-0.0217,1.028,1.85-2.10
-PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 20+ pr,2,0.6757,0.4937,2.03,2.13,1.97,-0.0273,1.008,1.85-2.10
-PHX @ HOU,Kevin Durant 4+ ast + Alperen Sengun 20+ pr,2,0.6378,0.4688,2.13,2.24,2.07,-0.0278,1.005,1.85-2.10
-PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 20+ pr,2,0.6542,0.5171,1.93,2.03,1.81,-0.0643,0.997,1.65-1.85
-PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 6+ reb,2,0.6382,0.5095,1.96,2.06,1.83,-0.0659,0.999,1.65-1.85
+PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 20+ pr,2,0.6757,0.4954,2.02,2.12,1.96,-0.0282,1.008,1.85-2.10
+PHX @ HOU,Kevin Durant 9+ ra + Jabari Smith Jr. 10+ pa,2,0.6351,0.4663,2.14,2.25,2.08,-0.0287,1.008,1.85-2.10
+PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5955,0.5969,1.68,1.76,1.57,-0.0605,1.015,1.50-1.65
+PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 20+ pr,2,0.6542,0.5189,1.93,2.02,1.8,-0.0652,0.997,1.65-1.85
+PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 6+ reb,2,0.6382,0.5089,1.96,2.06,1.84,-0.0656,0.999,1.65-1.85
 PHX @ HOU,HOU win + Kevin Durant 4+ reb,2,0.5952,0.5824,1.72,1.8,1.6,-0.0664,1.001,1.50-1.65
-PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 4+ ast,2,0.6377,0.5111,1.96,2.05,1.82,-0.0682,0.997,1.65-1.85
-PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5955,0.6135,1.63,1.71,1.52,-0.0682,1.015,1.50-1.65
-PHX @ HOU,Kevin Durant 4+ reb + Collin Gillespie 10+ pr,2,0.6724,0.5702,1.75,1.84,1.61,-0.0817,1.002,1.50-1.65
+PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 4+ ast,2,0.6377,0.5089,1.96,2.06,1.83,-0.0669,0.997,1.65-1.85
+PHX @ HOU,Kevin Durant 4+ reb + Jabari Smith Jr. 15+ pr,2,0.6824,0.5727,1.75,1.83,1.61,-0.0753,1.005,1.50-1.65
 MIL @ UTA,UTA win + Keyonte George 4+ ast,2,0.4544,0.4836,2.07,2.17,2.0,-0.0321,1.022,1.85-2.10
 MIL @ UTA,Kel'el Ware pr under 23.5 + Keyonte George 4+ ast,2,0.5719,0.4379,2.28,2.4,2.17,-0.0495,1.001,2.10-2.50
 MIL @ UTA,UTA win + Ace Bailey 1+ 3pm,2,0.4623,0.5048,1.98,2.08,1.88,-0.0497,1.012,1.85-2.10
