@@ -1767,7 +1767,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,6.5,False,0.7495,,model only,0.7495
 401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,7.5,False,0.6661,,model only,0.6661
 401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,8.5,False,0.5803,,model only,0.5803
-401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,9.5,False,0.4932,0.5592,book,0.5448
+401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,9.5,False,0.4932,,model only,0.4932
 401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,10.5,False,0.4117,,model only,0.4117
 401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,11.5,False,0.3394,,model only,0.3394
 401937101,LAL @ OKC,OKC,905241364,Bennett Stirtz,pr,12.5,False,0.2801,,model only,0.2801

@@ -1,6 +1,6 @@
 # Line ladders · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 10:39 AM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Mon 07 Dec, 10:44 AM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -1334,7 +1334,6 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 10.5 | 31% | 3.26 | 69% | 1.44 | est |
 | PTS | 11.5 | 24% | 4.12 | 76% | 1.32 | est |
 | PTS | 12.5 | 19% | 5.27 | 81% | 1.23 | est |
-| PR | 9.5 | 54% | 1.84 | 46% | 2.20 | book |
 
 </details>
 
