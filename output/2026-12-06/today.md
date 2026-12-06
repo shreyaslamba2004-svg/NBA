@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 07:45 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 07:50 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -64,7 +64,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 |---|--:|--:|--:|--:|--:|--:|--:|
 | Joan Beringer REB over 7.5 (8+) | LAC @ MIN | draftkings | 3.78 | Jaden McDaniels | 73.4% | 52.6% | +24.0% |
 | Joan Beringer REB over 5.5 (6+) | LAC @ MIN | draftkings | 2.03 | Jaden McDaniels | 89.4% | 74.5% | +9.1% |
-| Joan Beringer PR over 10.5 (11+) | LAC @ MIN | draftkings | 1.82 | Jaden McDaniels | 94.9% | 82.7% | +8.0% |
+| Joan Beringer PR over 10.5 (11+) | LAC @ MIN | draftkings | 1.83 | Jaden McDaniels | 94.9% | 82.7% | +8.6% |
 | Joan Beringer PTS over 5.5 (6+) | LAC @ MIN | draftkings | 1.94 | Jaden McDaniels | 85.9% | 73.5% | +6.5% |
 
 ## Projections
