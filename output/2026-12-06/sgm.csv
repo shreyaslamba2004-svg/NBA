@@ -11,18 +11,18 @@ LAC @ MIN,MIN win + Bones Hyland 10+ pts,2,0.5892,0.6224,1.61,1.69,1.58,-0.0155,
 LAC @ MIN,MIN win + Terrence Shannon Jr. 10+ pts,2,0.601,0.6468,1.55,1.62,1.51,-0.0238,1.011,1.50-1.65
 LAC @ MIN,MIN win + Trey Lyles 4+ reb,2,0.5308,0.5508,1.82,1.91,1.77,-0.0248,0.999,1.65-1.85
 LAC @ MIN,MIN win + Jonathan Kuminga 15+ pr,2,0.5971,0.6463,1.55,1.62,1.51,-0.0266,1.01,1.50-1.65
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Shai Gilgeous-Alexander 4+ ast,2,0.7357,0.5192,1.93,2.02,1.88,-0.0249,0.997,1.85-2.10
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6942,0.4967,2.01,2.11,1.96,-0.025,1.001,1.85-2.10
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7955,0.5737,1.74,1.83,1.7,-0.0266,1.001,1.65-1.85
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Kenrich Williams 5+ pa,2,0.7632,0.546,1.83,1.92,1.78,-0.0272,0.998,1.65-1.85
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Kenrich Williams 10+ pra,2,0.687,0.4938,2.03,2.13,1.97,-0.0278,0.999,1.85-2.10
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Isaiah Hartenstein 5+ pa,2,0.8081,0.5842,1.71,1.8,1.66,-0.0289,1.0,1.65-1.85
-LAL @ OKC,Walker Kessler pts under 12.5 + Shai Gilgeous-Alexander 4+ ast,2,0.5743,0.444,2.25,2.36,2.18,-0.0338,0.996,2.10-2.50
-LAL @ OKC,OKC win + Jared McCain 10+ pa,2,0.4567,0.4258,2.35,2.47,2.27,-0.0344,1.028,2.10-2.50
-LAL @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast,2,0.4769,0.4359,2.29,2.41,2.21,-0.0356,1.02,2.10-2.50
-LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6783,0.6015,1.66,1.75,1.51,-0.0928,1.003,1.50-1.65
-LAL @ OKC,Kenrich Williams 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6707,0.5973,1.67,1.76,1.51,-0.0963,1.001,1.50-1.65
-LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Quentin Grimes 10+ pra + Luka Doncic 4+ reb,3,0.662,0.5447,1.84,1.93,1.6,-0.1312,1.006,1.50-1.65
+LAL @ OKC,Alex Caruso 9+ pts + Jared McCain 10+ pa,2,0.5694,0.4089,2.45,2.57,2.43,-0.0048,1.01,2.10-2.50
+LAL @ OKC,Alex Caruso 9+ pts + Shai Gilgeous-Alexander 4+ ast,2,0.5833,0.4174,2.4,2.52,2.37,-0.0089,1.004,2.10-2.50
+LAL @ OKC,Alex Caruso 9+ pts + Kenrich Williams 5+ pa,2,0.5974,0.4364,2.29,2.41,2.25,-0.0171,1.002,2.10-2.50
+LAL @ OKC,Alex Caruso 11+ pa + Kenrich Williams 5+ pa,2,0.651,0.4744,2.11,2.21,2.05,-0.0285,1.002,1.85-2.10
+LAL @ OKC,Alex Caruso 11+ pa + Isaiah Hartenstein 5+ pa,2,0.6924,0.5076,1.97,2.07,1.91,-0.0299,1.002,1.85-2.10
+LAL @ OKC,Walker Kessler pts under 12.5 + Kenrich Williams 5+ pa,2,0.6048,0.4697,2.13,2.24,2.06,-0.0304,1.0,1.85-2.10
+LAL @ OKC,Alex Caruso 14+ pra + Isaiah Hartenstein 5+ pa,2,0.7115,0.5221,1.92,2.01,1.84,-0.0385,1.001,1.65-1.85
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Kenrich Williams 5+ pa,2,0.7141,0.5372,1.86,1.95,1.78,-0.0429,1.001,1.65-1.85
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Isaiah Hartenstein 5+ pa,2,0.7583,0.574,1.74,1.83,1.66,-0.0458,1.0,1.65-1.85
+LAL @ OKC,Alex Caruso 1+ 3pm + Isaiah Hartenstein 8+ reb,2,0.6833,0.6023,1.66,1.74,1.51,-0.0913,1.003,1.50-1.65
+LAL @ OKC,Isaiah Hartenstein 8+ reb + Quentin Grimes 10+ pra,2,0.663,0.5979,1.67,1.76,1.51,-0.0982,1.002,1.50-1.65
+LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 10+ pa + Kenrich Williams 5+ pa,3,0.7017,0.57,1.75,1.84,1.53,-0.1261,1.008,1.50-1.65
 SAC @ DEN,Darius Acuff Jr. pra under 35.5 + DEN win,2,0.5111,0.4498,2.22,2.33,2.19,-0.0167,1.04,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pts under 24.5 + DEN win,2,0.5194,0.4545,2.2,2.31,2.16,-0.0194,1.035,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pa under 32.5 + DEN win,2,0.5309,0.471,2.12,2.23,2.08,-0.0204,1.038,1.85-2.10
