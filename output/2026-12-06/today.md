@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 06:30 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 06:35 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -64,7 +64,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 |---|--:|--:|--:|--:|--:|--:|--:|
 | Joan Beringer REB over 7.5 (8+) | LAC @ MIN | draftkings | 3.74 | Jaden McDaniels | 73.4% | 52.6% | +23.4% |
 | Joan Beringer REB over 5.5 (6+) | LAC @ MIN | draftkings | 2.00 | Jaden McDaniels | 89.4% | 74.5% | +8.5% |
-| Joan Beringer PR over 10.5 (11+) | LAC @ MIN | draftkings | 1.81 | Jaden McDaniels | 94.9% | 82.7% | +8.0% |
+| Joan Beringer PR over 10.5 (11+) | LAC @ MIN | draftkings | 1.81 | Jaden McDaniels | 94.9% | 82.7% | +7.9% |
 | Joan Beringer PTS over 5.5 (6+) | LAC @ MIN | draftkings | 1.93 | Jaden McDaniels | 85.9% | 73.5% | +6.3% |
 
 ## Projections
@@ -75,7 +75,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| PHX @ HOU | Mon 07 Dec 07:30 | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o220.5 58% |
+| PHX @ HOU | Mon 07 Dec 07:30 | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o219.5 61% |
 | MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -2.5 covers 45%; o231.5 55% |
 | ORL @ CLE | Mon 07 Dec 10:00 | 115.3–113.2 | ORL 56% | 1.80 / 2.25 | CLE +2.5 | 228.5 | CLE -1.5 covers 41%; o221.5 64% |
 | WAS @ NYK | Mon 07 Dec 10:00 | 105.7–115.4 | WAS 25% | 4.07 / 1.33 | NYK -9.5 | 220.5 | NYK -10.5 covers 47%; o216.5 59% |
@@ -88,9 +88,9 @@ Out: Dejounte Murray (PHX), Mark Williams (PHX)
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o220.5 58% |
-| Expected (weighted by chance each plays) | 108.8–116.8 | PHX 28% | 3.52 / 1.40 | HOU -8.5 | 225.5 | HOU -9.5 covers 46%; o220.5 60% |
-| if Tari Eason plays | 108.7–116.9 | PHX 28% | 3.57 / 1.39 | HOU -8.5 | 225.5 | HOU -9.5 covers 46%; o220.5 61% |
+| Confirmed players only | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o219.5 61% |
+| Expected (weighted by chance each plays) | 108.8–116.8 | PHX 28% | 3.52 / 1.40 | HOU -8.5 | 225.5 | HOU -9.5 covers 46%; o219.5 62% |
+| if Tari Eason plays | 108.7–116.9 | PHX 28% | 3.57 / 1.39 | HOU -8.5 | 225.5 | HOU -9.5 covers 46%; o219.5 63% |
 
 **Questionable players: chance to play, and their projection if they do**
 
