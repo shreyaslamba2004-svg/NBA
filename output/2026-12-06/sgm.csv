@@ -21,8 +21,8 @@ MIL @ UTA,Kel'el Ware pr under 23.5 + Keyonte George 4+ ast,2,0.5719,0.4379,2.28
 MIL @ UTA,Kel'el Ware reb under 10.5 + Jaime Jaquez Jr. 10+ pra,2,0.6543,0.5183,1.93,2.03,1.81,-0.0617,0.999,1.65-1.85
 MIL @ UTA,Ace Bailey 2+ ast + Keyonte George 15+ pr,2,0.6636,0.5321,1.88,1.97,1.76,-0.0633,1.001,1.65-1.85
 MIL @ UTA,Keyonte George 25+ pra + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pra,3,0.6521,0.5554,1.8,1.89,1.55,-0.1414,1.004,1.50-1.65
-MIL @ UTA,Keyonte George 20+ pa + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6345,0.5498,1.82,1.91,1.56,-0.1445,1.006,1.50-1.65
-MIL @ UTA,Keyonte George 15+ pts + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6153,0.5329,1.88,1.97,1.6,-0.1454,1.005,1.50-1.65
+MIL @ UTA,Keyonte George 20+ pa + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6345,0.5521,1.81,1.9,1.55,-0.1456,1.006,1.50-1.65
+MIL @ UTA,Keyonte George 15+ pts + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6153,0.5352,1.87,1.96,1.59,-0.1464,1.005,1.50-1.65
 ORL @ CLE,CLE win + James Harden 15+ pr,2,0.4337,0.4459,2.24,2.35,2.19,-0.0238,1.018,2.10-2.50
 ORL @ CLE,CLE win + James Harden 10+ pts,2,0.4471,0.4637,2.16,2.26,2.1,-0.0281,1.016,1.85-2.10
 ORL @ CLE,CLE win + James Harden 4+ ast,2,0.4154,0.438,2.28,2.4,2.22,-0.0281,1.021,2.10-2.50
@@ -59,15 +59,15 @@ LAC @ MIN,Joan Beringer 4+ reb + Bones Hyland 10+ pa + Kris Dunn 5+ pa,3,0.7583,
 LAC @ MIN,Joan Beringer 4+ reb + Bones Hyland 1+ 3pm + Kris Dunn 5+ pa,3,0.7511,0.5489,1.82,1.91,1.64,-0.0975,1.003,1.50-1.65
 LAC @ MIN,Joan Beringer 4+ reb + Kris Dunn 5+ pa + Ayo Dosunmu 15+ pa,3,0.7355,0.5502,1.82,1.91,1.63,-0.1043,1.003,1.50-1.65
 LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.4327,2.31,2.43,2.45,0.0605,1.028,2.10-2.50
-LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4916,2.03,2.14,2.12,0.0403,1.011,2.10-2.50
+LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4927,2.03,2.13,2.11,0.0397,1.011,2.10-2.50
 LAL @ OKC,LAL win + Luka Doncic 4+ ast,2,0.4151,0.4915,2.03,2.14,2.1,0.0343,1.015,2.10-2.50
 LAL @ OKC,LAL win + Isaiah Hartenstein 5+ pa,2,0.4295,0.4978,2.01,2.11,2.05,0.019,0.994,1.85-2.10
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6931,0.4854,2.06,2.16,2.02,-0.0214,0.997,1.85-2.10
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7936,0.5613,1.78,1.87,1.74,-0.0229,0.998,1.65-1.85
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7936,0.5626,1.78,1.87,1.74,-0.0235,0.998,1.65-1.85
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7362,0.5251,1.9,2.0,1.86,-0.0243,1.0,1.85-2.10
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Isaiah Hartenstein 5+ pa,2,0.8084,0.5789,1.73,1.81,1.68,-0.0252,1.0,1.65-1.85
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Kenrich Williams 5+ pa,2,0.7505,0.5421,1.84,1.94,1.79,-0.0289,0.998,1.65-1.85
-LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6618,0.5914,1.69,1.78,1.53,-0.0946,1.003,1.50-1.65
+LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6618,0.5918,1.69,1.77,1.53,-0.0948,1.003,1.50-1.65
 LAL @ OKC,Quentin Grimes 10+ pra + Shai Gilgeous-Alexander 4+ ast + Luka Doncic 4+ reb,3,0.6616,0.5468,1.83,1.92,1.59,-0.1323,1.006,1.50-1.65
 LAL @ OKC,Quentin Grimes 10+ pra + Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 5+ pa,3,0.6742,0.5642,1.77,1.86,1.53,-0.1369,1.004,1.50-1.65
 SAC @ DEN,Darius Acuff Jr. pts under 25.5 + DEN win,2,0.5525,0.4622,2.16,2.27,2.17,0.0015,1.033,2.10-2.50

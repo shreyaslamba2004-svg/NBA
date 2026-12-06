@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 04:50 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 04:55 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -32,7 +32,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | James Harden PTS over 34.5 (35+) | ORL @ CLE | draftkings | 28.00 | 24.45 | 14.73 | 6.8% | 3.3% | 4.1% | +14.5% | +90.1% | 0.1% |
 | Keyonte George PA over 44.5 (45+) | MIL @ UTA | draftkings | 20.80 | 18.25 | 11.11 | 9.0% | 4.5% | 5.5% | +13.9% | +87.3% | 0.2% |
 | Keyonte George PA over 39.5 (40+) | MIL @ UTA | draftkings | 10.60 | 9.34 | 5.71 | 17.5% | 8.8% | 10.7% | +13.5% | +85.6% | 0.4% |
-| Shai Gilgeous-Alexander PA over 59.5 (60+) | LAL @ OKC | draftkings | 27.00 | 23.87 | 14.66 | 6.8% | 3.5% | 4.2% | +13.2% | +84.2% | 0.1% |
 | Keyonte George PTS over 34.5 (35+) | MIL @ UTA | draftkings | 14.60 | 12.95 | 8.02 | 12.5% | 6.4% | 7.7% | +12.8% | +82.0% | 0.2% |
 | Anthony Davis AST over 5.5 (6+) | WAS @ NYK | draftkings | 18.00 | 15.97 | 9.91 | 10.1% | 5.2% | 6.3% | +12.7% | +81.7% | 0.2% |
 | Keyonte George PR over 39.5 (40+) | MIL @ UTA | draftkings | 14.20 | 12.74 | 8.06 | 12.4% | 6.6% | 7.8% | +11.5% | +76.2% | 0.2% |
@@ -40,8 +39,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jamal Murray PTS over 39.5 (40+) | SAC @ DEN | draftkings | 16.40 | 14.93 | 9.71 | 10.3% | 5.7% | 6.7% | +9.9% | +68.9% | 0.2% |
 | Jamal Murray PA over 49.5 (50+) | SAC @ DEN | draftkings | 24.00 | 21.93 | 14.37 | 7.0% | 3.9% | 4.6% | +9.5% | +67.0% | 0.1% |
 | James Harden PR over 39.5 (40+) | ORL @ CLE | draftkings | 22.00 | 20.12 | 13.25 | 7.5% | 4.2% | 5.0% | +9.3% | +66.1% | 0.1% |
-| Brayden Burries REB over 9.5 (10+) | MIL @ UTA | draftkings | 15.00 | 13.76 | 9.08 | 11.0% | 6.2% | 7.3% | +9.1% | +65.2% | 0.2% |
 | Nikola Jokic PTS over 39.5 (40+) | SAC @ DEN | draftkings | 17.40 | 15.95 | 10.53 | 9.5% | 5.4% | 6.3% | +9.1% | +65.3% | 0.1% |
+| Brayden Burries REB over 9.5 (10+) | MIL @ UTA | draftkings | 15.00 | 13.76 | 9.08 | 11.0% | 6.2% | 7.3% | +9.1% | +65.2% | 0.2% |
 | Keyonte George PTS over 39.5 (40+) | MIL @ UTA | draftkings | 28.00 | 25.71 | 16.97 | 5.9% | 3.3% | 3.9% | +9.1% | +65.0% | 0.1% |
 | Kevin Durant PR over 44.5 (45+) | PHX @ HOU | draftkings | 22.00 | 20.24 | 13.48 | 7.4% | 4.2% | 4.9% | +8.7% | +63.2% | 0.1% |
 | Jamal Murray PA over 44.5 (45+) | SAC @ DEN | draftkings | 12.60 | 11.60 | 7.72 | 13.0% | 7.4% | 8.6% | +8.6% | +63.1% | 0.2% |
@@ -49,6 +48,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Ajay Mitchell AST over 7.5 (8+) | LAL @ OKC | draftkings | 13.20 | 12.18 | 8.15 | 12.3% | 7.1% | 8.2% | +8.4% | +61.9% | 0.2% |
 | Jamal Murray PTS over 44.5 (45+) | SAC @ DEN | draftkings | 30.00 | 27.78 | 18.66 | 5.4% | 3.1% | 3.6% | +8.1% | +60.8% | 0.1% |
 | Anthony Davis REB over 17.5 (18+) | WAS @ NYK | draftkings | 20.40 | 19.01 | 12.96 | 7.7% | 4.6% | 5.3% | +7.4% | +57.4% | 0.1% |
+| Alperen Sengun PR over 44.5 (45+) | PHX @ HOU | draftkings | 12.00 | 11.19 | 7.66 | 13.1% | 7.8% | 8.9% | +7.2% | +56.6% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -77,7 +77,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | PHX @ HOU | Mon 07 Dec 07:30 | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o220.5 58% |
-| MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -3.5 covers 42%; o231.5 55% |
+| MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -2.5 covers 45%; o231.5 55% |
 | ORL @ CLE | Mon 07 Dec 10:00 | 115.3–113.2 | ORL 56% | 1.80 / 2.25 | CLE +2.5 | 228.5 | CLE -1.5 covers 41%; o222.5 62% |
 | WAS @ NYK | Mon 07 Dec 10:00 | 105.7–115.4 | WAS 25% | 4.07 / 1.33 | NYK -9.5 | 220.5 | NYK -10.5 covers 47%; o217.5 57% |
 | LAC @ MIN | Mon 07 Dec 11:00 | 109.5–114.8 | LAC 35% | 2.84 / 1.54 | MIN -5.5 | 224.5 | MIN -8.5 covers 42%; o217.5 64% |
@@ -602,7 +602,7 @@ Out: Chet Holmgren (OKC), Nikola Topic (OKC), Cason Wallace (OKC), Jalen William
 | Jared McCain | 99% | 27.9<br><sub>36,28,31,25,27</sub> | 14.2<br><sub>13,9,9,20,12</sub> | 13.5 · –<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>5,1,4,3,0</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.7<br><sub>0,1,1,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 2.2<br><sub>1,1,1,2,2</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.8 | 0.2 | 1.4 | 18.8 |
 | Aday Mara | 52% | 22.6<br><sub>-,-,-,-,21</sub> | 10.2<br><sub>-,-,-,-,12</sub> | 9.5 · –<br><sub>o 48% · u 52%</sub> | 7.4<br><sub>-,-,-,-,8</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 1.9<br><sub>-,-,-,-,2</sub> |  | 0.0<br><sub>-,-,-,-,0</sub> |  | 0.4 | 1.4 | 1.5 | 19.5 |
 | Alex Caruso | 86% | 22.0<br><sub>-,26,24,25,27</sub> | 9.4<br><sub>-,11,13,16,19</sub> |  | 3.1<br><sub>-,2,3,3,4</sub> |  | 2.6<br><sub>-,2,4,0,4</sub> |  | 1.4<br><sub>-,3,3,3,2</sub> |  | 1.3 | 0.5 | 1.1 | 15.1 |
-| Kenrich Williams | 99% | 21.9<br><sub>26,25,22,21,23</sub> | 9.1<br><sub>20,13,8,9,10</sub> | 8.5 · –<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>9,5,4,6,1</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 1.6<br><sub>2,1,1,0,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.2<br><sub>4,3,2,1,3</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.8 | 0.2 | 0.7 | 14.9 |
+| Kenrich Williams | 99% | 21.9<br><sub>26,25,22,21,23</sub> | 9.1<br><sub>20,13,8,9,10</sub> | 8.5 · –<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>9,5,4,6,1</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>2,1,1,0,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.2<br><sub>4,3,2,1,3</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.8 | 0.2 | 0.7 | 14.9 |
 | Bennett Stirtz | 99% | 20.1<br><sub>19,24,17,27,20</sub> | 7.9<br><sub>5,6,6,9,6</sub> | 8.5 · –<br><sub>o 46% · u 54%</sub> | 1.9<br><sub>9,1,1,2,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 1.6<br><sub>3,2,0,3,1</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.3<br><sub>1,1,2,3,0</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.8 | 0.2 | 0.7 | 11.4 |
 | Micah Peavy | 97% | 17.0<br><sub>24,25,24,15,17</sub> | 4.1<br><sub>7,2,6,0,0</sub> |  | 3.4<br><sub>3,7,9,1,5</sub> |  | 0.8<br><sub>2,0,1,1,1</sub> |  | 0.4<br><sub>1,0,2,0,0</sub> |  | 0.6 | 0.2 | 0.6 | 8.3 |
 | Nique Clifford | 88% | 13.5<br><sub>6,12,16,17,11</sub> | 4.5<br><sub>0,0,9,2,2</sub> |  | 2.1<br><sub>0,2,2,6,5</sub> |  | 0.9<br><sub>0,0,1,0,1</sub> |  | 0.3<br><sub>0,0,1,0,0</sub> |  | 0.5 | 0.2 | 0.7 | 7.6 |
