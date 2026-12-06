@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 10:54 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 10:59 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -47,7 +47,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Joan Beringer REB over 7.5 (8+) | LAC @ MIN | draftkings | 3.63 | 2.80 | 1.40 | 71.6% | 25.8% | 35.8% | +29.8% | +160.1% | 2.0% |
-| Joan Beringer PR over 11.5 (12+) | LAC @ MIN | draftkings | 1.96 | 1.75 | 1.09 | 91.4% | 47.8% | 57.3% | +12.3% | +79.3% | 2.0% |
+| Joan Beringer PR over 11.5 (12+) | LAC @ MIN | draftkings | 1.96 | 1.73 | 1.09 | 91.4% | 48.6% | 57.9% | +13.7% | +79.3% | 2.0% |
 | Joan Beringer REB over 5.5 (6+) | LAC @ MIN | draftkings | 1.95 | 1.77 | 1.13 | 88.1% | 47.9% | 56.6% | +10.6% | +72.1% | 2.0% |
 | Joan Beringer PTS over 5.5 (6+) | LAC @ MIN | tab | 1.87 | 1.71 | 1.19 | 84.4% | 51.3% | 58.5% | +9.4% | +57.7% | 2.0% |
 | Brandon Ingram PTS under 19.5 | LAC @ MIN | betright | 1.92 | 1.82 | 1.49 | 67.0% | 51.5% | 54.9% | +5.3% | +28.5% | 1.5% |
@@ -62,7 +62,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | LAC @ MIN | Mon 07 Dec 11:00 | 109.5–114.8 | LAC 35% | 2.84 / 1.54 | MIN -5.5 | 224.5 | MIN -5.5 covers 50%; o218.5 62% |
-| LAL @ OKC | Mon 07 Dec 11:00 | 111.6–112.6 | LAL 47% | 2.11 / 1.90 | OKC -1.5 | 224.5 | OKC -1.5 covers 50%; o223.5 51% |
+| LAL @ OKC | Mon 07 Dec 11:00 | 111.6–112.6 | LAL 47% | 2.11 / 1.90 | OKC -1.5 | 224.5 | OKC -1.5 covers 50%; o222.5 54% |
 | SAC @ DEN | Mon 07 Dec 13:00 | 107.0–121.7 | SAC 15% | 6.66 / 1.18 | DEN -14.5 | 228.5 | DEN -14.5 covers 51%; o230.5 46% |
 
 ### LAC @ MIN
