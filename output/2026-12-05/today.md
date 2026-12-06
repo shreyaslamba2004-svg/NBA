@@ -1,6 +1,6 @@
 # NBA model · Sat 05 Dec 2026 (US date)
 
-Updated **Sun 06 Dec, 12:10 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-05/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 06 Dec, 12:25 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-05/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -29,10 +29,12 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Donovan Clingan AST over 3.5 (4+) | MEM @ POR | draftkings | 4.38 | 4.07 | 2.77 | 36.1% | 21.3% | 24.6% | +7.5% | +58.1% | 0.6% |
 | Ja Morant AST over 11.5 (12+) | MEM @ POR | draftkings | 14.40 | 13.42 | 9.19 | 10.9% | 6.5% | 7.4% | +7.2% | +56.7% | 0.1% |
 | Robert Williams III PR over 24.5 (25+) | MEM @ POR | draftkings | 23.00 | 21.51 | 14.84 | 6.7% | 4.1% | 4.7% | +6.9% | +55.0% | 0.1% |
+| Robert Williams III BLK over 2.5 (3+) | MEM @ POR | draftkings | 6.66 | 6.25 | 4.34 | 23.1% | 14.0% | 16.0% | +6.6% | +53.6% | 0.3% |
 | Ja Morant PRA over 39.5 (40+) | MEM @ POR | draftkings | 6.16 | 5.81 | 4.08 | 24.5% | 15.2% | 17.2% | +6.0% | +51.1% | 0.3% |
 | Donovan Clingan REB over 17.5 (18+) | MEM @ POR | draftkings | 7.10 | 6.70 | 4.71 | 21.2% | 13.2% | 14.9% | +6.0% | +50.8% | 0.2% |
 | Scoot Henderson PR over 29.5 (30+) | MEM @ POR | draftkings | 8.50 | 8.03 | 5.64 | 17.7% | 11.0% | 12.5% | +5.9% | +50.7% | 0.2% |
 | Scoot Henderson PR over 34.5 (35+) | MEM @ POR | draftkings | 19.20 | 18.12 | 12.75 | 7.8% | 4.9% | 5.5% | +5.9% | +50.6% | 0.1% |
+| Robert Williams III BLK over 3.5 (4+) | MEM @ POR | draftkings | 15.00 | 14.20 | 10.05 | 10.0% | 6.2% | 7.0% | +5.6% | +49.3% | 0.1% |
 | Donovan Clingan BLK over 4.5 (5+) | MEM @ POR | draftkings | 9.80 | 9.29 | 6.59 | 15.2% | 9.5% | 10.8% | +5.5% | +48.6% | 0.2% |
 | Ja Morant PTS over 29.5 (30+) | MEM @ POR | draftkings | 8.40 | 7.98 | 5.69 | 17.6% | 11.1% | 12.5% | +5.3% | +47.8% | 0.2% |
 

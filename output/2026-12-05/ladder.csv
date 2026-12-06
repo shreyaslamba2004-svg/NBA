@@ -557,9 +557,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909453,MEM @ POR,POR,1629057,Robert Williams III,fg3m,2.5,False,0.0001,,model only,0.0001
 401909453,MEM @ POR,POR,1629057,Robert Williams III,stl,0.5,False,0.4412,,model only,0.4412
 401909453,MEM @ POR,POR,1629057,Robert Williams III,stl,1.5,False,0.1324,,model only,0.1324
-401909453,MEM @ POR,POR,1629057,Robert Williams III,blk,0.5,False,0.7594,,model only,0.7594
-401909453,MEM @ POR,POR,1629057,Robert Williams III,blk,1.5,False,0.4611,,model only,0.4611
-401909453,MEM @ POR,POR,1629057,Robert Williams III,blk,2.5,False,0.2306,,model only,0.2306
+401909453,MEM @ POR,POR,1629057,Robert Williams III,blk,0.5,True,0.7594,0.6475,book,0.6719
+401909453,MEM @ POR,POR,1629057,Robert Williams III,blk,1.5,False,0.4611,0.3256,book,0.3551
 401909453,MEM @ POR,POR,1629057,Robert Williams III,pra,10.5,False,0.7383,,model only,0.7383
 401909453,MEM @ POR,POR,1629057,Robert Williams III,pra,11.5,False,0.6839,,model only,0.6839
 401909453,MEM @ POR,POR,1629057,Robert Williams III,pra,12.5,False,0.623,,model only,0.623
