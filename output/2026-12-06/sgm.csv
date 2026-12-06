@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHX @ HOU,Devin Booker pts under 25.5 + HOU win,2,0.4254,0.4178,2.39,2.51,2.47,0.03,1.057,2.10-2.50
-PHX @ HOU,Miles Bridges pts under 14.5 + HOU win,2,0.4629,0.425,2.35,2.47,2.41,0.0242,1.046,2.10-2.50
-PHX @ HOU,Kevin Durant 21+ pts + HOU win,2,0.4117,0.4093,2.44,2.57,2.49,0.0188,1.047,2.10-2.50
+PHX @ HOU,Devin Booker pts under 25.5 + HOU win,2,0.4254,0.4174,2.4,2.52,2.47,0.029,1.057,2.10-2.50
+PHX @ HOU,Miles Bridges pts under 14.5 + HOU win,2,0.4629,0.4246,2.36,2.47,2.41,0.0232,1.046,2.10-2.50
+PHX @ HOU,Kevin Durant 21+ pts + HOU win,2,0.4117,0.4089,2.45,2.57,2.49,0.0177,1.047,2.10-2.50
 PHX @ HOU,Oso Ighodaro 7+ ra + Alperen Sengun 4+ ast,2,0.6297,0.481,2.08,2.18,2.0,-0.0403,1.006,1.85-2.10
 PHX @ HOU,Oso Ighodaro 7+ ra + Khaman Maluach 10+ pr,2,0.6221,0.4704,2.13,2.23,2.04,-0.0425,1.001,1.85-2.10
 PHX @ HOU,Oso Ighodaro 7+ ra + Alperen Sengun 6+ reb,2,0.6172,0.4664,2.14,2.25,2.05,-0.0437,0.999,1.85-2.10
-PHX @ HOU,HOU win + Fred VanVleet 15+ pra,2,0.6297,0.6162,1.62,1.7,1.52,-0.0639,1.013,1.50-1.65
-PHX @ HOU,HOU win + Dillon Brooks 10+ pts,2,0.6187,0.5866,1.7,1.79,1.56,-0.0825,0.983,1.50-1.65
-PHX @ HOU,HOU win + Dillon Brooks 15+ pra,2,0.6173,0.5888,1.7,1.78,1.55,-0.0859,0.981,1.50-1.65
-PHX @ HOU,HOU win + Fred VanVleet 10+ pr + Alperen Sengun 4+ ast,3,0.5883,0.5385,1.86,1.95,1.66,-0.1039,1.017,1.65-1.85
-PHX @ HOU,HOU win + Fred VanVleet 15+ pra + Alperen Sengun 4+ ast,3,0.5692,0.5283,1.89,1.99,1.7,-0.1041,1.022,1.65-1.85
-PHX @ HOU,HOU win + Alperen Sengun 6+ reb + Fred VanVleet 15+ pra,3,0.5597,0.5139,1.95,2.04,1.74,-0.1045,1.018,1.65-1.85
+PHX @ HOU,HOU win + Fred VanVleet 15+ pra,2,0.6297,0.6156,1.62,1.71,1.52,-0.0649,1.013,1.50-1.65
+PHX @ HOU,HOU win + Dillon Brooks 10+ pts,2,0.6187,0.586,1.71,1.79,1.56,-0.0835,0.983,1.50-1.65
+PHX @ HOU,HOU win + Dillon Brooks 15+ pra,2,0.6173,0.5882,1.7,1.79,1.55,-0.0868,0.981,1.50-1.65
+PHX @ HOU,HOU win + Fred VanVleet 10+ pr + Alperen Sengun 4+ ast,3,0.5883,0.5379,1.86,1.95,1.66,-0.1049,1.017,1.65-1.85
+PHX @ HOU,HOU win + Fred VanVleet 15+ pra + Alperen Sengun 4+ ast,3,0.5692,0.5278,1.89,1.99,1.7,-0.105,1.022,1.65-1.85
+PHX @ HOU,HOU win + Alperen Sengun 6+ reb + Fred VanVleet 15+ pra,3,0.5597,0.5134,1.95,2.05,1.74,-0.1054,1.018,1.65-1.85
 MIL @ UTA,Kel'el Ware pr under 24.5 + Keyonte George 4+ ast,2,0.6076,0.4611,2.17,2.28,2.07,-0.0471,1.0,1.85-2.10
 MIL @ UTA,Kel'el Ware pr under 24.5 + Ace Bailey 4+ reb,2,0.5731,0.4414,2.27,2.38,2.14,-0.0533,0.998,2.10-2.50
 MIL @ UTA,Kel'el Ware pr under 24.5 + Darryn Peterson 15+ pra,2,0.6639,0.5158,1.94,2.04,1.83,-0.0539,1.0,1.65-1.85
@@ -29,18 +29,18 @@ ORL @ CLE,Goga Bitadze reb under 6.5 + Anthony Black 10+ pr,2,0.621,0.4677,2.14,
 ORL @ CLE,Goga Bitadze reb under 6.5 + Anthony Black 10+ pa,2,0.6254,0.4733,2.11,2.22,2.01,-0.047,1.001,1.85-2.10
 ORL @ CLE,Goga Bitadze reb under 6.5 + Wendell Carter Jr. 10+ pr,2,0.6572,0.519,1.93,2.02,1.81,-0.0614,0.999,1.65-1.85
 ORL @ CLE,Anthony Black 15+ pra + James Harden 4+ ast + Franz Wagner 4+ reb,3,0.6457,0.5151,1.94,2.04,1.7,-0.1263,1.001,1.65-1.85
-WAS @ NYK,AJ Dybantsa pts under 16.5 + NYK win,2,0.4516,0.408,2.45,2.57,2.42,-0.0126,1.047,2.10-2.50
-WAS @ NYK,Anthony Davis 12+ ra + NYK win,2,0.5557,0.4414,2.27,2.38,2.23,-0.0174,0.993,2.10-2.50
-WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 10+ pr,2,0.6346,0.4567,2.19,2.3,2.14,-0.0216,1.006,2.10-2.50
-WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 5+ pa,2,0.6909,0.498,2.01,2.11,1.96,-0.0244,1.003,1.85-2.10
-WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 10+ pra,2,0.6697,0.4853,2.06,2.16,2.01,-0.0266,1.002,1.85-2.10
-WAS @ NYK,Anthony Davis 12+ ra + Kyshawn George 15+ pra,2,0.682,0.4953,2.02,2.12,1.96,-0.0271,1.003,1.85-2.10
-WAS @ NYK,Josh Hart 3pm under 1.5 + Anthony Davis 6+ reb,2,0.635,0.5146,1.94,2.04,1.8,-0.0712,0.999,1.65-1.85
-WAS @ NYK,Tre Johnson 3pm under 1.5 + Alex Sarr 10+ pra,2,0.6398,0.5252,1.9,2.0,1.76,-0.0731,1.0,1.65-1.85
-WAS @ NYK,Tre Johnson 3pm under 1.5 + Alex Sarr 5+ pa,2,0.6584,0.5376,1.86,1.95,1.72,-0.0733,0.998,1.65-1.85
-WAS @ NYK,NYK win + Anthony Davis 1+ blk,2,0.616,0.6028,1.66,1.74,1.53,-0.0798,1.0,1.50-1.65
-WAS @ NYK,NYK win + Anthony Davis 6+ reb + Alex Sarr 10+ pr,3,0.6196,0.5518,1.81,1.9,1.59,-0.124,0.991,1.50-1.65
-WAS @ NYK,NYK win + Anthony Davis 1+ blk + AJ Dybantsa 4+ reb,3,0.5709,0.5306,1.88,1.98,1.64,-0.1277,1.0,1.50-1.65
+WAS @ NYK,AJ Dybantsa pts under 17.5 + NYK win,2,0.492,0.4438,2.25,2.37,2.22,-0.0157,1.043,2.10-2.50
+WAS @ NYK,Anthony Davis 12+ ra + NYK win,2,0.5557,0.4482,2.23,2.34,2.18,-0.0231,0.993,2.10-2.50
+WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 10+ pr,2,0.6346,0.4638,2.16,2.26,2.1,-0.0273,1.006,1.85-2.10
+WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 5+ pa,2,0.6909,0.5056,1.98,2.08,1.92,-0.03,1.003,1.85-2.10
+WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 10+ pra,2,0.6697,0.4928,2.03,2.13,1.96,-0.0322,1.002,1.85-2.10
+WAS @ NYK,Anthony Davis 10+ reb + NYK win,2,0.5088,0.4277,2.34,2.45,2.26,-0.0336,0.999,2.10-2.50
+WAS @ NYK,AJ Dybantsa stl under 1.5 + NYK win,2,0.569,0.5172,1.93,2.03,1.83,-0.0553,1.003,1.65-1.85
+WAS @ NYK,Tre Johnson 3pm under 1.5 + Anthony Davis 6+ reb,2,0.6629,0.5379,1.86,1.95,1.73,-0.0694,1.001,1.65-1.85
+WAS @ NYK,AJ Dybantsa stl under 1.5 + Anthony Davis 6+ reb,2,0.7011,0.5729,1.75,1.83,1.62,-0.0715,1.001,1.50-1.65
+WAS @ NYK,Tre Johnson 3pm under 1.5 + Alex Sarr 10+ pra,2,0.6398,0.5268,1.9,1.99,1.76,-0.0743,1.0,1.65-1.85
+WAS @ NYK,AJ Dybantsa stl under 1.5 + Alex Sarr 5+ pa,2,0.6964,0.5744,1.74,1.83,1.61,-0.0764,0.998,1.50-1.65
+WAS @ NYK,AJ Dybantsa stl under 1.5 + Kyshawn George 15+ pra,2,0.6889,0.5732,1.74,1.83,1.61,-0.0773,1.0,1.50-1.65
 LAC @ MIN,Joan Beringer 11+ pr + MIN win,2,0.5937,0.4363,2.29,2.41,2.42,0.0577,1.005,2.10-2.50
 LAC @ MIN,Joan Beringer 6+ reb + Kris Dunn 5+ pa,2,0.6956,0.4313,2.32,2.43,2.41,0.0407,1.002,2.10-2.50
 LAC @ MIN,Joan Beringer 6+ reb + Bones Hyland 10+ pa,2,0.7698,0.4808,2.08,2.18,2.16,0.0402,1.004,2.10-2.50
