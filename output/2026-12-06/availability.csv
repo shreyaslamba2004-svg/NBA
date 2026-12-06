@@ -73,7 +73,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937098,ORL,1630532,Franz Wagner,,,1.0,,,
 401937099,NYK,904683730,Jaden Akins,Day-To-Day,,0.7,,,
 401937099,NYK,1630631,Jose Alvarado,,,1.0,,,
-401937099,NYK,1628384,OG Anunoby,Questionable,,0.55,Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.,,
+401937099,NYK,1628384,OG Anunoby,Out,,0.0,Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.,,
 401937099,NYK,1628969,Mikal Bridges,,,1.0,,,
 401937099,NYK,1628973,Jalen Brunson,,,1.0,,,
 401937099,NYK,203903,Jordan Clarkson,Out,Injury/Illness-RightPlantarFasciitis,0.0,Clarkson (foot) has been ruled out for Sunday's game against Washington.,,
