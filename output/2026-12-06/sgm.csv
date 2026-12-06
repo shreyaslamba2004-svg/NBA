@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 PHX @ HOU,Collin Gillespie 3pm under 2.5 + HOU win,2,0.5175,0.4284,2.33,2.45,2.39,0.0223,1.032,2.10-2.50
-PHX @ HOU,Collin Gillespie pa under 16.5 + HOU win,2,0.4599,0.4091,2.44,2.57,2.46,0.0079,1.046,2.10-2.50
-PHX @ HOU,Collin Gillespie ast under 4.5 + HOU win,2,0.5001,0.4241,2.36,2.48,2.37,0.0036,1.023,2.10-2.50
-PHX @ HOU,Kevin Durant 9+ ra + Jabari Smith Jr. 10+ pa,2,0.6333,0.4675,2.14,2.25,2.08,-0.028,1.009,1.85-2.10
-PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 20+ pr,2,0.6696,0.4964,2.01,2.12,1.95,-0.0338,1.004,1.85-2.10
-PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 6+ reb,2,0.6567,0.4884,2.05,2.15,1.98,-0.0346,1.004,1.85-2.10
-PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5941,0.5927,1.69,1.77,1.59,-0.0589,1.015,1.50-1.65
-PHX @ HOU,HOU win + Kevin Durant 4+ reb,2,0.5954,0.5846,1.71,1.8,1.59,-0.0679,1.0,1.50-1.65
-PHX @ HOU,Kevin Durant 4+ reb + Jabari Smith Jr. 15+ pr,2,0.683,0.5712,1.75,1.84,1.62,-0.0745,1.005,1.50-1.65
-PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr + Alperen Sengun 20+ pr,3,0.5502,0.5125,1.95,2.05,1.76,-0.0958,1.022,1.65-1.85
-PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr + Alperen Sengun 4+ ast,3,0.5387,0.5062,1.98,2.07,1.78,-0.0994,1.021,1.65-1.85
-PHX @ HOU,HOU win + Jabari Smith Jr. 10+ pa + Alperen Sengun 4+ ast,3,0.5692,0.5394,1.85,1.95,1.66,-0.1033,1.019,1.65-1.85
+PHX @ HOU,Kevin Durant 4+ ast + HOU win,2,0.5027,0.4355,2.3,2.41,2.3,0.0019,1.023,2.10-2.50
+PHX @ HOU,Collin Gillespie pra under 20.5 + HOU win,2,0.4629,0.4235,2.36,2.48,2.36,-0.0021,1.046,2.10-2.50
+PHX @ HOU,Kevin Durant 4+ ast + Alperen Sengun 20+ pr,2,0.6331,0.4731,2.11,2.22,2.04,-0.0326,1.005,1.85-2.10
+PHX @ HOU,Kevin Durant 4+ ast + Alperen Sengun 4+ ast,2,0.6209,0.4656,2.15,2.26,2.08,-0.0334,1.005,1.85-2.10
+PHX @ HOU,Kevin Durant 4+ ast + Alperen Sengun 6+ reb,2,0.6193,0.4649,2.15,2.26,2.07,-0.0362,1.002,1.85-2.10
+PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5941,0.6037,1.66,1.74,1.55,-0.064,1.015,1.50-1.65
+PHX @ HOU,HOU win + Kevin Durant 4+ reb,2,0.5954,0.5897,1.7,1.78,1.58,-0.0704,1.0,1.50-1.65
+PHX @ HOU,Dillon Brooks 10+ pts + Kevin Durant 4+ reb,2,0.7083,0.5873,1.7,1.79,1.58,-0.0738,1.003,1.50-1.65
+PHX @ HOU,HOU win + Kevin Durant 4+ reb + Jabari Smith Jr. 10+ pa,3,0.5243,0.4889,2.05,2.15,1.84,-0.1001,1.018,1.65-1.85
+PHX @ HOU,HOU win + Alperen Sengun 20+ pr + Jabari Smith Jr. 15+ pr,3,0.5502,0.522,1.92,2.01,1.72,-0.1007,1.022,1.65-1.85
+PHX @ HOU,HOU win + Alperen Sengun 4+ ast + Jabari Smith Jr. 15+ pr,3,0.5387,0.5129,1.95,2.05,1.75,-0.1029,1.021,1.65-1.85
 MIL @ UTA,UTA win + Keyonte George 4+ ast,2,0.4544,0.4836,2.07,2.17,2.0,-0.0321,1.022,1.85-2.10
 MIL @ UTA,Kel'el Ware pr under 23.5 + Keyonte George 4+ ast,2,0.5719,0.4241,2.36,2.48,2.27,-0.038,1.001,2.10-2.50
 MIL @ UTA,Kel'el Ware pr under 23.5 + Brice Sensabaugh 10+ pr,2,0.6155,0.467,2.14,2.25,2.04,-0.0458,1.0,1.85-2.10
