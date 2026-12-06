@@ -1,20 +1,20 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401937096,HOU,203500,Steven Adams,,,1.0,,,
-401937096,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
-401937096,HOU,203991,Clint Capela,,,1.0,,,
+401937096,HOU,203500,Steven Adams,Active,,1.0,,,
+401937096,HOU,203992,Bogdan Bogdanovic,Active,,1.0,,,
+401937096,HOU,203991,Clint Capela,Active,,1.0,,,
 401937096,HOU,904683860,Quadir Copeland,Out,GLeague-Two-Way,0.0,,,
 401937096,HOU,1642384,Isaiah Crawford,Available,,1.0,Crawford (knee) is listed as questionable Sunday's game against Phoenix.,,
 401937096,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
 401937096,HOU,1631106,Tari Eason,Available,Injury/Illness-Illness,1.0,Eason (illness) is questionable for Sunday's game against the Suns.,,
 401937096,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,,,
 401937096,HOU,1630578,Alperen Sengun,Starting,,1.0,,,1.0
-401937096,HOU,1642263,Reed Sheppard,,,1.0,,,
-401937096,HOU,203935,Marcus Smart,,,1.0,,,
+401937096,HOU,1642263,Reed Sheppard,Active,,1.0,,,
+401937096,HOU,203935,Marcus Smart,Active,,1.0,,,
 401937096,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
-401937096,HOU,1630256,Jae'Sean Tate,,,1.0,,,
+401937096,HOU,1630256,Jae'Sean Tate,Active,,1.0,,,
 401937096,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
-401937096,HOU,905105837,Bruce Thornton,,,1.0,,,
-401937096,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
+401937096,HOU,905105837,Bruce Thornton,Active,,1.0,,,
+401937096,HOU,1631131,Oscar Tshiebwe,Active,,1.0,,,
 401937096,HOU,1627832,Fred VanVleet,Starting,,1.0,,,1.0
 401937096,PHX,1626164,Devin Booker,Starting,,1.0,,,1.0
 401937096,PHX,1631123,Jamaree Bouyea,,,1.0,,,

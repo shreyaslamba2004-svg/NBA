@@ -1515,15 +1515,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937097,MIL @ UTA,UTA,1641718,Keyonte George,pr,27.5,False,0.4721,0.4047,est,0.4194
 401937097,MIL @ UTA,UTA,1641718,Keyonte George,pr,28.5,False,0.4332,0.3675,est,0.3818
 401937097,MIL @ UTA,UTA,1641718,Keyonte George,pr,29.5,False,0.3963,0.3329,est,0.3467
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,23.5,False,0.7272,0.6623,est,0.6765
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,24.5,False,0.6892,0.6311,book,0.6438
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,25.5,False,0.6499,0.5773,est,0.5932
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,26.5,False,0.6086,0.5336,est,0.5499
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,27.5,True,0.5671,0.4908,book,0.5074
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,28.5,False,0.5269,0.4504,est,0.4671
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,29.5,False,0.4891,0.4063,book,0.4243
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,30.5,False,0.449,0.3748,est,0.391
-401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,31.5,False,0.4097,0.338,est,0.3536
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,23.5,False,0.7272,0.663,est,0.677
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,24.5,False,0.6892,0.6207,est,0.6356
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,25.5,False,0.6499,0.5781,est,0.5938
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,26.5,False,0.6086,0.5344,est,0.5506
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,27.5,True,0.5671,0.4916,book,0.5081
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,28.5,False,0.5269,0.4512,est,0.4677
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,29.5,False,0.4891,0.414,est,0.4304
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,30.5,False,0.449,0.3756,est,0.3916
+401937097,MIL @ UTA,UTA,1641718,Keyonte George,pa,31.5,False,0.4097,0.3387,est,0.3542
 401937097,MIL @ UTA,UTA,1641718,Keyonte George,ra,6.5,False,0.8953,0.8362,est,0.8491
 401937097,MIL @ UTA,UTA,1641718,Keyonte George,ra,7.5,False,0.8251,0.7378,est,0.7568
 401937097,MIL @ UTA,UTA,1641718,Keyonte George,ra,8.5,False,0.7359,0.6244,est,0.6487
@@ -2033,24 +2033,24 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pra,21.5,False,0.3586,0.3294,est,0.3358
 401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pra,22.5,False,0.3139,0.2867,est,0.2927
 401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pra,23.5,False,0.2717,0.2469,est,0.2523
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,11.5,False,0.772,0.7532,est,0.7573
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,12.5,False,0.7165,0.6948,est,0.6996
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,13.5,False,0.6588,0.635,est,0.6402
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,14.5,False,0.6008,0.5922,book,0.5941
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,15.5,True,0.5402,0.5142,book,0.5199
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,16.5,False,0.4829,0.4809,book,0.4813
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,17.5,False,0.4263,0.4011,est,0.4066
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,18.5,False,0.3752,0.3511,est,0.3564
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,19.5,False,0.3269,0.3256,book,0.3259
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,9.5,False,0.7282,0.7526,est,0.7473
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,10.5,False,0.6608,0.6888,est,0.6827
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,11.5,False,0.5952,0.6255,est,0.6189
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,12.5,False,0.5275,0.5591,est,0.5522
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,13.5,True,0.4603,0.4921,book,0.4852
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,14.5,False,0.4,0.4309,est,0.4242
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,15.5,False,0.3417,0.3709,est,0.3645
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,16.5,False,0.2907,0.3177,est,0.3118
-401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,17.5,False,0.2441,0.2684,est,0.2631
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,11.5,False,0.772,0.7527,est,0.7569
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,12.5,False,0.7165,0.6943,est,0.6992
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,13.5,False,0.6588,0.6345,est,0.6398
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,14.5,False,0.6008,0.575,est,0.5806
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,15.5,True,0.5402,0.5136,book,0.5194
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,16.5,False,0.4829,0.4563,est,0.4621
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,17.5,False,0.4263,0.4005,est,0.4061
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,18.5,False,0.3752,0.3506,est,0.3559
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pr,19.5,False,0.3269,0.3039,est,0.3089
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,9.5,False,0.7282,0.7408,est,0.7381
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,10.5,False,0.6608,0.6752,est,0.6721
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,11.5,False,0.5952,0.6108,est,0.6074
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,12.5,False,0.5275,0.5436,est,0.5401
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,13.5,True,0.4603,0.4765,book,0.473
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,14.5,False,0.4,0.4157,est,0.4123
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,15.5,False,0.3417,0.3565,est,0.3532
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,16.5,False,0.2907,0.3043,est,0.3013
+401937097,MIL @ UTA,MIL,905082206,Brayden Burries,pa,17.5,False,0.2441,0.2563,est,0.2537
 401937097,MIL @ UTA,MIL,905082206,Brayden Burries,ra,3.5,False,0.9125,0.8756,est,0.8837
 401937097,MIL @ UTA,MIL,905082206,Brayden Burries,ra,4.5,False,0.8405,0.7807,est,0.7937
 401937097,MIL @ UTA,MIL,905082206,Brayden Burries,ra,5.5,False,0.7483,0.6677,est,0.6853
@@ -2107,15 +2107,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pr,12.5,False,0.309,0.3405,est,0.3336
 401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pr,13.5,False,0.2552,0.2835,est,0.2773
 401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pr,14.5,False,0.2059,0.2305,est,0.2251
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,5.5,False,0.7932,0.8063,est,0.8035
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,6.5,False,0.7175,0.7338,est,0.7303
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,7.5,False,0.6364,0.6551,est,0.651
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,8.5,False,0.5534,0.5736,est,0.5692
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,9.5,True,0.4711,0.4916,book,0.4871
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,10.5,False,0.395,0.4147,est,0.4104
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,11.5,False,0.3261,0.3444,est,0.3404
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,12.5,False,0.2675,0.2839,est,0.2803
-401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,13.5,False,0.2147,0.2288,est,0.2257
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,5.5,False,0.7932,0.8076,est,0.8045
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,6.5,False,0.7175,0.7355,est,0.7315
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,7.5,False,0.6364,0.657,est,0.6525
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,8.5,False,0.5534,0.5757,est,0.5708
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,9.5,True,0.4711,0.4937,book,0.4888
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,10.5,False,0.395,0.4168,est,0.412
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,11.5,False,0.3261,0.3463,est,0.3419
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,12.5,False,0.2675,0.2856,est,0.2817
+401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,pa,13.5,False,0.2147,0.2303,est,0.2269
 401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,ra,2.5,False,0.8522,0.8698,est,0.866
 401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,ra,3.5,False,0.733,0.7608,est,0.7548
 401937097,MIL @ UTA,MIL,1631172,Ousmane Dieng,ra,4.5,False,0.6071,0.6417,est,0.6342
@@ -2230,15 +2230,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pra,35.5,False,0.2895,0.399,est,0.3751
 401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pra,36.5,False,0.2612,0.3656,est,0.3428
 401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pra,37.5,False,0.2332,0.3314,est,0.31
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,23.5,False,0.5575,0.6592,est,0.637
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,24.5,False,0.5143,0.6191,est,0.5963
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,25.5,False,0.471,0.5775,est,0.5543
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,26.5,False,0.4274,0.5339,est,0.5107
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,27.5,True,0.3895,0.4948,book,0.4718
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,28.5,False,0.3518,0.4545,est,0.4321
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,29.5,False,0.3169,0.4159,est,0.3943
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,30.5,False,0.2861,0.3809,est,0.3602
-401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,31.5,False,0.2568,0.3466,est,0.327
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,23.5,False,0.5575,0.661,est,0.6384
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,24.5,False,0.5143,0.621,est,0.5978
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,25.5,False,0.471,0.5795,est,0.5558
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,26.5,False,0.4274,0.5359,est,0.5122
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,27.5,True,0.3895,0.4968,book,0.4734
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,28.5,False,0.3518,0.4565,est,0.4337
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,29.5,False,0.3169,0.4179,est,0.3959
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,30.5,False,0.2861,0.3828,est,0.3617
+401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pr,31.5,False,0.2568,0.3484,est,0.3284
 401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pa,24.5,False,0.5314,0.6541,est,0.6273
 401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pa,25.5,False,0.4878,0.6135,est,0.5861
 401937097,MIL @ UTA,MIL,1629639,Tyler Herro,pa,26.5,False,0.4462,0.5732,est,0.5455
@@ -2574,12 +2574,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pr,26.5,False,0.2305,0.3839,est,0.3505
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pr,27.5,False,0.1995,0.3415,est,0.3106
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pr,28.5,False,0.1726,0.3026,est,0.2743
-401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,9.5,False,0.7345,0.7991,book,0.785
+401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,9.5,False,0.7345,0.8029,book,0.788
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,10.5,False,0.6701,,model only,0.6701
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,11.5,False,0.602,,model only,0.602
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,12.5,False,0.5345,,model only,0.5345
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,13.5,False,0.4691,,model only,0.4691
-401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,14.5,False,0.409,0.5352,book,0.5077
+401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,14.5,False,0.409,0.5435,book,0.5142
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,15.5,False,0.3519,,model only,0.3519
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,16.5,False,0.2993,,model only,0.2993
 401937097,MIL @ UTA,MIL,905105623,Kel'el Ware,pa,17.5,False,0.255,,model only,0.255
@@ -5087,15 +5087,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1642866,Joan Beringer,ra,11.5,False,0.3469,,model only,0.3469
 401937100,LAC @ MIN,MIN,1642866,Joan Beringer,ra,12.5,False,0.2723,,model only,0.2723
 401937100,LAC @ MIN,MIN,1642866,Joan Beringer,ra,13.5,False,0.2047,,model only,0.2047
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,16.5,False,0.6768,0.6689,est,0.6706
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,17.5,False,0.6273,0.6189,est,0.6207
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,18.5,False,0.5792,0.5704,est,0.5723
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,19.5,False,0.5289,0.52,est,0.5219
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,20.5,True,0.4832,0.4742,book,0.4762
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,21.5,False,0.4367,0.4278,est,0.4298
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,22.5,False,0.3936,0.3851,est,0.3869
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,23.5,False,0.3516,0.3434,est,0.3452
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,24.5,False,0.312,0.3043,est,0.306
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,15.5,False,0.726,0.7182,est,0.7199
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,16.5,False,0.6768,0.6682,est,0.6701
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,17.5,False,0.6273,0.6199,book,0.6215
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,18.5,False,0.5792,0.5697,est,0.5717
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,19.5,True,0.5289,0.5192,book,0.5213
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,20.5,False,0.4832,0.4734,est,0.4756
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,21.5,False,0.4367,0.4271,est,0.4292
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,22.5,False,0.3936,0.3844,est,0.3864
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pts,23.5,False,0.3516,0.3427,est,0.3447
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,reb,1.5,False,0.9229,0.9326,est,0.9305
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,reb,2.5,False,0.8001,0.8116,book,0.8091
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,reb,3.5,False,0.6377,0.6683,book,0.6616
@@ -5120,7 +5120,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,stl,2.5,False,0.157,0.1744,book,0.1706
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,blk,0.5,False,0.3105,,model only,0.3105
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,blk,1.5,False,0.0587,,model only,0.0587
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,24.5,False,0.7127,0.7061,book,0.7075
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,24.5,False,0.7127,0.7066,book,0.7079
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,25.5,False,0.6736,0.6583,est,0.6616
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,26.5,False,0.6313,0.6151,est,0.6186
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,27.5,False,0.5888,0.572,est,0.5756
@@ -5130,7 +5130,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,31.5,False,0.4251,0.4083,est,0.4119
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,32.5,False,0.3844,0.3682,est,0.3717
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,33.5,False,0.3477,0.3322,est,0.3355
-401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,34.5,False,0.3123,0.2832,book,0.2895
+401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pra,34.5,False,0.3123,0.2798,book,0.2869
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pr,20.5,False,0.6887,0.6915,est,0.6909
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pr,21.5,False,0.6422,0.6452,est,0.6446
 401937100,LAC @ MIN,MIN,1630245,Ayo Dosunmu,pr,22.5,False,0.5959,0.5991,est,0.5984
@@ -5342,15 +5342,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pr,25.5,False,0.3783,0.3889,est,0.3866
 401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pr,26.5,False,0.3349,0.3451,est,0.3428
 401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pr,27.5,False,0.2973,0.3068,est,0.3047
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,15.5,False,0.7176,0.71,est,0.7117
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,16.5,False,0.6639,0.6555,est,0.6573
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,17.5,False,0.6084,0.5995,est,0.6015
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,18.5,False,0.5548,0.5456,est,0.5476
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,19.5,True,0.503,0.4937,book,0.4957
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,20.5,False,0.4515,0.4423,est,0.4443
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,21.5,False,0.4004,0.3916,est,0.3935
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,22.5,False,0.3557,0.3472,est,0.349
-401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,23.5,False,0.3101,0.3023,est,0.304
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,15.5,False,0.7176,0.7065,est,0.7089
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,16.5,False,0.6639,0.6517,est,0.6544
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,17.5,False,0.6084,0.5955,est,0.5983
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,18.5,False,0.5548,0.5415,est,0.5444
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,19.5,True,0.503,0.4895,book,0.4924
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,20.5,False,0.4515,0.4382,est,0.4411
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,21.5,False,0.4004,0.3876,est,0.3904
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,22.5,False,0.3557,0.3434,est,0.3461
+401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,pa,23.5,False,0.3101,0.2987,est,0.3012
 401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,ra,6.5,False,0.8072,0.7778,est,0.7842
 401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,ra,7.5,False,0.7068,0.6684,est,0.6768
 401937100,LAC @ MIN,MIN,1630228,Jonathan Kuminga,ra,8.5,False,0.5981,0.5544,est,0.5639
@@ -5487,15 +5487,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1642389,Zyon Pullin,ra,5.5,False,0.3223,,model only,0.3223
 401937100,LAC @ MIN,MIN,1642389,Zyon Pullin,ra,6.5,False,0.2174,,model only,0.2174
 401937100,LAC @ MIN,MIN,1642389,Zyon Pullin,ra,7.5,False,0.1435,,model only,0.1435
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,12.5,False,0.7383,0.6956,est,0.7049
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,13.5,False,0.6849,0.6377,est,0.648
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,14.5,False,0.6315,0.5792,book,0.5906
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,15.5,False,0.5777,0.5256,est,0.5369
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,16.5,True,0.5223,0.4696,book,0.4811
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,17.5,False,0.4728,0.4135,book,0.4264
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,18.5,False,0.4222,0.3717,est,0.3827
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,19.5,False,0.3731,0.3115,book,0.3249
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,20.5,False,0.3284,0.2837,est,0.2935
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,12.5,False,0.7383,0.7087,est,0.7152
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,13.5,False,0.6849,0.6522,est,0.6593
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,14.5,False,0.6315,0.5972,book,0.6047
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,15.5,False,0.5777,0.5412,est,0.5492
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,16.5,True,0.5223,0.4853,book,0.4934
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,17.5,False,0.4728,0.4307,book,0.4399
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,18.5,False,0.4222,0.3866,est,0.3943
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,19.5,False,0.3731,0.3291,book,0.3387
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pts,20.5,False,0.3284,0.2967,est,0.3036
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,reb,0.5,False,0.9628,0.9702,est,0.9686
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,reb,1.5,False,0.8549,0.8813,est,0.8755
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,reb,2.5,False,0.6821,0.7162,book,0.7088
@@ -5503,12 +5503,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,reb,4.5,False,0.3095,0.3651,book,0.353
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,reb,5.5,False,0.1819,0.2274,book,0.2175
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,reb,6.5,False,0.0983,0.1335,book,0.1258
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,0.5,False,0.9669,0.9543,est,0.957
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,1.5,False,0.866,0.8223,est,0.8318
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,2.5,False,0.7005,0.6292,book,0.6447
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,3.5,True,0.5119,0.4287,book,0.4468
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,4.5,False,0.331,0.2625,book,0.2774
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,5.5,False,0.1984,0.1467,book,0.158
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,0.5,False,0.9669,0.9541,est,0.9569
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,1.5,False,0.866,0.8217,est,0.8313
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,2.5,False,0.7005,0.6272,book,0.6432
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,3.5,True,0.5119,0.4277,book,0.4461
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,4.5,False,0.331,0.2596,book,0.2752
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,5.5,False,0.1984,0.1433,book,0.1553
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ast,6.5,False,0.1091,0.0766,book,0.0837
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,fg3m,0.5,False,0.8006,0.7811,book,0.7853
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,fg3m,1.5,True,0.4919,0.5009,book,0.4989
@@ -5519,35 +5519,35 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,stl,2.5,False,0.0542,0.1214,book,0.1068
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,blk,0.5,False,0.1202,,model only,0.1202
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,blk,1.5,False,0.0075,,model only,0.0075
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,18.5,False,0.7669,0.7249,est,0.7341
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,19.5,False,0.7215,0.6749,est,0.6851
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,20.5,False,0.6786,0.6286,est,0.6395
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,21.5,False,0.6331,0.5804,est,0.5919
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,22.5,False,0.5885,0.534,est,0.5459
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,23.5,True,0.5427,0.4874,book,0.4994
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,24.5,False,0.498,0.4429,est,0.4549
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,25.5,False,0.4531,0.399,est,0.4108
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,26.5,False,0.4105,0.3582,est,0.3696
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,27.5,False,0.367,0.3172,est,0.3281
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,28.5,False,0.3304,0.2834,est,0.2936
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,15.5,False,0.752,0.7293,est,0.7343
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,16.5,False,0.7029,0.6777,est,0.6832
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,17.5,False,0.6541,0.627,est,0.6329
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,18.5,False,0.6055,0.577,est,0.5832
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,19.5,True,0.5573,0.528,book,0.5344
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,20.5,False,0.5088,0.4874,book,0.4921
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,21.5,False,0.4589,0.4297,est,0.4361
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,22.5,False,0.4136,0.3853,est,0.3915
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,23.5,False,0.3697,0.3426,est,0.3485
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,15.5,False,0.7563,0.7013,est,0.7133
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,16.5,False,0.7089,0.6482,est,0.6614
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,17.5,False,0.659,0.5939,est,0.6081
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,18.5,False,0.6109,0.543,est,0.5578
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,19.5,True,0.5621,0.4927,book,0.5078
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,20.5,False,0.5123,0.4428,est,0.458
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,21.5,False,0.4629,0.3947,est,0.4096
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,22.5,False,0.4171,0.3513,est,0.3656
-401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,23.5,False,0.371,0.3086,est,0.3222
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,18.5,False,0.7669,0.7379,est,0.7442
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,19.5,False,0.7215,0.6892,est,0.6963
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,20.5,False,0.6786,0.6438,est,0.6514
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,21.5,False,0.6331,0.5964,est,0.6044
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,22.5,False,0.5885,0.5504,est,0.5587
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,23.5,True,0.5427,0.5039,book,0.5124
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,24.5,False,0.498,0.4593,est,0.4677
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,25.5,False,0.4531,0.415,est,0.4233
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,26.5,False,0.4105,0.3735,est,0.3816
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,27.5,False,0.367,0.3317,est,0.3394
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pra,28.5,False,0.3304,0.297,est,0.3043
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,16.5,False,0.7029,0.6848,est,0.6887
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,17.5,False,0.6541,0.6346,est,0.6388
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,18.5,False,0.6055,0.5849,est,0.5894
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,19.5,False,0.5573,0.5369,book,0.5413
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,20.5,True,0.5088,0.4874,book,0.4921
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,21.5,False,0.4589,0.4377,est,0.4423
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,22.5,False,0.4136,0.3931,est,0.3975
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,23.5,False,0.3697,0.35,est,0.3543
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pr,24.5,False,0.3271,0.2976,book,0.304
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,15.5,False,0.7563,0.7146,est,0.7237
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,16.5,False,0.7089,0.6628,est,0.6728
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,17.5,False,0.659,0.6093,est,0.6201
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,18.5,False,0.6109,0.5589,est,0.5703
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,19.5,True,0.5621,0.5088,book,0.5204
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,20.5,False,0.5123,0.4588,est,0.4704
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,21.5,False,0.4629,0.4102,est,0.4217
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,22.5,False,0.4171,0.3661,est,0.3772
+401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,pa,23.5,False,0.371,0.3225,est,0.3331
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ra,4.5,False,0.8238,0.8182,est,0.8195
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ra,5.5,False,0.7097,0.7018,est,0.7035
 401937100,LAC @ MIN,MIN,1630545,Terrence Shannon Jr.,ra,6.5,False,0.5828,0.5735,est,0.5755
@@ -5747,13 +5747,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,pa,17.5,False,0.3053,0.3714,est,0.357
 401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,pa,18.5,False,0.2565,0.3168,est,0.3037
 401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,pa,19.5,False,0.2157,0.2699,est,0.2581
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,3.5,False,0.8466,0.8945,est,0.8841
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,4.5,False,0.7308,0.8066,est,0.7901
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,5.5,False,0.5938,0.692,est,0.6706
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,6.5,True,0.4527,0.5597,book,0.5364
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,7.5,False,0.3262,0.4266,est,0.4047
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,8.5,False,0.2246,0.308,est,0.2898
-401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,9.5,False,0.1469,0.2093,est,0.1957
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,4.5,False,0.7308,0.8148,est,0.7965
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,5.5,False,0.5938,0.7032,est,0.6794
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,6.5,False,0.4527,0.5727,est,0.5466
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,7.5,True,0.3262,0.4396,book,0.4149
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,8.5,False,0.2246,0.3194,est,0.2987
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,9.5,False,0.1469,0.2182,est,0.2027
+401937100,LAC @ MIN,LAC,1629060,Rui Hachimura,ra,10.5,False,0.091,0.1396,est,0.129
 401937100,LAC @ MIN,LAC,1627742,Brandon Ingram,pts,14.5,False,0.5943,0.7166,est,0.6899
 401937100,LAC @ MIN,LAC,1627742,Brandon Ingram,pts,15.5,False,0.5364,0.6664,est,0.6381
 401937100,LAC @ MIN,LAC,1627742,Brandon Ingram,pts,16.5,False,0.4814,0.6158,est,0.5865
@@ -7535,18 +7535,18 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pts,13.5,False,0.4101,0.3841,est,0.3898
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pts,14.5,False,0.3472,0.3302,book,0.3339
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pts,15.5,False,0.2932,0.2713,est,0.2761
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,1.5,False,0.9182,0.9177,est,0.9178
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,2.5,False,0.7986,0.7836,book,0.7869
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,3.5,False,0.6369,0.6272,book,0.6293
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,4.5,True,0.463,0.4615,book,0.4618
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,5.5,False,0.3152,0.3095,book,0.3107
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,6.5,False,0.1969,0.1923,book,0.1933
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,1.5,False,0.9182,0.9174,est,0.9176
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,2.5,False,0.7986,0.7829,book,0.7863
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,3.5,False,0.6369,0.6282,book,0.6301
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,4.5,True,0.463,0.4604,book,0.461
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,5.5,False,0.3152,0.3084,book,0.3099
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,6.5,False,0.1969,0.1927,book,0.1936
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,reb,7.5,False,0.1145,0.1168,book,0.1163
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,0.5,False,0.9192,0.905,est,0.9081
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,1.5,False,0.7362,0.7004,est,0.7082
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,2.5,True,0.5036,0.4593,book,0.4689
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,3.5,False,0.2996,0.2553,book,0.265
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,4.5,False,0.1541,0.1298,book,0.1351
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,0.5,False,0.9192,0.9058,est,0.9087
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,1.5,False,0.7362,0.7022,est,0.7096
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,2.5,True,0.5036,0.4615,book,0.4707
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,3.5,False,0.2996,0.2611,book,0.2695
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,4.5,False,0.1541,0.128,book,0.1337
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,ast,5.5,False,0.073,0.064,book,0.066
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,fg3m,0.5,False,0.758,0.7142,book,0.7237
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,fg3m,1.5,True,0.4142,0.3944,book,0.3987
@@ -7557,17 +7557,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,stl,2.5,False,0.1398,0.1376,book,0.1381
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,blk,0.5,False,0.323,,model only,0.323
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,blk,1.5,False,0.0617,,model only,0.0617
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,13.5,False,0.8258,0.8054,est,0.8099
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,14.5,False,0.7771,0.7527,est,0.758
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,15.5,False,0.7251,0.6972,est,0.7033
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,16.5,False,0.6704,0.6397,est,0.6464
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,17.5,False,0.6123,0.5795,est,0.5867
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,18.5,True,0.5567,0.5229,book,0.5303
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,19.5,False,0.5005,0.4666,est,0.474
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,20.5,False,0.4431,0.4098,est,0.4171
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,21.5,False,0.3924,0.3605,est,0.3675
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,22.5,False,0.3399,0.3101,est,0.3166
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,23.5,False,0.293,0.2657,est,0.2716
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,13.5,False,0.8258,0.806,est,0.8103
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,14.5,False,0.7771,0.7534,est,0.7585
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,15.5,False,0.7251,0.698,est,0.7039
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,16.5,False,0.6704,0.6406,est,0.6471
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,17.5,False,0.6123,0.5804,est,0.5874
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,18.5,True,0.5567,0.5238,book,0.531
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,19.5,False,0.5005,0.4675,est,0.4747
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,20.5,False,0.4431,0.4107,est,0.4177
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,21.5,False,0.3924,0.3613,est,0.3681
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,22.5,False,0.3399,0.3109,est,0.3172
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pra,23.5,False,0.293,0.2664,est,0.2722
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pr,12.5,False,0.7582,0.7435,est,0.7467
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pr,13.5,False,0.6997,0.6829,est,0.6866
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pr,14.5,False,0.6378,0.6195,est,0.6235
@@ -7577,15 +7577,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pr,18.5,False,0.3965,0.3778,est,0.3819
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pr,19.5,False,0.3417,0.3242,est,0.328
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,pr,20.5,False,0.2946,0.2785,est,0.282
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,10.5,False,0.783,0.7573,est,0.7629
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,11.5,False,0.7234,0.6934,est,0.7
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,12.5,False,0.6572,0.6238,est,0.6311
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,13.5,False,0.5906,0.5551,est,0.5628
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,14.5,True,0.528,0.4917,book,0.4996
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,15.5,False,0.4641,0.4282,est,0.436
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,16.5,False,0.4016,0.3672,est,0.3747
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,17.5,False,0.3462,0.3141,est,0.3211
-401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,18.5,False,0.2946,0.2654,est,0.2718
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,10.5,False,0.783,0.7588,est,0.7641
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,11.5,False,0.7234,0.6951,est,0.7013
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,12.5,False,0.6572,0.6257,est,0.6326
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,13.5,False,0.5906,0.557,est,0.5644
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,14.5,True,0.528,0.4937,book,0.5012
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,15.5,False,0.4641,0.4302,est,0.4376
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,16.5,False,0.4016,0.3691,est,0.3762
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,17.5,False,0.3462,0.3159,est,0.3225
+401937102,SAC @ DEN,DEN,1631128,Christian Braun,pa,18.5,False,0.2946,0.2669,est,0.273
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,ra,3.5,False,0.8997,0.8883,est,0.8908
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,ra,4.5,False,0.8093,0.7901,est,0.7942
 401937102,SAC @ DEN,DEN,1631128,Christian Braun,ra,5.5,False,0.6944,0.6684,est,0.674
@@ -7657,13 +7657,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,904698719,Trevon Brazile,ra,7.5,False,0.1857,,model only,0.1857
 401937102,SAC @ DEN,DEN,904698719,Trevon Brazile,ra,8.5,False,0.1215,,model only,0.1215
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,4.5,False,0.8083,0.8174,est,0.8154
-401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,5.5,False,0.7338,0.7374,book,0.7366
+401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,5.5,False,0.7338,0.7353,book,0.735
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,6.5,False,0.6507,0.6642,est,0.6613
-401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,7.5,False,0.5704,0.5972,book,0.5914
+401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,7.5,False,0.5704,0.5922,book,0.5874
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,8.5,True,0.4908,0.5059,book,0.5026
-401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,9.5,False,0.4177,0.4472,book,0.4408
+401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,9.5,False,0.4177,0.445,book,0.439
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,10.5,False,0.3481,0.3619,est,0.3589
-401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,11.5,False,0.285,0.3168,book,0.3099
+401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,11.5,False,0.285,0.3115,book,0.3057
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,pts,12.5,False,0.2305,0.2414,est,0.239
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,reb,0.5,False,0.8035,,model only,0.8035
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,reb,1.5,False,0.5208,,model only,0.5208
@@ -7720,46 +7720,46 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,ra,5.5,False,0.2607,,model only,0.2607
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,ra,6.5,False,0.1654,,model only,0.1654
 401937102,SAC @ DEN,DEN,201942,DeMar DeRozan,ra,7.5,False,0.0989,,model only,0.0989
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,8.5,False,0.7211,0.7745,est,0.7629
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,9.5,False,0.6485,0.7102,est,0.6968
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,10.5,False,0.5716,0.6393,est,0.6245
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,11.5,False,0.4991,0.5696,est,0.5543
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,12.5,True,0.4274,0.4979,book,0.4825
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,13.5,False,0.3622,0.4301,est,0.4153
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,14.5,False,0.3033,0.3664,est,0.3527
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,15.5,False,0.2527,0.3099,est,0.2974
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,16.5,False,0.2068,0.2572,est,0.2462
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,1.5,False,0.9314,0.932,est,0.9319
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,2.5,False,0.8319,0.8148,book,0.8185
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,8.5,False,0.7211,0.7752,est,0.7634
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,9.5,False,0.6485,0.7111,est,0.6974
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,10.5,False,0.5716,0.6402,est,0.6253
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,11.5,False,0.4991,0.5706,est,0.555
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,12.5,True,0.4274,0.4989,book,0.4833
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,13.5,False,0.3622,0.431,est,0.416
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,14.5,False,0.3033,0.3674,est,0.3534
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,15.5,False,0.2527,0.3108,est,0.2981
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pts,16.5,False,0.2068,0.258,est,0.2468
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,1.5,False,0.9314,0.9318,est,0.9317
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,2.5,False,0.8319,0.8163,book,0.8197
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,3.5,False,0.6842,0.6778,book,0.6792
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,4.5,True,0.5167,0.5192,book,0.5187
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,5.5,False,0.3599,0.3694,book,0.3673
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,6.5,False,0.2375,0.2421,book,0.2411
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,4.5,True,0.5167,0.5183,book,0.518
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,5.5,False,0.3599,0.3651,book,0.364
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,6.5,False,0.2375,0.2403,book,0.2397
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,reb,7.5,False,0.1459,0.1498,book,0.1489
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,ast,0.5,False,0.903,0.8677,est,0.8754
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,ast,1.5,True,0.6968,0.6183,book,0.6354
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,ast,2.5,False,0.46,0.3752,est,0.3937
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,ast,3.5,False,0.2656,0.2031,est,0.2167
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,ast,4.5,False,0.1297,0.095,est,0.1026
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,0.5,False,0.6287,0.666,book,0.6579
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,1.5,True,0.2593,0.3356,book,0.319
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,2.5,False,0.0748,0.1368,book,0.1233
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,3.5,False,0.016,0.0563,book,0.0475
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,0.5,False,0.6287,0.6728,book,0.6632
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,1.5,True,0.2593,0.338,book,0.3208
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,2.5,False,0.0748,0.1405,book,0.1262
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,fg3m,3.5,False,0.016,0.0577,book,0.0486
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,stl,0.5,False,0.469,,model only,0.469
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,stl,1.5,False,0.1448,,model only,0.1448
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,blk,0.5,False,0.3027,,model only,0.3027
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,blk,1.5,False,0.0543,,model only,0.0543
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,14.5,False,0.7481,0.7618,book,0.7588
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,15.5,False,0.6957,0.7245,est,0.7182
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,16.5,False,0.6397,0.6714,est,0.6645
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,17.5,False,0.5832,0.6168,est,0.6095
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,18.5,False,0.5253,0.5601,est,0.5525
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,19.5,True,0.4669,0.5019,book,0.4943
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,20.5,False,0.4141,0.4485,est,0.441
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,21.5,False,0.3608,0.3937,est,0.3865
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,22.5,False,0.3147,0.3457,est,0.3389
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,23.5,False,0.2706,0.2992,est,0.2929
-401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,24.5,False,0.2303,0.2526,book,0.2477
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,14.5,False,0.7481,0.764,book,0.7605
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,15.5,False,0.6957,0.7253,est,0.7189
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,16.5,False,0.6397,0.6723,est,0.6652
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,17.5,False,0.5832,0.6178,est,0.6103
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,18.5,False,0.5253,0.5611,est,0.5533
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,19.5,True,0.4669,0.5029,book,0.495
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,20.5,False,0.4141,0.4495,est,0.4418
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,21.5,False,0.3608,0.3947,est,0.3873
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,22.5,False,0.3147,0.3466,est,0.3396
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,23.5,False,0.2706,0.3,est,0.2936
+401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pra,24.5,False,0.2303,0.2589,book,0.2527
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pr,13.5,False,0.6778,0.7299,est,0.7185
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pr,14.5,False,0.6168,0.6652,book,0.6546
 401937102,SAC @ DEN,DEN,203932,Aaron Gordon,pr,15.5,False,0.5533,0.6141,est,0.6009
@@ -7837,15 +7837,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pr,19.5,False,0.3647,0.3677,est,0.367
 401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pr,20.5,False,0.3153,0.3181,est,0.3175
 401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pr,21.5,False,0.2696,0.2721,est,0.2716
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,11.5,False,0.7752,0.7714,est,0.7722
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,12.5,False,0.7168,0.7124,est,0.7133
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,13.5,False,0.6549,0.65,est,0.651
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,14.5,False,0.5908,0.5859,book,0.587
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,15.5,True,0.5311,0.5256,book,0.5268
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,16.5,False,0.4708,0.4654,est,0.4666
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,17.5,False,0.4124,0.4071,est,0.4083
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,18.5,False,0.3593,0.3542,est,0.3553
-401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,19.5,False,0.3099,0.3064,book,0.3072
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,11.5,False,0.7752,0.7732,est,0.7737
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,12.5,False,0.7168,0.7145,est,0.715
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,13.5,False,0.6549,0.6523,est,0.6529
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,14.5,False,0.5908,0.591,book,0.591
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,15.5,True,0.5311,0.5282,book,0.5288
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,16.5,False,0.4708,0.468,est,0.4686
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,17.5,False,0.4124,0.4096,est,0.4103
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,18.5,False,0.3593,0.3566,est,0.3572
+401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,pa,19.5,False,0.3099,0.3054,book,0.3064
 401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,ra,2.5,False,0.9315,0.9197,est,0.9223
 401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,ra,3.5,False,0.847,0.8235,est,0.8286
 401937102,SAC @ DEN,DEN,1629661,Cameron Johnson,ra,4.5,False,0.7297,0.6946,est,0.7023
@@ -7883,9 +7883,9 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,stl,0.5,False,0.7725,0.7222,book,0.7332
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,stl,1.5,True,0.452,0.4002,book,0.4115
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,stl,2.5,False,0.2141,0.1804,book,0.1878
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,blk,0.5,False,0.53,0.5751,book,0.5653
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,blk,1.5,False,0.1859,0.2447,book,0.2319
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,blk,2.5,False,0.0461,0.0899,book,0.0803
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,blk,0.5,False,0.53,0.5765,book,0.5664
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,blk,1.5,False,0.1859,0.2378,book,0.2265
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,blk,2.5,False,0.0461,0.0865,book,0.0777
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pra,40.5,False,0.6962,0.6521,est,0.6617
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pra,41.5,False,0.6654,0.6193,est,0.6294
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pra,42.5,False,0.6334,0.5857,est,0.5961
@@ -7897,15 +7897,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pra,48.5,False,0.4431,0.3943,est,0.4049
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pra,49.5,False,0.4129,0.3652,est,0.3756
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pra,50.5,False,0.3822,0.336,est,0.3461
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,31.5,False,0.6908,0.6563,est,0.6639
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,32.5,False,0.6578,0.6217,est,0.6296
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,33.5,False,0.623,0.5855,est,0.5937
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,34.5,False,0.5862,0.5478,est,0.5562
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,35.5,True,0.5516,0.5126,book,0.5211
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,36.5,False,0.5145,0.4754,est,0.4839
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,37.5,False,0.4805,0.4416,est,0.45
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,38.5,False,0.4465,0.4082,est,0.4165
-401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,39.5,False,0.4134,0.376,est,0.3841
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,31.5,False,0.6908,0.6529,est,0.6612
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,32.5,False,0.6578,0.6181,est,0.6268
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,33.5,False,0.623,0.5818,est,0.5908
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,34.5,False,0.5862,0.544,est,0.5532
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,35.5,True,0.5516,0.5088,book,0.5181
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,36.5,False,0.5145,0.4716,est,0.4809
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,37.5,False,0.4805,0.4378,est,0.4471
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,38.5,False,0.4465,0.4045,est,0.4137
+401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pr,39.5,False,0.4134,0.3724,est,0.3813
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pa,29.5,False,0.6778,0.6347,est,0.6441
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pa,30.5,False,0.6441,0.5991,est,0.6089
 401937102,SAC @ DEN,DEN,203999,Nikola Jokic,pa,31.5,False,0.6081,0.5617,est,0.5718
@@ -7938,13 +7938,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,reb,5.5,False,0.2809,0.3025,book,0.2978
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,reb,6.5,False,0.163,0.1873,book,0.182
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,reb,7.5,False,0.0886,0.1087,book,0.1043
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,2.5,False,0.9083,0.8849,book,0.89
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,3.5,False,0.8059,0.7855,book,0.7899
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,4.5,False,0.6681,0.6479,book,0.6523
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,2.5,False,0.9083,0.8869,book,0.8916
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,3.5,False,0.8059,0.793,book,0.7958
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,4.5,False,0.6681,0.6548,book,0.6577
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,5.5,True,0.5124,0.4968,book,0.5002
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,6.5,False,0.3719,0.3474,book,0.3527
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,7.5,False,0.2553,0.2263,book,0.2326
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,8.5,False,0.1649,0.1374,book,0.1434
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,6.5,False,0.3719,0.3527,book,0.3569
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,7.5,False,0.2553,0.2285,book,0.2343
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ast,8.5,False,0.1649,0.1393,book,0.1449
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,fg3m,0.5,False,0.9564,0.8921,book,0.9061
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,fg3m,1.5,False,0.8289,0.7296,book,0.7513
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,fg3m,2.5,True,0.6257,0.5069,book,0.5328
@@ -7955,7 +7955,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,stl,2.5,False,0.1014,0.146,book,0.1363
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,blk,0.5,False,0.4794,,model only,0.4794
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,blk,1.5,False,0.1468,,model only,0.1468
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,29.5,False,0.703,0.6962,book,0.6977
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,29.5,False,0.703,0.6986,book,0.6996
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,30.5,False,0.6696,0.644,est,0.6496
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,31.5,False,0.6316,0.6048,est,0.6106
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,32.5,False,0.5973,0.5697,est,0.5757
@@ -7965,7 +7965,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,36.5,False,0.4493,0.4213,est,0.4274
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,37.5,False,0.415,0.3877,est,0.3937
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,38.5,False,0.3823,0.3558,est,0.3616
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,39.5,False,0.3518,0.2921,book,0.3051
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pra,39.5,False,0.3518,0.2948,book,0.3072
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pr,24.5,False,0.6844,0.6637,est,0.6682
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pr,25.5,False,0.6454,0.6235,est,0.6282
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pr,26.5,False,0.6053,0.5825,est,0.5875
@@ -7975,15 +7975,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pr,30.5,False,0.454,0.4307,est,0.4357
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pr,31.5,False,0.4146,0.3919,est,0.3969
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pr,32.5,False,0.3802,0.3583,est,0.363
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,25.5,False,0.7014,0.6711,est,0.6777
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,26.5,False,0.6624,0.6302,est,0.6372
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,27.5,False,0.6237,0.5901,est,0.5974
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,28.5,False,0.5861,0.5515,est,0.5591
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,29.5,True,0.5487,0.5136,book,0.5212
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,30.5,False,0.5104,0.4752,est,0.4828
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,31.5,False,0.471,0.4361,est,0.4437
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,32.5,False,0.4355,0.4013,est,0.4087
-401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,33.5,False,0.3994,0.3661,est,0.3734
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,25.5,False,0.7014,0.6743,est,0.6802
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,26.5,False,0.6624,0.6336,est,0.6399
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,27.5,False,0.6237,0.5937,est,0.6002
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,28.5,False,0.5861,0.5552,est,0.5619
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,29.5,True,0.5487,0.5173,book,0.5241
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,30.5,False,0.5104,0.4789,est,0.4857
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,31.5,False,0.471,0.4397,est,0.4466
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,32.5,False,0.4355,0.4048,est,0.4115
+401937102,SAC @ DEN,DEN,1627750,Jamal Murray,pa,33.5,False,0.3994,0.3696,est,0.3761
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ra,6.5,False,0.8474,0.8447,est,0.8453
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ra,7.5,False,0.7601,0.7562,est,0.757
 401937102,SAC @ DEN,DEN,1627750,Jamal Murray,ra,8.5,False,0.6619,0.6572,est,0.6582
@@ -8054,15 +8054,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,DEN,904433629,Ryan Nembhard,ra,5.5,False,0.2533,,model only,0.2533
 401937102,SAC @ DEN,DEN,904433629,Ryan Nembhard,ra,6.5,False,0.1677,,model only,0.1677
 401937102,SAC @ DEN,DEN,904433629,Ryan Nembhard,ra,7.5,False,0.1018,,model only,0.1018
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,3.5,False,0.8632,0.8491,est,0.8521
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,4.5,False,0.7914,0.7719,est,0.7762
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,5.5,False,0.7085,0.6514,book,0.6638
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,6.5,False,0.6237,0.5965,est,0.6024
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,7.5,True,0.5383,0.5098,book,0.516
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,8.5,False,0.4594,0.4312,est,0.4373
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,9.5,False,0.3863,0.3784,book,0.3801
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,10.5,False,0.3178,0.2935,est,0.2988
-401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,11.5,False,0.2589,0.2618,book,0.2612
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,3.5,False,0.8632,0.85,est,0.8529
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,4.5,False,0.7914,0.7732,est,0.7772
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,5.5,False,0.7085,0.6488,book,0.6618
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,6.5,False,0.6237,0.5983,est,0.6039
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,7.5,True,0.5383,0.5117,book,0.5175
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,8.5,False,0.4594,0.4331,est,0.4388
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,9.5,False,0.3863,0.3753,book,0.3777
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,10.5,False,0.3178,0.2951,est,0.3001
+401937102,SAC @ DEN,DEN,1631124,Julian Strawther,pts,11.5,False,0.2589,0.2611,book,0.2606
 401937102,SAC @ DEN,DEN,1631124,Julian Strawther,reb,0.5,False,0.8441,,model only,0.8441
 401937102,SAC @ DEN,DEN,1631124,Julian Strawther,reb,1.5,False,0.6007,,model only,0.6007
 401937102,SAC @ DEN,DEN,1631124,Julian Strawther,reb,2.5,False,0.3744,,model only,0.3744
@@ -8191,10 +8191,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,pts,26.5,False,0.3356,0.4223,est,0.4034
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,pts,27.5,False,0.3004,0.3833,est,0.3653
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,pts,28.5,False,0.2661,0.3442,est,0.3272
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,0.5,False,0.9656,0.9644,est,0.9647
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,1.5,False,0.8562,0.8519,est,0.8529
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,0.5,False,0.9656,0.9638,est,0.9642
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,1.5,False,0.8562,0.8496,est,0.8511
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,2.5,False,0.6745,0.6514,book,0.6564
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,3.5,True,0.47,0.4615,book,0.4634
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,3.5,True,0.47,0.457,book,0.4598
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,4.5,False,0.2898,0.2948,book,0.2937
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,5.5,False,0.163,0.1728,book,0.1707
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,reb,6.5,False,0.0814,0.0984,book,0.0947
@@ -8205,11 +8205,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,ast,8.5,False,0.3386,0.3784,book,0.3697
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,ast,9.5,False,0.2403,0.2717,book,0.2648
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,ast,10.5,False,0.1621,0.1873,book,0.1818
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,0.5,False,0.9206,0.9034,book,0.9071
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,1.5,False,0.724,0.77,book,0.76
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,2.5,True,0.481,0.5812,book,0.5594
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,3.5,False,0.2717,0.3943,book,0.3676
-401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,4.5,False,0.133,0.2403,book,0.2169
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,0.5,False,0.9206,0.9024,book,0.9064
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,1.5,False,0.724,0.7698,book,0.7598
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,2.5,True,0.481,0.5806,book,0.5589
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,3.5,False,0.2717,0.391,book,0.365
+401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,fg3m,4.5,False,0.133,0.2409,book,0.2174
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,stl,0.5,False,0.6032,0.6341,book,0.6274
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,stl,1.5,False,0.2493,0.2976,book,0.2871
 401937102,SAC @ DEN,SAC,905142620,Darius Acuff Jr.,stl,2.5,False,0.0782,0.1154,book,0.1073
@@ -8512,15 +8512,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,SAC,1628370,Malik Monk,ra,5.5,False,0.3252,,model only,0.3252
 401937102,SAC @ DEN,SAC,1628370,Malik Monk,ra,6.5,False,0.2213,,model only,0.2213
 401937102,SAC @ DEN,SAC,1628370,Malik Monk,ra,7.5,False,0.1402,,model only,0.1402
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,8.5,False,0.7468,0.7824,est,0.7746
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,9.5,False,0.6718,0.7138,est,0.7047
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,10.5,False,0.593,0.6397,est,0.6295
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,11.5,False,0.515,0.5641,est,0.5534
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,12.5,True,0.4425,0.4917,book,0.481
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,13.5,False,0.3778,0.4252,est,0.4149
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,14.5,False,0.3176,0.3619,est,0.3522
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,15.5,False,0.2636,0.3038,est,0.295
-401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,16.5,False,0.2189,0.2546,est,0.2468
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,8.5,False,0.7468,0.7809,est,0.7734
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,9.5,False,0.6718,0.712,est,0.7033
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,10.5,False,0.593,0.6377,est,0.6279
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,11.5,False,0.515,0.5619,est,0.5517
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,12.5,True,0.4425,0.4895,book,0.4793
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,13.5,False,0.3778,0.4231,est,0.4132
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,14.5,False,0.3176,0.3598,est,0.3506
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,15.5,False,0.2636,0.3019,est,0.2936
+401937102,SAC @ DEN,SAC,1631099,Keegan Murray,pts,16.5,False,0.2189,0.2529,est,0.2455
 401937102,SAC @ DEN,SAC,1631099,Keegan Murray,reb,1.5,False,0.9447,0.9301,est,0.9333
 401937102,SAC @ DEN,SAC,1631099,Keegan Murray,reb,2.5,False,0.8521,0.7879,book,0.8019
 401937102,SAC @ DEN,SAC,1631099,Keegan Murray,reb,3.5,False,0.7109,0.6416,book,0.6567
@@ -8704,15 +8704,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,SAC,1642875,Maxime Raynaud,ra,7.5,False,0.3222,,model only,0.3222
 401937102,SAC @ DEN,SAC,1642875,Maxime Raynaud,ra,8.5,False,0.2361,,model only,0.2361
 401937102,SAC @ DEN,SAC,1642875,Maxime Raynaud,ra,9.5,False,0.167,,model only,0.167
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,9.5,False,0.8295,0.7592,book,0.7745
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,10.5,False,0.78,0.7159,est,0.7299
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,11.5,False,0.7228,0.6425,book,0.66
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,12.5,False,0.6649,0.5851,est,0.6025
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,13.5,True,0.6031,0.5192,book,0.5375
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,14.5,False,0.5443,0.4537,book,0.4734
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,15.5,False,0.4862,0.4021,est,0.4205
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,16.5,False,0.4288,0.3479,est,0.3656
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,17.5,False,0.3774,0.293,book,0.3114
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,9.5,False,0.8295,0.7576,book,0.7733
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,10.5,False,0.78,0.7174,est,0.7311
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,11.5,False,0.7228,0.6461,book,0.6628
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,12.5,False,0.6649,0.5868,est,0.6039
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,13.5,True,0.6031,0.521,book,0.5389
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,14.5,False,0.5443,0.4581,book,0.4769
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,15.5,False,0.4862,0.4039,est,0.4218
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,16.5,False,0.4288,0.3496,est,0.3668
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pts,17.5,False,0.3774,0.2958,book,0.3136
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,reb,8.5,False,0.7758,0.7438,book,0.7508
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,reb,9.5,False,0.6899,0.6589,book,0.6657
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,reb,10.5,False,0.5972,0.5737,book,0.5788
@@ -8720,13 +8720,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,reb,12.5,False,0.4088,0.3862,book,0.3911
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,reb,13.5,False,0.3303,0.3064,book,0.3116
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,reb,14.5,False,0.2577,0.2372,book,0.2417
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,1.5,False,0.9539,0.9468,est,0.9483
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,1.5,False,0.9539,0.947,est,0.9485
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,2.5,False,0.872,0.822,book,0.8329
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,3.5,False,0.7489,0.7015,book,0.7118
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,4.5,True,0.5987,0.5622,book,0.5702
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,5.5,False,0.4469,0.4172,book,0.4237
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,6.5,False,0.3117,0.2958,book,0.2993
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,7.5,False,0.2033,0.1993,book,0.2002
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,3.5,False,0.7489,0.7044,book,0.7141
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,4.5,True,0.5987,0.563,book,0.5708
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,5.5,False,0.4469,0.4248,book,0.4296
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,6.5,False,0.3117,0.3025,book,0.3045
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,ast,7.5,False,0.2033,0.2036,book,0.2035
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,fg3m,0.5,False,0.2869,,model only,0.2869
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,fg3m,1.5,False,0.0502,,model only,0.0502
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,fg3m,2.5,False,0.0065,,model only,0.0065
@@ -8734,26 +8734,26 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,stl,1.5,False,0.1593,,model only,0.1593
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,blk,0.5,False,0.209,,model only,0.209
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,blk,1.5,False,0.0249,,model only,0.0249
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,25.5,False,0.7784,0.7184,est,0.7314
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,26.5,False,0.7422,0.6765,est,0.6908
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,27.5,False,0.7044,0.6338,est,0.6492
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,28.5,False,0.6654,0.5909,est,0.6071
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,29.5,False,0.6274,0.5468,book,0.5644
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,30.5,True,0.5869,0.5078,book,0.525
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,31.5,False,0.5454,0.4656,est,0.483
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,32.5,False,0.5046,0.4252,est,0.4425
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,33.5,False,0.4628,0.3849,est,0.4018
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,34.5,False,0.4231,0.3527,book,0.3681
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,35.5,False,0.3872,0.3146,est,0.3304
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,21.5,False,0.752,0.687,est,0.7012
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,22.5,False,0.7097,0.639,est,0.6544
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,23.5,False,0.6673,0.5922,est,0.6086
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,24.5,False,0.6208,0.5424,est,0.5595
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,25.5,True,0.575,0.4948,book,0.5123
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,26.5,False,0.53,0.4495,est,0.4671
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,27.5,False,0.483,0.4035,est,0.4208
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,28.5,False,0.4412,0.3637,est,0.3806
-401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,29.5,False,0.4009,0.3263,est,0.3426
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,25.5,False,0.7784,0.72,est,0.7327
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,26.5,False,0.7422,0.6782,est,0.6922
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,27.5,False,0.7044,0.6357,est,0.6507
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,28.5,False,0.6654,0.5928,est,0.6087
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,29.5,False,0.6274,0.55,book,0.5669
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,30.5,True,0.5869,0.5098,book,0.5266
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,31.5,False,0.5454,0.4676,est,0.4845
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,32.5,False,0.5046,0.4272,est,0.4441
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,33.5,False,0.4628,0.3868,est,0.4033
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,34.5,False,0.4231,0.354,book,0.3691
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pra,35.5,False,0.3872,0.3163,est,0.3318
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,21.5,False,0.752,0.6879,est,0.7019
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,22.5,False,0.7097,0.6399,est,0.6551
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,23.5,False,0.6673,0.5932,est,0.6093
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,24.5,False,0.6208,0.5434,est,0.5603
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,25.5,True,0.575,0.4958,book,0.5131
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,26.5,False,0.53,0.4505,est,0.4678
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,27.5,False,0.483,0.4044,est,0.4216
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,28.5,False,0.4412,0.3646,est,0.3813
+401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pr,29.5,False,0.4009,0.3272,est,0.3433
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pa,15.5,False,0.7626,0.6952,est,0.7099
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pa,16.5,False,0.7138,0.6391,est,0.6554
 401937102,SAC @ DEN,SAC,1627734,Domantas Sabonis,pa,17.5,False,0.6644,0.5843,est,0.6018
