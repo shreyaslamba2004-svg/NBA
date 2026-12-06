@@ -1,32 +1,32 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401909453,POR,1630166,Deni Avdija,,,1.0,,,
-401909453,POR,1641739,Toumani Camara,,,1.0,,,
+401909453,POR,1630166,Deni Avdija,Starting,,1.0,,,1.0
+401909453,POR,1641739,Toumani Camara,Starting,,1.0,,,1.0
 401909453,POR,904592435,Branden Carlson,,,1.0,,,
-401909453,POR,1631321,Sidy Cissoko,,,1.0,,,
-401909453,POR,1642270,Donovan Clingan,,,1.0,,,
+401909453,POR,1631321,Sidy Cissoko,Starting,,1.0,,,1.0
+401909453,POR,1642270,Donovan Clingan,Starting,,1.0,,,1.0
 401909453,POR,1642905,Yang Hansen,Out,Hansen (ankle) is out for Saturday's game against the Grizzlies.,0.0,Hansen (ankle) is out for Saturday's game against the Grizzlies.,,
 401909453,POR,1630703,Scoot Henderson,,,1.0,,,
 401909453,POR,201950,Jrue Holiday,Out,,0.0,Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.,,
 401909453,POR,1643257,Jayson Kent,,,1.0,,,
 401909453,POR,1630249,Vit Krejci,Out,Injury/Illness-LeftAnkleFracture,0.0,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,
 401909453,POR,203081,Damian Lillard,Out,,0.0,Lillard (calf) has been ruled out for Saturday's game against Memphis.,,
-401909453,POR,1629630,Ja Morant,,,1.0,,,
+401909453,POR,1629630,Ja Morant,Starting,,1.0,,,1.0
 401909453,POR,1630695,Micah Potter,,,1.0,,,
 401909453,POR,1631101,Shaedon Sharpe,Out,,0.0,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,
 401909453,POR,904593043,John Tonje,,,1.0,,,
 401909453,POR,1629057,Robert Williams III,Available,Injury/Illness-GastrointestinalIllness,1.0,,,
 401909453,POR,1642959,Chris Youngblood,,,1.0,,,
 401909453,MEM,905041935,Cameron Boozer,Out,,0.0,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,
-401909453,MEM,1642907,Cedric Coward,,,1.0,,,
-401909453,MEM,1641744,Zach Edey,,,1.0,,,
+401909453,MEM,1642907,Cedric Coward,Starting,,1.0,,,1.0
+401909453,MEM,1641744,Zach Edey,Starting,,1.0,,,1.0
 401909453,MEM,203924,Jerami Grant,Out,Injury/Illness-LeftCalfStrain,0.0,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,,
 401909453,MEM,1641707,Taylor Hendricks,,,1.0,,,
 401909453,MEM,1641713,GG Jackson,Out,,0.0,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,
-401909453,MEM,1629660,Ty Jerome,,,1.0,,,
+401909453,MEM,1629660,Ty Jerome,Starting,,1.0,,,1.0
 401909453,MEM,905231919,Karim Lopez,Out,GLeague-OnAssignment,0.0,,,
 401909453,MEM,1643133,Lawson Lovering,,,1.0,,,
 401909453,MEM,1642942,Jahmai Mashack,,,1.0,,,
-401909453,MEM,1631200,Kris Murray,,,1.0,,,
+401909453,MEM,1631200,Kris Murray,Starting,,1.0,,,1.0
 401909453,MEM,1630590,Scotty Pippen Jr.,Out,,0.0,Pippen (back) is out for Wednesday's game against the Clippers.,,
 401909453,MEM,904593016,Quinten Post,,,1.0,,,
 401909453,MEM,1641765,Olivier-Maxence Prosper,,,1.0,,,
@@ -34,4 +34,4 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401909453,MEM,1642914,Javon Small,,,1.0,,,
 401909453,MEM,1642285,Cam Spencer,,,1.0,,,
 401909453,MEM,1630191,Isaiah Stewart,,,1.0,,,
-401909453,MEM,1642377,Jaylen Wells,,,1.0,,,
+401909453,MEM,1642377,Jaylen Wells,Starting,,1.0,,,1.0
