@@ -1,0 +1,10 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+PHX @ HOU,game over 220.5 + HOU win,2,0.4292,0.384,2.6,2.73,2.46,-0.0557,0.995,2.10-2.50
+PHX @ HOU,HOU win + game under 220.5,2,0.288,0.3892,2.57,2.7,2.39,-0.068,1.008,2.10-2.50
+PHX @ HOU,HOU win + game over 221.5,2,0.4152,0.3817,2.62,2.75,2.44,-0.0698,0.995,2.10-2.50
+WAS @ NYK,NYK win + game under 216.5,2,0.3038,0.4007,2.5,2.62,2.33,-0.0659,1.006,2.10-2.50
+WAS @ NYK,game over 216.5 + NYK win,2,0.4622,0.4077,2.45,2.58,2.29,-0.0665,0.996,2.10-2.50
+WAS @ NYK,NYK win + game over 217.5,2,0.4466,0.4106,2.44,2.56,2.23,-0.0833,0.996,2.10-2.50
+SAC @ DEN,game over 228.5 + DEN win,2,0.4228,0.4217,2.37,2.49,2.21,-0.0697,0.993,2.10-2.50
+SAC @ DEN,game under 227.5 + DEN win,2,0.4096,0.4262,2.35,2.46,2.18,-0.0724,1.006,2.10-2.50
+SAC @ DEN,DEN win + game under 229.5,2,0.4452,0.4274,2.34,2.46,2.16,-0.0779,1.007,2.10-2.50

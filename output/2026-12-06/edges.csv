@@ -1,0 +1,7 @@
+game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
+401937102,SAC @ DEN,moneyline,SAC,,,,draftkings,650.0,7.5,0.1501,6.66,0.1281,0.151,-0.0009,4.07,0.1258,0.151,0.1327,0.0051,False,True,True,,,
+401937102,SAC @ DEN,moneyline,SAC,,,,tab,580.0,6.8,0.1501,6.66,0.1414,0.151,-0.0009,3.99,0.0207,0.151,0.0269,0.0012,False,True,True,,,
+401937102,SAC @ DEN,moneyline,SAC,,,,playup,575.0,6.75,0.1501,6.66,0.1423,0.151,-0.0009,4.1,0.0132,0.151,0.0194,0.0008,False,True,True,,,
+401937099,WAS @ NYK,moneyline,WAS,,,,sportsbet,425.0,5.25,0.2341,4.27,0.1835,0.1925,0.0416,3.8,0.229,0.1925,0.0107,0.0006,False,True,True,,,
+401937100,LAC @ MIN,moneyline,LAC,,,,sportsbet,245.0,3.45,0.3054,3.27,0.2782,0.2919,0.0134,4.17,0.0535,0.2919,0.0072,0.0007,False,True,True,,,
+401937096,PHX @ HOU,moneyline,PHX,,,,draftkings,341.0,4.41,0.2828,3.54,0.2179,0.2279,0.0549,4.09,0.2473,0.2279,0.005,0.0004,False,True,True,,,
