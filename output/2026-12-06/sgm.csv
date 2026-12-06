@@ -23,39 +23,39 @@ MIL @ UTA,Ace Bailey 2+ ast + Keyonte George 15+ pr,2,0.6636,0.5321,1.88,1.97,1.
 MIL @ UTA,Keyonte George 25+ pra + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pra,3,0.6521,0.5584,1.79,1.88,1.54,-0.1427,1.004,1.50-1.65
 MIL @ UTA,Keyonte George 20+ pa + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6345,0.5528,1.81,1.9,1.55,-0.1459,1.006,1.50-1.65
 MIL @ UTA,Keyonte George 15+ pts + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6153,0.5359,1.87,1.96,1.59,-0.1467,1.005,1.50-1.65
-ORL @ CLE,CLE win + Sam Merrill 5+ pa,2,0.4375,0.4398,2.27,2.39,2.23,-0.0202,1.019,2.10-2.50
-ORL @ CLE,CLE win + James Harden 15+ pr,2,0.4373,0.4464,2.24,2.35,2.19,-0.0229,1.021,2.10-2.50
-ORL @ CLE,CLE win + James Harden 10+ pts,2,0.4506,0.4613,2.17,2.28,2.11,-0.0265,1.018,2.10-2.50
-ORL @ CLE,CLE win + James Harden 15+ pa,2,0.4521,0.4694,2.13,2.24,2.07,-0.0296,1.019,1.85-2.10
-ORL @ CLE,CLE win + Sam Merrill 5+ pra,2,0.459,0.4731,2.11,2.22,2.03,-0.0376,1.009,1.85-2.10
-ORL @ CLE,CLE win + Anthony Black 10+ pra,2,0.4628,0.4746,2.11,2.21,2.0,-0.0491,0.995,1.85-2.10
-ORL @ CLE,Jaylon Tyson ra under 7.5 + James Harden 10+ pts,2,0.6431,0.5084,1.97,2.07,1.85,-0.0603,0.998,1.65-1.85
-ORL @ CLE,Jaylon Tyson ra under 7.5 + Sam Merrill 5+ pra,2,0.6615,0.5266,1.9,1.99,1.78,-0.0618,0.998,1.65-1.85
-ORL @ CLE,Jaylon Tyson ra under 7.5 + James Harden 15+ pa,2,0.6454,0.5174,1.93,2.03,1.81,-0.0632,0.999,1.65-1.85
+ORL @ CLE,CLE win + James Harden 15+ pr,2,0.4373,0.4453,2.25,2.36,2.2,-0.0222,1.021,2.10-2.50
+ORL @ CLE,CLE win + Sam Merrill 5+ pa,2,0.4375,0.443,2.26,2.37,2.21,-0.0223,1.019,2.10-2.50
+ORL @ CLE,CLE win + James Harden 10+ pts,2,0.4506,0.4618,2.17,2.27,2.11,-0.0268,1.018,2.10-2.50
+ORL @ CLE,CLE win + Sam Merrill 5+ pra,2,0.459,0.4744,2.11,2.21,2.03,-0.0384,1.009,1.85-2.10
+ORL @ CLE,Tristan da Silva 3pm under 2.5 + James Harden 1+ 3pm,2,0.6013,0.4578,2.18,2.29,2.08,-0.0485,1.0,1.85-2.10
+ORL @ CLE,CLE win + Anthony Black 10+ pra,2,0.4628,0.4736,2.11,2.22,2.01,-0.0485,0.995,1.85-2.10
+ORL @ CLE,Anthony Black 15+ pra + James Harden 15+ pr + Donovan Mitchell 1+ stl,3,0.609,0.4881,2.05,2.15,1.79,-0.1271,1.002,1.65-1.85
+ORL @ CLE,Anthony Black 15+ pra + Sam Merrill 5+ pa + Donovan Mitchell 1+ stl,3,0.6085,0.485,2.06,2.17,1.8,-0.1283,0.999,1.65-1.85
+ORL @ CLE,Anthony Black 15+ pra + James Harden 10+ pts + Donovan Mitchell 1+ stl,3,0.6293,0.5077,1.97,2.07,1.72,-0.1286,1.002,1.65-1.85
+ORL @ CLE,Anthony Black 10+ pr + James Harden 15+ pr + Donovan Mitchell 1+ stl,3,0.6504,0.529,1.89,1.98,1.64,-0.1314,1.002,1.50-1.65
+ORL @ CLE,Anthony Black 10+ pr + James Harden 10+ pts + Donovan Mitchell 1+ stl,3,0.6719,0.5501,1.82,1.91,1.58,-0.1332,1.002,1.50-1.65
+ORL @ CLE,Anthony Black 10+ pa + James Harden 15+ pr + Donovan Mitchell 1+ stl,3,0.6532,0.5356,1.87,1.96,1.62,-0.1337,1.002,1.50-1.65
 WAS @ NYK,NYK win + AJ Dybantsa pts under 16.5,2,0.4516,0.4095,2.44,2.56,2.44,-0.0013,1.047,2.10-2.50
-WAS @ NYK,Anthony Davis 12+ ra + NYK win,2,0.5557,0.4498,2.22,2.33,2.2,-0.0119,0.993,2.10-2.50
-WAS @ NYK,Anthony Davis 10+ reb + NYK win,2,0.5088,0.428,2.34,2.45,2.29,-0.0214,0.999,2.10-2.50
-WAS @ NYK,NYK win + Tre Johnson 3pm under 1.5,2,0.5471,0.4923,2.03,2.13,1.98,-0.0239,1.021,1.85-2.10
-WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 10+ pr,2,0.6346,0.4676,2.14,2.25,2.08,-0.0297,1.006,1.85-2.10
-WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 5+ pa,2,0.6909,0.5056,1.98,2.08,1.92,-0.03,1.003,1.85-2.10
-WAS @ NYK,NYK win + Anthony Davis 8+ reb,2,0.642,0.5826,1.72,1.8,1.64,-0.0465,1.0,1.50-1.65
+WAS @ NYK,Anthony Davis 12+ ra + NYK win,2,0.5557,0.443,2.26,2.37,2.24,-0.0062,0.993,2.10-2.50
+WAS @ NYK,Anthony Davis 10+ reb + NYK win,2,0.5088,0.4262,2.35,2.46,2.31,-0.014,0.999,2.10-2.50
+WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 5+ pa,2,0.6909,0.498,2.01,2.11,1.96,-0.0244,1.003,1.85-2.10
+WAS @ NYK,NYK win + Tre Johnson 3pm under 1.5,2,0.5471,0.494,2.02,2.13,1.97,-0.0249,1.021,1.85-2.10
+WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 10+ pra,2,0.6697,0.4853,2.06,2.16,2.01,-0.0266,1.002,1.85-2.10
+WAS @ NYK,NYK win + Anthony Davis 8+ reb,2,0.642,0.5808,1.72,1.81,1.64,-0.0456,1.0,1.50-1.65
+WAS @ NYK,Mikal Bridges reb under 4.5 + Anthony Davis 25+ pra,2,0.6491,0.5106,1.96,2.06,1.84,-0.0611,0.999,1.65-1.85
 WAS @ NYK,Mikal Bridges reb under 4.5 + Alex Sarr 5+ pa,2,0.6884,0.5409,1.85,1.94,1.74,-0.0613,0.998,1.65-1.85
-WAS @ NYK,Mikal Bridges reb under 4.5 + Anthony Davis 25+ pra,2,0.6491,0.5113,1.96,2.05,1.84,-0.0614,0.999,1.65-1.85
-WAS @ NYK,Mikal Bridges reb under 4.5 + Trae Young 1+ 3pm,2,0.6571,0.5238,1.91,2.0,1.79,-0.0621,1.001,1.65-1.85
+WAS @ NYK,Mikal Bridges reb under 4.5 + Alex Sarr 10+ pra,2,0.6682,0.5278,1.89,1.99,1.78,-0.0622,0.999,1.65-1.85
 WAS @ NYK,NYK win + Anthony Davis 1+ blk,2,0.616,0.6049,1.65,1.74,1.54,-0.0693,1.0,1.50-1.65
-WAS @ NYK,NYK win + Alex Sarr 10+ pr + Bilal Coulibaly 5+ pr,3,0.6087,0.5629,1.78,1.87,1.56,-0.1241,0.99,1.50-1.65
-LAC @ MIN,Joan Beringer 5+ pts + Kris Dunn 5+ pa,2,0.7076,0.4458,2.24,2.36,2.32,0.0329,1.003,2.10-2.50
-LAC @ MIN,Joan Beringer 10+ pr + Kris Dunn 5+ pa,2,0.7543,0.4748,2.11,2.21,2.17,0.0321,1.001,2.10-2.50
-LAC @ MIN,Joan Beringer 5+ pts + Bones Hyland 1+ 3pm,2,0.7564,0.485,2.06,2.17,2.12,0.028,1.003,2.10-2.50
-LAC @ MIN,Joan Beringer 10+ pr + Bones Hyland 1+ 3pm,2,0.8052,0.5158,1.94,2.04,1.99,0.0258,1.001,1.85-2.10
-LAC @ MIN,Joan Beringer 10+ pr + Jaden McDaniels 15+ pr,2,0.7985,0.5181,1.93,2.03,1.97,0.0227,1.001,1.85-2.10
-LAC @ MIN,Joan Beringer 10+ pr + Jonathan Kuminga 15+ pra,2,0.8165,0.5291,1.89,1.98,1.93,0.0223,1.001,1.85-2.10
-LAC @ MIN,Joan Beringer 5+ reb + Darius Garland 10+ pr,2,0.7994,0.5494,1.82,1.91,1.81,-0.0038,1.0,1.65-1.85
-LAC @ MIN,Joan Beringer 5+ reb + Jonathan Kuminga 15+ pra,2,0.7888,0.5429,1.84,1.93,1.83,-0.0045,1.0,1.65-1.85
-LAC @ MIN,Joan Beringer 5+ reb + Rui Hachimura 10+ pra,2,0.8025,0.557,1.8,1.89,1.78,-0.0066,1.0,1.65-1.85
-LAC @ MIN,Trey Lyles 3pm under 1.5 + Joan Beringer 5+ pr,2,0.7408,0.5812,1.72,1.81,1.62,-0.0607,0.999,1.50-1.65
-LAC @ MIN,Trey Lyles 3pm under 1.5 + Bones Hyland 1+ 3pm,2,0.6871,0.5795,1.73,1.81,1.58,-0.0826,0.998,1.50-1.65
-LAC @ MIN,Trey Lyles 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.6731,0.5709,1.75,1.84,1.61,-0.0832,0.999,1.50-1.65
+WAS @ NYK,NYK win + Alex Sarr 10+ pr + Bilal Coulibaly 5+ pr,3,0.6087,0.5563,1.8,1.89,1.58,-0.121,0.99,1.50-1.65
+LAC @ MIN,Max Strus 3pm under 1.5 + Bones Hyland 1+ 3pm,2,0.6381,0.464,2.16,2.26,2.09,-0.0284,1.002,1.85-2.10
+LAC @ MIN,Max Strus 3pm under 1.5 + Kris Dunn 5+ pa,2,0.5786,0.4162,2.4,2.52,2.33,-0.0316,0.995,2.10-2.50
+LAC @ MIN,Max Strus 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.6149,0.4475,2.23,2.35,2.16,-0.0333,0.997,2.10-2.50
+LAC @ MIN,Max Strus 3pm under 1.5 + Ayo Dosunmu 15+ pa,2,0.6245,0.4605,2.17,2.28,2.1,-0.0336,1.001,1.85-2.10
+LAC @ MIN,Max Strus 3pm under 1.5 + Terrence Shannon Jr. 10+ pa,2,0.6495,0.478,2.09,2.2,2.02,-0.0337,1.0,1.85-2.10
+LAC @ MIN,Max Strus 3pm under 1.5 + Ayo Dosunmu 15+ pr,2,0.6191,0.457,2.19,2.3,2.11,-0.0367,0.998,2.10-2.50
+LAC @ MIN,Brandon Ingram pra under 28.5 + Terrence Shannon Jr. 10+ pr,2,0.6202,0.504,1.98,2.08,1.84,-0.0705,0.998,1.65-1.85
+LAC @ MIN,Brandon Ingram ra under 9.5 + Bones Hyland 1+ 3pm,2,0.5746,0.4944,2.02,2.12,1.85,-0.0855,0.999,1.65-1.85
+LAC @ MIN,Rui Hachimura reb under 5.5 + Terrence Shannon Jr. 10+ pa,2,0.5937,0.5087,1.97,2.06,1.8,-0.086,0.999,1.65-1.85
 LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.4327,2.31,2.43,2.5,0.0818,1.028,2.10-2.50
 LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4916,2.03,2.14,2.16,0.0612,1.011,2.10-2.50
 LAL @ OKC,LAL win + Luka Doncic 4+ ast,2,0.4151,0.4915,2.03,2.14,2.15,0.055,1.015,2.10-2.50
