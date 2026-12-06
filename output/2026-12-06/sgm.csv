@@ -11,14 +11,17 @@ PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5955,0.6118,1.63,1.72,1.52,-0.06
 PHX @ HOU,Alperen Sengun 9+ reb + Dillon Brooks 10+ pr,2,0.6105,0.5068,1.97,2.07,1.84,-0.068,1.003,1.65-1.85
 PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 4+ ast,2,0.6377,0.5116,1.95,2.05,1.82,-0.0684,0.997,1.65-1.85
 PHX @ HOU,Collin Gillespie 10+ pr + Dillon Brooks 15+ pra,2,0.6786,0.603,1.66,1.74,1.51,-0.0903,1.006,1.50-1.65
-MIL @ UTA,UTA win + Keyonte George 25+ pra,2,0.4412,0.4613,2.17,2.28,2.15,-0.0093,1.042,2.10-2.50
+MIL @ UTA,UTA win + Keyonte George 25+ pra,2,0.4412,0.4609,2.17,2.28,2.15,-0.009,1.042,2.10-2.50
 MIL @ UTA,UTA win + Keyonte George 20+ pa,2,0.4561,0.4869,2.05,2.16,2.01,-0.0214,1.036,1.85-2.10
-MIL @ UTA,UTA win + Keyonte George 15+ pts,2,0.4424,0.4732,2.11,2.22,2.07,-0.0226,1.035,1.85-2.10
-MIL @ UTA,UTA win + Keyonte George 25+ pra + Ace Bailey 15+ pr,3,0.3928,0.3895,2.57,2.7,2.49,-0.0305,1.075,2.10-2.50
-MIL @ UTA,UTA win + Ace Bailey 15+ pr,2,0.451,0.483,2.07,2.17,2.01,-0.0313,1.027,1.85-2.10
-MIL @ UTA,UTA win + Keyonte George 25+ pra + Ace Bailey 15+ pra,3,0.4188,0.4129,2.42,2.54,2.34,-0.0353,1.068,2.10-2.50
-MIL @ UTA,UTA win + Keyonte George 15+ pr,2,0.4856,0.52,1.92,2.02,1.84,-0.0444,1.013,1.65-1.85
-MIL @ UTA,Ace Bailey 2+ ast + Keyonte George 15+ pr,2,0.6636,0.5327,1.88,1.97,1.76,-0.0623,1.001,1.65-1.85
+MIL @ UTA,UTA win + Keyonte George 15+ pts,2,0.4424,0.4722,2.12,2.22,2.07,-0.0219,1.035,1.85-2.10
+MIL @ UTA,UTA win + Ace Bailey 15+ pr,2,0.451,0.4813,2.08,2.18,2.01,-0.0303,1.027,1.85-2.10
+MIL @ UTA,UTA win + Keyonte George 20+ pa + Ace Bailey 15+ pr,3,0.4057,0.4095,2.44,2.56,2.34,-0.0421,1.068,2.10-2.50
+MIL @ UTA,UTA win + Keyonte George 15+ pts + Ace Bailey 15+ pr,3,0.3933,0.3968,2.52,2.65,2.41,-0.0433,1.066,2.10-2.50
+MIL @ UTA,UTA win + Keyonte George 15+ pr,2,0.4856,0.5203,1.92,2.02,1.84,-0.0445,1.013,1.65-1.85
+MIL @ UTA,Ace Bailey 2+ ast + Keyonte George 15+ pr,2,0.6636,0.5273,1.9,1.99,1.78,-0.06,1.001,1.65-1.85
+MIL @ UTA,Keyonte George 15+ pts + Ace Bailey 15+ pr + Jaime Jaquez Jr. 10+ pr,3,0.6455,0.5547,1.8,1.89,1.55,-0.1404,1.008,1.50-1.65
+MIL @ UTA,Keyonte George 15+ pts + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6153,0.5319,1.88,1.97,1.61,-0.1449,1.005,1.50-1.65
+MIL @ UTA,Keyonte George 4+ ast + Ace Bailey 4+ reb + Jaime Jaquez Jr. 10+ pr,3,0.6382,0.5497,1.82,1.91,1.55,-0.1464,1.002,1.50-1.65
 ORL @ CLE,ORL +1.5 + Anthony Black 15+ pra,2,0.484,0.4013,2.49,2.62,2.41,-0.0322,1.026,2.10-2.50
 ORL @ CLE,ORL win + Anthony Black 10+ pa,2,0.4885,0.4118,2.43,2.55,2.33,-0.0387,1.018,2.10-2.50
 ORL @ CLE,ORL win + Anthony Black 10+ pr,2,0.4855,0.4078,2.45,2.57,2.36,-0.0393,1.016,2.10-2.50
@@ -26,17 +29,17 @@ ORL @ CLE,Tristan da Silva 3pm under 2.5 + James Harden 1+ 3pm,2,0.6013,0.4614,2
 ORL @ CLE,CLE win + James Harden 10+ pts,2,0.4506,0.4613,2.17,2.28,2.06,-0.0515,1.018,1.85-2.10
 ORL @ CLE,Tristan da Silva 3pm under 2.5 + James Harden 10+ pts,2,0.6047,0.4635,2.16,2.27,2.04,-0.0547,0.996,1.85-2.10
 WAS @ NYK,NYK win + AJ Dybantsa pa under 20.5,2,0.4802,0.4313,2.32,2.43,2.32,0.0018,1.047,2.10-2.50
-WAS @ NYK,NYK win + AJ Dybantsa pts under 17.5,2,0.501,0.4487,2.23,2.34,2.22,-0.0041,1.04,2.10-2.50
+WAS @ NYK,NYK win + AJ Dybantsa pts under 17.5,2,0.501,0.4499,2.22,2.33,2.21,-0.0048,1.04,2.10-2.50
 WAS @ NYK,Anthony Davis 12+ ra + NYK win,2,0.5453,0.4399,2.27,2.39,2.25,-0.0094,0.995,2.10-2.50
 WAS @ NYK,Tre Johnson 3pm under 1.5 + NYK win,2,0.5588,0.492,2.03,2.13,2.0,-0.0152,1.022,1.85-2.10
-WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 5+ pa,2,0.6728,0.4888,2.05,2.15,1.99,-0.0298,1.001,1.85-2.10
-WAS @ NYK,Anthony Davis 12+ ra + Kyshawn George 15+ pra,2,0.6641,0.489,2.04,2.15,1.98,-0.0321,1.003,1.85-2.10
+WAS @ NYK,Anthony Davis 12+ ra + Alex Sarr 5+ pa,2,0.6728,0.4876,2.05,2.15,1.99,-0.0291,1.001,1.85-2.10
+WAS @ NYK,Anthony Davis 12+ ra + Kyshawn George 15+ pra,2,0.6641,0.4901,2.04,2.14,1.97,-0.0327,1.003,1.85-2.10
 WAS @ NYK,NYK win + AJ Dybantsa stl under 1.5,2,0.5742,0.5207,1.92,2.02,1.84,-0.0413,1.005,1.65-1.85
-WAS @ NYK,NYK win + Anthony Davis 8+ reb,2,0.6357,0.5744,1.74,1.83,1.67,-0.0432,1.002,1.65-1.85
-WAS @ NYK,Mikal Bridges reb under 4.5 + Alex Sarr 5+ pa,2,0.6873,0.5389,1.86,1.95,1.74,-0.0601,0.999,1.65-1.85
-WAS @ NYK,AJ Dybantsa stl under 1.5 + Anthony Davis 6+ reb,2,0.7018,0.5677,1.76,1.85,1.64,-0.0701,0.999,1.50-1.65
-WAS @ NYK,NYK win + Anthony Davis 1+ blk,2,0.6112,0.605,1.65,1.74,1.54,-0.0704,1.002,1.50-1.65
-WAS @ NYK,AJ Dybantsa stl under 1.5 + Alex Sarr 5+ pa,2,0.6991,0.5708,1.75,1.84,1.62,-0.0735,0.998,1.50-1.65
+WAS @ NYK,NYK win + Anthony Davis 8+ reb,2,0.6357,0.574,1.74,1.83,1.67,-0.043,1.002,1.65-1.85
+WAS @ NYK,Mikal Bridges reb under 4.5 + Alex Sarr 5+ pa,2,0.6873,0.535,1.87,1.96,1.76,-0.0576,0.999,1.65-1.85
+WAS @ NYK,NYK win + Anthony Davis 1+ blk,2,0.6112,0.6023,1.66,1.74,1.55,-0.0692,1.002,1.50-1.65
+WAS @ NYK,AJ Dybantsa stl under 1.5 + Anthony Davis 6+ reb,2,0.7018,0.5672,1.76,1.85,1.64,-0.0699,0.999,1.50-1.65
+WAS @ NYK,AJ Dybantsa stl under 1.5 + Alex Sarr 5+ pa,2,0.6991,0.5694,1.76,1.84,1.63,-0.0728,0.998,1.50-1.65
 LAC @ MIN,Joan Beringer 10+ pr + Kris Dunn 5+ pa,2,0.7543,0.479,2.09,2.19,2.15,0.0313,1.001,2.10-2.50
 LAC @ MIN,Joan Beringer 5+ pts + Kris Dunn 5+ pa,2,0.7076,0.4494,2.23,2.34,2.29,0.0286,1.003,2.10-2.50
 LAC @ MIN,Joan Beringer 10+ pr + Bones Hyland 1+ 3pm,2,0.8052,0.5179,1.93,2.03,1.98,0.0266,1.001,1.85-2.10
@@ -49,27 +52,27 @@ LAC @ MIN,Joan Beringer 5+ reb + Jaden McDaniels 15+ pr,2,0.7715,0.5352,1.87,1.9
 LAC @ MIN,Trey Lyles 3pm under 1.5 + Joan Beringer 5+ pr,2,0.7408,0.5795,1.73,1.81,1.62,-0.0598,0.999,1.50-1.65
 LAC @ MIN,Trey Lyles 3pm under 1.5 + Bones Hyland 1+ 3pm,2,0.6871,0.5747,1.74,1.83,1.6,-0.0802,0.998,1.50-1.65
 LAC @ MIN,Trey Lyles 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.6731,0.5688,1.76,1.85,1.61,-0.0822,0.999,1.50-1.65
-LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.4347,2.3,2.42,2.39,0.039,1.028,2.10-2.50
-LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4944,2.02,2.12,2.06,0.0189,1.011,1.85-2.10
-LAL @ OKC,LAL win + Luka Doncic 4+ ast,2,0.4151,0.4905,2.04,2.14,2.07,0.0153,1.015,1.85-2.10
-LAL @ OKC,LAL win + Isaiah Hartenstein 8+ reb,2,0.3512,0.4133,2.42,2.54,2.43,0.0033,1.002,2.10-2.50
-LAL @ OKC,LAL win + Luka Doncic 4+ reb,2,0.3923,0.4579,2.18,2.29,2.18,0.0004,0.997,2.10-2.50
-LAL @ OKC,LAL win + Isaiah Hartenstein 5+ pa,2,0.4295,0.4984,2.01,2.11,2.01,-0.0007,0.994,1.85-2.10
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Shai Gilgeous-Alexander 4+ ast,2,0.7373,0.5291,1.89,1.98,1.84,-0.0278,0.999,1.65-1.85
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7936,0.5704,1.75,1.84,1.7,-0.0286,0.998,1.65-1.85
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Isaiah Hartenstein 5+ pa,2,0.8084,0.5856,1.71,1.79,1.66,-0.0296,1.0,1.65-1.85
-LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6618,0.594,1.68,1.77,1.52,-0.0958,1.003,1.50-1.65
-LAL @ OKC,Quentin Grimes 10+ pra + Shai Gilgeous-Alexander 4+ ast + Luka Doncic 4+ reb,3,0.6616,0.554,1.81,1.9,1.56,-0.1356,1.006,1.50-1.65
-LAL @ OKC,Quentin Grimes 10+ pra + Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 5+ pa,3,0.6742,0.5615,1.78,1.87,1.54,-0.1356,1.004,1.50-1.65
+LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.4346,2.3,2.42,2.39,0.0391,1.028,2.10-2.50
+LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4951,2.02,2.12,2.06,0.0185,1.011,1.85-2.10
+LAL @ OKC,LAL win + Luka Doncic 4+ ast,2,0.4151,0.4912,2.04,2.14,2.07,0.0148,1.015,1.85-2.10
+LAL @ OKC,LAL win + Isaiah Hartenstein 8+ reb,2,0.3512,0.4127,2.42,2.54,2.43,0.0037,1.002,2.10-2.50
+LAL @ OKC,LAL win + Luka Doncic 4+ reb,2,0.3923,0.456,2.19,2.3,2.2,0.0016,0.997,2.10-2.50
+LAL @ OKC,LAL win + Isaiah Hartenstein 5+ pa,2,0.4295,0.496,2.02,2.12,2.02,0.0007,0.994,1.85-2.10
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Isaiah Hartenstein 5+ pa,2,0.8084,0.5828,1.72,1.8,1.67,-0.0283,1.0,1.65-1.85
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Shai Gilgeous-Alexander 4+ ast,2,0.7373,0.5304,1.89,1.98,1.83,-0.0285,0.999,1.65-1.85
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7936,0.5711,1.75,1.84,1.7,-0.029,0.998,1.65-1.85
+LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6618,0.593,1.69,1.77,1.53,-0.0954,1.003,1.50-1.65
+LAL @ OKC,Quentin Grimes 10+ pra + Kenrich Williams 10+ pra,2,0.6628,0.5981,1.67,1.76,1.5,-0.0998,1.0,1.50-1.65
+LAL @ OKC,Isaiah Hartenstein 8+ reb + Kenrich Williams 10+ pra,2,0.6275,0.5845,1.71,1.8,1.53,-0.1053,1.004,1.50-1.65
 SAC @ DEN,Darius Acuff Jr. pts under 25.5 + DEN win,2,0.5525,0.4622,2.16,2.27,2.17,0.0015,1.033,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pa under 33.5 + DEN win,2,0.5591,0.4718,2.12,2.23,2.12,0.0009,1.036,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pra under 37.5 + DEN win,2,0.5653,0.4852,2.06,2.16,2.05,-0.0059,1.035,1.85-2.10
 SAC @ DEN,Darius Acuff Jr. pr under 29.5 + DEN win,2,0.5593,0.4787,2.09,2.19,2.07,-0.0082,1.031,1.85-2.10
-SAC @ DEN,Jamal Murray 3+ 3pm + DEN win,2,0.5388,0.4659,2.15,2.25,2.09,-0.0273,1.013,1.85-2.10
 SAC @ DEN,DEN win + Keegan Murray pts under 12.5,2,0.4894,0.4466,2.24,2.35,2.18,-0.0279,1.033,2.10-2.50
+SAC @ DEN,Jamal Murray 3+ 3pm + DEN win,2,0.5388,0.4672,2.14,2.25,2.08,-0.0283,1.013,1.85-2.10
 SAC @ DEN,DEN win + Aaron Gordon 2+ ast,2,0.5992,0.5549,1.8,1.89,1.71,-0.0497,1.012,1.65-1.85
 SAC @ DEN,Aaron Gordon 2+ ast + Christian Braun 10+ pa,2,0.5858,0.512,1.95,2.05,1.79,-0.0847,1.005,1.65-1.85
-SAC @ DEN,Aaron Gordon 2+ ast + Domantas Sabonis 6+ reb,2,0.6615,0.5815,1.72,1.81,1.57,-0.0893,1.001,1.50-1.65
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Christian Braun 15+ pra,3,0.5586,0.4965,2.01,2.11,1.82,-0.0961,1.02,1.65-1.85
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6571,0.5731,1.75,1.83,1.56,-0.1082,1.001,1.50-1.65
-SAC @ DEN,DEN win + Domantas Sabonis 20+ pra + Christian Braun 15+ pra,3,0.6218,0.5773,1.73,1.82,1.53,-0.1168,1.01,1.50-1.65
+SAC @ DEN,Aaron Gordon 2+ ast + Domantas Sabonis 6+ reb,2,0.6615,0.5829,1.72,1.8,1.56,-0.0899,1.001,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Christian Braun 15+ pra,3,0.5586,0.4956,2.02,2.12,1.82,-0.0956,1.02,1.65-1.85
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6571,0.5753,1.74,1.83,1.55,-0.1093,1.001,1.50-1.65
+SAC @ DEN,DEN win + Domantas Sabonis 20+ pra + Christian Braun 15+ pra,3,0.6218,0.5807,1.72,1.81,1.52,-0.1184,1.01,1.50-1.65
