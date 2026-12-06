@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 04:35 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 04:40 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -12,7 +12,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| LAL to win | LAL @ OKC | draftkings | 2.03 | 1.84 | 2.25 | 44.4% | 54.3% | 54.3% | +10.2% | -9.8% | 2.0% |
+| LAL to win | LAL @ OKC | draftkings | 1.99 | 1.84 | 2.25 | 44.4% | 54.3% | 54.3% | +8.0% | -11.6% | 2.0% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -26,8 +26,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | James Harden PA over 39.5 (40+) | ORL @ CLE | draftkings | 20.40 | 17.70 | 10.55 | 9.5% | 4.6% | 5.7% | +15.2% | +93.3% | 0.2% |
 | Alperen Sengun PTS over 34.5 (35+) | PHX @ HOU | draftkings | 18.20 | 15.85 | 9.48 | 10.5% | 5.1% | 6.3% | +14.9% | +91.9% | 0.2% |
 | Keyonte George PRA over 49.5 (50+) | MIL @ UTA | draftkings | 21.00 | 18.28 | 10.95 | 9.1% | 4.5% | 5.5% | +14.9% | +91.9% | 0.2% |
-| Keyonte George PA over 44.5 (45+) | MIL @ UTA | draftkings | 20.80 | 18.25 | 11.11 | 9.0% | 4.5% | 5.5% | +13.9% | +87.3% | 0.2% |
-| Keyonte George PA over 39.5 (40+) | MIL @ UTA | draftkings | 10.60 | 9.34 | 5.71 | 17.5% | 8.8% | 10.7% | +13.5% | +85.6% | 0.4% |
 | Shai Gilgeous-Alexander PA over 59.5 (60+) | LAL @ OKC | draftkings | 27.00 | 23.87 | 14.66 | 6.8% | 3.5% | 4.2% | +13.2% | +84.2% | 0.1% |
 | Keyonte George PTS over 34.5 (35+) | MIL @ UTA | draftkings | 14.60 | 12.95 | 8.02 | 12.5% | 6.4% | 7.7% | +12.8% | +82.0% | 0.2% |
 | Anthony Davis AST over 5.5 (6+) | WAS @ NYK | draftkings | 18.00 | 15.97 | 9.91 | 10.1% | 5.2% | 6.3% | +12.7% | +81.7% | 0.2% |
@@ -36,8 +34,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jamal Murray PTS over 39.5 (40+) | SAC @ DEN | draftkings | 16.40 | 14.93 | 9.71 | 10.3% | 5.7% | 6.7% | +9.9% | +68.9% | 0.2% |
 | James Harden PTS over 34.5 (35+) | ORL @ CLE | draftkings | 29.00 | 26.46 | 17.28 | 5.8% | 3.2% | 3.8% | +9.7% | +67.8% | 0.1% |
 | Jamal Murray PA over 49.5 (50+) | SAC @ DEN | draftkings | 24.00 | 21.93 | 14.37 | 7.0% | 3.9% | 4.6% | +9.5% | +67.0% | 0.1% |
-| Brayden Burries REB over 9.5 (10+) | MIL @ UTA | draftkings | 15.00 | 13.76 | 9.08 | 11.0% | 6.2% | 7.3% | +9.1% | +65.2% | 0.2% |
 | Nikola Jokic PTS over 39.5 (40+) | SAC @ DEN | draftkings | 17.40 | 15.95 | 10.53 | 9.5% | 5.4% | 6.3% | +9.1% | +65.3% | 0.1% |
+| Brayden Burries REB over 9.5 (10+) | MIL @ UTA | draftkings | 15.00 | 13.76 | 9.08 | 11.0% | 6.2% | 7.3% | +9.1% | +65.2% | 0.2% |
 | Keyonte George PTS over 39.5 (40+) | MIL @ UTA | draftkings | 28.00 | 25.71 | 16.97 | 5.9% | 3.3% | 3.9% | +9.1% | +65.0% | 0.1% |
 | Alperen Sengun PR over 44.5 (45+) | PHX @ HOU | draftkings | 12.60 | 11.56 | 7.66 | 13.1% | 7.4% | 8.6% | +8.9% | +64.5% | 0.2% |
 | Kevin Durant PR over 44.5 (45+) | PHX @ HOU | draftkings | 22.00 | 20.24 | 13.48 | 7.4% | 4.2% | 4.9% | +8.7% | +63.2% | 0.1% |
@@ -45,6 +43,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jamal Murray PA over 44.5 (45+) | SAC @ DEN | draftkings | 12.60 | 11.60 | 7.72 | 13.0% | 7.4% | 8.6% | +8.6% | +63.1% | 0.2% |
 | Keyonte George PRA over 39.5 (40+) | MIL @ UTA | draftkings | 5.45 | 5.03 | 3.36 | 29.8% | 17.2% | 19.9% | +8.5% | +62.2% | 0.5% |
 | Ajay Mitchell AST over 7.5 (8+) | LAL @ OKC | draftkings | 13.20 | 12.18 | 8.15 | 12.3% | 7.1% | 8.2% | +8.4% | +61.9% | 0.2% |
+| Jamal Murray PTS over 44.5 (45+) | SAC @ DEN | draftkings | 30.00 | 27.78 | 18.66 | 5.4% | 3.1% | 3.6% | +8.1% | +60.8% | 0.1% |
+| Devin Booker AST over 9.5 (10+) | PHX @ HOU | draftkings | 16.60 | 15.38 | 10.42 | 9.6% | 5.6% | 6.5% | +7.8% | +59.4% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -58,7 +58,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 
 | Bet | Game | Book | Odds | Wait for news on | Model if he sits | Model if he plays | EV now (blended odds he plays) |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| LAC to win | LAC @ MIN | draftkings | 3.86 | Jaden McDaniels | 35.2% | 30.7% | +9.4% |
+| LAC to win | LAC @ MIN | draftkings | 3.71 | Jaden McDaniels | 35.2% | 30.7% | +5.2% |
 
 ## Projections
 
@@ -70,7 +70,7 @@ Game lines below assume every questionable player sits; each game's section show
 |---|--:|--:|--:|--:|--:|--:|--:|
 | PHX @ HOU | Mon 07 Dec 07:30 | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o220.5 58% |
 | MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -3.5 covers 42%; o231.5 55% |
-| ORL @ CLE | Mon 07 Dec 10:00 | 115.6–113.5 | ORL 56% | 1.79 / 2.26 | CLE +2.5 | 228.5 | CLE +1.5 covers 47%; o222.5 63% |
+| ORL @ CLE | Mon 07 Dec 10:00 | 115.6–113.5 | ORL 56% | 1.79 / 2.26 | CLE +2.5 | 228.5 | CLE -1.5 covers 41%; o222.5 63% |
 | WAS @ NYK | Mon 07 Dec 10:00 | 105.7–115.4 | WAS 25% | 4.07 / 1.33 | NYK -9.5 | 220.5 | NYK -10.5 covers 47%; o217.5 57% |
 | LAC @ MIN | Mon 07 Dec 11:00 | 109.5–114.8 | LAC 35% | 2.84 / 1.54 | MIN -5.5 | 224.5 | MIN -8.5 covers 42%; o217.5 64% |
 | LAL @ OKC | Mon 07 Dec 11:00 | 111.1–113.1 | LAL 44% | 2.25 / 1.80 | OKC -2.5 | 224.5 | OKC -1.5 covers 53%; o224.5 49% |
@@ -257,9 +257,9 @@ Out: Evan Mobley (CLE), Norchad Omier (CLE), Nae'Qwan Tomlin (CLE), Paolo Banche
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 115.6–113.5 | ORL 56% | 1.79 / 2.26 | CLE +2.5 | 228.5 | CLE +1.5 covers 47%; o222.5 63% |
-| Expected (weighted by chance each plays) | 114.9–113.9 | ORL 52% | 1.91 / 2.10 | CLE +1.5 | 228.5 | CLE +1.5 covers 51%; o222.5 63% |
-| if Jarrett Allen plays | 114.2–114.3 | ORL 50% | 2.01 / 1.99 | CLE +0.5 | 228.5 | CLE +1.5 covers 53%; o222.5 62% |
+| Confirmed players only | 115.6–113.5 | ORL 56% | 1.79 / 2.26 | CLE +2.5 | 228.5 | CLE -1.5 covers 41%; o222.5 63% |
+| Expected (weighted by chance each plays) | 114.9–113.9 | ORL 52% | 1.91 / 2.10 | CLE +1.5 | 228.5 | CLE -1.5 covers 45%; o222.5 63% |
+| if Jarrett Allen plays | 114.2–114.3 | ORL 50% | 2.01 / 1.99 | CLE +0.5 | 228.5 | CLE -1.5 covers 47%; o222.5 62% |
 
 **Questionable players: chance to play, and their projection if they do**
 

@@ -11,11 +11,11 @@ PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 6+ reb,2,0.6382,0.5071
 PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5955,0.6101,1.64,1.72,1.53,-0.0668,1.015,1.50-1.65
 PHX @ HOU,Devin Booker 8+ ra + Dillon Brooks 10+ pr,2,0.6267,0.5112,1.96,2.05,1.82,-0.0687,1.001,1.65-1.85
 PHX @ HOU,Collin Gillespie 10+ pr + Dillon Brooks 10+ pts,2,0.6767,0.5953,1.68,1.76,1.53,-0.0892,1.005,1.50-1.65
-MIL @ UTA,UTA win + Keyonte George 25+ pra,2,0.4412,0.4629,2.16,2.27,2.15,-0.0047,1.042,2.10-2.50
-MIL @ UTA,UTA win + Keyonte George 20+ pa,2,0.4561,0.489,2.05,2.15,2.01,-0.0172,1.036,1.85-2.10
-MIL @ UTA,UTA win + Keyonte George 15+ pts,2,0.4424,0.4742,2.11,2.21,2.07,-0.0177,1.035,1.85-2.10
-MIL @ UTA,UTA win + Keyonte George 4+ ast,2,0.4544,0.4852,2.06,2.16,2.0,-0.0289,1.022,1.85-2.10
-MIL @ UTA,UTA win + Keyonte George 15+ pr,2,0.4856,0.5223,1.91,2.01,1.84,-0.0403,1.013,1.65-1.85
+MIL @ UTA,UTA win + Keyonte George 25+ pra,2,0.4412,0.4614,2.17,2.28,2.15,-0.008,1.042,2.10-2.50
+MIL @ UTA,UTA win + Keyonte George 20+ pa,2,0.4561,0.4874,2.05,2.15,2.01,-0.0204,1.036,1.85-2.10
+MIL @ UTA,UTA win + Keyonte George 15+ pts,2,0.4424,0.4727,2.12,2.22,2.07,-0.0209,1.035,1.85-2.10
+MIL @ UTA,UTA win + Keyonte George 4+ ast,2,0.4544,0.4836,2.07,2.17,2.0,-0.0321,1.022,1.85-2.10
+MIL @ UTA,UTA win + Keyonte George 15+ pr,2,0.4856,0.5205,1.92,2.02,1.84,-0.0434,1.013,1.65-1.85
 MIL @ UTA,Kel'el Ware pr under 23.5 + Keyonte George 25+ pra,2,0.5438,0.4092,2.44,2.57,2.33,-0.0459,0.999,2.10-2.50
 MIL @ UTA,Kel'el Ware pr under 23.5 + Keyonte George 4+ ast,2,0.5719,0.4379,2.28,2.4,2.17,-0.0495,1.001,2.10-2.50
 MIL @ UTA,Kel'el Ware reb under 10.5 + Jaime Jaquez Jr. 10+ pra,2,0.6543,0.5183,1.93,2.03,1.81,-0.0617,0.999,1.65-1.85
@@ -56,10 +56,10 @@ LAC @ MIN,Max Strus 3pm under 1.5 + Ayo Dosunmu 15+ pr,2,0.6191,0.457,2.19,2.3,2
 LAC @ MIN,Brandon Ingram pra under 28.5 + Terrence Shannon Jr. 10+ pr,2,0.6202,0.504,1.98,2.08,1.84,-0.0705,0.998,1.65-1.85
 LAC @ MIN,Brandon Ingram ra under 9.5 + Bones Hyland 1+ 3pm,2,0.5746,0.4944,2.02,2.12,1.85,-0.0855,0.999,1.65-1.85
 LAC @ MIN,Rui Hachimura reb under 5.5 + Terrence Shannon Jr. 10+ pa,2,0.5937,0.5087,1.97,2.06,1.8,-0.086,0.999,1.65-1.85
-LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.4327,2.31,2.43,2.5,0.0818,1.028,2.10-2.50
-LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4916,2.03,2.14,2.16,0.0612,1.011,2.10-2.50
-LAL @ OKC,LAL win + Luka Doncic 4+ ast,2,0.4151,0.4915,2.03,2.14,2.15,0.055,1.015,2.10-2.50
-LAL @ OKC,LAL win + Isaiah Hartenstein 5+ pa,2,0.4295,0.4978,2.01,2.11,2.09,0.0394,0.994,1.85-2.10
+LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.4327,2.31,2.43,2.45,0.0605,1.028,2.10-2.50
+LAL @ OKC,LAL win + Quentin Grimes 5+ pa,2,0.4295,0.4916,2.03,2.14,2.12,0.0403,1.011,2.10-2.50
+LAL @ OKC,LAL win + Luka Doncic 4+ ast,2,0.4151,0.4915,2.03,2.14,2.1,0.0343,1.015,2.10-2.50
+LAL @ OKC,LAL win + Isaiah Hartenstein 5+ pa,2,0.4295,0.4978,2.01,2.11,2.05,0.019,0.994,1.85-2.10
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6931,0.4854,2.06,2.16,2.02,-0.0214,0.997,1.85-2.10
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7936,0.5613,1.78,1.87,1.74,-0.0229,0.998,1.65-1.85
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7362,0.5251,1.9,2.0,1.86,-0.0243,1.0,1.85-2.10
