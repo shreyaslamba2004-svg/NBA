@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ UTA,Kel'el Ware pr under 24.5 + Ace Bailey 15+ pra,2,0.6452,0.4877,2.05,2.15,1.95,-0.0485,0.997,1.85-2.10
-MIL @ UTA,Kel'el Ware pr under 24.5 + Keyonte George 4+ ast,2,0.6091,0.465,2.15,2.26,2.04,-0.05,0.999,1.85-2.10
-MIL @ UTA,Kel'el Ware pr under 24.5 + Ace Bailey 1+ 3pm,2,0.6285,0.4871,2.05,2.16,1.95,-0.051,1.002,1.85-2.10
-MIL @ UTA,Kel'el Ware pr under 24.5 + Ace Bailey 4+ reb,2,0.5731,0.4356,2.3,2.41,2.17,-0.0531,0.994,2.10-2.50
-MIL @ UTA,Kel'el Ware pts under 13.5 + Keyonte George 4+ ast,2,0.5603,0.4399,2.27,2.39,2.15,-0.0556,1.003,2.10-2.50
-MIL @ UTA,Kel'el Ware reb under 10.5 + Ace Bailey 4+ reb,2,0.5751,0.447,2.24,2.35,2.11,-0.0571,0.998,2.10-2.50
-MIL @ UTA,Kel'el Ware reb under 10.5 + Brice Sensabaugh 10+ pr,2,0.6569,0.5185,1.93,2.03,1.81,-0.0598,1.0,1.65-1.85
-MIL @ UTA,Kel'el Ware reb under 10.5 + Ryan Rollins 10+ pr,2,0.638,0.5115,1.95,2.05,1.83,-0.0646,0.999,1.65-1.85
+MIL @ UTA,Ryan Rollins pts under 15.5 + Ace Bailey 15+ pra,2,0.5796,0.4747,2.11,2.21,2.07,-0.0185,0.999,1.85-2.10
+MIL @ UTA,Ryan Rollins pts under 15.5 + Keyonte George 4+ ast,2,0.5471,0.4526,2.21,2.32,2.16,-0.0202,1.0,2.10-2.50
+MIL @ UTA,Ryan Rollins pts under 15.5 + Ace Bailey 1+ 3pm,2,0.5642,0.4738,2.11,2.22,2.06,-0.0217,1.003,1.85-2.10
+MIL @ UTA,Ryan Rollins pts under 15.5 + Ace Bailey 4+ reb,2,0.5151,0.4243,2.36,2.47,2.3,-0.0227,0.996,2.10-2.50
+MIL @ UTA,Ryan Rollins pts under 15.5 + Keyonte George 1+ 3pm,2,0.5848,0.4945,2.02,2.12,1.97,-0.0238,1.003,1.85-2.10
+MIL @ UTA,Ryan Rollins pts under 15.5 + Jaime Jaquez Jr. 10+ pr,2,0.5507,0.4615,2.17,2.28,2.11,-0.0284,0.995,2.10-2.50
+MIL @ UTA,Kel'el Ware reb under 10.5 + Brice Sensabaugh 10+ pr,2,0.6569,0.5178,1.93,2.03,1.82,-0.0595,1.0,1.65-1.85
 MIL @ UTA,Kel'el Ware reb under 10.5 + Keyonte George 1+ 3pm,2,0.6481,0.5171,1.93,2.03,1.81,-0.0652,0.997,1.65-1.85
+MIL @ UTA,Ace Bailey 2+ ast + Brice Sensabaugh 10+ pr,2,0.6629,0.5387,1.86,1.95,1.73,-0.0681,1.001,1.65-1.85
 MIL @ UTA,Ace Bailey 4+ reb + Keyonte George 4+ ast + Jaime Jaquez Jr. 10+ pr,3,0.6381,0.5564,1.8,1.89,1.53,-0.1495,1.002,1.50-1.65
 ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 10+ pr,2,0.5912,0.4056,2.47,2.59,2.42,-0.018,0.994,2.10-2.50
 ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 10+ pa,2,0.5958,0.4108,2.43,2.56,2.39,-0.018,0.996,2.10-2.50
@@ -29,19 +29,19 @@ WAS @ NYK,AJ Dybantsa stl under 1.5 + Anthony Davis 6+ reb,2,0.7011,0.5729,1.75,
 WAS @ NYK,Tre Johnson 3pm under 1.5 + Alex Sarr 5+ pa,2,0.6584,0.5395,1.85,1.95,1.72,-0.0745,0.998,1.65-1.85
 WAS @ NYK,AJ Dybantsa stl under 1.5 + Alex Sarr 5+ pa,2,0.6964,0.5728,1.75,1.83,1.61,-0.0756,0.998,1.50-1.65
 WAS @ NYK,AJ Dybantsa stl under 1.5 + Kyshawn George 1+ 3pm,2,0.6745,0.5676,1.76,1.85,1.63,-0.0774,1.003,1.50-1.65
-LAC @ MIN,Joan Beringer 11+ pr + MIN win,2,0.5937,0.4302,2.32,2.44,2.44,0.0508,1.005,2.10-2.50
-LAC @ MIN,Joan Beringer 11+ pr + Terrence Shannon Jr. 15+ pa,2,0.7103,0.4548,2.2,2.31,2.26,0.0268,1.008,2.10-2.50
-LAC @ MIN,Joan Beringer 11+ pr + Trey Lyles 5+ pr,2,0.8482,0.5317,1.88,1.97,1.93,0.0267,1.002,1.85-2.10
-LAC @ MIN,Joan Beringer 11+ pr + Bones Hyland 10+ pa,2,0.8332,0.5249,1.91,2.0,1.96,0.0264,1.003,1.85-2.10
-LAC @ MIN,Joan Beringer 11+ pr + Kris Dunn 5+ pa,2,0.7525,0.4714,2.12,2.23,2.18,0.0257,1.0,2.10-2.50
-LAC @ MIN,Joan Beringer 11+ pr + Bones Hyland 1+ 3pm,2,0.8255,0.5237,1.91,2.0,1.95,0.0233,1.002,1.85-2.10
-LAC @ MIN,Joan Beringer 4+ reb + MIN win,2,0.6285,0.5512,1.81,1.91,1.76,-0.0281,1.0,1.65-1.85
-LAC @ MIN,Joan Beringer 4+ reb + Kris Dunn 5+ pa,2,0.8008,0.6071,1.65,1.73,1.57,-0.0463,1.001,1.50-1.65
-LAC @ MIN,Joan Beringer 4+ reb + Terrence Shannon Jr. 15+ pa,2,0.7527,0.5832,1.71,1.8,1.63,-0.0493,1.004,1.50-1.65
-LAC @ MIN,MIN win + Terrence Shannon Jr. 15+ pa,2,0.5484,0.5721,1.75,1.84,1.64,-0.0615,1.023,1.50-1.65
-LAC @ MIN,Rui Hachimura ra under 7.5 + Trey Lyles 5+ pr,2,0.648,0.5289,1.89,1.99,1.76,-0.0691,1.0,1.65-1.85
-LAC @ MIN,Rui Hachimura ra under 7.5 + Bones Hyland 10+ pa,2,0.6353,0.521,1.92,2.02,1.78,-0.0713,1.0,1.65-1.85
-LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Shai Gilgeous-Alexander 4+ ast,2,0.7373,0.523,1.91,2.01,1.87,-0.0243,0.999,1.85-2.10
+LAC @ MIN,Joan Beringer 6+ reb + Bones Hyland 10+ pa,2,0.7698,0.4724,2.12,2.22,2.22,0.049,1.004,2.10-2.50
+LAC @ MIN,Joan Beringer 6+ reb + Kris Dunn 5+ pa,2,0.6956,0.4269,2.34,2.46,2.45,0.0471,1.002,2.10-2.50
+LAC @ MIN,Joan Beringer 6+ reb + Bones Hyland 1+ 3pm,2,0.7627,0.4714,2.12,2.23,2.22,0.0459,1.003,2.10-2.50
+LAC @ MIN,Joan Beringer 11+ pr + Bones Hyland 10+ pa,2,0.8332,0.5218,1.92,2.01,1.99,0.0372,1.003,1.85-2.10
+LAC @ MIN,Joan Beringer 11+ pr + Bones Hyland 1+ 3pm,2,0.8255,0.5207,1.92,2.02,1.99,0.0342,1.002,1.85-2.10
+LAC @ MIN,Joan Beringer 11+ pr + Ayo Dosunmu 1+ 3pm,2,0.799,0.5059,1.98,2.08,2.04,0.0325,1.001,1.85-2.10
+LAC @ MIN,Brandon Ingram pa under 23.5 + Terrence Shannon Jr. 10+ pa,2,0.6455,0.5116,1.95,2.05,1.84,-0.0608,1.0,1.65-1.85
+LAC @ MIN,Brandon Ingram pa under 23.5 + Terrence Shannon Jr. 10+ pr,2,0.6443,0.5114,1.96,2.05,1.83,-0.0624,0.999,1.65-1.85
+LAC @ MIN,Brandon Ingram pa under 23.5 + Jonathan Kuminga 10+ pa,2,0.6386,0.5077,1.97,2.07,1.85,-0.0633,0.998,1.65-1.85
+LAC @ MIN,Joan Beringer 4+ reb + Ayo Dosunmu 1+ 3pm + Terrence Shannon Jr. 10+ pts,3,0.7475,0.5559,1.8,1.89,1.62,-0.1003,1.005,1.50-1.65
+LAC @ MIN,Joan Beringer 4+ reb + Kris Dunn 5+ pa + Terrence Shannon Jr. 10+ pr,3,0.7642,0.5634,1.77,1.86,1.6,-0.1009,1.002,1.50-1.65
+LAC @ MIN,Joan Beringer 4+ reb + Kris Dunn 5+ pa + Jonathan Kuminga 10+ pa,3,0.7562,0.5583,1.79,1.88,1.61,-0.1032,1.0,1.50-1.65
+LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Shai Gilgeous-Alexander 4+ ast,2,0.7373,0.5221,1.92,2.01,1.87,-0.0238,0.999,1.85-2.10
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.8012,0.5762,1.74,1.82,1.69,-0.0281,0.999,1.65-1.85
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.6931,0.4952,2.02,2.12,1.96,-0.0283,0.997,1.85-2.10
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Isaiah Hartenstein 5+ pa,2,0.8084,0.5838,1.71,1.8,1.66,-0.0286,1.0,1.65-1.85
@@ -49,10 +49,10 @@ LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.7936,0.5718,
 LAL @ OKC,Matisse Thybulle 3pm under 1.5 + Jared McCain 10+ pa,2,0.6905,0.5017,1.99,2.09,1.93,-0.0295,1.001,1.85-2.10
 LAL @ OKC,OKC win + Jared McCain 10+ pa,2,0.4749,0.4233,2.36,2.48,2.28,-0.0353,1.03,2.10-2.50
 LAL @ OKC,LAL win + Quentin Grimes 10+ pra,2,0.3818,0.3864,2.59,2.72,2.49,-0.0368,1.028,2.10-2.50
-LAL @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast,2,0.5009,0.4358,2.29,2.41,2.2,-0.0421,1.015,2.10-2.50
+LAL @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast,2,0.5009,0.4351,2.3,2.41,2.2,-0.0416,1.015,2.10-2.50
 LAL @ OKC,Quentin Grimes 10+ pra + Isaiah Hartenstein 8+ reb,2,0.6618,0.5967,1.68,1.76,1.51,-0.097,1.003,1.50-1.65
-LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Quentin Grimes 10+ pra + Luka Doncic 4+ reb,3,0.6616,0.5482,1.82,1.92,1.58,-0.1329,1.006,1.50-1.65
-LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Quentin Grimes 10+ pra + Kenrich Williams 5+ pa,3,0.6742,0.5587,1.79,1.88,1.55,-0.1343,1.004,1.50-1.65
+LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Quentin Grimes 10+ pra + Luka Doncic 4+ reb,3,0.6616,0.5473,1.83,1.92,1.59,-0.1324,1.006,1.50-1.65
+LAL @ OKC,Shai Gilgeous-Alexander 4+ ast + Quentin Grimes 10+ pra + Kenrich Williams 5+ pa,3,0.6742,0.5578,1.79,1.88,1.55,-0.1339,1.004,1.50-1.65
 SAC @ DEN,Darius Acuff Jr. pa under 32.5 + DEN win,2,0.5309,0.4655,2.15,2.26,2.11,-0.0165,1.038,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pra under 35.5 + DEN win,2,0.5111,0.4498,2.22,2.33,2.19,-0.0167,1.04,2.10-2.50
 SAC @ DEN,Darius Acuff Jr. pts under 24.5 + DEN win,2,0.5194,0.4545,2.2,2.31,2.16,-0.0194,1.035,2.10-2.50
