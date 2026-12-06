@@ -1,40 +1,40 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 PHX @ HOU,Kevin Durant 31+ pra + HOU win,2,0.4581,0.4213,2.37,2.49,2.37,0.0005,1.048,2.10-2.50
-PHX @ HOU,HOU win + Kevin Durant 26+ pa,2,0.4323,0.4085,2.45,2.57,2.45,-0.0,1.057,2.10-2.50
+PHX @ HOU,HOU win + Kevin Durant 26+ pa,2,0.4323,0.4078,2.45,2.58,2.45,-0.0017,1.057,2.10-2.50
 PHX @ HOU,Kevin Durant 9+ ra + HOU win,2,0.5269,0.4542,2.2,2.31,2.18,-0.0103,1.012,2.10-2.50
 PHX @ HOU,Collin Gillespie 3pm under 2.5 + HOU win,2,0.5234,0.4847,2.06,2.17,2.02,-0.0217,1.028,1.85-2.10
-PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 20+ pr,2,0.6757,0.5015,1.99,2.09,1.93,-0.0315,1.008,1.85-2.10
-PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 6+ reb,2,0.6572,0.4918,2.03,2.13,1.96,-0.0357,1.006,1.85-2.10
-PHX @ HOU,Kevin Durant 9+ ra + Dillon Brooks 10+ pr,2,0.6834,0.5193,1.93,2.02,1.84,-0.0441,1.002,1.65-1.85
+PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 20+ pr,2,0.6757,0.5006,2.0,2.1,1.94,-0.0309,1.008,1.85-2.10
+PHX @ HOU,Kevin Durant 9+ ra + Alperen Sengun 6+ reb,2,0.6572,0.49,2.04,2.14,1.97,-0.0346,1.006,1.85-2.10
+PHX @ HOU,Kevin Durant 9+ ra + Dillon Brooks 10+ pr,2,0.6834,0.521,1.92,2.02,1.83,-0.045,1.002,1.65-1.85
 PHX @ HOU,HOU win + Kevin Durant 4+ reb,2,0.5952,0.5808,1.72,1.81,1.61,-0.0634,1.001,1.50-1.65
-PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5955,0.6106,1.64,1.72,1.53,-0.0647,1.015,1.50-1.65
-PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 20+ pr,2,0.6542,0.5215,1.92,2.01,1.79,-0.0671,0.997,1.65-1.85
-PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 6+ reb,2,0.6382,0.513,1.95,2.05,1.82,-0.0683,0.999,1.65-1.85
-PHX @ HOU,Collin Gillespie 3pm under 2.5 + Jabari Smith Jr. 10+ pr,2,0.6875,0.5638,1.77,1.86,1.64,-0.0728,1.0,1.50-1.65
-ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 15+ pra,2,0.5567,0.4053,2.47,2.59,2.37,-0.0391,0.996,2.10-2.50
+PHX @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.5955,0.6082,1.64,1.73,1.54,-0.0636,1.015,1.50-1.65
+PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 20+ pr,2,0.6542,0.5206,1.92,2.02,1.79,-0.0665,0.997,1.65-1.85
+PHX @ HOU,Collin Gillespie 3pm under 2.5 + Alperen Sengun 6+ reb,2,0.6382,0.5111,1.96,2.05,1.82,-0.0673,0.999,1.65-1.85
+PHX @ HOU,Kevin Durant 4+ reb + Alperen Sengun 15+ pts,2,0.6809,0.5763,1.74,1.82,1.6,-0.0778,1.005,1.50-1.65
+ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 15+ pra,2,0.5567,0.4041,2.47,2.6,2.38,-0.038,0.996,2.10-2.50
 ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 10+ pr,2,0.5936,0.4422,2.26,2.37,2.15,-0.0478,0.995,2.10-2.50
-ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 10+ pa,2,0.596,0.4445,2.25,2.36,2.14,-0.0487,0.994,2.10-2.50
-ORL @ CLE,CLE win + James Harden 10+ pts,2,0.4506,0.4863,2.06,2.16,1.95,-0.0518,1.018,1.85-2.10
-ORL @ CLE,Tristan da Silva 3pm under 2.5 + James Harden 1+ 3pm,2,0.6013,0.4633,2.16,2.27,2.04,-0.0526,1.0,1.85-2.10
-ORL @ CLE,Anthony Black 20+ pra + James Harden 10+ pts,2,0.5746,0.4514,2.22,2.33,2.1,-0.0539,1.005,1.85-2.10
-ORL @ CLE,Anthony Black 15+ pra + Wendell Carter Jr. 6+ reb + Franz Wagner 4+ reb,3,0.5998,0.4861,2.06,2.16,1.8,-0.1226,1.01,1.65-1.85
-ORL @ CLE,Anthony Black 15+ pra + James Harden 10+ pts + Wendell Carter Jr. 6+ reb,3,0.6398,0.5127,1.95,2.05,1.71,-0.1228,1.007,1.65-1.85
-ORL @ CLE,Anthony Black 15+ pra + James Harden 1+ 3pm + Wendell Carter Jr. 6+ reb,3,0.6322,0.5051,1.98,2.08,1.73,-0.124,1.004,1.65-1.85
-ORL @ CLE,James Harden 1+ 3pm + Wendell Carter Jr. 6+ reb + Franz Wagner 4+ reb,3,0.6411,0.5499,1.82,1.91,1.56,-0.144,1.003,1.50-1.65
-ORL @ CLE,James Harden 10+ pts + Wendell Carter Jr. 6+ reb + Franz Wagner 4+ reb,3,0.6474,0.5569,1.8,1.89,1.54,-0.1447,1.003,1.50-1.65
-ORL @ CLE,Donovan Mitchell 1+ 3pm + Wendell Carter Jr. 6+ reb + Franz Wagner 4+ reb,3,0.6422,0.5577,1.79,1.88,1.53,-0.1467,1.004,1.50-1.65
-WAS @ NYK,AJ Dybantsa pts under 16.5 + NYK win,2,0.4603,0.4223,2.37,2.49,2.34,-0.0132,1.042,2.10-2.50
-WAS @ NYK,NYK win + AJ Dybantsa pa under 20.5,2,0.4802,0.4486,2.23,2.34,2.2,-0.0148,1.047,2.10-2.50
-WAS @ NYK,Josh Hart reb under 7.5 + NYK win,2,0.4632,0.3926,2.55,2.67,2.49,-0.0227,1.004,2.10-2.50
+ORL @ CLE,Tristan da Silva 3pm under 2.5 + Anthony Black 10+ pa,2,0.596,0.4439,2.25,2.37,2.14,-0.0482,0.994,2.10-2.50
+ORL @ CLE,CLE win + Sam Merrill 5+ pa,2,0.4375,0.468,2.14,2.24,2.03,-0.0483,1.019,1.85-2.10
+ORL @ CLE,CLE win + James Harden 10+ pts,2,0.4506,0.4858,2.06,2.16,1.95,-0.0515,1.018,1.85-2.10
+ORL @ CLE,Anthony Black 16+ pa + James Harden 10+ pts,2,0.5752,0.4532,2.21,2.32,2.09,-0.0531,1.003,1.85-2.10
+ORL @ CLE,Anthony Black 15+ pra + Sam Merrill 5+ pa + Wendell Carter Jr. 6+ reb,3,0.6204,0.4902,2.04,2.14,1.8,-0.1191,1.006,1.65-1.85
+ORL @ CLE,Anthony Black 15+ pra + James Harden 10+ pts + Wendell Carter Jr. 6+ reb,3,0.6398,0.5095,1.96,2.06,1.73,-0.1211,1.007,1.65-1.85
+ORL @ CLE,Anthony Black 15+ pra + James Harden 1+ 3pm + Wendell Carter Jr. 6+ reb,3,0.6322,0.5038,1.99,2.08,1.74,-0.1232,1.004,1.65-1.85
+ORL @ CLE,Sam Merrill 5+ pa + James Harden 10+ pts + Wendell Carter Jr. 6+ reb,3,0.6738,0.5662,1.77,1.85,1.52,-0.1367,1.006,1.50-1.65
+ORL @ CLE,Sam Merrill 5+ pa + James Harden 1+ 3pm + Wendell Carter Jr. 6+ reb,3,0.6663,0.5603,1.78,1.87,1.54,-0.1382,1.004,1.50-1.65
+ORL @ CLE,Sam Merrill 5+ pa + Wendell Carter Jr. 6+ reb + Donovan Mitchell 1+ 3pm,3,0.6659,0.566,1.77,1.86,1.52,-0.1424,1.002,1.50-1.65
+WAS @ NYK,AJ Dybantsa pts under 16.5 + NYK win,2,0.4603,0.4164,2.4,2.52,2.38,-0.0085,1.042,2.10-2.50
+WAS @ NYK,AJ Dybantsa pa under 20.5 + NYK win,2,0.4802,0.4434,2.26,2.37,2.23,-0.0111,1.047,2.10-2.50
+WAS @ NYK,Anthony Davis 13+ ra + NYK win,2,0.4781,0.4024,2.49,2.61,2.42,-0.0274,0.995,2.10-2.50
 WAS @ NYK,Josh Hart ra under 13.5 + NYK win,2,0.5151,0.4554,2.2,2.31,2.1,-0.0438,0.995,1.85-2.10
 WAS @ NYK,Anthony Davis 10+ reb + NYK win,2,0.4986,0.4585,2.18,2.29,2.07,-0.0493,1.003,1.85-2.10
 WAS @ NYK,game over 216.5 + Kyshawn George 15+ pra,2,0.5748,0.4526,2.21,2.32,2.09,-0.0518,1.025,1.85-2.10
-WAS @ NYK,Josh Hart ra under 13.5 + Kyshawn George 10+ pa,2,0.6431,0.5104,1.96,2.06,1.84,-0.0628,0.997,1.65-1.85
+WAS @ NYK,Josh Hart ra under 13.5 + Kyshawn George 10+ pa,2,0.6431,0.5118,1.95,2.05,1.83,-0.0636,0.997,1.65-1.85
 WAS @ NYK,Josh Hart ra under 13.5 + Anthony Davis 20+ pra,2,0.6508,0.5201,1.92,2.02,1.8,-0.0643,0.998,1.65-1.85
 WAS @ NYK,NYK win + Anthony Davis 8+ reb,2,0.6357,0.6096,1.64,1.72,1.53,-0.065,1.002,1.50-1.65
-WAS @ NYK,Anthony Davis 10+ reb + Kyshawn George 10+ pa,2,0.6196,0.5115,1.95,2.05,1.81,-0.0723,1.001,1.65-1.85
-WAS @ NYK,NYK win + Anthony Davis 8+ reb + Kyshawn George 10+ pa,3,0.6034,0.5477,1.83,1.92,1.61,-0.1168,0.997,1.50-1.65
-WAS @ NYK,NYK win + Alex Sarr 10+ pr + Anthony Davis 6+ reb,3,0.6116,0.5592,1.79,1.88,1.57,-0.1247,0.99,1.50-1.65
+WAS @ NYK,Anthony Davis 10+ reb + Kyshawn George 10+ pa,2,0.6196,0.513,1.95,2.05,1.81,-0.0731,1.001,1.65-1.85
+WAS @ NYK,NYK win + Anthony Davis 8+ reb + Kyshawn George 10+ pa,3,0.6034,0.5492,1.82,1.91,1.61,-0.1175,0.997,1.50-1.65
+WAS @ NYK,NYK win + Alex Sarr 10+ pr + Anthony Davis 6+ reb,3,0.6116,0.5607,1.78,1.87,1.56,-0.1254,0.99,1.50-1.65
 LAC @ MIN,Darius Garland ast under 6.5 + MIN win,2,0.4527,0.4025,2.48,2.61,2.45,-0.0141,1.043,2.10-2.50
 LAC @ MIN,Rui Hachimura ra under 7.5 + MIN win,2,0.4693,0.3951,2.53,2.66,2.47,-0.0254,1.009,2.10-2.50
 LAC @ MIN,Max Strus 3pm under 1.5 + Bones Hyland 1+ 3pm,2,0.6216,0.4538,2.2,2.31,2.14,-0.0295,1.002,2.10-2.50
