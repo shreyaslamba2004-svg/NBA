@@ -1,7 +1,119 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,7.5,draftkings,1520.0,16.2,0.1373,7.29,0.0577,0.0577,0.0796,,1.2237,0.075,0.2156,0.0035,False,True,False,,,
+401937096,PHX @ HOU,prop_pra,over,Kevin Durant,201142.0,44.5,draftkings,1220.0,13.2,0.1599,6.25,0.0708,0.0708,0.0891,,1.1113,0.0902,0.1911,0.0039,False,True,False,,,
+401937096,PHX @ HOU,prop_pa,over,Kevin Durant,201142.0,39.5,draftkings,1520.0,16.2,0.1272,7.86,0.0577,0.0577,0.0695,,1.0606,0.0728,0.18,0.003,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,6.5,draftkings,800.0,9.0,0.2284,4.38,0.1038,0.1038,0.1246,,1.0558,0.131,0.179,0.0056,False,False,False,,,
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,8.5,draftkings,2600.0,27.0,0.0761,13.14,0.0346,0.0346,0.0415,,1.0554,0.0437,0.1789,0.0017,False,False,False,,,
+401937096,PHX @ HOU,prop_pra,over,Kevin Durant,201142.0,49.5,draftkings,2300.0,24.0,0.0821,12.18,0.0389,0.0389,0.0432,,0.9703,0.0483,0.1604,0.0017,False,True,False,,,
+401937098,ORL @ CLE,prop_pa,over,James Harden,201935.0,39.5,draftkings,1960.0,20.6,0.0948,10.55,0.0454,0.0454,0.0494,,0.9524,0.0561,0.1565,0.002,False,True,False,,,
+401937096,PHX @ HOU,prop_pts,over,Alperen Sengun,1630578.0,34.5,draftkings,1660.0,17.6,0.1055,9.48,0.0531,0.0531,0.0524,,0.856,0.0645,0.1355,0.002,False,True,False,,,
+401937098,ORL @ CLE,prop_pts,over,James Harden,201935.0,29.5,draftkings,1300.0,14.0,0.1319,7.58,0.0668,0.0668,0.0651,,0.8465,0.081,0.1334,0.0026,False,True,False,Jarrett Allen,0.1608,0.1116
 401937102,SAC @ DEN,moneyline,SAC,,,,draftkings,650.0,7.5,0.1501,6.66,0.1281,0.151,-0.0009,4.07,0.1258,0.151,0.1327,0.0051,False,True,True,,,
+401937099,WAS @ NYK,prop_ast,over,Anthony Davis,203076.0,4.5,draftkings,800.0,9.0,0.1983,5.04,0.1038,0.1038,0.0945,,0.7847,0.1244,0.1199,0.0037,False,False,False,,,
+401937096,PHX @ HOU,prop_pts,over,Kevin Durant,201142.0,34.5,draftkings,1400.0,15.0,0.1175,8.51,0.0623,0.0623,0.0552,,0.7629,0.0743,0.1152,0.0021,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Kevin Durant,201142.0,39.5,draftkings,1060.0,11.6,0.1517,6.59,0.0806,0.0806,0.0711,,0.7596,0.0961,0.1144,0.0027,False,True,False,Tari Eason,0.1775,0.1355
+401937099,WAS @ NYK,prop_ast,over,Anthony Davis,203076.0,5.5,draftkings,1720.0,18.2,0.0965,10.36,0.0514,0.0514,0.0451,,0.7563,0.0612,0.1137,0.0017,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,5.5,draftkings,391.0,4.91,0.3565,2.8,0.1903,0.1903,0.1662,,0.7506,0.2266,0.1125,0.0072,True,True,False,,,
+401937098,ORL @ CLE,prop_pts,over,James Harden,201935.0,34.5,draftkings,2900.0,30.0,0.0579,17.28,0.0312,0.0312,0.0267,,0.736,0.037,0.1093,0.0009,False,True,False,,,
+401937098,ORL @ CLE,prop_pa,over,James Harden,201935.0,34.5,draftkings,830.0,9.3,0.1862,5.37,0.1005,0.1005,0.0857,,0.7319,0.1192,0.1084,0.0033,False,True,False,Jarrett Allen,0.2199,0.1623
+401937096,PHX @ HOU,prop_pa,over,Kevin Durant,201142.0,34.5,draftkings,630.0,7.3,0.2358,4.24,0.128,0.128,0.1078,,0.7215,0.1515,0.1061,0.0042,False,True,False,Tari Eason,0.2603,0.2197
+401937096,PHX @ HOU,prop_pra,over,Kevin Durant,201142.0,39.5,draftkings,518.0,6.18,0.2782,3.59,0.1512,0.1512,0.127,,0.7195,0.1789,0.1057,0.0051,False,True,False,Tari Eason,0.3101,0.2596
+401937096,PHX @ HOU,prop_reb,over,Tari Eason,1631106.0,9.5,draftkings,1640.0,17.4,0.095,10.53,0.0537,0.0537,0.0413,,0.6532,0.0627,0.0912,0.0014,False,True,False,Tari Eason,0.0,0.0957
+401937098,ORL @ CLE,prop_pr,over,James Harden,201935.0,34.5,draftkings,1080.0,11.8,0.1394,7.18,0.0792,0.0792,0.0602,,0.6445,0.0923,0.0893,0.0021,False,True,False,Jarrett Allen,0.1721,0.1176
+401937096,PHX @ HOU,prop_reb,over,Tari Eason,1631106.0,8.5,draftkings,1000.0,11.0,0.1493,6.7,0.085,0.085,0.0643,,0.6421,0.099,0.0888,0.0022,False,False,False,Tari Eason,0.0,0.1508
+401937096,PHX @ HOU,prop_pr,over,Kevin Durant,201142.0,44.5,draftkings,2100.0,22.0,0.0742,13.48,0.0425,0.0425,0.0317,,0.6324,0.0494,0.0867,0.001,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Alperen Sengun,1630578.0,44.5,draftkings,1120.0,12.2,0.1305,7.66,0.0766,0.0766,0.0539,,0.5926,0.0884,0.078,0.0017,False,True,False,,,
+401937099,WAS @ NYK,prop_ast,over,Anthony Davis,203076.0,3.5,draftkings,348.0,4.48,0.3553,2.81,0.2086,0.2086,0.1467,,0.5919,0.2406,0.0779,0.0056,False,True,False,,,
+401937096,PHX @ HOU,prop_pts,over,Alperen Sengun,1630578.0,29.5,draftkings,640.0,7.4,0.2119,4.72,0.1263,0.1263,0.0856,,0.5683,0.145,0.0727,0.0028,False,True,False,,,
+401937096,PHX @ HOU,prop_pts,over,Kevin Durant,201142.0,39.5,draftkings,2800.0,29.0,0.0532,18.8,0.0322,0.0322,0.021,,0.5427,0.0368,0.0671,0.0006,False,True,False,,,
+401937098,ORL @ CLE,prop_pr,over,James Harden,201935.0,39.5,draftkings,2200.0,23.0,0.0661,15.13,0.0406,0.0406,0.0255,,0.5202,0.0462,0.0623,0.0007,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Tari Eason,1631106.0,7.5,draftkings,587.0,6.87,0.2211,4.52,0.136,0.136,0.0851,,0.519,0.1546,0.062,0.0026,False,True,False,Tari Eason,0.0,0.2272
+401937098,ORL @ CLE,prop_pa,over,Anthony Black,1641710.0,24.5,draftkings,720.0,8.2,0.1847,5.41,0.114,0.114,0.0707,,0.5144,0.1294,0.061,0.0021,False,True,False,,,
+401937098,ORL @ CLE,prop_pr,over,Franz Wagner,1630532.0,49.5,draftkings,2000.0,21.0,0.0717,13.95,0.0445,0.0445,0.0272,,0.5051,0.0504,0.0589,0.0007,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,4.5,draftkings,188.0,2.88,0.5189,1.93,0.3245,0.3245,0.1943,,0.4943,0.3669,0.0566,0.0075,True,False,False,,,
+401937098,ORL @ CLE,prop_pts,over,James Harden,201935.0,24.5,draftkings,455.0,5.55,0.269,3.72,0.1684,0.1684,0.1006,,0.4929,0.1903,0.0563,0.0031,False,True,False,Jarrett Allen,0.3127,0.2371
+401937098,ORL @ CLE,prop_pr,over,Franz Wagner,1630532.0,44.5,draftkings,1020.0,11.2,0.1313,7.62,0.0834,0.0834,0.0478,,0.47,0.0939,0.0513,0.0013,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Alperen Sengun,1630578.0,39.5,draftkings,515.0,6.15,0.2383,4.2,0.152,0.152,0.0863,,0.4656,0.1708,0.0503,0.0024,False,True,False,Tari Eason,0.269,0.222
+401937098,ORL @ CLE,prop_pra,over,Anthony Black,1641710.0,29.5,draftkings,710.0,8.1,0.1794,5.57,0.1154,0.1154,0.064,,0.4532,0.1293,0.0476,0.0017,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Kevin Durant,201142.0,34.5,draftkings,428.0,5.28,0.2729,3.66,0.177,0.177,0.0959,,0.441,0.1979,0.045,0.0026,False,True,False,Tari Eason,0.3065,0.2538
+401937096,PHX @ HOU,prop_pts,over,Kevin Durant,201142.0,29.5,draftkings,529.0,6.29,0.2288,4.37,0.1486,0.1486,0.0802,,0.4393,0.1661,0.0446,0.0021,False,True,False,Tari Eason,0.2565,0.211
+401937096,PHX @ HOU,prop_pr,over,Alperen Sengun,1630578.0,49.5,draftkings,2100.0,22.0,0.0654,15.28,0.0425,0.0425,0.0229,,0.4393,0.0475,0.0446,0.0005,False,True,False,,,
+401937098,ORL @ CLE,prop_pa,over,Anthony Black,1641710.0,29.5,draftkings,1880.0,19.8,0.0726,13.77,0.0472,0.0472,0.0254,,0.4384,0.0527,0.0444,0.0006,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Tari Eason,1631106.0,6.5,draftkings,341.0,4.41,0.3246,3.08,0.2119,0.2119,0.1127,,0.4314,0.2365,0.0429,0.0031,False,False,False,Tari Eason,0.0,0.3284
+401937098,ORL @ CLE,prop_ast,over,Anthony Black,1641710.0,7.5,draftkings,1260.0,13.6,0.1045,9.57,0.0687,0.0687,0.0358,,0.4209,0.0765,0.0406,0.0008,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Fred VanVleet,1627832.0,5.5,draftkings,1040.0,11.4,0.1243,8.05,0.082,0.082,0.0423,,0.4165,0.0912,0.0396,0.001,False,True,False,,,
+401937098,ORL @ CLE,prop_pa,over,James Harden,201935.0,29.5,draftkings,309.0,4.09,0.3453,2.9,0.2285,0.2285,0.1168,,0.4122,0.254,0.0387,0.0031,False,True,False,Jarrett Allen,0.3868,0.3108
+401937096,PHX @ HOU,prop_pra,over,Kevin Durant,201142.0,34.5,draftkings,210.0,3.1,0.4555,2.2,0.3015,0.3015,0.154,,0.412,0.3351,0.0387,0.0046,True,True,False,Tari Eason,0.4822,0.4273
+401937098,ORL @ CLE,prop_pr,over,James Harden,201935.0,29.5,draftkings,417.0,5.17,0.2728,3.67,0.1808,0.1808,0.0921,,0.4105,0.2008,0.0383,0.0023,False,True,False,Jarrett Allen,0.3193,0.2371
+401937096,PHX @ HOU,prop_pra,over,Amen Thompson,1641708.0,44.5,draftkings,1880.0,19.8,0.0709,14.1,0.0472,0.0472,0.0237,,0.4044,0.0524,0.037,0.0005,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Devin Booker,1626164.0,9.5,draftkings,1360.0,14.6,0.096,10.42,0.064,0.064,0.032,,0.4018,0.071,0.0364,0.0007,False,True,False,,,
+401937096,PHX @ HOU,prop_pra,over,Amen Thompson,1641708.0,39.5,draftkings,840.0,9.4,0.1489,6.72,0.0994,0.0994,0.0494,,0.3993,0.1102,0.0359,0.0011,False,True,False,,,
+401937098,ORL @ CLE,prop_ast,over,Anthony Black,1641710.0,6.5,draftkings,670.0,7.7,0.1814,5.51,0.1214,0.1214,0.0601,,0.3971,0.1345,0.0354,0.0013,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Fred VanVleet,1627832.0,4.5,draftkings,489.0,5.89,0.237,4.22,0.1587,0.1587,0.0784,,0.3961,0.1758,0.0352,0.0018,False,False,False,,,
+401937099,WAS @ NYK,prop_ast,over,Trae Young,1629027.0,12.5,draftkings,900.0,10.0,0.1389,7.2,0.0935,0.0935,0.0454,,0.3887,0.1034,0.0336,0.0009,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Tari Eason,1631106.0,10.5,draftkings,2300.0,24.0,0.0577,17.32,0.0389,0.0389,0.0188,,0.3856,0.043,0.0329,0.0004,False,False,False,Tari Eason,0.0,0.0574
+401937098,ORL @ CLE,prop_fg3m,under,Jaylon Tyson,1642281.0,1.5,draftkings,125.0,2.25,0.614,1.63,0.4154,0.4154,0.1987,,0.3816,0.4587,0.032,0.0064,True,True,True,Jarrett Allen,0.5776,0.6486
+401937099,WAS @ NYK,prop_ast,over,Trae Young,1629027.0,13.5,draftkings,1400.0,15.0,0.092,10.87,0.0623,0.0623,0.0297,,0.3801,0.0688,0.0317,0.0006,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Devin Booker,1626164.0,8.5,draftkings,770.0,8.7,0.1579,6.33,0.1074,0.1074,0.0505,,0.3741,0.1184,0.0304,0.001,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Kevin Durant,201142.0,8.5,draftkings,650.0,7.5,0.1818,5.5,0.1246,0.1246,0.0572,,0.3636,0.1371,0.0281,0.0011,False,False,False,,,
 401937102,SAC @ DEN,moneyline,SAC,,,,tab,580.0,6.8,0.1501,6.66,0.1414,0.151,-0.0009,3.99,0.0207,0.151,0.0269,0.0012,False,True,True,,,
+401937096,PHX @ HOU,prop_pa,over,Kevin Durant,201142.0,29.5,draftkings,238.0,3.38,0.4016,2.49,0.2765,0.2765,0.1251,,0.3575,0.3038,0.0268,0.0028,False,True,False,Tari Eason,0.4309,0.3793
+401937096,PHX @ HOU,prop_reb,over,Kevin Durant,201142.0,7.5,draftkings,388.0,4.88,0.2782,3.59,0.1915,0.1915,0.0867,,0.3578,0.2104,0.0268,0.0017,False,True,False,,,
+401937099,WAS @ NYK,prop_ast,over,Anthony Davis,203076.0,2.5,draftkings,138.0,2.38,0.566,1.77,0.3927,0.3935,0.1724,,0.347,0.4311,0.026,0.0047,True,True,True,,,
+401937098,ORL @ CLE,prop_pra,over,Anthony Black,1641710.0,34.5,draftkings,1720.0,18.2,0.0741,13.49,0.0514,0.0514,0.0228,,0.3489,0.0563,0.0249,0.0004,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Alperen Sengun,1630578.0,11.5,draftkings,1260.0,13.6,0.0985,10.15,0.0687,0.0687,0.0298,,0.3395,0.0752,0.0229,0.0005,False,True,False,,,
+401937099,WAS @ NYK,prop_ast,over,Anthony Davis,203076.0,2.5,draftkings,137.0,2.37,0.566,1.77,0.3943,0.3935,0.1724,,0.3413,0.4311,0.0217,0.004,True,True,True,,,
+401937098,ORL @ CLE,prop_pts,over,Anthony Black,1641710.0,19.5,draftkings,650.0,7.5,0.1779,5.62,0.1246,0.1246,0.0533,,0.3342,0.1362,0.0217,0.0008,False,True,False,,,
+401937098,ORL @ CLE,prop_pr,over,Donovan Mitchell,1628378.0,44.5,draftkings,1040.0,11.4,0.1169,8.56,0.082,0.082,0.0349,,0.3321,0.0896,0.0212,0.0005,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Alperen Sengun,1630578.0,10.5,draftkings,750.0,8.5,0.1566,6.38,0.11,0.11,0.0467,,0.3315,0.1201,0.0211,0.0007,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Kevin Durant,201142.0,9.5,draftkings,1100.0,12.0,0.1109,9.02,0.0779,0.0779,0.033,,0.3308,0.0851,0.0209,0.0005,False,True,False,,,
+401937099,WAS @ NYK,prop_reb,over,Anthony Davis,203076.0,15.5,draftkings,810.0,9.1,0.1456,6.87,0.1027,0.1027,0.0429,,0.325,0.1121,0.0197,0.0006,False,True,False,,,
 401937102,SAC @ DEN,moneyline,SAC,,,,playup,575.0,6.75,0.1501,6.66,0.1423,0.151,-0.0009,4.1,0.0132,0.151,0.0194,0.0008,False,True,True,,,
+401937096,PHX @ HOU,prop_reb,over,Tari Eason,1631106.0,5.5,draftkings,189.0,2.89,0.4541,2.2,0.3234,0.3234,0.1307,,0.3124,0.3519,0.017,0.0022,False,True,False,Tari Eason,0.0,0.455
+401937096,PHX @ HOU,prop_ast,over,Devin Booker,1626164.0,7.5,draftkings,424.0,5.24,0.2503,4.0,0.1784,0.1784,0.0719,,0.3114,0.194,0.0167,0.001,False,True,False,,,
+401937098,ORL @ CLE,prop_ast,over,Anthony Black,1641710.0,5.5,draftkings,350.0,4.5,0.2902,3.45,0.2077,0.2077,0.0825,,0.306,0.2257,0.0156,0.0011,False,True,False,,,
+401937098,ORL @ CLE,prop_pr,over,Anthony Black,1641710.0,24.5,draftkings,660.0,7.6,0.1714,5.83,0.123,0.123,0.0485,,0.303,0.1335,0.0149,0.0006,False,True,False,,,
+401937096,PHX @ HOU,prop_ra,over,Kevin Durant,201142.0,8.5,draftkings,-127.0,1.79,0.7262,1.38,0.5232,0.5232,0.2029,6.93,0.298,0.5675,0.0143,0.0045,True,True,True,,,
+401937098,ORL @ CLE,prop_pa,over,Anthony Black,1641710.0,19.5,draftkings,235.0,3.35,0.3881,2.58,0.279,0.279,0.1091,,0.3,0.3028,0.0142,0.0015,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Alperen Sengun,1630578.0,12.5,draftkings,408.0,5.08,0.2557,3.91,0.184,0.184,0.0717,,0.299,0.1996,0.014,0.0009,False,False,False,,,
+401937099,WAS @ NYK,prop_ast,over,Trae Young,1629027.0,11.5,draftkings,543.0,6.43,0.2014,4.96,0.1453,0.1453,0.0561,,0.2951,0.1576,0.0132,0.0006,False,True,False,,,
+401937099,WAS @ NYK,prop_reb,over,Anthony Davis,203076.0,14.5,draftkings,548.0,6.48,0.1997,5.01,0.1442,0.1442,0.0554,,0.2938,0.1563,0.0129,0.0006,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Amen Thompson,1641708.0,10.5,draftkings,670.0,7.7,0.168,5.95,0.1214,0.1214,0.0466,,0.2937,0.1315,0.0129,0.0005,False,False,False,,,
+401937099,WAS @ NYK,prop_reb,over,Anthony Davis,203076.0,16.5,draftkings,1160.0,12.6,0.1026,9.75,0.0742,0.0742,0.0284,,0.2929,0.0804,0.0127,0.0003,False,False,False,,,
+401937098,ORL @ CLE,prop_pra,over,Anthony Black,1641710.0,24.5,draftkings,260.0,3.6,0.359,2.79,0.2596,0.2596,0.0994,,0.2925,0.2813,0.0126,0.0012,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Alperen Sengun,1630578.0,34.5,draftkings,221.0,3.21,0.4023,2.49,0.2911,0.2911,0.1111,,0.2913,0.3154,0.0123,0.0014,False,True,False,Tari Eason,0.4327,0.3812
+401937096,PHX @ HOU,prop_reb,over,Fred VanVleet,1627832.0,3.5,draftkings,215.0,3.15,0.4095,2.44,0.2967,0.2967,0.1128,,0.2898,0.3213,0.012,0.0014,False,True,False,Tari Eason,0.432,0.3864
+401937096,PHX @ HOU,prop_reb,over,Kevin Durant,201142.0,6.5,draftkings,218.0,3.18,0.4052,2.47,0.2939,0.2939,0.1113,,0.2886,0.3182,0.0118,0.0013,False,False,False,,,
+401937098,ORL @ CLE,prop_pr,over,Franz Wagner,1630532.0,39.5,draftkings,454.0,5.54,0.2321,4.31,0.1687,0.1687,0.0634,,0.2856,0.1825,0.0111,0.0006,False,True,False,,,
 401937099,WAS @ NYK,moneyline,WAS,,,,sportsbet,425.0,5.25,0.2341,4.27,0.1835,0.1925,0.0416,3.8,0.229,0.1925,0.0107,0.0006,False,True,True,,,
+401937096,PHX @ HOU,prop_pts,over,Amen Thompson,1641708.0,29.5,draftkings,1500.0,16.0,0.0801,12.48,0.0584,0.0584,0.0217,,0.2821,0.0631,0.0103,0.0002,False,True,False,,,
+401937098,ORL @ CLE,prop_pts,over,Anthony Black,1641710.0,17.5,draftkings,408.0,5.08,0.2521,3.97,0.184,0.184,0.0681,,0.2804,0.1988,0.01,0.0006,False,False,False,,,
+401937098,ORL @ CLE,prop_pr,over,Donovan Mitchell,1628378.0,49.5,draftkings,2000.0,21.0,0.0609,16.41,0.0445,0.0445,0.0164,,0.2796,0.0481,0.0098,0.0001,False,True,False,,,
+401937099,WAS @ NYK,prop_reb,over,Anthony Davis,203076.0,13.5,draftkings,377.0,4.77,0.2681,3.73,0.1959,0.1959,0.0721,,0.2787,0.2117,0.0096,0.0006,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Amen Thompson,1641708.0,39.5,draftkings,1720.0,18.2,0.0702,14.25,0.0514,0.0514,0.0188,,0.2773,0.0555,0.0093,0.0001,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Alperen Sengun,1630578.0,13.5,draftkings,600.0,7.0,0.1824,5.48,0.1335,0.1335,0.0489,,0.2768,0.1442,0.0092,0.0004,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Amen Thompson,1641708.0,11.5,draftkings,1080.0,11.8,0.108,9.26,0.0792,0.0792,0.0288,,0.2744,0.0855,0.0087,0.0002,False,True,False,,,
+401937096,PHX @ HOU,prop_pr,over,Amen Thompson,1641708.0,34.5,draftkings,720.0,8.2,0.1551,6.45,0.114,0.114,0.0411,,0.2716,0.1229,0.008,0.0003,False,True,False,,,
 401937100,LAC @ MIN,moneyline,LAC,,,,sportsbet,245.0,3.45,0.3054,3.27,0.2782,0.2919,0.0134,4.17,0.0535,0.2919,0.0072,0.0007,False,True,True,,,
+401937099,WAS @ NYK,prop_ra,over,Anthony Davis,203076.0,12.5,draftkings,101.0,2.01,0.6276,1.59,0.4657,0.4657,0.162,6.83,0.2616,0.501,0.007,0.0017,True,True,True,,,
+401937098,ORL @ CLE,prop_pts,over,Anthony Black,1641710.0,24.5,draftkings,1920.0,20.2,0.0626,15.97,0.0463,0.0463,0.0163,,0.2647,0.0498,0.0065,0.0001,False,True,False,,,
+401937096,PHX @ HOU,prop_pts,over,Alperen Sengun,1630578.0,24.5,draftkings,234.0,3.34,0.3779,2.65,0.2798,0.2798,0.0981,,0.2622,0.3012,0.006,0.0006,False,True,False,Tari Eason,0.4068,0.3613
+401937099,WAS @ NYK,prop_ast,over,Trae Young,1629027.0,14.5,draftkings,2000.0,21.0,0.06,16.66,0.0445,0.0445,0.0155,,0.2604,0.0479,0.0056,0.0001,False,False,False,,,
+401937099,WAS @ NYK,prop_reb,under,Mikal Bridges,1628969.0,3.5,draftkings,124.0,2.24,0.5627,1.78,0.4172,0.4172,0.1455,,0.2605,0.4489,0.0056,0.0011,False,True,True,OG Anunoby,0.5266,0.5941
+401937096,PHX @ HOU,prop_ast,over,Amen Thompson,1641708.0,7.5,draftkings,1580.0,16.8,0.075,13.33,0.0556,0.0556,0.0194,,0.2599,0.0599,0.0055,0.0001,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,3.5,draftkings,-120.0,1.83,0.687,1.46,0.5098,0.5098,0.1773,,0.2596,0.5484,0.0054,0.0016,True,True,True,,,
+401937096,PHX @ HOU,prop_ast,over,Kevin Durant,201142.0,3.5,draftkings,-120.0,1.83,0.687,1.46,0.5098,0.5098,0.1773,,0.2596,0.5484,0.0054,0.0016,True,True,True,,,
 401937096,PHX @ HOU,moneyline,PHX,,,,draftkings,341.0,4.41,0.2828,3.54,0.2179,0.2279,0.0549,4.09,0.2473,0.2279,0.005,0.0004,False,True,True,,,
+401937099,WAS @ NYK,prop_pts,over,Karl-Anthony Towns,1626157.0,39.5,draftkings,2500.0,26.0,0.0483,20.71,0.0359,0.0359,0.0123,,0.2553,0.0386,0.0045,0.0,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Amen Thompson,1641708.0,6.5,draftkings,810.0,9.1,0.1379,7.25,0.1027,0.1027,0.0352,,0.2549,0.1104,0.0044,0.0001,False,False,False,,,
+401937096,PHX @ HOU,prop_ast,over,Alperen Sengun,1630578.0,12.5,draftkings,2000.0,21.0,0.0597,16.75,0.0445,0.0445,0.0152,,0.2535,0.0478,0.0041,0.0001,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Amen Thompson,1641708.0,9.5,draftkings,399.0,4.99,0.2511,3.98,0.1873,0.1873,0.0638,,0.2529,0.2012,0.004,0.0002,False,True,False,,,
+401937098,ORL @ CLE,prop_ast,over,Anthony Black,1641710.0,8.5,draftkings,2100.0,22.0,0.0569,17.57,0.0425,0.0425,0.0144,,0.2525,0.0456,0.0039,0.0,False,False,False,,,
+401937096,PHX @ HOU,prop_ast,over,Devin Booker,1626164.0,10.5,draftkings,2200.0,23.0,0.0544,18.37,0.0406,0.0406,0.0138,,0.2521,0.0436,0.0038,0.0,False,False,False,,,
+401937096,PHX @ HOU,prop_reb,over,Alperen Sengun,1630578.0,11.5,draftkings,271.0,3.71,0.337,2.97,0.2519,0.2519,0.085,,0.2501,0.2704,0.0034,0.0003,False,True,False,,,
+401937096,PHX @ HOU,prop_reb,over,Alperen Sengun,1630578.0,14.5,draftkings,880.0,9.8,0.1273,7.85,0.0954,0.0954,0.032,,0.2477,0.1023,0.0028,0.0001,False,False,False,,,
+401937099,WAS @ NYK,prop_reb,under,Josh Hart,1628404.0,7.5,draftkings,107.0,2.07,0.6025,1.66,0.4515,0.4515,0.151,,0.2471,0.4844,0.0027,0.0006,True,True,True,OG Anunoby,0.5553,0.6425
+401937096,PHX @ HOU,prop_ast,over,Amen Thompson,1641708.0,5.5,draftkings,398.0,4.98,0.2496,4.01,0.1877,0.1877,0.062,,0.2432,0.2012,0.0019,0.0001,False,True,False,,,
+401937096,PHX @ HOU,prop_ast,over,Devin Booker,1626164.0,6.5,draftkings,231.0,3.31,0.3747,2.67,0.2824,0.2824,0.0924,,0.2404,0.3025,0.0012,0.0001,False,False,False,,,
+401937099,WAS @ NYK,prop_reb,over,Anthony Davis,203076.0,17.5,draftkings,1660.0,17.6,0.0702,14.24,0.0531,0.0531,0.0171,,0.236,0.0568,0.0003,0.0,False,True,False,,,
+401937099,WAS @ NYK,prop_reb,over,Trae Young,1629027.0,3.5,draftkings,317.0,4.17,0.2964,3.37,0.2241,0.2241,0.0723,,0.236,0.2399,0.0003,0.0,False,True,False,,,
