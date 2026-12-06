@@ -1,40 +1,40 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937097,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401937097,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
+401937097,UTA,1642846,Ace Bailey,,,1.0,,,
 401937097,UTA,1628964,Mo Bamba,,,1.0,,,
 401937097,UTA,1641723,Kobe Bufkin,Out,GLeague-Two-Way,0.0,,,
 401937097,UTA,1642268,Isaiah Collier,,,1.0,,,
 401937097,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401937097,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
+401937097,UTA,1641718,Keyonte George,,,1.0,,,
 401937097,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,
 401937097,UTA,1629637,Jaxson Hayes,,,1.0,,,
 401937097,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
 401937097,UTA,1628991,Jaren Jackson Jr.,Out,Injury/Illness-RightMCLTear,0.0,"Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",,
 401937097,UTA,1628374,Lauri Markkanen,Out,Injury/Illness-RightHandFracture,0.0,"Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",,
 401937097,UTA,1629004,Svi Mykhailiuk,Out,Injury/Illness-LeftCalfStrain,0.0,Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.,,
-401937097,UTA,203994,Jusuf Nurkic,Starting,,1.0,,,1.0
+401937097,UTA,203994,Jusuf Nurkic,,,1.0,,,
 401937097,UTA,1629006,Josh Okogie,,,1.0,,,
-401937097,UTA,905041955,Darryn Peterson,Starting,,1.0,,,1.0
-401937097,UTA,1641729,Brice Sensabaugh,Starting,,1.0,,,1.0
+401937097,UTA,905041955,Darryn Peterson,,,1.0,,,
+401937097,UTA,1641729,Brice Sensabaugh,,,1.0,,,
 401937097,UTA,1630560,Cam Thomas,,,1.0,,,
 401937097,MIL,905164559,Nate Ament,,,1.0,,,
 401937097,MIL,905082206,Brayden Burries,,,1.0,,,
 401937097,MIL,1631172,Ousmane Dieng,,,1.0,,,
 401937097,MIL,1631260,AJ Green,,,1.0,,,
-401937097,MIL,1629639,Tyler Herro,Starting,,1.0,,,1.0
+401937097,MIL,1629639,Tyler Herro,,,1.0,,,
 401937097,MIL,905214640,Kasparas Jakucionis,Available,,1.0,,,
-401937097,MIL,1631170,Jaime Jaquez Jr.,Starting,,1.0,,,1.0
+401937097,MIL,1631170,Jaime Jaquez Jr.,,,1.0,,,
 401937097,MIL,1642880,Kam Jones,Out,GLeague-Two-Way,0.0,,,
-401937097,MIL,1628398,Kyle Kuzma,Starting,,1.0,,,1.0
+401937097,MIL,1628398,Kyle Kuzma,,,1.0,,,
 401937097,MIL,1627747,Caris LeVert,,,1.0,,,
 401937097,MIL,905214989,Bogoljub Markovic,Out,GLeague-OnAssignment,0.0,,,
 401937097,MIL,1631250,Pete Nance,,,1.0,,,
-401937097,MIL,1631157,Ryan Rollins,Starting,,1.0,,,1.0
+401937097,MIL,1631157,Ryan Rollins,,,1.0,,,
 401937097,MIL,1642504,Cormac Ryan,Out,GLeague-Two-Way,0.0,,,
 401937097,MIL,1630579,Jericho Sims,,,1.0,,,
 401937097,MIL,1629018,Gary Trent Jr.,,,1.0,,,
 401937097,MIL,1626167,Myles Turner,Out,Injury/Illness-RightMCLSprain,0.0,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,
-401937097,MIL,905105623,Kel'el Ware,Starting,,1.0,,,1.0
+401937097,MIL,905105623,Kel'el Ware,,,1.0,,,
 401937098,CLE,1628386,Jarrett Allen,Questionable,Injury/Illness-RightObliqueStrain,0.55,Allen (oblique) is listed as questionable for Sunday's game versus Orlando.,,
 401937098,CLE,904702099,Zack Austin,,,1.0,,,
 401937098,CLE,1628418,Thomas Bryant,,,1.0,,,
