@@ -1,7 +1,7 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MEM @ POR,Deni Avdija pts under 26.5 + Donovan Clingan 1+ blk,2,0.6146,0.4682,2.14,2.24,2.09,-0.0202,1.0,1.85-2.10
 MEM @ POR,Deni Avdija pts under 26.5 + Sidy Cissoko 5+ pa,2,0.6284,0.474,2.11,2.22,2.06,-0.0226,0.994,1.85-2.10
-MEM @ POR,Deni Avdija pts under 26.5 + Donovan Clingan 8+ reb,2,0.6045,0.4667,2.14,2.25,2.09,-0.0241,1.0,1.85-2.10
+MEM @ POR,Deni Avdija pts under 26.5 + Sidy Cissoko 5+ pr,2,0.6532,0.4991,2.0,2.1,1.96,-0.0234,0.997,1.85-2.10
 MEM @ POR,Deni Avdija pts under 26.5 + Sidy Cissoko 10+ pra,2,0.5682,0.4281,2.34,2.45,2.27,-0.0267,0.99,2.10-2.50
 MEM @ POR,Deni Avdija pts under 26.5 + Scoot Henderson 1+ 3pm,2,0.5728,0.4447,2.25,2.36,2.18,-0.0304,0.995,2.10-2.50
 MEM @ POR,Deni Avdija pts under 26.5 + Toumani Camara 10+ pa,2,0.5464,0.4282,2.34,2.45,2.25,-0.0374,0.99,2.10-2.50
