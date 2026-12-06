@@ -122,7 +122,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937099,NYK,1629013,Landry Shamet,,,1.0,,,
 401937099,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
 401937099,NYK,1630164,James Wiseman,,,1.0,,,
-401937099,WAS,1629028,Deandre Ayton,Questionable,Injury/Illness-Illness,0.55,Ayton (illness) is listed as questionable for Sunday's game against the Knicks.,,
+401937099,WAS,1629028,Deandre Ayton,Out,Injury/Illness-Illness,0.0,Ayton (illness) is listed as questionable for Sunday's game against the Knicks.,,
 401937099,WAS,904432187,Reece Beekman,Out,GLeague-Two-Way,0.0,,,
 401937099,WAS,1642267,Bub Carrington,,,1.0,,,
 401937099,WAS,1630551,Justin Champagnie,Out,Injury/Illness-RightFootSurgery,0.0,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,
