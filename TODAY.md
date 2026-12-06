@@ -1,6 +1,6 @@
 # NBA model · Sun 06 Dec 2026 (US date)
 
-Updated **Mon 07 Dec, 05:35 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 07 Dec, 05:40 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-06/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -77,7 +77,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | PHX @ HOU | Mon 07 Dec 07:30 | 108.6–116.1 | PHX 30% | 3.34 / 1.43 | HOU -7.5 | 224.5 | HOU -9.5 covers 44%; o221.5 56% |
-| MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -2.5 covers 45%; o231.5 55% |
+| MIL @ UTA | Mon 07 Dec 09:00 | 116.8–117.1 | MIL 49% | 2.04 / 1.97 | UTA +0.5 | 233.5 | UTA -2.5 covers 45%; o232.5 53% |
 | ORL @ CLE | Mon 07 Dec 10:00 | 115.3–113.2 | ORL 56% | 1.80 / 2.25 | CLE +2.5 | 228.5 | CLE -1.5 covers 41%; o222.5 62% |
 | WAS @ NYK | Mon 07 Dec 10:00 | 105.7–115.4 | WAS 25% | 4.07 / 1.33 | NYK -9.5 | 220.5 | NYK -10.5 covers 47%; o217.5 57% |
 | LAC @ MIN | Mon 07 Dec 11:00 | 109.5–114.8 | LAC 35% | 2.84 / 1.54 | MIN -5.5 | 224.5 | MIN -8.5 covers 42%; o217.5 64% |
@@ -602,7 +602,7 @@ Out: Chet Holmgren (OKC), Nikola Topic (OKC), Cason Wallace (OKC), Jalen William
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Shai Gilgeous-Alexander | 99% | 36.2<br><sub>38,37,35,36,36</sub> | 31.5<br><sub>38,32,31,31,33</sub> | 31.5 · –<br><sub>o 48% · u 52%</sub> | 4.1<br><sub>5,3,1,6,7</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 7.0<br><sub>7,5,8,6,8</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>4,1,4,2,2</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.3 | 0.8 | 3.0 | 42.7 |
+| Shai Gilgeous-Alexander | 99% | 36.2<br><sub>38,37,35,36,36</sub> | 31.5<br><sub>38,32,31,31,33</sub> | 31.5 · –<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>5,3,1,6,7</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 7.0<br><sub>7,5,8,6,8</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>4,1,4,2,2</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.3 | 0.8 | 3.0 | 42.7 |
 | Ajay Mitchell | 99% | 31.4<br><sub>35,31,33,35,31</sub> | 17.4<br><sub>12,25,24,16,13</sub> | 17.5 · –<br><sub>o 49% · u 51%</sub> | 3.7<br><sub>4,3,4,6,2</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 4.6<br><sub>3,3,6,7,4</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 1.3<br><sub>2,2,2,1,1</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.4 | 0.3 | 2.1 | 25.7 |
 | Isaiah Hartenstein | 99% | 28.3<br><sub>30,31,32,33,26</sub> | 9.1<br><sub>18,8,2,6,2</sub> | 7.5 · –<br><sub>o 54% · u 46%</sub> | 11.0<br><sub>9,16,12,13,11</sub> | 10.5<br><sub>o 48% · u 52%</sub> | 3.8<br><sub>3,6,4,1,3</sub> | 3.5<br><sub>o 50% · u 50%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 1.1 | 0.7 | 1.7 | 24.0 |
 | Jared McCain | 99% | 27.9<br><sub>36,28,31,25,27</sub> | 14.2<br><sub>13,9,9,20,12</sub> | 13.5 · –<br><sub>o 51% · u 49%</sub> | 2.9<br><sub>5,1,4,3,0</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.7<br><sub>0,1,1,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 2.2<br><sub>1,1,1,2,2</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.8 | 0.2 | 1.4 | 18.8 |
