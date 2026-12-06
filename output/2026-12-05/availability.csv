@@ -1,38 +1,38 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401909452,DET,1628381,John Collins,Starting,,1.0,,,1.0
+401909452,DET,1628381,John Collins,,,1.0,,,
 401909452,DET,1630595,Cade Cunningham,Out,,0.0,Cunningham (knee) won't play Saturday against the Celtics.,,
 401909452,DET,1631105,Jalen Duren,Out,,0.0,"Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",,
 401909452,DET,1629750,Javonte Green,,,1.0,,,
 401909452,DET,904397449,Elijah Harkless,,,1.0,,,
 401909452,DET,1641842,Ronald Holland II,,,1.0,,,
 401909452,DET,1628989,Kevin Huerter,,,1.0,,,
-401909452,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
-401909452,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
+401909452,DET,1642450,Daniss Jenkins,,,1.0,,,
+401909452,DET,1630198,Isaiah Joe,,,1.0,,,
 401909452,DET,905107818,Isaac Jones,Out,Coach'sDecision,0.0,,,
 401909452,DET,1642404,Chaz Lanier,,,1.0,,,
 401909452,DET,905258459,Ebuka Okorie,Available,Injury/Illness-LeftObliqueStrain,1.0,,,
 401909452,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401909452,DET,1627752,Taurean Prince,Out,,0.0,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,
 401909452,DET,1630194,Paul Reed,,,1.0,,,
-401909452,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
+401909452,DET,1629130,Duncan Robinson,,,1.0,,,
 401909452,DET,1642449,Tolu Smith,,,1.0,,,
-401909452,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
+401909452,DET,1641709,Ausar Thompson,,,1.0,,,
 401909452,BOS,1642269,Devin Carter,Active,,1.0,,,
 401909452,BOS,905142621,Chris Cenac Jr.,Active,,1.0,,,
 401909452,BOS,201144,Mike Conley,Active,,1.0,,,
 401909452,BOS,1630568,Luka Garza,Active,,1.0,,,
-401909452,BOS,202331,Paul George,Starting,,1.0,,,1.0
+401909452,BOS,202331,Paul George,Active,,1.0,,,
 401909452,BOS,1642864,Hugo Gonzalez,Active,,1.0,,,
 401909452,BOS,1631199,Ron Harper Jr.,Active,,1.0,,,
 401909452,BOS,1630573,Sam Hauser,Active,,1.0,,,
 401909452,BOS,905106283,Dillon Mitchell,Active,,1.0,,,
 401909452,BOS,1630202,Payton Pritchard,Active,,1.0,,,
-401909452,BOS,1629674,Neemias Queta,Starting,,1.0,,,1.0
+401909452,BOS,1629674,Neemias Queta,Active,,1.0,,,
 401909452,BOS,1629011,Mitchell Robinson,Active,,1.0,,,
 401909452,BOS,1631248,Baylor Scheierman,Active,,1.0,,,
-401909452,BOS,1628369,Jayson Tatum,Starting,,1.0,,,1.0
-401909452,BOS,1641775,Jordan Walsh,Starting,,1.0,,,1.0
-401909452,BOS,1628401,Derrick White,Starting,,1.0,,,1.0
+401909452,BOS,1628369,Jayson Tatum,Active,,1.0,,,
+401909452,BOS,1641775,Jordan Walsh,Active,,1.0,,,
+401909452,BOS,1628401,Derrick White,Active,,1.0,,,
 401909452,BOS,1642873,Amari Williams,Active,,1.0,,,
 401909453,POR,1630166,Deni Avdija,,,1.0,,,
 401909453,POR,1641739,Toumani Camara,,,1.0,,,
