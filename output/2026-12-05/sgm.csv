@@ -1,10 +1,8 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ POR,Deni Avdija pts under 26.5 + Donovan Clingan 1+ blk,2,0.6146,0.4682,2.14,2.24,2.09,-0.0202,1.0,1.85-2.10
-MEM @ POR,Deni Avdija pts under 26.5 + Sidy Cissoko 5+ pa,2,0.6284,0.474,2.11,2.22,2.06,-0.0226,0.994,1.85-2.10
-MEM @ POR,Deni Avdija pts under 26.5 + Sidy Cissoko 5+ pr,2,0.6532,0.4991,2.0,2.1,1.96,-0.0234,0.997,1.85-2.10
-MEM @ POR,Deni Avdija pts under 26.5 + Sidy Cissoko 10+ pra,2,0.5682,0.4281,2.34,2.45,2.27,-0.0267,0.99,2.10-2.50
-MEM @ POR,Deni Avdija pts under 26.5 + Scoot Henderson 1+ 3pm,2,0.5728,0.4447,2.25,2.36,2.18,-0.0304,0.995,2.10-2.50
-MEM @ POR,Deni Avdija pts under 26.5 + Toumani Camara 10+ pa,2,0.5464,0.4282,2.34,2.45,2.25,-0.0374,0.99,2.10-2.50
-MEM @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 1+ blk + Toumani Camara 10+ pa,3,0.6491,0.5521,1.81,1.9,1.56,-0.1402,1.005,1.50-1.65
-MEM @ POR,Sidy Cissoko 10+ pra + Donovan Clingan 1+ blk + Scoot Henderson 1+ 3pm,3,0.6756,0.5691,1.76,1.84,1.51,-0.1403,1.002,1.50-1.65
-MEM @ POR,Sidy Cissoko 10+ pra + Toumani Camara 10+ pa + Ja Morant 20+ pra,3,0.6352,0.557,1.8,1.89,1.54,-0.1406,1.014,1.50-1.65
+MEM @ POR,Donovan Clingan 13+ pts + Sidy Cissoko 10+ pra,2,0.5212,0.4331,2.31,2.42,2.29,-0.0067,1.008,2.10-2.50
+MEM @ POR,Donovan Clingan 13+ pts + Sidy Cissoko 5+ pa,2,0.5559,0.4722,2.12,2.22,2.08,-0.0178,1.004,1.85-2.10
+MEM @ POR,Donovan Clingan 13+ pts + Toumani Camara 10+ pa,2,0.4981,0.433,2.31,2.42,2.27,-0.0182,1.011,2.10-2.50
+MEM @ POR,Donovan Clingan 13+ pts + Scoot Henderson 1+ 3pm,2,0.5195,0.4453,2.25,2.36,2.2,-0.0205,1.004,2.10-2.50
+MEM @ POR,Donovan Clingan 13+ pts + Sidy Cissoko 5+ pr,2,0.5684,0.4927,2.03,2.13,1.97,-0.0274,1.0,1.85-2.10
+MEM @ POR,Donovan Clingan 15+ ra + Sidy Cissoko 5+ pa,2,0.6309,0.4646,2.15,2.26,2.08,-0.0337,1.002,1.85-2.10
+MEM @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa,3,0.6914,0.5426,1.84,1.93,1.62,-0.1197,1.004,1.50-1.65
