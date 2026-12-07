@@ -1,6 +1,6 @@
 # NBA model · Mon 07 Dec 2026 (US date)
 
-Updated **Tue 08 Dec, 10:15 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-07/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 08 Dec, 10:20 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-07/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -25,7 +25,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jamal Shead PA over 24.5 (25+) | CHA @ TOR | draftkings | 21.00 | 16.29 | 8.34 | 12.0% | 4.5% | 6.1% | +28.9% | +151.7% | 0.4% |
 | Jamal Shead AST over 9.5 (10+) | CHA @ TOR | draftkings | 14.20 | 11.78 | 6.63 | 15.1% | 6.6% | 8.5% | +20.5% | +114.3% | 0.4% |
 | Jamal Shead PTS over 14.5 (15+) | CHA @ TOR | draftkings | 11.60 | 9.63 | 5.42 | 18.4% | 8.1% | 10.4% | +20.5% | +114.0% | 0.5% |
-| Jamal Shead PR over 19.5 (20+) | CHA @ TOR | draftkings | 19.60 | 16.72 | 9.84 | 10.2% | 4.8% | 6.0% | +17.2% | +99.2% | 0.2% |
+| Jamal Shead PR over 19.5 (20+) | CHA @ TOR | draftkings | 19.40 | 16.61 | 9.84 | 10.2% | 4.8% | 6.0% | +16.7% | +97.2% | 0.2% |
 | Scottie Barnes AST over 9.5 (10+) | CHA @ TOR | draftkings | 12.60 | 10.94 | 6.62 | 15.1% | 7.4% | 9.1% | +15.1% | +90.2% | 0.3% |
 | Jamal Shead AST over 11.5 (12+) | CHA @ TOR | draftkings | 30.00 | 26.32 | 16.25 | 6.2% | 3.1% | 3.8% | +13.9% | +84.6% | 0.1% |
 | Egor Demin AST over 5.5 (6+) | BKN @ CHI | draftkings | 11.20 | 10.09 | 6.52 | 15.3% | 8.3% | 9.9% | +11.0% | +71.9% | 0.3% |
@@ -50,8 +50,8 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 | Jamal Shead PA over 14.5 (15+) | CHA @ TOR | draftkings | 2.97 | 2.68 | 1.74 | 57.5% | 31.5% | 37.3% | +10.8% | +70.8% | 1.4% |
 | Andrew Nembhard AST over 7.5 (8+) | MIA @ IND | draftkings | 2.91 | 2.64 | 1.73 | 57.8% | 32.1% | 37.9% | +10.2% | +68.0% | 1.3% |
 | Jamal Shead PTS over 9.5 (10+) | CHA @ TOR | draftkings | 3.41 | 3.10 | 2.05 | 48.9% | 27.4% | 32.2% | +9.8% | +66.6% | 1.0% |
+| Jamal Shead PR over 9.5 (10+) | CHA @ TOR | draftkings | 2.41 | 2.25 | 1.57 | 63.7% | 38.8% | 44.4% | +6.9% | +53.6% | 1.2% |
 | Jamal Shead PRA over 14.5 (15+) | CHA @ TOR | draftkings | 2.22 | 2.09 | 1.47 | 68.1% | 42.1% | 47.9% | +6.4% | +51.3% | 1.3% |
-| Jamal Shead PR over 9.5 (10+) | CHA @ TOR | draftkings | 2.36 | 2.22 | 1.57 | 63.7% | 39.6% | 45.0% | +6.2% | +50.4% | 1.1% |
 
 ## Projections
 
@@ -61,7 +61,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| MIA @ IND | Tue 08 Dec 11:00 | 120.2–120.2 | MIA 50% | 2.01 / 1.99 | IND +0.5 | 240.5 | IND -4.5 covers 38%; o234.5 62% |
+| MIA @ IND | Tue 08 Dec 11:00 | 120.2–120.2 | MIA 50% | 2.01 / 1.99 | IND +0.5 | 240.5 | IND -4.5 covers 38%; o233.5 64% |
 | CHA @ TOR | Tue 08 Dec 11:30 | 106.9–111.2 | CHA 38% | 2.62 / 1.62 | TOR -4.5 | 218.5 | TOR -5.5 covers 47%; o207.5 72% |
 | BKN @ CHI | Tue 08 Dec 12:00 | 110.3–116.0 | BKN 34% | 2.91 / 1.52 | CHI -5.5 | 226.5 | CHI -2.5 covers 60%; o227.5 48% |
 | GSW @ NOP | Tue 08 Dec 12:00 | 115.3–113.2 | GSW 56% | 1.79 / 2.27 | NOP +2.5 | 228.5 | NOP +2.5 covers 50%; o234.5 37% |
