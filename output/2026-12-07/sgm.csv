@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 25+ pra,2,0.6195,0.425,2.35,2.47,2.36,0.0052,1.003,2.10-2.50
+MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 25+ pra,2,0.6195,0.4245,2.36,2.47,2.37,0.0055,1.003,2.10-2.50
 MIA @ IND,Andrew Nembhard 7+ ast + Tyrese Haliburton 10+ pr,2,0.6072,0.4175,2.4,2.51,2.41,0.0041,1.003,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 6+ reb,2,0.6423,0.4464,2.24,2.35,2.24,0.001,1.003,2.10-2.50
-MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 10+ pts,2,0.6869,0.4971,2.01,2.11,1.95,-0.0288,1.0,1.85-2.10
+MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 6+ reb,2,0.6423,0.4447,2.25,2.36,2.25,0.0021,1.003,2.10-2.50
+MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 10+ pts,2,0.6869,0.4962,2.02,2.12,1.96,-0.0283,1.0,1.85-2.10
 MIA @ IND,Andrew Nembhard 9+ ra + Tyrese Haliburton 10+ pr,2,0.6491,0.4882,2.05,2.15,1.98,-0.0352,1.004,1.85-2.10
-MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 25+ pra,2,0.661,0.4961,2.02,2.12,1.94,-0.036,1.002,1.85-2.10
-MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 6+ reb,2,0.6853,0.5211,1.92,2.02,1.84,-0.0398,1.002,1.65-1.85
-MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 15+ pa,2,0.6811,0.5218,1.92,2.01,1.83,-0.0435,1.001,1.65-1.85
-MIA @ IND,Andrew Nembhard 9+ ra + Klay Thompson 10+ pra,2,0.6985,0.5364,1.86,1.96,1.78,-0.045,1.0,1.65-1.85
-MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 25+ pra + Tyrese Haliburton 10+ pr,3,0.6583,0.5378,1.86,1.95,1.63,-0.1247,1.008,1.50-1.65
-MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Bam Adebayo 6+ reb,3,0.652,0.5368,1.86,1.96,1.62,-0.1313,1.003,1.50-1.65
-MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Bam Adebayo 15+ pa,3,0.6482,0.5378,1.86,1.95,1.61,-0.1343,1.002,1.50-1.65
+MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 25+ pra,2,0.661,0.4954,2.02,2.12,1.95,-0.0356,1.002,1.85-2.10
+MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 15+ pa,2,0.6811,0.5214,1.92,2.01,1.83,-0.0432,1.001,1.65-1.85
+MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 25+ pra + Tyrese Haliburton 10+ pr,3,0.6583,0.5361,1.87,1.96,1.63,-0.124,1.008,1.50-1.65
+MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 25+ pra + Andrew Nembhard 10+ pts,3,0.6296,0.5115,1.96,2.05,1.71,-0.1268,1.004,1.65-1.85
+MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr,3,0.6174,0.5033,1.99,2.09,1.73,-0.1277,1.005,1.65-1.85
+MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Bam Adebayo 6+ reb,3,0.652,0.5353,1.87,1.96,1.62,-0.1307,1.003,1.50-1.65
+MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Bam Adebayo 15+ pa,3,0.6482,0.5379,1.86,1.95,1.61,-0.1344,1.002,1.50-1.65
 CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5173,0.4705,2.13,2.23,2.05,-0.035,1.023,1.85-2.10
 CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 10+ pra,2,0.504,0.3947,2.53,2.66,2.42,-0.0463,1.011,2.10-2.50
 CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 5+ pr,2,0.531,0.415,2.41,2.53,2.29,-0.0494,1.007,2.10-2.50
@@ -23,16 +23,16 @@ CHA @ TOR,Jamal Shead 10+ pa + Immanuel Quickley 4+ ast,2,0.6987,0.5893,1.7,1.78
 CHA @ TOR,Jakob Poeltl 10+ pts + Jamal Shead 5+ pa,2,0.5525,0.4653,2.15,2.26,1.99,-0.0741,1.001,1.85-2.10
 CHA @ TOR,Jamal Shead 10+ pa + Brandon Miller 10+ pts,2,0.7339,0.6124,1.63,1.71,1.51,-0.0742,1.001,1.50-1.65
 CHA @ TOR,Jamal Shead 10+ pa + Brandon Miller 15+ pr,2,0.6991,0.5864,1.71,1.79,1.58,-0.0744,1.003,1.50-1.65
-BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 10+ pra,2,0.5973,0.4689,2.13,2.24,2.02,-0.0526,1.003,1.85-2.10
-BKN @ CHI,Egor Demin 3+ ast + Noah Clowney 10+ pra,2,0.5376,0.4213,2.37,2.49,2.25,-0.0541,1.003,2.10-2.50
-BKN @ CHI,Noah Clowney 9+ pts + Day'Ron Sharpe 6+ reb,2,0.5233,0.4209,2.38,2.49,2.25,-0.0549,1.01,2.10-2.50
-BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6527,0.5164,1.94,2.03,1.83,-0.0559,1.002,1.65-1.85
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 10+ pra,2,0.666,0.5193,1.93,2.02,1.82,-0.0559,0.999,1.65-1.85
-BKN @ CHI,Egor Demin 3+ ast + Noah Clowney 5+ pa,2,0.5878,0.4643,2.15,2.26,2.03,-0.0569,1.002,1.85-2.10
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7291,0.573,1.75,1.83,1.64,-0.0576,1.0,1.50-1.65
-BKN @ CHI,Noah Clowney 9+ pts + Julius Randle 4+ reb,2,0.523,0.4216,2.37,2.49,2.23,-0.0594,1.006,2.10-2.50
-BKN @ CHI,CHI win + Nic Claxton 5+ pa,2,0.6194,0.4833,2.07,2.17,1.95,-0.0596,1.016,1.85-2.10
-BKN @ CHI,Egor Demin 5+ ra + Danny Wolf 10+ pra,2,0.6255,0.5109,1.96,2.06,1.83,-0.0632,1.005,1.65-1.85
+BKN @ CHI,Noah Clowney 9+ pts + Day'Ron Sharpe 6+ reb,2,0.5233,0.4236,2.36,2.48,2.25,-0.0489,1.01,2.10-2.50
+BKN @ CHI,Noah Clowney 9+ pts + Julius Randle 4+ reb,2,0.523,0.4255,2.35,2.47,2.22,-0.0544,1.006,2.10-2.50
+BKN @ CHI,Egor Demin 3+ ast + Noah Clowney 10+ pra,2,0.5376,0.4229,2.36,2.48,2.23,-0.0552,1.003,2.10-2.50
+BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 10+ pra,2,0.5973,0.4737,2.11,2.22,1.99,-0.0567,1.003,1.85-2.10
+BKN @ CHI,Egor Demin 3+ ast + Noah Clowney 5+ pa,2,0.5878,0.4644,2.15,2.26,2.03,-0.0569,1.002,1.85-2.10
+BKN @ CHI,Noah Clowney 9+ pts + Day'Ron Sharpe 15+ pra,2,0.5652,0.4613,2.17,2.28,2.04,-0.0574,1.003,1.85-2.10
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 10+ pra,2,0.666,0.5229,1.91,2.01,1.8,-0.058,0.999,1.65-1.85
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7291,0.5749,1.74,1.83,1.64,-0.0586,1.0,1.50-1.65
+BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6527,0.5198,1.92,2.02,1.81,-0.0589,1.002,1.65-1.85
+BKN @ CHI,Egor Demin 5+ ra + Danny Wolf 10+ pra,2,0.6255,0.5126,1.95,2.05,1.82,-0.0652,1.005,1.65-1.85
 BKN @ CHI,Isaac Okoro 3pm under 1.5 + Day'Ron Sharpe 4+ reb,2,0.7437,0.6032,1.66,1.74,1.55,-0.0654,1.001,1.50-1.65
 BKN @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7468,0.6049,1.65,1.74,1.54,-0.0658,1.0,1.50-1.65
 GSW @ NOP,De'Anthony Melton 13+ pa + Brandin Podziemski 15+ pa,2,0.5019,0.3987,2.51,2.63,2.42,-0.0345,1.021,2.10-2.50
