@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ IND,Andrew Wiggins 10+ pts + Andrew Nembhard 4+ ast,2,0.646,0.4486,2.23,2.34,2.21,-0.0073,1.001,2.10-2.50
-MIA @ IND,Andrew Wiggins 10+ pts + Davion Mitchell 20+ pra,2,0.6128,0.4404,2.27,2.38,2.25,-0.0109,1.009,2.10-2.50
-MIA @ IND,Davion Mitchell 16+ pts + Andrew Nembhard 4+ ast,2,0.5561,0.4335,2.31,2.42,2.28,-0.0121,0.999,2.10-2.50
-MIA @ IND,Andrew Wiggins 10+ pts + Davion Mitchell 15+ pa,2,0.6478,0.4687,2.13,2.24,2.1,-0.0167,1.005,1.85-2.10
-MIA @ IND,IND win + Andrew Nembhard 10+ pts,2,0.4334,0.4941,2.02,2.12,1.97,-0.0276,1.036,1.85-2.10
-MIA @ IND,Andrew Wiggins 10+ pts + Bam Adebayo 6+ reb,2,0.6324,0.471,2.12,2.23,2.06,-0.0294,1.001,1.85-2.10
-MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 20+ pra,2,0.7105,0.5308,1.88,1.98,1.81,-0.0389,1.0,1.65-1.85
-MIA @ IND,Andrew Nembhard 6+ ast + Kelly Oubre Jr. 10+ pr,2,0.7016,0.535,1.87,1.96,1.79,-0.0412,1.004,1.65-1.85
-MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 15+ pa,2,0.7537,0.5669,1.76,1.85,1.69,-0.0412,1.0,1.65-1.85
-MIA @ IND,Davion Mitchell 20+ pra + Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr,3,0.6418,0.5441,1.84,1.93,1.58,-0.138,1.005,1.50-1.65
-MIA @ IND,Davion Mitchell 20+ pra + Andrew Nembhard 10+ pts + Kelly Oubre Jr. 10+ pr,3,0.6493,0.5519,1.81,1.9,1.56,-0.1411,1.002,1.50-1.65
-MIA @ IND,Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr + Kelly Oubre Jr. 10+ pr,3,0.6328,0.5475,1.83,1.92,1.57,-0.1415,1.007,1.50-1.65
+MIA @ IND,Davion Mitchell 16+ pts + Andrew Nembhard 4+ ast,2,0.5482,0.4321,2.31,2.43,2.28,-0.0153,1.0,2.10-2.50
+MIA @ IND,Davion Mitchell 16+ pts + Bobby Portis 1+ 3pm,2,0.4962,0.3956,2.53,2.65,2.48,-0.0171,1.002,2.10-2.50
+MIA @ IND,Andrew Wiggins 10+ pts + Andrew Nembhard 4+ ast,2,0.6181,0.4426,2.26,2.37,2.21,-0.0204,1.0,2.10-2.50
+MIA @ IND,Andrew Wiggins 10+ pts + Davion Mitchell 15+ pa,2,0.6238,0.4629,2.16,2.27,2.1,-0.029,1.003,1.85-2.10
+MIA @ IND,IND win + Aaron Nesmith 10+ pa,2,0.4268,0.4887,2.05,2.15,1.99,-0.0299,1.035,1.85-2.10
+MIA @ IND,Andrew Wiggins 10+ pts + Pelle Larsson 10+ pra,2,0.6257,0.4716,2.12,2.23,2.05,-0.0328,1.004,1.85-2.10
+MIA @ IND,Andrew Nembhard 6+ ast + Tyrese Haliburton 10+ pr,2,0.6881,0.5247,1.91,2.0,1.82,-0.0425,1.003,1.65-1.85
+MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 20+ pra,2,0.6976,0.5288,1.89,1.99,1.81,-0.0426,1.001,1.65-1.85
+MIA @ IND,Andrew Nembhard 6+ ast + Bobby Portis 4+ reb,2,0.7358,0.5617,1.78,1.87,1.7,-0.0444,1.002,1.65-1.85
+MIA @ IND,Bobby Portis 1+ 3pm + Davion Mitchell 20+ pra + Tyrese Haliburton 10+ pr,3,0.6617,0.5375,1.86,1.95,1.62,-0.1267,1.005,1.50-1.65
+MIA @ IND,Bobby Portis 1+ 3pm + Davion Mitchell 15+ pa + Aaron Nesmith 10+ pa,3,0.6602,0.546,1.83,1.92,1.59,-0.1313,1.005,1.50-1.65
+MIA @ IND,Bobby Portis 1+ 3pm + Tyrese Haliburton 10+ pr + Pelle Larsson 10+ pr,3,0.6393,0.5274,1.9,1.99,1.64,-0.1346,1.0,1.50-1.65
 CHA @ TOR,Jamal Shead 5+ ast + TOR win,2,0.4432,0.4125,2.42,2.55,2.4,-0.0111,1.036,2.10-2.50
-CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 15+ pr,2,0.6224,0.4513,2.22,2.33,2.18,-0.0182,1.006,2.10-2.50
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 15+ pr,2,0.6224,0.4534,2.21,2.32,2.16,-0.0196,1.006,2.10-2.50
 CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 20+ pra,2,0.6498,0.4733,2.11,2.22,2.07,-0.0196,1.006,1.85-2.10
 CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 10+ pts,2,0.6672,0.4829,2.07,2.17,2.03,-0.0204,1.004,1.85-2.10
 CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5374,0.4895,2.04,2.14,2.0,-0.0209,1.019,1.85-2.10
 CHA @ TOR,Jamal Shead 10+ pa + Jakob Poeltl 19+ pra,2,0.5458,0.3945,2.54,2.66,2.48,-0.0214,1.009,2.10-2.50
 CHA @ TOR,Jamal Shead 12+ pa + Immanuel Quickley 1+ 3pm,2,0.7118,0.5305,1.88,1.98,1.83,-0.0298,1.003,1.65-1.85
 CHA @ TOR,Jamal Shead 10+ pra + TOR win,2,0.5655,0.5369,1.86,1.96,1.79,-0.0393,1.015,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ pr + TOR win,2,0.5822,0.55,1.82,1.91,1.74,-0.0434,1.009,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ pr + TOR win,2,0.5822,0.5578,1.79,1.88,1.71,-0.0481,1.009,1.65-1.85
 CHA @ TOR,TOR win + Immanuel Quickley 20+ pra,2,0.5499,0.5802,1.72,1.81,1.61,-0.0668,1.02,1.50-1.65
 CHA @ TOR,TOR win + Immanuel Quickley 10+ pts,2,0.5645,0.5916,1.69,1.77,1.58,-0.0681,1.017,1.50-1.65
 CHA @ TOR,TOR win + Immanuel Quickley 15+ pa,2,0.577,0.6107,1.64,1.72,1.52,-0.07,1.018,1.50-1.65
