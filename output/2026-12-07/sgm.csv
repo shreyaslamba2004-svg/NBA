@@ -11,18 +11,17 @@ MIA @ IND,Andrew Nembhard 20+ pra + Bam Adebayo 25+ pra + Tyrese Haliburton 10+ 
 MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 25+ pra + Tyrese Haliburton 10+ pr,3,0.6583,0.5382,1.86,1.95,1.63,-0.1249,1.008,1.50-1.65
 MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 20+ pr + Andrew Nembhard 10+ pts,3,0.6552,0.5349,1.87,1.96,1.63,-0.1275,1.005,1.50-1.65
 MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Bam Adebayo 6+ reb,3,0.652,0.5376,1.86,1.95,1.62,-0.1317,1.003,1.50-1.65
-CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 10+ pra,2,0.504,0.3885,2.57,2.7,2.47,-0.0389,1.011,2.10-2.50
-CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 5+ pr,2,0.531,0.4083,2.45,2.57,2.35,-0.0419,1.007,2.10-2.50
-CHA @ TOR,Jamal Shead 12+ pa + Immanuel Quickley 4+ ast,2,0.5985,0.4651,2.15,2.26,2.06,-0.0428,1.008,1.85-2.10
-CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 4+ ast,2,0.5748,0.4508,2.22,2.33,2.12,-0.0446,1.009,2.10-2.50
-CHA @ TOR,Jamal Shead 12+ pa + Brandon Miller 15+ pr,2,0.5976,0.4634,2.16,2.27,2.06,-0.0464,1.003,1.85-2.10
-CHA @ TOR,Jamal Shead 12+ pa + Brandon Miller 1+ 3pm,2,0.6353,0.4907,2.04,2.14,1.94,-0.0466,1.002,1.85-2.10
-CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pr,2,0.6425,0.5075,1.97,2.07,1.84,-0.0645,0.995,1.65-1.85
-CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6901,0.5793,1.73,1.81,1.59,-0.0796,0.998,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ ast + Brandon Miller 10+ pts,2,0.5873,0.5077,1.97,2.07,1.81,-0.0829,1.002,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Brandon Miller 1+ 3pm,2,0.5948,0.5141,1.95,2.04,1.78,-0.0831,1.002,1.65-1.85
-CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Brandon Miller 1+ 3pm,2,0.659,0.5689,1.76,1.85,1.61,-0.0855,1.001,1.50-1.65
-CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Brandon Miller 10+ pts,2,0.6496,0.5608,1.78,1.87,1.63,-0.0869,0.999,1.50-1.65
+CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 5+ pr,2,0.531,0.4012,2.49,2.62,2.4,-0.0382,1.007,2.10-2.50
+CHA @ TOR,Jamal Shead 12+ pa + Brandon Miller 15+ pr,2,0.5976,0.4679,2.14,2.24,2.04,-0.0445,1.003,1.85-2.10
+CHA @ TOR,Jamal Shead 12+ pa + Brandon Miller 1+ 3pm,2,0.6353,0.4955,2.02,2.12,1.93,-0.0447,1.002,1.85-2.10
+CHA @ TOR,Jamal Shead 12+ pa + Brandon Miller 10+ pts,2,0.6272,0.4897,2.04,2.14,1.95,-0.045,1.002,1.85-2.10
+CHA @ TOR,Jakob Poeltl 10+ pts + Jamal Shead 10+ pra,2,0.4924,0.3834,2.61,2.74,2.49,-0.0456,1.01,2.10-2.50
+CHA @ TOR,Jakob Poeltl 10+ pts + Jamal Shead 5+ pr,2,0.5197,0.402,2.49,2.61,2.37,-0.0456,1.008,2.10-2.50
+CHA @ TOR,Ja'Kobe Walter pra under 17.5 + Jamal Shead 5+ pa,2,0.6098,0.5066,1.97,2.07,1.82,-0.0757,0.999,1.65-1.85
+CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6901,0.5731,1.74,1.83,1.61,-0.0763,0.998,1.50-1.65
+CHA @ TOR,Ja'Kobe Walter pr under 15.5 + Jamal Shead 5+ pa,2,0.6014,0.5054,1.98,2.08,1.82,-0.078,0.999,1.65-1.85
+CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Brandon Miller 1+ 3pm,2,0.659,0.5614,1.78,1.87,1.64,-0.0814,1.001,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ ast + Brandon Miller 1+ 3pm,2,0.5948,0.519,1.93,2.02,1.77,-0.0824,1.002,1.65-1.85
 BKN @ CHI,Noah Clowney 9+ pts + Egor Demin 10+ pra,2,0.5371,0.4247,2.35,2.47,2.26,-0.0409,1.011,2.10-2.50
 BKN @ CHI,Noah Clowney 9+ pts + Day'Ron Sharpe 6+ reb,2,0.5233,0.4236,2.36,2.48,2.25,-0.0489,1.01,2.10-2.50
 BKN @ CHI,Noah Clowney 11+ pa + Egor Demin 10+ pra,2,0.5,0.4088,2.45,2.57,2.32,-0.0516,1.013,2.10-2.50
