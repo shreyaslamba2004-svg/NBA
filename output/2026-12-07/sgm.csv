@@ -8,29 +8,30 @@ MIA @ IND,Andrew Nembhard 24+ pra + Tyrese Haliburton 10+ pr,2,0.5597,0.4528,2.2
 MIA @ IND,Davion Mitchell 20+ pra + Klay Thompson 10+ pts + Andrew Nembhard 10+ pts,3,0.6468,0.5364,1.86,1.96,1.62,-0.1312,1.006,1.50-1.65
 MIA @ IND,Davion Mitchell 20+ pra + Klay Thompson 10+ pts + Tyrese Haliburton 10+ pr,3,0.6709,0.5624,1.78,1.87,1.54,-0.1323,1.008,1.50-1.65
 MIA @ IND,Davion Mitchell 20+ pra + Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr,3,0.6418,0.5385,1.86,1.95,1.61,-0.1352,1.005,1.50-1.65
-CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 15+ pr,2,0.6224,0.4431,2.26,2.37,2.23,-0.0107,1.006,2.10-2.50
-CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 15+ pr,2,0.6297,0.4504,2.22,2.33,2.2,-0.0112,1.006,2.10-2.50
-CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 10+ pts,2,0.676,0.4831,2.07,2.17,2.04,-0.0122,1.004,1.85-2.10
-CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 10+ pts,2,0.6672,0.4746,2.11,2.21,2.08,-0.0131,1.004,1.85-2.10
-CHA @ TOR,Jamal Shead 14+ pra + Ja'Kobe Walter 1+ 3pm,2,0.6569,0.4705,2.13,2.23,2.1,-0.0136,1.005,1.85-2.10
-CHA @ TOR,Jamal Shead 12+ pa + Immanuel Quickley 15+ pr,2,0.6423,0.4644,2.15,2.26,2.11,-0.0189,1.006,2.10-2.50
-CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 10+ pts,2,0.6324,0.5187,1.93,2.02,1.8,-0.0657,1.004,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Ja'Kobe Walter 1+ 3pm,2,0.622,0.5139,1.95,2.04,1.82,-0.067,1.004,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 15+ pa,2,0.6463,0.5353,1.87,1.96,1.74,-0.0677,1.004,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ pr + Immanuel Quickley 15+ pr + Ja'Kobe Walter 1+ 3pm,3,0.7077,0.5679,1.76,1.85,1.55,-0.1204,1.006,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Immanuel Quickley 15+ pr + Jakob Poeltl 4+ reb,3,0.717,0.5741,1.74,1.83,1.53,-0.1238,1.002,1.50-1.65
-BKN @ CHI,CHI win + Nic Claxton 10+ pra,2,0.5543,0.4443,2.25,2.36,2.26,0.0024,1.014,2.10-2.50
-BKN @ CHI,CHI win + Nic Claxton 5+ pa,2,0.6077,0.4864,2.06,2.16,2.06,0.0018,1.013,1.85-2.10
-BKN @ CHI,CHI win + Noah Clowney 5+ pa,2,0.642,0.5091,1.96,2.06,1.93,-0.0151,0.993,1.85-2.10
-BKN @ CHI,CHI win + Julius Randle 4+ reb,2,0.5844,0.4749,2.11,2.21,2.07,-0.0153,1.0,1.85-2.10
-BKN @ CHI,CHI win + Noah Clowney 10+ pra,2,0.5806,0.4596,2.18,2.28,2.13,-0.0218,0.985,2.10-2.50
-BKN @ CHI,CHI win + Egor Demin 10+ pra,2,0.5881,0.4633,2.16,2.27,2.11,-0.0239,0.982,2.10-2.50
-BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.651,0.5186,1.93,2.02,1.81,-0.0611,1.0,1.65-1.85
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 10+ pra,2,0.6403,0.519,1.93,2.02,1.8,-0.0651,1.003,1.65-1.85
-BKN @ CHI,Egor Demin 5+ ra + Danny Wolf 10+ pra,2,0.6269,0.5125,1.95,2.05,1.82,-0.0653,1.004,1.65-1.85
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7016,0.5695,1.76,1.84,1.64,-0.0673,1.001,1.50-1.65
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Day'Ron Sharpe 4+ reb,2,0.7121,0.5955,1.68,1.76,1.55,-0.0772,0.999,1.50-1.65
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Danny Wolf 10+ pra,2,0.6706,0.5586,1.79,1.88,1.65,-0.0784,0.997,1.50-1.65
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 15+ pr,2,0.6224,0.4404,2.27,2.38,2.25,-0.008,1.006,2.10-2.50
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 20+ pra,2,0.6498,0.4623,2.16,2.27,2.14,-0.0095,1.006,2.10-2.50
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 10+ pts,2,0.6672,0.4706,2.12,2.23,2.1,-0.0097,1.004,2.10-2.50
+CHA @ TOR,Jamal Shead 14+ pra + Allen Graves 5+ pa,2,0.6878,0.4828,2.07,2.17,2.05,-0.0098,1.002,1.85-2.10
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 15+ pa,2,0.6826,0.4873,2.05,2.15,2.03,-0.0115,1.005,1.85-2.10
+CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 20+ pra,2,0.6583,0.4728,2.12,2.22,2.09,-0.0127,1.007,1.85-2.10
+CHA @ TOR,Jamal Shead 5+ ast + Allen Graves 5+ pa,2,0.6535,0.5292,1.89,1.98,1.77,-0.0608,1.005,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 10+ pts,2,0.6324,0.5145,1.94,2.04,1.82,-0.063,1.004,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 15+ pa,2,0.6463,0.5322,1.88,1.97,1.76,-0.0657,1.004,1.65-1.85
+CHA @ TOR,Allen Graves blk under 0.5 + Jamal Shead 5+ pa,2,0.6774,0.5664,1.77,1.85,1.63,-0.0773,1.0,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Allen Graves 5+ pa + Immanuel Quickley 15+ pr,3,0.7408,0.586,1.71,1.79,1.5,-0.1196,1.003,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Immanuel Quickley 15+ pr + Ja'Kobe Walter 1+ 3pm,3,0.7077,0.5708,1.75,1.84,1.54,-0.1217,1.006,1.50-1.65
+BKN @ CHI,CHI win + Jalen Smith 10+ pts,2,0.5714,0.466,2.15,2.25,2.15,0.003,1.02,2.10-2.50
+BKN @ CHI,CHI win + Noah Clowney 5+ pa,2,0.642,0.5068,1.97,2.07,1.95,-0.0136,0.993,1.85-2.10
+BKN @ CHI,CHI win + Noah Clowney 5+ pr,2,0.6702,0.5404,1.85,1.94,1.82,-0.0145,0.999,1.65-1.85
+BKN @ CHI,CHI win + Julius Randle 4+ reb,2,0.5844,0.4774,2.09,2.2,2.06,-0.0168,1.0,1.85-2.10
+BKN @ CHI,CHI win + Day'Ron Sharpe 6+ reb,2,0.582,0.4753,2.1,2.21,2.06,-0.0191,0.998,1.85-2.10
+BKN @ CHI,CHI win + Noah Clowney 10+ pra,2,0.5806,0.4597,2.18,2.28,2.13,-0.0219,0.985,2.10-2.50
+BKN @ CHI,CHI win + Michael Porter Jr. 2+ 3pm,2,0.562,0.4592,2.18,2.29,2.11,-0.0321,0.985,2.10-2.50
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7016,0.5474,1.83,1.92,1.73,-0.0542,1.001,1.65-1.85
+BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.651,0.5188,1.93,2.02,1.81,-0.0602,1.0,1.65-1.85
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pr,2,0.728,0.5802,1.72,1.81,1.62,-0.0606,1.001,1.50-1.65
+BKN @ CHI,Isaac Okoro ast under 2.5 + Noah Clowney 5+ pr,2,0.6969,0.5903,1.69,1.78,1.56,-0.0809,1.0,1.50-1.65
+BKN @ CHI,Isaac Okoro ast under 2.5 + Day'Ron Sharpe 15+ pra,2,0.6563,0.5627,1.78,1.87,1.63,-0.0848,1.0,1.50-1.65
 GSW @ NOP,De'Anthony Melton 10+ pts + Brandin Podziemski 15+ pa,2,0.4995,0.3883,2.58,2.7,2.49,-0.0313,1.021,2.10-2.50
 GSW @ NOP,De'Anthony Melton 13+ pa + Brandin Podziemski 15+ pa,2,0.5019,0.3949,2.53,2.66,2.44,-0.0377,1.021,2.10-2.50
 GSW @ NOP,Yves Missi reb under 6.5 + Draymond Green 5+ pr,2,0.6016,0.4543,2.2,2.31,2.11,-0.041,1.002,2.10-2.50
