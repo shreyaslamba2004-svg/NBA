@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAC @ DEN,De'Andre Hunter pts under 15.5 + DEN win,2,0.5441,0.4792,2.09,2.19,2.21,0.0572,1.031,2.10-2.50
-SAC @ DEN,De'Andre Hunter pts under 15.5 + Jamal Murray 2+ 3pm,2,0.5142,0.408,2.45,2.57,2.49,0.0143,0.999,2.10-2.50
-SAC @ DEN,De'Andre Hunter pts under 15.5 + DEN win + Jamal Murray 1+ 3pm,3,0.522,0.4373,2.29,2.4,2.3,0.0051,1.034,2.10-2.50
-SAC @ DEN,De'Andre Hunter pts under 15.5 + Maxime Raynaud 5+ pr,2,0.5749,0.4779,2.09,2.2,2.09,-0.0002,0.998,1.85-2.10
-SAC @ DEN,De'Andre Hunter pts under 15.5 + Keegan Murray 10+ pra,2,0.5866,0.4859,2.06,2.16,2.06,-0.0008,0.997,1.85-2.10
+SAC @ DEN,De'Andre Hunter pts under 15.5 + Jamal Murray 2+ 3pm,2,0.5142,0.4093,2.44,2.57,2.48,0.0133,0.999,2.10-2.50
+SAC @ DEN,De'Andre Hunter pts under 15.5 + DEN win + Jamal Murray 1+ 3pm,3,0.522,0.4361,2.29,2.41,2.31,0.0059,1.034,2.10-2.50
+SAC @ DEN,De'Andre Hunter pts under 15.5 + Keegan Murray 10+ pra,2,0.5866,0.4871,2.05,2.16,2.05,-0.0015,0.997,1.85-2.10
+SAC @ DEN,De'Andre Hunter pts under 15.5 + Domantas Sabonis 10+ pa,2,0.5913,0.4921,2.03,2.13,2.03,-0.0022,0.997,1.85-2.10
 SAC @ DEN,Precious Achiuwa 7+ pts + DEN win,2,0.629,0.4787,2.09,2.19,2.06,-0.0157,0.987,1.85-2.10
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Christian Braun 10+ pa,3,0.6064,0.5323,1.88,1.97,1.7,-0.0963,1.023,1.65-1.85
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6542,0.5686,1.76,1.85,1.57,-0.1101,1.005,1.50-1.65
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Maxime Raynaud 5+ pr,3,0.6576,0.5769,1.73,1.82,1.54,-0.1106,1.007,1.50-1.65
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Keegan Murray 10+ pra,3,0.6714,0.5869,1.7,1.79,1.52,-0.1106,1.006,1.50-1.65
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 10+ pts,3,0.5723,0.4951,2.02,2.12,1.79,-0.1136,0.999,1.65-1.85
-SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 15+ pa,3,0.5538,0.4842,2.07,2.17,1.82,-0.119,0.996,1.65-1.85
+SAC @ DEN,DEN win + Precious Achiuwa 10+ pr + Jamal Murray 2+ 3pm,3,0.6026,0.4915,2.03,2.14,1.85,-0.0928,1.004,1.65-1.85
+SAC @ DEN,Precious Achiuwa 10+ pr + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6561,0.5015,1.99,2.09,1.77,-0.1113,1.005,1.65-1.85
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6542,0.5716,1.75,1.84,1.55,-0.1115,1.005,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Keegan Murray 10+ pra,3,0.6714,0.5901,1.69,1.78,1.5,-0.1121,1.006,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Keegan Murray 10+ pr,3,0.6443,0.5656,1.77,1.86,1.57,-0.113,1.004,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 10+ pts,3,0.5723,0.4964,2.01,2.12,1.78,-0.1143,0.999,1.65-1.85
