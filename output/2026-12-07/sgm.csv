@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 6+ reb,2,0.6423,0.4365,2.29,2.41,2.29,0.0008,1.003,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Tyrese Haliburton 10+ pr,2,0.6072,0.4194,2.38,2.5,2.37,-0.0043,1.003,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Davion Mitchell 4+ ast,2,0.6653,0.4664,2.14,2.25,2.12,-0.0092,1.002,2.10-2.50
-MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 10+ pts,2,0.6869,0.4968,2.01,2.11,1.96,-0.0285,1.0,1.85-2.10
+MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 20+ pr,2,0.644,0.4329,2.31,2.43,2.31,0.0015,1.002,2.10-2.50
+MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 6+ reb,2,0.6423,0.4358,2.29,2.41,2.29,-0.0009,1.003,2.10-2.50
+MIA @ IND,Andrew Nembhard 7+ ast + Tyrese Haliburton 10+ pr,2,0.6072,0.4154,2.41,2.53,2.4,-0.0036,1.003,2.10-2.50
+MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 10+ pts,2,0.6869,0.4938,2.03,2.13,1.97,-0.0261,1.0,1.85-2.10
+MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 20+ pr,2,0.6872,0.5026,1.99,2.09,1.93,-0.0282,1.002,1.85-2.10
 MIA @ IND,Andrew Nembhard 9+ ra + Bam Adebayo 6+ reb,2,0.6853,0.506,1.98,2.08,1.92,-0.0305,1.002,1.85-2.10
-MIA @ IND,Andrew Nembhard 9+ ra + Tyrese Haliburton 10+ pr,2,0.6491,0.4869,2.05,2.16,1.98,-0.0338,1.004,1.85-2.10
 MIA @ IND,Andrew Nembhard 9+ ra + Davion Mitchell 4+ ast,2,0.7104,0.5409,1.85,1.94,1.78,-0.0396,1.002,1.65-1.85
-MIA @ IND,Andrew Nembhard 9+ ra + Klay Thompson 10+ pra,2,0.6985,0.5302,1.89,1.98,1.81,-0.0411,1.0,1.65-1.85
-MIA @ IND,Bam Adebayo 13+ ra + Klay Thompson 10+ pra,2,0.621,0.516,1.94,2.04,1.81,-0.0668,1.006,1.65-1.85
-MIA @ IND,Davion Mitchell 10+ pts + Tyrese Haliburton 10+ pr + Pascal Siakam 4+ reb,3,0.6388,0.5372,1.86,1.95,1.61,-0.1346,1.006,1.50-1.65
-MIA @ IND,Bam Adebayo 6+ reb + Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr,3,0.6619,0.5624,1.78,1.87,1.53,-0.1376,1.006,1.50-1.65
-MIA @ IND,Bam Adebayo 6+ reb + Andrew Nembhard 10+ pts + Pascal Siakam 4+ reb,3,0.6543,0.5645,1.77,1.86,1.52,-0.1448,1.003,1.50-1.65
-CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5173,0.4688,2.13,2.24,2.06,-0.0337,1.023,1.85-2.10
-CHA @ TOR,Jamal Shead 10+ pa + Jakob Poeltl 2+ ast,2,0.5082,0.3971,2.52,2.64,2.4,-0.0479,1.007,2.10-2.50
-CHA @ TOR,TOR -6.5 + Jamal Shead 10+ pra,2,0.4055,0.3914,2.56,2.68,2.43,-0.0491,1.019,2.10-2.50
-CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 10+ pra,2,0.504,0.3985,2.51,2.63,2.38,-0.0536,1.011,2.10-2.50
-CHA @ TOR,Jamal Shead 10+ pra + TOR win,2,0.552,0.5265,1.9,1.99,1.78,-0.0606,1.012,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ pr + TOR win,2,0.5802,0.5528,1.81,1.9,1.69,-0.0661,1.006,1.65-1.85
-CHA @ TOR,Jamal Shead 10+ pra + Jakob Poeltl 2+ ast,2,0.5464,0.4493,2.23,2.34,2.08,-0.0673,1.004,1.85-2.10
-CHA @ TOR,Jamal Shead 5+ pr + Jakob Poeltl 2+ ast,2,0.5773,0.4742,2.11,2.21,1.97,-0.0681,1.003,1.85-2.10
-CHA @ TOR,Jamal Shead 10+ pa + Ryan Kalkbrenner 5+ pr,2,0.6509,0.5291,1.89,1.98,1.76,-0.0687,0.999,1.65-1.85
-CHA @ TOR,Jamal Shead 10+ pa + Ja'Kobe Walter 1+ 3pm,2,0.6986,0.5817,1.72,1.81,1.6,-0.0719,1.003,1.50-1.65
-CHA @ TOR,Jamal Shead 10+ pa + Immanuel Quickley 1+ 3pm,2,0.7389,0.6153,1.63,1.71,1.51,-0.0721,1.003,1.50-1.65
-CHA @ TOR,Jamal Shead 10+ pa + Brandon Miller 10+ pts,2,0.7339,0.6145,1.63,1.71,1.51,-0.0749,1.001,1.50-1.65
+MIA @ IND,Andrew Nembhard 9+ ra + Klay Thompson 10+ pra,2,0.6985,0.5317,1.88,1.97,1.8,-0.0418,1.0,1.65-1.85
+MIA @ IND,Andrew Nembhard 21+ pa + Davion Mitchell 4+ ast,2,0.6256,0.5111,1.96,2.05,1.83,-0.0656,1.003,1.65-1.85
+MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 20+ pr + Tyrese Haliburton 10+ pr,3,0.6834,0.5476,1.83,1.92,1.6,-0.1212,1.006,1.50-1.65
+MIA @ IND,Bam Adebayo 20+ pr + Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr,3,0.6641,0.554,1.81,1.9,1.57,-0.1325,1.006,1.50-1.65
+MIA @ IND,Bam Adebayo 6+ reb + Andrew Nembhard 10+ pts + Tyrese Haliburton 10+ pr,3,0.6619,0.5573,1.79,1.88,1.55,-0.1351,1.006,1.50-1.65
+CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5173,0.4678,2.14,2.24,2.07,-0.033,1.023,1.85-2.10
+CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 10+ pra,2,0.504,0.3884,2.57,2.7,2.46,-0.0432,1.011,2.10-2.50
+CHA @ TOR,Jamal Shead 10+ pa + Jakob Poeltl 2+ ast,2,0.5082,0.3959,2.53,2.65,2.41,-0.0456,1.007,2.10-2.50
+CHA @ TOR,Jakob Poeltl 12+ pa + Jamal Shead 5+ pr,2,0.531,0.4085,2.45,2.57,2.33,-0.0464,1.007,2.10-2.50
+CHA @ TOR,Jamal Shead 10+ pra + TOR win,2,0.552,0.5248,1.91,2.0,1.79,-0.0596,1.012,1.65-1.85
+CHA @ TOR,Jamal Shead 10+ pra + Jakob Poeltl 2+ ast,2,0.5464,0.4474,2.24,2.35,2.09,-0.0648,1.004,1.85-2.10
+CHA @ TOR,Jamal Shead 5+ pr + TOR win,2,0.5802,0.5508,1.82,1.91,1.7,-0.0649,1.006,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ pr + Jakob Poeltl 2+ ast,2,0.5773,0.472,2.12,2.22,1.98,-0.0654,1.003,1.85-2.10
+CHA @ TOR,Jamal Shead 10+ pa + Ryan Kalkbrenner 5+ pr,2,0.6509,0.5286,1.89,1.99,1.76,-0.0684,0.999,1.65-1.85
+CHA @ TOR,Jamal Shead 10+ pa + Immanuel Quickley 1+ 3pm,2,0.7389,0.6169,1.62,1.7,1.5,-0.0727,1.003,1.50-1.65
+CHA @ TOR,Jamal Shead 10+ pa + Ja'Kobe Walter 1+ 3pm,2,0.6986,0.5862,1.71,1.79,1.58,-0.0739,1.003,1.50-1.65
+CHA @ TOR,Jamal Shead 10+ pra + Ryan Kalkbrenner 5+ pr,2,0.7026,0.5999,1.67,1.75,1.53,-0.0835,1.0,1.50-1.65
 BKN @ CHI,CHI -3.5 + Nic Claxton 5+ pa,2,0.549,0.412,2.43,2.55,2.34,-0.0349,1.018,2.10-2.50
 BKN @ CHI,CHI -3.5 + Josh Giddey 15+ pr,2,0.5214,0.3943,2.54,2.66,2.44,-0.0363,1.019,2.10-2.50
 BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 10+ pra,2,0.666,0.5073,1.97,2.07,1.88,-0.0479,0.999,1.85-2.10
@@ -35,15 +35,15 @@ BKN @ CHI,Isaac Okoro 3pm under 1.5 + Nic Claxton 5+ pa,2,0.6568,0.5127,1.95,2.0
 BKN @ CHI,Isaac Okoro 3pm under 1.5 + Day'Ron Sharpe 4+ reb,2,0.7437,0.5892,1.7,1.78,1.6,-0.0573,1.001,1.50-1.65
 BKN @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7468,0.5912,1.69,1.78,1.59,-0.0579,1.0,1.50-1.65
 BKN @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr + Day'Ron Sharpe 4+ reb,3,0.717,0.5446,1.84,1.93,1.64,-0.1074,1.002,1.50-1.65
-GSW @ NOP,De'Anthony Melton 13+ pa + Brandin Podziemski 15+ pa,2,0.5019,0.3909,2.56,2.69,2.47,-0.0341,1.021,2.10-2.50
-GSW @ NOP,De'Anthony Melton 9+ pts + Brandin Podziemski 15+ pa,2,0.5578,0.4318,2.32,2.43,2.24,-0.0343,1.019,2.10-2.50
-GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 10+ pa,2,0.599,0.45,2.22,2.33,2.13,-0.0399,1.0,2.10-2.50
-GSW @ NOP,Charles Bassey pr under 18.5 + Draymond Green 5+ pr,2,0.6209,0.4643,2.15,2.26,2.06,-0.0412,0.997,1.85-2.10
-GSW @ NOP,Charles Bassey pr under 18.5 + Brandin Podziemski 10+ pa,2,0.6424,0.4825,2.07,2.18,1.99,-0.0418,0.998,1.85-2.10
+GSW @ NOP,De'Anthony Melton 13+ pa + Brandin Podziemski 15+ pa,2,0.5019,0.3944,2.54,2.66,2.45,-0.0349,1.021,2.10-2.50
+GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 10+ pa,2,0.599,0.4504,2.22,2.33,2.13,-0.0402,1.0,2.10-2.50
+GSW @ NOP,Charles Bassey reb under 7.5 + De'Anthony Melton 1+ 3pm,2,0.5296,0.3956,2.53,2.65,2.43,-0.0403,0.997,2.10-2.50
 GSW @ NOP,Charles Bassey pr under 18.5 + Brandin Podziemski 1+ 3pm,2,0.6184,0.4688,2.13,2.24,2.04,-0.0419,1.0,1.85-2.10
-GSW @ NOP,Brandin Podziemski 15+ pa + Saddiq Bey 15+ pra,2,0.6411,0.5767,1.73,1.82,1.57,-0.0958,1.003,1.50-1.65
-GSW @ NOP,Brandin Podziemski 15+ pa + Yaxel Lendeborg 1+ 3pm,2,0.6665,0.6005,1.67,1.75,1.5,-0.0967,1.002,1.50-1.65
-GSW @ NOP,Brandin Podziemski 15+ pa + De'Anthony Melton 1+ 3pm + Draymond Green 5+ pr,3,0.6524,0.5451,1.83,1.93,1.6,-0.1282,1.012,1.50-1.65
-GSW @ NOP,Brandin Podziemski 15+ pa + De'Anthony Melton 1+ 3pm + Saddiq Bey 15+ pra,3,0.5494,0.4677,2.14,2.25,1.85,-0.1357,1.009,1.65-1.85
-GSW @ NOP,Brandin Podziemski 15+ pa + De'Anthony Melton 1+ 3pm + Yaxel Lendeborg 1+ 3pm,3,0.5713,0.487,2.05,2.16,1.77,-0.1363,1.009,1.65-1.85
-GSW @ NOP,Brandin Podziemski 15+ pa + Draymond Green 5+ pr + Saddiq Bey 15+ pra,3,0.5992,0.5111,1.96,2.05,1.69,-0.1371,1.008,1.65-1.85
+GSW @ NOP,Charles Bassey pr under 18.5 + Brandin Podziemski 10+ pa,2,0.6424,0.4829,2.07,2.17,1.98,-0.0421,0.998,1.85-2.10
+GSW @ NOP,Charles Bassey pr under 18.5 + Brandin Podziemski 15+ pra,2,0.6249,0.4706,2.13,2.23,2.03,-0.044,0.996,1.85-2.10
+GSW @ NOP,De'Anthony Melton 13+ pr + Yaxel Lendeborg 15+ pr,2,0.5907,0.5005,2.0,2.1,1.85,-0.0742,1.007,1.65-1.85
+GSW @ NOP,De'Anthony Melton 16+ pra + Yaxel Lendeborg 15+ pr,2,0.5925,0.5036,1.99,2.09,1.84,-0.075,1.007,1.65-1.85
+GSW @ NOP,De'Anthony Melton 16+ pra + Saddiq Bey 10+ pra,2,0.5962,0.5008,2.0,2.1,1.84,-0.0772,1.001,1.65-1.85
+GSW @ NOP,Brandin Podziemski 15+ pa + Yaxel Lendeborg 1+ 3pm,2,0.6665,0.5986,1.67,1.75,1.51,-0.0958,1.002,1.50-1.65
+GSW @ NOP,Brandin Podziemski 15+ pa + Saddiq Bey 15+ pra,2,0.6411,0.5786,1.73,1.81,1.56,-0.0968,1.003,1.50-1.65
+GSW @ NOP,Yaxel Lendeborg 1+ 3pm + Saddiq Bey 15+ pra,2,0.6421,0.5953,1.68,1.76,1.5,-0.1062,1.001,1.50-1.65
