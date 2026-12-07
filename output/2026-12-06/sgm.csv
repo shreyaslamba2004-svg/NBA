@@ -1,13 +1,12 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAC @ DEN,Emanuel Sharp 3pm under 1.5 + DEN win,2,0.6362,0.4764,2.1,2.2,2.13,0.0149,1.01,2.10-2.50
+SAC @ DEN,Darius Acuff Jr. pts under 24.5 + DEN win,2,0.5194,0.4625,2.16,2.27,2.15,-0.0065,1.035,2.10-2.50
 SAC @ DEN,Emanuel Sharp 3pm under 1.5 + Jamal Murray 2+ 3pm,2,0.6127,0.4149,2.41,2.53,2.39,-0.0089,0.997,2.10-2.50
-SAC @ DEN,Emanuel Sharp 3pm under 1.5 + Domantas Sabonis 10+ pts,2,0.6129,0.4218,2.37,2.49,2.34,-0.0139,0.997,2.10-2.50
 SAC @ DEN,Emanuel Sharp 3pm under 1.5 + Maxime Raynaud 5+ pr,2,0.6903,0.4817,2.08,2.18,2.04,-0.015,1.0,1.85-2.10
 SAC @ DEN,Emanuel Sharp 3pm under 1.5 + Domantas Sabonis 20+ pra,2,0.6902,0.4852,2.06,2.16,2.02,-0.0181,0.999,1.85-2.10
 SAC @ DEN,Darius Acuff Jr. pa under 32.5 + DEN win,2,0.5309,0.4683,2.14,2.24,2.1,-0.0185,1.038,1.85-2.10
-SAC @ DEN,DEN win + Aaron Gordon 2+ ast,2,0.5992,0.548,1.82,1.92,1.73,-0.0514,1.012,1.65-1.85
-SAC @ DEN,DEN win + Maxime Raynaud 10+ pr,2,0.5896,0.5284,1.89,1.99,1.76,-0.0694,0.99,1.65-1.85
-SAC @ DEN,Aaron Gordon 2+ ast + Maxime Raynaud 5+ pr,2,0.6507,0.5545,1.8,1.89,1.66,-0.0785,1.003,1.65-1.85
-SAC @ DEN,Maxime Raynaud 10+ pr + Keegan Murray 10+ pra,2,0.6666,0.565,1.77,1.86,1.63,-0.0811,1.002,1.50-1.65
-SAC @ DEN,Aaron Gordon 2+ ast + Keegan Murray 10+ pra,2,0.6625,0.5731,1.75,1.83,1.6,-0.084,1.001,1.50-1.65
 SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Maxime Raynaud 5+ pr,3,0.6585,0.5723,1.75,1.83,1.55,-0.111,1.004,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 10+ pts,3,0.5812,0.498,2.01,2.11,1.78,-0.1153,0.994,1.65-1.85
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 20+ pra,3,0.6571,0.5754,1.74,1.82,1.54,-0.1154,1.001,1.50-1.65
+SAC @ DEN,DEN win + Jamal Murray 2+ 3pm + Domantas Sabonis 15+ pa,3,0.5633,0.4873,2.05,2.15,1.8,-0.1218,0.99,1.65-1.85
+SAC @ DEN,DEN win + Domantas Sabonis 10+ pts + Maxime Raynaud 5+ pr,3,0.6474,0.5717,1.75,1.84,1.52,-0.1307,0.986,1.50-1.65
