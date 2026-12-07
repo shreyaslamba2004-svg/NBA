@@ -1,35 +1,35 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ IND,IND -1.5 + Andrew Nembhard 20+ pra,2,0.3529,0.3979,2.51,2.64,2.46,-0.0228,1.046,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Davion Mitchell 10+ pts,2,0.5859,0.4163,2.4,2.52,2.34,-0.025,1.001,2.10-2.50
-MIA @ IND,Andrew Nembhard 10+ ra + Davion Mitchell 10+ pts,2,0.5583,0.403,2.48,2.61,2.42,-0.0261,1.003,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 6+ reb,2,0.6289,0.467,2.14,2.25,2.06,-0.0371,1.002,1.85-2.10
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 15+ pa,2,0.6216,0.4709,2.12,2.23,2.04,-0.0408,1.004,1.85-2.10
-MIA @ IND,Ivica Zubac pra under 25.5 + Andrew Nembhard 4+ ast,2,0.6279,0.4705,2.13,2.23,2.02,-0.0475,0.996,1.85-2.10
-MIA @ IND,Kelly Oubre Jr. 3pm under 1.5 + Bam Adebayo 20+ pra,2,0.5941,0.5072,1.97,2.07,1.81,-0.0846,1.0,1.65-1.85
+MIA @ IND,Andrew Nembhard 7+ ast + Davion Mitchell 10+ pts,2,0.5859,0.4111,2.43,2.55,2.38,-0.0202,1.001,2.10-2.50
+MIA @ IND,IND -1.5 + Andrew Nembhard 20+ pra,2,0.3529,0.3957,2.53,2.65,2.47,-0.0211,1.046,2.10-2.50
+MIA @ IND,Andrew Nembhard 10+ ra + Davion Mitchell 10+ pts,2,0.5583,0.4018,2.49,2.61,2.43,-0.0244,1.003,2.10-2.50
+MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 6+ reb,2,0.6289,0.4624,2.16,2.27,2.09,-0.0333,1.002,1.85-2.10
+MIA @ IND,Andrew Nembhard 7+ ast + Klay Thompson 10+ pr,2,0.617,0.4613,2.17,2.28,2.09,-0.0379,1.002,1.85-2.10
+MIA @ IND,Ivica Zubac pra under 25.5 + Andrew Nembhard 4+ ast,2,0.6279,0.4662,2.14,2.25,2.05,-0.0443,0.996,1.85-2.10
+MIA @ IND,Andrew Nembhard 20+ pra + Bam Adebayo 25+ pra + Klay Thompson 10+ pr,3,0.6512,0.5572,1.79,1.88,1.55,-0.1387,1.009,1.50-1.65
 CHA @ TOR,Naz Reid 3pm under 2.5 + TOR win,2,0.4589,0.4302,2.32,2.44,2.25,-0.034,1.043,2.10-2.50
-CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5243,0.4709,2.12,2.23,2.05,-0.0355,1.027,1.85-2.10
-CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Jamal Shead 5+ pr,2,0.5513,0.4047,2.47,2.59,2.37,-0.0402,0.998,2.10-2.50
-CHA @ TOR,TOR -6.5 + Jamal Shead 10+ pra,2,0.4152,0.3907,2.56,2.69,2.44,-0.0481,1.022,2.10-2.50
-CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Jamal Shead 5+ pa,2,0.5929,0.4561,2.19,2.3,2.08,-0.0508,1.001,1.85-2.10
-CHA @ TOR,Jamal Shead 10+ pra + TOR win,2,0.5619,0.5266,1.9,1.99,1.79,-0.0577,1.017,1.65-1.85
-CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Brandon Miller 15+ pra,2,0.5673,0.4499,2.22,2.33,2.09,-0.0598,1.0,1.85-2.10
-CHA @ TOR,Jamal Shead 5+ pr + TOR win,2,0.5914,0.5536,1.81,1.9,1.69,-0.0636,1.01,1.65-1.85
-CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pr,2,0.641,0.5166,1.94,2.03,1.8,-0.0708,0.997,1.65-1.85
-CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6886,0.5814,1.72,1.81,1.58,-0.0823,0.999,1.50-1.65
-CHA @ TOR,Naz Reid 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6631,0.5691,1.76,1.85,1.61,-0.0861,1.0,1.50-1.65
+CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5243,0.4717,2.12,2.23,2.04,-0.0361,1.027,1.85-2.10
+CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Jamal Shead 5+ pr,2,0.5513,0.4083,2.45,2.57,2.34,-0.0434,0.998,2.10-2.50
+CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Jamal Shead 10+ pra,2,0.5186,0.3852,2.6,2.73,2.47,-0.0474,0.994,2.10-2.50
+CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Jamal Shead 5+ pa,2,0.5929,0.4607,2.17,2.28,2.05,-0.0544,1.001,1.85-2.10
+CHA @ TOR,Jamal Shead 10+ pra + TOR win,2,0.5619,0.5264,1.9,1.99,1.79,-0.0576,1.017,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ pr + TOR win,2,0.5914,0.5525,1.81,1.9,1.7,-0.063,1.01,1.65-1.85
+CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Brandon Miller 15+ pra,2,0.5673,0.454,2.2,2.31,2.06,-0.0631,1.0,1.85-2.10
+CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pr,2,0.641,0.5155,1.94,2.04,1.8,-0.0702,0.997,1.65-1.85
+CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6886,0.581,1.72,1.81,1.58,-0.0821,0.999,1.50-1.65
+CHA @ TOR,Naz Reid 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6631,0.5687,1.76,1.85,1.61,-0.0859,1.0,1.50-1.65
 CHA @ TOR,Ja'Kobe Walter 3pm under 2.5 + Immanuel Quickley 1+ 3pm,2,0.6519,0.5643,1.77,1.86,1.61,-0.0891,0.999,1.50-1.65
-BKN @ CHI,Mikel Brown Jr. pa under 20.5 + Day'Ron Sharpe 6+ reb,2,0.5439,0.4153,2.41,2.53,2.28,-0.0539,0.996,2.10-2.50
-BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Julius Randle 4+ reb,2,0.5736,0.4416,2.26,2.38,2.14,-0.0547,0.997,2.10-2.50
-BKN @ CHI,Mikel Brown Jr. pa under 20.5 + Matas Buzelis 1+ 3pm,2,0.5773,0.4492,2.23,2.34,2.1,-0.0548,1.0,2.10-2.50
-BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Matas Buzelis 1+ 3pm,2,0.6133,0.4787,2.09,2.19,1.97,-0.0553,1.001,1.85-2.10
+BKN @ CHI,Mikel Brown Jr. pa under 20.5 + Day'Ron Sharpe 6+ reb,2,0.5439,0.4148,2.41,2.53,2.28,-0.0534,0.996,2.10-2.50
+BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Day'Ron Sharpe 6+ reb,2,0.5772,0.4415,2.27,2.38,2.14,-0.0551,0.995,2.10-2.50
+BKN @ CHI,Mikel Brown Jr. pa under 20.5 + Matas Buzelis 1+ 3pm,2,0.5773,0.4503,2.22,2.33,2.1,-0.0554,1.0,1.85-2.10
+BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Matas Buzelis 1+ 3pm,2,0.6133,0.4798,2.08,2.19,1.97,-0.0559,1.001,1.85-2.10
+BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Julius Randle 4+ reb,2,0.5736,0.4439,2.25,2.37,2.13,-0.0562,0.997,2.10-2.50
 BKN @ CHI,Mikel Brown Jr. pa under 20.5 + Michael Porter Jr. 1+ 3pm,2,0.6055,0.4754,2.1,2.21,1.98,-0.0603,0.997,1.85-2.10
-BKN @ CHI,Mikel Brown Jr. pa under 20.5 + Day'Ron Sharpe 15+ pra,2,0.5843,0.458,2.18,2.29,2.05,-0.0607,0.996,1.85-2.10
-BKN @ CHI,CHI win + Matas Buzelis 1+ 3pm,2,0.6551,0.5107,1.96,2.06,1.83,-0.0675,1.004,1.65-1.85
+BKN @ CHI,CHI win + Matas Buzelis 1+ 3pm,2,0.6551,0.5119,1.95,2.05,1.82,-0.0681,1.004,1.65-1.85
 BKN @ CHI,Isaac Okoro pts under 9.5 + Michael Porter Jr. 1+ 3pm,2,0.6278,0.5119,1.95,2.05,1.82,-0.0704,1.0,1.65-1.85
 BKN @ CHI,CHI win + Day'Ron Sharpe 15+ pra,2,0.66,0.5183,1.93,2.03,1.78,-0.0777,0.995,1.65-1.85
-BKN @ CHI,Danny Wolf 10+ pr + Day'Ron Sharpe 6+ reb + Matas Buzelis 1+ 3pm,3,0.6515,0.5475,1.83,1.92,1.58,-0.1362,1.006,1.50-1.65
-BKN @ CHI,Danny Wolf 10+ pr + Julius Randle 4+ reb + Matas Buzelis 1+ 3pm,3,0.6459,0.5457,1.83,1.92,1.58,-0.1376,1.006,1.50-1.65
-BKN @ CHI,Danny Wolf 10+ pr + Julius Randle 4+ reb + Day'Ron Sharpe 15+ pra,3,0.6564,0.5586,1.79,1.88,1.54,-0.1396,1.006,1.50-1.65
+BKN @ CHI,Day'Ron Sharpe 6+ reb + Danny Wolf 10+ pr + Matas Buzelis 1+ 3pm,3,0.6515,0.5481,1.82,1.92,1.58,-0.1364,1.006,1.50-1.65
+BKN @ CHI,Danny Wolf 10+ pr + Julius Randle 4+ reb + Matas Buzelis 1+ 3pm,3,0.6459,0.5498,1.82,1.91,1.57,-0.1396,1.006,1.50-1.65
+BKN @ CHI,Danny Wolf 10+ pr + Julius Randle 4+ reb + Day'Ron Sharpe 15+ pra,3,0.6564,0.5614,1.78,1.87,1.53,-0.141,1.006,1.50-1.65
 GSW @ NOP,Jalen Green pa under 15.5 + De'Anthony Melton 1+ 3pm,2,0.5612,0.403,2.48,2.61,2.41,-0.0306,0.999,2.10-2.50
 GSW @ NOP,Charles Bassey pr under 18.5 + De'Anthony Melton 1+ 3pm,2,0.5655,0.4035,2.48,2.6,2.39,-0.0341,0.993,2.10-2.50
 GSW @ NOP,Jalen Green pts under 12.5 + De'Anthony Melton 1+ 3pm,2,0.5502,0.3993,2.5,2.63,2.42,-0.0348,0.999,2.10-2.50
