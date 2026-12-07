@@ -78,9 +78,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401937103,MIA @ IND,prop_pr,over,Bam Adebayo,1628389.0,39.5,draftkings,468.0,5.68,0.2277,4.39,0.1645,0.1645,0.0632,,0.2933,0.1787,0.0149,0.0008,False,True,False,Giannis Antetokounmpo,0.3075,0.1711
 401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,3.5,draftkings,173.0,2.73,0.4735,2.11,0.3423,0.3423,0.1312,,0.2928,0.3717,0.0148,0.0021,False,True,False,RJ Barrett,0.0,0.4703
 401937103,MIA @ IND,prop_pr,over,Pascal Siakam,1627783.0,49.5,draftkings,2200.0,23.0,0.0562,17.81,0.0406,0.0406,0.0155,,0.2915,0.0441,0.0145,0.0002,False,True,False,,,
-401937106,GSW @ NOP,prop_reb,under,Charles Bassey,1629646.0,7.5,draftkings,106.0,2.06,0.6233,1.6,0.4537,0.4537,0.1696,,0.284,0.4917,0.0129,0.003,True,True,True,Stephen Curry,0.534,0.6924
-401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,11.5,draftkings,313.0,4.13,0.3109,3.22,0.2263,0.2263,0.0846,,0.2841,0.2452,0.0129,0.001,False,True,False,,,
 401937104,CHA @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,12.5,draftkings,2400.0,25.0,0.0514,19.47,0.0374,0.0374,0.014,,0.284,0.0405,0.0129,0.0001,False,False,False,,,
+401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,11.5,draftkings,313.0,4.13,0.3109,3.22,0.2263,0.2263,0.0846,,0.2841,0.2452,0.0129,0.001,False,True,False,,,
+401937106,GSW @ NOP,prop_reb,under,Charles Bassey,1629646.0,7.5,draftkings,106.0,2.06,0.6233,1.6,0.4537,0.4537,0.1696,,0.284,0.4917,0.0129,0.003,True,True,True,Stephen Curry,0.534,0.6924
 401937106,GSW @ NOP,prop_pr,under,Charles Bassey,1629646.0,18.5,draftkings,-109.0,1.92,0.6697,1.49,0.4874,0.4874,0.1823,,0.2841,0.5282,0.0129,0.0035,True,True,True,Stephen Curry,0.5683,0.7484
 401937103,MIA @ IND,prop_reb,over,Bam Adebayo,1628389.0,15.5,draftkings,1180.0,12.8,0.1002,9.98,0.073,0.073,0.0272,,0.2831,0.0791,0.0126,0.0003,False,True,False,,,
 401937104,CHA @ TOR,moneyline,CHA,,,,draftkings,205.0,3.05,0.367,2.72,0.3149,0.3319,0.0352,4.13,0.1195,0.3319,0.0122,0.0015,False,True,True,,,
