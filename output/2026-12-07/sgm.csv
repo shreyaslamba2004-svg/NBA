@@ -11,30 +11,30 @@ MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 15+ pa,2,0.7406,0.5642,1.77,1
 MIA @ IND,Andrew Wiggins 10+ pa + Bobby Portis 4+ reb,2,0.7285,0.5778,1.73,1.82,1.63,-0.0575,1.002,1.50-1.65
 MIA @ IND,Andrew Wiggins 10+ pa + Davion Mitchell 15+ pa,2,0.7336,0.5843,1.71,1.8,1.61,-0.0593,1.002,1.50-1.65
 MIA @ IND,Andrew Wiggins 10+ pa + Andrew Nembhard 15+ pra,2,0.733,0.5839,1.71,1.8,1.61,-0.0601,1.001,1.50-1.65
-CHA @ TOR,Jamal Shead 13+ pa + Grayson Allen 10+ pa,2,0.5991,0.4141,2.41,2.54,2.4,-0.0044,1.004,2.10-2.50
-CHA @ TOR,Jamal Shead 13+ pa + Grayson Allen 10+ pr,2,0.6034,0.4251,2.35,2.47,2.33,-0.0104,1.003,2.10-2.50
-CHA @ TOR,Jamal Shead 13+ pa + Immanuel Quickley 15+ pr,2,0.5951,0.4259,2.35,2.47,2.32,-0.0107,1.008,2.10-2.50
-CHA @ TOR,Jamal Shead 13+ pa + Brandon Miller 1+ 3pm,2,0.653,0.4676,2.14,2.25,2.1,-0.0181,1.0,1.85-2.10
-CHA @ TOR,Jamal Shead 14+ pra + Naz Reid 15+ pra,2,0.6892,0.4939,2.02,2.13,1.99,-0.0191,1.002,1.85-2.10
-CHA @ TOR,Jamal Shead 14+ pra + Naz Reid 15+ pr,2,0.66,0.4779,2.09,2.2,2.05,-0.0202,1.004,1.85-2.10
-CHA @ TOR,Jamal Shead 5+ ast + Naz Reid 15+ pra,2,0.6525,0.5284,1.89,1.99,1.76,-0.0705,1.001,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 10+ pts,2,0.6324,0.5189,1.93,2.02,1.79,-0.0716,1.004,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Naz Reid 15+ pr,2,0.6238,0.5104,1.96,2.06,1.82,-0.0732,1.001,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ pr + Grayson Allen 10+ pa + Naz Reid 1+ 3pm,3,0.6961,0.5454,1.83,1.93,1.62,-0.1173,1.003,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Naz Reid 15+ pra + Ryan Kalkbrenner 5+ pr,3,0.7203,0.571,1.75,1.84,1.54,-0.1178,1.006,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Ryan Kalkbrenner 5+ pr + Naz Reid 15+ pr,3,0.69,0.5527,1.81,1.9,1.59,-0.1186,1.009,1.50-1.65
-BKN @ CHI,Tre Jones pa under 25.5 + Noah Clowney 5+ pa,2,0.7403,0.4811,2.08,2.18,2.12,0.0203,1.001,2.10-2.50
-BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 10+ pra,2,0.6683,0.4353,2.3,2.41,2.34,0.0193,1.0,2.10-2.50
-BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 5+ pa,2,0.7338,0.4785,2.09,2.19,2.13,0.0193,1.0,2.10-2.50
-BKN @ CHI,Tre Jones ast under 8.5 + Noah Clowney 5+ pa,2,0.7831,0.522,1.92,2.01,1.93,0.009,1.002,1.85-2.10
-BKN @ CHI,Tre Jones pa under 25.5 + Day'Ron Sharpe 15+ pra,2,0.7227,0.4862,2.06,2.16,2.07,0.0077,0.999,1.85-2.10
-BKN @ CHI,Tre Jones pra under 29.5 + Noah Clowney 5+ pa,2,0.7539,0.5031,1.99,2.09,2.0,0.0072,1.0,1.85-2.10
-BKN @ CHI,Tre Jones ast under 8.5 + Day'Ron Sharpe 4+ reb,2,0.7936,0.5499,1.82,1.91,1.81,-0.0061,0.999,1.65-1.85
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7016,0.538,1.86,1.95,1.77,-0.0484,1.001,1.65-1.85
-BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.651,0.5134,1.95,2.05,1.84,-0.057,1.0,1.65-1.85
-BKN @ CHI,Noah Clowney 10+ pra + Nic Claxton 10+ pra,2,0.6819,0.6008,1.66,1.75,1.51,-0.0942,0.998,1.50-1.65
-BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Danny Wolf 10+ pra,3,0.682,0.5583,1.79,1.88,1.57,-0.1257,1.008,1.50-1.65
-BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Day'Ron Sharpe 15+ pra,3,0.6929,0.5698,1.75,1.84,1.53,-0.1294,1.005,1.50-1.65
+CHA @ TOR,Jamal Shead 13+ pa + Immanuel Quickley 20+ pra,2,0.622,0.4464,2.24,2.35,2.22,-0.0091,1.01,2.10-2.50
+CHA @ TOR,Jamal Shead 13+ pa + Immanuel Quickley 10+ pts,2,0.641,0.4566,2.19,2.3,2.17,-0.0094,1.008,2.10-2.50
+CHA @ TOR,Jamal Shead 13+ pa + Immanuel Quickley 4+ ast,2,0.6405,0.459,2.18,2.29,2.15,-0.0115,1.007,2.10-2.50
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 10+ pts,2,0.6708,0.4862,2.06,2.16,2.02,-0.018,1.006,1.85-2.10
+CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 20+ pra,2,0.6508,0.4751,2.1,2.21,2.07,-0.0181,1.008,1.85-2.10
+CHA @ TOR,Jamal Shead 13+ pa + Immanuel Quickley 1+ 3pm,2,0.6597,0.4745,2.11,2.21,2.07,-0.0184,1.001,1.85-2.10
+CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 1+ 3pm,2,0.6986,0.5222,1.91,2.01,1.85,-0.0344,1.001,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 10+ pts,2,0.6325,0.5192,1.93,2.02,1.79,-0.071,1.004,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 20+ pra,2,0.6135,0.5073,1.97,2.07,1.83,-0.0714,1.006,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ pr + Immanuel Quickley 10+ pts + Grayson Allen 10+ pr,3,0.6954,0.5641,1.77,1.86,1.55,-0.1262,1.003,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Grayson Allen 10+ pr + Immanuel Quickley 4+ ast,3,0.6956,0.5676,1.76,1.85,1.54,-0.1272,1.004,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Naz Reid 15+ pra + Grayson Allen 10+ pr,3,0.7066,0.573,1.75,1.83,1.52,-0.1273,1.002,1.50-1.65
+BKN @ CHI,Tre Jones pa under 25.5 + Egor Demin 10+ pra,2,0.6671,0.4414,2.27,2.38,2.29,0.0106,1.0,2.10-2.50
+BKN @ CHI,Tre Jones pa under 25.5 + Noah Clowney 5+ pa,2,0.7203,0.476,2.1,2.21,2.12,0.0094,0.998,2.10-2.50
+BKN @ CHI,Tre Jones pa under 25.5 + Noah Clowney 10+ pra,2,0.6553,0.4326,2.31,2.43,2.33,0.0085,0.997,2.10-2.50
+BKN @ CHI,Tre Jones pa under 25.5 + Day'Ron Sharpe 15+ pra,2,0.7046,0.4825,2.07,2.18,2.07,0.0001,1.0,1.85-2.10
+BKN @ CHI,Tre Jones pra under 29.5 + Noah Clowney 5+ pa,2,0.7348,0.4987,2.01,2.11,2.0,-0.0016,0.999,1.85-2.10
+BKN @ CHI,Tre Jones ast under 8.5 + Noah Clowney 5+ pa,2,0.7564,0.5162,1.94,2.03,1.93,-0.0021,1.001,1.85-2.10
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.6842,0.5341,1.87,1.97,1.77,-0.0553,1.0,1.65-1.85
+BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6544,0.5132,1.95,2.05,1.84,-0.0573,0.998,1.65-1.85
+BKN @ CHI,Egor Demin 5+ ra + Danny Wolf 10+ pra,2,0.6321,0.511,1.96,2.05,1.84,-0.0598,1.005,1.65-1.85
+BKN @ CHI,Noah Clowney 10+ pra + Nic Claxton 10+ pra,2,0.7014,0.6063,1.65,1.73,1.51,-0.0859,1.001,1.50-1.65
+BKN @ CHI,Noah Clowney 5+ pa + Egor Demin 10+ pra + Nic Claxton 10+ pra,3,0.6719,0.539,1.86,1.95,1.62,-0.125,1.003,1.50-1.65
+BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Nic Claxton 5+ pa,3,0.6628,0.5373,1.86,1.95,1.62,-0.1273,1.003,1.50-1.65
 GSW @ NOP,Charles Bassey reb under 7.5 + Draymond Green 5+ pr,2,0.5778,0.4248,2.35,2.47,2.27,-0.036,0.997,2.10-2.50
 GSW @ NOP,Charles Bassey reb under 7.5 + De'Anthony Melton 1+ 3pm,2,0.5296,0.3921,2.55,2.68,2.46,-0.0373,0.997,2.10-2.50
 GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 15+ pra,2,0.5824,0.4337,2.31,2.42,2.22,-0.039,0.997,2.10-2.50
