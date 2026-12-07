@@ -89,15 +89,13 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401937104,CHA @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,10.5,draftkings,980.0,10.8,0.1184,8.45,0.0865,0.0865,0.0319,,0.2787,0.0935,0.0096,0.0002,False,False,False,RJ Barrett,0.1523,0.093
 401937104,CHA @ TOR,prop_pra,over,RJ Barrett,1629628.0,29.5,draftkings,239.0,3.39,0.376,2.66,0.2757,0.2757,0.1003,,0.2746,0.2976,0.0087,0.0009,False,True,False,RJ Barrett,0.0,0.3723
 401937106,GSW @ NOP,prop_pr,under,Charles Bassey,1629646.0,18.5,draftkings,-105.0,1.95,0.6524,1.53,0.4787,0.4787,0.1737,,0.2737,0.5166,0.0085,0.0022,True,True,True,Stephen Curry,0.5502,0.737
-401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,3.5,draftkings,286.0,3.86,0.3293,3.04,0.2421,0.2421,0.0872,,0.2713,0.2611,0.008,0.0007,False,True,False,,,
 401937105,BKN @ CHI,prop_pra,over,Josh Giddey,1630581.0,44.5,draftkings,1460.0,15.6,0.0815,12.27,0.0599,0.0599,0.0216,,0.2711,0.0646,0.008,0.0001,False,True,False,Norman Powell,0.0939,0.0378
-401937103,MIA @ IND,prop_pra,over,Andrew Nembhard,1629614.0,34.5,draftkings,587.0,6.87,0.1849,5.41,0.136,0.136,0.0488,,0.27,0.1467,0.0077,0.0003,False,True,False,,,
+401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,3.5,draftkings,286.0,3.86,0.3293,3.04,0.2421,0.2421,0.0872,,0.2713,0.2611,0.008,0.0007,False,True,False,,,
 401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,11.5,draftkings,339.0,4.39,0.2891,3.46,0.2129,0.2129,0.0762,,0.269,0.2295,0.0075,0.0006,False,True,False,,,
 401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,5.5,draftkings,129.0,2.29,0.5539,1.81,0.4081,0.4081,0.1458,,0.2684,0.4399,0.0073,0.0014,False,True,False,RJ Barrett,0.5887,0.527
 401937105,BKN @ CHI,prop_pra,over,Egor Demin,1642856.0,29.5,draftkings,2000.0,21.0,0.0603,16.59,0.0445,0.0445,0.0158,,0.2657,0.0479,0.0068,0.0001,False,True,False,,,
 401937103,MIA @ IND,prop_pts,over,Davion Mitchell,1630558.0,24.5,draftkings,830.0,9.3,0.1361,7.35,0.1005,0.1005,0.0356,,0.2654,0.1082,0.0067,0.0002,False,True,False,Giannis Antetokounmpo,0.2122,0.0965
 401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,6.5,draftkings,244.0,3.44,0.3677,2.72,0.2717,0.2717,0.096,,0.2648,0.2926,0.0066,0.0007,False,False,False,RJ Barrett,0.4332,0.3144
-401937103,MIA @ IND,prop_pra,over,Andrew Nembhard,1629614.0,39.5,draftkings,1380.0,14.8,0.0853,11.72,0.0631,0.0631,0.0222,,0.263,0.068,0.0062,0.0001,False,True,False,,,
 401937106,GSW @ NOP,prop_pts,under,Jalen Green,1630224.0,12.5,draftkings,-101.0,1.99,0.6339,1.58,0.4696,0.4696,0.1643,,0.2615,0.5054,0.0059,0.0015,True,True,True,,,
 401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,5.5,draftkings,-172.0,1.58,0.7959,1.26,0.591,0.591,0.2049,,0.2586,0.6356,0.0052,0.0022,True,True,False,,,
 401937103,MIA @ IND,prop_ast,over,Pascal Siakam,1627783.0,6.5,draftkings,860.0,9.6,0.1309,7.64,0.0974,0.0974,0.0335,,0.2565,0.1047,0.0048,0.0001,False,False,False,,,
