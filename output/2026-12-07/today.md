@@ -1,6 +1,6 @@
 # NBA model · Mon 07 Dec 2026 (US date)
 
-Updated **Tue 08 Dec, 09:45 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-07/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 08 Dec, 09:50 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-07/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -37,7 +37,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 
 | Bet | Game | Book | Odds | Wait for news on | Model if he sits | Model if he plays | EV now (blended odds he plays) |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| MIA to win | MIA @ IND | draftkings | 2.47 | Giannis Antetokounmpo | 49.8% | 57.5% | +18.7% |
+| MIA to win | MIA @ IND | draftkings | 2.33 | Giannis Antetokounmpo | 49.8% | 57.5% | +11.9% |
 | Jamal Shead PA over 14.5 (15+) | CHA @ TOR | draftkings | 2.96 | RJ Barrett | 57.2% | 42.4% | +8.7% |
 | Jamal Shead PTS over 9.5 (10+) | CHA @ TOR | draftkings | 3.42 | RJ Barrett | 48.8% | 35.5% | +7.9% |
 
@@ -57,7 +57,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| MIA @ IND | Tue 08 Dec 11:00 | 120.2–120.2 | MIA 50% | 2.01 / 1.99 | IND +0.5 | 240.5 | IND -4.5 covers 38%; o233.5 64% |
+| MIA @ IND | Tue 08 Dec 11:00 | 120.2–120.2 | MIA 50% | 2.01 / 1.99 | IND +0.5 | 240.5 | IND -3.5 covers 41%; o234.5 62% |
 | CHA @ TOR | Tue 08 Dec 11:30 | 106.9–111.2 | CHA 38% | 2.62 / 1.62 | TOR -4.5 | 218.5 | TOR -6.5 covers 44%; o207.5 72% |
 | BKN @ CHI | Tue 08 Dec 12:00 | 111.3–119.5 | BKN 28% | 3.54 / 1.39 | CHI -8.5 | 230.5 | CHI -2.5 covers 66%; o229.5 53% |
 | GSW @ NOP | Tue 08 Dec 12:00 | 115.3–113.2 | GSW 56% | 1.79 / 2.27 | NOP +2.5 | 228.5 | NOP +2.5 covers 50%; o234.5 37% |
@@ -67,9 +67,9 @@ Out: Johnny Furphy (IND), Quenton Jackson (IND), Ben Sheppard (IND), Keshad John
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 120.2–120.2 | MIA 50% | 2.01 / 1.99 | IND +0.5 | 240.5 | IND -4.5 covers 38%; o233.5 64% |
-| Expected (weighted by chance each plays) | 120.4–120.0 | MIA 51% | 1.97 / 2.03 | IND +0.5 | 240.5 | IND -4.5 covers 37%; o233.5 64% |
-| if Giannis Antetokounmpo plays | 121.5–118.8 | MIA 58% | 1.74 / 2.35 | IND +2.5 | 240.5 | IND -4.5 covers 31%; o233.5 64% |
+| Confirmed players only | 120.2–120.2 | MIA 50% | 2.01 / 1.99 | IND +0.5 | 240.5 | IND -3.5 covers 41%; o234.5 62% |
+| Expected (weighted by chance each plays) | 120.4–120.0 | MIA 51% | 1.97 / 2.03 | IND +0.5 | 240.5 | IND -3.5 covers 40%; o234.5 62% |
+| if Giannis Antetokounmpo plays | 121.5–118.8 | MIA 58% | 1.74 / 2.35 | IND +2.5 | 240.5 | IND -3.5 covers 34%; o234.5 62% |
 
 **Questionable players: chance to play, and their projection if they do**
 

@@ -1358,15 +1358,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pra,41.5,False,0.3653,0.3833,est,0.3793
 401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pra,42.5,False,0.3378,0.3552,est,0.3513
 401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pra,43.5,False,0.3093,0.3259,est,0.3222
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,28.5,False,0.5897,0.6347,est,0.6246
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,29.5,False,0.5527,0.599,est,0.5886
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,30.5,False,0.5158,0.5629,est,0.5524
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,31.5,False,0.4763,0.5237,est,0.5131
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,32.5,True,0.4434,0.4906,book,0.48
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,33.5,False,0.4088,0.4553,est,0.4448
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,34.5,False,0.3768,0.4223,est,0.4121
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,35.5,False,0.3441,0.388,est,0.3782
-401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,36.5,False,0.3155,0.3578,est,0.3483
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,28.5,False,0.5897,0.6307,est,0.6215
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,29.5,False,0.5527,0.5948,est,0.5854
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,30.5,False,0.5158,0.5587,est,0.5491
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,31.5,False,0.4763,0.5194,est,0.5098
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,32.5,True,0.4434,0.4863,book,0.4767
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,33.5,False,0.4088,0.451,est,0.4415
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,34.5,False,0.3768,0.4181,est,0.4089
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,35.5,False,0.3441,0.384,est,0.375
+401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pr,36.5,False,0.3155,0.3538,est,0.3452
 401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pa,27.5,False,0.6276,0.6403,est,0.6374
 401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pa,28.5,False,0.5918,0.6049,est,0.602
 401937104,CHA @ TOR,TOR,1630567,Scottie Barnes,pa,29.5,False,0.5529,0.5664,est,0.5634
@@ -1492,7 +1492,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,11.5,False,0.651,,model only,0.651
 401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,12.5,False,0.5795,,model only,0.5795
 401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,13.5,False,0.5104,,model only,0.5104
-401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,14.5,False,0.4432,,model only,0.4432
+401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,14.5,False,0.4432,0.4958,book,0.484
 401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,15.5,False,0.3813,,model only,0.3813
 401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,16.5,False,0.3208,,model only,0.3208
 401937104,CHA @ TOR,TOR,905149115,Allen Graves,pr,17.5,False,0.2686,,model only,0.2686
@@ -2142,15 +2142,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pra,23.5,False,0.3558,0.3363,est,0.3407
 401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pra,24.5,False,0.3086,0.2906,est,0.2946
 401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pra,25.5,False,0.2635,0.2472,est,0.2508
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,14.5,False,0.7397,0.7355,est,0.7364
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,15.5,False,0.6862,0.6815,est,0.6826
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,16.5,False,0.6264,0.6213,est,0.6225
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,17.5,False,0.5637,0.5583,est,0.5595
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,18.5,True,0.5002,0.4948,book,0.496
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,19.5,False,0.4378,0.4324,est,0.4336
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,20.5,False,0.3795,0.3744,est,0.3756
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,21.5,False,0.3278,0.3231,est,0.3241
-401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,22.5,False,0.2794,0.2751,est,0.276
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,14.5,False,0.7397,0.737,est,0.7376
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,15.5,False,0.6862,0.6832,est,0.6839
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,16.5,False,0.6264,0.6232,est,0.6239
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,17.5,False,0.5637,0.5603,est,0.5611
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,18.5,True,0.5002,0.4968,book,0.4976
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,19.5,False,0.4378,0.4344,est,0.4352
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,20.5,False,0.3795,0.3763,est,0.377
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,21.5,False,0.3278,0.3248,est,0.3255
+401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pr,22.5,False,0.2794,0.2767,est,0.2773
 401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pa,6.5,False,0.8533,0.8407,est,0.8435
 401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pa,7.5,False,0.7859,0.7691,est,0.7729
 401937104,CHA @ TOR,CHA,1631217,Moussa Diabate,pa,8.5,False,0.7108,0.6904,est,0.6949
