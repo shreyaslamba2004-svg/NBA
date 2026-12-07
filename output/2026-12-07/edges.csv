@@ -1,104 +1,98 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,12.5,draftkings,2400.0,25.0,0.1137,8.79,0.0374,0.0374,0.0763,,1.8429,0.054,0.3506,0.0037,False,False,False,,,
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,11.5,draftkings,1600.0,17.0,0.1672,5.98,0.055,0.055,0.1122,,1.8423,0.0794,0.3505,0.0055,False,True,False,,,
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,10.5,draftkings,960.0,10.6,0.2453,4.08,0.0882,0.0882,0.1571,,1.6003,0.1224,0.2977,0.0078,True,False,False,,,
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,9.5,draftkings,568.0,6.68,0.3364,2.97,0.1399,0.1399,0.1965,,1.2469,0.1827,0.2207,0.0097,True,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,9.5,draftkings,1620.0,17.2,0.117,8.55,0.0543,0.0543,0.0627,,1.0124,0.068,0.1696,0.0026,False,True,False,,,
-401937103,MIA @ IND,prop_pa,over,Giannis Antetokounmpo,203507.0,54.5,draftkings,2000.0,21.0,0.0925,10.82,0.0445,0.0445,0.048,,0.9415,0.055,0.1541,0.0019,False,True,False,Giannis Antetokounmpo,0.0,0.1038
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,8.5,draftkings,334.0,4.34,0.4449,2.25,0.2153,0.2153,0.2295,,0.9308,0.2654,0.1518,0.0114,True,False,False,,,
-401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,8.5,draftkings,880.0,9.8,0.187,5.35,0.0954,0.0954,0.0916,,0.8326,0.1153,0.1304,0.0037,False,False,False,RJ Barrett,0.218,0.1737
-401937103,MIA @ IND,prop_pa,over,Giannis Antetokounmpo,203507.0,49.5,draftkings,1040.0,11.4,0.1589,6.29,0.082,0.082,0.0769,,0.8116,0.0988,0.1258,0.003,False,True,False,Giannis Antetokounmpo,0.0,0.1716
-401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,5.5,draftkings,1040.0,11.4,0.1578,6.34,0.082,0.082,0.0758,,0.7985,0.0985,0.1229,0.003,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,6.5,draftkings,1660.0,17.6,0.0998,10.02,0.0531,0.0531,0.0467,,0.7568,0.0633,0.1138,0.0017,False,False,False,RJ Barrett,0.0,0.0939
-401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,6.5,draftkings,2000.0,21.0,0.0829,12.06,0.0445,0.0445,0.0384,,0.7408,0.0529,0.1103,0.0014,False,False,False,,,
-401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,5.5,draftkings,820.0,9.2,0.1843,5.43,0.1016,0.1016,0.0827,,0.6953,0.1196,0.1004,0.0031,False,True,False,RJ Barrett,0.0,0.1792
-401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,9.5,draftkings,1300.0,14.0,0.1186,8.43,0.0668,0.0668,0.0519,,0.6609,0.0781,0.0929,0.0018,False,True,False,RJ Barrett,0.1473,0.0887
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,7.5,draftkings,193.0,2.93,0.5666,1.77,0.319,0.319,0.2476,,0.66,0.3729,0.0927,0.012,True,True,False,,,
-401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,4.5,draftkings,500.0,6.0,0.2754,3.63,0.1558,0.1558,0.1196,,0.6525,0.1818,0.0911,0.0046,False,False,False,,,
-401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,7.5,draftkings,472.0,5.72,0.2856,3.5,0.1634,0.1634,0.1222,,0.6334,0.19,0.0869,0.0046,False,True,False,RJ Barrett,0.3215,0.2698
-401937104,CHA @ TOR,prop_pa,over,Jamal Shead,1642347.0,19.5,draftkings,640.0,7.4,0.2198,4.55,0.1263,0.1263,0.0936,,0.6269,0.1467,0.0855,0.0033,False,True,False,RJ Barrett,0.2905,0.1594
-401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,10.5,draftkings,2000.0,21.0,0.0764,13.09,0.0445,0.0445,0.0319,,0.6047,0.0515,0.0807,0.001,False,False,False,,,
-401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,15.5,draftkings,1820.0,19.2,0.0831,12.04,0.0487,0.0487,0.0344,,0.5946,0.0562,0.0785,0.0011,False,True,False,,,
-401937104,CHA @ TOR,prop_pra,over,Jamal Shead,1642347.0,24.5,draftkings,1120.0,12.2,0.128,7.81,0.0766,0.0766,0.0514,,0.562,0.0878,0.0714,0.0016,False,True,False,RJ Barrett,0.1795,0.0879
-401937104,CHA @ TOR,prop_pa,over,Jamal Shead,1642347.0,24.5,draftkings,1840.0,19.4,0.0805,12.42,0.0482,0.0482,0.0323,,0.5618,0.0552,0.0713,0.001,False,True,False,RJ Barrett,0.1157,0.0508
-401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,14.5,draftkings,1200.0,13.0,0.12,8.33,0.0719,0.0719,0.0481,,0.5599,0.0824,0.0709,0.0015,False,False,False,Norman Powell,0.1287,0.0784
-401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,8.5,draftkings,750.0,8.5,0.1807,5.53,0.11,0.11,0.0708,,0.536,0.1254,0.0657,0.0022,False,False,False,RJ Barrett,0.222,0.1439
-401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,4.5,draftkings,389.0,4.89,0.309,3.24,0.1911,0.1911,0.1179,,0.511,0.2168,0.0602,0.0039,False,False,False,RJ Barrett,0.0,0.3051
-401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,16.5,draftkings,2500.0,26.0,0.057,17.56,0.0359,0.0359,0.021,,0.4809,0.0405,0.0537,0.0005,False,False,False,,,
-401937104,CHA @ TOR,prop_pra,over,Moussa Diabate,1631217.0,29.5,draftkings,930.0,10.3,0.1435,6.97,0.0907,0.0907,0.0528,,0.4783,0.1022,0.0531,0.0014,False,True,False,Coby White,0.1826,0.1111
-401937104,CHA @ TOR,prop_pa,over,Moussa Diabate,1631217.0,19.5,draftkings,1540.0,16.4,0.0898,11.14,0.057,0.057,0.0328,,0.4726,0.0641,0.0519,0.0008,False,True,False,Coby White,0.1115,0.0664
-401937104,CHA @ TOR,prop_pra,over,Jamal Shead,1642347.0,19.5,draftkings,376.0,4.76,0.308,3.25,0.1963,0.1963,0.1117,,0.4662,0.2207,0.0505,0.0034,False,True,False,RJ Barrett,0.3946,0.2323
-401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,13.5,draftkings,760.0,8.6,0.1682,5.95,0.1087,0.1087,0.0595,,0.4464,0.1216,0.0462,0.0015,False,True,False,Norman Powell,0.1793,0.1175
-401937106,GSW @ NOP,prop_pa,over,Brandin Podziemski,1641764.0,29.5,draftkings,770.0,8.7,0.1656,6.04,0.1074,0.1074,0.0581,,0.4404,0.1201,0.0448,0.0015,False,True,False,Stephen Curry,0.2159,0.1196
-401937103,MIA @ IND,prop_pa,over,Giannis Antetokounmpo,203507.0,44.5,draftkings,477.0,5.77,0.2489,4.02,0.162,0.162,0.0869,,0.4362,0.1809,0.0439,0.0023,False,True,False,Giannis Antetokounmpo,0.0,0.2696
-401937105,BKN @ CHI,prop_pa,over,Michael Porter Jr.,1629008.0,39.5,draftkings,1580.0,16.8,0.0854,11.71,0.0556,0.0556,0.0298,,0.4346,0.0621,0.0436,0.0007,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,7.5,draftkings,2800.0,29.0,0.0494,20.26,0.0322,0.0322,0.0171,,0.4315,0.036,0.0429,0.0004,False,True,False,RJ Barrett,0.0,0.0476
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,6.5,draftkings,107.0,2.07,0.6879,1.45,0.4515,0.4515,0.2364,,0.424,0.503,0.0413,0.0096,True,True,True,,,
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,6.5,draftkings,107.0,2.07,0.6879,1.45,0.4515,0.4515,0.2364,,0.424,0.503,0.0413,0.0096,True,True,True,,,
-401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,6.5,draftkings,246.0,3.46,0.4115,2.43,0.2701,0.2701,0.1414,,0.4238,0.3009,0.0412,0.0042,False,False,False,RJ Barrett,0.4487,0.3832
-401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,14.5,draftkings,1180.0,12.8,0.111,9.01,0.073,0.073,0.038,,0.4207,0.0813,0.0406,0.0009,False,False,False,,,
-401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,18.5,draftkings,830.0,9.3,0.1526,6.55,0.1005,0.1005,0.0521,,0.4195,0.1119,0.0403,0.0012,False,False,False,Giannis Antetokounmpo,0.0,0.1552
-401937106,GSW @ NOP,prop_pa,over,Brandin Podziemski,1641764.0,34.5,draftkings,1840.0,19.4,0.0729,13.71,0.0482,0.0482,0.0248,,0.4148,0.0536,0.0393,0.0005,False,True,False,Stephen Curry,0.1039,0.0481
-401937105,BKN @ CHI,prop_pts,over,Michael Porter Jr.,1629008.0,39.5,draftkings,2600.0,27.0,0.0523,19.13,0.0346,0.0346,0.0177,,0.4117,0.0385,0.0386,0.0004,False,True,False,,,
-401937104,CHA @ TOR,prop_pts,over,Moussa Diabate,1631217.0,14.5,draftkings,870.0,9.7,0.1455,6.87,0.0963,0.0963,0.0492,,0.4114,0.1071,0.0385,0.0011,False,True,False,Coby White,0.1764,0.1202
-401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,13.5,draftkings,800.0,9.0,0.1563,6.4,0.1038,0.1038,0.0525,,0.407,0.1153,0.0376,0.0012,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,11.5,draftkings,2900.0,30.0,0.0467,21.43,0.0312,0.0312,0.0155,,0.4,0.0345,0.036,0.0003,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,7.5,draftkings,430.0,5.3,0.2639,3.79,0.1763,0.1763,0.0876,,0.3989,0.1954,0.0358,0.0021,False,True,False,RJ Barrett,0.3168,0.2183
-401937104,CHA @ TOR,prop_pa,over,Moussa Diabate,1631217.0,14.5,draftkings,394.0,4.94,0.2818,3.55,0.1892,0.1892,0.0926,,0.3923,0.2094,0.0344,0.0022,False,True,False,Coby White,0.3332,0.2431
-401937104,CHA @ TOR,prop_pr,over,RJ Barrett,1629628.0,39.5,draftkings,2300.0,24.0,0.058,17.24,0.0389,0.0389,0.0191,,0.392,0.0431,0.0343,0.0004,False,True,False,RJ Barrett,0.0,0.0587
-401937104,CHA @ TOR,prop_pts,over,Moussa Diabate,1631217.0,17.5,draftkings,2000.0,21.0,0.0663,15.08,0.0445,0.0445,0.0218,,0.3922,0.0493,0.0343,0.0004,False,False,False,,,
-401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,19.5,draftkings,1140.0,12.4,0.1122,8.91,0.0754,0.0754,0.0368,,0.3911,0.0834,0.0341,0.0007,False,True,False,Giannis Antetokounmpo,0.0,0.1152
-401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,3.5,draftkings,219.0,3.19,0.4326,2.31,0.293,0.293,0.1397,,0.3801,0.3234,0.0317,0.0036,False,True,False,,,
-401937104,CHA @ TOR,prop_pa,over,Jamal Shead,1642347.0,14.5,draftkings,184.0,2.84,0.4811,2.08,0.3291,0.3291,0.152,,0.3662,0.3622,0.0287,0.0039,True,True,False,RJ Barrett,0.5769,0.3936
-401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,14.5,draftkings,930.0,10.3,0.1324,7.55,0.0907,0.0907,0.0417,,0.364,0.0998,0.0282,0.0008,False,True,False,RJ Barrett,0.1811,0.0904
-401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,11.5,draftkings,403.0,5.03,0.2708,3.69,0.1858,0.1858,0.085,,0.3619,0.2043,0.0277,0.0017,False,False,False,RJ Barrett,0.3485,0.2059
-401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,17.5,draftkings,583.0,6.83,0.1993,5.02,0.1368,0.1368,0.0624,,0.361,0.1504,0.0275,0.0012,False,True,False,Giannis Antetokounmpo,0.0,0.2029
-401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,12.5,draftkings,526.0,6.26,0.2154,4.64,0.1493,0.1493,0.0661,,0.3485,0.1637,0.0248,0.0012,False,False,False,,,
-401937104,CHA @ TOR,prop_pa,over,Scottie Barnes,1630567.0,44.5,draftkings,1200.0,13.0,0.1036,9.65,0.0719,0.0719,0.0317,,0.3466,0.0788,0.0244,0.0005,False,True,False,RJ Barrett,0.1372,0.0771
-401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,15.5,draftkings,1680.0,17.8,0.0756,13.23,0.0525,0.0525,0.0231,,0.345,0.0575,0.0241,0.0004,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,3.5,draftkings,177.0,2.77,0.483,2.07,0.3374,0.3374,0.1456,,0.3379,0.3691,0.0225,0.0032,False,True,False,RJ Barrett,0.0,0.4759
-401937105,BKN @ CHI,prop_pra,under,Buddy Hield,1627741.0,21.5,draftkings,-107.0,1.93,0.6884,1.45,0.4831,0.4831,0.2053,,0.3317,0.5278,0.0212,0.0057,True,True,True,Norman Powell,0.666,0.7861
-401937106,GSW @ NOP,prop_pra,over,Brandin Podziemski,1641764.0,39.5,draftkings,1460.0,15.6,0.0853,11.73,0.0599,0.0599,0.0253,,0.3299,0.0654,0.0208,0.0004,False,True,False,Stephen Curry,0.12,0.0572
-401937103,MIA @ IND,prop_fg3m,under,Klay Thompson,202691.0,3.5,draftkings,120.0,2.2,0.6028,1.66,0.4248,0.4248,0.178,,0.3262,0.4636,0.02,0.0042,True,True,True,Giannis Antetokounmpo,0.4901,0.5967
-401937104,CHA @ TOR,prop_pts,over,Moussa Diabate,1631217.0,11.5,draftkings,338.0,4.38,0.3027,3.3,0.2134,0.2134,0.0893,,0.3257,0.2328,0.0198,0.0015,False,False,False,Coby White,0.351,0.2615
-401937104,CHA @ TOR,prop_pra,over,Moussa Diabate,1631217.0,34.5,draftkings,2300.0,24.0,0.0551,18.13,0.0389,0.0389,0.0162,,0.3234,0.0425,0.0194,0.0002,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,11.5,draftkings,1620.0,17.2,0.0769,13.01,0.0543,0.0543,0.0225,,0.3222,0.0592,0.0191,0.0003,False,True,False,RJ Barrett,0.1004,0.0572
-401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,4.5,draftkings,620.0,7.2,0.1834,5.45,0.1298,0.1298,0.0536,,0.3208,0.1415,0.0188,0.0008,False,False,False,,,
-401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,5.5,draftkings,1300.0,14.0,0.0943,10.6,0.0668,0.0668,0.0276,,0.3204,0.0728,0.0187,0.0004,False,True,False,,,
-401937105,BKN @ CHI,prop_stl,over,Day'Ron Sharpe,1630549.0,2.5,draftkings,524.0,6.24,0.2116,4.73,0.1498,0.1498,0.0619,,0.3205,0.1633,0.0187,0.0009,False,True,False,,,
-401937105,BKN @ CHI,prop_pr,under,Buddy Hield,1627741.0,18.5,draftkings,-106.0,1.94,0.6787,1.47,0.4809,0.4809,0.1978,,0.3189,0.524,0.0184,0.0049,True,True,True,Norman Powell,0.6561,0.7711
-401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,12.5,draftkings,473.0,5.73,0.2286,4.37,0.1631,0.1631,0.0655,,0.3101,0.1774,0.0164,0.0009,False,False,False,Norman Powell,0.2418,0.1673
-401937105,BKN @ CHI,prop_fg3m,under,Buddy Hield,1627741.0,2.5,draftkings,119.0,2.19,0.5976,1.67,0.4267,0.4267,0.1709,,0.3089,0.464,0.0162,0.0034,True,True,True,Norman Powell,0.5737,0.6935
-401937105,BKN @ CHI,prop_pa,under,Buddy Hield,1627741.0,17.5,draftkings,-112.0,1.89,0.6903,1.45,0.4937,0.4937,0.1965,,0.3065,0.5366,0.0157,0.0044,True,True,True,Norman Powell,0.6671,0.78
-401937105,BKN @ CHI,prop_pra,over,Egor Demin,1642856.0,24.5,draftkings,750.0,8.5,0.1536,6.51,0.11,0.11,0.0436,,0.3052,0.1195,0.0154,0.0005,False,True,False,,,
-401937105,BKN @ CHI,prop_pts,under,Buddy Hield,1627741.0,14.5,draftkings,-107.0,1.93,0.6738,1.48,0.4831,0.4831,0.1907,,0.3035,0.5247,0.015,0.004,True,True,True,Norman Powell,0.6511,0.7634
-401937106,GSW @ NOP,prop_pa,under,Jeremiah Fears,1642847.0,23.5,draftkings,-115.0,1.87,0.6918,1.45,0.4999,0.4999,0.1919,,0.2934,0.5417,0.0128,0.0037,True,True,True,,,
-401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,16.5,draftkings,403.0,5.03,0.2566,3.9,0.1858,0.1858,0.0708,,0.2909,0.2012,0.0123,0.0008,False,False,False,Giannis Antetokounmpo,0.0,0.2624
-401937105,BKN @ CHI,prop_stl,over,Day'Ron Sharpe,1630549.0,3.5,draftkings,1400.0,15.0,0.0859,11.64,0.0623,0.0623,0.0236,,0.2889,0.0675,0.0118,0.0002,False,True,False,,,
-401937105,BKN @ CHI,prop_pra,over,Egor Demin,1642856.0,19.5,draftkings,273.0,3.73,0.3453,2.9,0.2506,0.2506,0.0947,,0.288,0.2712,0.0116,0.0011,False,True,False,,,
-401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,9.5,draftkings,215.0,3.15,0.4086,2.45,0.2967,0.2967,0.1119,,0.287,0.3211,0.0114,0.0013,False,True,False,RJ Barrett,0.494,0.333
-401937106,GSW @ NOP,prop_pra,over,Brandin Podziemski,1641764.0,34.5,draftkings,610.0,7.1,0.1812,5.52,0.1316,0.1316,0.0496,,0.2865,0.1424,0.0113,0.0005,False,True,False,Stephen Curry,0.2389,0.1294
-401937106,GSW @ NOP,prop_pra,under,Jeremiah Fears,1642847.0,27.5,draftkings,-106.0,1.94,0.6606,1.51,0.4809,0.4809,0.1797,,0.2839,0.5201,0.0107,0.0028,True,True,True,,,
-401937104,CHA @ TOR,prop_pr,over,Jamal Shead,1642347.0,14.5,draftkings,481.0,5.81,0.2206,4.53,0.1609,0.1609,0.0597,,0.2817,0.1739,0.0103,0.0005,False,True,False,RJ Barrett,0.2905,0.1638
-401937103,MIA @ IND,prop_pts,over,Davion Mitchell,1630558.0,24.5,draftkings,840.0,9.4,0.1361,7.35,0.0994,0.0994,0.0366,,0.279,0.1074,0.0097,0.0003,False,True,False,Giannis Antetokounmpo,0.2122,0.0965
-401937104,CHA @ TOR,prop_pra,over,Moussa Diabate,1631217.0,24.5,draftkings,293.0,3.93,0.3255,3.07,0.2378,0.2378,0.0877,,0.2794,0.2569,0.0097,0.0008,False,True,False,Coby White,0.3839,0.2781
-401937104,CHA @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,10.5,draftkings,980.0,10.8,0.1184,8.45,0.0865,0.0865,0.0319,,0.2787,0.0935,0.0096,0.0002,False,False,False,RJ Barrett,0.1523,0.093
-401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,11.5,draftkings,342.0,4.42,0.2891,3.46,0.2114,0.2114,0.0776,,0.2776,0.2284,0.0094,0.0007,False,True,False,,,
-401937106,GSW @ NOP,prop_pr,under,Charles Bassey,1629646.0,18.5,draftkings,-105.0,1.95,0.6524,1.53,0.4787,0.4787,0.1737,,0.2737,0.5166,0.0085,0.0022,True,True,True,Stephen Curry,0.5502,0.737
-401937103,MIA @ IND,prop_ra,over,Andrew Nembhard,1629614.0,8.5,draftkings,-143.0,1.7,0.745,1.34,0.5504,0.5504,0.1946,6.92,0.2659,0.5928,0.0073,0.0026,True,True,True,,,
-401937105,BKN @ CHI,prop_pa,over,Michael Porter Jr.,1629008.0,34.5,draftkings,660.0,7.6,0.1669,5.99,0.123,0.123,0.0439,,0.2681,0.1325,0.0073,0.0003,False,True,False,,,
-401937104,CHA @ TOR,prop_pa,over,Scottie Barnes,1630567.0,49.5,draftkings,2300.0,24.0,0.0527,18.96,0.0389,0.0389,0.0138,,0.266,0.042,0.0068,0.0001,False,True,False,,,
-401937103,MIA @ IND,prop_pra,over,Andrew Nembhard,1629614.0,39.5,draftkings,1380.0,14.8,0.0853,11.72,0.0631,0.0631,0.0222,,0.263,0.068,0.0062,0.0001,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,5.5,draftkings,128.0,2.28,0.5539,1.81,0.4099,0.4099,0.144,,0.2628,0.4413,0.0061,0.0012,False,True,False,RJ Barrett,0.5887,0.527
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,12.5,draftkings,1980.0,20.8,0.1136,8.8,0.0449,0.0449,0.0686,,1.3623,0.0599,0.2458,0.0031,False,False,False,,,
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,11.5,draftkings,1240.0,13.4,0.1666,6.0,0.0697,0.0697,0.0969,,1.2326,0.0909,0.2176,0.0044,False,True,False,,,
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,10.5,draftkings,780.0,8.8,0.2431,4.11,0.1062,0.1062,0.1369,,1.1389,0.136,0.1971,0.0063,False,False,False,,,
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,13.5,draftkings,2800.0,29.0,0.0735,13.6,0.0322,0.0322,0.0413,,1.1324,0.0412,0.1957,0.0017,False,True,False,,,
+401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,9.5,draftkings,1500.0,16.0,0.1237,8.08,0.0584,0.0584,0.0653,,0.9793,0.0726,0.1623,0.0027,False,True,False,,,
+401937103,MIA @ IND,prop_pa,over,Giannis Antetokounmpo,203507.0,54.5,draftkings,2000.0,21.0,0.0938,10.66,0.0445,0.0445,0.0493,,0.9702,0.0553,0.1603,0.002,False,True,False,Giannis Antetokounmpo,0.0,0.1031
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,9.5,draftkings,466.0,5.66,0.3367,2.97,0.1651,0.1651,0.1716,,0.9058,0.2025,0.1463,0.0078,True,True,False,,,
+401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,8.5,draftkings,850.0,9.5,0.1927,5.19,0.0984,0.0984,0.0944,,0.8311,0.1189,0.13,0.0038,False,False,False,RJ Barrett,0.2204,0.1713
+401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,6.5,draftkings,2000.0,21.0,0.085,11.77,0.0445,0.0445,0.0405,,0.7845,0.0533,0.1199,0.0015,False,False,False,,,
+401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,5.5,draftkings,1020.0,11.2,0.1581,6.33,0.0834,0.0834,0.0746,,0.7705,0.0997,0.1168,0.0029,False,True,False,,,
+401937103,MIA @ IND,prop_pa,over,Giannis Antetokounmpo,203507.0,49.5,draftkings,1020.0,11.2,0.1538,6.5,0.0834,0.0834,0.0704,,0.7228,0.0988,0.1064,0.0026,False,True,False,Giannis Antetokounmpo,0.0,0.1666
+401937104,CHA @ TOR,prop_pa,over,Jamal Shead,1642347.0,19.5,draftkings,680.0,7.8,0.2203,4.54,0.1198,0.1198,0.1005,,0.7186,0.1417,0.1055,0.0039,False,True,False,RJ Barrett,0.2857,0.154
+401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,9.5,draftkings,1320.0,14.2,0.1203,8.31,0.0658,0.0658,0.0545,,0.7084,0.0777,0.1033,0.002,False,True,False,RJ Barrett,0.1499,0.0856
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,8.5,draftkings,277.0,3.77,0.4447,2.25,0.2479,0.2479,0.1968,,0.6764,0.2908,0.0963,0.0087,True,False,False,,,
+401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,6.5,draftkings,1660.0,17.6,0.0936,10.68,0.0531,0.0531,0.0405,,0.648,0.0619,0.0901,0.0014,False,False,False,RJ Barrett,0.0,0.0937
+401937104,CHA @ TOR,prop_pa,over,Jamal Shead,1642347.0,24.5,draftkings,1900.0,20.0,0.0821,12.17,0.0467,0.0467,0.0354,,0.643,0.0545,0.089,0.0012,False,True,False,RJ Barrett,0.1099,0.0493
+401937104,CHA @ TOR,prop_pra,over,Jamal Shead,1642347.0,24.5,draftkings,1160.0,12.6,0.1297,7.71,0.0742,0.0742,0.0555,,0.6339,0.0863,0.087,0.0019,False,True,False,RJ Barrett,0.173,0.0819
+401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,5.5,draftkings,840.0,9.4,0.1735,5.77,0.0994,0.0994,0.074,,0.6305,0.1156,0.0863,0.0026,False,True,False,RJ Barrett,0.0,0.1737
+401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,7.5,draftkings,460.0,5.6,0.2907,3.44,0.1669,0.1669,0.1238,,0.6281,0.1939,0.0858,0.0047,False,True,False,RJ Barrett,0.3235,0.2616
+401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,4.5,draftkings,489.0,5.89,0.2738,3.65,0.1587,0.1587,0.1151,,0.6125,0.1838,0.0824,0.0042,False,False,False,,,
+401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,10.5,draftkings,2000.0,21.0,0.0743,13.46,0.0445,0.0445,0.0298,,0.5604,0.051,0.071,0.0009,False,False,False,RJ Barrett,0.0959,0.0512
+401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,8.5,draftkings,750.0,8.5,0.1805,5.54,0.11,0.11,0.0705,,0.5342,0.1253,0.0653,0.0022,False,False,False,RJ Barrett,0.2204,0.1377
+401937106,GSW @ NOP,prop_pa,over,Brandin Podziemski,1641764.0,34.5,draftkings,1900.0,20.0,0.0764,13.09,0.0467,0.0467,0.0297,,0.5279,0.0532,0.0639,0.0008,False,True,False,Stephen Curry,0.1035,0.0493
+401937106,GSW @ NOP,prop_pa,over,Brandin Podziemski,1641764.0,29.5,draftkings,800.0,9.0,0.1688,5.92,0.1038,0.1038,0.065,,0.5195,0.118,0.0621,0.0019,False,True,False,Stephen Curry,0.2153,0.1238
+401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,4.5,draftkings,398.0,4.98,0.3037,3.29,0.1877,0.1877,0.1161,,0.5126,0.213,0.0606,0.0038,False,False,False,RJ Barrett,0.0,0.3025
+401937104,CHA @ TOR,prop_pra,over,Jamal Shead,1642347.0,19.5,draftkings,385.0,4.85,0.3083,3.24,0.1927,0.1927,0.1156,,0.4955,0.2179,0.0569,0.0037,False,True,False,RJ Barrett,0.3871,0.2281
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,7.5,draftkings,159.0,2.59,0.5654,1.77,0.3608,0.3608,0.2046,,0.4644,0.4054,0.0501,0.0079,True,True,False,,,
+401937106,GSW @ NOP,prop_pra,over,Brandin Podziemski,1641764.0,39.5,draftkings,1520.0,16.2,0.09,11.11,0.0577,0.0577,0.0324,,0.4587,0.0647,0.0488,0.0008,False,True,False,Stephen Curry,0.1213,0.0587
+401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,15.5,draftkings,1760.0,18.6,0.078,12.82,0.0502,0.0502,0.0277,,0.4506,0.0563,0.0471,0.0007,False,True,False,,,
+401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,6.5,draftkings,248.0,3.48,0.4132,2.42,0.2686,0.2686,0.1446,,0.4379,0.3001,0.0443,0.0045,False,False,False,RJ Barrett,0.4514,0.3768
+401937104,CHA @ TOR,prop_pa,over,Scottie Barnes,1630567.0,49.5,draftkings,2400.0,25.0,0.0572,17.47,0.0374,0.0374,0.0199,,0.4309,0.0417,0.0428,0.0004,False,True,False,RJ Barrett,0.0766,0.035
+401937105,BKN @ CHI,prop_pts,over,Michael Porter Jr.,1629008.0,39.5,draftkings,2700.0,28.0,0.0509,19.65,0.0334,0.0334,0.0175,,0.4247,0.0372,0.0414,0.0004,False,True,False,,,
+401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,7.5,draftkings,431.0,5.31,0.2673,3.74,0.176,0.176,0.0913,,0.4194,0.1959,0.0403,0.0023,False,True,False,RJ Barrett,0.3104,0.2157
+401937104,CHA @ TOR,prop_pa,over,Scottie Barnes,1630567.0,44.5,draftkings,1240.0,13.4,0.1051,9.51,0.0697,0.0697,0.0354,,0.4085,0.0775,0.0379,0.0008,False,True,False,RJ Barrett,0.1397,0.0744
+401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,14.5,draftkings,1180.0,12.8,0.1098,9.11,0.073,0.073,0.0368,,0.4055,0.081,0.0372,0.0008,False,False,False,,,
+401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,14.5,draftkings,1140.0,12.4,0.1131,8.85,0.0754,0.0754,0.0377,,0.4019,0.0836,0.0364,0.0008,False,False,False,Norman Powell,0.1229,0.0807
+401937106,GSW @ NOP,prop_pra,over,Brandin Podziemski,1641764.0,34.5,draftkings,650.0,7.5,0.1865,5.36,0.1246,0.1246,0.0619,,0.3988,0.1381,0.0358,0.0014,False,True,False,Stephen Curry,0.2386,0.1349
+401937105,BKN @ CHI,prop_ast,over,Egor Demin,1642856.0,3.5,draftkings,219.0,3.19,0.4359,2.29,0.293,0.293,0.1429,,0.3905,0.3241,0.034,0.0039,False,True,False,,,
+401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,16.5,draftkings,2500.0,26.0,0.0535,18.71,0.0359,0.0359,0.0175,,0.39,0.0398,0.0339,0.0003,False,False,False,,,
+401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,11.5,draftkings,414.0,5.14,0.2701,3.7,0.1818,0.1818,0.0883,,0.3882,0.2011,0.0335,0.002,False,False,False,RJ Barrett,0.3383,0.2035
+401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,19.5,draftkings,1160.0,12.6,0.1098,9.11,0.0742,0.0742,0.0356,,0.3837,0.0819,0.0325,0.0007,False,True,False,Giannis Antetokounmpo,0.0,0.1095
+401937103,MIA @ IND,prop_pa,over,Giannis Antetokounmpo,203507.0,44.5,draftkings,468.0,5.68,0.2436,4.1,0.1645,0.1645,0.0791,,0.3839,0.1818,0.0325,0.0017,False,True,False,Giannis Antetokounmpo,0.0,0.265
+401937104,CHA @ TOR,prop_pa,over,Jamal Shead,1642347.0,14.5,draftkings,188.0,2.88,0.4803,2.08,0.3245,0.3245,0.1558,,0.3832,0.3585,0.0324,0.0043,True,True,False,RJ Barrett,0.5732,0.3936
+401937105,BKN @ CHI,prop_stl,over,Day'Ron Sharpe,1630549.0,2.5,draftkings,540.0,6.4,0.2158,4.63,0.146,0.146,0.0697,,0.3809,0.1612,0.0319,0.0015,False,True,False,,,
+401937105,BKN @ CHI,prop_stl,over,Day'Ron Sharpe,1630549.0,3.5,draftkings,1440.0,15.4,0.0896,11.16,0.0607,0.0607,0.0289,,0.3802,0.067,0.0317,0.0006,False,True,False,,,
+401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,14.5,draftkings,940.0,10.4,0.1321,7.57,0.0899,0.0899,0.0422,,0.3739,0.0991,0.0303,0.0008,False,True,False,RJ Barrett,0.1753,0.0909
+401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,15.5,draftkings,1720.0,18.2,0.0752,13.3,0.0514,0.0514,0.0239,,0.3688,0.0566,0.0292,0.0004,False,True,False,,,
+401937104,CHA @ TOR,prop_pra,over,RJ Barrett,1629628.0,44.5,draftkings,2600.0,27.0,0.0504,19.86,0.0346,0.0346,0.0157,,0.3598,0.038,0.0273,0.0003,False,True,False,RJ Barrett,0.0,0.0529
+401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,4.5,draftkings,620.0,7.2,0.1881,5.32,0.1298,0.1298,0.0583,,0.3543,0.1425,0.0261,0.0011,False,False,False,,,
+401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,13.5,draftkings,740.0,8.4,0.1609,6.22,0.1113,0.1113,0.0496,,0.3515,0.1221,0.0255,0.0009,False,True,False,Norman Powell,0.1721,0.1167
+401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,18.5,draftkings,810.0,9.1,0.1485,6.74,0.1027,0.1027,0.0458,,0.3509,0.1127,0.0253,0.0008,False,False,False,Giannis Antetokounmpo,0.0,0.1495
+401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,13.5,draftkings,770.0,8.7,0.1552,6.44,0.1074,0.1074,0.0478,,0.3504,0.1178,0.0252,0.0008,False,True,False,,,
+401937105,BKN @ CHI,prop_pra,over,Egor Demin,1642856.0,24.5,draftkings,750.0,8.5,0.1584,6.31,0.11,0.11,0.0485,,0.3464,0.1205,0.0244,0.0008,False,True,False,,,
+401937103,MIA @ IND,prop_pts,over,Davion Mitchell,1630558.0,24.5,draftkings,840.0,9.4,0.1431,6.99,0.0994,0.0994,0.0437,,0.3452,0.1089,0.0241,0.0007,False,True,False,Giannis Antetokounmpo,0.2188,0.1031
+401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,9.5,draftkings,227.0,3.27,0.411,2.43,0.2858,0.2858,0.1252,,0.3441,0.3131,0.0239,0.0026,False,True,False,RJ Barrett,0.4877,0.3293
+401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,17.5,draftkings,581.0,6.81,0.1974,5.07,0.1372,0.1372,0.0601,,0.344,0.1503,0.0238,0.001,False,True,False,Giannis Antetokounmpo,0.0,0.2002
+401937104,CHA @ TOR,prop_pra,over,Moussa Diabate,1631217.0,29.5,draftkings,800.0,9.0,0.1478,6.76,0.1038,0.1038,0.044,,0.3304,0.1134,0.0209,0.0007,False,True,False,Coby White,0.1858,0.1093
+401937105,BKN @ CHI,prop_pra,under,Buddy Hield,1627741.0,21.5,draftkings,-107.0,1.93,0.6856,1.46,0.4831,0.4831,0.2025,,0.3263,0.5272,0.02,0.0053,True,True,True,Norman Powell,0.6627,0.787
+401937105,BKN @ CHI,prop_pr,under,Buddy Hield,1627741.0,18.5,draftkings,-104.0,1.96,0.6749,1.48,0.4765,0.4765,0.1984,,0.3238,0.5197,0.0194,0.0051,True,True,True,Norman Powell,0.6522,0.7725
+401937103,MIA @ IND,prop_ast,over,Pascal Siakam,1627783.0,6.5,draftkings,930.0,10.3,0.1283,7.8,0.0907,0.0907,0.0375,,0.3211,0.0989,0.0189,0.0005,False,False,False,,,
+401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,11.5,draftkings,2800.0,29.0,0.0456,21.95,0.0322,0.0322,0.0133,,0.3211,0.0351,0.0188,0.0002,False,True,False,,,
+401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,5.5,draftkings,1280.0,13.8,0.0956,10.46,0.0677,0.0677,0.0279,,0.3193,0.0738,0.0184,0.0004,False,True,False,,,
+401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,3.5,draftkings,177.0,2.77,0.4761,2.1,0.3374,0.3374,0.1387,,0.3188,0.3676,0.0183,0.0026,False,True,False,RJ Barrett,0.0,0.4784
+401937105,BKN @ CHI,prop_fg3m,under,Buddy Hield,1627741.0,2.5,draftkings,119.0,2.19,0.6007,1.66,0.4267,0.4267,0.1739,,0.3154,0.4647,0.0176,0.0037,True,True,True,Norman Powell,0.5762,0.6972
+401937103,MIA @ IND,prop_ast,over,Pascal Siakam,1627783.0,5.5,draftkings,473.0,5.73,0.2285,4.38,0.1631,0.1631,0.0654,,0.3093,0.1774,0.0163,0.0009,False,True,False,,,
+401937105,BKN @ CHI,prop_pts,under,Buddy Hield,1627741.0,14.5,draftkings,-107.0,1.93,0.6728,1.49,0.4831,0.4831,0.1897,,0.3015,0.5244,0.0146,0.0039,True,True,True,Norman Powell,0.651,0.7658
+401937105,BKN @ CHI,prop_pa,under,Buddy Hield,1627741.0,17.5,draftkings,-112.0,1.89,0.6864,1.46,0.4937,0.4937,0.1926,,0.2992,0.5357,0.0141,0.0039,True,True,True,Norman Powell,0.6628,0.784
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,6.5,draftkings,-111.0,1.9,0.6821,1.47,0.4917,0.4917,0.1904,,0.2965,0.5332,0.0135,0.0037,True,True,True,,,
+401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,6.5,draftkings,-111.0,1.9,0.6821,1.47,0.4917,0.4917,0.1904,,0.2965,0.5332,0.0135,0.0037,True,True,True,,,
+401937103,MIA @ IND,prop_fg3m,under,Klay Thompson,202691.0,3.5,draftkings,116.0,2.16,0.5997,1.67,0.4327,0.4327,0.1671,,0.2955,0.4691,0.0133,0.0029,True,True,True,Giannis Antetokounmpo,0.4858,0.5959
+401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,12.5,draftkings,512.0,6.12,0.2114,4.73,0.1527,0.1527,0.0587,,0.2938,0.1655,0.0129,0.0006,False,False,False,,,
+401937106,GSW @ NOP,prop_pr,under,Charles Bassey,1629646.0,18.5,draftkings,-103.0,1.97,0.6554,1.53,0.4742,0.4742,0.1812,,0.2917,0.5137,0.0124,0.0032,True,True,True,Stephen Curry,0.5551,0.7351
+401937105,BKN @ CHI,prop_pra,over,Egor Demin,1642856.0,19.5,draftkings,268.0,3.68,0.3503,2.85,0.254,0.254,0.0963,,0.2891,0.275,0.0119,0.0011,False,True,False,,,
+401937106,GSW @ NOP,prop_pa,over,Brandin Podziemski,1641764.0,24.5,draftkings,290.0,3.9,0.3302,3.03,0.2396,0.2396,0.0906,,0.2879,0.2594,0.0116,0.001,False,True,False,Stephen Curry,0.4058,0.2672
+401937104,CHA @ TOR,prop_pr,over,Jamal Shead,1642347.0,14.5,draftkings,486.0,5.86,0.2194,4.56,0.1595,0.1595,0.0599,,0.2855,0.1725,0.0111,0.0006,False,True,False,RJ Barrett,0.2782,0.1575
+401937106,GSW @ NOP,prop_pa,under,Jalen Green,1630224.0,15.5,draftkings,-102.0,1.98,0.6464,1.55,0.4719,0.4719,0.1744,,0.28,0.5099,0.0099,0.0025,True,True,True,,,
+401937104,CHA @ TOR,moneyline,CHA,,,,betfair_ex_au,204.25,3.04,0.3546,2.82,0.3194,0.3319,0.0227,2.9,0.0787,0.3319,0.0097,0.0012,False,True,True,RJ Barrett,0.374,0.3328
+401937104,CHA @ TOR,prop_ast,over,RJ Barrett,1629628.0,7.5,draftkings,2700.0,28.0,0.0455,22.0,0.0334,0.0334,0.0121,,0.2727,0.036,0.0083,0.0001,False,True,False,RJ Barrett,0.0,0.0482
+401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,6.5,draftkings,243.0,3.43,0.3696,2.71,0.2725,0.2725,0.0971,,0.2677,0.2936,0.0072,0.0007,False,False,False,RJ Barrett,0.4313,0.3138
+401937103,MIA @ IND,prop_pts,over,Davion Mitchell,1630558.0,29.5,draftkings,2100.0,22.0,0.0576,17.36,0.0425,0.0425,0.0151,,0.2672,0.0458,0.0071,0.0001,False,True,False,Giannis Antetokounmpo,0.0969,0.0363
+401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,7.5,draftkings,118.0,2.18,0.5793,1.73,0.4287,0.4287,0.1506,,0.263,0.4615,0.0062,0.0013,True,False,False,RJ Barrett,0.6547,0.4996
+401937104,CHA @ TOR,prop_ast,over,Scottie Barnes,1630567.0,5.5,draftkings,127.0,2.27,0.556,1.8,0.4117,0.4117,0.1443,,0.2622,0.4432,0.006,0.0012,False,True,False,RJ Barrett,0.5949,0.5161
 401937106,GSW @ NOP,prop_pts,under,Jalen Green,1630224.0,12.5,draftkings,-101.0,1.99,0.6339,1.58,0.4696,0.4696,0.1643,,0.2615,0.5054,0.0059,0.0015,True,True,True,,,
-401937103,MIA @ IND,prop_ast,over,Andrew Nembhard,1629614.0,5.5,draftkings,-172.0,1.58,0.7959,1.26,0.591,0.591,0.2049,,0.2586,0.6356,0.0052,0.0022,True,True,False,,,
-401937103,MIA @ IND,prop_ast,over,Pascal Siakam,1627783.0,6.5,draftkings,860.0,9.6,0.1309,7.64,0.0974,0.0974,0.0335,,0.2565,0.1047,0.0048,0.0001,False,False,False,,,
-401937106,GSW @ NOP,prop_pa,under,Jalen Green,1630224.0,15.5,draftkings,-106.0,1.94,0.6464,1.55,0.4809,0.4809,0.1655,,0.2561,0.517,0.0047,0.0012,True,True,True,,,
-401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,3.5,draftkings,281.0,3.81,0.3293,3.04,0.2453,0.2453,0.084,,0.2548,0.2636,0.0044,0.0004,False,True,False,,,
-401937106,GSW @ NOP,prop_pra,under,Jalen Green,1630224.0,19.5,draftkings,-113.0,1.88,0.6651,1.5,0.4958,0.4958,0.1693,,0.2537,0.5327,0.0041,0.0012,True,True,True,,,
-401937106,GSW @ NOP,prop_pa,over,Brandin Podziemski,1641764.0,24.5,draftkings,281.0,3.81,0.328,3.05,0.2453,0.2453,0.0827,,0.2498,0.2633,0.0033,0.0003,False,True,False,Stephen Curry,0.4085,0.2607
-401937106,GSW @ NOP,prop_pts,under,Jeremiah Fears,1642847.0,17.5,draftkings,-122.0,1.82,0.6864,1.46,0.5136,0.5136,0.1728,,0.249,0.5513,0.0031,0.001,True,True,True,,,
-401937103,MIA @ IND,prop_pra,over,Andrew Nembhard,1629614.0,34.5,draftkings,575.0,6.75,0.1849,5.41,0.1385,0.1385,0.0464,,0.2478,0.1486,0.0029,0.0001,False,True,False,,,
-401937104,CHA @ TOR,prop_ast,over,Jamal Shead,1642347.0,6.5,draftkings,239.0,3.39,0.3677,2.72,0.2757,0.2757,0.092,,0.2464,0.2957,0.0026,0.0003,False,False,False,RJ Barrett,0.4332,0.3144
-401937104,CHA @ TOR,prop_pts,over,Jamal Shead,1642347.0,7.5,draftkings,114.0,2.14,0.5797,1.73,0.4367,0.4367,0.143,,0.2406,0.4679,0.0013,0.0003,False,False,False,RJ Barrett,0.6579,0.5038
-401937104,CHA @ TOR,prop_reb,over,Ryan Kalkbrenner,1641750.0,7.5,draftkings,910.0,10.1,0.1227,8.15,0.0925,0.0925,0.0302,,0.2396,0.0991,0.0011,0.0,False,True,False,Coby White,0.1512,0.0991
+401937106,GSW @ NOP,prop_pa,under,Jeremiah Fears,1642847.0,22.5,draftkings,-106.0,1.94,0.6484,1.54,0.4809,0.4809,0.1675,,0.2601,0.5174,0.0055,0.0015,True,True,True,,,
+401937103,MIA @ IND,prop_ast,over,Pascal Siakam,1627783.0,7.5,draftkings,1740.0,18.4,0.0684,14.62,0.0508,0.0508,0.0176,,0.2588,0.0546,0.0053,0.0001,False,True,False,,,
+401937103,MIA @ IND,prop_reb,over,Giannis Antetokounmpo,203507.0,16.5,draftkings,398.0,4.98,0.2524,3.96,0.1877,0.1877,0.0647,,0.2568,0.2018,0.0048,0.0003,False,False,False,Giannis Antetokounmpo,0.0,0.2578
+401937104,CHA @ TOR,prop_pa,over,Moussa Diabate,1631217.0,19.5,draftkings,1320.0,14.2,0.0884,11.31,0.0658,0.0658,0.0226,,0.2551,0.0707,0.0045,0.0001,False,True,False,Coby White,0.1151,0.0677
+401937105,BKN @ CHI,prop_reb,over,Egor Demin,1642856.0,3.5,draftkings,277.0,3.77,0.3328,3.0,0.2479,0.2479,0.0849,,0.2547,0.2664,0.0044,0.0004,False,True,False,,,
+401937104,CHA @ TOR,prop_pa,over,Moussa Diabate,1631217.0,14.5,draftkings,335.0,4.35,0.288,3.47,0.2148,0.2148,0.0732,,0.2529,0.2308,0.004,0.0003,False,True,False,Coby White,0.3429,0.2448
+401937103,MIA @ IND,prop_ra,over,Andrew Nembhard,1629614.0,9.5,draftkings,-108.0,1.93,0.6483,1.54,0.4858,0.4858,0.1625,6.88,0.2486,0.5212,0.0039,0.001,True,True,True,,,
+401937104,CHA @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,10.5,draftkings,980.0,10.8,0.1158,8.64,0.0865,0.0865,0.0292,,0.2504,0.0929,0.0034,0.0001,False,False,False,RJ Barrett,0.1541,0.0925
+401937106,GSW @ NOP,prop_pra,under,Jalen Green,1630224.0,19.5,draftkings,-114.0,1.88,0.6651,1.5,0.4979,0.4979,0.1672,,0.2485,0.5343,0.003,0.0009,True,True,True,,,
+401937105,BKN @ CHI,prop_reb,over,Day'Ron Sharpe,1630549.0,11.5,draftkings,336.0,4.36,0.2857,3.5,0.2144,0.2144,0.0714,,0.2457,0.2299,0.0024,0.0002,False,True,False,,,
+401937103,MIA @ IND,prop_pa,over,Andrew Nembhard,1629614.0,34.5,draftkings,1040.0,11.4,0.1091,9.17,0.082,0.082,0.0271,,0.2437,0.0879,0.002,0.0,False,True,False,,,
+401937105,BKN @ CHI,prop_ra,under,Buddy Hield,1627741.0,6.5,draftkings,102.0,2.02,0.6095,1.64,0.4637,0.4637,0.1459,6.77,0.2312,0.4955,0.0008,0.0002,False,True,True,Norman Powell,0.5889,0.7031
+401937106,GSW @ NOP,prop_pts,under,Charles Bassey,1629646.0,10.5,draftkings,-113.0,1.88,0.6567,1.52,0.4958,0.4958,0.1609,,0.2378,0.5309,0.0007,0.0002,True,True,True,Stephen Curry,0.5676,0.7219
+401937105,BKN @ CHI,prop_ast,over,Josh Giddey,1630581.0,12.5,draftkings,467.0,5.67,0.2178,4.59,0.1648,0.1648,0.053,,0.2352,0.1764,0.0001,0.0,False,False,False,Norman Powell,0.2324,0.1648

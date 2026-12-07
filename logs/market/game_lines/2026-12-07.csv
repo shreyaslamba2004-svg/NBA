@@ -1,0 +1,5 @@
+snapshot_utc,game_id,date,matchup,book,spread_home,total,over_price,under_price,ml_home,ml_away,spread_home_price,spread_away_price,spread_home_open,total_open
+2026-12-07T13:13Z,401937103,2026-12-07,MIA @ IND,Draft Kings,-1.5,236.5,-110.0,-110.0,-119,101,-110.0,-110.0,-1.5,237.5
+2026-12-07T13:13Z,401937104,2026-12-07,CHA @ TOR,Draft Kings,-6.5,208.5,-110.0,-110.0,-237,196,-104.0,-116.0,-6.5,210.5
+2026-12-07T13:13Z,401937105,2026-12-07,BKN @ CHI,Draft Kings,-3.5,230.5,-114.0,-106.0,-161,136,-108.0,-112.0,-2.5,233.5
+2026-12-07T13:13Z,401937106,2026-12-07,GSW @ NOP,Draft Kings,3.5,231.5,-110.0,-110.0,130,-155,-114.0,-106.0,3.5,228.5
