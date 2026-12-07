@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ IND,Davion Mitchell 16+ pts + Andrew Nembhard 4+ ast,2,0.5482,0.4321,2.31,2.43,2.28,-0.0153,1.0,2.10-2.50
-MIA @ IND,Davion Mitchell 16+ pts + Bobby Portis 1+ 3pm,2,0.4962,0.3956,2.53,2.65,2.48,-0.0171,1.002,2.10-2.50
-MIA @ IND,Andrew Wiggins 10+ pts + Andrew Nembhard 4+ ast,2,0.6181,0.4426,2.26,2.37,2.21,-0.0204,1.0,2.10-2.50
-MIA @ IND,Andrew Wiggins 10+ pts + Davion Mitchell 15+ pa,2,0.6238,0.4629,2.16,2.27,2.1,-0.029,1.003,1.85-2.10
-MIA @ IND,IND win + Aaron Nesmith 10+ pa,2,0.4268,0.4887,2.05,2.15,1.99,-0.0299,1.035,1.85-2.10
-MIA @ IND,Andrew Wiggins 10+ pts + Pelle Larsson 10+ pra,2,0.6257,0.4716,2.12,2.23,2.05,-0.0328,1.004,1.85-2.10
-MIA @ IND,Andrew Nembhard 6+ ast + Tyrese Haliburton 10+ pr,2,0.6881,0.5247,1.91,2.0,1.82,-0.0425,1.003,1.65-1.85
-MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 20+ pra,2,0.6976,0.5288,1.89,1.99,1.81,-0.0426,1.001,1.65-1.85
-MIA @ IND,Andrew Nembhard 6+ ast + Bobby Portis 4+ reb,2,0.7358,0.5617,1.78,1.87,1.7,-0.0444,1.002,1.65-1.85
-MIA @ IND,Bobby Portis 1+ 3pm + Davion Mitchell 20+ pra + Tyrese Haliburton 10+ pr,3,0.6617,0.5375,1.86,1.95,1.62,-0.1267,1.005,1.50-1.65
-MIA @ IND,Bobby Portis 1+ 3pm + Davion Mitchell 15+ pa + Aaron Nesmith 10+ pa,3,0.6602,0.546,1.83,1.92,1.59,-0.1313,1.005,1.50-1.65
-MIA @ IND,Bobby Portis 1+ 3pm + Tyrese Haliburton 10+ pr + Pelle Larsson 10+ pr,3,0.6393,0.5274,1.9,1.99,1.64,-0.1346,1.0,1.50-1.65
+MIA @ IND,Andrew Wiggins 10+ pts + Andrew Nembhard 4+ ast,2,0.6181,0.453,2.21,2.32,2.22,0.0056,1.0,2.10-2.50
+MIA @ IND,Andrew Wiggins 10+ pts + Davion Mitchell 20+ pra,2,0.5896,0.4468,2.24,2.35,2.24,0.0017,1.007,2.10-2.50
+MIA @ IND,Andrew Wiggins 10+ pts + Bobby Portis 1+ 3pm,2,0.5587,0.418,2.39,2.51,2.39,-0.0006,1.0,2.10-2.50
+MIA @ IND,Andrew Wiggins 10+ pts + Davion Mitchell 15+ pa,2,0.6238,0.4767,2.1,2.2,2.09,-0.005,1.003,1.85-2.10
+MIA @ IND,Andrew Wiggins 10+ pts + Andrew Nembhard 15+ pra,2,0.6233,0.4763,2.1,2.2,2.09,-0.0059,1.002,1.85-2.10
+MIA @ IND,Andrew Nembhard 6+ ast + Andrew Wiggins 10+ pra,2,0.7165,0.5163,1.94,2.03,1.89,-0.0259,1.002,1.85-2.10
+MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 20+ pra,2,0.6976,0.527,1.9,1.99,1.82,-0.0412,1.001,1.65-1.85
+MIA @ IND,Andrew Nembhard 6+ ast + Bobby Portis 4+ reb,2,0.7358,0.5582,1.79,1.88,1.72,-0.0421,1.002,1.65-1.85
+MIA @ IND,Andrew Nembhard 6+ ast + Davion Mitchell 15+ pa,2,0.7406,0.5642,1.77,1.86,1.69,-0.0445,1.001,1.65-1.85
+MIA @ IND,Andrew Wiggins 10+ pa + Bobby Portis 4+ reb,2,0.7285,0.5778,1.73,1.82,1.63,-0.0575,1.002,1.50-1.65
+MIA @ IND,Andrew Wiggins 10+ pa + Davion Mitchell 15+ pa,2,0.7336,0.5843,1.71,1.8,1.61,-0.0593,1.002,1.50-1.65
+MIA @ IND,Andrew Wiggins 10+ pa + Andrew Nembhard 15+ pra,2,0.733,0.5839,1.71,1.8,1.61,-0.0601,1.001,1.50-1.65
 CHA @ TOR,Jamal Shead 5+ ast + TOR win,2,0.4432,0.4125,2.42,2.55,2.4,-0.0111,1.036,2.10-2.50
 CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 15+ pr,2,0.6224,0.4534,2.21,2.32,2.16,-0.0196,1.006,2.10-2.50
 CHA @ TOR,Jamal Shead 14+ pra + Immanuel Quickley 20+ pra,2,0.6498,0.4733,2.11,2.22,2.07,-0.0196,1.006,1.85-2.10
@@ -35,15 +35,15 @@ BKN @ CHI,Isaac Okoro 3pm under 1.5 + Danny Wolf 10+ pra,2,0.6706,0.5356,1.87,1.
 BKN @ CHI,Danny Wolf 10+ pr + Nic Claxton 5+ pa + Noah Clowney 5+ pa,3,0.6859,0.5544,1.8,1.89,1.57,-0.1304,0.999,1.50-1.65
 BKN @ CHI,Danny Wolf 10+ pr + Noah Clowney 10+ pra + Day'Ron Sharpe 15+ pra,3,0.6633,0.554,1.81,1.9,1.56,-0.1331,1.006,1.50-1.65
 BKN @ CHI,Danny Wolf 10+ pr + Noah Clowney 10+ pra + Isaac Okoro 5+ pa,3,0.6541,0.5487,1.82,1.91,1.58,-0.1357,1.004,1.50-1.65
-GSW @ NOP,game over 234.5 + Brandin Podziemski 15+ pa,2,0.334,0.4129,2.42,2.54,2.42,-0.0027,1.066,2.10-2.50
-GSW @ NOP,game over 234.5 + Saddiq Bey 15+ pra,2,0.3231,0.4108,2.43,2.56,2.41,-0.0087,1.069,2.10-2.50
-GSW @ NOP,De'Anthony Melton 10+ pts + Brandin Podziemski 15+ pa,2,0.4995,0.3883,2.58,2.7,2.49,-0.0313,1.021,2.10-2.50
+GSW @ NOP,Charles Bassey reb under 7.5 + Draymond Green 5+ pr,2,0.5778,0.4248,2.35,2.47,2.27,-0.036,0.997,2.10-2.50
+GSW @ NOP,Charles Bassey reb under 7.5 + De'Anthony Melton 1+ 3pm,2,0.5296,0.3921,2.55,2.68,2.46,-0.0373,0.997,2.10-2.50
+GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 15+ pra,2,0.5824,0.4337,2.31,2.42,2.22,-0.039,0.997,2.10-2.50
+GSW @ NOP,De'Anthony Melton 9+ pts + Draymond Green 5+ pr,2,0.6284,0.4792,2.09,2.19,2.0,-0.0406,1.004,1.85-2.10
+GSW @ NOP,De'Anthony Melton 9+ pts + Brandin Podziemski 15+ pra,2,0.6348,0.4902,2.04,2.14,1.96,-0.0416,1.007,1.85-2.10
 GSW @ NOP,Charles Bassey pr under 18.5 + Draymond Green 5+ pr,2,0.6209,0.4679,2.14,2.24,2.04,-0.0451,0.997,1.85-2.10
-GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 10+ pa,2,0.599,0.4564,2.19,2.3,2.09,-0.0452,1.0,1.85-2.10
-GSW @ NOP,game over 234.5 + Brandin Podziemski 15+ pra,2,0.3698,0.4668,2.14,2.25,2.04,-0.0469,1.026,1.85-2.10
-GSW @ NOP,GSW win + Brandin Podziemski 15+ pra,2,0.5544,0.5172,1.93,2.03,1.83,-0.0558,1.012,1.65-1.85
-GSW @ NOP,Draymond Green ast under 6.5 + Saddiq Bey 10+ pra,2,0.6679,0.5334,1.87,1.97,1.76,-0.0613,1.0,1.65-1.85
-GSW @ NOP,Draymond Green ast under 6.5 + Brandin Podziemski 15+ pra,2,0.6554,0.5187,1.93,2.02,1.81,-0.0614,0.997,1.65-1.85
-GSW @ NOP,Brandin Podziemski 15+ pa + Saddiq Bey 15+ pra,2,0.6411,0.5718,1.75,1.84,1.59,-0.0935,1.003,1.50-1.65
-GSW @ NOP,Brandin Podziemski 15+ pa + Draymond Green 5+ pr + De'Anthony Melton 1+ 3pm,3,0.6524,0.5395,1.85,1.95,1.62,-0.1254,1.012,1.50-1.65
-GSW @ NOP,Brandin Podziemski 15+ pa + Draymond Green 5+ pr + Yaxel Lendeborg 1+ 3pm,3,0.6227,0.5273,1.9,1.99,1.64,-0.136,1.007,1.50-1.65
+GSW @ NOP,GSW win + Brandin Podziemski 15+ pra,2,0.5544,0.5143,1.94,2.04,1.84,-0.0563,1.012,1.65-1.85
+GSW @ NOP,De'Anthony Melton 12+ pa + Draymond Green 5+ pa,2,0.631,0.5091,1.96,2.06,1.85,-0.0583,1.006,1.65-1.85
+GSW @ NOP,Draymond Green ast under 6.5 + Brandin Podziemski 15+ pra,2,0.6554,0.5219,1.92,2.01,1.79,-0.0638,0.997,1.65-1.85
+GSW @ NOP,Saddiq Bey 15+ pra + Yaxel Lendeborg 1+ 3pm,2,0.6421,0.5954,1.68,1.76,1.5,-0.1062,1.001,1.50-1.65
+GSW @ NOP,Draymond Green 5+ pr + De'Anthony Melton 1+ 3pm + Saddiq Bey 15+ pra,3,0.6254,0.5292,1.89,1.98,1.63,-0.1372,1.005,1.50-1.65
+GSW @ NOP,Draymond Green 5+ pr + De'Anthony Melton 1+ 3pm + Yaxel Lendeborg 1+ 3pm,3,0.6506,0.5534,1.81,1.9,1.56,-0.1385,1.005,1.50-1.65

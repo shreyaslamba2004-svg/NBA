@@ -66,7 +66,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937104,CHA,1642275,Tidjane Salaun,,,1.0,,,
 401937104,CHA,203471,Dennis Schroder,,,1.0,,,
 401937104,CHA,905281370,Hannes Steinbach,Out,GLeague-OnAssignment,0.0,,,
-401937104,CHA,1629632,Coby White,Questionable,Injury/Illness-LowBackSoreness,0.55,White (back) is listed as questionable for Monday's game in Toronto.,,
+401937104,CHA,1629632,Coby White,Questionable,Injury/Illness-LowBackSoreness,0.55,,,
 401937104,CHA,1629684,Grant Williams,,,1.0,,,
 401937105,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
 401937105,CHI,1641824,Matas Buzelis,,,1.0,,,
