@@ -1,13 +1,12 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ IND,Andrew Nembhard 7+ ast + Davion Mitchell 10+ pts,2,0.5859,0.4059,2.46,2.59,2.43,-0.0137,1.001,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 25+ pra,2,0.6033,0.438,2.28,2.4,2.23,-0.0232,1.006,2.10-2.50
+MIA @ IND,Andrew Nembhard 7+ ast + Davion Mitchell 10+ pts,2,0.5859,0.4053,2.47,2.59,2.43,-0.0153,1.001,2.10-2.50
+MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 25+ pra,2,0.6033,0.4373,2.29,2.4,2.23,-0.0248,1.006,2.10-2.50
 MIA @ IND,Andrew Nembhard 10+ ra + Bam Adebayo 25+ pra,2,0.5736,0.4242,2.36,2.48,2.3,-0.0258,1.006,2.10-2.50
-MIA @ IND,Andrew Nembhard 7+ ast + Bam Adebayo 15+ pa,2,0.6216,0.4621,2.16,2.27,2.09,-0.0324,1.004,1.85-2.10
 MIA @ IND,Ivica Zubac pra under 25.5 + Andrew Nembhard 4+ ast,2,0.6279,0.4638,2.16,2.26,2.07,-0.0394,0.996,1.85-2.10
 MIA @ IND,Ivica Zubac pr under 23.5 + Andrew Nembhard 4+ ast,2,0.6216,0.461,2.17,2.28,2.08,-0.0413,0.996,1.85-2.10
-MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 25+ pra + Andrew Nembhard 10+ pts,3,0.6324,0.5162,1.94,2.03,1.69,-0.1253,1.008,1.65-1.85
-MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Bam Adebayo 6+ reb,3,0.6598,0.5402,1.85,1.94,1.61,-0.1289,1.004,1.50-1.65
-MIA @ IND,Davion Mitchell 10+ pts + Andrew Nembhard 10+ pts + Klay Thompson 10+ pr,3,0.6487,0.5399,1.85,1.94,1.61,-0.1315,1.006,1.50-1.65
+MIA @ IND,Ivica Zubac pa under 14.5 + Andrew Nembhard 4+ ast,2,0.6197,0.4635,2.16,2.27,2.06,-0.0437,0.997,1.85-2.10
+MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 25+ pra + Andrew Nembhard 10+ pts,3,0.6324,0.5174,1.93,2.03,1.69,-0.1259,1.008,1.65-1.85
+MIA @ IND,Davion Mitchell 10+ pts + Bam Adebayo 6+ reb + Andrew Nembhard 10+ pts,3,0.6598,0.5404,1.85,1.94,1.61,-0.129,1.004,1.50-1.65
 CHA @ TOR,Ja'Kobe Walter reb under 3.5 + Jamal Shead 5+ pr,2,0.5513,0.3989,2.51,2.63,2.43,-0.0314,0.998,2.10-2.50
 CHA @ TOR,Naz Reid 3pm under 2.5 + TOR win,2,0.4589,0.4306,2.32,2.44,2.25,-0.0333,1.043,2.10-2.50
 CHA @ TOR,Jamal Shead 10+ pa + TOR win,2,0.5243,0.4705,2.13,2.23,2.05,-0.0338,1.027,1.85-2.10
@@ -20,27 +19,27 @@ CHA @ TOR,Jamal Shead 5+ pr + Naz Reid 3pm under 2.5,2,0.619,0.5082,1.97,2.07,1.
 CHA @ TOR,Naz Reid 3pm under 2.5 + Jamal Shead 5+ pa,2,0.6631,0.5709,1.75,1.84,1.6,-0.0855,1.0,1.50-1.65
 CHA @ TOR,TOR win + Immanuel Quickley 1+ 3pm,2,0.5967,0.6028,1.66,1.74,1.51,-0.0902,1.004,1.50-1.65
 CHA @ TOR,Jamal Shead 10+ pra + Ryan Kalkbrenner 5+ pr,2,0.6844,0.6004,1.67,1.75,1.51,-0.091,1.0,1.50-1.65
-BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Noah Clowney 5+ pa,2,0.6314,0.4615,2.17,2.27,2.09,-0.0354,0.996,1.85-2.10
+BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Noah Clowney 5+ pa,2,0.6314,0.4611,2.17,2.28,2.09,-0.0353,0.996,1.85-2.10
+BKN @ CHI,Noah Clowney 9+ pts + Danny Wolf 10+ pr,2,0.5042,0.388,2.58,2.71,2.47,-0.0401,1.01,2.10-2.50
 BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Matas Buzelis 1+ 3pm,2,0.6133,0.4645,2.15,2.26,2.06,-0.0418,1.001,1.85-2.10
-BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Day'Ron Sharpe 6+ reb,2,0.5772,0.4309,2.32,2.44,2.22,-0.0431,0.995,2.10-2.50
-BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Julius Randle 4+ reb,2,0.5736,0.4319,2.32,2.43,2.22,-0.0433,0.997,2.10-2.50
-BKN @ CHI,Noah Clowney 9+ pts + Danny Wolf 10+ pr,2,0.5042,0.3922,2.55,2.68,2.44,-0.0438,1.01,2.10-2.50
-BKN @ CHI,Mikel Brown Jr. pa under 21.5 + Noah Clowney 5+ pa,2,0.6383,0.4772,2.1,2.2,2.0,-0.0442,0.996,1.85-2.10
+BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Day'Ron Sharpe 6+ reb,2,0.5772,0.431,2.32,2.44,2.22,-0.0432,0.995,2.10-2.50
+BKN @ CHI,Mikel Brown Jr. pts under 16.5 + Julius Randle 4+ reb,2,0.5736,0.432,2.31,2.43,2.21,-0.0434,0.997,2.10-2.50
+BKN @ CHI,Mikel Brown Jr. pa under 21.5 + Noah Clowney 5+ pa,2,0.6383,0.4768,2.1,2.2,2.0,-0.044,0.996,1.85-2.10
 BKN @ CHI,Mikel Brown Jr. pr under 19.5 + Michael Porter Jr. 1+ 3pm,2,0.6409,0.5099,1.96,2.06,1.84,-0.062,0.997,1.65-1.85
-BKN @ CHI,Isaac Okoro pts under 9.5 + Day'Ron Sharpe 4+ reb,2,0.6327,0.5126,1.95,2.05,1.82,-0.0656,1.001,1.65-1.85
 BKN @ CHI,CHI win + Matas Buzelis 1+ 3pm,2,0.6551,0.5103,1.96,2.06,1.83,-0.0668,1.004,1.65-1.85
-BKN @ CHI,Noah Clowney 5+ pa + Day'Ron Sharpe 6+ reb + Danny Wolf 10+ pr,3,0.6729,0.5502,1.82,1.91,1.58,-0.1284,1.005,1.50-1.65
-BKN @ CHI,Noah Clowney 5+ pa + Danny Wolf 10+ pr + Julius Randle 4+ reb,3,0.6676,0.5506,1.82,1.91,1.58,-0.1299,1.006,1.50-1.65
-BKN @ CHI,Day'Ron Sharpe 6+ reb + Danny Wolf 10+ pr + Matas Buzelis 1+ 3pm,3,0.6515,0.552,1.81,1.9,1.56,-0.1369,1.006,1.50-1.65
-GSW @ NOP,Jalen Green pa under 16.5 + De'Anthony Melton 1+ 3pm,2,0.6056,0.4433,2.26,2.37,2.18,-0.0332,0.999,2.10-2.50
-GSW @ NOP,Jalen Green pra under 19.5 + De'Anthony Melton 1+ 3pm,2,0.5775,0.4276,2.34,2.46,2.25,-0.0376,0.999,2.10-2.50
-GSW @ NOP,Jalen Green pts under 13.5 + De'Anthony Melton 1+ 3pm,2,0.6019,0.4461,2.24,2.35,2.16,-0.0377,0.999,2.10-2.50
-GSW @ NOP,Jalen Green pa under 16.5 + Brandin Podziemski 15+ pra,2,0.6565,0.4954,2.02,2.12,1.93,-0.0426,0.999,1.85-2.10
-GSW @ NOP,Jalen Green pts under 13.5 + Brandin Podziemski 15+ pra,2,0.6525,0.4986,2.01,2.11,1.91,-0.0469,0.999,1.85-2.10
-GSW @ NOP,Jalen Green pa under 16.5 + Brandin Podziemski 1+ 3pm,2,0.6435,0.4909,2.04,2.14,1.94,-0.0474,0.997,1.85-2.10
-GSW @ NOP,Charles Bassey pr under 19.5 + Brandin Podziemski 10+ pa,2,0.673,0.516,1.94,2.04,1.84,-0.0493,0.998,1.65-1.85
-GSW @ NOP,Charles Bassey pr under 19.5 + Saddiq Bey 10+ pra,2,0.6629,0.5156,1.94,2.04,1.84,-0.0537,0.998,1.65-1.85
-GSW @ NOP,Charles Bassey pr under 19.5 + Yaxel Lendeborg 15+ pr,2,0.6573,0.5144,1.94,2.04,1.84,-0.0559,0.997,1.65-1.85
-GSW @ NOP,De'Anthony Melton 1+ 3pm + Brandin Podziemski 15+ pa + Yaxel Lendeborg 20+ pra,3,0.6445,0.5438,1.84,1.93,1.6,-0.1292,1.013,1.50-1.65
-GSW @ NOP,De'Anthony Melton 1+ 3pm + Brandin Podziemski 15+ pa + Yaxel Lendeborg 15+ pr,3,0.673,0.5635,1.77,1.86,1.54,-0.1307,1.009,1.50-1.65
-GSW @ NOP,De'Anthony Melton 1+ 3pm + Brandin Podziemski 15+ pa + Yaxel Lendeborg 4+ reb,3,0.6563,0.5474,1.83,1.92,1.59,-0.131,1.008,1.50-1.65
+BKN @ CHI,Isaac Okoro pts under 9.5 + Michael Porter Jr. 1+ 3pm,2,0.6278,0.5131,1.95,2.05,1.81,-0.069,1.0,1.65-1.85
+BKN @ CHI,Noah Clowney 5+ pa + Day'Ron Sharpe 6+ reb + Danny Wolf 10+ pr,3,0.6729,0.5499,1.82,1.91,1.59,-0.1283,1.005,1.50-1.65
+BKN @ CHI,Noah Clowney 5+ pa + Danny Wolf 10+ pr + Julius Randle 4+ reb,3,0.6676,0.5503,1.82,1.91,1.58,-0.1298,1.006,1.50-1.65
+BKN @ CHI,Noah Clowney 5+ pa + Day'Ron Sharpe 6+ reb + Julius Randle 4+ reb,3,0.6877,0.5658,1.77,1.86,1.54,-0.1312,1.004,1.50-1.65
+GSW @ NOP,Jalen Green pa under 16.5 + De'Anthony Melton 1+ 3pm,2,0.6056,0.443,2.26,2.37,2.18,-0.0329,0.999,2.10-2.50
+GSW @ NOP,Jalen Green pra under 19.5 + De'Anthony Melton 1+ 3pm,2,0.5775,0.426,2.35,2.47,2.26,-0.0362,0.999,2.10-2.50
+GSW @ NOP,Jalen Green pts under 13.5 + De'Anthony Melton 1+ 3pm,2,0.6019,0.4446,2.25,2.36,2.17,-0.0365,0.999,2.10-2.50
+GSW @ NOP,Jalen Green pa under 16.5 + Brandin Podziemski 15+ pra,2,0.6565,0.4959,2.02,2.12,1.93,-0.0429,0.999,1.85-2.10
+GSW @ NOP,Jalen Green pts under 13.5 + Brandin Podziemski 15+ pra,2,0.6525,0.4978,2.01,2.11,1.92,-0.0463,0.999,1.85-2.10
+GSW @ NOP,Jalen Green pa under 16.5 + Brandin Podziemski 1+ 3pm,2,0.6435,0.4894,2.04,2.15,1.95,-0.0465,0.997,1.85-2.10
+GSW @ NOP,Charles Bassey reb under 8.5 + Brandin Podziemski 15+ pra,2,0.6473,0.5211,1.92,2.01,1.79,-0.0668,0.997,1.65-1.85
+GSW @ NOP,Charles Bassey reb under 8.5 + Brandin Podziemski 10+ pa,2,0.6617,0.5333,1.88,1.97,1.75,-0.0673,0.997,1.65-1.85
+GSW @ NOP,Charles Bassey reb under 8.5 + Brandin Podziemski 1+ 3pm,2,0.6366,0.5161,1.94,2.03,1.81,-0.0673,0.999,1.65-1.85
+GSW @ NOP,De'Anthony Melton 1+ 3pm + Brandin Podziemski 15+ pa + Yaxel Lendeborg 4+ reb,3,0.6563,0.55,1.82,1.91,1.58,-0.1323,1.008,1.50-1.65
+GSW @ NOP,De'Anthony Melton 1+ 3pm + Brandin Podziemski 15+ pa + Yaxel Lendeborg 15+ pr,3,0.673,0.5676,1.76,1.85,1.53,-0.1325,1.009,1.50-1.65
+GSW @ NOP,De'Anthony Melton 1+ 3pm + Brandin Podziemski 1+ 3pm + Yaxel Lendeborg 1+ 3pm,3,0.6659,0.5694,1.76,1.84,1.51,-0.1427,1.002,1.50-1.65
