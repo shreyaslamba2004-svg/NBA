@@ -35,25 +35,25 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937104,CHA,1629632,Coby White,Starting,Injury/Illness-LowBackSoreness,1.0,,,1.0
 401937104,CHA,1629684,Grant Williams,,,1.0,,,
 401937105,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
-401937105,CHI,1641824,Matas Buzelis,,,1.0,,,
+401937105,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
 401937105,CHI,1629651,Nic Claxton,,,1.0,,,
 401937105,CHI,1628380,Zach Collins,,,1.0,,,
 401937105,CHI,1642855,Noa Essengue,,,1.0,,,
 401937105,CHI,1630581,Josh Giddey,Out,,0.0,"Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",,
 401937105,CHI,1641722,Jordan Hawkins,,,1.0,,,
-401937105,CHI,1627741,Buddy Hield,,,1.0,,,
-401937105,CHI,1630200,Tre Jones,,,1.0,,,
+401937105,CHI,1627741,Buddy Hield,Starting,,1.0,,,1.0
+401937105,CHI,1630200,Tre Jones,Starting,,1.0,,,1.0
 401937105,CHI,1631159,Leonard Miller,,,1.0,,,
-401937105,CHI,1630171,Isaac Okoro,,,1.0,,,
+401937105,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
 401937105,CHI,1626181,Norman Powell,Out,Injury/Illness-RightHamstringStrain,0.0,Powell (hamstring) has been ruled out for Monday's game against Brooklyn.,,
 401937105,CHI,1631115,Orlando Robinson,,,1.0,,,
 401937105,CHI,904898010,Jaylin Sellers,Available,-,1.0,,,
-401937105,CHI,1630188,Jalen Smith,,,1.0,,,
+401937105,CHI,1630188,Jalen Smith,Starting,,1.0,,,1.0
 401937105,CHI,904848625,Dailyn Swain,,,1.0,,,
 401937105,CHI,1630172,Patrick Williams,,,1.0,,,
 401937105,CHI,905095151,Caleb Wilson,Out,,0.0,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",,
 401937105,BKN,905105626,Tyler Bilodeau,,,1.0,,,
-401937105,BKN,905101761,Mikel Brown Jr.,,,1.0,,,
+401937105,BKN,905101761,Mikel Brown Jr.,Starting,,1.0,,,1.0
 401937105,BKN,1641730,Noah Clowney,,,1.0,,,
 401937105,BKN,1642856,Egor Demin,Available,Injury/Illness-BackStiffness,1.0,,,
 401937105,BKN,1631165,Keon Ellis,,,1.0,,,
@@ -62,14 +62,14 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937105,BKN,1629611,Terance Mann,,,1.0,,,
 401937105,BKN,1631169,Josh Minott,,,1.0,,,
 401937105,BKN,1641761,Grant Nelson,,,1.0,,,
-401937105,BKN,1629008,Michael Porter Jr.,,,1.0,,,
+401937105,BKN,1629008,Michael Porter Jr.,Starting,,1.0,,,1.0
 401937105,BKN,1642962,Drake Powell,Out,GLeague-OnAssignment,0.0,,,
-401937105,BKN,203944,Julius Randle,,,1.0,,,
+401937105,BKN,203944,Julius Randle,Starting,,1.0,,,1.0
 401937105,BKN,1642879,Ben Saraf,Out,GLeague-OnAssignment,0.0,,,
-401937105,BKN,1630549,Day'Ron Sharpe,,,1.0,,,
+401937105,BKN,1630549,Day'Ron Sharpe,Starting,,1.0,,,1.0
 401937105,BKN,1642849,Nolan Traore,Out,Injury/Illness-RightHamstringStrain,0.0,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,
 401937105,BKN,1629021,Moritz Wagner,Out,,0.0,Wagner (knee) has been ruled out for Monday's game against the Bulls.,,
-401937105,BKN,1642874,Danny Wolf,,,1.0,,,
+401937105,BKN,1642874,Danny Wolf,Starting,,1.0,,,1.0
 401937106,NOP,1630180,Saddiq Bey,,,1.0,,,
 401937106,NOP,904712862,Malik Dia,Out,GLeague-Two-Way,0.0,,,
 401937106,NOP,1642847,Jeremiah Fears,,,1.0,,,
