@@ -11,30 +11,30 @@ MIA @ IND,Andrew Nembhard 6+ ast + Tyrese Haliburton 15+ pra,2,0.6909,0.5291,1.8
 MIA @ IND,Andrew Wiggins 10+ pa + Davion Mitchell 15+ pa,2,0.7336,0.5789,1.73,1.81,1.63,-0.0565,1.002,1.50-1.65
 MIA @ IND,Andrew Wiggins 10+ pa + Bobby Portis 4+ reb,2,0.7285,0.5778,1.73,1.82,1.63,-0.0574,1.002,1.50-1.65
 MIA @ IND,Andrew Wiggins 10+ pra + Andrew Nembhard 4+ ast + Bobby Portis 1+ 3pm,3,0.7238,0.5465,1.83,1.92,1.63,-0.1114,0.998,1.50-1.65
-CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 10+ pts,2,0.6772,0.4989,2.0,2.1,2.03,0.0117,1.005,1.85-2.10
-CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 20+ pra,2,0.6569,0.4875,2.05,2.15,2.08,0.0115,1.007,1.85-2.10
-CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 15+ pa,2,0.6921,0.5135,1.95,2.04,1.97,0.0101,1.006,1.85-2.10
+CHA @ TOR,Jamal Shead 7+ pts + Christian Anderson 5+ pra,2,0.6371,0.4654,2.15,2.26,2.17,0.0105,1.002,2.10-2.50
+CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 10+ pts,2,0.6772,0.5012,2.0,2.09,2.02,0.0103,1.005,1.85-2.10
+CHA @ TOR,Jamal Shead 7+ pts + Immanuel Quickley 15+ pr,2,0.6286,0.4676,2.14,2.25,2.16,0.0087,1.005,2.10-2.50
 CHA @ TOR,Jamal Shead 7+ pts + Grayson Allen 10+ pr,2,0.608,0.4485,2.23,2.34,2.25,0.0076,1.002,2.10-2.50
-CHA @ TOR,Jamal Shead 7+ pts + Naz Reid 1+ 3pm,2,0.6353,0.4712,2.12,2.23,2.13,0.005,1.001,2.10-2.50
-CHA @ TOR,Jakob Poeltl 10+ pts + Jamal Shead 10+ pra,2,0.5595,0.4224,2.37,2.49,2.35,-0.0068,1.005,2.10-2.50
-CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 10+ pts,2,0.6325,0.5192,1.93,2.02,1.79,-0.071,1.004,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 20+ pra,2,0.6135,0.5073,1.97,2.07,1.83,-0.0714,1.006,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 4+ ast,2,0.6321,0.5219,1.92,2.01,1.78,-0.0731,1.004,1.65-1.85
-CHA @ TOR,Jamal Shead 5+ pr + Immanuel Quickley 10+ pts + Grayson Allen 10+ pr,3,0.6954,0.5641,1.77,1.86,1.55,-0.1262,1.003,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Grayson Allen 10+ pr + Immanuel Quickley 4+ ast,3,0.6956,0.5676,1.76,1.85,1.54,-0.1272,1.004,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Naz Reid 15+ pra + Grayson Allen 10+ pr,3,0.7066,0.573,1.75,1.83,1.52,-0.1273,1.002,1.50-1.65
-BKN @ CHI,Tre Jones pa under 25.5 + Egor Demin 10+ pra,2,0.6671,0.4414,2.27,2.38,2.29,0.0106,1.0,2.10-2.50
-BKN @ CHI,Tre Jones pa under 25.5 + Noah Clowney 5+ pa,2,0.7203,0.476,2.1,2.21,2.12,0.0094,0.998,2.10-2.50
-BKN @ CHI,Tre Jones pa under 25.5 + Noah Clowney 10+ pra,2,0.6553,0.4326,2.31,2.43,2.33,0.0085,0.997,2.10-2.50
-BKN @ CHI,Tre Jones pa under 25.5 + Day'Ron Sharpe 15+ pra,2,0.7046,0.4825,2.07,2.18,2.07,0.0001,1.0,1.85-2.10
-BKN @ CHI,Tre Jones pra under 29.5 + Noah Clowney 5+ pa,2,0.7348,0.4987,2.01,2.11,2.0,-0.0016,0.999,1.85-2.10
-BKN @ CHI,Tre Jones ast under 8.5 + Noah Clowney 5+ pa,2,0.7564,0.5162,1.94,2.03,1.93,-0.0021,1.001,1.85-2.10
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.6842,0.5341,1.87,1.97,1.77,-0.0553,1.0,1.65-1.85
-BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6544,0.5132,1.95,2.05,1.84,-0.0573,0.998,1.65-1.85
-BKN @ CHI,Egor Demin 5+ ra + Danny Wolf 10+ pra,2,0.6321,0.511,1.96,2.05,1.84,-0.0598,1.005,1.65-1.85
-BKN @ CHI,Noah Clowney 10+ pra + Nic Claxton 10+ pra,2,0.7014,0.6063,1.65,1.73,1.51,-0.0859,1.001,1.50-1.65
-BKN @ CHI,Noah Clowney 5+ pa + Egor Demin 10+ pra + Nic Claxton 10+ pra,3,0.6719,0.539,1.86,1.95,1.62,-0.125,1.003,1.50-1.65
-BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Nic Claxton 5+ pa,3,0.6628,0.5373,1.86,1.95,1.62,-0.1273,1.003,1.50-1.65
+CHA @ TOR,Jamal Shead 7+ pts + Jakob Poeltl 4+ reb,2,0.6727,0.4981,2.01,2.11,2.02,0.0064,1.002,1.85-2.10
+CHA @ TOR,Jamal Shead 7+ pts + Ja'Kobe Walter 1+ 3pm,2,0.665,0.4932,2.03,2.13,2.04,0.0059,1.002,1.85-2.10
+CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 10+ pts,2,0.6325,0.5222,1.92,2.01,1.79,-0.0667,1.004,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ ast + Immanuel Quickley 1+ 3pm,2,0.654,0.5414,1.85,1.94,1.72,-0.0691,1.003,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ ast + Jakob Poeltl 4+ reb,2,0.6286,0.5192,1.93,2.02,1.79,-0.0697,1.001,1.65-1.85
+CHA @ TOR,Jamal Shead 5+ pr + Christian Anderson 5+ pra + Naz Reid 1+ 3pm,3,0.6873,0.5528,1.81,1.9,1.59,-0.1232,1.004,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Christian Anderson 5+ pra + Immanuel Quickley 15+ pr,3,0.6765,0.5488,1.82,1.91,1.59,-0.1262,1.003,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Christian Anderson 5+ pra + Ja'Kobe Walter 1+ 3pm,3,0.717,0.58,1.72,1.81,1.51,-0.1269,1.002,1.50-1.65
+BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 5+ pa,2,0.7045,0.4576,2.19,2.29,2.23,0.02,1.0,2.10-2.50
+BKN @ CHI,Tre Jones ra under 11.5 + Egor Demin 10+ pra,2,0.6504,0.4214,2.37,2.49,2.42,0.0193,0.998,2.10-2.50
+BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 10+ pra,2,0.6398,0.4142,2.41,2.54,2.46,0.0182,0.997,2.10-2.50
+BKN @ CHI,Tre Jones ra under 11.5 + Nic Claxton 5+ pr,2,0.7115,0.4796,2.09,2.19,2.1,0.006,0.998,1.85-2.10
+BKN @ CHI,Tre Jones ast under 8.5 + Noah Clowney 5+ pa,2,0.7564,0.5156,1.94,2.04,1.94,-0.0018,1.001,1.85-2.10
+BKN @ CHI,Tre Jones pra under 28.5 + Day'Ron Sharpe 15+ pra,2,0.6887,0.4773,2.1,2.2,2.08,-0.0051,1.0,1.85-2.10
+BKN @ CHI,Tre Jones ast under 8.5 + Nic Claxton 5+ pr,2,0.764,0.5404,1.85,1.94,1.82,-0.0153,0.999,1.65-1.85
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.6842,0.5334,1.87,1.97,1.77,-0.055,1.0,1.65-1.85
+BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6544,0.5113,1.96,2.05,1.85,-0.0566,0.998,1.65-1.85
+BKN @ CHI,Egor Demin 10+ pra + Noah Clowney 5+ pa + Nic Claxton 10+ pra,3,0.6719,0.5402,1.85,1.94,1.62,-0.1257,1.003,1.50-1.65
+BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Nic Claxton 5+ pa,3,0.6628,0.5352,1.87,1.96,1.63,-0.1261,1.003,1.50-1.65
+BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Danny Wolf 10+ pra,3,0.6781,0.5509,1.82,1.91,1.58,-0.1287,1.002,1.50-1.65
 GSW @ NOP,game over 234.5 + Saddiq Bey 15+ pra,2,0.3231,0.4085,2.45,2.57,2.44,-0.0041,1.069,2.10-2.50
 GSW @ NOP,Charles Bassey reb under 7.5 + Draymond Green 5+ pr,2,0.5778,0.4248,2.35,2.47,2.27,-0.036,0.997,2.10-2.50
 GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 10+ pa,2,0.599,0.4465,2.24,2.35,2.16,-0.0373,1.0,2.10-2.50
