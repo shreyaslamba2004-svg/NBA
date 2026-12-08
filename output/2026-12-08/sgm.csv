@@ -1,13 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Cam Spencer 4+ ast,2,0.6807,0.4693,2.13,2.24,2.11,-0.0102,1.001,2.10-2.50
-SAS @ MEM,Cam Spencer 6+ ast + Kris Murray 5+ pa,2,0.542,0.4063,2.46,2.58,2.4,-0.0236,1.016,2.10-2.50
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Jaylen Wells 10+ pra,2,0.6735,0.4835,2.07,2.17,2.02,-0.0241,1.0,1.85-2.10
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pa,2,0.7018,0.505,1.98,2.08,1.93,-0.0248,1.0,1.85-2.10
-SAS @ MEM,Cam Spencer 6+ ast + Isaiah Stewart 5+ pa,2,0.5721,0.4243,2.36,2.47,2.3,-0.0248,1.012,2.10-2.50
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Victor Wembanyama 2+ blk,2,0.7066,0.5072,1.97,2.07,1.92,-0.026,0.998,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pr,2,0.6728,0.5131,1.95,2.05,1.86,-0.0445,1.002,1.85-2.10
+BOS @ ATL,ATL +4.5 + Onyeka Okongwu 15+ pr,2,0.421,0.4203,2.38,2.5,2.27,-0.0455,1.028,2.10-2.50
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pa,2,0.6372,0.4843,2.06,2.17,1.97,-0.0465,0.998,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.6611,0.5074,1.97,2.07,1.88,-0.0476,1.0,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.5853,0.4474,2.24,2.35,2.13,-0.0481,0.998,2.10-2.50
+BOS @ ATL,Aaron Wiggins 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.5819,0.4438,2.25,2.37,2.14,-0.0489,0.997,2.10-2.50
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6581,0.5299,1.89,1.98,1.76,-0.0665,0.998,1.65-1.85
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6472,0.5244,1.91,2.0,1.78,-0.0688,0.998,1.65-1.85
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Onyeka Okongwu 10+ pr,2,0.6647,0.5391,1.85,1.95,1.73,-0.0689,0.998,1.65-1.85
+BOS @ ATL,Sam Hauser 5+ pr + Dyson Daniels 10+ pa + Onyeka Okongwu 15+ pr,3,0.6438,0.5321,1.88,1.97,1.63,-0.1326,1.003,1.50-1.65
+BOS @ ATL,Sam Hauser 5+ pr + Dyson Daniels 10+ pr + Onyeka Okongwu 15+ pr,3,0.6758,0.5604,1.78,1.87,1.54,-0.1358,1.001,1.50-1.65
+BOS @ ATL,Dyson Daniels 10+ pa + Onyeka Okongwu 15+ pr + Jalen Johnson 4+ ast,3,0.6733,0.5682,1.76,1.85,1.52,-0.1361,1.006,1.50-1.65
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Cam Spencer 4+ ast,2,0.6807,0.4879,2.05,2.15,2.0,-0.0226,1.001,1.85-2.10
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Jaylen Wells 10+ pra,2,0.6735,0.4842,2.07,2.17,2.01,-0.0246,1.0,1.85-2.10
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Kris Murray 5+ pa,2,0.6626,0.4806,2.08,2.18,2.03,-0.026,1.001,1.85-2.10
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pr,2,0.7547,0.554,1.81,1.9,1.75,-0.0303,1.0,1.65-1.85
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Kris Murray 5+ pr,2,0.7343,0.5385,1.86,1.95,1.8,-0.0306,0.999,1.65-1.85
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Keldon Johnson 5+ pr,2,0.7349,0.539,1.86,1.95,1.79,-0.0332,0.997,1.65-1.85
-SAS @ MEM,Kris Murray 5+ pa + Cam Spencer 15+ pa,2,0.6737,0.6031,1.66,1.74,1.52,-0.0846,1.014,1.50-1.65
-SAS @ MEM,Jaylen Wells 10+ pra + Cam Spencer 15+ pa,2,0.681,0.6017,1.66,1.75,1.52,-0.0871,1.007,1.50-1.65
-SAS @ MEM,Cam Spencer 4+ ast + Jaylen Wells 10+ pra + Kris Murray 5+ pr,3,0.6893,0.5489,1.82,1.91,1.62,-0.1134,1.013,1.50-1.65
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Kris Murray 5+ pra,2,0.7622,0.5616,1.78,1.87,1.72,-0.0314,1.0,1.65-1.85
+SAS @ MEM,Taylor Hendricks 13+ pra + Kris Murray 5+ pa,2,0.5394,0.4321,2.31,2.43,2.21,-0.0444,1.02,2.10-2.50
+SAS @ MEM,Taylor Hendricks 13+ pra + Jaylen Wells 10+ pra,2,0.5462,0.4338,2.31,2.42,2.2,-0.0465,1.015,2.10-2.50
+SAS @ MEM,Cam Spencer 10+ ra + Kris Murray 5+ pa,2,0.4734,0.3874,2.58,2.71,2.46,-0.0468,1.023,2.10-2.50
+SAS @ MEM,Jaylen Wells 10+ pra + Kris Murray 5+ pa + Isaiah Stewart 5+ pr,3,0.6877,0.5774,1.73,1.82,1.51,-0.1303,1.011,1.50-1.65
+SAS @ MEM,Jaylen Wells 10+ pra + Kris Murray 5+ pa + Keldon Johnson 5+ pr,3,0.6719,0.5657,1.77,1.86,1.54,-0.1309,1.011,1.50-1.65
+SAS @ MEM,Jaylen Wells 10+ pra + Kris Murray 5+ pa + Victor Wembanyama 2+ blk,3,0.6439,0.5397,1.85,1.95,1.61,-0.1319,1.009,1.50-1.65
