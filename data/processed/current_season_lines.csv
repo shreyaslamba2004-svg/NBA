@@ -358,3 +358,7 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401937100,2026-12-06,MIN,LAC,Draft Kings,-5.5,219.5,-107.0,-113.0,-216,179,-109.0,-111.0,-7.5,221.5,"Jason Goldenberg, Matt Myers, Justin Van Duyne"
 401937101,2026-12-06,OKC,LAL,Draft Kings,-1.5,222.5,-113.0,-107.0,-122,103,-114.0,-106.0,2.5,223.5,"Tyler Ford, John Conley, Mousa Dagher"
 401937102,2026-12-06,DEN,SAC,Draft Kings,-14.5,230.5,-115.0,-105.0,-880,599,-108.0,-112.0,-14.5,228.5,"Courtney Kirkland, Eric Lewis, Jenna Reneau"
+401937103,2026-12-07,IND,MIA,DraftKings,-3.5,232.5,-111.0,-109.0,-161,136,-115.0,-105.0,-1.5,237.5,"Jacyn Goble, Karl Lane, Scott Twardoski"
+401937104,2026-12-07,TOR,CHA,DraftKings,-5.5,207.5,-108.0,-112.0,-224,186,-108.0,-112.0,-6.5,210.5,"Josh Tiven, Mark Lindsay, Chelisa Painter"
+401937105,2026-12-07,CHI,BKN,DraftKings,-1.5,226.5,-106.0,-115.0,-121,102,-109.0,-111.0,-2.5,233.5,"Bill Kennedy, James Capers, CJ Washington"
+401937106,2026-12-07,NOP,GSW,DraftKings,3.5,234.5,-110.0,-110.0,124,-148,-115.0,-105.0,3.5,228.5,"Brent Barnaky, Aaron Smith, Tyler Ricks"

@@ -1,0 +1,3 @@
+snapshot_utc,game_id,date,matchup,book,spread_home,total,over_price,under_price,ml_home,ml_away,spread_home_price,spread_away_price,spread_home_open,total_open
+2026-12-08T13:28Z,401937079,2026-12-08,BOS @ ATL,DraftKings,5.5,216.5,-112.0,-108.0,165,-197,-115.0,-105.0,4.5,207.5
+2026-12-08T13:28Z,401937080,2026-12-08,SAS @ MEM,DraftKings,8.5,219.5,-108.0,-112.0,283,-354,-112.0,-108.0,7.5,215.5
