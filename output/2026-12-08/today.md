@@ -1,6 +1,6 @@
 # NBA model · Tue 08 Dec 2026 (US date)
 
-Updated **Wed 09 Dec, 01:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-08/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 09 Dec, 01:24 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-08/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -35,7 +35,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| BOS @ ATL | Wed 09 Dec 11:00 | 112.4–107.4 | BOS 64% | 1.57 / 2.76 | ATL +5.5 | 219.5 | ATL +5.5 covers 51%; o217.5 55% |
+| BOS @ ATL | Wed 09 Dec 11:00 | 112.4–107.4 | BOS 64% | 1.57 / 2.76 | ATL +5.5 | 219.5 | ATL +4.5 covers 48%; o217.5 55% |
 | SAS @ MEM | Wed 09 Dec 13:30 | 116.9–103.2 | SAS 83% | 1.20 / 6.00 | MEM +13.5 | 220.5 | MEM +8.5 covers 36%; o219.5 51% |
 
 ### BOS @ ATL
