@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 BOS @ ATL,Dyson Daniels 10+ pts + Jalen Johnson 4+ ast,2,0.5242,0.4146,2.41,2.53,2.41,-0.0022,1.01,2.10-2.50
-BOS @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 15+ pr,2,0.5159,0.4169,2.4,2.52,2.38,-0.0094,1.009,2.10-2.50
-BOS @ ATL,Dyson Daniels 10+ pts + Kingston Flemings 10+ pra,2,0.5478,0.4422,2.26,2.37,2.24,-0.0104,1.008,2.10-2.50
-BOS @ ATL,Payton Pritchard pts under 13.5 + Dyson Daniels 10+ pr,2,0.5747,0.4672,2.14,2.25,2.08,-0.0259,0.996,1.85-2.10
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pr,2,0.6768,0.4937,2.03,2.13,1.97,-0.0292,1.0,1.85-2.10
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.6673,0.4868,2.05,2.16,1.99,-0.0298,0.999,1.85-2.10
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6752,0.5163,1.94,2.03,1.85,-0.0459,1.001,1.65-1.85
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6839,0.5229,1.91,2.01,1.82,-0.0465,1.0,1.65-1.85
+BOS @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 15+ pr,2,0.5159,0.4152,2.41,2.53,2.39,-0.0081,1.009,2.10-2.50
+BOS @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 15+ pra,2,0.5562,0.4497,2.22,2.33,2.2,-0.0116,1.007,2.10-2.50
+BOS @ ATL,Payton Pritchard pts under 13.5 + Dyson Daniels 15+ pra,2,0.5679,0.4657,2.15,2.25,2.09,-0.027,0.998,1.85-2.10
+BOS @ ATL,Payton Pritchard pts under 13.5 + Dyson Daniels 10+ pr,2,0.5747,0.4704,2.13,2.23,2.07,-0.0279,0.996,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pa,2,0.6443,0.468,2.14,2.24,2.07,-0.0289,0.999,1.85-2.10
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6752,0.5207,1.92,2.02,1.83,-0.0483,1.001,1.65-1.85
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6839,0.5264,1.9,1.99,1.81,-0.0484,1.0,1.65-1.85
 BOS @ ATL,Jalen Johnson 4+ ast + Dyson Daniels 4+ ast,2,0.6988,0.6051,1.65,1.74,1.51,-0.0842,1.004,1.50-1.65
-BOS @ ATL,Jalen Johnson 4+ ast + Onyeka Okongwu 15+ pr + Dyson Daniels 10+ pa,3,0.6788,0.5331,1.88,1.97,1.67,-0.1123,1.01,1.65-1.85
-BOS @ ATL,Jalen Johnson 4+ ast + Kingston Flemings 10+ pra + Dyson Daniels 10+ pa,3,0.7206,0.5654,1.77,1.86,1.57,-0.1134,1.009,1.50-1.65
-BOS @ ATL,Jalen Johnson 4+ ast + Kingston Flemings 10+ pra + Onyeka Okongwu 15+ pra,3,0.7218,0.5649,1.77,1.86,1.57,-0.1142,1.007,1.50-1.65
+BOS @ ATL,Onyeka Okongwu 15+ pr + Dyson Daniels 4+ ast,2,0.6884,0.6065,1.65,1.73,1.5,-0.0887,1.004,1.50-1.65
+BOS @ ATL,Jalen Johnson 4+ ast + Onyeka Okongwu 15+ pr + Kingston Flemings 10+ pra,3,0.6693,0.524,1.91,2.0,1.69,-0.1127,1.009,1.65-1.85
+BOS @ ATL,Jalen Johnson 4+ ast + Onyeka Okongwu 15+ pra + Kingston Flemings 10+ pra,3,0.7218,0.5677,1.76,1.85,1.56,-0.1156,1.007,1.50-1.65
 SAS @ MEM,Taylor Hendricks 13+ pra + Isaiah Stewart 10+ pra,2,0.5944,0.4064,2.46,2.58,2.47,0.0032,1.009,2.10-2.50
 SAS @ MEM,Taylor Hendricks 9+ pa + Isaiah Stewart 10+ pra,2,0.583,0.4048,2.47,2.59,2.47,-0.0007,1.012,2.10-2.50
 SAS @ MEM,Taylor Hendricks 13+ pra + Jaylen Wells 10+ pra,2,0.6197,0.4272,2.34,2.46,2.34,-0.0017,1.007,2.10-2.50
