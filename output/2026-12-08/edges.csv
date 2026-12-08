@@ -41,6 +41,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401937080,SAS @ MEM,prop_pts,over,Stephon Castle,1642264.0,24.5,draftkings,570.0,6.7,0.1917,5.22,0.1395,0.1395,0.0522,,0.2846,0.1512,0.013,0.0006,False,True,False,,,
 401937080,SAS @ MEM,prop_pa,over,Stephon Castle,1642264.0,29.5,draftkings,384.0,4.84,0.2654,3.77,0.1931,0.1931,0.0723,,0.2845,0.2093,0.013,0.0008,False,True,False,,,
 401937079,BOS @ ATL,prop_ast,over,Nickeil Alexander-Walker,1629638.0,3.5,draftkings,227.0,3.27,0.3911,2.56,0.2858,0.2858,0.1052,,0.2787,0.3094,0.0117,0.0013,False,True,False,,,
+401937079,BOS @ ATL,prop_pa,over,Dyson Daniels,1630700.0,24.5,draftkings,910.0,10.1,0.1266,7.9,0.0925,0.0925,0.034,,0.2785,0.1002,0.0116,0.0003,False,True,False,,,
 401937079,BOS @ ATL,prop_pa,over,Jalen Johnson,1630552.0,44.5,draftkings,2100.0,22.0,0.0579,17.27,0.0425,0.0425,0.0154,,0.2737,0.0459,0.0105,0.0001,False,True,False,,,
 401937079,BOS @ ATL,prop_fg3m,under,Baylor Scheierman,1631248.0,0.5,draftkings,160.0,2.6,0.4893,2.04,0.3595,0.3595,0.1299,,0.2722,0.3885,0.0102,0.0016,False,True,True,,,
 401937080,SAS @ MEM,prop_pts,over,Taylor Hendricks,1641707.0,7.5,draftkings,-112.0,1.89,0.6718,1.49,0.4937,0.4937,0.178,,0.2716,0.5336,0.0101,0.0028,True,True,True,Cedric Coward,0.7829,0.6615
@@ -52,10 +53,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401937080,SAS @ MEM,prop_ast,over,Cedric Coward,1642907.0,6.5,draftkings,870.0,9.7,0.1286,7.78,0.0963,0.0963,0.0322,,0.247,0.1036,0.0046,0.0001,False,False,False,Cedric Coward,0.0,0.1448
 401937079,BOS @ ATL,prop_ast,over,Nickeil Alexander-Walker,1629638.0,2.5,draftkings,103.0,2.03,0.604,1.66,0.4604,0.4627,0.1414,,0.2262,0.4943,0.0035,0.0009,False,True,True,,,
 401937080,SAS @ MEM,prop_reb,over,Taylor Hendricks,1641707.0,3.5,draftkings,-118.0,1.85,0.6715,1.49,0.5059,0.5059,0.1656,,0.2406,0.543,0.0031,0.0009,True,True,True,Cedric Coward,0.7362,0.6538
-401937079,BOS @ ATL,prop_pa,over,Dyson Daniels,1630700.0,24.5,draftkings,880.0,9.8,0.1266,7.9,0.0954,0.0954,0.0312,,0.2405,0.1024,0.0031,0.0001,False,True,False,,,
 401937080,SAS @ MEM,prop_reb,over,Taylor Hendricks,1641707.0,3.5,draftkings,-118.0,1.85,0.6715,1.49,0.5059,0.5059,0.1656,,0.2406,0.543,0.0031,0.0009,True,True,True,Cedric Coward,0.7362,0.6538
-401937079,BOS @ ATL,prop_reb,over,Corey Kispert,1630557.0,4.5,draftkings,830.0,9.3,0.1326,7.54,0.1005,0.1005,0.0321,,0.2329,0.1077,0.0014,0.0,False,False,False,,,
 401937079,BOS @ ATL,prop_fg3m,over,Dyson Daniels,1630700.0,1.5,draftkings,559.0,6.59,0.1871,5.34,0.1418,0.1418,0.0453,,0.2331,0.152,0.0014,0.0001,False,True,False,,,
+401937079,BOS @ ATL,prop_reb,over,Corey Kispert,1630557.0,4.5,draftkings,830.0,9.3,0.1326,7.54,0.1005,0.1005,0.0321,,0.2329,0.1077,0.0014,0.0,False,False,False,,,
 401937079,BOS @ ATL,prop_ast,over,Nickeil Alexander-Walker,1629638.0,5.5,draftkings,950.0,10.5,0.1174,8.52,0.089,0.089,0.0284,,0.2324,0.0954,0.0013,0.0,False,True,False,,,
 401937079,BOS @ ATL,prop_pts,over,Dyson Daniels,1630700.0,17.5,draftkings,900.0,10.0,0.1229,8.13,0.0935,0.0935,0.0295,,0.2294,0.1001,0.0006,0.0,False,False,False,,,
 401937079,BOS @ ATL,prop_ast,over,Kingston Flemings,905149077.0,7.5,draftkings,730.0,8.3,0.1481,6.75,0.1126,0.1126,0.0355,,0.2291,0.1205,0.0005,0.0,False,True,False,,,
