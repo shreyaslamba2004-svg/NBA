@@ -11,15 +11,15 @@ BOS @ ATL,Payton Pritchard 3pm under 2.5 + Onyeka Okongwu 15+ pra,2,0.6251,0.506
 BOS @ ATL,BOS win + Onyeka Okongwu 10+ pr,2,0.6206,0.5878,1.7,1.79,1.57,-0.0765,0.997,1.50-1.65
 BOS @ ATL,BOS win + Dyson Daniels 10+ pr,2,0.6137,0.581,1.72,1.81,1.59,-0.0773,0.996,1.50-1.65
 BOS @ ATL,BOS win + Dyson Daniels 15+ pra,2,0.6033,0.5702,1.75,1.84,1.61,-0.0799,0.993,1.50-1.65
-SAS @ MEM,Taylor Hendricks 13+ pra + Jaylen Wells 10+ pra,2,0.6197,0.4298,2.33,2.44,2.32,-0.0044,1.007,2.10-2.50
-SAS @ MEM,Taylor Hendricks 13+ pra + Julian Champagnie 5+ pa,2,0.6462,0.4465,2.24,2.35,2.23,-0.0065,1.004,2.10-2.50
-SAS @ MEM,Taylor Hendricks 13+ pra + Isaiah Stewart 10+ pra,2,0.5944,0.418,2.39,2.51,2.38,-0.0067,1.009,2.10-2.50
-SAS @ MEM,Taylor Hendricks 5+ ra + Kris Murray 5+ pr,2,0.6527,0.4695,2.13,2.24,2.09,-0.0173,1.006,1.85-2.10
-SAS @ MEM,Taylor Hendricks 13+ pra + Kris Murray 5+ pra,2,0.6848,0.4897,2.04,2.14,2.0,-0.0186,1.002,1.85-2.10
-SAS @ MEM,Taylor Hendricks 12+ pr + Kris Murray 5+ pr,2,0.6586,0.4726,2.12,2.22,2.07,-0.0195,1.004,1.85-2.10
+SAS @ MEM,Taylor Hendricks 13+ pra + Kris Murray 5+ pa,2,0.6128,0.4233,2.36,2.48,2.36,0.0003,1.008,2.10-2.50
+SAS @ MEM,Taylor Hendricks 13+ pra + Jaylen Wells 10+ pra,2,0.6197,0.4305,2.32,2.44,2.32,-0.0028,1.007,2.10-2.50
+SAS @ MEM,Taylor Hendricks 13+ pra + Julian Champagnie 5+ pa,2,0.6462,0.4472,2.24,2.35,2.23,-0.0049,1.004,2.10-2.50
+SAS @ MEM,Taylor Hendricks 13+ pra + Kris Murray 5+ pr,2,0.666,0.4717,2.12,2.23,2.1,-0.0105,1.005,1.85-2.10
+SAS @ MEM,Taylor Hendricks 13+ pra + Kris Murray 5+ pra,2,0.6848,0.4905,2.04,2.14,2.0,-0.017,1.002,1.85-2.10
+SAS @ MEM,Taylor Hendricks 5+ ra + Kris Murray 5+ pr,2,0.6527,0.4703,2.13,2.23,2.09,-0.0179,1.006,1.85-2.10
 SAS @ MEM,Julian Champagnie 4+ reb + Kris Murray 5+ pra,2,0.6394,0.5215,1.92,2.01,1.79,-0.0668,1.001,1.65-1.85
-SAS @ MEM,Julian Champagnie 5+ pa + Jaylen Wells 10+ pra + Isaiah Stewart 10+ pra,3,0.6892,0.5325,1.88,1.97,1.67,-0.1115,1.006,1.65-1.85
-SAS @ MEM,Jaylen Wells 10+ pra + Isaiah Stewart 10+ pra + Kris Murray 5+ pr,3,0.7116,0.5616,1.78,1.87,1.58,-0.1144,1.01,1.50-1.65
-SAS @ MEM,Julian Champagnie 5+ pa + Jaylen Wells 10+ pra + Isaiah Stewart 5+ pa,3,0.7487,0.5822,1.72,1.8,1.52,-0.1152,1.004,1.50-1.65
-SAS @ MEM,Julian Champagnie 5+ pa + Isaiah Stewart 10+ pra + Kris Murray 5+ pr,3,0.7403,0.582,1.72,1.8,1.51,-0.1184,1.004,1.50-1.65
-SAS @ MEM,Jaylen Wells 10+ pra + Isaiah Stewart 10+ pra + Devin Vassell 10+ pr,3,0.6426,0.5185,1.93,2.03,1.69,-0.1225,1.007,1.65-1.85
+SAS @ MEM,Kris Murray 5+ pa + Isaiah Stewart 10+ pr,2,0.7064,0.5981,1.67,1.76,1.55,-0.0757,1.006,1.50-1.65
+SAS @ MEM,Kris Murray 5+ pa + Jaylen Wells 10+ pra + Isaiah Stewart 10+ pr,3,0.6282,0.4864,2.06,2.16,1.84,-0.104,1.015,1.65-1.85
+SAS @ MEM,Kris Murray 5+ pa + Jaylen Wells 10+ pra + Isaiah Stewart 10+ pra,3,0.6553,0.5053,1.98,2.08,1.77,-0.1045,1.013,1.65-1.85
+SAS @ MEM,Kris Murray 5+ pa + Jaylen Wells 10+ pra + Isaiah Stewart 5+ pa,3,0.7106,0.5529,1.81,1.9,1.61,-0.1106,1.009,1.50-1.65
+SAS @ MEM,Jaylen Wells 10+ pra + Isaiah Stewart 10+ pr + Kris Murray 5+ pr,3,0.6822,0.5416,1.85,1.94,1.64,-0.1144,1.011,1.50-1.65
