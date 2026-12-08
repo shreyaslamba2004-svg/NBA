@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Jalen Johnson 4+ ast,2,0.6,0.4415,2.27,2.38,2.2,-0.0304,1.002,2.10-2.50
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.6611,0.4905,2.04,2.14,1.97,-0.0348,1.0,1.85-2.10
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pa,2,0.6372,0.4713,2.12,2.23,2.05,-0.0357,0.998,1.85-2.10
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 10+ pr,2,0.6783,0.5045,1.98,2.08,1.91,-0.0363,1.0,1.85-2.10
-BOS @ ATL,Nickeil Alexander-Walker 3+ ast + Jalen Johnson 4+ ast,2,0.5208,0.406,2.46,2.59,2.35,-0.046,1.003,2.10-2.50
-BOS @ ATL,Nickeil Alexander-Walker 3+ ast + Dyson Daniels 10+ pa,2,0.556,0.4358,2.29,2.41,2.19,-0.0461,1.005,2.10-2.50
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6472,0.5183,1.93,2.03,1.8,-0.0648,0.998,1.65-1.85
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Onyeka Okongwu 10+ pr,2,0.6647,0.5336,1.87,1.97,1.75,-0.0653,0.998,1.65-1.85
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Nickeil Alexander-Walker 15+ pra,2,0.6336,0.5141,1.95,2.04,1.81,-0.0687,0.998,1.65-1.85
-BOS @ ATL,BOS win + Jayson Tatum 1+ 3pm,2,0.5995,0.5567,1.8,1.89,1.65,-0.0826,1.004,1.50-1.65
-BOS @ ATL,BOS win + Onyeka Okongwu 10+ pr,2,0.6216,0.5679,1.76,1.85,1.61,-0.0836,0.998,1.50-1.65
-BOS @ ATL,Dyson Daniels 10+ pa + Onyeka Okongwu 15+ pr + Sam Hauser 5+ pr,3,0.6438,0.5474,1.83,1.92,1.57,-0.1403,1.003,1.50-1.65
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Jalen Johnson 4+ ast,2,0.6,0.4395,2.28,2.39,2.21,-0.0287,1.002,2.10-2.50
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pra,2,0.634,0.466,2.15,2.25,2.08,-0.0322,1.0,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.6611,0.4882,2.05,2.15,1.98,-0.0332,1.0,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.5853,0.4304,2.32,2.44,2.25,-0.0336,0.998,2.10-2.50
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pa,2,0.6372,0.4694,2.13,2.24,2.06,-0.0342,0.998,1.85-2.10
+BOS @ ATL,game over 216.5 + Onyeka Okongwu 15+ pr,2,0.4988,0.4127,2.42,2.54,2.34,-0.0363,1.042,2.10-2.50
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6472,0.5139,1.95,2.04,1.82,-0.0622,0.998,1.65-1.85
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Onyeka Okongwu 10+ pr,2,0.6647,0.5287,1.89,1.99,1.77,-0.0625,0.998,1.65-1.85
+BOS @ ATL,Jayson Tatum ra under 15.5 + Onyeka Okongwu 10+ pr,2,0.6215,0.506,1.98,2.08,1.84,-0.0664,1.0,1.65-1.85
+BOS @ ATL,Onyeka Okongwu 15+ pr + Jayson Tatum 2+ 3pm,2,0.6604,0.5991,1.67,1.75,1.5,-0.0992,1.002,1.50-1.65
+BOS @ ATL,Sam Hauser 5+ pr + Jayson Tatum 2+ 3pm,2,0.645,0.5907,1.69,1.78,1.52,-0.104,0.999,1.50-1.65
+BOS @ ATL,Jalen Johnson 4+ ast + Onyeka Okongwu 15+ pra + Jayson Tatum 2+ 3pm,3,0.6184,0.5261,1.9,2.0,1.64,-0.1385,1.005,1.50-1.65
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Cam Spencer 4+ ast,2,0.6807,0.4791,2.09,2.19,2.05,-0.0177,1.001,1.85-2.10
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Jaylen Wells 10+ pra,2,0.6735,0.4868,2.05,2.16,2.0,-0.0273,1.0,1.85-2.10
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pa,2,0.7018,0.5123,1.95,2.05,1.89,-0.0301,1.0,1.85-2.10
