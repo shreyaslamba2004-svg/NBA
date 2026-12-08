@@ -1,12 +1,12 @@
-# Model monitor (2026-12-07)
+# Model monitor (2026-12-08)
 
 ## Probability accuracy (lower logloss is better)
 
 | market     | window      |   bets graded |   logloss model |   logloss market (no-vig) |   logloss blend |
 |:-----------|:------------|--------------:|----------------:|--------------------------:|----------------:|
-| game lines | last 7 days |          3234 |          0.6763 |                    0.677  |          0.677  |
+| game lines | last 7 days |          2946 |          0.6794 |                    0.6807 |          0.6807 |
 | game lines | season      |         19717 |          0.6937 |                    0.6627 |          0.6627 |
-| props      | last 7 days |         42313 |          0.5346 |                    0.53   |          0.529  |
+| props      | last 7 days |         39271 |          0.5337 |                    0.5287 |          0.5277 |
 | props      | season      |        259281 |          0.531  |                    0.5251 |          0.5244 |
 
 ## Best bets (EV ≥ 5%, odds ≤ 4) as listed in TODAY.md
@@ -25,4 +25,4 @@ Blend weights refit from logged results: props 0.224, game_logged 0.0
 ## Weekly retrain
 
 Safety check (model trained on past seasons, tested on this season): games 288, minutes MAE 4.27, pts MAE 4.37, margin MAE 11.11
-Retrained on all games through 2026-12-07 and saved.
+Retrained on all games through 2026-12-08 and saved.
