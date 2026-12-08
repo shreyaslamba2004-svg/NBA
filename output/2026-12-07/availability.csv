@@ -39,7 +39,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937105,CHI,1629651,Nic Claxton,,,1.0,,,
 401937105,CHI,1628380,Zach Collins,,,1.0,,,
 401937105,CHI,1642855,Noa Essengue,,,1.0,,,
-401937105,CHI,1630581,Josh Giddey,Doubtful,,0.2,"Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",,
+401937105,CHI,1630581,Josh Giddey,Out,,0.0,"Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",,
 401937105,CHI,1641722,Jordan Hawkins,,,1.0,,,
 401937105,CHI,1627741,Buddy Hield,,,1.0,,,
 401937105,CHI,1630200,Tre Jones,,,1.0,,,

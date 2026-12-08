@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 CHA @ TOR,Jamal Shead 7+ pts + Scottie Barnes 4+ ast,2,0.583,0.4302,2.32,2.44,2.29,-0.0128,1.007,2.10-2.50
-CHA @ TOR,Jamal Shead 7+ pts + Grayson Allen 10+ pr,2,0.5931,0.4391,2.28,2.39,2.24,-0.0171,1.004,2.10-2.50
+CHA @ TOR,Jamal Shead 7+ pts + Grayson Allen 10+ pr,2,0.5931,0.439,2.28,2.39,2.24,-0.017,1.004,2.10-2.50
 CHA @ TOR,Jamal Shead 7+ pts + Grayson Allen 10+ pa,2,0.5862,0.4373,2.29,2.4,2.24,-0.0182,1.005,2.10-2.50
-CHA @ TOR,Jamal Shead 7+ pts + Jakob Poeltl 10+ pr,2,0.63,0.4826,2.07,2.18,2.01,-0.0294,1.002,1.85-2.10
+CHA @ TOR,Jamal Shead 7+ pts + Jakob Poeltl 10+ pr,2,0.63,0.4818,2.08,2.18,2.02,-0.0289,1.002,1.85-2.10
 CHA @ TOR,Jamal Shead 7+ pts + Jakob Poeltl 10+ pra,2,0.6539,0.501,2.0,2.1,1.94,-0.0299,1.002,1.85-2.10
 CHA @ TOR,Jamal Shead 7+ pts + Grayson Allen 1+ 3pm,2,0.6213,0.477,2.1,2.2,2.03,-0.0314,1.001,1.85-2.10
-CHA @ TOR,Allen Graves blk under 0.5 + Jakob Poeltl 10+ pr,2,0.6364,0.517,1.93,2.03,1.81,-0.0655,1.002,1.65-1.85
+CHA @ TOR,Allen Graves blk under 0.5 + Jakob Poeltl 10+ pr,2,0.6364,0.5161,1.94,2.03,1.81,-0.065,1.002,1.65-1.85
 CHA @ TOR,Allen Graves blk under 0.5 + Grayson Allen 1+ 3pm,2,0.6286,0.5118,1.95,2.05,1.83,-0.0658,1.002,1.65-1.85
 CHA @ TOR,Allen Graves blk under 0.5 + Jakob Poeltl 10+ pra,2,0.6591,0.5356,1.87,1.96,1.74,-0.068,0.999,1.65-1.85
 CHA @ TOR,Scottie Barnes 4+ ast + Christian Anderson 5+ pra,2,0.7132,0.6083,1.64,1.73,1.51,-0.0798,1.004,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Grayson Allen 10+ pr + Jakob Poeltl 10+ pr,3,0.7343,0.5781,1.73,1.82,1.53,-0.1176,1.004,1.50-1.65
-CHA @ TOR,Jamal Shead 5+ pr + Scottie Barnes 4+ ast + Jakob Poeltl 10+ pr,3,0.7182,0.5636,1.77,1.86,1.56,-0.1181,1.003,1.50-1.65
-BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 5+ pa,2,0.7045,0.4576,2.19,2.29,2.23,0.02,1.0,2.10-2.50
-BKN @ CHI,Tre Jones ra under 11.5 + Egor Demin 10+ pra,2,0.6504,0.4214,2.37,2.49,2.42,0.0193,0.998,2.10-2.50
-BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 10+ pra,2,0.6398,0.4142,2.41,2.54,2.46,0.0182,0.997,2.10-2.50
-BKN @ CHI,Tre Jones ra under 11.5 + Nic Claxton 5+ pr,2,0.7115,0.4796,2.09,2.19,2.1,0.006,0.998,1.85-2.10
-BKN @ CHI,Tre Jones ast under 8.5 + Noah Clowney 5+ pa,2,0.7564,0.5156,1.94,2.04,1.94,-0.0018,1.001,1.85-2.10
-BKN @ CHI,Tre Jones pra under 28.5 + Day'Ron Sharpe 15+ pra,2,0.6887,0.4773,2.1,2.2,2.08,-0.0051,1.0,1.85-2.10
-BKN @ CHI,Tre Jones ast under 8.5 + Nic Claxton 5+ pr,2,0.764,0.5404,1.85,1.94,1.82,-0.0153,0.999,1.65-1.85
-BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.6842,0.5334,1.87,1.97,1.77,-0.055,1.0,1.65-1.85
-BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6544,0.5113,1.96,2.05,1.85,-0.0566,0.998,1.65-1.85
-BKN @ CHI,Egor Demin 10+ pra + Noah Clowney 5+ pa + Nic Claxton 10+ pra,3,0.6719,0.5402,1.85,1.94,1.62,-0.1257,1.003,1.50-1.65
-BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Nic Claxton 5+ pa,3,0.6628,0.5352,1.87,1.96,1.63,-0.1261,1.003,1.50-1.65
-BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Danny Wolf 10+ pra,3,0.6781,0.5509,1.82,1.91,1.58,-0.1287,1.002,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Grayson Allen 10+ pr + Jakob Poeltl 10+ pr,3,0.7343,0.5723,1.75,1.83,1.55,-0.1147,1.004,1.50-1.65
+CHA @ TOR,Jamal Shead 5+ pr + Scottie Barnes 4+ ast + Jakob Poeltl 10+ pr,3,0.7182,0.5581,1.79,1.88,1.59,-0.1153,1.003,1.50-1.65
+BKN @ CHI,Tre Jones ra under 11.5 + Noah Clowney 5+ pa,2,0.6772,0.4523,2.21,2.32,2.23,0.0081,1.001,2.10-2.50
+BKN @ CHI,Tre Jones ra under 11.5 + Egor Demin 10+ pra,2,0.6251,0.4163,2.4,2.52,2.42,0.0069,0.999,2.10-2.50
+BKN @ CHI,Tre Jones ra under 11.5 + Patrick Williams 5+ pr,2,0.6369,0.4314,2.32,2.43,2.33,0.0044,1.001,2.10-2.50
+BKN @ CHI,Tre Jones ra under 11.5 + Nic Claxton 5+ pr,2,0.6886,0.4746,2.11,2.21,2.1,-0.0044,0.998,1.85-2.10
+BKN @ CHI,Tre Jones ast under 8.5 + Noah Clowney 5+ pa,2,0.733,0.5112,1.96,2.05,1.94,-0.0102,1.002,1.85-2.10
+BKN @ CHI,Tre Jones pra under 28.5 + Nic Claxton 5+ pr,2,0.7002,0.4899,2.04,2.14,2.02,-0.0116,0.999,1.85-2.10
+BKN @ CHI,Tre Jones ast under 8.5 + Nic Claxton 5+ pr,2,0.7453,0.5365,1.86,1.96,1.82,-0.0224,1.0,1.65-1.85
+BKN @ CHI,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6516,0.511,1.96,2.05,1.85,-0.0573,0.999,1.65-1.85
+BKN @ CHI,Isaac Okoro 3pm under 1.5 + Noah Clowney 5+ pa,2,0.6697,0.5302,1.89,1.98,1.77,-0.0606,0.999,1.65-1.85
+BKN @ CHI,Egor Demin 10+ pra + Noah Clowney 5+ pa + Nic Claxton 10+ pra,3,0.6819,0.5424,1.84,1.94,1.62,-0.1222,1.003,1.50-1.65
+BKN @ CHI,Noah Clowney 10+ pra + Egor Demin 10+ pra + Nic Claxton 5+ pa,3,0.6664,0.5352,1.87,1.96,1.63,-0.1261,1.002,1.50-1.65
+BKN @ CHI,Egor Demin 10+ pra + Noah Clowney 5+ pa + Patrick Williams 5+ pr,3,0.7255,0.5817,1.72,1.81,1.5,-0.127,1.0,1.50-1.65
 GSW @ NOP,game over 234.5 + Saddiq Bey 15+ pra,2,0.3285,0.4093,2.44,2.57,2.45,0.0024,1.071,2.10-2.50
 GSW @ NOP,Charles Bassey reb under 7.5 + Brandin Podziemski 10+ pa,2,0.6592,0.4604,2.17,2.28,2.16,-0.0073,1.002,2.10-2.50
 GSW @ NOP,Charles Bassey reb under 7.5 + Draymond Green 5+ pr,2,0.6319,0.4371,2.29,2.4,2.27,-0.0082,0.998,2.10-2.50
