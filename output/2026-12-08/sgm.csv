@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ ATL,ATL +4.5 + Dyson Daniels 20+ pra,2,0.4015,0.4034,2.48,2.6,2.4,-0.0323,1.044,2.10-2.50
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Jalen Johnson 4+ ast,2,0.6,0.4454,2.25,2.36,2.17,-0.0336,1.002,2.10-2.50
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.6611,0.495,2.02,2.12,1.94,-0.0381,1.0,1.85-2.10
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 10+ pr,2,0.6783,0.507,1.97,2.07,1.9,-0.0383,1.0,1.85-2.10
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 4+ reb,2,0.6557,0.4999,2.0,2.1,1.91,-0.043,1.001,1.85-2.10
-BOS @ ATL,ATL +4.5 + Onyeka Okongwu 15+ pr,2,0.421,0.4219,2.37,2.49,2.26,-0.0467,1.028,2.10-2.50
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Onyeka Okongwu 10+ pr,2,0.6647,0.5422,1.84,1.94,1.71,-0.0708,0.998,1.65-1.85
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6472,0.5289,1.89,1.99,1.76,-0.0715,0.998,1.65-1.85
-BOS @ ATL,BOS win + Sam Hauser 5+ pra,2,0.5557,0.5119,1.95,2.05,1.81,-0.0727,1.013,1.65-1.85
-BOS @ ATL,BOS win + Onyeka Okongwu 10+ pr,2,0.6216,0.5675,1.76,1.85,1.62,-0.0834,0.998,1.50-1.65
-BOS @ ATL,BOS win + Dyson Daniels 4+ reb,2,0.6006,0.5592,1.79,1.88,1.63,-0.0883,0.999,1.50-1.65
-BOS @ ATL,Sam Hauser 5+ pr + Dyson Daniels 20+ pra,2,0.6557,0.5898,1.7,1.78,1.53,-0.0978,1.001,1.50-1.65
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Cam Spencer 4+ ast,2,0.6807,0.4825,2.07,2.18,2.03,-0.0199,1.001,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Jalen Johnson 4+ ast,2,0.6,0.4446,2.25,2.36,2.17,-0.0332,1.002,2.10-2.50
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.6611,0.4948,2.02,2.12,1.94,-0.0382,1.0,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.5853,0.4362,2.29,2.41,2.2,-0.0386,0.998,2.10-2.50
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 10+ pa,2,0.6372,0.4753,2.1,2.21,2.02,-0.039,0.998,1.85-2.10
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Nickeil Alexander-Walker 15+ pra,2,0.6464,0.4891,2.04,2.15,1.96,-0.0426,0.999,1.85-2.10
+BOS @ ATL,ATL +4.5 + Onyeka Okongwu 15+ pr,2,0.421,0.4207,2.38,2.5,2.27,-0.0458,1.028,2.10-2.50
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Onyeka Okongwu 10+ pr,2,0.6647,0.5335,1.87,1.97,1.75,-0.0654,0.998,1.65-1.85
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6472,0.5196,1.92,2.02,1.8,-0.0657,0.998,1.65-1.85
+BOS @ ATL,Payton Pritchard 3pm under 2.5 + Nickeil Alexander-Walker 15+ pra,2,0.6336,0.5142,1.94,2.04,1.81,-0.0688,0.998,1.65-1.85
+BOS @ ATL,Onyeka Okongwu 15+ pr + Jayson Tatum 2+ 3pm,2,0.6604,0.6001,1.67,1.75,1.5,-0.0996,1.002,1.50-1.65
+BOS @ ATL,Sam Hauser 5+ pr + Jayson Tatum 2+ 3pm,2,0.645,0.5889,1.7,1.78,1.52,-0.103,0.999,1.50-1.65
+BOS @ ATL,Onyeka Okongwu 15+ pr + Dyson Daniels 10+ pa + Sam Hauser 5+ pr,3,0.6438,0.5447,1.84,1.93,1.58,-0.1389,1.003,1.50-1.65
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Cam Spencer 4+ ast,2,0.6807,0.4791,2.09,2.19,2.05,-0.0177,1.001,1.85-2.10
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Jaylen Wells 10+ pra,2,0.6735,0.4868,2.05,2.16,2.0,-0.0273,1.0,1.85-2.10
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pa,2,0.7018,0.5137,1.95,2.04,1.89,-0.031,1.0,1.85-2.10
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pa,2,0.7018,0.5123,1.95,2.05,1.89,-0.0301,1.0,1.85-2.10
+SAS @ MEM,Cam Spencer 6+ ast + Isaiah Stewart 5+ pa,2,0.5721,0.4386,2.28,2.39,2.21,-0.0328,1.012,2.10-2.50
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Kris Murray 5+ pra,2,0.7622,0.566,1.77,1.86,1.71,-0.0348,1.0,1.65-1.85
 SAS @ MEM,Julian Champagnie 3pm under 2.5 + Kris Murray 5+ pr,2,0.7343,0.5442,1.84,1.93,1.77,-0.0348,0.999,1.65-1.85
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Kris Murray 5+ pra,2,0.7622,0.5668,1.76,1.85,1.7,-0.0352,1.0,1.65-1.85
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pr,2,0.7547,0.5623,1.78,1.87,1.71,-0.0358,1.0,1.65-1.85
-SAS @ MEM,Cam Spencer 6+ ast + Isaiah Stewart 5+ pa,2,0.5721,0.4412,2.27,2.38,2.18,-0.0391,1.012,2.10-2.50
-SAS @ MEM,Cam Spencer 6+ ast + Jaylen Wells 10+ pra,2,0.5462,0.416,2.4,2.52,2.31,-0.0404,1.006,2.10-2.50
-SAS @ MEM,Taylor Hendricks 13+ pra + Cam Spencer 4+ ast,2,0.5492,0.4239,2.36,2.48,2.26,-0.0417,1.011,2.10-2.50
-SAS @ MEM,Jaylen Wells 10+ pra + Cam Spencer 15+ pa,2,0.681,0.6007,1.66,1.75,1.52,-0.0866,1.007,1.50-1.65
-SAS @ MEM,Cam Spencer 4+ ast + Jaylen Wells 10+ pra + Victor Wembanyama 2+ blk,3,0.6589,0.5309,1.88,1.98,1.65,-0.1244,1.005,1.50-1.65
-SAS @ MEM,Jaylen Wells 10+ pra + Cam Spencer 15+ pa + Kris Murray 5+ pr,3,0.6383,0.536,1.87,1.96,1.63,-0.1259,1.016,1.50-1.65
+SAS @ MEM,Cam Spencer 6+ ast + Jaylen Wells 10+ pra,2,0.5462,0.4147,2.41,2.53,2.33,-0.035,1.006,2.10-2.50
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Isaiah Stewart 5+ pr,2,0.7547,0.561,1.78,1.87,1.72,-0.0352,1.0,1.65-1.85
+SAS @ MEM,Cam Spencer 9+ ra + Jaylen Wells 10+ pra,2,0.5618,0.4371,2.29,2.4,2.19,-0.0425,1.011,2.10-2.50
+SAS @ MEM,Jaylen Wells 10+ pra + Cam Spencer 15+ pa,2,0.681,0.6002,1.67,1.75,1.52,-0.0864,1.007,1.50-1.65
+SAS @ MEM,Jaylen Wells 10+ pra + Cam Spencer 15+ pa + Kris Murray 5+ pr,3,0.6383,0.5356,1.87,1.96,1.63,-0.1256,1.016,1.50-1.65
+SAS @ MEM,Jaylen Wells 10+ pra + Cam Spencer 15+ pa + Kris Murray 5+ pra,3,0.661,0.5557,1.8,1.89,1.57,-0.1277,1.014,1.50-1.65
