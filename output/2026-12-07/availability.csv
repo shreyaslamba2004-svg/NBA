@@ -1,22 +1,22 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937103,IND,1641738,Kobe Brown,,,1.0,,,
 401937103,IND,1642277,Johnny Furphy,Out,,0.0,Furphy (reconditioning) has been ruled out for Monday's game against the Heat.,,
-401937103,IND,1630169,Tyrese Haliburton,Starting,,1.0,,,1.0
+401937103,IND,1630169,Tyrese Haliburton,,,1.0,,,
 401937103,IND,1630643,Jay Huff,,,1.0,,,
 401937103,IND,1631245,Quenton Jackson,Out,,0.0,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,
 401937103,IND,204456,T.J. McConnell,,,1.0,,,
 401937103,IND,1626204,Larry Nance Jr.,,,1.0,,,
-401937103,IND,1629614,Andrew Nembhard,Starting,,1.0,,,1.0
-401937103,IND,1630174,Aaron Nesmith,Starting,,1.0,,,1.0
+401937103,IND,1629614,Andrew Nembhard,,,1.0,,,
+401937103,IND,1630174,Aaron Nesmith,,,1.0,,,
 401937103,IND,1626162,Kelly Oubre Jr.,,,1.0,,,
 401937103,IND,1641767,Ben Sheppard,Out,Injury/Illness-LeftMeniscusSurgery,0.0,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,
-401937103,IND,1627783,Pascal Siakam,Starting,,1.0,,,1.0
+401937103,IND,1627783,Pascal Siakam,,,1.0,,,
 401937103,IND,1641771,Jalen Slawson,,,1.0,,,
 401937103,IND,905105854,Braden Smith,,,1.0,,,
 401937103,IND,1630167,Obi Toppin,,,1.0,,,
 401937103,IND,1641716,Jarace Walker,,,1.0,,,
-401937103,IND,1627826,Ivica Zubac,Starting,,1.0,,,1.0
-401937103,MIA,1628389,Bam Adebayo,Starting,,1.0,,,1.0
+401937103,IND,1627826,Ivica Zubac,,,1.0,,,
+401937103,MIA,1628389,Bam Adebayo,,,1.0,,,
 401937103,MIA,203507,Giannis Antetokounmpo,Out,Injury/Illness-LeftToeSoreness,0.0,Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.,,
 401937103,MIA,905107157,Ryan Conwell,,,1.0,,,
 401937103,MIA,904837356,Tre Donaldson,Out,GLeague-Two-Way,0.0,,,
@@ -26,12 +26,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937103,MIA,203501,Tim Hardaway Jr.,,,1.0,,,
 401937103,MIA,1642352,Keshad Johnson,Out,GLeague-Two-Way,0.0,,,
 401937103,MIA,1631107,Nikola Jovic,,,1.0,,,
-401937103,MIA,1641796,Pelle Larsson,Starting,Injury/Illness-RightAnkleSprain,1.0,,,1.0
-401937103,MIA,1630558,Davion Mitchell,Starting,,1.0,,,1.0
-401937103,MIA,1626171,Bobby Portis,Starting,,1.0,,,1.0
+401937103,MIA,1641796,Pelle Larsson,Available,Injury/Illness-RightAnkleSprain,1.0,,,
+401937103,MIA,1630558,Davion Mitchell,,,1.0,,,
+401937103,MIA,1626171,Bobby Portis,,,1.0,,,
 401937103,MIA,1630208,Nick Richards,,,1.0,,,
 401937103,MIA,1630696,Dru Smith,,,1.0,,,
-401937103,MIA,202691,Klay Thompson,Starting,,1.0,,,1.0
+401937103,MIA,202691,Klay Thompson,,,1.0,,,
 401937103,MIA,203952,Andrew Wiggins,,,1.0,,,
 401937104,TOR,203937,Kyle Anderson,,,1.0,,,
 401937104,TOR,1630567,Scottie Barnes,Starting,,1.0,,,1.0
