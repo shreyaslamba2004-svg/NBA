@@ -1,5 +1,5 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.5822,0.414,2.42,2.54,2.37,-0.0191,1.002,2.10-2.50
+BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.5822,0.415,2.41,2.53,2.36,-0.0197,1.002,2.10-2.50
 BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 10+ pa,2,0.5967,0.4269,2.34,2.46,2.29,-0.0225,1.0,2.10-2.50
 BOS @ ATL,Sam Hauser 3pm under 1.5 + Onyeka Okongwu 15+ pra,2,0.6304,0.4525,2.21,2.32,2.16,-0.0226,1.001,2.10-2.50
 BOS @ ATL,Sam Hauser 3pm under 1.5 + Dyson Daniels 15+ pra,2,0.657,0.4774,2.09,2.2,2.03,-0.0294,0.998,1.85-2.10
