@@ -37,14 +37,14 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401937080,SAS @ MEM,prop_reb,over,Taylor Hendricks,1641707.0,7.5,draftkings,740.0,8.4,0.1527,6.55,0.1113,0.1113,0.0415,,0.2828,0.1205,0.0126,0.0004,False,True,False,Cedric Coward,0.2049,0.1453
 401937080,SAS @ MEM,prop_pts,over,Taylor Hendricks,1641707.0,7.5,draftkings,-110.0,1.91,0.6718,1.49,0.4895,0.4895,0.1822,,0.2825,0.5304,0.0125,0.0034,True,True,True,Cedric Coward,0.7829,0.6615
 401937080,SAS @ MEM,prop_pts,over,Taylor Hendricks,1641707.0,7.5,draftkings,-110.0,1.91,0.6718,1.49,0.4895,0.4895,0.1822,,0.2825,0.5304,0.0125,0.0034,True,True,True,Cedric Coward,0.7829,0.6615
+401937079,BOS @ ATL,prop_pra,over,Dyson Daniels,1630700.0,34.5,draftkings,960.0,10.6,0.1209,8.27,0.0882,0.0882,0.0327,,0.2812,0.0955,0.0122,0.0003,False,True,False,,,
 401937080,SAS @ MEM,prop_reb,over,Taylor Hendricks,1641707.0,4.5,draftkings,150.0,2.5,0.5115,1.96,0.3738,0.3738,0.1377,,0.2787,0.4047,0.0117,0.0019,False,False,False,Cedric Coward,0.5876,0.4943
+401937079,BOS @ ATL,prop_pa,over,Dyson Daniels,1630700.0,24.5,draftkings,910.0,10.1,0.1266,7.9,0.0925,0.0925,0.034,,0.2785,0.1002,0.0116,0.0003,False,True,False,,,
 401937080,SAS @ MEM,prop_reb,over,Julian Champagnie,1630577.0,8.5,draftkings,1680.0,17.8,0.0717,13.95,0.0525,0.0525,0.0192,,0.2762,0.0568,0.0111,0.0002,False,False,False,,,
 401937080,SAS @ MEM,prop_ast,over,Cedric Coward,1642907.0,7.5,draftkings,1660.0,17.6,0.0722,13.85,0.0531,0.0531,0.0191,,0.2705,0.0574,0.0098,0.0001,False,True,False,Cedric Coward,0.0,0.0813
 401937080,SAS @ MEM,prop_ast,over,Taylor Hendricks,1641707.0,3.5,draftkings,2300.0,24.0,0.0523,19.12,0.0389,0.0389,0.0134,,0.2555,0.0419,0.0065,0.0001,False,True,False,,,
 401937079,BOS @ ATL,prop_reb,over,Corey Kispert,1630557.0,3.5,draftkings,407.0,5.07,0.2467,4.05,0.1843,0.1843,0.0623,,0.2506,0.1983,0.0054,0.0003,False,True,False,,,
 401937080,SAS @ MEM,prop_pts,over,Taylor Hendricks,1641707.0,14.5,draftkings,506.0,6.06,0.2058,4.86,0.1542,0.1542,0.0516,,0.2471,0.1658,0.0046,0.0002,False,True,False,Cedric Coward,0.3092,0.1953
 401937079,BOS @ ATL,prop_fg3m,under,Aaron Wiggins,1630598.0,2.5,draftkings,105.0,2.05,0.6062,1.65,0.4559,0.4559,0.1503,,0.2427,0.4896,0.0036,0.0009,True,True,True,,,
-401937079,BOS @ ATL,prop_pa,over,Dyson Daniels,1630700.0,24.5,draftkings,880.0,9.8,0.1266,7.9,0.0954,0.0954,0.0312,,0.2405,0.1024,0.0031,0.0001,False,True,False,,,
 401937080,SAS @ MEM,prop_pa,over,Stephon Castle,1642264.0,29.5,draftkings,365.0,4.65,0.2654,3.77,0.201,0.201,0.0644,,0.2341,0.2154,0.0017,0.0001,False,True,False,,,
 401937080,SAS @ MEM,prop_blk,over,Victor Wembanyama,1641705.0,4.5,draftkings,199.0,2.99,0.4127,2.42,0.3126,0.3126,0.1001,,0.2339,0.335,0.0016,0.0002,False,True,False,,,
-401937079,BOS @ ATL,prop_pra,over,Dyson Daniels,1630700.0,34.5,draftkings,920.0,10.2,0.1209,8.27,0.0916,0.0916,0.0292,,0.2328,0.0982,0.0014,0.0,False,True,False,,,
