@@ -1,7 +1,7 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937080,MEM,905041935,Cameron Boozer,Out,,0.0,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,
-401937080,MEM,1642907,Cedric Coward,Starting,Injury/Illness-RightCalfSoreness,1.0,,,1.0
-401937080,MEM,1641744,Zach Edey,Starting,,1.0,,,1.0
+401937080,MEM,1642907,Cedric Coward,Available,Injury/Illness-RightCalfSoreness,1.0,,,
+401937080,MEM,1641744,Zach Edey,,,1.0,,,
 401937080,MEM,203924,Jerami Grant,Out,Injury/Illness-LeftCalfStrain,0.0,Grant (calf) has been ruled out for Tuesday's game against the Spurs.,,
 401937080,MEM,1641707,Taylor Hendricks,,,1.0,,,
 401937080,MEM,1641713,GG Jackson,Out,,0.0,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,
@@ -9,23 +9,23 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937080,MEM,905231919,Karim Lopez,Out,GLeague-OnAssignment,0.0,,,
 401937080,MEM,1643133,Lawson Lovering,,,1.0,,,
 401937080,MEM,1642942,Jahmai Mashack,,,1.0,,,
-401937080,MEM,1631200,Kris Murray,Starting,,1.0,,,1.0
+401937080,MEM,1631200,Kris Murray,,,1.0,,,
 401937080,MEM,1630590,Scotty Pippen Jr.,Available,,1.0,,,
 401937080,MEM,904593016,Quinten Post,,,1.0,,,
 401937080,MEM,1641765,Olivier-Maxence Prosper,,,1.0,,,
 401937080,MEM,905105462,Richie Saunders,Out,Injury/Illness-RightKneeSurgery,0.0,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,
 401937080,MEM,1642914,Javon Small,,,1.0,,,
-401937080,MEM,1642285,Cam Spencer,Starting,,1.0,,,1.0
+401937080,MEM,1642285,Cam Spencer,,,1.0,,,
 401937080,MEM,1630191,Isaiah Stewart,,,1.0,,,
-401937080,MEM,1642377,Jaylen Wells,Starting,,1.0,,,1.0
+401937080,MEM,1642377,Jaylen Wells,,,1.0,,,
 401937080,SAS,203084,Harrison Barnes,,,1.0,,,
 401937080,SAS,905105337,Maliq Brown,,,1.0,,,
 401937080,SAS,1642868,Carter Bryant,,,1.0,,,
-401937080,SAS,1642264,Stephon Castle,Starting,,1.0,,,1.0
+401937080,SAS,1642264,Stephon Castle,,,1.0,,,
 401937080,SAS,1630577,Julian Champagnie,,,1.0,,,
-401937080,SAS,1628368,De'Aaron Fox,Starting,,1.0,,,1.0
+401937080,SAS,1628368,De'Aaron Fox,,,1.0,,,
 401937080,SAS,905107968,Ja'Kobi Gillespie,,,1.0,,,
-401937080,SAS,1642844,Dylan Harper,Starting,,1.0,,,1.0
+401937080,SAS,1642844,Dylan Harper,,,1.0,,,
 401937080,SAS,202699,Tobias Harris,Out,Injury/Illness-LeftCalfStrain,0.0,"Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",,
 401937080,SAS,1629640,Keldon Johnson,,,1.0,,,
 401937080,SAS,1642357,David Jones Garcia,,,1.0,,,
@@ -33,5 +33,5 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937080,SAS,1629162,Jordan McLaughlin,,,1.0,,,
 401937080,SAS,905101845,Jayden Quaintance,Out,Injury/Illness-RightKneeSurgery,0.0,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,,
 401937080,SAS,905105809,Tarris Reed Jr.,,,1.0,,,
-401937080,SAS,1630170,Devin Vassell,Starting,,1.0,,,1.0
-401937080,SAS,1641705,Victor Wembanyama,Starting,,1.0,,,1.0
+401937080,SAS,1630170,Devin Vassell,,,1.0,,,
+401937080,SAS,1641705,Victor Wembanyama,,,1.0,,,
