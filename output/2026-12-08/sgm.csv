@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAS @ MEM,Cedric Coward pts under 17.5 + SAS win,2,0.5033,0.4144,2.41,2.53,2.47,0.0244,1.042,2.10-2.50
-SAS @ MEM,Cam Spencer pts under 16.5 + SAS win,2,0.4842,0.4193,2.38,2.5,2.44,0.0225,1.04,2.10-2.50
-SAS @ MEM,Cedric Coward pr under 25.5 + SAS win,2,0.5012,0.426,2.35,2.46,2.3,-0.0221,1.035,2.10-2.50
-SAS @ MEM,Cedric Coward pts under 17.5 + Kris Murray 5+ pr,2,0.588,0.4662,2.14,2.25,2.07,-0.0343,0.997,1.85-2.10
-SAS @ MEM,Devin Vassell pts under 11.5 + Kris Murray 5+ pr,2,0.515,0.464,2.16,2.26,2.08,-0.0344,0.998,1.85-2.10
-SAS @ MEM,Cam Spencer pts under 16.5 + Kris Murray 5+ pr,2,0.5666,0.4725,2.12,2.22,2.04,-0.0346,0.997,1.85-2.10
+SAS @ MEM,Cam Spencer pts under 16.5 + SAS win,2,0.4842,0.4201,2.38,2.5,2.41,0.0111,1.04,2.10-2.50
+SAS @ MEM,Stephon Castle 16+ pts + SAS win,2,0.4567,0.418,2.39,2.51,2.34,-0.0223,1.034,2.10-2.50
+SAS @ MEM,Cedric Coward pts under 17.5 + Kris Murray 5+ pr,2,0.588,0.4665,2.14,2.25,2.07,-0.0344,0.997,1.85-2.10
+SAS @ MEM,Cedric Coward pts under 17.5 + Keldon Johnson 5+ pr,2,0.5828,0.4666,2.14,2.25,2.07,-0.0354,0.999,1.85-2.10
+SAS @ MEM,Dylan Harper pts under 19.5 + Julian Champagnie 5+ pa,2,0.5942,0.4597,2.18,2.28,2.1,-0.0355,0.995,1.85-2.10
+SAS @ MEM,SAS win + Julian Champagnie 10+ pra,2,0.6657,0.6005,1.67,1.75,1.56,-0.0661,1.009,1.50-1.65
 SAS @ MEM,SAS win + Jaylen Wells 10+ pra,2,0.6596,0.6066,1.65,1.73,1.5,-0.0897,0.989,1.50-1.65
-SAS @ MEM,SAS win + Julian Champagnie 5+ pa + Stephon Castle 10+ pts,3,0.6377,0.554,1.8,1.9,1.6,-0.1109,1.016,1.50-1.65
-SAS @ MEM,SAS win + Julian Champagnie 5+ pa + Keldon Johnson 5+ pr,3,0.6766,0.5869,1.7,1.79,1.51,-0.1161,1.01,1.50-1.65
-SAS @ MEM,SAS win + Julian Champagnie 5+ pa + Jaylen Wells 10+ pra,3,0.6152,0.5213,1.92,2.01,1.69,-0.1212,0.997,1.65-1.85
-SAS @ MEM,SAS win + Julian Champagnie 5+ pa + Kris Murray 5+ pa,3,0.6093,0.5228,1.91,2.01,1.67,-0.125,0.996,1.65-1.85
-SAS @ MEM,SAS win + Jaylen Wells 10+ pra + Stephon Castle 10+ pts,3,0.5814,0.5123,1.95,2.05,1.69,-0.1326,0.996,1.65-1.85
+SAS @ MEM,SAS win + Julian Champagnie 10+ pra + Stephon Castle 10+ pts,3,0.5884,0.505,1.98,2.08,1.77,-0.1056,1.018,1.65-1.85
+SAS @ MEM,SAS win + Julian Champagnie 5+ pa + Stephon Castle 10+ pts,3,0.6377,0.5522,1.81,1.9,1.61,-0.1101,1.016,1.50-1.65
+SAS @ MEM,SAS win + Julian Champagnie 10+ pra + Victor Wembanyama 2+ blk,3,0.5959,0.5168,1.93,2.03,1.71,-0.1174,1.008,1.65-1.85
+SAS @ MEM,SAS win + Julian Champagnie 10+ pra + Jaylen Wells 10+ pra,3,0.5673,0.4783,2.09,2.2,1.84,-0.1184,0.998,1.65-1.85
