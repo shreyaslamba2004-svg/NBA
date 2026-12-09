@@ -1,13 +1,13 @@
 game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,market_source,p_over_blend
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,13.5,False,0.613,0.695,est,0.6767
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,12.5,False,0.6732,0.735,est,0.7211
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,13.5,False,0.613,0.6808,est,0.6656
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,14.5,False,0.5536,0.6302,book,0.613
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,15.5,False,0.4977,0.5877,est,0.5676
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,16.5,False,0.4411,0.5317,est,0.5114
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,17.5,True,0.3875,0.4765,book,0.4566
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,18.5,False,0.3379,0.4234,est,0.4043
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,15.5,False,0.4977,0.5716,est,0.555
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,16.5,True,0.4411,0.5151,book,0.4985
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,17.5,False,0.3875,0.4765,book,0.4566
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,18.5,False,0.3379,0.4073,est,0.3917
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,19.5,False,0.2934,0.3815,book,0.3618
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,20.5,False,0.2514,0.3257,est,0.3091
-401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,21.5,False,0.2163,0.2842,est,0.269
+401937080,SAS @ MEM,MEM,1642907,Cedric Coward,pts,20.5,False,0.2514,0.3113,est,0.2979
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,reb,4.5,False,0.8222,0.8148,book,0.8165
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,reb,5.5,False,0.716,0.7231,book,0.7215
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,reb,6.5,False,0.5947,0.6178,book,0.6126
@@ -66,15 +66,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,ra,11.5,False,0.4446,0.4478,est,0.4471
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,ra,12.5,False,0.3548,0.3578,est,0.3571
 401937080,SAS @ MEM,MEM,1642907,Cedric Coward,ra,13.5,False,0.2765,0.2791,est,0.2785
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,4.5,False,0.8326,0.842,est,0.8399
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,5.5,False,0.7554,0.768,est,0.7651
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,6.5,False,0.6725,0.6876,est,0.6842
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,7.5,False,0.5888,0.6055,est,0.6018
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,8.5,True,0.5037,0.521,book,0.5171
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,9.5,False,0.4244,0.4415,est,0.4377
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,10.5,False,0.3534,0.3694,est,0.3658
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,11.5,False,0.2885,0.3029,est,0.2997
-401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,12.5,False,0.2327,0.2453,est,0.2425
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,4.5,False,0.8326,0.8416,est,0.8396
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,5.5,False,0.7554,0.7675,est,0.7648
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,6.5,False,0.6725,0.687,est,0.6837
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,7.5,False,0.5888,0.6048,est,0.6012
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,8.5,True,0.5037,0.5203,book,0.5166
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,9.5,False,0.4244,0.4711,book,0.4606
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,10.5,False,0.3534,0.3687,est,0.3653
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,11.5,False,0.2885,0.3023,est,0.2992
+401937080,SAS @ MEM,MEM,1641744,Zach Edey,pts,12.5,False,0.2327,0.2448,est,0.2421
 401937080,SAS @ MEM,MEM,1641744,Zach Edey,reb,4.5,False,0.7557,0.7756,book,0.7711
 401937080,SAS @ MEM,MEM,1641744,Zach Edey,reb,5.5,False,0.6429,0.6778,book,0.67
 401937080,SAS @ MEM,MEM,1641744,Zach Edey,reb,6.5,False,0.5252,0.5666,book,0.5573
@@ -130,14 +130,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1641744,Zach Edey,ra,9.5,False,0.3381,0.3685,est,0.3616
 401937080,SAS @ MEM,MEM,1641744,Zach Edey,ra,10.5,False,0.2578,0.2841,est,0.2782
 401937080,SAS @ MEM,MEM,1641744,Zach Edey,ra,11.5,False,0.1909,0.2123,est,0.2075
-401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,3.5,False,0.9081,0.8681,est,0.8771
-401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,4.5,False,0.8499,0.7904,est,0.8037
+401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,3.5,False,0.9081,0.8611,est,0.8716
+401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,4.5,False,0.8499,0.7802,est,0.7958
 401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,5.5,False,0.7752,0.6461,book,0.675
-401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,6.5,False,0.6937,0.6013,est,0.622
-401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,7.5,True,0.6096,0.5098,book,0.5322
-401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,8.5,False,0.5248,0.4238,est,0.4464
+401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,6.5,False,0.6937,0.5869,est,0.6108
+401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,7.5,True,0.6096,0.4948,book,0.5205
+401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,8.5,False,0.5248,0.4669,book,0.4799
 401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,9.5,False,0.4472,0.383,book,0.3974
-401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,10.5,False,0.3734,0.2841,est,0.3041
+401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,10.5,False,0.3734,0.2721,est,0.2947
 401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,pts,11.5,False,0.3084,0.2741,book,0.2818
 401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,reb,0.5,False,0.9678,0.957,est,0.9594
 401937080,SAS @ MEM,MEM,1641707,Taylor Hendricks,reb,1.5,False,0.8828,0.8483,est,0.856
@@ -259,15 +259,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1642942,Jahmai Mashack,ra,5.5,False,0.282,,model only,0.282
 401937080,SAS @ MEM,MEM,1642942,Jahmai Mashack,ra,6.5,False,0.1842,,model only,0.1842
 401937080,SAS @ MEM,MEM,1642942,Jahmai Mashack,ra,7.5,False,0.1158,,model only,0.1158
-401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,2.5,False,0.8968,0.9166,est,0.9122
-401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,3.5,False,0.8046,0.8389,est,0.8312
-401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,4.5,False,0.6892,0.7371,est,0.7264
+401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,2.5,False,0.8968,0.9132,est,0.9095
+401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,3.5,False,0.8046,0.833,est,0.8266
+401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,4.5,False,0.6892,0.7287,est,0.7198
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,5.5,False,0.5666,0.5947,book,0.5884
-401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,6.5,True,0.4512,0.5098,book,0.4967
+401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,6.5,True,0.4512,0.499,book,0.4883
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,7.5,False,0.3487,0.4267,book,0.4092
-401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,8.5,False,0.2628,0.3108,est,0.3
+401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,8.5,False,0.2628,0.3016,est,0.2929
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,9.5,False,0.1911,0.2876,book,0.266
-401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,10.5,False,0.1368,0.167,est,0.1602
+401937080,SAS @ MEM,MEM,1631200,Kris Murray,pts,10.5,False,0.1368,0.1611,est,0.1556
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,reb,1.5,False,0.8865,0.909,est,0.904
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,reb,2.5,False,0.7416,0.7586,book,0.7548
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,reb,3.5,False,0.5671,0.6123,book,0.6022
@@ -323,15 +323,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,ra,7.5,False,0.2855,0.3376,est,0.326
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,ra,8.5,False,0.1935,0.2344,est,0.2253
 401937080,SAS @ MEM,MEM,1631200,Kris Murray,ra,9.5,False,0.1216,0.1501,est,0.1437
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,3.5,False,0.8173,,model only,0.8173
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,4.5,False,0.7382,,model only,0.7382
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,5.5,False,0.6519,,model only,0.6519
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,6.5,False,0.5646,,model only,0.5646
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,7.5,False,0.4807,,model only,0.4807
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,8.5,False,0.4008,,model only,0.4008
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,9.5,False,0.3322,,model only,0.3322
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,10.5,False,0.2701,,model only,0.2701
-401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,11.5,False,0.2187,,model only,0.2187
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,4.5,False,0.7382,0.7954,est,0.7826
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,5.5,False,0.6519,0.7208,est,0.7053
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,6.5,False,0.5646,0.6413,est,0.6241
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,7.5,False,0.4807,0.5606,est,0.5427
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,8.5,True,0.4008,0.4797,book,0.462
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,9.5,False,0.3322,0.4068,est,0.3901
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,10.5,False,0.2701,0.3378,est,0.3226
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,11.5,False,0.2187,0.2784,est,0.265
+401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,pts,12.5,False,0.1746,0.2257,est,0.2143
 401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,reb,0.5,False,0.8318,,model only,0.8318
 401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,reb,1.5,False,0.5894,,model only,0.5894
 401937080,SAS @ MEM,MEM,1630590,Scotty Pippen Jr.,reb,2.5,False,0.3674,,model only,0.3674
@@ -519,15 +519,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1642914,Javon Small,ra,7.5,False,0.295,,model only,0.295
 401937080,SAS @ MEM,MEM,1642914,Javon Small,ra,8.5,False,0.2123,,model only,0.2123
 401937080,SAS @ MEM,MEM,1642914,Javon Small,ra,9.5,False,0.1488,,model only,0.1488
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,12.5,False,0.6007,0.7283,est,0.6997
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,13.5,False,0.5356,0.6727,est,0.642
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,14.5,False,0.4745,0.6167,est,0.5848
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,15.5,False,0.4151,0.5584,est,0.5263
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,16.5,True,0.3576,0.4979,book,0.4665
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,17.5,False,0.3059,0.4398,est,0.4098
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,18.5,False,0.2637,0.3895,est,0.3613
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,19.5,False,0.2229,0.3382,est,0.3123
-401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,20.5,False,0.188,0.292,est,0.2687
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,12.5,False,0.6007,0.7243,est,0.6966
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,13.5,False,0.5356,0.6683,est,0.6385
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,14.5,False,0.4745,0.6119,est,0.5812
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,15.5,False,0.4151,0.5535,est,0.5225
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,16.5,True,0.3576,0.4929,book,0.4626
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,17.5,False,0.3059,0.4349,est,0.406
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,18.5,False,0.2637,0.3848,est,0.3576
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,19.5,False,0.2229,0.3337,est,0.3089
+401937080,SAS @ MEM,MEM,1642285,Cam Spencer,pts,20.5,False,0.188,0.2879,est,0.2655
 401937080,SAS @ MEM,MEM,1642285,Cam Spencer,reb,0.5,False,0.9574,0.9653,est,0.9635
 401937080,SAS @ MEM,MEM,1642285,Cam Spencer,reb,1.5,False,0.8348,0.8621,est,0.856
 401937080,SAS @ MEM,MEM,1642285,Cam Spencer,reb,2.5,False,0.6483,0.6833,book,0.6755
@@ -588,14 +588,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1642285,Cam Spencer,ra,12.5,False,0.295,0.3202,est,0.3145
 401937080,SAS @ MEM,MEM,1642285,Cam Spencer,ra,13.5,False,0.2237,0.2449,est,0.2401
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,5.5,False,0.7901,0.7572,book,0.7646
-401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,6.5,False,0.7168,0.7243,est,0.7226
+401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,6.5,False,0.7168,0.727,est,0.7247
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,7.5,False,0.6401,0.6261,book,0.6292
-401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,8.5,False,0.5644,0.5736,est,0.5716
-401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,9.5,True,0.4843,0.4937,book,0.4916
-401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,10.5,False,0.412,0.4212,est,0.4191
+401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,8.5,False,0.5644,0.577,est,0.5742
+401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,9.5,True,0.4843,0.4971,book,0.4942
+401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,10.5,False,0.412,0.4245,est,0.4217
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,11.5,False,0.3492,0.3694,book,0.3649
-401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,12.5,False,0.294,0.3019,est,0.3001
-401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,13.5,False,0.2394,0.2463,est,0.2448
+401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,12.5,False,0.294,0.3048,est,0.3024
+401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,pts,13.5,False,0.2394,0.2488,est,0.2467
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,reb,1.5,False,0.8745,0.8881,est,0.885
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,reb,2.5,False,0.7318,0.734,book,0.7335
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,reb,3.5,False,0.5682,0.5884,book,0.5839
@@ -652,14 +652,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,ra,6.5,False,0.3108,0.3037,est,0.3053
 401937080,SAS @ MEM,MEM,1630191,Isaiah Stewart,ra,7.5,False,0.2158,0.2102,est,0.2114
 401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,5.5,False,0.8711,0.7775,book,0.7985
-401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,6.5,False,0.8059,0.7718,est,0.7794
+401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,6.5,False,0.8059,0.7693,est,0.7775
 401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,7.5,False,0.7307,0.6581,book,0.6744
-401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,8.5,False,0.6541,0.6064,est,0.6171
-401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,9.5,True,0.5752,0.5246,book,0.5359
-401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,10.5,False,0.492,0.4411,est,0.4525
+401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,8.5,False,0.6541,0.6029,est,0.6144
+401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,9.5,True,0.5752,0.521,book,0.5331
+401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,10.5,False,0.492,0.4375,est,0.4497
 401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,11.5,False,0.4175,0.3943,book,0.3995
-401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,12.5,False,0.3525,0.3073,est,0.3174
-401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,13.5,False,0.2915,0.251,est,0.2601
+401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,12.5,False,0.3525,0.3042,est,0.315
+401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,pts,13.5,False,0.2915,0.2483,est,0.258
 401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,reb,0.5,False,0.9607,0.9527,est,0.9545
 401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,reb,1.5,False,0.839,0.8111,est,0.8173
 401937080,SAS @ MEM,MEM,1642377,Jaylen Wells,reb,2.5,False,0.6607,0.6008,book,0.6142
@@ -779,15 +779,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1642868,Carter Bryant,ra,4.5,False,0.3206,,model only,0.3206
 401937080,SAS @ MEM,SAS,1642868,Carter Bryant,ra,5.5,False,0.2086,,model only,0.2086
 401937080,SAS @ MEM,SAS,1642868,Carter Bryant,ra,6.5,False,0.1276,,model only,0.1276
-401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,12.5,False,0.7589,0.7194,est,0.7283
-401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,13.5,False,0.7076,0.6634,est,0.6733
+401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,12.5,False,0.7589,0.7193,est,0.7281
+401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,13.5,False,0.7076,0.6632,est,0.6731
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,14.5,False,0.655,0.596,book,0.6092
-401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,15.5,False,0.5967,0.5465,est,0.5577
-401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,16.5,True,0.5376,0.4863,book,0.4978
+401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,15.5,False,0.5967,0.519,book,0.5364
+401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,16.5,True,0.5376,0.4861,book,0.4976
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,17.5,False,0.4823,0.4307,book,0.4423
-401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,18.5,False,0.4301,0.3807,est,0.3918
+401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,18.5,False,0.4301,0.3805,est,0.3916
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,19.5,False,0.3789,0.3314,book,0.342
-401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,20.5,False,0.3313,0.2875,est,0.2973
+401937080,SAS @ MEM,SAS,1642264,Stephon Castle,pts,20.5,False,0.3313,0.2874,est,0.2972
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,reb,2.5,False,0.8933,0.8438,book,0.8549
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,reb,3.5,False,0.7805,0.7332,book,0.7438
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,reb,4.5,False,0.6334,0.5935,book,0.6024
@@ -848,15 +848,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,ra,12.5,False,0.4421,0.4306,est,0.4332
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,ra,13.5,False,0.3513,0.3407,est,0.3431
 401937080,SAS @ MEM,SAS,1642264,Stephon Castle,ra,14.5,False,0.2759,0.2666,est,0.2687
-401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,4.5,False,0.8575,0.8455,est,0.8482
+401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,3.5,False,0.9174,0.8864,est,0.8934
+401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,4.5,False,0.8575,0.8087,est,0.8197
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,5.5,False,0.7834,0.6998,book,0.7185
-401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,6.5,False,0.692,0.6714,est,0.676
-401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,7.5,False,0.6,0.5681,book,0.5752
-401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,8.5,True,0.5091,0.4853,book,0.4906
+401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,6.5,False,0.692,0.6122,est,0.6301
+401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,7.5,True,0.6,0.5131,book,0.5326
+401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,8.5,False,0.5091,0.4783,book,0.4852
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,9.5,False,0.4206,0.4081,book,0.4109
-401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,10.5,False,0.3405,0.3195,est,0.3242
+401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,10.5,False,0.3405,0.2662,est,0.2829
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,11.5,False,0.2697,0.2902,book,0.2856
-401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,pts,12.5,False,0.2102,0.1949,est,0.1983
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,reb,0.5,False,0.9839,0.9778,est,0.9792
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,reb,1.5,False,0.9248,0.899,est,0.9048
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,reb,2.5,False,0.8082,0.7391,book,0.7546
@@ -914,15 +914,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,ra,6.5,False,0.4213,0.3578,est,0.372
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,ra,7.5,False,0.2985,0.2457,est,0.2575
 401937080,SAS @ MEM,SAS,1630577,Julian Champagnie,ra,8.5,False,0.2049,0.1647,est,0.1737
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,9.5,False,0.7304,0.7506,est,0.746
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,10.5,False,0.6629,0.6859,est,0.6808
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,11.5,False,0.592,0.6171,est,0.6115
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,12.5,False,0.5211,0.5472,est,0.5414
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,13.5,True,0.4569,0.4831,book,0.4772
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,14.5,False,0.396,0.4214,est,0.4157
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,15.5,False,0.3369,0.3607,est,0.3554
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,16.5,False,0.2863,0.3083,est,0.3033
-401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,17.5,False,0.2388,0.2585,est,0.2541
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,9.5,False,0.7304,0.7555,est,0.7498
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,10.5,False,0.6629,0.6916,est,0.6852
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,11.5,False,0.592,0.6234,est,0.6163
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,12.5,False,0.5211,0.5538,est,0.5464
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,13.5,True,0.4569,0.4897,book,0.4824
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,14.5,False,0.396,0.4279,est,0.4207
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,15.5,False,0.3369,0.3669,est,0.3601
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,16.5,False,0.2863,0.3139,est,0.3077
+401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,pts,17.5,False,0.2388,0.2635,est,0.258
 401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,reb,0.5,False,0.9732,0.9734,est,0.9733
 401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,reb,1.5,False,0.8799,0.8807,est,0.8805
 401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,reb,2.5,False,0.7299,0.7157,book,0.7189
@@ -981,15 +981,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,ra,10.5,False,0.3643,0.373,est,0.3711
 401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,ra,11.5,False,0.2761,0.2836,est,0.2819
 401937080,SAS @ MEM,SAS,1628368,De'Aaron Fox,ra,12.5,False,0.1995,0.2055,est,0.2041
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,15.5,False,0.5651,0.6786,est,0.6532
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,16.5,False,0.5116,0.6299,est,0.6034
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,14.5,False,0.6191,0.7357,book,0.7096
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,15.5,False,0.5651,0.6552,est,0.635
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,16.5,False,0.5116,0.6049,est,0.584
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,17.5,False,0.4605,0.591,book,0.5618
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,18.5,False,0.4108,0.5312,est,0.5042
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,19.5,True,0.3631,0.4809,book,0.4545
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,20.5,False,0.3173,0.4303,est,0.405
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,21.5,False,0.2758,0.3822,est,0.3584
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,22.5,False,0.2377,0.3363,est,0.3142
-401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,23.5,False,0.2068,0.2975,est,0.2772
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,18.5,True,0.4108,0.5048,book,0.4838
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,19.5,False,0.3631,0.487,book,0.4593
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,20.5,False,0.3173,0.4046,est,0.3851
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,21.5,False,0.2758,0.3576,est,0.3393
+401937080,SAS @ MEM,SAS,1642844,Dylan Harper,pts,22.5,False,0.2377,0.3131,est,0.2962
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,reb,1.5,False,0.9459,0.9355,est,0.9378
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,reb,2.5,False,0.8572,0.8116,book,0.8218
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,reb,3.5,False,0.7224,0.6771,book,0.6873
@@ -1049,15 +1049,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,ra,9.5,False,0.4481,0.4272,est,0.4319
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,ra,10.5,False,0.3464,0.3274,est,0.3317
 401937080,SAS @ MEM,SAS,1642844,Dylan Harper,ra,11.5,False,0.2581,0.2422,est,0.2458
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,3.5,False,0.8369,0.8465,est,0.8444
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,4.5,False,0.7466,0.7601,est,0.7571
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,2.5,False,0.9112,0.8987,est,0.9015
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,3.5,False,0.8369,0.8161,est,0.8207
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,4.5,False,0.7466,0.7182,est,0.7246
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,5.5,False,0.6482,0.6251,book,0.6303
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,6.5,False,0.5496,0.5675,est,0.5635
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,7.5,True,0.4505,0.4685,book,0.4645
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,8.5,False,0.3603,0.3772,est,0.3734
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,6.5,True,0.5496,0.5135,book,0.5216
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,7.5,False,0.4505,0.4643,book,0.4612
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,8.5,False,0.3603,0.3276,est,0.335
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,9.5,False,0.2857,0.3268,book,0.3176
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,10.5,False,0.2216,0.2343,est,0.2315
-401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,11.5,False,0.1702,0.2184,book,0.2076
+401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,pts,10.5,False,0.2216,0.1976,est,0.2029
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,reb,1.5,False,0.8876,0.8878,est,0.8877
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,reb,2.5,False,0.7554,0.7362,book,0.7405
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,reb,3.5,False,0.593,0.5859,book,0.5875
@@ -1114,14 +1114,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,ra,7.5,False,0.2778,0.2928,est,0.2894
 401937080,SAS @ MEM,SAS,1629640,Keldon Johnson,ra,8.5,False,0.1922,0.2039,est,0.2013
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,7.5,False,0.7627,0.7423,book,0.7469
-401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,8.5,False,0.6869,0.7057,est,0.7015
+401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,8.5,False,0.6869,0.7097,est,0.7046
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,9.5,False,0.6136,0.6167,book,0.616
-401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,10.5,False,0.5366,0.5586,est,0.5537
-401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,11.5,True,0.4599,0.482,book,0.477
-401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,12.5,False,0.3892,0.4105,est,0.4057
-401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,13.5,False,0.3255,0.3453,est,0.3409
+401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,10.5,False,0.5366,0.5201,book,0.5238
+401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,11.5,True,0.4599,0.4869,book,0.4808
+401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,12.5,False,0.3892,0.4153,est,0.4094
+401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,13.5,False,0.3255,0.3498,est,0.3443
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,14.5,False,0.2692,0.3015,book,0.2943
-401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,15.5,False,0.2211,0.2368,est,0.2333
+401937080,SAS @ MEM,SAS,1630170,Devin Vassell,pts,15.5,False,0.2211,0.2404,est,0.236
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,reb,0.5,False,0.971,0.9649,est,0.9663
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,reb,1.5,False,0.8832,0.8613,est,0.8662
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,reb,2.5,False,0.7298,0.688,book,0.6974
@@ -1180,15 +1180,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,ra,7.5,False,0.3577,0.3167,est,0.3259
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,ra,8.5,False,0.2479,0.2152,est,0.2226
 401937080,SAS @ MEM,SAS,1630170,Devin Vassell,ra,9.5,False,0.1628,0.1392,est,0.1445
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,26.5,False,0.5795,0.631,est,0.6194
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,27.5,False,0.5428,0.5956,est,0.5838
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,28.5,False,0.5076,0.5613,est,0.5492
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,29.5,False,0.4728,0.5266,est,0.5146
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,30.5,True,0.4391,0.4927,book,0.4807
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,31.5,False,0.408,0.461,est,0.4491
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,32.5,False,0.3742,0.4259,est,0.4143
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,33.5,False,0.3438,0.394,est,0.3828
-401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,34.5,False,0.3164,0.3648,est,0.354
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,26.5,False,0.5795,0.6288,est,0.6178
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,27.5,False,0.5428,0.5934,est,0.5821
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,28.5,False,0.5076,0.559,est,0.5475
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,29.5,False,0.4728,0.5101,book,0.5017
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,30.5,True,0.4391,0.4904,book,0.4789
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,31.5,False,0.408,0.4756,book,0.4605
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,32.5,False,0.3742,0.4237,est,0.4126
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,33.5,False,0.3438,0.3918,est,0.3811
+401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,pts,34.5,False,0.3164,0.3627,est,0.3523
 401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,reb,8.5,False,0.8115,0.7959,book,0.7994
 401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,reb,9.5,False,0.7289,0.7202,book,0.7221
 401937080,SAS @ MEM,SAS,1641705,Victor Wembanyama,reb,10.5,False,0.6375,0.6331,book,0.6341

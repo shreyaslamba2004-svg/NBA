@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ MEM,Cam Spencer pts under 16.5 + SAS win,2,0.5167,0.417,2.4,2.52,2.4,-0.0006,1.039,2.10-2.50
+SAS @ MEM,Cedric Coward pts under 17.5 + SAS win,2,0.4956,0.4161,2.4,2.52,2.47,0.0285,1.045,2.10-2.50
+SAS @ MEM,Cam Spencer pts under 16.5 + SAS win,2,0.5167,0.4262,2.35,2.46,2.41,0.0257,1.039,2.10-2.50
 SAS @ MEM,Cam Spencer pa under 23.5 + SAS win,2,0.497,0.4104,2.44,2.56,2.43,-0.0036,1.044,2.10-2.50
-SAS @ MEM,Cam Spencer pra under 27.5 + SAS win,2,0.5057,0.4207,2.38,2.5,2.36,-0.0082,1.042,2.10-2.50
-SAS @ MEM,Cam Spencer pts under 16.5 + Victor Wembanyama 2+ blk,2,0.5795,0.4523,2.21,2.32,2.09,-0.0528,1.001,1.85-2.10
-SAS @ MEM,Cam Spencer pr under 20.5 + Julian Champagnie 5+ pa,2,0.6036,0.4639,2.16,2.26,2.04,-0.0531,0.996,1.85-2.10
-SAS @ MEM,Cam Spencer pr under 20.5 + Stephon Castle 10+ pts,2,0.5858,0.4584,2.18,2.29,2.06,-0.0539,1.001,1.85-2.10
+SAS @ MEM,Cam Spencer pts under 16.5 + Keldon Johnson 5+ pr,2,0.5982,0.4795,2.09,2.19,2.02,-0.033,0.997,1.85-2.10
+SAS @ MEM,Cedric Coward pts under 17.5 + Keldon Johnson 5+ pr,2,0.5713,0.466,2.15,2.25,2.07,-0.0347,0.999,1.85-2.10
+SAS @ MEM,Dylan Harper pts under 19.5 + Julian Champagnie 5+ pa,2,0.5849,0.4583,2.18,2.29,2.1,-0.0385,0.997,1.85-2.10
 SAS @ MEM,SAS win + Julian Champagnie 10+ pra,2,0.6599,0.6036,1.66,1.74,1.54,-0.0674,1.012,1.50-1.65
 SAS @ MEM,SAS win + Jaylen Wells 10+ pra,2,0.6626,0.6012,1.66,1.75,1.52,-0.085,0.99,1.50-1.65
 SAS @ MEM,SAS win + Julian Champagnie 10+ pra + Stephon Castle 10+ pts,3,0.5966,0.5157,1.94,2.04,1.75,-0.0997,1.028,1.65-1.85
