@@ -1,13 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ ATL,Dyson Daniels 10+ pts + Jalen Johnson 4+ ast,2,0.5323,0.417,2.4,2.52,2.4,-0.0007,1.008,2.10-2.50
-BOS @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 15+ pr,2,0.5209,0.4196,2.38,2.5,2.37,-0.0059,1.012,2.10-2.50
-BOS @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 15+ pra,2,0.5615,0.4531,2.21,2.32,2.18,-0.0102,1.008,2.10-2.50
-BOS @ ATL,Dyson Daniels 10+ pts + Aaron Wiggins 10+ pra,2,0.579,0.4758,2.1,2.21,2.06,-0.019,1.004,1.85-2.10
-BOS @ ATL,Dyson Daniels 10+ pts + Nickeil Alexander-Walker 10+ pts,2,0.5671,0.4685,2.13,2.24,2.09,-0.0206,1.004,1.85-2.10
-BOS @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 4+ reb,2,0.5658,0.4681,2.14,2.24,2.08,-0.0259,0.999,1.85-2.10
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Aaron Wiggins 10+ pra,2,0.653,0.516,1.94,2.03,1.83,-0.056,1.002,1.65-1.85
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6625,0.5223,1.91,2.01,1.81,-0.0572,1.0,1.65-1.85
-BOS @ ATL,Payton Pritchard 3pm under 2.5 + Dyson Daniels 15+ pra,2,0.6522,0.5143,1.94,2.04,1.83,-0.0576,1.0,1.65-1.85
 SAS @ MEM,Taylor Hendricks 13+ pra + Isaiah Stewart 10+ pra,2,0.5944,0.4064,2.46,2.58,2.47,0.0032,1.009,2.10-2.50
 SAS @ MEM,Taylor Hendricks 9+ pa + Isaiah Stewart 10+ pra,2,0.583,0.4048,2.47,2.59,2.47,-0.0007,1.012,2.10-2.50
 SAS @ MEM,Taylor Hendricks 13+ pra + Jaylen Wells 10+ pra,2,0.6197,0.4272,2.34,2.46,2.34,-0.0017,1.007,2.10-2.50
