@@ -518,9 +518,9 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|
 | Last 7 days  |    132 |    74 |            13.25 |           10   |                  53.7 |                                  1.86 |                    3.5 |
 | Last 30 days |    633 |   330 |            23.05 |            3.6 |                 256.1 |                                 17.32 |                    6.8 |
-| Whole season |    892 |   439 |           -22.1  |           -2.5 |                 352.4 |                                 -0.03 |                   -0   |
+| Whole season |    891 |   439 |           -21.1  |           -2.4 |                 352.3 |                                  0.15 |                    0   |
 
-<details><summary>Every graded game prop (892)</summary>
+<details><summary>Every graded game prop (891)</summary>
 
 | date (US)   | bet                                      | game      | book        |   odds | EV    | sheet stake   | result   |   units (1 flat) |   profit at stake (% bankroll) |
 |:------------|:-----------------------------------------|:----------|:------------|-------:|:------|:--------------|:---------|-----------------:|-------------------------------:|
@@ -533,7 +533,7 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 | 2026-12-08  | Corey Kispert PTS under 8.5              | BOS @ ATL | draftkings  |   1.92 | +0.7% | 0.2%          | lost     |            -1    |                          -0.19 |
 | 2026-12-08  | Payton Pritchard PTS under 14.5          | BOS @ ATL | pointsbetau |   1.83 | +0.7% | 0.2%          | lost     |            -1    |                          -0.2  |
 | 2026-12-08  | Neemias Queta PTS under 9.5              | BOS @ ATL | unibet      |   2.08 | +0.5% | 0.1%          | won      |             1.08 |                           0.13 |
-| 2026-12-08  | Cedric Coward PTS under 16.5             | SAS @ MEM | sportsbet   |   2    | +0.3% | 0.1%          | lost     |            -1    |                          -0.07 |
+| 2026-12-08  | Cedric Coward PTS under 16.5             | SAS @ MEM | pointsbetau |   2    | +0.3% | 0.1%          | lost     |            -1    |                          -0.07 |
 | 2026-12-08  | Jayson Tatum PTS under 26.5              | BOS @ ATL | draftkings  |   1.88 | +0.3% | 0.1%          | lost     |            -1    |                          -0.07 |
 | 2026-12-08  | Derrick White PTS under 12.5             | BOS @ ATL | draftkings  |   1.95 | +0.1% | 0.0%          | lost     |            -1    |                          -0.04 |
 | 2026-12-07  | Noah Clowney PTS over 8.5 (9+)           | BKN @ CHI | pointsbetau |   2    | +3.4% | 0.9%          | won      |             1    |                           0.86 |
@@ -551,7 +551,7 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 | 2026-12-07  | Trey Murphy III PTS under 17.5           | GSW @ NOP | draftkings  |   1.91 | +0.5% | 0.1%          | won      |             0.91 |                           0.13 |
 | 2026-12-07  | Gui Santos REB under 3.5                 | GSW @ NOP | draftkings  |   2.19 | +0.2% | 0.1%          | lost     |            -1    |                          -0.05 |
 | 2026-12-07  | Egor Demin PTS over 9.5 (10+)            | BKN @ CHI | unibet      |   1.94 | +0.1% | 0.0%          | lost     |            -1    |                          -0.02 |
-| 2026-12-07  | Buddy Hield PTS under 14.5               | BKN @ CHI | pointsbetau |   2    | +0.0% | 0.0%          | won      |             1    |                           0.01 |
+| 2026-12-07  | Buddy Hield PTS under 14.5               | BKN @ CHI | sportsbet   |   2    | +0.0% | 0.0%          | won      |             1    |                           0.01 |
 | 2026-12-06  | Amen Thompson PTS over 17.5 (18+)        | PHX @ HOU | draftkings  |   2.26 | +9.5% | 1.9%          | lost     |            -1    |                          -1.89 |
 | 2026-12-06  | Trey Lyles PTS over 7.5 (8+)             | LAC @ MIN | tab         |   1.85 | +6.4% | 1.9%          | won      |             0.85 |                           1.61 |
 | 2026-12-06  | De'Andre Hunter PTS under 15.5           | SAC @ DEN | tab         |   1.95 | +4.9% | 1.3%          | lost     |            -1    |                          -1.29 |
@@ -619,7 +619,7 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 | 2026-12-03  | Scoot Henderson PTS over 13.5 (14+)      | UTA @ POR | pointsbetau |   2    | +1.2% | 0.3%          | won      |             1    |                           0.31 |
 | 2026-12-03  | Peyton Watson PTS under 11.5             | CLE @ CHI | betright    |   2    | +0.9% | 0.2%          | lost     |            -1    |                          -0.23 |
 | 2026-12-03  | Jalen Smith PTS under 15.5               | CLE @ CHI | unibet      |   1.92 | +0.8% | 0.2%          | won      |             0.92 |                           0.19 |
-| 2026-12-03  | Klay Thompson PTS under 13.5             | WAS @ MIA | tab         |   1.95 | +0.7% | 0.2%          | lost     |            -1    |                          -0.19 |
+| 2026-12-03  | Klay Thompson PTS under 13.5             | WAS @ MIA | pointsbetau |   1.95 | +0.7% | 0.2%          | lost     |            -1    |                          -0.19 |
 | 2026-12-02  | Luguentz Dort PTS over 9.5 (10+)         | IND @ ATL | draftkings  |   2.08 | +6.6% | 1.5%          | lost     |            -1    |                          -1.52 |
 | 2026-12-02  | Brook Lopez PTS over 11.5 (12+)          | MIN @ LAC | tab         |   2    | +5.9% | 1.5%          | won      |             1    |                           1.48 |
 | 2026-12-02  | Derrick Jones Jr. PTS over 9.5 (10+)     | MIN @ LAC | pointsbetau |   2.05 | +5.8% | 1.4%          | won      |             1.05 |                           1.44 |
