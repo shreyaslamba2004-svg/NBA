@@ -1,6 +1,6 @@
 # NBA model · Thu 10 Dec 2026 (US date)
 
-Updated **Fri 11 Dec, 08:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 11 Dec, 08:24 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -86,7 +86,7 @@ Game lines below assume every questionable player sits; each game's section show
 | DEN @ GSW | Fri 11 Dec 14:00 | 113.8–113.8 | DEN 50% | 1.99 / 2.01 | GSW +0.5 | 227.5 | GSW +1.5 covers 53%; o232.5 39% |
 | UTA @ LAL | Fri 11 Dec 14:00 | 109.3–117.5 | UTA 28% | 3.57 / 1.39 | LAL -8.5 | 226.5 | LAL -6.5 covers 55%; o222.5 59% |
 | MIN @ SAC | Fri 11 Dec 14:00 | 117.6–108.2 | MIN 75% | 1.33 / 4.00 | SAC +9.5 | 225.5 | SAC +10.5 covers 53%; o216.5 69% |
-| HOU @ LAC | Fri 11 Dec 14:30 | 113.3–108.7 | HOU 63% | 1.59 / 2.69 | LAC +4.5 | 221.5 | LAC +9.5 covers 64%; o220.5 53% |
+| HOU @ LAC | Fri 11 Dec 14:30 | 113.3–108.7 | HOU 63% | 1.59 / 2.69 | LAC +4.5 | 221.5 | LAC +9.5 covers 64%; o219.5 55% |
 | DET @ PHI | Fri 11 Dec 11:00 | 108.5–110.3 | DET 45% | 2.22 / 1.82 | PHI -2.5 | 218.5 | PHI -4.5 covers 43%; o213.5 61% |
 | POR @ DAL | Fri 11 Dec 12:00 | 115.0–113.5 | POR 54% | 1.84 / 2.19 | DAL +1.5 | 228.5 | DAL -1.5 covers 43%; o225.5 56% |
 
@@ -830,8 +830,8 @@ Out: Bradley Beal (LAC)
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 113.3–108.7 | HOU 63% | 1.59 / 2.69 | LAC +4.5 | 221.5 | LAC +9.5 covers 64%; o220.5 53% |
-| Expected (weighted by chance each plays) | 113.2–108.8 | HOU 62% | 1.61 / 2.63 | LAC +4.5 | 221.5 | LAC +9.5 covers 64%; o220.5 53% |
+| Confirmed players only | 113.3–108.7 | HOU 63% | 1.59 / 2.69 | LAC +4.5 | 221.5 | LAC +9.5 covers 64%; o219.5 55% |
+| Expected (weighted by chance each plays) | 113.2–108.8 | HOU 62% | 1.61 / 2.63 | LAC +4.5 | 221.5 | LAC +9.5 covers 64%; o219.5 55% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -898,8 +898,8 @@ Out: Jaylen Brown (PHI), Ariel Hukporti (PHI), Dean Wade (PHI), Cade Cunningham 
 | Ausar Thompson | 99% | 32.7<br><sub>26,36,29,33,35</sub> | 13.0<br><sub>12,11,10,11,18</sub> | 12.5 · –<br><sub>o 47% · u 53%</sub> | 8.2<br><sub>6,7,3,4,13</sub> | 8.5<br><sub>o 45% · u 55%</sub> | 6.3<br><sub>4,7,6,6,10</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 1.8 | 1.3 | 2.3 | 27.5 |
 | Isaiah Joe | 98% | 31.5<br><sub>27,33,31,36,32</sub> | 17.5<br><sub>22,23,18,15,21</sub> | 16.5 · –<br><sub>o 50% · u 50%</sub> | 3.3<br><sub>1,2,8,0,1</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 2.8<br><sub>3,4,10,1,0</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 3.3<br><sub>5,4,4,4,5</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.3 | 0.3 | 1.3 | 23.5 |
 | Kevin Huerter | 99% | 31.3<br><sub>24,27,-,26,31</sub> | 13.3<br><sub>6,12,-,6,9</sub> | 10.5 · –<br><sub>o 52% · u 48%</sub> | 4.0<br><sub>2,2,-,8,4</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 3.9<br><sub>5,3,-,5,3</sub> | 2.5<br><sub>o 61% · u 39%</sub> | 1.6<br><sub>0,2,-,0,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.0 | 0.6 | 1.9 | 21.2 |
-| Duncan Robinson | 99% | 30.9<br><sub>-,-,21,27,30</sub> | 14.7<br><sub>-,-,6,12,10</sub> | 13.5 · –<br><sub>o 48% · u 52%</sub> | 2.6<br><sub>-,-,2,1,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 2.5<br><sub>-,-,2,1,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 2.6<br><sub>-,-,2,1,1</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 0.8 | 0.3 | 1.2 | 19.8 |
-| John Collins | 99% | 28.7<br><sub>25,24,30,23,28</sub> | 14.1<br><sub>12,5,33,8,14</sub> | 14.5 · –<br><sub>o 46% · u 54%</sub> | 5.8<br><sub>8,3,4,3,3</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 1.2<br><sub>1,1,1,1,0</sub> |  | 1.5<br><sub>1,0,6,0,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.7 | 0.9 | 1.6 | 21.0 |
+| Duncan Robinson | 99% | 30.9<br><sub>-,-,21,27,30</sub> | 14.7<br><sub>-,-,6,12,10</sub> | 12.5 · –<br><sub>o 54% · u 46%</sub> | 2.6<br><sub>-,-,2,1,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 2.5<br><sub>-,-,2,1,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 2.6<br><sub>-,-,2,1,1</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 0.8 | 0.3 | 1.2 | 19.8 |
+| John Collins | 99% | 28.7<br><sub>25,24,30,23,28</sub> | 14.1<br><sub>12,5,33,8,14</sub> | 14.5 · –<br><sub>o 47% · u 53%</sub> | 5.8<br><sub>8,3,4,3,3</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 1.2<br><sub>1,1,1,1,0</sub> |  | 1.5<br><sub>1,0,6,0,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.7 | 0.9 | 1.6 | 21.0 |
 | Ronald Holland II | 98% | 19.1<br><sub>20,20,22,13,14</sub> | 7.8<br><sub>7,16,3,6,6</sub> |  | 4.1<br><sub>7,3,2,3,3</sub> |  | 1.6<br><sub>1,0,6,2,1</sub> |  | 0.6<br><sub>1,2,0,0,0</sub> |  | 0.7 | 0.5 | 1.1 | 13.5 |
 | Elijah Harkless | 84% | 16.8<br><sub>27,12,16,14,13</sub> | 5.9<br><sub>14,0,3,6,0</sub> |  | 2.1<br><sub>4,2,3,1,1</sub> |  | 3.7<br><sub>8,5,6,2,2</sub> |  | 0.5<br><sub>2,0,1,1,0</sub> |  | 0.7 | 0.2 | 1.3 | 11.7 |
 | Chaz Lanier | 63% | 12.9<br><sub>13,-,20,-,2</sub> | 4.6<br><sub>3,-,11,-,0</sub> |  | 1.0<br><sub>1,-,0,-,0</sub> |  | 0.7<br><sub>1,-,1,-,0</sub> |  | 0.7<br><sub>1,-,3,-,0</sub> |  | 0.3 | 0.1 | 0.2 | 6.3 |
@@ -913,12 +913,12 @@ Out: Jaylen Brown (PHI), Ariel Hukporti (PHI), Dean Wade (PHI), Cade Cunningham 
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Tyrese Maxey | 96% | 36.5<br><sub>29,26,38,33,40</sub> | 23.4<br><sub>14,17,29,26,15</sub> | 22.5 · –<br><sub>o 49% · u 51%</sub> | 3.6<br><sub>1,2,2,11,4</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 5.5<br><sub>6,7,4,7,4</sub> | 4.5<br><sub>o 58% · u 42%</sub> | 2.4<br><sub>0,2,2,1,0</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 1.4 | 0.5 | 2.5 | 32.6 |
-| VJ Edgecombe | 98% | 35.2<br><sub>32,31,34,32,36</sub> | 14.5<br><sub>9,14,11,26,15</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 5.6<br><sub>5,4,6,3,6</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 4.4<br><sub>7,7,6,4,6</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 1.7<br><sub>1,1,1,5,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 1.5 | 0.5 | 1.8 | 24.5 |
-| LeBron James | 99% | 34.3<br><sub>27,-,38,-,36</sub> | 18.3<br><sub>21,-,20,-,28</sub> | 17.5 · –<br><sub>o 50% · u 50%</sub> | 7.0<br><sub>7,-,7,-,4</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 6.1<br><sub>6,-,7,-,4</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 1.6<br><sub>3,-,2,-,5</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.2 | 0.6 | 2.8 | 31.5 |
+| Tyrese Maxey | 96% | 36.5<br><sub>29,26,38,33,40</sub> | 23.4<br><sub>14,17,29,26,15</sub> | 22.5 · –<br><sub>o 49% · u 51%</sub> | 3.6<br><sub>1,2,2,11,4</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 5.5<br><sub>6,7,4,7,4</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 2.4<br><sub>0,2,2,1,0</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 1.4 | 0.5 | 2.5 | 32.6 |
+| VJ Edgecombe | 98% | 35.2<br><sub>32,31,34,32,36</sub> | 14.5<br><sub>9,14,11,26,15</sub> | 12.5 · –<br><sub>o 53% · u 47%</sub> | 5.6<br><sub>5,4,6,3,6</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 4.4<br><sub>7,7,6,4,6</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 1.7<br><sub>1,1,1,5,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 1.5 | 0.5 | 1.8 | 24.5 |
+| LeBron James | 99% | 34.3<br><sub>27,-,38,-,36</sub> | 18.3<br><sub>21,-,20,-,28</sub> | 17.5 · –<br><sub>o 49% · u 51%</sub> | 7.0<br><sub>7,-,7,-,4</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 6.1<br><sub>6,-,7,-,4</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 1.6<br><sub>3,-,2,-,5</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.2 | 0.6 | 2.8 | 31.5 |
 | Joel Embiid | 99% | 33.5<br><sub>28,-,35,-,35</sub> | 23.8<br><sub>14,-,14,-,24</sub> | 23.5 · –<br><sub>o 48% · u 52%</sub> | 9.0<br><sub>11,-,11,-,7</sub> | 9.5<br><sub>o 49% · u 51%</sub> | 4.6<br><sub>3,-,9,-,9</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 1.0<br><sub>1,-,0,-,2</sub> |  | 0.9 | 1.4 | 3.2 | 37.5 |
 | Kentavious Caldwell-Pope | 99% | 24.3<br><sub>21,25,21,34,24</sub> | 5.9<br><sub>8,14,8,6,4</sub> | 5.5 · –<br><sub>o 50% · u 50%</sub> | 2.3<br><sub>0,2,4,4,0</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 1.4<br><sub>1,4,0,0,0</sub> |  | 0.9<br><sub>2,2,1,2,1</sub> | 1.5<br><sub>o 32% · u 68%</sub> | 0.9 | 0.3 | 0.8 | 9.6 |
-| Anfernee Simons | 99% | 21.3<br><sub>25,18,20,23,20</sub> | 9.1<br><sub>19,9,0,13,0</sub> | 7.5 · –<br><sub>o 54% · u 46%</sub> | 1.7<br><sub>2,1,1,0,0</sub> |  | 1.3<br><sub>3,0,1,1,2</sub> |  | 1.5<br><sub>5,3,0,3,0</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.5 | 0.1 | 0.9 | 12.1 |
+| Anfernee Simons | 99% | 21.3<br><sub>25,18,20,23,20</sub> | 9.1<br><sub>19,9,0,13,0</sub> | 7.5 · –<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>2,1,1,0,0</sub> |  | 1.3<br><sub>3,0,1,1,2</sub> |  | 1.5<br><sub>5,3,0,3,0</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.5 | 0.1 | 0.9 | 12.1 |
 | Dominick Barlow | 67% | 19.5<br><sub>18,-,30,-,25</sub> | 6.5<br><sub>12,-,16,-,8</sub> | 8.5 · –<br><sub>o 43% · u 57%</sub> | 4.7<br><sub>8,-,9,-,5</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 0.8<br><sub>1,-,1,-,0</sub> |  | 0.1<br><sub>0,-,0,-,0</sub> |  | 0.7 | 0.9 | 0.7 | 11.9 |
 | Jabari Walker | 98% | 14.5<br><sub>23,23,10,24,12</sub> | 5.2<br><sub>4,6,5,6,4</sub> |  | 4.0<br><sub>4,5,3,7,4</sub> |  | 0.6<br><sub>1,0,0,1,0</sub> |  | 0.4<br><sub>1,0,0,0,0</sub> |  | 0.4 | 0.2 | 0.6 | 9.8 |
 | Adem Bona | 92% | 13.4<br><sub>14,27,10,27,13</sub> | 3.3<br><sub>0,8,0,14,0</sub> |  | 3.9<br><sub>3,7,4,15,2</sub> |  | 0.5<br><sub>0,2,0,3,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.4 | 0.9 | 0.7 | 7.7 |
