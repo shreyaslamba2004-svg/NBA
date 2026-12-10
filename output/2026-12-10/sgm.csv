@@ -19,7 +19,7 @@ CHI @ ORL,Jalen Smith ra under 9.5 + Norman Powell 10+ pr,2,0.6226,0.4832,2.07,2
 CHI @ ORL,Jalen Smith ra under 9.5 + Wendell Carter Jr. 4+ reb,2,0.6462,0.5041,1.98,2.08,1.88,-0.0521,0.999,1.85-2.10
 CHI @ ORL,ORL win + Wendell Carter Jr. 10+ pa,2,0.5237,0.5744,1.74,1.83,1.64,-0.0558,1.029,1.50-1.65
 CHI @ ORL,Isaac Okoro 3pm under 1.5 + Jalen Suggs 1+ 3pm,2,0.682,0.5447,1.84,1.93,1.73,-0.0578,1.003,1.65-1.85
-CHI @ ORL,Isaac Okoro 3pm under 1.5 + Desmond Bane 10+ pts,2,0.7723,0.6126,1.63,1.71,1.54,-0.0593,0.999,1.50-1.65
+CHI @ ORL,Isaac Okoro 3pm under 1.5 + Desmond Bane 10+ pts,2,0.7723,0.6119,1.63,1.72,1.54,-0.059,0.999,1.50-1.65
 CHI @ ORL,Isaac Okoro 3pm under 1.5 + Wendell Carter Jr. 4+ reb,2,0.7853,0.6255,1.6,1.68,1.5,-0.0605,0.999,1.50-1.65
 CHI @ ORL,Jalen Smith reb under 7.5 + Wendell Carter Jr. 4+ reb,2,0.6449,0.5136,1.95,2.04,1.83,-0.0608,0.999,1.65-1.85
 IND @ WAS,Andrew Nembhard 9+ ra + Anthony Davis 8+ reb,2,0.6374,0.4403,2.27,2.38,2.26,-0.0055,1.001,2.10-2.50
@@ -91,17 +91,17 @@ DEN @ GSW,Cameron Johnson 10+ pr + De'Anthony Melton 10+ pra + Aaron Gordon 10+ 
 DEN @ GSW,Cameron Johnson 10+ pr + De'Anthony Melton 10+ pra + Aaron Gordon 10+ pr,3,0.6377,0.5434,1.84,1.93,1.59,-0.1382,1.006,1.50-1.65
 DEN @ GSW,Cameron Johnson 10+ pr + De'Anthony Melton 10+ pra + Nikola Jokic 8+ reb,3,0.6277,0.538,1.86,1.95,1.6,-0.1388,1.007,1.50-1.65
 UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 15+ pra,2,0.6134,0.4437,2.25,2.37,2.21,-0.0174,1.006,2.10-2.50
-UTA @ LAL,Brice Sensabaugh 18+ pra + Ace Bailey 15+ pra,2,0.5704,0.4138,2.42,2.54,2.36,-0.0213,1.009,2.10-2.50
 UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 10+ pa,2,0.6253,0.457,2.19,2.3,2.14,-0.0215,1.006,2.10-2.50
+UTA @ LAL,Brice Sensabaugh 17+ pra + Ace Bailey 15+ pra,2,0.6156,0.4462,2.24,2.35,2.19,-0.0225,1.007,2.10-2.50
 UTA @ LAL,Brice Sensabaugh 15+ pr + Walker Kessler 8+ reb,2,0.629,0.4643,2.15,2.26,2.09,-0.0309,0.999,1.85-2.10
 UTA @ LAL,Brice Sensabaugh 15+ pr + Ziaire Williams 5+ pa,2,0.6531,0.4864,2.06,2.16,1.99,-0.0314,1.001,1.85-2.10
 UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 10+ pr,2,0.6699,0.5025,1.99,2.09,1.92,-0.033,1.002,1.85-2.10
-UTA @ LAL,Ace Bailey 2+ ast + Walker Kessler 15+ pr,2,0.6286,0.5102,1.96,2.06,1.83,-0.0654,1.0,1.65-1.85
-UTA @ LAL,Brice Sensabaugh 10+ pr + Ace Bailey 15+ pra + Walker Kessler 8+ reb,3,0.7296,0.5249,1.9,2.0,1.73,-0.0907,1.005,1.65-1.85
-UTA @ LAL,Brice Sensabaugh 10+ pr + Ace Bailey 15+ pra + Jaxson Hayes 4+ reb,3,0.6781,0.4961,2.02,2.12,1.82,-0.0959,1.005,1.65-1.85
+UTA @ LAL,Brice Sensabaugh 10+ pts + Ace Bailey 10+ pa,2,0.6929,0.5284,1.89,1.99,1.81,-0.0439,1.004,1.65-1.85
+UTA @ LAL,Brice Sensabaugh 10+ pts + Walker Kessler 20+ pra,2,0.6801,0.5214,1.92,2.01,1.83,-0.0476,1.002,1.65-1.85
+UTA @ LAL,Brice Sensabaugh 10+ pts + Walker Kessler 8+ reb,2,0.6993,0.5386,1.86,1.95,1.76,-0.05,1.001,1.65-1.85
+UTA @ LAL,Brice Sensabaugh 10+ pts + Walker Kessler 15+ pr,2,0.7375,0.5757,1.74,1.82,1.64,-0.0541,1.001,1.50-1.65
+UTA @ LAL,Brice Sensabaugh 10+ pts + Ace Bailey 10+ pr,2,0.743,0.5817,1.72,1.81,1.63,-0.0542,1.001,1.50-1.65
 UTA @ LAL,Walker Kessler 20+ pra + Ziaire Williams 5+ pa + Jaxson Hayes 4+ reb,3,0.6983,0.5607,1.78,1.87,1.57,-0.1205,1.008,1.50-1.65
-UTA @ LAL,Walker Kessler 8+ reb + Ziaire Williams 5+ pa + Jaxson Hayes 4+ reb,3,0.717,0.5784,1.73,1.82,1.51,-0.1239,1.006,1.50-1.65
-UTA @ LAL,Walker Kessler 20+ pra + Ace Bailey 10+ pr + Jaxson Hayes 4+ reb,3,0.7136,0.5771,1.73,1.82,1.52,-0.1253,1.005,1.50-1.65
 MIN @ SAC,Bones Hyland 23+ pra + MIN win,2,0.5294,0.4312,2.32,2.43,2.36,0.0198,1.027,2.10-2.50
 MIN @ SAC,Bones Hyland 20+ pa + MIN win,2,0.5309,0.4426,2.26,2.37,2.29,0.0126,1.031,2.10-2.50
 MIN @ SAC,Terrence Shannon Jr. 20+ pa + MIN win,2,0.4983,0.433,2.31,2.42,2.34,0.0124,1.043,2.10-2.50
