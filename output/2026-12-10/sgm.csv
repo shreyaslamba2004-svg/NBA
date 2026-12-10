@@ -91,28 +91,28 @@ DEN @ GSW,Draymond Green ra under 11.5 + Christian Braun 10+ pra,2,0.6384,0.5137
 DEN @ GSW,Cameron Johnson 10+ pr + De'Anthony Melton 10+ pra + Christian Braun 10+ pr,3,0.6391,0.5475,1.83,1.92,1.57,-0.1384,1.008,1.50-1.65
 DEN @ GSW,Cameron Johnson 10+ pr + De'Anthony Melton 10+ pra + Nikola Jokic 8+ reb,3,0.6277,0.538,1.86,1.95,1.6,-0.1388,1.007,1.50-1.65
 DEN @ GSW,Cameron Johnson 10+ pr + De'Anthony Melton 10+ pra + Aaron Gordon 10+ pr,3,0.6377,0.5448,1.84,1.93,1.58,-0.1388,1.006,1.50-1.65
-UTA @ LAL,Walker Kessler 12+ reb + Ace Bailey 15+ pra,2,0.5248,0.4068,2.46,2.58,2.35,-0.042,1.007,2.10-2.50
-UTA @ LAL,Walker Kessler 12+ reb + Jaxson Hayes 4+ reb,2,0.504,0.4013,2.49,2.62,2.37,-0.0503,1.007,2.10-2.50
-UTA @ LAL,Walker Kessler 12+ reb + Ziaire Williams 5+ pa,2,0.5591,0.4411,2.27,2.38,2.15,-0.0517,1.003,2.10-2.50
-UTA @ LAL,Walker Kessler 12+ reb + Ace Bailey 10+ pr,2,0.5739,0.4571,2.19,2.3,2.07,-0.0531,1.004,1.85-2.10
-UTA @ LAL,Ace Bailey 2+ ast + Walker Kessler 20+ pra,2,0.5796,0.4615,2.17,2.28,2.04,-0.0573,1.001,1.85-2.10
-UTA @ LAL,Ace Bailey 2+ ast + Walker Kessler 8+ reb,2,0.5966,0.478,2.09,2.2,1.97,-0.0589,1.001,1.85-2.10
+UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 15+ pra,2,0.6134,0.4512,2.22,2.33,2.15,-0.0285,1.006,2.10-2.50
+UTA @ LAL,Brice Sensabaugh 15+ pr + Walker Kessler 20+ pra,2,0.6114,0.4521,2.21,2.32,2.13,-0.0367,1.0,2.10-2.50
+UTA @ LAL,Brice Sensabaugh 15+ pr + Ziaire Williams 5+ pa,2,0.6531,0.4889,2.05,2.15,1.97,-0.0388,1.001,1.85-2.10
+UTA @ LAL,Brice Sensabaugh 15+ pr + Walker Kessler 8+ reb,2,0.629,0.4679,2.14,2.24,2.05,-0.039,0.999,1.85-2.10
+UTA @ LAL,Brice Sensabaugh 15+ pr + Jaxson Hayes 4+ reb,2,0.5867,0.4432,2.26,2.37,2.16,-0.0408,1.002,2.10-2.50
+UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 10+ pr,2,0.6699,0.5062,1.98,2.07,1.89,-0.041,1.002,1.85-2.10
 UTA @ LAL,Ace Bailey 2+ ast + Walker Kessler 15+ pr,2,0.6286,0.5097,1.96,2.06,1.84,-0.0636,1.0,1.65-1.85
 UTA @ LAL,Walker Kessler 20+ pra + Ziaire Williams 5+ pa + Jaxson Hayes 4+ reb,3,0.6983,0.56,1.79,1.88,1.57,-0.1202,1.008,1.50-1.65
 UTA @ LAL,Walker Kessler 20+ pra + Jaxson Hayes 4+ reb + Jake LaRavia 5+ pa,3,0.676,0.5517,1.81,1.9,1.59,-0.1213,1.012,1.50-1.65
 UTA @ LAL,Walker Kessler 8+ reb + Ziaire Williams 5+ pa + Jaxson Hayes 4+ reb,3,0.717,0.5785,1.73,1.81,1.51,-0.1239,1.006,1.50-1.65
-MIN @ SAC,Terrence Shannon Jr. 20+ pa + MIN win,2,0.4983,0.4312,2.32,2.43,2.36,0.0159,1.043,2.10-2.50
-MIN @ SAC,Bones Hyland 23+ pra + MIN win,2,0.5294,0.4324,2.31,2.43,2.35,0.0148,1.027,2.10-2.50
-MIN @ SAC,Bones Hyland 19+ pr + MIN win,2,0.4968,0.4112,2.43,2.55,2.47,0.0137,1.027,2.10-2.50
-MIN @ SAC,MIN win + Bones Hyland 4+ ast,2,0.5589,0.4926,2.03,2.13,1.99,-0.021,1.017,1.85-2.10
-MIN @ SAC,Bones Hyland 7+ ra + Terrence Shannon Jr. 10+ pts,2,0.6505,0.484,2.07,2.17,2.0,-0.0332,1.004,1.85-2.10
-MIN @ SAC,Bones Hyland 7+ ra + De'Andre Hunter 10+ pa,2,0.6305,0.4738,2.11,2.22,2.04,-0.0339,1.006,1.85-2.10
-MIN @ SAC,MIN win + Terrence Shannon Jr. 15+ pa,2,0.6571,0.6122,1.63,1.72,1.57,-0.0378,1.019,1.50-1.65
-MIN @ SAC,MIN win + Terrence Shannon Jr. 15+ pr,2,0.6561,0.6153,1.63,1.71,1.56,-0.0429,1.016,1.50-1.65
-MIN @ SAC,MIN win + Jonathan Kuminga 20+ pra,2,0.6239,0.6003,1.67,1.75,1.58,-0.0499,1.016,1.50-1.65
-MIN @ SAC,De'Andre Hunter 2+ ast + Maxime Raynaud 5+ pr,2,0.6445,0.5233,1.91,2.01,1.79,-0.0609,1.005,1.65-1.85
-MIN @ SAC,Bones Hyland 4+ ast + Terrence Shannon Jr. 10+ pts,2,0.6731,0.5409,1.85,1.94,1.74,-0.0614,1.003,1.65-1.85
-MIN @ SAC,Bones Hyland 4+ ast + De'Andre Hunter 10+ pa,2,0.6514,0.5288,1.89,1.99,1.77,-0.0635,1.004,1.65-1.85
+MIN @ SAC,Bones Hyland 23+ pra + MIN win,2,0.5294,0.4312,2.32,2.43,2.36,0.0198,1.027,2.10-2.50
+MIN @ SAC,Terrence Shannon Jr. 20+ pa + MIN win,2,0.4983,0.433,2.31,2.42,2.34,0.0124,1.043,2.10-2.50
+MIN @ SAC,Terrence Shannon Jr. 24+ pra + MIN win,2,0.4893,0.4207,2.38,2.5,2.4,0.011,1.041,2.10-2.50
+MIN @ SAC,Bones Hyland 4+ ast + MIN win,2,0.5589,0.489,2.05,2.15,2.01,-0.0184,1.017,1.85-2.10
+MIN @ SAC,Bones Hyland 23+ pra + Terrence Shannon Jr. 10+ pts,2,0.6314,0.4666,2.14,2.25,2.08,-0.0302,1.003,1.85-2.10
+MIN @ SAC,Bones Hyland 7+ ra + Terrence Shannon Jr. 10+ pts,2,0.6505,0.4843,2.06,2.17,2.0,-0.0329,1.004,1.85-2.10
+MIN @ SAC,MIN win + Terrence Shannon Jr. 15+ pa,2,0.6571,0.608,1.64,1.73,1.59,-0.0356,1.019,1.50-1.65
+MIN @ SAC,MIN win + Trey Lyles 4+ reb,2,0.6477,0.5849,1.71,1.8,1.63,-0.0456,1.0,1.50-1.65
+MIN @ SAC,MIN win + Terrence Shannon Jr. 1+ 3pm,2,0.6405,0.607,1.65,1.73,1.56,-0.054,1.007,1.50-1.65
+MIN @ SAC,Bones Hyland 4+ ast + Terrence Shannon Jr. 10+ pts,2,0.6731,0.5342,1.87,1.97,1.76,-0.0575,1.003,1.65-1.85
+MIN @ SAC,De'Andre Hunter 2+ ast + Maxime Raynaud 5+ pr,2,0.6445,0.5263,1.9,2.0,1.78,-0.0616,1.005,1.65-1.85
+MIN @ SAC,Bones Hyland 4+ ast + De'Andre Hunter 10+ pa,2,0.6514,0.5269,1.9,1.99,1.78,-0.0621,1.004,1.65-1.85
 HOU @ LAC,Brandon Ingram pra under 29.5 + HOU win,2,0.4045,0.4178,2.39,2.51,2.47,0.0301,1.068,2.10-2.50
 HOU @ LAC,Brandon Ingram pr under 25.5 + HOU win,2,0.4084,0.4163,2.4,2.52,2.47,0.0264,1.059,2.10-2.50
 HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4179,0.4271,2.34,2.46,2.4,0.0263,1.06,2.10-2.50
@@ -125,18 +125,18 @@ HOU @ LAC,Rui Hachimura pr under 18.5 + Amen Thompson 15+ pra,2,0.6109,0.5055,1.
 HOU @ LAC,Darius Garland pts under 18.5 + Jabari Smith Jr. 10+ pr,2,0.5923,0.498,2.01,2.11,1.85,-0.0795,0.999,1.65-1.85
 HOU @ LAC,Darius Garland pts under 18.5 + Amen Thompson 15+ pra,2,0.5859,0.4967,2.01,2.11,1.85,-0.0813,0.999,1.65-1.85
 HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5078,0.5897,1.7,1.78,1.55,-0.0878,0.984,1.50-1.65
-DET @ PHI,Kevin Huerter 14+ pa + Daniss Jenkins 10+ pts,2,0.6068,0.4376,2.29,2.4,2.24,-0.0177,1.007,2.10-2.50
-DET @ PHI,Kevin Huerter 14+ pa + Daniss Jenkins 15+ pa,2,0.5993,0.4354,2.3,2.41,2.25,-0.0186,1.009,2.10-2.50
-DET @ PHI,Kevin Huerter 17+ pra + Daniss Jenkins 10+ pts,2,0.6373,0.4594,2.18,2.29,2.13,-0.0228,1.006,2.10-2.50
-DET @ PHI,Kevin Huerter 17+ pra + Anfernee Simons 5+ pr,2,0.6459,0.4718,2.12,2.23,2.05,-0.0311,1.002,1.85-2.10
+DET @ PHI,Kevin Huerter 14+ pa + Daniss Jenkins 10+ pts,2,0.6068,0.4372,2.29,2.4,2.25,-0.0174,1.007,2.10-2.50
+DET @ PHI,Kevin Huerter 14+ pa + Daniss Jenkins 15+ pa,2,0.5993,0.4355,2.3,2.41,2.25,-0.0187,1.009,2.10-2.50
+DET @ PHI,Kevin Huerter 17+ pra + Daniss Jenkins 10+ pts,2,0.6373,0.459,2.18,2.29,2.13,-0.0225,1.006,2.10-2.50
+DET @ PHI,Kevin Huerter 17+ pra + Anfernee Simons 5+ pr,2,0.6459,0.4711,2.12,2.23,2.06,-0.0307,1.002,1.85-2.10
 DET @ PHI,Kevin Huerter 14+ pa + Daniss Jenkins 15+ pra,2,0.652,0.4848,2.06,2.17,2.0,-0.0314,1.003,1.85-2.10
-DET @ PHI,Kevin Huerter 17+ pra + Anfernee Simons 5+ pa,2,0.6359,0.4675,2.14,2.25,2.07,-0.0324,1.002,1.85-2.10
-DET @ PHI,PHI win + Anfernee Simons 5+ pr,2,0.5,0.5395,1.85,1.95,1.77,-0.047,1.012,1.65-1.85
-DET @ PHI,PHI win + Anfernee Simons 5+ pa,2,0.4928,0.5353,1.87,1.96,1.78,-0.0471,1.014,1.65-1.85
-DET @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniss Jenkins 1+ 3pm,2,0.699,0.5424,1.84,1.94,1.75,-0.053,1.001,1.65-1.85
-DET @ PHI,PHI win + VJ Edgecombe 10+ pr,2,0.532,0.5886,1.7,1.78,1.6,-0.0555,1.011,1.50-1.65
-DET @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniss Jenkins 15+ pra,2,0.7616,0.6118,1.63,1.72,1.53,-0.0634,1.001,1.50-1.65
-DET @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 10+ pr,2,0.7639,0.6185,1.62,1.7,1.51,-0.0671,0.999,1.50-1.65
+DET @ PHI,Kevin Huerter 17+ pra + Anfernee Simons 5+ pa,2,0.6359,0.4668,2.14,2.25,2.07,-0.0319,1.002,1.85-2.10
+DET @ PHI,PHI win + VJ Edgecombe 15+ pra,2,0.5155,0.5707,1.75,1.84,1.67,-0.0449,1.022,1.65-1.85
+DET @ PHI,PHI win + Anfernee Simons 5+ pr,2,0.5,0.5388,1.86,1.95,1.77,-0.0465,1.012,1.65-1.85
+DET @ PHI,PHI win + Anfernee Simons 5+ pa,2,0.4928,0.5344,1.87,1.96,1.78,-0.0466,1.014,1.65-1.85
+DET @ PHI,PHI win + VJ Edgecombe 10+ pr,2,0.532,0.5879,1.7,1.79,1.61,-0.0551,1.011,1.50-1.65
+DET @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniss Jenkins 15+ pra,2,0.7616,0.613,1.63,1.71,1.53,-0.064,1.001,1.50-1.65
+DET @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 10+ pr,2,0.7639,0.619,1.62,1.7,1.51,-0.0674,0.999,1.50-1.65
 POR @ DAL,Daniel Gafford 19+ pra + Sidy Cissoko 5+ pa,2,0.5839,0.4427,2.26,2.37,2.18,-0.0352,1.004,2.10-2.50
 POR @ DAL,Scoot Henderson 3+ ast + Toumani Camara 10+ pa,2,0.6337,0.4758,2.1,2.21,2.02,-0.0377,1.004,1.85-2.10
 POR @ DAL,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pa,2,0.6876,0.5116,1.95,2.05,1.88,-0.0378,1.001,1.85-2.10
