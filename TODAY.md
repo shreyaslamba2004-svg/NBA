@@ -1,6 +1,6 @@
 # NBA model · Thu 10 Dec 2026 (US date)
 
-Updated **Thu 10 Dec, 06:20 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 10 Dec, 06:50 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -77,7 +77,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| NYK @ CHA | Fri 11 Dec 11:00 | 109.6–105.5 | NYK 61% | 1.63 / 2.60 | CHA +4.5 | 214.5 | CHA +4.5 covers 51%; o207.5 65% |
+| NYK @ CHA | Fri 11 Dec 11:00 | 109.6–105.5 | NYK 61% | 1.63 / 2.60 | CHA +4.5 | 214.5 | CHA +4.5 covers 51%; o208.5 63% |
 | CHI @ ORL | Fri 11 Dec 11:00 | 111.5–117.0 | CHI 35% | 2.86 / 1.54 | ORL -5.5 | 228.5 | ORL -7.5 covers 44%; o220.5 66% |
 | IND @ WAS | Fri 11 Dec 11:00 | 120.5–115.2 | IND 65% | 1.54 / 2.84 | WAS +5.5 | 235.5 | WAS +5.5 covers 50%; o232.5 57% |
 | NOP @ BKN | Fri 11 Dec 11:30 | 116.1–112.3 | NOP 61% | 1.65 / 2.54 | BKN +4.5 | 228.5 | BKN -1.5 covers 36%; o231.5 43% |
@@ -96,9 +96,9 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 109.6–105.5 | NYK 61% | 1.63 / 2.60 | CHA +4.5 | 214.5 | CHA +4.5 covers 51%; o207.5 65% |
-| Expected (weighted by chance each plays) | 109.8–105.1 | NYK 63% | 1.59 / 2.71 | CHA +4.5 | 214.5 | CHA +4.5 covers 49%; o207.5 65% |
-| if OG Anunoby plays | 110.3–104.7 | NYK 66% | 1.52 / 2.92 | CHA +5.5 | 214.5 | CHA +4.5 covers 46%; o207.5 65% |
+| Confirmed players only | 109.6–105.5 | NYK 61% | 1.63 / 2.60 | CHA +4.5 | 214.5 | CHA +4.5 covers 51%; o208.5 63% |
+| Expected (weighted by chance each plays) | 109.8–105.1 | NYK 63% | 1.59 / 2.71 | CHA +4.5 | 214.5 | CHA +4.5 covers 49%; o208.5 63% |
+| if OG Anunoby plays | 110.3–104.7 | NYK 66% | 1.52 / 2.92 | CHA +5.5 | 214.5 | CHA +4.5 covers 46%; o208.5 63% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -132,7 +132,7 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Naz Reid | 99% | 33.0<br><sub>35,38,29,32,40</sub> | 17.1<br><sub>18,27,16,9,24</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 7.5<br><sub>8,4,10,3,14</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.4<br><sub>2,2,4,1,1</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 2.0<br><sub>2,1,2,1,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.8 | 0.8 | 2.0 | 27.0 |
+| Naz Reid | 99% | 33.0<br><sub>35,38,29,32,40</sub> | 17.1<br><sub>18,27,16,9,24</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 7.5<br><sub>8,4,10,3,14</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.4<br><sub>2,2,4,1,1</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 2.0<br><sub>2,1,2,1,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.8 | 0.8 | 2.0 | 27.0 |
 | Brandon Miller | 99% | 31.7<br><sub>34,33,32,35,29</sub> | 18.9<br><sub>35,4,24,12,18</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 4.4<br><sub>3,1,3,3,4</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 3.0<br><sub>1,3,6,3,2</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.7<br><sub>4,0,2,2,2</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.6 | 2.2 | 26.3 |
 | Moussa Diabate | 88% | 29.6<br><sub>38,-,30,31,31</sub> | 9.2<br><sub>14,-,7,10,19</sub> | 8.5 · –<br><sub>o 48% · u 52%</sub> | 9.5<br><sub>14,-,7,9,11</sub> | 9.5<br><sub>o 53% · u 47%</sub> | 2.2<br><sub>2,-,6,3,2</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.0<br><sub>0,-,0,0,0</sub> |  | 0.9 | 0.9 | 1.3 | 20.9 |
 | Grayson Allen | 98% | 27.8<br><sub>-,26,26,27,35</sub> | 13.3<br><sub>-,16,11,10,13</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 3.2<br><sub>-,1,3,9,4</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 3.0<br><sub>-,2,3,3,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 2.2<br><sub>-,2,3,2,2</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.3 | 1.5 | 19.5 |
@@ -151,7 +151,7 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Naz Reid (CHA) | 99% | 32.9<br><sub>35,38,29,32,40</sub> | 17.0<br><sub>18,27,16,9,24</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 7.5<br><sub>8,4,10,3,14</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.4<br><sub>2,2,4,1,1</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 2.0<br><sub>2,1,2,1,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.8 | 0.8 | 2.0 | 26.8 |
+| Naz Reid (CHA) | 99% | 32.9<br><sub>35,38,29,32,40</sub> | 17.0<br><sub>18,27,16,9,24</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 7.5<br><sub>8,4,10,3,14</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.4<br><sub>2,2,4,1,1</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 2.0<br><sub>2,1,2,1,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.8 | 0.8 | 2.0 | 26.8 |
 | Brandon Miller (CHA) | 99% | 31.7<br><sub>34,33,32,35,29</sub> | 18.8<br><sub>35,4,24,12,18</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 4.4<br><sub>3,1,3,3,4</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 3.0<br><sub>1,3,6,3,2</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.7<br><sub>4,0,2,2,2</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.6 | 2.2 | 26.2 |
 | Moussa Diabate (CHA) | 88% | 29.6<br><sub>38,-,30,31,31</sub> | 9.1<br><sub>14,-,7,10,19</sub> | 8.5 · –<br><sub>o 48% · u 52%</sub> | 9.4<br><sub>14,-,7,9,11</sub> | 9.5<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>2,-,6,3,2</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.0<br><sub>0,-,0,0,0</sub> |  | 0.9 | 0.9 | 1.3 | 20.8 |
 | Grayson Allen (CHA) | 98% | 27.8<br><sub>-,26,26,27,35</sub> | 13.3<br><sub>-,16,11,10,13</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 3.2<br><sub>-,1,3,9,4</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 3.0<br><sub>-,2,3,3,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 2.2<br><sub>-,2,3,2,2</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.3 | 1.5 | 19.5 |
@@ -253,7 +253,7 @@ Out: Justin Champagnie (WAS), Tristan Vukcevic (WAS), Jamir Watkins (WAS), Johnn
 | Kelly Oubre Jr. | 97% | 26.3<br><sub>17,37,31,24,32</sub> | 12.0<br><sub>8,19,17,14,16</sub> | 12.5 · –<br><sub>o 46% · u 54%</sub> | 4.1<br><sub>3,4,4,3,5</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 1.2<br><sub>0,0,2,2,1</sub> |  | 1.2<br><sub>0,2,3,1,4</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 1.0 | 0.6 | 0.9 | 17.3 |
 | Ivica Zubac | 96% | 25.4<br><sub>24,34,30,19,24</sub> | 12.0<br><sub>5,14,5,12,16</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 10.5<br><sub>16,16,11,4,12</sub> | 10.5<br><sub>o 50% · u 50%</sub> | 2.0<br><sub>2,4,1,2,4</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.4 | 0.7 | 1.4 | 24.4 |
 | Tyrese Haliburton | 98% | 25.1<br><sub>-,-,16,-,21</sub> | 15.0<br><sub>-,-,12,-,33</sub> | 15.5 · –<br><sub>o 47% · u 53%</sub> | 3.5<br><sub>-,-,2,-,3</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 7.3<br><sub>-,-,6,-,4</sub> | 6.5<br><sub>o 55% · u 45%</sub> | 2.0<br><sub>-,-,2,-,6</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.2 | 0.5 | 1.5 | 25.8 |
-| Obi Toppin | 96% | 18.9<br><sub>15,22,18,16,24</sub> | 10.7<br><sub>2,15,8,8,13</sub> | 9.5 · –<br><sub>o 51% · u 49%</sub> | 4.0<br><sub>3,2,3,2,6</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 1.7<br><sub>1,0,0,3,1</sub> |  | 1.4<br><sub>0,3,0,2,2</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.5 | 0.2 | 0.9 | 16.3 |
+| Obi Toppin | 96% | 18.9<br><sub>15,22,18,16,24</sub> | 10.7<br><sub>2,15,8,8,13</sub> | 9.5 · –<br><sub>o 51% · u 49%</sub> | 4.0<br><sub>3,2,3,2,6</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>1,0,0,3,1</sub> |  | 1.4<br><sub>0,3,0,2,2</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.5 | 0.2 | 0.9 | 16.3 |
 | T.J. McConnell | 88% | 14.9<br><sub>-,12,18,-,17</sub> | 7.8<br><sub>-,8,14,-,5</sub> |  | 2.0<br><sub>-,1,3,-,1</sub> |  | 4.6<br><sub>-,2,6,-,6</sub> |  | 0.1<br><sub>-,0,0,-,1</sub> |  | 0.9 | 0.2 | 1.0 | 14.5 |
 | Braden Smith | 80% | 12.9<br><sub>21,-,-,26,4</sub> | 3.6<br><sub>2,-,-,8,0</sub> |  | 1.4<br><sub>1,-,-,4,0</sub> |  | 2.6<br><sub>1,-,-,11,0</sub> |  | 0.3<br><sub>0,-,-,2,0</sub> |  | 0.7 | 0.2 | 0.7 | 7.7 |
 | Jarace Walker | 67% | 12.1<br><sub>15,10,-,-,8</sub> | 5.0<br><sub>6,3,-,-,1</sub> |  | 2.9<br><sub>5,0,-,-,3</sub> |  | 1.4<br><sub>3,1,-,-,0</sub> |  | 0.5<br><sub>0,1,-,-,0</sub> |  | 0.4 | 0.2 | 0.7 | 9.3 |
