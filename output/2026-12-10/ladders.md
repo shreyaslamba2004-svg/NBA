@@ -1,6 +1,6 @@
 # Line ladders · Thu 10 Dec 2026 (US date)
 
-Updated **Fri 11 Dec, 09:53 AM** Sydney time. Back to [TODAY.md](../../TODAY.md).
+Updated **Fri 11 Dec, 09:58 AM** Sydney time. Back to [TODAY.md](../../TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -153,6 +153,12 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 3.5 | 55% | 1.81 | 45% | 2.24 | book |
 | PTS | 5.5 | 32% | 3.11 | 68% | 1.47 | book |
 | PTS | 7.5 | 17% | 6.01 | 83% | 1.20 | book |
+| REB | 2.5 | 74% | 1.35 | 26% | 3.89 | book |
+| REB | 3.5 | 64% | 1.57 | 36% | 2.77 | book |
+| REB | 5.5 | 40% | 2.49 | 60% | 1.67 | book |
+| REB | 6.5 | 22% | 4.49 | 78% | 1.29 | book |
+| AST | 1.5 | 61% | 1.64 | 39% | 2.56 | book |
+| AST | 4.5 | 5% | 19.49 | 95% | 1.05 | book |
 
 </details>
 
@@ -653,6 +659,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | REB | 3.5 | 34% | 2.97 | 66% | 1.51 | book |
 | REB | 4.5 | 20% | 4.92 | 80% | 1.26 | book |
 | REB | 5.5 | 12% | 8.51 | 88% | 1.13 | book |
+| AST | 1.5 | 70% | 1.43 | 30% | 3.31 | book |
 | PR | 4.5 | 80% | 1.25 | 20% | 5.00 | book |
 | PR | 9.5 | 44% | 2.25 | 56% | 1.80 | book |
 
