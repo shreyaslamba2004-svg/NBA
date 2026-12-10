@@ -35,12 +35,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937107,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
 401937107,NYK,1630164,James Wiseman,,,1.0,,,
 401937108,ORL,1631094,Paolo Banchero,Out,,0.0,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",,
-401937108,ORL,1630217,Desmond Bane,,,1.0,,,
-401937108,ORL,1629048,Goga Bitadze,Available,Injury/Illness-Facemask,1.0,,,
+401937108,ORL,1630217,Desmond Bane,Starting,,1.0,,,1.0
+401937108,ORL,1629048,Goga Bitadze,Starting,Injury/Illness-Facemask,1.0,,,1.0
 401937108,ORL,1641710,Anthony Black,,,1.0,,,
 401937108,ORL,1631288,Jamal Cain,,,1.0,,,
 401937108,ORL,1628975,Jevon Carter,,,1.0,,,
-401937108,ORL,1628976,Wendell Carter Jr.,,,1.0,,,
+401937108,ORL,1628976,Wendell Carter Jr.,Starting,,1.0,,,1.0
 401937108,ORL,1630658,Colin Castleton,Out,GLeague-Two-Way,0.0,,,
 401937108,ORL,1641783,Tristan da Silva,,,1.0,,,
 401937108,ORL,1628371,Jonathan Isaac,Out,,0.0,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,,
@@ -49,24 +49,24 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937108,ORL,1642869,Noah Penda,Out,,0.0,Penda (hamstring) has been ruled out for Sunday's game at Cleveland.,,
 401937108,ORL,1629645,Kevin Porter Jr.,,,1.0,,,
 401937108,ORL,1642859,Jase Richardson,,,1.0,,,
-401937108,ORL,1630591,Jalen Suggs,,,1.0,,,
+401937108,ORL,1630591,Jalen Suggs,Starting,,1.0,,,1.0
 401937108,ORL,202696,Nikola Vucevic,,,1.0,,,
-401937108,ORL,1630532,Franz Wagner,,,1.0,,,
+401937108,ORL,1630532,Franz Wagner,Starting,,1.0,,,1.0
 401937108,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
-401937108,CHI,1641824,Matas Buzelis,,,1.0,,,
+401937108,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
 401937108,CHI,1629651,Nic Claxton,,,1.0,,,
 401937108,CHI,1628380,Zach Collins,,,1.0,,,
 401937108,CHI,1642855,Noa Essengue,,,1.0,,,
-401937108,CHI,1630581,Josh Giddey,Available,-,1.0,,,
+401937108,CHI,1630581,Josh Giddey,Starting,-,1.0,,,1.0
 401937108,CHI,1641722,Jordan Hawkins,,,1.0,,,
 401937108,CHI,1627741,Buddy Hield,,,1.0,,,
 401937108,CHI,1630200,Tre Jones,,,1.0,,,
 401937108,CHI,1631159,Leonard Miller,,,1.0,,,
-401937108,CHI,1630171,Isaac Okoro,,,1.0,,,
-401937108,CHI,1626181,Norman Powell,,,1.0,,,
+401937108,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
+401937108,CHI,1626181,Norman Powell,Starting,,1.0,,,1.0
 401937108,CHI,1631115,Orlando Robinson,,,1.0,,,
 401937108,CHI,904898010,Jaylin Sellers,Out,GLeague-Two-Way,0.0,,,
-401937108,CHI,1630188,Jalen Smith,,,1.0,,,
+401937108,CHI,1630188,Jalen Smith,Starting,,1.0,,,1.0
 401937108,CHI,904848625,Dailyn Swain,Out,GLeague-OnAssignment,0.0,,,
 401937108,CHI,1630172,Patrick Williams,,,1.0,,,
 401937108,CHI,905095151,Caleb Wilson,Out,,0.0,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,
@@ -177,7 +177,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937110,NOP,1630570,Trendon Watford,,,1.0,,,
 401937110,NOP,1629627,Zion Williamson,,,1.0,,,
 401937111,MIA,1628389,Bam Adebayo,,,1.0,,,
-401937111,MIA,203507,Giannis Antetokounmpo,Probable,Injury/Illness-LeftToeSoreness,0.93,"Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, Zachary Weinberger of ClutchPoints.com reports.",,
+401937111,MIA,203507,Giannis Antetokounmpo,Probable,Injury/Illness-LeftToeSoreness,0.93,"Antetokounmpo (toe) has been upgraded to probable for Thursday's game against the Cavaliers, Zachary Weinberger of ClutchPoints.com reports.",,
 401937111,MIA,905107157,Ryan Conwell,,,1.0,,,
 401937111,MIA,904837356,Tre Donaldson,Out,GLeague-Two-Way,0.0,,,
 401937111,MIA,1631323,Simone Fontecchio,,,1.0,,,
