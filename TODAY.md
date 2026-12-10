@@ -1,6 +1,6 @@
 # NBA model · Thu 10 Dec 2026 (US date)
 
-Updated **Fri 11 Dec, 08:04 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 11 Dec, 08:09 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -34,8 +34,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Terrence Shannon Jr. PTS over 29.5 (30+) | MIN @ SAC | draftkings | 15.80 | 14.04 | 8.84 | 11.3% | 5.9% | 7.1% | +12.6% | +78.7% | 0.2% |
 | Ja Morant PTS over 29.5 (30+) | POR @ DAL | draftkings | 9.20 | 8.18 | 5.16 | 19.4% | 10.2% | 12.2% | +12.5% | +78.3% | 0.4% |
 | Anthony Davis AST over 5.5 (6+) | IND @ WAS | draftkings | 11.60 | 10.34 | 6.56 | 15.2% | 8.1% | 9.7% | +12.1% | +76.9% | 0.3% |
-| Daniss Jenkins PA over 34.5 (35+) | DET @ PHI | draftkings | 18.00 | 16.16 | 10.36 | 9.7% | 5.2% | 6.2% | +11.4% | +73.7% | 0.2% |
 | Shai Gilgeous-Alexander AST over 11.5 (12+) | OKC @ PHX | draftkings | 25.00 | 22.42 | 14.39 | 7.0% | 3.7% | 4.5% | +11.4% | +73.7% | 0.1% |
+| Daniss Jenkins PA over 34.5 (35+) | DET @ PHI | draftkings | 18.00 | 16.16 | 10.36 | 9.7% | 5.2% | 6.2% | +11.4% | +73.7% | 0.2% |
 | Bones Hyland AST over 9.5 (10+) | MIN @ SAC | draftkings | 23.00 | 20.66 | 13.26 | 7.5% | 4.1% | 4.8% | +11.4% | +73.5% | 0.1% |
 | Kevin Durant AST over 5.5 (6+) | HOU @ LAC | draftkings | 5.56 | 5.01 | 3.24 | 30.9% | 16.8% | 20.0% | +11.0% | +71.8% | 0.6% |
 | Kevin Durant PRA over 44.5 (45+) | HOU @ LAC | draftkings | 15.20 | 13.76 | 8.95 | 11.2% | 6.2% | 7.3% | +10.6% | +69.9% | 0.2% |
