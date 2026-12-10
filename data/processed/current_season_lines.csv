@@ -362,3 +362,5 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401937104,2026-12-07,TOR,CHA,DraftKings,-5.5,207.5,-108.0,-112.0,-224,186,-108.0,-112.0,-6.5,210.5,"Josh Tiven, Mark Lindsay, Chelisa Painter"
 401937105,2026-12-07,CHI,BKN,DraftKings,-1.5,226.5,-106.0,-115.0,-121,102,-109.0,-111.0,-2.5,233.5,"Bill Kennedy, James Capers, CJ Washington"
 401937106,2026-12-07,NOP,GSW,DraftKings,3.5,234.5,-110.0,-110.0,124,-148,-115.0,-105.0,3.5,228.5,"Brent Barnaky, Aaron Smith, Tyler Ricks"
+401937079,2026-12-08,ATL,BOS,Draft Kings,5.5,217.5,-112.0,-108.0,171,-205,-113.0,-107.0,4.5,207.5,"Marat Kogut, Ben Taylor, Mitchell Ervin"
+401937080,2026-12-08,MEM,SAS,Draft Kings,9.5,218.5,-112.0,-108.0,322,-410,-110.0,-110.0,7.5,215.5,"Tony Brothers, J.B. DeRosa, Natalie Sago"
