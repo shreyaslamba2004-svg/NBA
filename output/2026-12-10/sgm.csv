@@ -1,8 +1,8 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NYK @ CHA,Karl-Anthony Towns reb under 11.5 + Grayson Allen 10+ pr,2,0.5604,0.4155,2.41,2.53,2.32,-0.038,0.999,2.10-2.50
-NYK @ CHA,game over 208.5 + Grayson Allen 10+ pr,2,0.5608,0.4098,2.44,2.56,2.34,-0.0425,1.027,2.10-2.50
+NYK @ CHA,Karl-Anthony Towns reb under 11.5 + Grayson Allen 10+ pr,2,0.5604,0.414,2.42,2.54,2.33,-0.037,0.999,2.10-2.50
+NYK @ CHA,game over 208.5 + Grayson Allen 10+ pr,2,0.5608,0.4083,2.45,2.57,2.35,-0.0415,1.027,2.10-2.50
 NYK @ CHA,Karl-Anthony Towns reb under 11.5 + Grayson Allen 10+ pa,2,0.5515,0.4162,2.4,2.52,2.3,-0.044,0.998,2.10-2.50
-NYK @ CHA,Landry Shamet 3pm under 2.5 + Grayson Allen 10+ pr,2,0.6027,0.4602,2.17,2.28,2.07,-0.0471,1.0,1.85-2.10
+NYK @ CHA,Landry Shamet 3pm under 2.5 + Grayson Allen 10+ pr,2,0.6027,0.4586,2.18,2.29,2.08,-0.0461,1.0,1.85-2.10
 NYK @ CHA,Landry Shamet 3pm under 2.5 + Grayson Allen 10+ pa,2,0.5938,0.4616,2.17,2.27,2.05,-0.0519,1.001,1.85-2.10
 NYK @ CHA,Karl-Anthony Towns reb under 11.5 + Naz Reid 4+ reb,2,0.5923,0.4585,2.18,2.29,2.07,-0.0522,0.997,1.85-2.10
 NYK @ CHA,Landry Shamet 3pm under 2.5 + Naz Reid 4+ reb,2,0.6372,0.5081,1.97,2.07,1.85,-0.0608,0.999,1.65-1.85
@@ -31,18 +31,18 @@ IND @ WAS,Alex Sarr 10+ pr + Andrew Nembhard 15+ pa + Anthony Davis 8+ reb,3,0.6
 IND @ WAS,Alex Sarr 10+ pr + Andrew Nembhard 15+ pa + Kyshawn George 10+ pts,3,0.6856,0.5314,1.88,1.98,1.66,-0.1164,1.001,1.65-1.85
 IND @ WAS,Alex Sarr 10+ pr + Andrew Nembhard 15+ pa + Trae Young 6+ ast,3,0.6736,0.5231,1.91,2.01,1.69,-0.1178,1.0,1.65-1.85
 IND @ WAS,Alex Sarr 10+ pr + Andrew Nembhard 15+ pa + Trae Young 1+ 3pm,3,0.6854,0.5372,1.86,1.95,1.63,-0.1221,0.998,1.50-1.65
-NOP @ BKN,Yves Missi reb under 5.5 + Egor Demin 5+ pr,2,0.6185,0.4703,2.13,2.23,2.03,-0.0473,0.998,1.85-2.10
-NOP @ BKN,BKN win + Egor Demin 1+ 3pm,2,0.3488,0.408,2.45,2.57,2.33,-0.0483,1.017,2.10-2.50
-NOP @ BKN,BKN win + Noah Clowney 10+ pra,2,0.3522,0.417,2.4,2.52,2.28,-0.0494,1.02,2.10-2.50
-NOP @ BKN,Yves Missi reb under 5.5 + Noah Clowney 5+ pa,2,0.611,0.4671,2.14,2.25,2.03,-0.0497,0.997,1.85-2.10
-NOP @ BKN,Yves Missi reb under 5.5 + Egor Demin 1+ 3pm,2,0.552,0.4181,2.39,2.51,2.27,-0.0498,0.994,2.10-2.50
-NOP @ BKN,Yves Missi reb under 5.5 + Jalen Green 10+ pra,2,0.5962,0.4641,2.15,2.26,2.04,-0.0534,0.999,1.85-2.10
-NOP @ BKN,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6201,0.5091,1.96,2.06,1.83,-0.0661,1.003,1.65-1.85
-NOP @ BKN,Egor Demin 5+ ra + Jalen Green 10+ pra,2,0.6026,0.5039,1.98,2.08,1.84,-0.0736,1.0,1.65-1.85
+NOP @ BKN,BKN win + Egor Demin 1+ 3pm,2,0.3488,0.4067,2.46,2.58,2.34,-0.0472,1.017,2.10-2.50
+NOP @ BKN,Yves Missi reb under 5.5 + Egor Demin 1+ 3pm,2,0.552,0.4167,2.4,2.52,2.28,-0.0488,0.994,2.10-2.50
+NOP @ BKN,BKN -1.5 + Egor Demin 1+ 3pm,2,0.3225,0.3925,2.55,2.68,2.42,-0.0494,1.019,2.10-2.50
+NOP @ BKN,Yves Missi reb under 5.5 + Noah Clowney 5+ pa,2,0.611,0.4666,2.14,2.25,2.04,-0.0495,0.997,1.85-2.10
+NOP @ BKN,Yves Missi reb under 5.5 + Jalen Green 10+ pra,2,0.5962,0.465,2.15,2.26,2.03,-0.054,0.999,1.85-2.10
+NOP @ BKN,Yves Missi reb under 5.5 + Mikel Brown Jr. 1+ 3pm,2,0.5916,0.4649,2.15,2.26,2.03,-0.0552,1.0,1.85-2.10
+NOP @ BKN,Egor Demin 5+ ra + Noah Clowney 5+ pa,2,0.6201,0.5087,1.97,2.06,1.84,-0.0659,1.003,1.65-1.85
+NOP @ BKN,Egor Demin 5+ ra + Jalen Green 10+ pra,2,0.6026,0.5048,1.98,2.08,1.83,-0.0741,1.0,1.65-1.85
 NOP @ BKN,Egor Demin 5+ ra + Mikel Brown Jr. 1+ 3pm,2,0.5976,0.5045,1.98,2.08,1.83,-0.0757,1.001,1.65-1.85
-NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 5+ pa + Saddiq Bey 10+ pa,3,0.6703,0.5556,1.8,1.89,1.56,-0.132,1.005,1.50-1.65
-NOP @ BKN,Egor Demin 5+ pr + Noah Clowney 10+ pra + Saddiq Bey 10+ pa,3,0.6824,0.5697,1.76,1.84,1.52,-0.1342,1.005,1.50-1.65
-NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 10+ pra + Jalen Green 10+ pra,3,0.6753,0.5631,1.78,1.86,1.54,-0.1344,1.004,1.50-1.65
+NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 1+ 3pm,2,0.6855,0.6043,1.65,1.74,1.5,-0.0931,0.999,1.50-1.65
+NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 5+ pa + Saddiq Bey 10+ pa,3,0.6703,0.5537,1.81,1.9,1.57,-0.1311,1.005,1.50-1.65
+NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 10+ pra + Jalen Green 10+ pra,3,0.6753,0.5629,1.78,1.87,1.54,-0.1342,1.004,1.50-1.65
 CLE @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 10+ pts,2,0.6159,0.4481,2.23,2.34,2.14,-0.0403,0.99,2.10-2.50
 CLE @ MIA,Klay Thompson 3pm under 3.5 + Jaylon Tyson 5+ pa,2,0.6661,0.5039,1.98,2.08,1.9,-0.0433,0.999,1.85-2.10
 CLE @ MIA,Klay Thompson 3pm under 3.5 + James Harden 10+ pts,2,0.6796,0.5179,1.93,2.03,1.85,-0.0441,1.001,1.65-1.85
