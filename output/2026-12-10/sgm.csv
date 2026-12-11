@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 NOP @ BKN,Zion Williamson pts under 22.5 + Egor Demin 1+ 3pm,2,0.4844,0.4063,2.46,2.58,2.38,-0.0312,1.0,2.10-2.50
-NOP @ BKN,Zion Williamson pts under 22.5 + Egor Demin 5+ pa,2,0.5472,0.4637,2.16,2.26,2.08,-0.0336,1.0,1.85-2.10
-NOP @ BKN,Zion Williamson pts under 22.5 + Noah Clowney 5+ pa,2,0.5311,0.4539,2.2,2.31,2.12,-0.0366,1.0,2.10-2.50
-NOP @ BKN,Zion Williamson pts under 22.5 + Danny Wolf 10+ pr,2,0.4884,0.4199,2.38,2.5,2.29,-0.038,1.0,2.10-2.50
+NOP @ BKN,Zion Williamson pts under 22.5 + Noah Clowney 5+ pa,2,0.5311,0.4531,2.21,2.32,2.13,-0.036,1.0,2.10-2.50
+NOP @ BKN,Egor Demin 9+ pts + Danny Wolf 10+ pr,2,0.5023,0.4316,2.32,2.43,2.23,-0.0375,1.008,2.10-2.50
+NOP @ BKN,Egor Demin 9+ pts + Noah Clowney 5+ pa,2,0.5437,0.4636,2.16,2.27,2.07,-0.04,1.003,1.85-2.10
 NOP @ BKN,Zion Williamson pts under 22.5 + Day'Ron Sharpe 10+ pr,2,0.5446,0.4743,2.11,2.21,2.02,-0.043,0.999,1.85-2.10
-NOP @ BKN,Julius Randle pts under 22.5 + Day'Ron Sharpe 10+ pr,2,0.5436,0.4671,2.14,2.25,2.04,-0.0485,0.998,1.85-2.10
-NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Noah Clowney 10+ pra,3,0.6144,0.5024,1.99,2.09,1.74,-0.1272,1.006,1.65-1.85
-NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Noah Clowney 5+ pa,3,0.6753,0.5488,1.82,1.91,1.59,-0.1279,1.003,1.50-1.65
-NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Jalen Green 10+ pa,3,0.6008,0.4941,2.02,2.13,1.76,-0.1291,1.006,1.65-1.85
-NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Danny Wolf 10+ pr,3,0.6205,0.5072,1.97,2.07,1.72,-0.1299,1.003,1.65-1.85
-NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 5+ pa + Danny Wolf 10+ pr,3,0.6857,0.5654,1.77,1.86,1.54,-0.1315,1.004,1.50-1.65
-NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 10+ pra + Mikel Brown Jr. 1+ 3pm,3,0.668,0.5574,1.79,1.88,1.56,-0.1319,1.007,1.50-1.65
+NOP @ BKN,Egor Demin 9+ pts + Jalen Green 10+ pra,2,0.5351,0.4598,2.18,2.28,2.08,-0.0453,1.0,1.85-2.10
+NOP @ BKN,Egor Demin 1+ 3pm + Noah Clowney 1+ 3pm,2,0.6772,0.5998,1.67,1.75,1.51,-0.0913,1.003,1.50-1.65
+NOP @ BKN,Saddiq Bey 10+ pa + Noah Clowney 1+ 3pm,2,0.6715,0.6003,1.67,1.75,1.51,-0.0947,1.002,1.50-1.65
+NOP @ BKN,Jalen Green 10+ pa + Noah Clowney 1+ 3pm,2,0.6588,0.5989,1.67,1.75,1.5,-0.0987,1.003,1.50-1.65
+NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Noah Clowney 10+ pra,3,0.6144,0.5005,2.0,2.1,1.75,-0.1262,1.006,1.65-1.85
+NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Jalen Green 10+ pa,3,0.6008,0.4912,2.04,2.14,1.78,-0.1275,1.006,1.65-1.85
+NOP @ BKN,Egor Demin 1+ 3pm + Saddiq Bey 10+ pa + Danny Wolf 10+ pr,3,0.6205,0.5066,1.97,2.07,1.72,-0.1296,1.003,1.65-1.85
 CLE @ MIA,Evan Mobley 13+ pts + Jaylon Tyson 5+ pa,2,0.5297,0.4453,2.25,2.36,2.28,0.0142,1.004,2.10-2.50
 CLE @ MIA,Evan Mobley 13+ pts + James Harden 15+ pr,2,0.5212,0.4455,2.24,2.36,2.28,0.0136,1.008,2.10-2.50
 CLE @ MIA,Evan Mobley 13+ pts + James Harden 10+ pts,2,0.5406,0.4595,2.18,2.29,2.21,0.0133,1.006,2.10-2.50
@@ -46,8 +46,8 @@ OKC @ PHX,Dejounte Murray 1+ 3pm + Oso Ighodaro 5+ pr,2,0.688,0.555,1.8,1.89,1.6
 OKC @ PHX,Oso Ighodaro 5+ pa + Devin Booker 4+ ast,2,0.7046,0.5929,1.69,1.77,1.56,-0.0762,1.003,1.50-1.65
 OKC @ PHX,Oso Ighodaro 5+ pa + Dillon Brooks 15+ pr,2,0.6982,0.5985,1.67,1.75,1.54,-0.0794,1.006,1.50-1.65
 OKC @ PHX,Devin Booker 4+ ast + Dillon Brooks 15+ pr,2,0.6671,0.5786,1.73,1.81,1.59,-0.0824,1.006,1.50-1.65
+DEN @ GSW,DEN win + Aaron Gordon 10+ pa,2,0.4131,0.4234,2.36,2.48,2.29,-0.0317,1.045,2.10-2.50
 DEN @ GSW,Stephen Curry pts under 25.5 + De'Anthony Melton 5+ pa,2,0.6302,0.4653,2.15,2.26,2.07,-0.0365,0.998,1.85-2.10
-DEN @ GSW,DEN win + Aaron Gordon 10+ pa,2,0.4131,0.421,2.38,2.49,2.29,-0.0372,1.045,2.10-2.50
 DEN @ GSW,Stephen Curry pr under 28.5 + De'Anthony Melton 5+ pa,2,0.6131,0.4589,2.18,2.29,2.09,-0.0412,0.998,1.85-2.10
 DEN @ GSW,Stephen Curry pts under 25.5 + De'Anthony Melton 10+ pra,2,0.5483,0.4032,2.48,2.6,2.38,-0.042,0.991,2.10-2.50
 DEN @ GSW,Stephen Curry pts under 25.5 + Aaron Gordon 10+ pr,2,0.6022,0.4509,2.22,2.33,2.12,-0.0436,0.995,2.10-2.50
@@ -58,18 +58,18 @@ DEN @ GSW,Draymond Green ast under 6.5 + De'Anthony Melton 5+ pa,2,0.6443,0.5174
 DEN @ GSW,De'Anthony Melton 10+ pra + Aaron Gordon 10+ pa,2,0.6615,0.5869,1.7,1.79,1.55,-0.0923,1.002,1.50-1.65
 DEN @ GSW,De'Anthony Melton 10+ pra + Cameron Johnson 10+ pa,2,0.6662,0.5972,1.67,1.76,1.52,-0.0937,1.004,1.50-1.65
 DEN @ GSW,Aaron Gordon 10+ pa + Cameron Johnson 10+ pa,2,0.6503,0.5951,1.68,1.76,1.52,-0.0982,1.006,1.50-1.65
-UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 15+ pra,2,0.6134,0.4434,2.26,2.37,2.21,-0.0223,1.006,2.10-2.50
-UTA @ LAL,Brice Sensabaugh 17+ pra + Ace Bailey 15+ pra,2,0.6156,0.4465,2.24,2.35,2.19,-0.0225,1.007,2.10-2.50
-UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 10+ pa,2,0.6253,0.4563,2.19,2.3,2.13,-0.0261,1.006,2.10-2.50
-UTA @ LAL,Brice Sensabaugh 17+ pra + Walker Kessler 8+ reb,2,0.6322,0.4671,2.14,2.25,2.07,-0.0339,1.002,1.85-2.10
-UTA @ LAL,Brice Sensabaugh 17+ pra + Matisse Thybulle 5+ pr,2,0.6459,0.4818,2.08,2.18,2.0,-0.035,1.003,1.85-2.10
-UTA @ LAL,Brice Sensabaugh 15+ pr + Walker Kessler 8+ reb,2,0.629,0.4631,2.16,2.27,2.08,-0.0351,0.999,1.85-2.10
-UTA @ LAL,Ace Bailey 2+ ast + Walker Kessler 15+ pr,2,0.6286,0.5112,1.96,2.05,1.83,-0.066,1.0,1.65-1.85
+UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 15+ pra,2,0.6134,0.4445,2.25,2.36,2.21,-0.0197,1.006,2.10-2.50
+UTA @ LAL,Brice Sensabaugh 17+ pra + Ace Bailey 15+ pra,2,0.6156,0.4482,2.23,2.34,2.18,-0.0223,1.007,2.10-2.50
+UTA @ LAL,Ace Bailey 16+ pa + Brice Sensabaugh 10+ pr,2,0.5308,0.3917,2.55,2.68,2.48,-0.0299,1.008,2.10-2.50
+UTA @ LAL,Brice Sensabaugh 15+ pr + Ziaire Williams 5+ pa,2,0.6531,0.4845,2.06,2.17,2.0,-0.0319,1.001,1.85-2.10
+UTA @ LAL,Brice Sensabaugh 15+ pr + Walker Kessler 8+ reb,2,0.629,0.4644,2.15,2.26,2.08,-0.0325,0.999,1.85-2.10
+UTA @ LAL,Brice Sensabaugh 17+ pra + Walker Kessler 8+ reb,2,0.6322,0.4689,2.13,2.24,2.06,-0.0337,1.002,1.85-2.10
+UTA @ LAL,Ace Bailey 2+ ast + Walker Kessler 15+ pr,2,0.6286,0.5109,1.96,2.06,1.83,-0.0658,1.0,1.65-1.85
 UTA @ LAL,Brice Sensabaugh 10+ pr + Ace Bailey 15+ pra + Walker Kessler 20+ pra,3,0.7084,0.5078,1.97,2.07,1.79,-0.0901,1.005,1.65-1.85
 UTA @ LAL,Brice Sensabaugh 10+ pr + Ace Bailey 15+ pra + Walker Kessler 8+ reb,3,0.7296,0.5262,1.9,2.0,1.73,-0.0913,1.005,1.65-1.85
-UTA @ LAL,Walker Kessler 20+ pra + Ziaire Williams 5+ pa + Matisse Thybulle 5+ pa,3,0.7214,0.5763,1.74,1.82,1.53,-0.1185,1.009,1.50-1.65
-UTA @ LAL,Walker Kessler 20+ pra + Matisse Thybulle 5+ pr + Jaxson Hayes 4+ reb,3,0.688,0.5519,1.81,1.9,1.6,-0.1194,1.009,1.50-1.65
-UTA @ LAL,Walker Kessler 20+ pra + Ziaire Williams 5+ pa + Jaxson Hayes 4+ reb,3,0.6983,0.559,1.79,1.88,1.57,-0.1196,1.008,1.50-1.65
+UTA @ LAL,Walker Kessler 20+ pra + Ziaire Williams 5+ pa + Matisse Thybulle 5+ pa,3,0.7214,0.5748,1.74,1.83,1.53,-0.1178,1.009,1.50-1.65
+UTA @ LAL,Walker Kessler 20+ pra + Ziaire Williams 5+ pa + Jaxson Hayes 4+ reb,3,0.6983,0.5585,1.79,1.88,1.58,-0.1194,1.008,1.50-1.65
+UTA @ LAL,Walker Kessler 20+ pra + Matisse Thybulle 5+ pr + Jaxson Hayes 4+ reb,3,0.688,0.5528,1.81,1.9,1.59,-0.1199,1.009,1.50-1.65
 MIN @ SAC,Bones Hyland 21+ pa + MIN win,2,0.5008,0.4172,2.4,2.52,2.42,0.0099,1.037,2.10-2.50
 MIN @ SAC,Terrence Shannon Jr. 20+ pa + MIN win,2,0.4983,0.435,2.3,2.41,2.3,0.0002,1.043,2.10-2.50
 MIN @ SAC,Bones Hyland 23+ pra + MIN win,2,0.5294,0.4428,2.26,2.37,2.26,-0.001,1.027,2.10-2.50
