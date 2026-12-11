@@ -1,12 +1,10 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
-401909456,SAS @ BOS,prop_pra,over,Jayson Tatum,1628369.0,59.5,draftkings,1840.0,19.4,0.0914,10.94,0.0482,0.0482,0.0432,,0.7727,0.0579,0.1223,0.0017,False,True,False,,,
 401909456,SAS @ BOS,prop_pr,over,Julian Champagnie,1630577.0,24.5,draftkings,790.0,8.9,0.1963,5.09,0.105,0.105,0.0913,,0.7471,0.1255,0.1166,0.0037,False,True,False,Victor Wembanyama,0.3424,0.1413
 401909456,SAS @ BOS,prop_reb,over,Julian Champagnie,1630577.0,8.5,draftkings,1020.0,11.2,0.1546,6.47,0.0834,0.0834,0.0712,,0.732,0.0994,0.1132,0.0028,False,False,False,Victor Wembanyama,0.19,0.1379
 401909456,SAS @ BOS,prop_pts,over,Stephon Castle,1642264.0,34.5,draftkings,2700.0,28.0,0.0614,16.29,0.0334,0.0334,0.028,,0.7191,0.0397,0.1103,0.001,False,True,False,Victor Wembanyama,0.1111,0.049
 401909456,SAS @ BOS,prop_reb,over,Julian Champagnie,1630577.0,7.5,draftkings,596.0,6.96,0.2415,4.14,0.1343,0.1343,0.1072,,0.6808,0.1583,0.1017,0.0043,False,True,False,Victor Wembanyama,0.2867,0.2223
 401909456,SAS @ BOS,prop_pr,over,Stephon Castle,1642264.0,34.5,draftkings,860.0,9.6,0.1696,5.9,0.0974,0.0974,0.0723,,0.6284,0.1135,0.09,0.0026,False,True,False,Victor Wembanyama,0.2635,0.153
 401909456,SAS @ BOS,prop_reb,over,Julian Champagnie,1630577.0,9.5,draftkings,1680.0,17.8,0.0912,10.97,0.0525,0.0525,0.0387,,0.6233,0.0612,0.0889,0.0013,False,True,False,,,
-401909456,SAS @ BOS,prop_pra,over,Jayson Tatum,1628369.0,54.5,draftkings,930.0,10.3,0.1573,6.36,0.0907,0.0907,0.0666,,0.6204,0.1057,0.0882,0.0024,False,True,False,,,
 401909456,SAS @ BOS,prop_pr,over,Stephon Castle,1642264.0,39.5,draftkings,1780.0,18.8,0.0835,11.98,0.0497,0.0497,0.0338,,0.5698,0.0573,0.0769,0.0011,False,True,False,Victor Wembanyama,0.1461,0.0713
 401909456,SAS @ BOS,prop_pra,over,Stephon Castle,1642264.0,49.5,draftkings,2300.0,24.0,0.0653,15.3,0.0389,0.0389,0.0264,,0.5682,0.0449,0.0765,0.0008,False,True,False,Victor Wembanyama,0.1174,0.0569
 401909456,SAS @ BOS,prop_pr,over,Julian Champagnie,1630577.0,19.5,draftkings,282.0,3.82,0.4086,2.45,0.2447,0.2447,0.164,,0.5609,0.2814,0.0749,0.0066,True,True,False,Victor Wembanyama,0.5989,0.3486
@@ -20,7 +18,6 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909456,SAS @ BOS,prop_reb,over,Julian Champagnie,1630577.0,10.5,draftkings,2600.0,27.0,0.0526,19.0,0.0346,0.0346,0.018,,0.4209,0.0386,0.0435,0.0004,False,False,False,,,
 401909456,SAS @ BOS,prop_reb,over,Julian Champagnie,1630577.0,5.5,draftkings,180.0,2.8,0.5018,1.99,0.3338,0.3338,0.168,,0.405,0.3714,0.04,0.0055,True,True,False,Victor Wembanyama,0.5545,0.4751
 401909456,SAS @ BOS,prop_pa,over,Devin Vassell,1630170.0,24.5,draftkings,780.0,8.8,0.1587,6.3,0.1062,0.1062,0.0525,,0.3962,0.118,0.038,0.0012,False,True,False,Victor Wembanyama,0.2967,0.1102
-401909456,SAS @ BOS,prop_pra,over,Jayson Tatum,1628369.0,49.5,draftkings,429.0,5.29,0.2589,3.86,0.1767,0.1767,0.0822,,0.3695,0.1951,0.032,0.0019,False,True,False,,,
 401909456,SAS @ BOS,prop_pra,over,Julian Champagnie,1630577.0,16.5,draftkings,-106.0,1.94,0.6798,1.47,0.4817,0.4817,0.1981,6.81,0.3212,0.5261,0.0225,0.0059,True,True,True,Victor Wembanyama,0.8357,0.6359
 401909456,SAS @ BOS,prop_reb,over,Neemias Queta,1629674.0,11.5,draftkings,790.0,8.9,0.1488,6.72,0.105,0.105,0.0438,,0.3245,0.1148,0.0219,0.0007,False,True,False,,,
 401909456,SAS @ BOS,prop_pr,over,Julian Champagnie,1630577.0,14.5,draftkings,-114.0,1.88,0.7041,1.42,0.4979,0.4979,0.2062,,0.3217,0.544,0.0213,0.0061,True,True,True,Victor Wembanyama,0.8468,0.6627
