@@ -1,6 +1,6 @@
 # Line ladders · Fri 11 Dec 2026 (US date)
 
-Updated **Sat 12 Dec, 04:03 AM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Sat 12 Dec, 04:18 AM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -234,13 +234,13 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 7.5 | 28% | 3.62 | 72% | 1.38 | book |
 | PTS | 8.5 | 20% | 5.05 | 80% | 1.25 | est |
 | PTS | 9.5 | 15% | 6.61 | 85% | 1.18 | book |
-| REB | 3.5 | 82% | 1.22 | 18% | 5.45 | book |
-| REB | 4.5 | 73% | 1.37 | 27% | 3.69 | book |
-| REB | 5.5 | 62% | 1.60 | 38% | 2.67 | book |
-| REB | 6.5 ★ | 52% | 1.93 | 48% | 2.07 | book |
-| REB | 7.5 | 42% | 2.41 | 58% | 1.71 | book |
-| REB | 8.5 | 32% | 3.11 | 68% | 1.47 | book |
-| REB | 9.5 | 24% | 4.12 | 76% | 1.32 | book |
+| REB | 3.5 | 81% | 1.23 | 19% | 5.39 | book |
+| REB | 4.5 | 73% | 1.38 | 27% | 3.64 | book |
+| REB | 5.5 | 62% | 1.61 | 38% | 2.64 | book |
+| REB | 6.5 ★ | 52% | 1.94 | 48% | 2.06 | book |
+| REB | 7.5 | 41% | 2.44 | 59% | 1.70 | book |
+| REB | 8.5 | 32% | 3.16 | 68% | 1.46 | book |
+| REB | 9.5 | 24% | 4.20 | 76% | 1.31 | book |
 | BLK | 0.5 | 58% | 1.71 | 42% | 2.40 | book |
 | BLK | 1.5 | 25% | 4.01 | 75% | 1.33 | book |
 | BLK | 2.5 | 9% | 10.83 | 91% | 1.10 | book |
@@ -306,7 +306,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | REB | 4.5 | 83% | 1.21 | 17% | 5.77 | book |
 | REB | 5.5 | 73% | 1.37 | 27% | 3.68 | book |
 | REB | 6.5 | 62% | 1.62 | 38% | 2.61 | book |
-| REB | 7.5 ★ | 49% | 2.03 | 51% | 1.97 | book |
+| REB | 7.5 ★ | 50% | 2.01 | 50% | 1.99 | book |
 | REB | 8.5 | 38% | 2.64 | 62% | 1.61 | book |
 | REB | 9.5 | 28% | 3.58 | 72% | 1.39 | book |
 | REB | 10.5 | 19% | 5.14 | 81% | 1.24 | book |

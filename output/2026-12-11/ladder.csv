@@ -273,13 +273,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,7.5,False,0.2152,0.2939,book,0.2763
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,8.5,False,0.1535,0.2108,est,0.198
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,9.5,False,0.1066,0.1642,book,0.1513
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,3.5,False,0.7709,0.8296,book,0.8164
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,4.5,False,0.6638,0.748,book,0.7291
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,5.5,False,0.5484,0.647,book,0.6249
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,6.5,True,0.4345,0.5411,book,0.5172
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,7.5,False,0.3334,0.4388,book,0.4152
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,8.5,False,0.2459,0.3436,book,0.3217
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,9.5,False,0.1743,0.2625,book,0.2427
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,3.5,False,0.7709,0.8272,book,0.8146
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,4.5,False,0.6638,0.7435,book,0.7256
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,5.5,False,0.5484,0.6416,book,0.6207
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,6.5,True,0.4345,0.5386,book,0.5153
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,7.5,False,0.3334,0.4327,book,0.4105
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,8.5,False,0.2459,0.3374,book,0.3169
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,9.5,False,0.1743,0.2568,book,0.2383
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,ast,0.5,False,0.4538,,model only,0.4538
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,ast,1.5,False,0.1452,,model only,0.1452
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,ast,2.5,False,0.0363,,model only,0.0363
@@ -403,7 +403,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,4.5,False,0.8901,0.8083,book,0.8266
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,5.5,False,0.8045,0.7066,book,0.7285
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,6.5,False,0.6972,0.5935,book,0.6167
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,7.5,True,0.5786,0.4684,book,0.4931
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,7.5,True,0.5786,0.4731,book,0.4967
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,8.5,False,0.4578,0.3567,book,0.3794
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,9.5,False,0.3433,0.2611,book,0.2795
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,10.5,False,0.2463,0.1794,book,0.1944
