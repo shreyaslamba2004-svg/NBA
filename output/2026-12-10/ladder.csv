@@ -2630,7 +2630,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pr,11.5,True,0.552,0.5201,book,0.5272
 401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pr,12.5,False,0.4739,0.4421,est,0.4492
 401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pr,13.5,False,0.4002,0.3698,est,0.3766
-401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pr,14.5,False,0.3308,0.303,est,0.3092
+401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pr,14.5,False,0.3308,0.3268,book,0.3277
 401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pr,15.5,False,0.2724,0.2477,est,0.2532
 401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pa,5.5,False,0.8406,,model only,0.8406
 401937115,UTA @ LAL,LAL,1631222,Jake LaRavia,pa,6.5,False,0.763,,model only,0.763
@@ -5526,7 +5526,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,6.5,False,0.7986,0.7882,est,0.7905
 401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,7.5,False,0.7351,0.7226,est,0.7254
 401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,8.5,False,0.663,0.6487,est,0.6519
-401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,9.5,False,0.5918,0.5737,book,0.5778
+401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,9.5,False,0.5918,0.5723,book,0.5767
 401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,10.5,True,0.5207,0.5049,book,0.5084
 401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,11.5,False,0.4514,0.4358,est,0.4393
 401937117,HOU @ LAC,LAC,905254165,Keaton Wagler,pr,12.5,False,0.3885,0.3736,est,0.377
@@ -5656,15 +5656,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937117,HOU @ LAC,HOU,1631106,Tari Eason,pra,17.5,False,0.3052,,model only,0.3052
 401937117,HOU @ LAC,HOU,1631106,Tari Eason,pra,18.5,False,0.2567,,model only,0.2567
 401937117,HOU @ LAC,HOU,1631106,Tari Eason,pra,19.5,False,0.2162,,model only,0.2162
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,8.5,False,0.7845,0.7854,est,0.7852
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,9.5,False,0.7188,0.7198,est,0.7196
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,10.5,False,0.6522,0.6533,est,0.6531
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,11.5,False,0.5822,0.5834,est,0.5831
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,12.5,True,0.5171,0.5183,book,0.518
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,13.5,False,0.4504,0.4516,est,0.4514
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,14.5,False,0.3865,0.3877,est,0.3874
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,15.5,False,0.3263,0.3273,est,0.3271
-401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,16.5,False,0.275,0.276,est,0.2758
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,8.5,False,0.7845,0.7848,est,0.7847
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,9.5,False,0.7188,0.7191,est,0.719
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,10.5,False,0.6522,0.6525,est,0.6525
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,11.5,False,0.5822,0.5825,est,0.5825
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,12.5,True,0.5171,0.5174,book,0.5173
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,13.5,False,0.4504,0.4507,est,0.4507
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,14.5,False,0.3865,0.3868,est,0.3867
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,15.5,False,0.3263,0.3265,est,0.3265
+401937117,HOU @ LAC,HOU,1631106,Tari Eason,pr,16.5,False,0.275,0.2753,est,0.2752
 401937117,HOU @ LAC,HOU,1631106,Tari Eason,pa,5.5,False,0.7887,,model only,0.7887
 401937117,HOU @ LAC,HOU,1631106,Tari Eason,pa,6.5,False,0.7066,,model only,0.7066
 401937117,HOU @ LAC,HOU,1631106,Tari Eason,pa,7.5,False,0.6241,,model only,0.6241
@@ -5857,7 +5857,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937117,HOU @ LAC,HOU,203935,Marcus Smart,pra,14.5,False,0.2679,0.2876,book,0.2832
 401937117,HOU @ LAC,HOU,203935,Marcus Smart,pra,15.5,False,0.2133,0.214,est,0.2138
 401937117,HOU @ LAC,HOU,203935,Marcus Smart,pra,16.5,False,0.1718,0.1724,est,0.1723
-401937117,HOU @ LAC,HOU,203935,Marcus Smart,pr,4.5,False,0.8598,0.8506,est,0.8527
+401937117,HOU @ LAC,HOU,203935,Marcus Smart,pr,4.5,False,0.8598,0.7886,book,0.8046
 401937117,HOU @ LAC,HOU,203935,Marcus Smart,pr,5.5,False,0.7816,0.7686,est,0.7715
 401937117,HOU @ LAC,HOU,203935,Marcus Smart,pr,6.5,False,0.6935,0.6774,est,0.681
 401937117,HOU @ LAC,HOU,203935,Marcus Smart,pr,7.5,False,0.5986,0.5805,est,0.5845
