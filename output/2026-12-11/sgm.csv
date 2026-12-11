@@ -1,13 +1,11 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ BOS,SAS win + Devin Vassell 10+ pa,2,0.3664,0.4462,2.24,2.35,2.21,-0.0122,1.022,2.10-2.50
-SAS @ BOS,Devin Vassell 15+ pa + Stephon Castle 10+ pts,2,0.5855,0.4381,2.28,2.4,2.21,-0.0302,1.01,2.10-2.50
-SAS @ BOS,SAS win + Stephon Castle 10+ pts,2,0.3771,0.4838,2.07,2.17,2.0,-0.0313,1.02,1.85-2.10
-SAS @ BOS,De'Aaron Fox 23+ pra + Devin Vassell 10+ pa,2,0.5494,0.4241,2.36,2.48,2.28,-0.0326,1.017,2.10-2.50
+SAS @ BOS,SAS win + Devin Vassell 10+ pa,2,0.3664,0.4497,2.22,2.33,2.19,-0.0149,1.022,2.10-2.50
+SAS @ BOS,SAS win + Stephon Castle 10+ pts,2,0.3771,0.4854,2.06,2.16,1.99,-0.0324,1.02,1.85-2.10
 SAS @ BOS,SAS win + Devin Vassell 10+ pr,2,0.3765,0.4717,2.12,2.23,2.05,-0.033,1.01,1.85-2.10
-SAS @ BOS,Devin Vassell 19+ pra + Stephon Castle 15+ pa,2,0.6013,0.4618,2.17,2.27,2.09,-0.0357,1.011,1.85-2.10
-SAS @ BOS,Devin Vassell 2+ 3pm + Jayson Tatum 4+ reb,2,0.6247,0.5133,1.95,2.05,1.82,-0.0657,1.002,1.65-1.85
-SAS @ BOS,Devin Vassell 2+ 3pm + De'Aaron Fox 10+ pa,2,0.6355,0.5235,1.91,2.01,1.78,-0.0666,1.002,1.65-1.85
-SAS @ BOS,Devin Vassell 2+ 3pm + Neemias Queta 5+ pa,2,0.6248,0.519,1.93,2.02,1.8,-0.068,1.003,1.65-1.85
-SAS @ BOS,Devin Vassell 10+ pa + De'Aaron Fox 10+ pa + Stephon Castle 4+ reb,3,0.7057,0.5635,1.77,1.86,1.56,-0.1205,1.006,1.50-1.65
-SAS @ BOS,Devin Vassell 10+ pa + Jayson Tatum 4+ reb + Stephon Castle 4+ reb,3,0.6904,0.5498,1.82,1.91,1.59,-0.1239,1.001,1.50-1.65
-SAS @ BOS,Devin Vassell 10+ pa + Stephon Castle 4+ reb + Neemias Queta 5+ pa,3,0.69,0.5555,1.8,1.89,1.57,-0.1266,1.001,1.50-1.65
+SAS @ BOS,Mitchell Robinson reb under 7.5 + Devin Vassell 10+ pa,2,0.5915,0.4278,2.34,2.45,2.26,-0.0344,0.995,2.10-2.50
+SAS @ BOS,game over 211.5 + Devin Vassell 10+ pa,2,0.6151,0.406,2.46,2.59,2.38,-0.0355,1.02,2.10-2.50
+SAS @ BOS,SAS win + Stephon Castle 15+ pa,2,0.3803,0.4949,2.02,2.12,1.95,-0.0362,1.019,1.85-2.10
+SAS @ BOS,Devin Vassell 2+ 3pm + Neemias Queta 5+ pa,2,0.6248,0.5088,1.97,2.06,1.84,-0.0645,1.003,1.65-1.85
+SAS @ BOS,Devin Vassell 2+ 3pm + Jayson Tatum 1+ 3pm,2,0.6147,0.5061,1.98,2.07,1.84,-0.0701,1.0,1.65-1.85
+SAS @ BOS,Devin Vassell 10+ pa + Jayson Tatum 4+ reb + Stephon Castle 4+ reb,3,0.6904,0.5514,1.81,1.9,1.59,-0.1248,1.001,1.50-1.65
+SAS @ BOS,Devin Vassell 10+ pa + Stephon Castle 4+ reb + Neemias Queta 4+ reb,3,0.6568,0.5331,1.88,1.97,1.64,-0.1269,1.004,1.50-1.65
