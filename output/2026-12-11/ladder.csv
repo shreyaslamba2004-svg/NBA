@@ -372,7 +372,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,6.5,False,0.6192,0.5793,est,0.5882
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,7.5,True,0.531,0.4895,book,0.4988
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,8.5,False,0.4475,0.4069,est,0.416
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,9.5,False,0.3664,0.3474,book,0.3517
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,9.5,False,0.3664,0.3288,est,0.3372
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,10.5,False,0.2942,0.2609,est,0.2684
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,11.5,False,0.2343,0.2058,est,0.2122
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pa,2.5,False,0.8456,,model only,0.8456
@@ -746,15 +746,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pra,31.5,False,0.5063,0.3754,est,0.4048
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pra,32.5,False,0.4678,0.3401,est,0.3687
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pra,33.5,False,0.4303,0.3069,est,0.3345
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,18.5,False,0.7844,0.6791,est,0.7027
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,19.5,False,0.7458,0.6306,est,0.6564
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,20.5,False,0.7008,0.5768,est,0.6046
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,21.5,False,0.656,0.526,est,0.5552
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,22.5,True,0.61,0.4765,book,0.5064
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,23.5,False,0.5628,0.4283,est,0.4584
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,24.5,False,0.5181,0.3849,est,0.4147
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,25.5,False,0.4727,0.3428,est,0.3719
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,26.5,False,0.4295,0.3046,est,0.3326
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,18.5,False,0.7844,0.6801,est,0.7034
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,19.5,False,0.7458,0.6101,book,0.6405
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,20.5,False,0.7008,0.5779,est,0.6054
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,21.5,False,0.656,0.521,book,0.5513
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,22.5,True,0.61,0.4776,book,0.5073
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,23.5,False,0.5628,0.4294,est,0.4593
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,24.5,False,0.5181,0.383,book,0.4133
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,25.5,False,0.4727,0.3438,est,0.3727
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,26.5,False,0.4295,0.3056,est,0.3333
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pa,18.5,False,0.8116,0.7206,est,0.741
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pa,19.5,False,0.7739,0.6721,est,0.6949
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pa,20.5,False,0.7325,0.6212,est,0.6461
