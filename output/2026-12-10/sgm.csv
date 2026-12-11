@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 HOU @ LAC,Alperen Sengun 21+ pts + HOU win,2,0.363,0.4154,2.41,2.53,2.5,0.0382,1.07,2.10-2.50
 HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4166,0.4225,2.37,2.49,2.45,0.037,1.054,2.10-2.50
-HOU @ LAC,Derrick Jones Jr. 9+ pts + Brook Lopez 10+ pr,2,0.5182,0.4137,2.42,2.54,2.46,0.0191,1.006,2.10-2.50
+HOU @ LAC,Derrick Jones Jr. 9+ pts + Brook Lopez 10+ pr,2,0.5182,0.4131,2.42,2.54,2.47,0.0195,1.006,2.10-2.50
 HOU @ LAC,Brook Lopez 10+ pts + Derrick Jones Jr. 5+ pa,2,0.587,0.4728,2.11,2.22,2.03,-0.0399,1.002,1.85-2.10
-HOU @ LAC,Brook Lopez 10+ pts + Jabari Smith Jr. 15+ pra,2,0.5611,0.4652,2.15,2.26,2.05,-0.0456,1.005,1.85-2.10
-HOU @ LAC,Kris Dunn 5+ pts + Derrick Jones Jr. 5+ pa,2,0.5541,0.4561,2.19,2.3,2.09,-0.0478,1.004,1.85-2.10
+HOU @ LAC,Brook Lopez 10+ pts + Jabari Smith Jr. 10+ pa,2,0.5512,0.4586,2.18,2.29,2.08,-0.0471,1.004,1.85-2.10
+HOU @ LAC,Brook Lopez 10+ pts + Jabari Smith Jr. 4+ reb,2,0.5484,0.4534,2.21,2.32,2.1,-0.0482,1.001,1.85-2.10
+HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.54,0.6083,1.64,1.73,1.55,-0.0581,1.017,1.50-1.65
 HOU @ LAC,HOU win + Fred VanVleet 10+ pr,2,0.541,0.6103,1.64,1.72,1.54,-0.0586,1.017,1.50-1.65
-HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.54,0.6125,1.63,1.71,1.53,-0.0601,1.017,1.50-1.65
 HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6524,0.5158,1.94,2.04,1.82,-0.0601,0.999,1.65-1.85
 HOU @ LAC,HOU win + Kevin Durant 1+ 3pm,2,0.5492,0.6127,1.63,1.71,1.53,-0.0603,1.012,1.50-1.65
-HOU @ LAC,Rui Hachimura reb under 5.5 + Jabari Smith Jr. 15+ pra,2,0.6196,0.5042,1.98,2.08,1.84,-0.0717,0.996,1.65-1.85
-HOU @ LAC,HOU win + Fred VanVleet 10+ pr + Jabari Smith Jr. 15+ pr,3,0.4566,0.4918,2.03,2.14,1.85,-0.0907,1.037,1.65-1.85
+HOU @ LAC,HOU win + Fred VanVleet 10+ pr + Jabari Smith Jr. 10+ pa,3,0.4828,0.5205,1.92,2.02,1.75,-0.0901,1.038,1.65-1.85
+HOU @ LAC,HOU win + Kevin Durant 1+ 3pm + Fred VanVleet 10+ pr,3,0.4632,0.4906,2.04,2.14,1.85,-0.0934,1.028,1.65-1.85
