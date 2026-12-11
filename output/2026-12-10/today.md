@@ -1,6 +1,6 @@
 # NBA model · Thu 10 Dec 2026 (US date)
 
-Updated **Fri 11 Dec, 12:48 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 11 Dec, 12:53 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -28,13 +28,11 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant AST over 5.5 (6+) | HOU @ LAC | draftkings | 5.59 | 5.03 | 3.24 | 30.9% | 16.7% | 19.9% | +11.2% | +72.7% | 0.6% |
 | Shai Gilgeous-Alexander AST over 11.5 (12+) | OKC @ PHX | draftkings | 26.00 | 23.36 | 15.06 | 6.6% | 3.6% | 4.3% | +11.2% | +72.6% | 0.1% |
 | Kevin Durant PRA over 44.5 (45+) | HOU @ LAC | draftkings | 15.20 | 13.76 | 8.95 | 11.2% | 6.2% | 7.3% | +10.6% | +69.9% | 0.2% |
-| Shai Gilgeous-Alexander PR over 54.5 (55+) | OKC @ PHX | draftkings | 21.00 | 19.05 | 12.45 | 8.0% | 4.5% | 5.2% | +10.3% | +68.7% | 0.1% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ PHX | draftkings | 9.90 | 9.01 | 5.93 | 16.9% | 9.4% | 11.1% | +9.9% | +66.9% | 0.3% |
 | Bones Hyland AST over 9.5 (10+) | MIN @ SAC | draftkings | 22.00 | 20.04 | 13.26 | 7.5% | 4.2% | 5.0% | +9.7% | +65.9% | 0.1% |
 | Bones Hyland AST over 7.5 (8+) | MIN @ SAC | draftkings | 8.10 | 7.40 | 4.90 | 20.4% | 11.5% | 13.5% | +9.5% | +65.2% | 0.3% |
 | Terrence Shannon Jr. PR over 29.5 (30+) | MIN @ SAC | draftkings | 7.50 | 6.85 | 4.55 | 22.0% | 12.5% | 14.6% | +9.5% | +65.0% | 0.4% |
 | Kevin Durant PA over 39.5 (40+) | HOU @ LAC | draftkings | 18.40 | 16.86 | 11.29 | 8.9% | 5.1% | 5.9% | +9.0% | +63.0% | 0.1% |
-| Shai Gilgeous-Alexander PR over 49.5 (50+) | OKC @ PHX | draftkings | 11.60 | 10.74 | 7.33 | 13.7% | 8.1% | 9.3% | +8.0% | +58.3% | 0.2% |
 | Amen Thompson AST over 7.5 (8+) | HOU @ LAC | draftkings | 21.00 | 19.46 | 13.27 | 7.5% | 4.5% | 5.1% | +8.0% | +58.2% | 0.1% |
 | Jaden McDaniels PTS over 34.5 (35+) | MIN @ SAC | draftkings | 27.00 | 25.13 | 17.30 | 5.8% | 3.5% | 4.0% | +7.5% | +56.1% | 0.1% |
 | Kevin Durant PA over 34.5 (35+) | HOU @ LAC | draftkings | 8.60 | 8.03 | 5.56 | 18.0% | 10.9% | 12.5% | +7.2% | +54.8% | 0.2% |
@@ -43,6 +41,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Domantas Sabonis REB over 17.5 (18+) | MIN @ SAC | draftkings | 12.00 | 11.25 | 7.88 | 12.7% | 7.8% | 8.9% | +6.7% | +52.3% | 0.1% |
 | Oso Ighodaro PR over 14.5 (15+) | OKC @ PHX | draftkings | 5.45 | 5.12 | 3.59 | 27.9% | 17.2% | 19.6% | +6.6% | +52.0% | 0.4% |
 | Oso Ighodaro REB over 9.5 (10+) | OKC @ PHX | draftkings | 18.60 | 17.48 | 12.31 | 8.1% | 5.0% | 5.7% | +6.4% | +51.1% | 0.1% |
+| Jaden McDaniels PR over 39.5 (40+) | MIN @ SAC | draftkings | 16.40 | 15.43 | 10.91 | 9.2% | 5.7% | 6.5% | +6.2% | +50.3% | 0.1% |
+| Jaden McDaniels PTS over 29.5 (30+) | MIN @ SAC | draftkings | 11.60 | 10.93 | 7.72 | 13.0% | 8.1% | 9.2% | +6.2% | +50.2% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
