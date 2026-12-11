@@ -1,21 +1,27 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
-401909456,SAS @ BOS,prop_pts,over,Jayson Tatum,1628369.0,44.5,draftkings,2700.0,28.0,0.0695,14.38,0.0334,0.0334,0.0362,,0.9472,0.0415,0.1614,0.0015,False,True,False,,,
-401909456,SAS @ BOS,prop_pts,over,Jayson Tatum,1628369.0,39.5,draftkings,1380.0,14.8,0.1312,7.62,0.0631,0.0631,0.0681,,0.9423,0.0784,0.1603,0.0029,False,True,False,,,
-401909456,SAS @ BOS,prop_pr,over,Jayson Tatum,1628369.0,54.5,draftkings,2500.0,26.0,0.0662,15.11,0.0359,0.0359,0.0303,,0.7212,0.0427,0.1108,0.0011,False,True,False,,,
-401909456,SAS @ BOS,prop_pts,over,Jayson Tatum,1628369.0,34.5,draftkings,562.0,6.62,0.23,4.35,0.1412,0.1412,0.0888,,0.5223,0.1611,0.0662,0.0029,False,True,False,,,
-401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,18.5,draftkings,1220.0,13.2,0.1082,9.24,0.0708,0.0708,0.0374,,0.428,0.0792,0.0451,0.0009,False,False,False,Victor Wembanyama,0.0,0.1246
-401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,19.5,draftkings,1720.0,18.2,0.078,12.82,0.0514,0.0514,0.0266,,0.4196,0.0573,0.0432,0.0006,False,True,False,Victor Wembanyama,0.0,0.0915
-401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,17.5,draftkings,830.0,9.3,0.15,6.67,0.1005,0.1005,0.0495,,0.395,0.1116,0.0377,0.0011,False,True,False,Victor Wembanyama,0.0,0.1693
-401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,16.5,draftkings,583.0,6.83,0.2009,4.98,0.1368,0.1368,0.0641,,0.3722,0.1512,0.0326,0.0014,False,False,False,Victor Wembanyama,0.0,0.2248
-401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,11.5,draftkings,670.0,7.7,0.1699,5.89,0.1214,0.1214,0.0485,,0.3081,0.1322,0.0182,0.0007,False,True,False,,,
-401909456,SAS @ BOS,prop_pa,over,Stephon Castle,1642264.0,39.5,draftkings,1200.0,13.0,0.0999,10.01,0.0719,0.0719,0.028,,0.2985,0.0782,0.0161,0.0003,False,True,False,Victor Wembanyama,0.1713,0.0894
-401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,15.5,draftkings,398.0,4.98,0.2605,3.84,0.1877,0.1877,0.0728,,0.2971,0.204,0.0158,0.001,False,True,False,Victor Wembanyama,0.0,0.288
-401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,10.5,draftkings,425.0,5.25,0.2463,4.06,0.178,0.178,0.0682,,0.2929,0.1933,0.0148,0.0009,False,False,False,,,
-401909456,SAS @ BOS,prop_pts,over,Stephon Castle,1642264.0,29.5,draftkings,870.0,9.7,0.1324,7.55,0.0963,0.0963,0.0361,,0.2843,0.1044,0.0129,0.0004,False,True,False,Victor Wembanyama,0.2159,0.1178
-401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,12.5,draftkings,1040.0,11.4,0.1119,8.93,0.082,0.082,0.03,,0.2761,0.0887,0.0111,0.0003,False,False,False,,,
-401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,9.5,draftkings,269.0,3.69,0.3433,2.91,0.2533,0.2533,0.09,,0.2666,0.2734,0.009,0.0008,False,True,False,,,
-401909456,SAS @ BOS,prop_reb,over,Neemias Queta,1629674.0,10.5,draftkings,490.0,5.9,0.213,4.69,0.1584,0.1584,0.0546,,0.2569,0.1706,0.0068,0.0003,False,False,False,,,
-401909456,SAS @ BOS,prop_pa,over,Stephon Castle,1642264.0,34.5,draftkings,543.0,6.43,0.1953,5.12,0.1453,0.1453,0.05,,0.2559,0.1565,0.0066,0.0003,False,True,False,Victor Wembanyama,0.2977,0.1835
-401909456,SAS @ BOS,prop_pts,over,Stephon Castle,1642264.0,34.5,draftkings,1920.0,20.2,0.0614,16.29,0.0463,0.0463,0.0151,,0.2402,0.0497,0.003,0.0,False,True,False,Victor Wembanyama,0.1111,0.049
-401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,14.5,draftkings,269.0,3.69,0.3359,2.98,0.2533,0.2533,0.0826,,0.2395,0.2718,0.0029,0.0003,False,False,False,Victor Wembanyama,0.0,0.364
-401909456,SAS @ BOS,prop_reb,over,Neemias Queta,1629674.0,12.5,draftkings,1120.0,12.2,0.101,9.9,0.0766,0.0766,0.0244,,0.232,0.0821,0.0012,0.0,False,False,False,,,
+401909456,SAS @ BOS,prop_pts,over,Jayson Tatum,1628369.0,44.5,draftkings,2900.0,30.0,0.0695,14.38,0.0312,0.0312,0.0384,,1.0863,0.0398,0.1926,0.0017,False,True,False,,,
+401909456,SAS @ BOS,prop_pts,over,Jayson Tatum,1628369.0,39.5,draftkings,1400.0,15.0,0.1312,7.62,0.0623,0.0623,0.0689,,0.9685,0.0777,0.1662,0.003,False,True,False,,,
+401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,18.5,draftkings,1320.0,14.2,0.1082,9.24,0.0658,0.0658,0.0424,,0.5362,0.0753,0.0693,0.0013,False,False,False,Victor Wembanyama,0.0,0.1246
+401909456,SAS @ BOS,prop_pts,over,Stephon Castle,1642264.0,34.5,draftkings,2400.0,25.0,0.0614,16.29,0.0374,0.0374,0.024,,0.5349,0.0428,0.0691,0.0007,False,True,False,Victor Wembanyama,0.1111,0.049
+401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,17.5,draftkings,920.0,10.2,0.15,6.67,0.0916,0.0916,0.0584,,0.53,0.1047,0.068,0.0018,False,True,False,Victor Wembanyama,0.0,0.1693
+401909456,SAS @ BOS,prop_pts,over,Jayson Tatum,1628369.0,34.5,draftkings,554.0,6.54,0.23,4.35,0.1429,0.1429,0.0871,,0.5039,0.1624,0.0621,0.0028,False,True,False,,,
+401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,19.5,draftkings,1820.0,19.2,0.078,12.82,0.0487,0.0487,0.0293,,0.4976,0.0552,0.0607,0.0008,False,True,False,Victor Wembanyama,0.0,0.0915
+401909456,SAS @ BOS,prop_pts,over,Stephon Castle,1642264.0,29.5,draftkings,1020.0,11.2,0.1324,7.55,0.0834,0.0834,0.049,,0.4829,0.0944,0.0574,0.0014,False,True,False,Victor Wembanyama,0.2159,0.1178
+401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,16.5,draftkings,630.0,7.3,0.2009,4.98,0.128,0.128,0.0729,,0.4666,0.1444,0.0538,0.0021,False,False,False,Victor Wembanyama,0.0,0.2248
+401909456,SAS @ BOS,prop_pra,over,Stephon Castle,1642264.0,44.5,draftkings,1020.0,11.2,0.127,7.87,0.0834,0.0834,0.0436,,0.4229,0.0932,0.044,0.0011,False,True,False,Victor Wembanyama,0.2116,0.1165
+401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,15.5,draftkings,426.0,5.26,0.2605,3.84,0.1777,0.1777,0.0828,,0.37,0.1962,0.0321,0.0019,False,True,False,Victor Wembanyama,0.0,0.288
+401909456,SAS @ BOS,prop_pra,over,Stephon Castle,1642264.0,49.5,draftkings,1980.0,20.8,0.0653,15.3,0.0449,0.0449,0.0204,,0.3591,0.0495,0.0297,0.0004,False,True,False,Victor Wembanyama,0.1174,0.0569
+401909456,SAS @ BOS,prop_pts,over,Stephon Castle,1642264.0,24.5,draftkings,404.0,5.04,0.2665,3.75,0.1854,0.1854,0.0811,,0.3433,0.2036,0.0261,0.0016,False,True,False,Victor Wembanyama,0.3798,0.2543
+401909456,SAS @ BOS,prop_pra,over,Stephon Castle,1642264.0,39.5,draftkings,466.0,5.66,0.2362,4.23,0.1651,0.1651,0.0711,,0.3371,0.181,0.0247,0.0013,False,True,False,Victor Wembanyama,0.3454,0.2251
+401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,11.5,draftkings,680.0,7.8,0.1699,5.89,0.1198,0.1198,0.0501,,0.3251,0.131,0.0221,0.0008,False,True,False,,,
+401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,10.5,draftkings,432.0,5.32,0.2463,4.06,0.1757,0.1757,0.0706,,0.3101,0.1915,0.0187,0.0011,False,False,False,,,
+401909456,SAS @ BOS,prop_pra,over,Devin Vassell,1630170.0,29.5,draftkings,720.0,8.2,0.1596,6.27,0.114,0.114,0.0456,,0.3085,0.1242,0.0183,0.0006,False,True,False,Victor Wembanyama,0.2914,0.1141
+401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,12.5,draftkings,1060.0,11.6,0.1119,8.93,0.0806,0.0806,0.0314,,0.2985,0.0876,0.0161,0.0004,False,False,False,,,
+401909456,SAS @ BOS,prop_reb,over,Victor Wembanyama,1641705.0,14.5,draftkings,286.0,3.86,0.3359,2.98,0.2421,0.2421,0.0938,,0.2966,0.2631,0.0157,0.0014,False,False,False,Victor Wembanyama,0.0,0.364
+401909456,SAS @ BOS,prop_pa,over,Stephon Castle,1642264.0,44.5,draftkings,2600.0,27.0,0.0476,21.01,0.0346,0.0346,0.013,,0.2849,0.0375,0.0131,0.0001,False,True,False,Victor Wembanyama,0.09,0.0402
+401909456,SAS @ BOS,prop_pa,over,Devin Vassell,1630170.0,24.5,draftkings,700.0,8.0,0.1587,6.3,0.1168,0.1168,0.0418,,0.2693,0.1262,0.0096,0.0003,False,True,False,Victor Wembanyama,0.2967,0.1102
+401909456,SAS @ BOS,prop_reb,over,Jayson Tatum,1628369.0,9.5,draftkings,267.0,3.67,0.3433,2.91,0.2547,0.2547,0.0886,,0.2598,0.2745,0.0074,0.0007,False,True,False,,,
+401909456,SAS @ BOS,prop_pra,over,Devin Vassell,1630170.0,34.5,draftkings,1760.0,18.6,0.0671,14.91,0.0502,0.0502,0.0168,,0.2478,0.054,0.0048,0.0001,False,True,False,Victor Wembanyama,0.1437,0.0401
+401909456,SAS @ BOS,prop_reb,over,Neemias Queta,1629674.0,10.5,draftkings,485.0,5.85,0.213,4.69,0.1598,0.1598,0.0533,,0.2463,0.1717,0.0044,0.0002,False,False,False,,,
+401909456,SAS @ BOS,prop_reb,over,Neemias Queta,1629674.0,11.5,draftkings,730.0,8.3,0.1488,6.72,0.1126,0.1126,0.0362,,0.2352,0.1207,0.0019,0.0001,False,True,False,,,
+401909456,SAS @ BOS,prop_pra,over,Devin Vassell,1630170.0,24.5,draftkings,271.0,3.71,0.3322,3.01,0.2519,0.2519,0.0802,,0.2323,0.2699,0.0013,0.0001,False,True,False,Victor Wembanyama,0.5089,0.2739
