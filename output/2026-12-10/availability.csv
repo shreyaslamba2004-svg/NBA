@@ -37,38 +37,38 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937115,LAL,905113969,Cameron Carr,,,1.0,,,
 401937115,LAL,905105817,Carson Cooper,,,1.0,,,
 401937115,LAL,1629029,Luka Doncic,Out,Injury/Illness-RightCalfContusion,0.0,Doncic (calf) has been ruled out for Thursday's game against the Jazz.,,
-401937115,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
+401937115,LAL,1629656,Quentin Grimes,Starting,Injury/Illness-RightFingerSplint,1.0,,,1.0
 401937115,LAL,1630702,Jaden Hardy,,,1.0,,,
 401937115,LAL,904683774,Bronny James,,,1.0,,,
 401937115,LAL,904433599,Arthur Kaluma,,,1.0,,,
-401937115,LAL,1631117,Walker Kessler,,,1.0,,,
-401937115,LAL,1631222,Jake LaRavia,,,1.0,,,
+401937115,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
+401937115,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
 401937115,LAL,1626172,Kevon Looney,,,1.0,,,
 401937115,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401937115,LAL,1643024,Chris Manon,,,1.0,,,
 401937115,LAL,905114350,AK Okereke,,,1.0,,,
-401937115,LAL,1630559,Austin Reaves,,,1.0,,,
+401937115,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
 401937115,LAL,1629012,Collin Sexton,,,1.0,,,
 401937115,LAL,1642876,Adou Thiero,Available,Injury/Illness-Illness,1.0,,,
-401937115,LAL,1629680,Matisse Thybulle,,,1.0,,,
+401937115,LAL,1629680,Matisse Thybulle,Starting,,1.0,,,1.0
 401937115,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
 401937115,LAL,1630533,Ziaire Williams,,,1.0,,,
 401937115,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401937115,UTA,1642846,Ace Bailey,,,1.0,,,
+401937115,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
 401937115,UTA,1628964,Mo Bamba,,,1.0,,,
 401937115,UTA,1641723,Kobe Bufkin,Out,GLeague-Two-Way,0.0,,,
 401937115,UTA,1642268,Isaiah Collier,,,1.0,,,
 401937115,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401937115,UTA,1641718,Keyonte George,,,1.0,,,
+401937115,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
 401937115,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,
 401937115,UTA,1629637,Jaxson Hayes,,,1.0,,,
 401937115,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
 401937115,UTA,1628991,Jaren Jackson Jr.,Out,Injury/Illness-RightMCLTear,0.0,"Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",,
-401937115,UTA,1628374,Lauri Markkanen,Available,Injury/Illness-RightHandFracture,1.0,,,
+401937115,UTA,1628374,Lauri Markkanen,Starting,Injury/Illness-RightHandFracture,1.0,,,1.0
 401937115,UTA,1629004,Svi Mykhailiuk,Out,Injury/Illness-LeftCalfStrain,0.0,Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.,,
-401937115,UTA,203994,Jusuf Nurkic,,,1.0,,,
+401937115,UTA,203994,Jusuf Nurkic,Starting,,1.0,,,1.0
 401937115,UTA,1629006,Josh Okogie,,,1.0,,,
-401937115,UTA,905041955,Darryn Peterson,,,1.0,,,
+401937115,UTA,905041955,Darryn Peterson,Starting,,1.0,,,1.0
 401937115,UTA,1641729,Brice Sensabaugh,,,1.0,,,
 401937115,UTA,1630560,Cam Thomas,,,1.0,,,
 401937116,SAC,1630173,Precious Achiuwa,,,1.0,,,
