@@ -1,15 +1,15 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401937113,PHX,1626164,Devin Booker,Starting,,1.0,,,1.0
+401937113,PHX,1626164,Devin Booker,,,1.0,,,
 401937113,PHX,1631123,Jamaree Bouyea,,,1.0,,,
-401937113,PHX,1628970,Miles Bridges,Starting,,1.0,,,1.0
-401937113,PHX,1628415,Dillon Brooks,Starting,,1.0,,,1.0
+401937113,PHX,1628970,Miles Bridges,,,1.0,,,
+401937113,PHX,1628415,Dillon Brooks,,,1.0,,,
 401937113,PHX,1642346,Ryan Dunn,,,1.0,,,
 401937113,PHX,1642853,Rasheer Fleming,,,1.0,,,
-401937113,PHX,1631221,Collin Gillespie,Starting,,1.0,,,1.0
+401937113,PHX,1631221,Collin Gillespie,,,1.0,,,
 401937113,PHX,1630692,Jordan Goodwin,,,1.0,,,
 401937113,PHX,1642345,Oso Ighodaro,,,1.0,,,
 401937113,PHX,1628379,Luke Kennard,Out,,0.0,"Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",,
-401937113,PHX,1642863,Khaman Maluach,Starting,,1.0,,,1.0
+401937113,PHX,1642863,Khaman Maluach,,,1.0,,,
 401937113,PHX,1627749,Dejounte Murray,,,1.0,,,
 401937113,PHX,905041953,Koa Peat,,,1.0,,,
 401937113,PHX,1641871,Duop Reath,Out,GLeague-Two-Way,0.0,,,
@@ -17,15 +17,15 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937113,PHX,1631166,Drew Timme,Out,GLeague-Two-Way,0.0,,,
 401937113,PHX,1631109,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery,0.0,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,
 401937113,OKC,1642964,Brooks Barnhizer,,,1.0,,,
-401937113,OKC,1627936,Alex Caruso,Starting,,1.0,,,1.0
+401937113,OKC,1627936,Alex Caruso,,,1.0,,,
 401937113,OKC,1642363,Nique Clifford,,,1.0,,,
 401937113,OKC,905105800,Josh Dix,,,1.0,,,
-401937113,OKC,1628983,Shai Gilgeous-Alexander,Starting,,1.0,,,1.0
-401937113,OKC,1628392,Isaiah Hartenstein,Starting,,1.0,,,1.0
+401937113,OKC,1628983,Shai Gilgeous-Alexander,,,1.0,,,
+401937113,OKC,1628392,Isaiah Hartenstein,,,1.0,,,
 401937113,OKC,1631096,Chet Holmgren,Out,,0.0,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,
 401937113,OKC,905174983,Aday Mara,,,1.0,,,
-401937113,OKC,1642272,Jared McCain,Starting,,1.0,,,1.0
-401937113,OKC,1642349,Ajay Mitchell,Starting,,1.0,,,1.0
+401937113,OKC,1642272,Jared McCain,,,1.0,,,
+401937113,OKC,1642349,Ajay Mitchell,,,1.0,,,
 401937113,OKC,904432185,Micah Peavy,,,1.0,,,
 401937113,OKC,905061603,Thomas Sorber,Out,Injury/Illness-RightKneeSurgery,0.0,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,
 401937113,OKC,905241364,Bennett Stirtz,,,1.0,,,
@@ -152,7 +152,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937117,LAC,201572,Brook Lopez,,,1.0,,,
 401937117,LAC,905105832,Nick Martinelli,,,1.0,,,
 401937117,LAC,1641757,Baba Miller,,,1.0,,,
-401937117,LAC,905108024,Yanic Konan Niederhauser,Questionable,,0.55,Niederhauser (toe) is questionable for Thursday's game against the Rockets.,,
+401937117,LAC,905108024,Yanic Konan Niederhauser,Questionable,,0.55,"Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",,
 401937117,LAC,1629618,Jalen Pickett,,,1.0,,,
 401937117,LAC,1642920,Kobe Sanders,,,1.0,,,
 401937117,LAC,1629622,Max Strus,,,1.0,,,
