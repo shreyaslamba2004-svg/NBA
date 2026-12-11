@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ BOS,Julian Champagnie 15+ pr + Devin Vassell 10+ pa,2,0.6395,0.4393,2.28,2.39,2.29,0.0062,1.014,2.10-2.50
-SAS @ BOS,Julian Champagnie 10+ pts + Devin Vassell 10+ pa,2,0.6217,0.4385,2.28,2.39,2.28,-0.0001,1.014,2.10-2.50
-SAS @ BOS,Julian Champagnie 15+ pr + Stephon Castle 4+ reb,2,0.5748,0.4025,2.48,2.61,2.47,-0.0052,1.008,2.10-2.50
-SAS @ BOS,Julian Champagnie 15+ pr + Jayson Tatum 4+ reb,2,0.6671,0.4757,2.1,2.21,2.06,-0.0196,1.0,1.85-2.10
-SAS @ BOS,Julian Champagnie 10+ pts + Jayson Tatum 4+ reb,2,0.6499,0.476,2.1,2.21,2.05,-0.0236,1.002,1.85-2.10
-SAS @ BOS,Julian Champagnie 15+ pr + Jayson Tatum 1+ 3pm,2,0.6565,0.4804,2.08,2.19,2.02,-0.0274,0.999,1.85-2.10
-SAS @ BOS,Devin Vassell 19+ pra + Jayson Tatum 1+ 3pm,2,0.6005,0.5011,2.0,2.1,1.85,-0.0744,0.999,1.65-1.85
+SAS @ BOS,Julian Champagnie 15+ pr + Devin Vassell 10+ pa,2,0.6395,0.4349,2.3,2.41,2.32,0.0105,1.014,2.10-2.50
+SAS @ BOS,Julian Champagnie 10+ pts + Devin Vassell 10+ pa,2,0.6217,0.4364,2.29,2.41,2.29,-0.0004,1.014,2.10-2.50
+SAS @ BOS,Julian Champagnie 15+ pr + Devin Vassell 1+ 3pm,2,0.6338,0.4417,2.26,2.38,2.25,-0.0055,1.006,2.10-2.50
+SAS @ BOS,Julian Champagnie 15+ pr + Jayson Tatum 4+ reb,2,0.6671,0.471,2.12,2.23,2.09,-0.0154,1.0,1.85-2.10
+SAS @ BOS,Julian Champagnie 15+ pr + Jayson Tatum 1+ 3pm,2,0.6565,0.4756,2.1,2.21,2.05,-0.0233,0.999,1.85-2.10
+SAS @ BOS,Julian Champagnie 10+ pts + Jayson Tatum 4+ reb,2,0.6499,0.4737,2.11,2.22,2.06,-0.0239,1.002,1.85-2.10
+SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 4+ reb,2,0.7515,0.6008,1.66,1.75,1.56,-0.0613,1.002,1.50-1.65
+SAS @ BOS,Julian Champagnie 10+ pr + Devin Vassell 10+ pa + Stephon Castle 4+ reb,3,0.6776,0.4951,2.02,2.12,1.83,-0.0924,1.008,1.65-1.85
 SAS @ BOS,Stephon Castle 4+ reb + De'Aaron Fox 4+ ast,2,0.6506,0.587,1.7,1.79,1.54,-0.0968,1.003,1.50-1.65
-SAS @ BOS,Devin Vassell 10+ pa + Stephon Castle 4+ reb + Neemias Queta 4+ reb,3,0.6553,0.5268,1.9,1.99,1.66,-0.1255,1.003,1.65-1.85
-SAS @ BOS,Devin Vassell 10+ pa + Stephon Castle 4+ reb + De'Aaron Fox 4+ ast,3,0.5867,0.4837,2.07,2.17,1.81,-0.1266,1.009,1.65-1.85
-SAS @ BOS,Stephon Castle 4+ reb + Devin Vassell 1+ 3pm + Julian Champagnie 1+ 3pm,3,0.6755,0.557,1.8,1.89,1.56,-0.1337,1.001,1.50-1.65
-SAS @ BOS,Stephon Castle 4+ reb + Neemias Queta 4+ reb + Julian Champagnie 1+ 3pm,3,0.6807,0.5658,1.77,1.86,1.53,-0.1348,1.003,1.50-1.65
+SAS @ BOS,Julian Champagnie 10+ pr + Devin Vassell 10+ pa + Neemias Queta 4+ reb,3,0.7517,0.5566,1.8,1.89,1.62,-0.0992,1.005,1.50-1.65
+SAS @ BOS,Julian Champagnie 10+ pr + Devin Vassell 10+ pa + De'Aaron Fox 4+ ast,3,0.6733,0.5113,1.96,2.05,1.76,-0.1001,1.012,1.65-1.85
+SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 4+ reb + Devin Vassell 1+ 3pm,3,0.6735,0.5043,1.98,2.08,1.78,-0.1042,1.003,1.65-1.85
