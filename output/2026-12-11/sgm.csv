@@ -1,8 +1,8 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ BOS,SAS win + Devin Vassell 10+ pa,2,0.3655,0.4487,2.23,2.34,2.16,-0.0325,1.018,2.10-2.50
-SAS @ BOS,SAS win + Stephon Castle 10+ pts,2,0.3759,0.4737,2.11,2.22,2.03,-0.0393,1.019,1.85-2.10
-SAS @ BOS,SAS win + Stephon Castle 20+ pra,2,0.3782,0.4795,2.09,2.19,2.0,-0.0406,1.02,1.85-2.10
-SAS @ BOS,De'Aaron Fox 23+ pra + Devin Vassell 10+ pa,2,0.5523,0.4379,2.28,2.4,2.19,-0.0408,1.018,2.10-2.50
-SAS @ BOS,SAS win + Stephon Castle 15+ pa,2,0.3805,0.4859,2.06,2.16,1.97,-0.0413,1.021,1.85-2.10
-SAS @ BOS,Jayson Tatum 8+ reb + Devin Vassell 10+ pa,2,0.5202,0.3999,2.5,2.63,2.39,-0.0423,1.004,2.10-2.50
-SAS @ BOS,Devin Vassell 1+ 3pm + Stephon Castle 4+ reb + Neemias Queta 4+ reb,3,0.6522,0.557,1.8,1.89,1.53,-0.1453,0.999,1.50-1.65
+SAS @ BOS,SAS win + Devin Vassell 10+ pa,2,0.3655,0.4518,2.21,2.32,2.15,-0.0287,1.018,2.10-2.50
+SAS @ BOS,SAS win + Stephon Castle 10+ pts,2,0.3759,0.4771,2.1,2.2,2.02,-0.0357,1.019,1.85-2.10
+SAS @ BOS,SAS win + Stephon Castle 15+ pa,2,0.3805,0.4904,2.04,2.14,1.96,-0.0383,1.021,1.85-2.10
+SAS @ BOS,Jayson Tatum 8+ reb + Devin Vassell 10+ pa,2,0.5202,0.3972,2.52,2.64,2.41,-0.0423,1.004,2.10-2.50
+SAS @ BOS,Devin Vassell 7+ ra + Stephon Castle 10+ pts,2,0.551,0.4221,2.37,2.49,2.27,-0.0431,1.004,2.10-2.50
+SAS @ BOS,Devin Vassell 19+ pra + Stephon Castle 10+ pts,2,0.598,0.4697,2.13,2.24,2.04,-0.0433,1.009,1.85-2.10
+SAS @ BOS,Devin Vassell 1+ 3pm + Neemias Queta 4+ reb + Stephon Castle 4+ reb,3,0.6522,0.5652,1.77,1.86,1.51,-0.1491,0.999,1.50-1.65
