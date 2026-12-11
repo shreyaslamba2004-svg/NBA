@@ -3960,8 +3960,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,reb,6.5,False,0.1865,0.3015,book,0.2757
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,reb,7.5,False,0.1078,0.1984,book,0.1781
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,reb,8.5,False,0.0575,0.128,book,0.1122
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,0.5,False,0.7657,,model only,0.7657
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,1.5,False,0.4428,0.4765,book,0.4689
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,0.5,False,0.7657,0.7892,est,0.784
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,1.5,True,0.4428,0.4765,book,0.4689
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,2.5,False,0.2018,0.2366,book,0.2288
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,3.5,False,0.0773,0.105,book,0.0988
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ast,4.5,False,0.0261,0.0482,book,0.0433
@@ -4003,13 +4003,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,pa,16.5,False,0.3384,0.3912,est,0.3793
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,pa,17.5,False,0.2894,0.3384,est,0.3274
 401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,pa,18.5,False,0.2435,0.2879,est,0.2779
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,3.5,False,0.8065,,model only,0.8065
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,4.5,False,0.6738,,model only,0.6738
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,5.5,False,0.5279,,model only,0.5279
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,6.5,False,0.3895,,model only,0.3895
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,7.5,False,0.2724,,model only,0.2724
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,8.5,False,0.1766,,model only,0.1766
-401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,9.5,False,0.1106,,model only,0.1106
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,3.5,False,0.8065,0.8728,est,0.8579
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,4.5,False,0.6738,0.7727,est,0.7506
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,5.5,False,0.5279,0.648,est,0.6211
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,6.5,True,0.3895,0.5122,book,0.4847
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,7.5,False,0.2724,0.3812,est,0.3568
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,8.5,False,0.1766,0.2609,est,0.2421
+401937117,HOU @ LAC,LAC,1629060,Rui Hachimura,ra,9.5,False,0.1106,0.1699,est,0.1566
 401937117,HOU @ LAC,LAC,1627742,Brandon Ingram,pts,16.5,False,0.5907,0.6918,est,0.6692
 401937117,HOU @ LAC,LAC,1627742,Brandon Ingram,pts,17.5,False,0.5395,0.6457,est,0.6219
 401937117,HOU @ LAC,LAC,1627742,Brandon Ingram,pts,18.5,False,0.4903,0.5994,est,0.575

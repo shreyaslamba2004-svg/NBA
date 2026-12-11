@@ -1,6 +1,6 @@
 # NBA model · Thu 10 Dec 2026 (US date)
 
-Updated **Fri 11 Dec, 01:53 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 11 Dec, 01:58 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-10/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -39,8 +39,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Terrence Shannon Jr. PTS over 24.5 (25+) | MIN @ SAC | draftkings | 7.20 | 6.74 | 4.71 | 21.2% | 13.0% | 14.8% | +6.8% | +52.8% | 0.3% |
 | Kevin Durant PA over 34.5 (35+) | HOU @ LAC | draftkings | 8.60 | 8.07 | 5.66 | 17.7% | 10.9% | 12.4% | +6.6% | +51.9% | 0.2% |
 | Kevin Durant PRA over 49.5 (50+) | HOU @ LAC | draftkings | 27.00 | 25.38 | 17.92 | 5.6% | 3.5% | 3.9% | +6.3% | +50.6% | 0.1% |
-| Ayo Dosunmu PTS over 29.5 (30+) | MIN @ SAC | draftkings | 11.20 | 10.56 | 7.48 | 13.4% | 8.3% | 9.5% | +6.1% | +49.8% | 0.1% |
 | Walker Kessler REB over 19.5 (20+) | UTA @ LAL | draftkings | 19.00 | 17.92 | 12.68 | 7.9% | 4.9% | 5.6% | +6.1% | +49.8% | 0.1% |
+| Ayo Dosunmu PTS over 29.5 (30+) | MIN @ SAC | draftkings | 11.20 | 10.56 | 7.48 | 13.4% | 8.3% | 9.5% | +6.1% | +49.8% | 0.1% |
 | Amen Thompson AST over 5.5 (6+) | HOU @ LAC | draftkings | 6.10 | 5.76 | 4.09 | 24.5% | 15.3% | 17.4% | +5.9% | +49.2% | 0.3% |
 | Kevin Durant PRA over 39.5 (40+) | HOU @ LAC | draftkings | 7.00 | 6.64 | 4.76 | 21.0% | 13.4% | 15.1% | +5.5% | +47.2% | 0.2% |
 | Terrence Shannon Jr. PR over 34.5 (35+) | MIN @ SAC | draftkings | 16.20 | 15.36 | 11.04 | 9.1% | 5.8% | 6.5% | +5.4% | +46.7% | 0.1% |
@@ -64,7 +64,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | DEN @ GSW | Fri 11 Dec 14:00 | 114.3–113.3 | DEN 53% | 1.89 / 2.12 | GSW +1.5 | 227.5 | GSW +1.5 covers 50%; o234.5 35% |
-| UTA @ LAL | Fri 11 Dec 14:00 | 109.3–117.5 | UTA 28% | 3.55 / 1.39 | LAL -8.5 | 226.5 | LAL -5.5 covers 58%; o224.5 54% |
+| UTA @ LAL | Fri 11 Dec 14:00 | 109.3–117.5 | UTA 28% | 3.55 / 1.39 | LAL -8.5 | 226.5 | LAL -6.5 covers 55%; o224.5 54% |
 | MIN @ SAC | Fri 11 Dec 14:00 | 117.6–108.2 | MIN 75% | 1.33 / 4.00 | SAC +9.5 | 225.5 | SAC +10.5 covers 53%; o217.5 67% |
 | HOU @ LAC | Fri 11 Dec 14:30 | 113.6–108.5 | HOU 64% | 1.56 / 2.79 | LAC +5.5 | 221.5 | LAC +9.5 covers 62%; o220.5 53% |
 
@@ -273,7 +273,7 @@ Out: Bradley Beal (LAC), Yanic Konan Niederhauser (LAC)
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Brandon Ingram | 98% | 33.0<br><sub>32,30,34,-,37</sub> | 19.3<br><sub>15,8,18,-,35</sub> | 20.5 · 20.5<br><sub>o 48% · u 52%</sub> | 5.3<br><sub>5,7,6,-,4</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 4.2<br><sub>3,4,9,-,4</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 1.5<br><sub>0,0,4,-,2</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 1.1 | 0.8 | 2.6 | 28.8 |
 | Darius Garland | 99% | 30.3<br><sub>32,34,33,20,32</sub> | 18.2<br><sub>19,10,28,8,16</sub> | 17.5 · 17.5<br><sub>o 50% · u 50%</sub> | 2.4<br><sub>3,1,2,3,2</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 6.5<br><sub>9,8,7,8,7</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 2.3<br><sub>3,1,5,1,1</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.0 | 0.2 | 2.9 | 27.2 |
-| Rui Hachimura | 99% | 28.6<br><sub>38,33,32,-,24</sub> | 13.1<br><sub>14,19,17,-,7</sub> | 12.5 · 12.5<br><sub>o 51% · u 49%</sub> | 4.5<br><sub>7,7,2,-,2</sub> | 5.5<br><sub>o 40% · u 60%</sub> | 1.5<br><sub>4,2,1,-,0</sub> |  | 1.6<br><sub>4,3,3,-,1</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.8 | 0.3 | 1.0 | 19.0 |
+| Rui Hachimura | 99% | 28.6<br><sub>38,33,32,-,24</sub> | 13.1<br><sub>14,19,17,-,7</sub> | 12.5 · 12.5<br><sub>o 51% · u 49%</sub> | 4.5<br><sub>7,7,2,-,2</sub> | 5.5<br><sub>o 40% · u 60%</sub> | 1.5<br><sub>4,2,1,-,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.6<br><sub>4,3,3,-,1</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.8 | 0.3 | 1.0 | 19.0 |
 | Derrick Jones Jr. | 99% | 27.1<br><sub>29,26,28,33,30</sub> | 10.3<br><sub>12,16,11,27,9</sub> | 8.5 · 8.5<br><sub>o 52% · u 48%</sub> | 3.9<br><sub>3,7,3,7,5</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.2<br><sub>0,2,0,0,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 1.1<br><sub>1,1,0,4,0</sub> |  | 1.2 | 0.8 | 1.0 | 15.3 |
 | Brook Lopez | 99% | 23.6<br><sub>28,28,15,29,26</sub> | 11.8<br><sub>17,14,6,26,1</sub> | 9.5 · 10.5<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>6,6,4,11,7</sub> | 4.5<br><sub>o 50% · u 50%</sub> | 1.6<br><sub>1,3,2,2,1</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 1.4<br><sub>2,1,2,4,0</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.6 | 0.9 | 1.1 | 18.2 |
 | Max Strus | 99% | 23.5<br><sub>23,25,30,28,24</sub> | 7.4<br><sub>9,12,3,3,10</sub> | 7.5 · 7.5<br><sub>o 49% · u 51%</sub> | 3.7<br><sub>6,3,5,5,4</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 2.6<br><sub>3,4,4,3,5</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.3<br><sub>3,4,1,1,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.7 | 0.2 | 1.0 | 13.7 |
