@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ PHX,Kenrich Williams 8+ pts + Oso Ighodaro 5+ pr,2,0.5206,0.4284,2.33,2.45,2.31,-0.0122,1.001,2.10-2.50
-OKC @ PHX,Kenrich Williams 8+ pts + Shai Gilgeous-Alexander 4+ ast,2,0.4822,0.4023,2.49,2.61,2.45,-0.016,1.002,2.10-2.50
-OKC @ PHX,Kenrich Williams 8+ pts + Jared McCain 10+ pa,2,0.4791,0.4117,2.43,2.55,2.38,-0.0196,1.007,2.10-2.50
-OKC @ PHX,Oso Ighodaro 5+ pts + Dillon Brooks 1+ 3pm,2,0.619,0.4747,2.11,2.21,2.05,-0.0288,1.006,1.85-2.10
-OKC @ PHX,Oso Ighodaro 5+ pts + Miles Bridges 10+ pa,2,0.6062,0.4677,2.14,2.25,2.07,-0.034,1.003,1.85-2.10
-OKC @ PHX,Oso Ighodaro 5+ pts + Jared McCain 10+ pr,2,0.6192,0.4784,2.09,2.19,2.02,-0.0349,1.002,1.85-2.10
-OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pr,2,0.73,0.6025,1.66,1.74,1.55,-0.0691,1.004,1.50-1.65
-OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pa,2,0.7235,0.607,1.65,1.73,1.52,-0.0751,1.003,1.50-1.65
-OKC @ PHX,Oso Ighodaro 5+ pa + Jared McCain 10+ pts,2,0.6998,0.5868,1.7,1.79,1.57,-0.0771,1.001,1.50-1.65
-OKC @ PHX,Oso Ighodaro 5+ pa + Shai Gilgeous-Alexander 4+ ast + Collin Gillespie 10+ pr,3,0.6401,0.4903,2.04,2.14,1.82,-0.1091,1.005,1.65-1.85
-OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pr + Miles Bridges 10+ pa,3,0.6564,0.517,1.93,2.03,1.72,-0.1104,1.013,1.65-1.85
-OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pr + Dillon Brooks 1+ 3pm,3,0.6646,0.5204,1.92,2.02,1.7,-0.1131,1.008,1.65-1.85
+OKC @ PHX,Kenrich Williams 8+ pts + Shai Gilgeous-Alexander 4+ ast,2,0.4822,0.405,2.47,2.59,2.43,-0.0157,1.002,2.10-2.50
+OKC @ PHX,Kenrich Williams 8+ pts + Jared McCain 10+ pa,2,0.4791,0.4106,2.44,2.56,2.4,-0.0165,1.007,2.10-2.50
+OKC @ PHX,Oso Ighodaro 5+ pts + Jordan Goodwin 5+ pa,2,0.5877,0.4446,2.25,2.36,2.21,-0.0166,1.007,2.10-2.50
+OKC @ PHX,Oso Ighodaro 5+ pts + Dillon Brooks 1+ 3pm,2,0.619,0.4743,2.11,2.21,2.06,-0.0208,1.006,1.85-2.10
+OKC @ PHX,Oso Ighodaro 5+ pts + Miles Bridges 10+ pa,2,0.6062,0.4681,2.14,2.24,2.08,-0.0265,1.003,1.85-2.10
+OKC @ PHX,Oso Ighodaro 5+ pts + Shai Gilgeous-Alexander 1+ 3pm,2,0.5939,0.4687,2.13,2.24,2.06,-0.0334,1.002,1.85-2.10
+OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pa,2,0.7235,0.604,1.66,1.74,1.53,-0.0736,1.003,1.50-1.65
+OKC @ PHX,Oso Ighodaro 5+ pa + Jared McCain 10+ pts,2,0.6998,0.5856,1.71,1.79,1.58,-0.0766,1.001,1.50-1.65
+OKC @ PHX,Collin Gillespie 10+ pa + Jared McCain 10+ pts,2,0.6663,0.5974,1.67,1.76,1.51,-0.0966,1.001,1.50-1.65
+OKC @ PHX,Oso Ighodaro 5+ pa + Shai Gilgeous-Alexander 4+ ast + Jordan Goodwin 5+ pa,3,0.6595,0.508,1.97,2.07,1.75,-0.112,1.004,1.65-1.85
+OKC @ PHX,Oso Ighodaro 5+ pa + Jordan Goodwin 5+ pa + Collin Gillespie 10+ pa,3,0.626,0.489,2.04,2.15,1.81,-0.1127,1.008,1.65-1.85
+OKC @ PHX,Oso Ighodaro 5+ pa + Jordan Goodwin 5+ pa + Dillon Brooks 1+ 3pm,3,0.6855,0.5367,1.86,1.96,1.65,-0.1134,1.008,1.65-1.85
 DEN @ GSW,DEN win + Aaron Gordon 10+ pa,2,0.4053,0.4209,2.38,2.49,2.29,-0.0369,1.038,2.10-2.50
 DEN @ GSW,DEN win + Cameron Johnson 10+ pa,2,0.406,0.4271,2.34,2.46,2.25,-0.0401,1.039,2.10-2.50
 DEN @ GSW,DEN win + Christian Braun 10+ pa,2,0.4112,0.436,2.29,2.41,2.2,-0.0425,1.039,2.10-2.50
@@ -48,14 +48,14 @@ MIN @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 20+ pra,2,0.6404,0.5161,1.94
 MIN @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 15+ pr,2,0.6559,0.5304,1.89,1.98,1.76,-0.0655,1.0,1.65-1.85
 MIN @ SAC,De'Andre Hunter 2+ ast + Bones Hyland 1+ 3pm,2,0.6607,0.538,1.86,1.95,1.74,-0.0663,1.001,1.65-1.85
 HOU @ LAC,Brandon Ingram pra under 29.5 + HOU win,2,0.4045,0.4179,2.39,2.51,2.47,0.0302,1.068,2.10-2.50
-HOU @ LAC,Brandon Ingram pr under 25.5 + HOU win,2,0.4084,0.4167,2.4,2.52,2.47,0.0273,1.059,2.10-2.50
-HOU @ LAC,Brandon Ingram pa under 24.5 + HOU win,2,0.4124,0.4366,2.29,2.4,2.34,0.0209,1.068,2.10-2.50
-HOU @ LAC,Rui Hachimura reb under 5.5 + HOU win,2,0.4442,0.4602,2.17,2.28,2.1,-0.0357,1.001,1.85-2.10
+HOU @ LAC,Brandon Ingram pr under 25.5 + HOU win,2,0.4084,0.4164,2.4,2.52,2.47,0.0265,1.059,2.10-2.50
+HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4179,0.4284,2.33,2.45,2.39,0.0252,1.06,2.10-2.50
 HOU @ LAC,Kevin Durant 9+ ra + Derrick Jones Jr. 5+ pa,2,0.5996,0.4672,2.14,2.25,2.03,-0.0508,1.0,1.85-2.10
-HOU @ LAC,Kevin Durant 9+ ra + Jabari Smith Jr. 4+ reb,2,0.5741,0.4551,2.2,2.31,2.08,-0.0517,1.005,1.85-2.10
-HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.5261,0.6109,1.64,1.72,1.55,-0.0561,1.018,1.50-1.65
-HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6585,0.5178,1.93,2.03,1.82,-0.0571,1.0,1.65-1.85
-HOU @ LAC,Rui Hachimura reb under 5.5 + Jabari Smith Jr. 10+ pa,2,0.6237,0.5049,1.98,2.08,1.85,-0.0675,0.998,1.65-1.85
-HOU @ LAC,Darius Garland pts under 18.5 + Jabari Smith Jr. 10+ pr,2,0.5923,0.4978,2.01,2.11,1.85,-0.0794,0.999,1.65-1.85
-HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5078,0.5897,1.7,1.78,1.55,-0.0875,0.984,1.50-1.65
-HOU @ LAC,HOU win + Brook Lopez 10+ pr,2,0.5046,0.5883,1.7,1.78,1.55,-0.0893,0.983,1.50-1.65
+HOU @ LAC,Kevin Durant 9+ ra + Jabari Smith Jr. 1+ 3pm,2,0.5758,0.4594,2.18,2.29,2.06,-0.0519,1.007,1.85-2.10
+HOU @ LAC,Kevin Durant 9+ ra + Jabari Smith Jr. 4+ reb,2,0.5741,0.4557,2.19,2.3,2.08,-0.052,1.005,1.85-2.10
+HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.5261,0.6105,1.64,1.72,1.55,-0.056,1.018,1.50-1.65
+HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6585,0.5169,1.93,2.03,1.83,-0.0565,1.0,1.65-1.85
+HOU @ LAC,HOU win + Kevin Durant 1+ 3pm,2,0.5341,0.6231,1.6,1.69,1.5,-0.0644,1.01,1.50-1.65
+HOU @ LAC,Darius Garland pts under 18.5 + Jabari Smith Jr. 10+ pr,2,0.5923,0.4986,2.01,2.11,1.85,-0.0798,0.999,1.65-1.85
+HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5078,0.5878,1.7,1.79,1.55,-0.0867,0.984,1.50-1.65
+HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr + Kevin Durant 1+ 3pm,3,0.4541,0.4998,2.0,2.1,1.81,-0.0935,1.029,1.65-1.85
