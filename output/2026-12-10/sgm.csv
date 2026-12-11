@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ PHX,Kenrich Williams 8+ pts + Oso Ighodaro 5+ pr,2,0.5206,0.428,2.34,2.45,2.31,-0.012,1.001,2.10-2.50
-OKC @ PHX,Oso Ighodaro 5+ pts + Dillon Brooks 15+ pr,2,0.5671,0.4271,2.34,2.46,2.31,-0.0131,1.013,2.10-2.50
-OKC @ PHX,Kenrich Williams 8+ pts + Shai Gilgeous-Alexander 4+ ast,2,0.4822,0.4043,2.47,2.6,2.43,-0.0176,1.002,2.10-2.50
-OKC @ PHX,Oso Ighodaro 5+ pts + Dillon Brooks 1+ 3pm,2,0.619,0.4721,2.12,2.22,2.07,-0.0233,1.006,1.85-2.10
-OKC @ PHX,Oso Ighodaro 12+ pra + Dillon Brooks 1+ 3pm,2,0.6254,0.4697,2.13,2.24,2.05,-0.0359,1.004,1.85-2.10
-OKC @ PHX,Khaman Maluach pr under 15.5 + Dillon Brooks 10+ pr,2,0.6312,0.4709,2.12,2.23,2.04,-0.0378,1.0,1.85-2.10
-OKC @ PHX,Oso Ighodaro 5+ pa + Dillon Brooks 15+ pr,2,0.7216,0.5946,1.68,1.77,1.56,-0.0695,1.003,1.50-1.65
-OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pr,2,0.73,0.6054,1.65,1.73,1.54,-0.0705,1.004,1.50-1.65
-OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pa,2,0.7235,0.6053,1.65,1.73,1.53,-0.0743,1.003,1.50-1.65
-OKC @ PHX,Oso Ighodaro 5+ pa + Jordan Goodwin 5+ pa + Collin Gillespie 10+ pr,3,0.6312,0.4892,2.04,2.15,1.82,-0.1098,1.008,1.65-1.85
-OKC @ PHX,Oso Ighodaro 5+ pa + Dillon Brooks 15+ pr + Shai Gilgeous-Alexander 4+ ast,3,0.6329,0.4862,2.06,2.16,1.83,-0.111,1.004,1.65-1.85
-OKC @ PHX,Oso Ighodaro 5+ pa + Shai Gilgeous-Alexander 4+ ast + Collin Gillespie 10+ pr,3,0.6401,0.4951,2.02,2.12,1.79,-0.1119,1.005,1.65-1.85
 DEN @ GSW,DEN win + Aaron Gordon 10+ pa,2,0.4053,0.4209,2.38,2.49,2.29,-0.0369,1.038,2.10-2.50
 DEN @ GSW,DEN win + Cameron Johnson 10+ pa,2,0.406,0.4271,2.34,2.46,2.25,-0.0401,1.039,2.10-2.50
 DEN @ GSW,DEN win + Christian Braun 10+ pa,2,0.4112,0.436,2.29,2.41,2.2,-0.0425,1.039,2.10-2.50
