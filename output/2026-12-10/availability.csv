@@ -109,12 +109,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937117,LAC,1642353,Cam Christie,Out,GLeague-Two-Way,0.0,,,
 401937117,LAC,1641711,Gradey Dick,,,1.0,,,
 401937117,LAC,1627739,Kris Dunn,,,1.0,,,
-401937117,LAC,1629636,Darius Garland,,,1.0,,,
-401937117,LAC,1629060,Rui Hachimura,,,1.0,,,
-401937117,LAC,1627742,Brandon Ingram,,,1.0,,,
+401937117,LAC,1629636,Darius Garland,Starting,,1.0,,,1.0
+401937117,LAC,1629060,Rui Hachimura,Starting,,1.0,,,1.0
+401937117,LAC,1627742,Brandon Ingram,Starting,,1.0,,,1.0
 401937117,LAC,1630543,Isaiah Jackson,,,1.0,,,
-401937117,LAC,1627884,Derrick Jones Jr.,,,1.0,,,
-401937117,LAC,201572,Brook Lopez,,,1.0,,,
+401937117,LAC,1627884,Derrick Jones Jr.,Starting,,1.0,,,1.0
+401937117,LAC,201572,Brook Lopez,Starting,,1.0,,,1.0
 401937117,LAC,905105832,Nick Martinelli,Out,GLeague-Two-Way,0.0,,,
 401937117,LAC,1641757,Baba Miller,,,1.0,,,
 401937117,LAC,905108024,Yanic Konan Niederhauser,Out,,0.0,"Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",,
@@ -128,15 +128,15 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401937117,HOU,203991,Clint Capela,Active,,1.0,,,
 401937117,HOU,904683860,Quadir Copeland,Active,,1.0,,,
 401937117,HOU,1642384,Isaiah Crawford,Active,,1.0,,,
-401937117,HOU,201142,Kevin Durant,Active,,1.0,,,
+401937117,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
 401937117,HOU,1631106,Tari Eason,Active,,1.0,,,
 401937117,HOU,1641763,Julian Phillips,Active,,1.0,,,
-401937117,HOU,1630578,Alperen Sengun,Active,,1.0,,,
+401937117,HOU,1630578,Alperen Sengun,Starting,,1.0,,,1.0
 401937117,HOU,1642263,Reed Sheppard,Active,,1.0,,,
 401937117,HOU,203935,Marcus Smart,Active,,1.0,,,
-401937117,HOU,1631095,Jabari Smith Jr.,Active,,1.0,,,
+401937117,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
 401937117,HOU,1630256,Jae'Sean Tate,Active,,1.0,,,
-401937117,HOU,1641708,Amen Thompson,Active,,1.0,,,
+401937117,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
 401937117,HOU,905105837,Bruce Thornton,Active,,1.0,,,
 401937117,HOU,1631131,Oscar Tshiebwe,Active,,1.0,,,
-401937117,HOU,1627832,Fred VanVleet,Active,,1.0,,,
+401937117,HOU,1627832,Fred VanVleet,Starting,,1.0,,,1.0
