@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ GSW,Cameron Johnson 12+ pts + Aaron Gordon 10+ pa,2,0.4144,0.4009,2.49,2.62,2.42,-0.0281,1.011,2.10-2.50
-DEN @ GSW,Cameron Johnson 12+ pts + Aaron Gordon 10+ pr,2,0.4622,0.445,2.25,2.36,2.18,-0.0311,1.006,2.10-2.50
-DEN @ GSW,Cameron Johnson 12+ pts + Gui Santos 10+ pra,2,0.4298,0.4167,2.4,2.52,2.32,-0.0333,1.006,2.10-2.50
+DEN @ GSW,Cameron Johnson 12+ pts + Aaron Gordon 10+ pa,2,0.4144,0.4002,2.5,2.62,2.43,-0.0275,1.011,2.10-2.50
+DEN @ GSW,Cameron Johnson 12+ pts + Aaron Gordon 10+ pr,2,0.4622,0.4458,2.24,2.36,2.17,-0.0316,1.006,2.10-2.50
+DEN @ GSW,Cameron Johnson 12+ pts + Brandin Podziemski 10+ pts,2,0.4316,0.4183,2.39,2.51,2.31,-0.0333,1.006,2.10-2.50
 DEN @ GSW,Cameron Johnson 12+ pts + Christian Braun 10+ pra,2,0.4889,0.474,2.11,2.22,2.04,-0.0344,1.005,1.85-2.10
 DEN @ GSW,Cameron Johnson 12+ pts + Draymond Green 5+ pr,2,0.4732,0.4586,2.18,2.29,2.1,-0.038,1.001,1.85-2.10
 DEN @ GSW,Cameron Johnson 12+ pts + Brandin Podziemski 10+ pa,2,0.4814,0.4712,2.12,2.23,2.04,-0.0388,1.003,1.85-2.10
 DEN @ GSW,Marvin Bagley III 5+ pts + Christian Braun 10+ pra,2,0.6242,0.5118,1.95,2.05,1.82,-0.0688,1.002,1.65-1.85
 DEN @ GSW,Marvin Bagley III 5+ pts + Brandin Podziemski 10+ pa,2,0.6155,0.5096,1.96,2.06,1.82,-0.0715,1.003,1.65-1.85
-DEN @ GSW,Aaron Gordon 10+ pa + Cameron Johnson 10+ pa,2,0.6552,0.5997,1.67,1.75,1.5,-0.0987,1.005,1.50-1.65
-DEN @ GSW,Aaron Gordon 10+ pr + Gui Santos 10+ pra + Cameron Johnson 10+ pa,3,0.6208,0.5385,1.86,1.95,1.6,-0.1403,1.01,1.50-1.65
-DEN @ GSW,Aaron Gordon 10+ pa + Gui Santos 10+ pra + Cameron Johnson 10+ pa,3,0.5548,0.4836,2.07,2.17,1.78,-0.1404,1.011,1.65-1.85
-DEN @ GSW,Aaron Gordon 10+ pa + Christian Braun 10+ pra + Cameron Johnson 10+ pa,3,0.6311,0.5502,1.82,1.91,1.56,-0.1414,1.01,1.50-1.65
-UTA @ LAL,Jusuf Nurkic ast under 5.5 + Walker Kessler 8+ reb,2,0.6384,0.4415,2.26,2.38,2.24,-0.01,0.999,2.10-2.50
+DEN @ GSW,Aaron Gordon 10+ pa + Cameron Johnson 10+ pa,2,0.6552,0.5948,1.68,1.77,1.52,-0.0965,1.005,1.50-1.65
+DEN @ GSW,Aaron Gordon 10+ pa + Christian Braun 10+ pra + Cameron Johnson 10+ pa,3,0.6311,0.5456,1.83,1.92,1.58,-0.1393,1.01,1.50-1.65
+DEN @ GSW,Aaron Gordon 10+ pa + Cameron Johnson 10+ pa + Nikola Jokic 6+ ast,3,0.594,0.521,1.92,2.02,1.65,-0.1404,1.013,1.50-1.65
+DEN @ GSW,Aaron Gordon 10+ pa + Brandin Podziemski 10+ pts + Cameron Johnson 10+ pa,3,0.5549,0.4795,2.09,2.19,1.79,-0.1419,1.006,1.65-1.85
+UTA @ LAL,Jusuf Nurkic ast under 5.5 + Matisse Thybulle 5+ pr,2,0.6629,0.4596,2.18,2.28,2.15,-0.0108,0.999,2.10-2.50
+UTA @ LAL,Jusuf Nurkic ast under 5.5 + Walker Kessler 8+ reb,2,0.6384,0.4428,2.26,2.37,2.23,-0.011,0.999,2.10-2.50
 UTA @ LAL,Jusuf Nurkic ast under 5.5 + Matisse Thybulle 5+ pa,2,0.6272,0.4367,2.29,2.4,2.26,-0.0121,0.999,2.10-2.50
-UTA @ LAL,Jusuf Nurkic ast under 5.5 + Matisse Thybulle 5+ pr,2,0.6629,0.462,2.16,2.27,2.14,-0.0124,0.999,2.10-2.50
-UTA @ LAL,Jusuf Nurkic ast under 5.5 + Walker Kessler 15+ pr,2,0.6781,0.4778,2.09,2.2,2.06,-0.0147,1.0,1.85-2.10
+UTA @ LAL,Jusuf Nurkic ast under 5.5 + Walker Kessler 15+ pr,2,0.6781,0.4768,2.1,2.2,2.07,-0.0141,1.0,1.85-2.10
 UTA @ LAL,Jusuf Nurkic ast under 5.5 + Jake LaRavia 5+ pr,2,0.6913,0.4896,2.04,2.14,2.01,-0.0168,1.0,1.85-2.10
-UTA @ LAL,Collin Sexton pts under 13.5 + Walker Kessler 15+ pr,2,0.5895,0.4727,2.12,2.22,2.07,-0.0208,0.999,1.85-2.10
+UTA @ LAL,Collin Sexton pts under 13.5 + Walker Kessler 15+ pr,2,0.5895,0.4717,2.12,2.23,2.08,-0.0201,0.999,1.85-2.10
 UTA @ LAL,LAL win + Matisse Thybulle 5+ pa,2,0.6417,0.559,1.79,1.88,1.7,-0.0495,1.011,1.65-1.85
-UTA @ LAL,LAL win + Jake LaRavia 10+ pra,2,0.6127,0.5364,1.86,1.96,1.77,-0.0515,1.011,1.65-1.85
+UTA @ LAL,LAL win + Jake LaRavia 10+ pra,2,0.6127,0.5358,1.87,1.96,1.77,-0.0511,1.011,1.65-1.85
+UTA @ LAL,LAL win + Matisse Thybulle 5+ pr,2,0.6736,0.5843,1.71,1.8,1.62,-0.0546,1.004,1.50-1.65
 UTA @ LAL,LAL win + Jake LaRavia 5+ pa,2,0.6647,0.5846,1.71,1.8,1.62,-0.0552,1.008,1.50-1.65
-UTA @ LAL,LAL win + Matisse Thybulle 5+ pr,2,0.6736,0.5874,1.7,1.79,1.61,-0.0562,1.004,1.50-1.65
-UTA @ LAL,LAL win + Ziaire Williams 5+ pa,2,0.6746,0.5954,1.68,1.76,1.58,-0.0565,1.008,1.50-1.65
-UTA @ LAL,LAL win + Walker Kessler 8+ reb,2,0.6464,0.5594,1.79,1.88,1.69,-0.0572,1.001,1.65-1.85
+UTA @ LAL,LAL win + Ziaire Williams 5+ pa,2,0.6746,0.5942,1.68,1.77,1.59,-0.0559,1.008,1.50-1.65
+UTA @ LAL,LAL win + Walker Kessler 8+ reb,2,0.6464,0.561,1.78,1.87,1.68,-0.0581,1.001,1.65-1.85
 MIN @ SAC,Terrence Shannon Jr. 17+ pts + MIN win,2,0.449,0.4063,2.46,2.58,2.48,0.0075,1.041,2.10-2.50
 MIN @ SAC,Terrence Shannon Jr. 20+ pa + MIN win,2,0.4808,0.4233,2.36,2.48,2.36,-0.0025,1.041,2.10-2.50
 MIN @ SAC,Ayo Dosunmu 19+ pts + MIN win,2,0.424,0.4022,2.49,2.61,2.48,-0.0028,1.044,2.10-2.50
@@ -35,15 +35,15 @@ MIN @ SAC,De'Andre Hunter 2+ ast + Terrence Shannon Jr. 10+ pts,2,0.635,0.5082,1
 MIN @ SAC,MIN win + Trey Lyles 4+ reb,2,0.6232,0.5857,1.71,1.79,1.59,-0.0687,0.998,1.50-1.65
 MIN @ SAC,MIN win + Terrence Shannon Jr. 15+ pa + Domantas Sabonis 8+ reb,3,0.5544,0.4975,2.01,2.11,1.81,-0.0974,1.021,1.65-1.85
 MIN @ SAC,MIN win + Terrence Shannon Jr. 15+ pr + Domantas Sabonis 8+ reb,3,0.5586,0.5058,1.98,2.08,1.77,-0.1024,1.019,1.65-1.85
-HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4112,0.4131,2.42,2.54,2.45,0.0139,1.054,2.10-2.50
-HOU @ LAC,HOU win + Brandon Ingram pra under 30.5,2,0.4175,0.4351,2.3,2.41,2.3,0.0026,1.056,2.10-2.50
-HOU @ LAC,HOU win + Rui Hachimura pra under 19.5,2,0.387,0.4048,2.47,2.59,2.48,0.0026,1.057,2.10-2.50
-HOU @ LAC,Kevin Durant 4+ ast + Kris Dunn 5+ pra,2,0.6018,0.4633,2.16,2.27,2.07,-0.0427,1.001,1.85-2.10
+HOU @ LAC,Alperen Sengun 21+ pts + HOU win,2,0.3727,0.4174,2.4,2.52,2.5,0.0433,1.068,2.10-2.50
+HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4112,0.4209,2.38,2.49,2.45,0.0332,1.054,2.10-2.50
+HOU @ LAC,Jabari Smith Jr. 14+ pts + HOU win,2,0.3682,0.4156,2.41,2.53,2.45,0.02,1.058,2.10-2.50
 HOU @ LAC,Kevin Durant 9+ ra + Derrick Jones Jr. 5+ pa,2,0.6151,0.4721,2.12,2.22,2.02,-0.0449,1.002,1.85-2.10
-HOU @ LAC,Kevin Durant 9+ ra + Alperen Sengun 6+ reb,2,0.585,0.4597,2.18,2.28,2.07,-0.0484,1.005,1.85-2.10
+HOU @ LAC,Brook Lopez 10+ pts + Derrick Jones Jr. 5+ pa,2,0.5689,0.4697,2.13,2.24,2.03,-0.0462,1.004,1.85-2.10
+HOU @ LAC,Kris Dunn 5+ pts + Derrick Jones Jr. 5+ pa,2,0.5597,0.4568,2.19,2.3,2.09,-0.0465,1.003,1.85-2.10
 HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.5468,0.6113,1.64,1.72,1.55,-0.0545,1.019,1.50-1.65
 HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6533,0.5149,1.94,2.04,1.82,-0.0618,0.997,1.65-1.85
-HOU @ LAC,Rui Hachimura reb under 5.5 + Kris Dunn 5+ pra,2,0.6617,0.5421,1.84,1.94,1.72,-0.0694,1.0,1.65-1.85
 HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5414,0.5948,1.68,1.77,1.55,-0.0763,0.99,1.50-1.65
 HOU @ LAC,HOU win + Brook Lopez 10+ pr,2,0.5364,0.5958,1.68,1.76,1.54,-0.0836,0.985,1.50-1.65
 HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr + Kevin Durant 1+ 3pm,3,0.4722,0.5013,1.99,2.09,1.81,-0.0928,1.03,1.65-1.85
+HOU @ LAC,HOU win + Kevin Durant 1+ 3pm + Jabari Smith Jr. 10+ pa,3,0.4958,0.5355,1.87,1.96,1.69,-0.0951,1.033,1.65-1.85
