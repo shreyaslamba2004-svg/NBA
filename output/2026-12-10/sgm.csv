@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ LAC,Alperen Sengun 21+ pts + HOU win,2,0.363,0.4154,2.41,2.53,2.5,0.0382,1.07,2.10-2.50
-HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4166,0.4225,2.37,2.49,2.45,0.037,1.054,2.10-2.50
-HOU @ LAC,Derrick Jones Jr. 9+ pts + Brook Lopez 10+ pr,2,0.5182,0.4131,2.42,2.54,2.47,0.0195,1.006,2.10-2.50
-HOU @ LAC,Brook Lopez 10+ pts + Derrick Jones Jr. 5+ pa,2,0.587,0.4728,2.11,2.22,2.03,-0.0399,1.002,1.85-2.10
-HOU @ LAC,Brook Lopez 10+ pts + Jabari Smith Jr. 10+ pa,2,0.5512,0.4586,2.18,2.29,2.08,-0.0471,1.004,1.85-2.10
-HOU @ LAC,Brook Lopez 10+ pts + Jabari Smith Jr. 4+ reb,2,0.5484,0.4534,2.21,2.32,2.1,-0.0482,1.001,1.85-2.10
-HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.54,0.6083,1.64,1.73,1.55,-0.0581,1.017,1.50-1.65
-HOU @ LAC,HOU win + Fred VanVleet 10+ pr,2,0.541,0.6103,1.64,1.72,1.54,-0.0586,1.017,1.50-1.65
-HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6524,0.5158,1.94,2.04,1.82,-0.0601,0.999,1.65-1.85
-HOU @ LAC,HOU win + Kevin Durant 1+ 3pm,2,0.5492,0.6127,1.63,1.71,1.53,-0.0603,1.012,1.50-1.65
-HOU @ LAC,HOU win + Fred VanVleet 10+ pr + Jabari Smith Jr. 10+ pa,3,0.4828,0.5205,1.92,2.02,1.75,-0.0901,1.038,1.65-1.85
-HOU @ LAC,HOU win + Kevin Durant 1+ 3pm + Fred VanVleet 10+ pr,3,0.4632,0.4906,2.04,2.14,1.85,-0.0934,1.028,1.65-1.85
+HOU @ LAC,Alperen Sengun 21+ pts + HOU win,2,0.3727,0.4174,2.4,2.52,2.5,0.0433,1.068,2.10-2.50
+HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4112,0.4209,2.38,2.49,2.45,0.0332,1.054,2.10-2.50
+HOU @ LAC,Jabari Smith Jr. 14+ pts + HOU win,2,0.3682,0.4161,2.4,2.52,2.45,0.0212,1.058,2.10-2.50
+HOU @ LAC,Kevin Durant 9+ ra + Derrick Jones Jr. 5+ pa,2,0.6151,0.4721,2.12,2.22,2.02,-0.0449,1.002,1.85-2.10
+HOU @ LAC,Kevin Durant 9+ ra + Alperen Sengun 4+ ast,2,0.5964,0.4711,2.12,2.23,2.02,-0.046,1.009,1.85-2.10
+HOU @ LAC,Brook Lopez 10+ pts + Derrick Jones Jr. 5+ pa,2,0.5689,0.4697,2.13,2.24,2.03,-0.0462,1.004,1.85-2.10
+HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.5468,0.6108,1.64,1.72,1.55,-0.0542,1.019,1.50-1.65
+HOU @ LAC,HOU win + Kevin Durant 1+ 3pm,2,0.5529,0.6128,1.63,1.71,1.53,-0.0602,1.01,1.50-1.65
+HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6533,0.5149,1.94,2.04,1.82,-0.0618,0.997,1.65-1.85
+HOU @ LAC,Rui Hachimura reb under 5.5 + Alperen Sengun 4+ ast,2,0.6271,0.5087,1.97,2.06,1.82,-0.0722,0.994,1.65-1.85
+HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5414,0.5951,1.68,1.76,1.55,-0.0764,0.99,1.50-1.65
+HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr + Alperen Sengun 4+ ast,3,0.4976,0.5286,1.89,1.99,1.72,-0.0925,1.03,1.65-1.85
