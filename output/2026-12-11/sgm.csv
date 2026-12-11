@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAS @ BOS,Julian Champagnie 17+ pra + Devin Vassell 10+ pa,2,0.6181,0.4403,2.27,2.38,2.26,-0.0066,1.015,2.10-2.50
-SAS @ BOS,Julian Champagnie 17+ pra + Stephon Castle 15+ pr,2,0.6305,0.4476,2.23,2.35,2.22,-0.0073,1.013,2.10-2.50
 SAS @ BOS,Julian Champagnie 15+ pr + Devin Vassell 10+ pa,2,0.6395,0.4579,2.18,2.29,2.16,-0.0088,1.014,2.10-2.50
-SAS @ BOS,Julian Champagnie 10+ pts + Stephon Castle 15+ pr,2,0.6341,0.4669,2.14,2.25,2.1,-0.0217,1.012,1.85-2.10
+SAS @ BOS,De'Aaron Fox 17+ pr + Julian Champagnie 10+ pr,2,0.5881,0.4277,2.34,2.45,2.3,-0.0172,1.011,2.10-2.50
 SAS @ BOS,Julian Champagnie 15+ pr + Stephon Castle 4+ ast,2,0.6218,0.473,2.11,2.22,2.05,-0.0312,1.01,1.85-2.10
 SAS @ BOS,Julian Champagnie 15+ pr + Neemias Queta 4+ reb,2,0.6353,0.4703,2.13,2.23,2.06,-0.0312,1.001,1.85-2.10
+SAS @ BOS,Julian Champagnie 10+ pts + Devin Vassell 1+ 3pm,2,0.616,0.4634,2.16,2.27,2.08,-0.0347,1.006,1.85-2.10
 SAS @ BOS,Stephon Castle 4+ reb + Jayson Tatum 6+ reb,2,0.6531,0.5672,1.76,1.85,1.61,-0.0858,1.003,1.50-1.65
 SAS @ BOS,Julian Champagnie 10+ pr + Devin Vassell 10+ pa + Stephon Castle 4+ reb,3,0.6776,0.5055,1.98,2.08,1.78,-0.0989,1.008,1.65-1.85
 SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 4+ reb + Devin Vassell 1+ 3pm,3,0.6735,0.5116,1.95,2.05,1.74,-0.1088,1.003,1.65-1.85
 SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 4+ reb + Neemias Queta 4+ reb,3,0.6779,0.5229,1.91,2.01,1.7,-0.1131,1.003,1.65-1.85
-SAS @ BOS,Stephon Castle 15+ pr + Devin Vassell 10+ pa + Neemias Queta 4+ reb,3,0.7428,0.5863,1.71,1.79,1.5,-0.1181,1.005,1.50-1.65
-SAS @ BOS,Stephon Castle 15+ pr + Jayson Tatum 6+ reb + Neemias Queta 4+ reb,3,0.6689,0.539,1.86,1.95,1.63,-0.1215,1.008,1.50-1.65
+SAS @ BOS,Devin Vassell 10+ pa + Stephon Castle 4+ reb + Julian Champagnie 1+ 3pm,3,0.6773,0.5512,1.81,1.9,1.58,-0.1283,1.003,1.50-1.65
+SAS @ BOS,Devin Vassell 10+ pa + Jayson Tatum 6+ reb + Julian Champagnie 1+ 3pm,3,0.6727,0.5501,1.82,1.91,1.58,-0.1301,1.003,1.50-1.65
