@@ -366,15 +366,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pra,12.5,False,0.2642,,model only,0.2642
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pra,13.5,False,0.2103,,model only,0.2103
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pra,14.5,False,0.1677,,model only,0.1677
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,3.5,False,0.8563,0.8435,est,0.8464
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,3.5,False,0.8563,0.8447,est,0.8473
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,4.5,False,0.787,0.7378,book,0.7488
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,5.5,False,0.7049,0.6836,est,0.6884
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,6.5,False,0.6192,0.5952,est,0.6006
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,7.5,True,0.531,0.5059,book,0.5115
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,8.5,False,0.4475,0.4228,est,0.4284
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,9.5,False,0.3664,0.3622,book,0.3631
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,10.5,False,0.2942,0.2738,est,0.2783
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,11.5,False,0.2343,0.2167,est,0.2207
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,5.5,False,0.7049,0.6855,est,0.6898
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,6.5,False,0.6192,0.5973,est,0.6022
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,7.5,True,0.531,0.5081,book,0.5132
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,8.5,False,0.4475,0.425,est,0.43
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,9.5,False,0.3664,0.3665,book,0.3665
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,10.5,False,0.2942,0.2755,est,0.2797
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pr,11.5,False,0.2343,0.2182,est,0.2218
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pa,2.5,False,0.8456,,model only,0.8456
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pa,3.5,False,0.7551,,model only,0.7551
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pa,4.5,False,0.6494,,model only,0.6494
@@ -746,15 +746,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pra,31.5,False,0.5063,0.3725,est,0.4025
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pra,32.5,False,0.4678,0.3373,est,0.3665
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pra,33.5,False,0.4303,0.3042,est,0.3325
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,17.5,False,0.8223,0.7223,est,0.7447
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,18.5,False,0.7844,0.6715,est,0.6968
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,19.5,False,0.7458,0.6123,book,0.6422
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,20.5,False,0.7008,0.5683,est,0.598
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,21.5,True,0.656,0.5174,book,0.5485
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,22.5,False,0.61,0.4679,est,0.4997
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,23.5,False,0.5628,0.4198,est,0.4519
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,24.5,False,0.5181,0.383,book,0.4133
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,25.5,False,0.4727,0.3351,est,0.3659
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,17.5,False,0.8223,0.7238,est,0.7459
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,18.5,False,0.7844,0.6731,est,0.698
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,19.5,False,0.7458,0.6134,book,0.6431
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,20.5,False,0.7008,0.5701,est,0.5994
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,21.5,True,0.656,0.5192,book,0.5499
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,22.5,False,0.61,0.4697,est,0.5011
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,23.5,False,0.5628,0.4216,est,0.4532
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,24.5,False,0.5181,0.3862,book,0.4158
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pr,25.5,False,0.4727,0.3367,est,0.3672
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pa,18.5,False,0.8116,0.7168,est,0.7381
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pa,19.5,False,0.7739,0.6679,est,0.6916
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pa,20.5,False,0.7325,0.6167,est,0.6427
