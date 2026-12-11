@@ -11,18 +11,18 @@ OKC @ PHX,Oso Ighodaro 4+ reb + Dillon Brooks 1+ 3pm,2,0.6635,0.5397,1.85,1.95,1
 OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pr,2,0.73,0.6025,1.66,1.74,1.55,-0.0691,1.004,1.50-1.65
 OKC @ PHX,Oso Ighodaro 5+ pa + Collin Gillespie 10+ pa,2,0.7235,0.607,1.65,1.73,1.52,-0.0751,1.003,1.50-1.65
 OKC @ PHX,Oso Ighodaro 5+ pa + Jared McCain 10+ pts,2,0.6998,0.5868,1.7,1.79,1.57,-0.0771,1.001,1.50-1.65
-DEN @ GSW,DEN win + Aaron Gordon 10+ pa,2,0.4053,0.4193,2.38,2.5,2.3,-0.0359,1.038,2.10-2.50
+DEN @ GSW,DEN win + Aaron Gordon 10+ pa,2,0.4053,0.4209,2.38,2.49,2.29,-0.0369,1.038,2.10-2.50
 DEN @ GSW,DEN win + Cameron Johnson 10+ pa,2,0.406,0.4271,2.34,2.46,2.25,-0.0401,1.039,2.10-2.50
 DEN @ GSW,DEN win + Christian Braun 10+ pa,2,0.4112,0.436,2.29,2.41,2.2,-0.0425,1.039,2.10-2.50
-DEN @ GSW,Stephen Curry pts under 25.5 + De'Anthony Melton 5+ pa,2,0.6147,0.4684,2.13,2.24,2.04,-0.0452,1.0,1.85-2.10
-DEN @ GSW,Stephen Curry pr under 28.5 + De'Anthony Melton 5+ pa,2,0.599,0.4591,2.18,2.29,2.07,-0.0478,0.999,1.85-2.10
+DEN @ GSW,Stephen Curry pts under 25.5 + De'Anthony Melton 5+ pa,2,0.6147,0.4668,2.14,2.25,2.05,-0.0441,1.0,1.85-2.10
+DEN @ GSW,Stephen Curry pr under 28.5 + De'Anthony Melton 5+ pa,2,0.599,0.4575,2.19,2.3,2.08,-0.0467,0.999,1.85-2.10
 DEN @ GSW,Gui Santos pr under 12.5 + Christian Braun 10+ pra,2,0.6133,0.474,2.11,2.21,2.01,-0.048,1.002,1.85-2.10
-DEN @ GSW,Gui Santos reb under 4.5 + De'Anthony Melton 5+ pa,2,0.6803,0.5262,1.9,2.0,1.8,-0.0504,1.0,1.65-1.85
-DEN @ GSW,Gui Santos reb under 4.5 + Christian Braun 10+ pra,2,0.7027,0.5482,1.82,1.92,1.73,-0.0508,1.003,1.65-1.85
-DEN @ GSW,Gui Santos reb under 4.5 + Jamal Murray 15+ pr,2,0.686,0.542,1.84,1.94,1.74,-0.0581,0.999,1.65-1.85
-DEN @ GSW,Aaron Gordon 10+ pa + Cameron Johnson 10+ pa,2,0.6548,0.5935,1.69,1.77,1.53,-0.0945,1.007,1.50-1.65
-DEN @ GSW,Aaron Gordon 10+ pa + De'Anthony Melton 10+ pra,2,0.6497,0.5872,1.7,1.79,1.54,-0.0965,1.004,1.50-1.65
-DEN @ GSW,De'Anthony Melton 10+ pra + Cameron Johnson 10+ pa,2,0.649,0.5965,1.68,1.76,1.5,-0.1029,1.002,1.50-1.65
+DEN @ GSW,Gui Santos reb under 4.5 + De'Anthony Melton 5+ pa,2,0.6803,0.5305,1.89,1.98,1.78,-0.0534,1.0,1.65-1.85
+DEN @ GSW,Gui Santos reb under 4.5 + Christian Braun 10+ pra,2,0.7027,0.5545,1.8,1.89,1.7,-0.0549,1.003,1.65-1.85
+DEN @ GSW,Gui Santos reb under 4.5 + Aaron Gordon 10+ pr,2,0.6582,0.5143,1.94,2.04,1.83,-0.0564,0.998,1.65-1.85
+DEN @ GSW,Aaron Gordon 10+ pa + Cameron Johnson 10+ pa,2,0.6548,0.5957,1.68,1.76,1.52,-0.0955,1.007,1.50-1.65
+DEN @ GSW,Aaron Gordon 10+ pa + De'Anthony Melton 10+ pra,2,0.6497,0.5877,1.7,1.79,1.54,-0.0966,1.004,1.50-1.65
+DEN @ GSW,De'Anthony Melton 10+ pra + Cameron Johnson 10+ pa,2,0.649,0.5947,1.68,1.77,1.51,-0.1021,1.002,1.50-1.65
 UTA @ LAL,Brice Sensabaugh 18+ pra + Ace Bailey 15+ pra,2,0.5704,0.4151,2.41,2.53,2.36,-0.0223,1.009,2.10-2.50
 UTA @ LAL,Brice Sensabaugh 15+ pr + Ace Bailey 15+ pra,2,0.6134,0.4468,2.24,2.35,2.18,-0.0253,1.006,2.10-2.50
 UTA @ LAL,Ace Bailey 16+ pa + Brice Sensabaugh 10+ pr,2,0.5308,0.3917,2.55,2.68,2.48,-0.0299,1.008,2.10-2.50
@@ -48,14 +48,14 @@ MIN @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 20+ pra,2,0.6404,0.5161,1.94
 MIN @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 15+ pr,2,0.6559,0.5304,1.89,1.98,1.76,-0.0655,1.0,1.65-1.85
 MIN @ SAC,De'Andre Hunter 2+ ast + Bones Hyland 1+ 3pm,2,0.6607,0.538,1.86,1.95,1.74,-0.0663,1.001,1.65-1.85
 HOU @ LAC,Brandon Ingram pra under 29.5 + HOU win,2,0.4045,0.4179,2.39,2.51,2.47,0.0302,1.068,2.10-2.50
-HOU @ LAC,Brandon Ingram pr under 25.5 + HOU win,2,0.4084,0.4164,2.4,2.52,2.47,0.0265,1.059,2.10-2.50
-HOU @ LAC,Brandon Ingram pts under 20.5 + HOU win,2,0.4179,0.4271,2.34,2.46,2.4,0.0264,1.06,2.10-2.50
+HOU @ LAC,Brandon Ingram pr under 25.5 + HOU win,2,0.4084,0.4167,2.4,2.52,2.47,0.0273,1.059,2.10-2.50
+HOU @ LAC,Brandon Ingram pa under 24.5 + HOU win,2,0.4124,0.4366,2.29,2.4,2.34,0.0209,1.068,2.10-2.50
 HOU @ LAC,Rui Hachimura reb under 5.5 + HOU win,2,0.4442,0.4602,2.17,2.28,2.1,-0.0357,1.001,1.85-2.10
-HOU @ LAC,Kevin Durant 9+ ra + Jabari Smith Jr. 4+ reb,2,0.5741,0.4539,2.2,2.31,2.09,-0.0508,1.005,1.85-2.10
-HOU @ LAC,Max Strus 3pm under 1.5 + Jabari Smith Jr. 4+ reb,2,0.5777,0.454,2.2,2.31,2.08,-0.0541,1.002,1.85-2.10
+HOU @ LAC,Kevin Durant 9+ ra + Derrick Jones Jr. 5+ pa,2,0.5996,0.4672,2.14,2.25,2.03,-0.0508,1.0,1.85-2.10
+HOU @ LAC,Kevin Durant 9+ ra + Jabari Smith Jr. 4+ reb,2,0.5741,0.4551,2.2,2.31,2.08,-0.0517,1.005,1.85-2.10
 HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr,2,0.5261,0.6109,1.64,1.72,1.55,-0.0561,1.018,1.50-1.65
+HOU @ LAC,Rui Hachimura reb under 5.5 + Derrick Jones Jr. 5+ pa,2,0.6585,0.5178,1.93,2.03,1.82,-0.0571,1.0,1.65-1.85
+HOU @ LAC,Rui Hachimura reb under 5.5 + Jabari Smith Jr. 10+ pa,2,0.6237,0.5049,1.98,2.08,1.85,-0.0675,0.998,1.65-1.85
 HOU @ LAC,Darius Garland pts under 18.5 + Jabari Smith Jr. 10+ pr,2,0.5923,0.4978,2.01,2.11,1.85,-0.0794,0.999,1.65-1.85
-HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5078,0.5924,1.69,1.77,1.54,-0.0888,0.984,1.50-1.65
+HOU @ LAC,HOU win + Kris Dunn 5+ pr,2,0.5078,0.5897,1.7,1.78,1.55,-0.0875,0.984,1.50-1.65
 HOU @ LAC,HOU win + Brook Lopez 10+ pr,2,0.5046,0.5883,1.7,1.78,1.55,-0.0893,0.983,1.50-1.65
-HOU @ LAC,HOU win + Jabari Smith Jr. 15+ pr + Kevin Durant 1+ 3pm,3,0.4541,0.5014,1.99,2.09,1.81,-0.0943,1.029,1.65-1.85
-HOU @ LAC,HOU win + Kevin Durant 1+ 3pm + Jabari Smith Jr. 10+ pa,3,0.4756,0.5327,1.88,1.97,1.7,-0.0966,1.031,1.65-1.85
