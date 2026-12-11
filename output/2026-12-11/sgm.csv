@@ -1,10 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ BOS,SAS win + Devin Vassell 15+ pra,2,0.3455,0.4228,2.37,2.48,2.32,-0.018,1.025,2.10-2.50
-SAS @ BOS,game over 213.5 + Devin Vassell 15+ pra,2,0.554,0.3963,2.52,2.65,2.45,-0.0295,1.036,2.10-2.50
-SAS @ BOS,SAS win + Devin Vassell 10+ pa,2,0.3655,0.455,2.2,2.31,2.13,-0.031,1.018,2.10-2.50
-SAS @ BOS,SAS win + Stephon Castle 10+ pts,2,0.3759,0.4754,2.1,2.21,2.03,-0.0346,1.019,1.85-2.10
-SAS @ BOS,SAS win + Stephon Castle 20+ pra,2,0.3782,0.481,2.08,2.18,2.0,-0.0358,1.02,1.85-2.10
-SAS @ BOS,BOS +2.5 + Neemias Queta 5+ pa,2,0.6248,0.4637,2.16,2.26,2.06,-0.0455,1.006,1.85-2.10
-SAS @ BOS,Devin Vassell 15+ pra + Stephon Castle 4+ reb + De'Aaron Fox 10+ pa,3,0.6591,0.5327,1.88,1.97,1.65,-0.1228,1.007,1.50-1.65
-SAS @ BOS,Devin Vassell 15+ pra + Jayson Tatum 4+ reb + Stephon Castle 4+ reb,3,0.6483,0.5216,1.92,2.01,1.68,-0.1232,1.005,1.65-1.85
-SAS @ BOS,Devin Vassell 15+ pra + Stephon Castle 4+ reb + Neemias Queta 5+ pa,3,0.6478,0.5238,1.91,2.0,1.67,-0.1255,1.004,1.65-1.85
+SAS @ BOS,SAS win + De'Aaron Fox 15+ pa,2,0.3372,0.4273,2.34,2.46,2.31,-0.0122,1.043,2.10-2.50
+SAS @ BOS,SAS win + Devin Vassell 15+ pra,2,0.3455,0.4202,2.38,2.5,2.34,-0.016,1.025,2.10-2.50
+SAS @ BOS,Stephon Castle 23+ pr + Devin Vassell 15+ pra,2,0.524,0.4042,2.47,2.6,2.41,-0.0271,1.022,2.10-2.50
+SAS @ BOS,SAS win + Stephon Castle 20+ pra,2,0.3782,0.4784,2.09,2.19,2.02,-0.0341,1.02,1.85-2.10
+SAS @ BOS,SAS win + Devin Vassell 1+ 3pm,2,0.3632,0.4642,2.15,2.26,2.06,-0.0445,1.012,1.85-2.10
+SAS @ BOS,Devin Vassell 20+ pra + De'Aaron Fox 10+ pa,2,0.571,0.4559,2.19,2.3,2.07,-0.0544,1.008,1.85-2.10
+SAS @ BOS,De'Aaron Fox 15+ pa + Stephon Castle 4+ reb,2,0.656,0.5787,1.73,1.81,1.58,-0.0881,1.005,1.50-1.65
+SAS @ BOS,Devin Vassell 15+ pra + De'Aaron Fox 15+ pa + Jayson Tatum 4+ reb,3,0.653,0.5149,1.94,2.04,1.73,-0.1073,1.017,1.65-1.85
+SAS @ BOS,Devin Vassell 10+ pa + De'Aaron Fox 15+ pa + Stephon Castle 4+ reb,3,0.5943,0.4791,2.09,2.19,1.85,-0.114,1.017,1.65-1.85
+SAS @ BOS,Stephon Castle 20+ pra + De'Aaron Fox 15+ pa + Devin Vassell 1+ 3pm,3,0.6756,0.5506,1.82,1.91,1.6,-0.1212,1.012,1.50-1.65
+SAS @ BOS,Devin Vassell 15+ pra + Stephon Castle 4+ reb + De'Aaron Fox 10+ pa,3,0.6591,0.5307,1.88,1.98,1.66,-0.1217,1.007,1.65-1.85
+SAS @ BOS,De'Aaron Fox 15+ pa + Devin Vassell 10+ pra + Stephon Castle 4+ reb,3,0.6419,0.532,1.88,1.97,1.64,-0.1281,1.01,1.50-1.65
