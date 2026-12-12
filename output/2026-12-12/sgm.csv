@@ -23,18 +23,18 @@ ORL @ PHI,Tristan da Silva 3pm under 2.5 + Desmond Bane 10+ pa,2,0.6627,0.5467,1
 ORL @ PHI,Jalen Suggs 1+ 3pm + VJ Edgecombe 1+ 3pm,2,0.661,0.5982,1.67,1.76,1.5,-0.1007,0.999,1.50-1.65
 ORL @ PHI,Jalen Suggs 1+ 3pm + LeBron James 1+ 3pm,2,0.6309,0.5801,1.72,1.81,1.55,-0.1027,1.002,1.50-1.65
 ORL @ PHI,Tristan da Silva 10+ pra + Kentavious Caldwell-Pope 5+ pra + VJ Edgecombe 1+ 3pm,3,0.6489,0.545,1.83,1.93,1.58,-0.1384,1.002,1.50-1.65
-GSW @ CLE,Sam Merrill 3pm under 1.5 + Brandin Podziemski 10+ pts,2,0.5024,0.3851,2.6,2.73,2.47,-0.0471,1.0,2.10-2.50
-GSW @ CLE,Sam Merrill 3pm under 1.5 + Brandin Podziemski 10+ pr,2,0.5786,0.4437,2.25,2.37,2.15,-0.0474,1.0,2.10-2.50
-GSW @ CLE,Sam Merrill 3pm under 1.5 + Brandin Podziemski 15+ pra,2,0.5535,0.4269,2.34,2.46,2.23,-0.0494,1.0,2.10-2.50
+GSW @ CLE,Stephen Curry pa under 30.5 + Sam Merrill 5+ pa,2,0.5491,0.4297,2.33,2.44,2.2,-0.0532,1.001,2.10-2.50
 GSW @ CLE,Stephen Curry pa under 30.5 + Jaylon Tyson 5+ pr,2,0.6026,0.4695,2.13,2.24,2.02,-0.0539,0.999,1.85-2.10
-GSW @ CLE,Stephen Curry pa under 30.5 + Brandin Podziemski 10+ pr,2,0.617,0.4776,2.09,2.2,1.98,-0.0548,0.996,1.85-2.10
+GSW @ CLE,Stephen Curry pa under 30.5 + Brandin Podziemski 10+ pr,2,0.617,0.4791,2.09,2.19,1.97,-0.0558,0.996,1.85-2.10
+GSW @ CLE,Stephen Curry pts under 25.5 + Sam Merrill 5+ pa,2,0.5407,0.4281,2.34,2.45,2.2,-0.0566,1.002,2.10-2.50
+GSW @ CLE,Stephen Curry pa under 30.5 + Yaxel Lendeborg 1+ 3pm,2,0.5105,0.3936,2.54,2.67,2.4,-0.0567,0.993,2.10-2.50
 GSW @ CLE,Stephen Curry pts under 25.5 + Jaylon Tyson 5+ pr,2,0.5936,0.4679,2.14,2.24,2.02,-0.057,1.0,1.85-2.10
 GSW @ CLE,CLE win + Jaylon Tyson 5+ pr,2,0.5242,0.5157,1.94,2.04,1.8,-0.0709,1.011,1.65-1.85
-GSW @ CLE,Stephen Curry ra under 8.5 + Brandin Podziemski 10+ pr,2,0.5996,0.5025,1.99,2.09,1.83,-0.0791,0.997,1.65-1.85
-GSW @ CLE,Stephen Curry ra under 8.5 + Brandin Podziemski 10+ pa,2,0.5887,0.4977,2.01,2.11,1.85,-0.0812,0.997,1.65-1.85
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr,2,0.6595,0.5889,1.7,1.78,1.54,-0.0937,1.003,1.50-1.65
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 10+ pts + Jaylon Tyson 5+ pr,3,0.6392,0.5461,1.83,1.92,1.57,-0.1416,1.003,1.50-1.65
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr + Jaylon Tyson 5+ pr,3,0.6209,0.53,1.89,1.98,1.62,-0.1428,1.002,1.50-1.65
+GSW @ CLE,Stephen Curry ra under 8.5 + Brandin Podziemski 10+ pr,2,0.5996,0.5042,1.98,2.08,1.82,-0.0801,0.997,1.65-1.85
+GSW @ CLE,Evan Mobley ast under 3.5 + Brandin Podziemski 10+ pr,2,0.6335,0.538,1.86,1.95,1.71,-0.0809,1.001,1.65-1.85
+GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr,2,0.6595,0.5927,1.69,1.77,1.53,-0.0955,1.003,1.50-1.65
+GSW @ CLE,Brandin Podziemski 10+ pts + Jaylon Tyson 10+ pra,2,0.6491,0.5963,1.68,1.76,1.5,-0.1047,1.0,1.50-1.65
+GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Jaylon Tyson 10+ pra,2,0.6199,0.5698,1.75,1.84,1.57,-0.1056,0.999,1.50-1.65
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6438,0.4703,2.13,2.23,2.06,-0.0328,0.999,1.85-2.10
 NYK @ MIA,Bam Adebayo 12+ ra + Davion Mitchell 10+ pr,2,0.5898,0.4427,2.26,2.37,2.17,-0.0388,1.002,2.10-2.50
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6695,0.501,2.0,2.1,1.92,-0.0391,1.0,1.85-2.10
