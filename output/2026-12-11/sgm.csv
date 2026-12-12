@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ BOS,Neemias Queta 9+ pts + Julian Champagnie 10+ pr,2,0.5566,0.4321,2.31,2.43,2.27,-0.018,1.005,2.10-2.50
-SAS @ BOS,SAS -2.5 + Julian Champagnie 10+ pr,2,0.3801,0.4041,2.47,2.6,2.41,-0.0274,1.023,2.10-2.50
-SAS @ BOS,Sam Hauser 3pm under 1.5 + Julian Champagnie 10+ pr,2,0.6591,0.4781,2.09,2.2,2.03,-0.0289,1.001,1.85-2.10
-SAS @ BOS,SAS -2.5 + Dylan Harper 15+ pr,2,0.3468,0.3938,2.54,2.67,2.46,-0.0293,1.043,2.10-2.50
-SAS @ BOS,Neemias Queta 9+ pts + Jayson Tatum 4+ reb,2,0.6006,0.4869,2.05,2.16,1.98,-0.0361,1.001,1.85-2.10
-SAS @ BOS,Neemias Queta 9+ pts + Devin Vassell 1+ 3pm,2,0.5639,0.463,2.16,2.27,2.08,-0.0371,1.003,1.85-2.10
-SAS @ BOS,Sam Hauser 3pm under 1.5 + Jayson Tatum 4+ reb,2,0.713,0.5401,1.85,1.94,1.77,-0.0444,0.998,1.65-1.85
-SAS @ BOS,Sam Hauser 3pm under 1.5 + Victor Wembanyama 8+ reb,2,0.6787,0.521,1.92,2.02,1.83,-0.0455,1.001,1.65-1.85
-SAS @ BOS,Sam Hauser 3pm under 1.5 + Dylan Harper 10+ pr,2,0.7196,0.551,1.81,1.91,1.73,-0.0464,1.0,1.65-1.85
-SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 4+ reb,2,0.6991,0.6045,1.65,1.74,1.52,-0.0838,1.004,1.50-1.65
-SAS @ BOS,Julian Champagnie 10+ pr + Dylan Harper 15+ pr,2,0.6803,0.6033,1.66,1.74,1.51,-0.0874,1.007,1.50-1.65
-SAS @ BOS,Stephon Castle 4+ reb + Dylan Harper 15+ pr,2,0.6241,0.5766,1.73,1.82,1.55,-0.1053,1.001,1.50-1.65
+SAS @ BOS,Neemias Queta 9+ pts + Julian Champagnie 10+ pr,2,0.5502,0.4312,2.32,2.44,2.27,-0.0201,1.007,2.10-2.50
+SAS @ BOS,SAS -2.5 + Julian Champagnie 10+ pr,2,0.3821,0.404,2.48,2.6,2.41,-0.0276,1.021,2.10-2.50
+SAS @ BOS,SAS -2.5 + Devin Vassell 10+ pa,2,0.373,0.4195,2.38,2.5,2.32,-0.0277,1.041,2.10-2.50
+SAS @ BOS,Neemias Queta 9+ pts + Jayson Tatum 4+ reb,2,0.5951,0.4871,2.05,2.16,1.98,-0.0358,1.004,1.85-2.10
+SAS @ BOS,Sam Hauser 3pm under 1.5 + Julian Champagnie 10+ pr,2,0.6485,0.4746,2.11,2.21,2.03,-0.0359,0.997,1.85-2.10
+SAS @ BOS,Neemias Queta 9+ pts + Victor Wembanyama 8+ reb,2,0.5628,0.4681,2.14,2.24,2.05,-0.0407,1.004,1.85-2.10
+SAS @ BOS,Sam Hauser 3pm under 1.5 + Jayson Tatum 4+ reb,2,0.7043,0.5384,1.86,1.95,1.77,-0.0474,0.999,1.65-1.85
+SAS @ BOS,Sam Hauser 3pm under 1.5 + Dylan Harper 10+ pr,2,0.6972,0.5464,1.83,1.92,1.73,-0.0543,0.999,1.65-1.85
+SAS @ BOS,Sam Hauser 3pm under 1.5 + Victor Wembanyama 8+ reb,2,0.6645,0.5162,1.94,2.03,1.83,-0.0545,0.997,1.65-1.85
+SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 4+ reb,2,0.7031,0.6046,1.65,1.74,1.52,-0.0836,1.002,1.50-1.65
+SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 15+ pr + Neemias Queta 4+ reb,3,0.6909,0.563,1.78,1.86,1.55,-0.127,1.005,1.50-1.65
+SAS @ BOS,Julian Champagnie 10+ pr + Stephon Castle 15+ pr + Devin Vassell 10+ pa,3,0.6485,0.5334,1.87,1.97,1.63,-0.1279,1.007,1.50-1.65
