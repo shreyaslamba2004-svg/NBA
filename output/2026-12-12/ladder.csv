@@ -3799,9 +3799,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,stl,0.5,False,0.7061,0.711,book,0.7099
 401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,stl,1.5,True,0.3592,0.3902,book,0.3833
 401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,stl,2.5,False,0.1434,0.1657,book,0.1607
-401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,blk,0.5,False,0.5164,,model only,0.5164
-401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,blk,1.5,False,0.1675,,model only,0.1675
-401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,blk,2.5,False,0.0409,,model only,0.0409
+401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,blk,0.5,True,0.5164,0.5716,book,0.5592
+401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,blk,1.5,False,0.1675,0.201,est,0.1935
 401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,pra,25.5,False,0.7777,0.7066,est,0.7225
 401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,pra,26.5,False,0.7404,0.6626,est,0.68
 401910094,NYK @ MIA,MIA,1628389,Bam Adebayo,pra,27.5,False,0.7011,0.6176,est,0.6363
