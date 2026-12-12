@@ -1,6 +1,6 @@
 # NBA model · Sat 12 Dec 2026 (US date)
 
-Updated **Sun 13 Dec, 07:06 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-12/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 13 Dec, 07:11 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-12/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -66,7 +66,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| MIL @ MEM | Sun 13 Dec 09:00 | 108.1–116.4 | MIL 28% | 3.61 / 1.38 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o226.5 45% |
+| MIL @ MEM | Sun 13 Dec 09:00 | 108.1–116.4 | MIL 28% | 3.61 / 1.38 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o227.5 43% |
 | CHA @ WAS | Sun 13 Dec 11:00 | 113.3–109.5 | CHA 61% | 1.64 / 2.56 | WAS +4.5 | 222.5 | WAS +1.5 covers 42%; o215.5 65% |
 | ORL @ PHI | Sun 13 Dec 11:30 | 111.5–111.3 | ORL 51% | 1.96 / 2.04 | PHI +0.5 | 222.5 | PHI -2.5 covers 43%; o213.5 69% |
 | GSW @ CLE | Sun 13 Dec 12:00 | 114.5–116.3 | GSW 45% | 2.23 / 1.81 | CLE -2.5 | 230.5 | CLE -2.5 covers 49%; o233.5 44% |
@@ -80,8 +80,8 @@ Out: Cameron Boozer (MEM), GG Jackson (MEM), Ty Jerome (MEM), Kasparas Jakucioni
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 108.1–116.4 | MIL 28% | 3.61 / 1.38 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o226.5 45% |
-| Expected (weighted by chance each plays) | 108.1–116.3 | MIL 28% | 3.53 / 1.40 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o226.5 45% |
+| Confirmed players only | 108.1–116.4 | MIL 28% | 3.61 / 1.38 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o227.5 43% |
+| Expected (weighted by chance each plays) | 108.1–116.3 | MIL 28% | 3.53 / 1.40 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o227.5 43% |
 
 **Questionable players: chance to play, and their projection if they do**
 

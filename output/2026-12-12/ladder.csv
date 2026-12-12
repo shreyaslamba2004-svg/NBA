@@ -6962,15 +6962,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pra,18.5,False,0.298,,model only,0.298
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pra,19.5,False,0.2512,0.3862,book,0.356
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pra,20.5,False,0.2093,,model only,0.2093
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,12.5,False,0.5979,0.7152,est,0.6889
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,13.5,False,0.5343,0.6596,est,0.6315
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,14.5,False,0.4742,0.5922,book,0.5658
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,15.5,False,0.4132,0.5432,est,0.5141
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,16.5,True,0.3543,0.4809,book,0.4525
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,17.5,False,0.3024,0.4226,est,0.3957
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,18.5,False,0.2565,0.3681,est,0.3431
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,12.5,False,0.5979,0.7175,est,0.6907
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,13.5,False,0.5343,0.6622,est,0.6335
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,14.5,False,0.4742,0.5972,book,0.5697
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,15.5,False,0.4132,0.5461,est,0.5163
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,16.5,True,0.3543,0.4838,book,0.4548
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,17.5,False,0.3024,0.4254,est,0.3979
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,18.5,False,0.2565,0.3708,est,0.3452
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,19.5,False,0.2129,0.3179,book,0.2944
-401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,20.5,False,0.174,0.2624,est,0.2426
+401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pr,20.5,False,0.174,0.2646,est,0.2443
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pa,4.5,False,0.812,,model only,0.812
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pa,5.5,False,0.7305,,model only,0.7305
 401910095,MIN @ PHX,PHX,1642863,Khaman Maluach,pa,6.5,False,0.6388,,model only,0.6388
