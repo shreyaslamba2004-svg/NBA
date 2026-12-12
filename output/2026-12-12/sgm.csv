@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 10+ pr,2,0.6114,0.4367,2.29,2.4,2.24,-0.0216,0.999,2.10-2.50
-MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 15+ pra,2,0.6534,0.4638,2.16,2.26,2.11,-0.0227,0.996,2.10-2.50
-MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.5,2.0,2.1,1.95,-0.023,0.999,1.85-2.10
-MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 10+ pr,2,0.5993,0.4331,2.31,2.42,2.25,-0.026,1.0,2.10-2.50
-MIL @ MEM,Nate Ament pr under 12.5 + Jaime Jaquez Jr. 10+ pr,2,0.6839,0.4959,2.02,2.12,1.96,-0.0273,0.999,1.85-2.10
-MIL @ MEM,Nate Ament pts under 8.5 + Ryan Rollins 10+ pr,2,0.6489,0.4756,2.1,2.21,2.03,-0.0325,0.996,1.85-2.10
-MIL @ MEM,Jaime Jaquez Jr. 8+ ra + Tyler Herro 15+ pa,2,0.5999,0.5108,1.96,2.06,1.81,-0.0759,1.003,1.65-1.85
-MIL @ MEM,Taylor Hendricks 10+ pr + Jaime Jaquez Jr. 10+ pts,2,0.6746,0.5939,1.68,1.77,1.53,-0.0887,1.004,1.50-1.65
+MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 10+ pr,2,0.6114,0.4286,2.33,2.45,2.3,-0.0159,0.999,2.10-2.50
+MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 10+ pra,2,0.641,0.4529,2.21,2.32,2.17,-0.0172,1.001,2.10-2.50
+MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 5+ pa,2,0.6897,0.4894,2.04,2.15,2.01,-0.0175,1.002,1.85-2.10
+MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 10+ pr,2,0.5993,0.4251,2.35,2.47,2.3,-0.0203,1.0,2.10-2.50
+MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 5+ pa,2,0.6754,0.4849,2.06,2.17,2.02,-0.0228,1.001,1.85-2.10
+MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.5023,1.99,2.09,1.94,-0.0243,0.999,1.85-2.10
+MIL @ MEM,Jaime Jaquez Jr. 8+ ra + Tyler Herro 15+ pa,2,0.5999,0.5114,1.96,2.05,1.81,-0.0762,1.003,1.65-1.85
+MIL @ MEM,Taylor Hendricks 10+ pr + Jaime Jaquez Jr. 10+ pts,2,0.6746,0.583,1.72,1.8,1.57,-0.0834,1.004,1.50-1.65
+MIL @ MEM,Taylor Hendricks 10+ pr + Jaylen Wells 10+ pr,2,0.6892,0.605,1.65,1.74,1.51,-0.0866,1.005,1.50-1.65
 MIL @ MEM,Jaime Jaquez Jr. 10+ pts + Jaylen Wells 10+ pr,2,0.6631,0.5932,1.69,1.77,1.53,-0.0953,1.002,1.50-1.65
-MIL @ MEM,Jaime Jaquez Jr. 15+ pra + Taylor Hendricks 10+ pr + Jaylen Wells 10+ pr,3,0.6173,0.5148,1.94,2.04,1.69,-0.1317,1.007,1.65-1.85
-MIL @ MEM,Taylor Hendricks 10+ pr + Jaime Jaquez Jr. 10+ pr + Jaylen Wells 10+ pr,3,0.6568,0.5531,1.81,1.9,1.56,-0.1349,1.007,1.50-1.65
-MIL @ MEM,Taylor Hendricks 10+ pr + Jaime Jaquez Jr. 10+ pts + Ryan Rollins 10+ pr,3,0.599,0.5078,1.97,2.07,1.7,-0.1387,1.004,1.65-1.85
+MIL @ MEM,Taylor Hendricks 10+ pra + Jaime Jaquez Jr. 10+ pts + Jaylen Wells 10+ pr,3,0.5827,0.4836,2.07,2.17,1.8,-0.1301,1.008,1.65-1.85
+MIL @ MEM,Taylor Hendricks 10+ pr + Jaime Jaquez Jr. 10+ pts + Tyler Herro 20+ pra,3,0.6217,0.5236,1.91,2.01,1.66,-0.1314,1.01,1.65-1.85
 CHA @ WAS,WAS win + Kyshawn George 15+ pa,2,0.34,0.4125,2.42,2.55,2.36,-0.0285,1.049,2.10-2.50
 CHA @ WAS,game over 216.5 + Kyshawn George 15+ pa,2,0.5486,0.4079,2.45,2.57,2.37,-0.035,1.042,2.10-2.50
 CHA @ WAS,game over 216.5 + Alex Sarr 10+ pr,2,0.5644,0.4051,2.47,2.59,2.38,-0.0364,1.029,2.10-2.50
