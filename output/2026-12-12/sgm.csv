@@ -35,15 +35,15 @@ GSW @ CLE,Evan Mobley ast under 3.5 + Brandin Podziemski 10+ pr,2,0.6335,0.538,1
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr,2,0.6595,0.5927,1.69,1.77,1.53,-0.0955,1.003,1.50-1.65
 GSW @ CLE,Brandin Podziemski 10+ pts + Jaylon Tyson 10+ pra,2,0.6491,0.5963,1.68,1.76,1.5,-0.1047,1.0,1.50-1.65
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Jaylon Tyson 10+ pra,2,0.6199,0.5698,1.75,1.84,1.57,-0.1056,0.999,1.50-1.65
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6438,0.4703,2.13,2.23,2.06,-0.0328,0.999,1.85-2.10
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6695,0.501,2.0,2.1,1.92,-0.0391,1.0,1.85-2.10
-NYK @ MIA,Bam Adebayo 12+ ra + Karl-Anthony Towns 8+ reb,2,0.5928,0.4533,2.21,2.32,2.12,-0.041,1.006,2.10-2.50
-NYK @ MIA,Bam Adebayo 12+ ra + Davion Mitchell 10+ pr,2,0.5898,0.4467,2.24,2.35,2.15,-0.0417,1.002,2.10-2.50
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 10+ pr,2,0.6579,0.4884,2.05,2.15,1.96,-0.0424,0.994,1.85-2.10
-NYK @ MIA,Ryan Conwell pa under 11.5 + Bam Adebayo 6+ reb,2,0.5558,0.4267,2.34,2.46,2.23,-0.0478,1.002,2.10-2.50
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 15+ pra,2,0.6839,0.5198,1.92,2.02,1.83,-0.0484,0.995,1.65-1.85
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.6742,0.518,1.93,2.03,1.83,-0.0512,0.996,1.65-1.85
-NYK @ MIA,Josh Hart stl under 1.5 + Davion Mitchell 10+ pr,2,0.6141,0.5084,1.97,2.07,1.82,-0.0767,0.997,1.65-1.85
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 10+ pr,2,0.5859,0.4017,2.49,2.61,2.46,-0.0131,0.998,2.10-2.50
+NYK @ MIA,Bam Adebayo 8+ reb + Landry Shamet 10+ pr,2,0.5653,0.4123,2.43,2.55,2.35,-0.0292,1.005,2.10-2.50
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6438,0.468,2.14,2.24,2.07,-0.0311,0.999,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6695,0.4997,2.0,2.1,1.92,-0.0383,1.0,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6607,0.4905,2.04,2.14,1.96,-0.0398,0.997,1.85-2.10
+NYK @ MIA,Bam Adebayo 12+ ra + Karl-Anthony Towns 8+ reb,2,0.5928,0.4551,2.2,2.31,2.11,-0.041,1.006,2.10-2.50
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 20+ pr,2,0.6869,0.5205,1.92,2.02,1.83,-0.0454,0.998,1.65-1.85
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 15+ pra,2,0.6839,0.5176,1.93,2.03,1.84,-0.0471,0.995,1.65-1.85
+NYK @ MIA,Bam Adebayo 8+ reb + Landry Shamet 1+ 3pm,2,0.6421,0.5099,1.96,2.06,1.84,-0.0596,1.001,1.65-1.85
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pr,2,0.6565,0.4809,2.08,2.18,2.01,-0.0341,0.999,1.85-2.10
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Bones Hyland 10+ pr,2,0.7167,0.5357,1.87,1.96,1.79,-0.0418,0.998,1.65-1.85
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pa,2,0.6472,0.4859,2.06,2.16,1.97,-0.0428,0.998,1.85-2.10
@@ -72,11 +72,11 @@ ATL @ POR,ATL win + Aaron Wiggins 10+ pts,2,0.4336,0.391,2.56,2.69,2.49,-0.0252,
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 1+ stl,2,0.5604,0.416,2.4,2.52,2.32,-0.034,1.003,2.10-2.50
 ATL @ POR,ATL win + Onyeka Okongwu 15+ pra,2,0.4898,0.4293,2.33,2.45,2.23,-0.0409,1.011,2.10-2.50
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 15+ pra,2,0.7212,0.5764,1.73,1.82,1.63,-0.0604,1.001,1.50-1.65
-ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 6+ reb,2,0.6187,0.4947,2.02,2.12,1.9,-0.0608,1.001,1.85-2.10
+ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 6+ reb,2,0.6187,0.4953,2.02,2.12,1.9,-0.0612,1.001,1.85-2.10
 ATL @ POR,Nickeil Alexander-Walker 3+ ast + Onyeka Okongwu 15+ pra,2,0.5653,0.4601,2.17,2.28,2.03,-0.064,1.003,1.85-2.10
 ATL @ POR,Jalen Johnson 1+ stl + Dyson Daniels 15+ pr,2,0.6037,0.4972,2.01,2.11,1.88,-0.0665,1.004,1.85-2.10
 ATL @ POR,Jalen Johnson 1+ stl + Aaron Wiggins 10+ pts,2,0.6237,0.5129,1.95,2.05,1.82,-0.067,1.003,1.65-1.85
-ATL @ POR,Jalen Johnson 1+ stl + Dyson Daniels 1+ stl,2,0.7116,0.5876,1.7,1.79,1.58,-0.0704,1.0,1.50-1.65
 ATL @ POR,Jalen Johnson 1+ stl + Nickeil Alexander-Walker 15+ pra,2,0.7135,0.5875,1.7,1.79,1.58,-0.0705,0.999,1.50-1.65
+ATL @ POR,Onyeka Okongwu 1+ stl + Nickeil Alexander-Walker 15+ pra,2,0.6935,0.576,1.74,1.82,1.61,-0.0721,1.001,1.50-1.65
+ATL @ POR,Onyeka Okongwu 1+ stl + Jalen Johnson 6+ reb,2,0.6499,0.5412,1.85,1.94,1.71,-0.0754,0.999,1.65-1.85
 ATL @ POR,Toumani Camara 3pm under 2.5 + Nickeil Alexander-Walker 15+ pra,2,0.5916,0.5039,1.98,2.08,1.82,-0.0811,1.001,1.65-1.85
-ATL @ POR,Toumani Camara 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6053,0.514,1.95,2.04,1.78,-0.0829,0.998,1.65-1.85
