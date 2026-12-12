@@ -1559,7 +1559,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,16.5,False,0.6317,0.6104,est,0.6152
 401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,17.5,False,0.5686,0.5463,est,0.5513
 401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,18.5,True,0.51,0.4874,book,0.4925
-401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,19.5,False,0.4483,0.426,est,0.431
+401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,19.5,False,0.4483,0.4367,book,0.4393
 401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,20.5,False,0.392,0.3707,est,0.3755
 401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,21.5,False,0.3414,0.3214,est,0.3259
 401910092,ORL @ PHI,PHI,1642845,VJ Edgecombe,pr,22.5,False,0.2904,0.2721,est,0.2762
@@ -3273,8 +3273,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,fg3m,3.5,False,0.0881,0.0873,book,0.0875
 401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,stl,0.5,True,0.6159,0.6336,book,0.6296
 401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,stl,1.5,False,0.2608,0.2939,book,0.2865
-401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,blk,0.5,False,0.4459,,model only,0.4459
-401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,blk,1.5,False,0.1257,,model only,0.1257
+401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,blk,0.5,False,0.4459,0.5265,book,0.5084
+401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,blk,1.5,False,0.1257,0.1939,book,0.1786
 401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,pra,24.5,False,0.6706,0.7088,book,0.7002
 401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,pra,25.5,False,0.6227,0.6768,est,0.6647
 401910093,GSW @ CLE,GSW,905175737,Yaxel Lendeborg,pra,26.5,False,0.5782,0.6348,est,0.6221
