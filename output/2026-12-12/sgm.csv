@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ MEM,Nate Ament pts under 8.5 + MEM win,2,0.54,0.4476,2.23,2.35,2.27,0.0153,1.027,2.10-2.50
-MIL @ MEM,Nate Ament pr under 12.5 + MEM win,2,0.5271,0.4412,2.27,2.38,2.28,0.0077,1.024,2.10-2.50
+MIL @ MEM,Nate Ament pts under 8.5 + MEM win,2,0.54,0.4327,2.31,2.43,2.38,0.0295,1.027,2.10-2.50
+MIL @ MEM,Nate Ament pr under 12.5 + MEM win,2,0.5271,0.4333,2.31,2.42,2.34,0.015,1.024,2.10-2.50
 MIL @ MEM,Kel'el Ware pts under 13.5 + MEM win,2,0.4723,0.4182,2.39,2.51,2.4,0.003,1.041,2.10-2.50
-MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 5+ pa,2,0.6897,0.5003,2.0,2.1,1.95,-0.0265,1.002,1.85-2.10
-MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 10+ pra,2,0.641,0.4659,2.15,2.25,2.09,-0.0281,1.001,1.85-2.10
-MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 5+ pa,2,0.6754,0.4946,2.02,2.12,1.96,-0.0309,1.001,1.85-2.10
-MIL @ MEM,Nate Ament pts under 8.5 + Brayden Burries 10+ pra,2,0.689,0.5222,1.91,2.01,1.83,-0.043,0.998,1.65-1.85
-MIL @ MEM,Nate Ament pr under 12.5 + Brayden Burries 10+ pra,2,0.6759,0.5172,1.93,2.03,1.85,-0.0457,0.999,1.65-1.85
+MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 5+ pa,2,0.6897,0.4836,2.07,2.17,2.04,-0.0129,1.002,1.85-2.10
+MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.4992,2.0,2.1,1.96,-0.0215,0.999,1.85-2.10
+MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 5+ pa,2,0.6754,0.4858,2.06,2.16,2.01,-0.0238,1.001,1.85-2.10
 MIL @ MEM,MEM win + Taylor Hendricks 10+ pr,2,0.6044,0.592,1.69,1.77,1.59,-0.0587,1.011,1.50-1.65
 MIL @ MEM,MEM win + Taylor Hendricks 10+ pra,2,0.6316,0.6237,1.6,1.68,1.5,-0.0634,1.009,1.50-1.65
 MIL @ MEM,MEM win + Jaylen Wells 10+ pr,2,0.5967,0.6049,1.65,1.74,1.54,-0.0671,1.013,1.50-1.65
-MIL @ MEM,Taylor Hendricks 10+ pa + Jaime Jaquez Jr. 10+ pr,2,0.633,0.523,1.91,2.01,1.77,-0.072,1.001,1.65-1.85
+MIL @ MEM,Taylor Hendricks 10+ pa + Jaime Jaquez Jr. 10+ pr,2,0.633,0.5221,1.92,2.01,1.78,-0.0715,1.001,1.65-1.85
+MIL @ MEM,Taylor Hendricks 10+ pa + Brayden Burries 10+ pra,2,0.6269,0.5294,1.89,1.98,1.74,-0.0766,1.003,1.65-1.85
+MIL @ MEM,MEM win + Taylor Hendricks 10+ pra + Jaylen Wells 10+ pr,3,0.5282,0.4982,2.01,2.11,1.81,-0.0971,1.027,1.65-1.85
 CHA @ WAS,WAS win + Kyshawn George 15+ pa,2,0.3402,0.4166,2.4,2.52,2.38,-0.0093,1.052,2.10-2.50
-CHA @ WAS,WAS win + Kyshawn George 10+ pts,2,0.3539,0.4271,2.34,2.46,2.29,-0.0209,1.034,2.10-2.50
-CHA @ WAS,WAS win + Alex Sarr 10+ pr,2,0.3437,0.4075,2.45,2.58,2.39,-0.0281,1.021,2.10-2.50
-CHA @ WAS,Trae Young 11+ ra + Alex Sarr 10+ pr,2,0.5901,0.4562,2.19,2.3,2.1,-0.0431,1.008,1.85-2.10
+CHA @ WAS,WAS win + Kyshawn George 10+ pts,2,0.3539,0.4277,2.34,2.45,2.29,-0.0214,1.034,2.10-2.50
+CHA @ WAS,WAS win + Alex Sarr 10+ pr,2,0.3437,0.4113,2.43,2.55,2.36,-0.031,1.021,2.10-2.50
+CHA @ WAS,Trae Young 11+ ra + Alex Sarr 10+ pr,2,0.5901,0.4604,2.17,2.28,2.07,-0.0459,1.008,1.85-2.10
 CHA @ WAS,Trae Young 9+ ast + Alex Sarr 5+ pa,2,0.5958,0.4589,2.18,2.29,2.08,-0.0463,1.005,1.85-2.10
 CHA @ WAS,Trae Young 11+ ra + Alex Sarr 5+ pa,2,0.648,0.5058,1.98,2.08,1.88,-0.0507,1.003,1.85-2.10
-CHA @ WAS,Trae Young 11+ ra + Grant Williams 5+ pra,2,0.6421,0.5117,1.95,2.05,1.84,-0.0591,1.001,1.65-1.85
+CHA @ WAS,Trae Young 11+ ra + Grant Williams 5+ pra,2,0.6421,0.5109,1.96,2.06,1.84,-0.0586,1.001,1.65-1.85
 CHA @ WAS,Grant Williams 3pm under 1.5 + Alex Sarr 5+ pa,2,0.651,0.5202,1.92,2.02,1.8,-0.0627,1.0,1.65-1.85
 CHA @ WAS,Grant Williams 3pm under 1.5 + Bilal Coulibaly 5+ pr,2,0.6216,0.5099,1.96,2.06,1.82,-0.0702,1.001,1.65-1.85
-CHA @ WAS,Alex Sarr 10+ pr + Anthony Davis 1+ blk,2,0.6977,0.5882,1.7,1.78,1.57,-0.0792,1.001,1.50-1.65
-CHA @ WAS,Anthony Davis 1+ blk + Kyshawn George 10+ pts,2,0.7093,0.6087,1.64,1.73,1.5,-0.0843,1.001,1.50-1.65
-CHA @ WAS,Anthony Davis 1+ blk + Kyshawn George 15+ pa,2,0.6708,0.584,1.71,1.8,1.56,-0.0884,1.001,1.50-1.65
+CHA @ WAS,Alex Sarr 10+ pr + Kyshawn George 10+ pts + Trae Young 6+ ast,3,0.6744,0.5439,1.84,1.93,1.62,-0.1215,1.008,1.50-1.65
+CHA @ WAS,Alex Sarr 10+ pr + Kyshawn George 10+ pts + Bilal Coulibaly 5+ pr,3,0.6851,0.5532,1.81,1.9,1.59,-0.1226,1.008,1.50-1.65
+CHA @ WAS,Alex Sarr 10+ pr + Kyshawn George 10+ pts + Trae Young 1+ 3pm,3,0.7009,0.5667,1.76,1.85,1.55,-0.1238,1.006,1.50-1.65
 ORL @ PHI,PHI win + LeBron James 10+ pts,2,0.4659,0.515,1.94,2.04,1.88,-0.0324,1.022,1.85-2.10
 ORL @ PHI,PHI win + Kentavious Caldwell-Pope 5+ pra,2,0.4545,0.4934,2.03,2.13,1.95,-0.0389,1.01,1.85-2.10
 ORL @ PHI,PHI win + VJ Edgecombe 1+ 3pm,2,0.4255,0.463,2.16,2.27,2.07,-0.0397,1.01,1.85-2.10
