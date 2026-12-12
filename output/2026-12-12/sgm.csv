@@ -34,18 +34,18 @@ ORL @ PHI,Goga Bitadze reb under 7.5 + LeBron James 10+ pts,2,0.6201,0.505,1.98,
 ORL @ PHI,Jalen Suggs 1+ 3pm + LeBron James 1+ 3pm,2,0.6309,0.584,1.71,1.8,1.53,-0.1044,1.002,1.50-1.65
 ORL @ PHI,Tristan da Silva 10+ pra + Kentavious Caldwell-Pope 5+ pra + VJ Edgecombe 1+ 3pm,3,0.6489,0.5485,1.82,1.91,1.57,-0.1401,1.002,1.50-1.65
 ORL @ PHI,Tristan da Silva 10+ pra + Kentavious Caldwell-Pope 5+ pra + LeBron James 1+ 3pm,3,0.6205,0.5335,1.87,1.97,1.61,-0.1406,1.006,1.50-1.65
-GSW @ CLE,CLE -3.5 + Jaylon Tyson 10+ pra,2,0.3781,0.3878,2.58,2.71,2.45,-0.0495,1.026,2.10-2.50
-GSW @ CLE,CLE -3.5 + Sam Merrill 5+ pa,2,0.4116,0.4215,2.37,2.49,2.25,-0.0509,1.024,2.10-2.50
-GSW @ CLE,CLE -3.5 + Jaylon Tyson 5+ pr,2,0.447,0.4532,2.21,2.32,2.07,-0.0634,1.008,1.85-2.10
-GSW @ CLE,CLE win + Jaylon Tyson 10+ pra,2,0.4499,0.4426,2.26,2.37,2.12,-0.0637,1.022,2.10-2.50
-GSW @ CLE,CLE win + Sam Merrill 5+ pa,2,0.4904,0.4816,2.08,2.18,1.94,-0.0641,1.021,1.85-2.10
-GSW @ CLE,Stephen Curry 3pm under 4.5 + Jaylon Tyson 5+ pr,2,0.6193,0.5058,1.98,2.08,1.84,-0.0694,1.0,1.65-1.85
-GSW @ CLE,Peyton Watson 3pm under 1.5 + Jaylon Tyson 5+ pr,2,0.5846,0.4793,2.09,2.19,1.94,-0.0725,0.998,1.85-2.10
-GSW @ CLE,Stephen Curry 3pm under 4.5 + Brandin Podziemski 10+ pr,2,0.6265,0.5134,1.95,2.05,1.81,-0.0727,0.997,1.65-1.85
-GSW @ CLE,CLE win + Jaylon Tyson 5+ pr,2,0.5336,0.5189,1.93,2.02,1.78,-0.0746,1.006,1.65-1.85
+GSW @ CLE,CLE -3.5 + Jaylon Tyson 10+ pra,2,0.3781,0.3889,2.57,2.7,2.44,-0.0503,1.026,2.10-2.50
+GSW @ CLE,CLE -3.5 + Sam Merrill 5+ pa,2,0.4116,0.4225,2.37,2.48,2.24,-0.0516,1.024,2.10-2.50
+GSW @ CLE,CLE -3.5 + James Harden 10+ pts,2,0.4314,0.4444,2.25,2.36,2.12,-0.057,1.019,2.10-2.50
+GSW @ CLE,CLE -3.5 + Jaylon Tyson 5+ pr,2,0.447,0.4526,2.21,2.32,2.07,-0.063,1.008,1.85-2.10
+GSW @ CLE,CLE -3.5 + Donovan Mitchell 15+ pr,2,0.4499,0.4632,2.16,2.27,2.02,-0.0631,1.013,1.85-2.10
+GSW @ CLE,CLE win + Sam Merrill 5+ pa,2,0.4904,0.4828,2.07,2.17,1.94,-0.0648,1.021,1.85-2.10
+GSW @ CLE,Stephen Curry 3pm under 4.5 + Jaylon Tyson 5+ pr,2,0.6193,0.505,1.98,2.08,1.84,-0.069,1.0,1.65-1.85
+GSW @ CLE,CLE win + James Harden 10+ pts,2,0.5141,0.508,1.97,2.07,1.83,-0.0697,1.016,1.65-1.85
+GSW @ CLE,Stephen Curry 3pm under 4.5 + Brandin Podziemski 10+ pr,2,0.6265,0.5146,1.94,2.04,1.8,-0.0733,0.997,1.65-1.85
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Donovan Mitchell 1+ stl,2,0.6226,0.579,1.73,1.81,1.54,-0.1065,1.001,1.50-1.65
-GSW @ CLE,Donovan Mitchell 1+ stl + Jaylon Tyson 10+ pra,2,0.615,0.5758,1.74,1.82,1.55,-0.1066,1.003,1.50-1.65
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Jaylon Tyson 10+ pra,2,0.6274,0.5843,1.71,1.8,1.52,-0.11,0.998,1.50-1.65
+GSW @ CLE,Donovan Mitchell 1+ stl + Jaylon Tyson 10+ pra,2,0.615,0.5774,1.73,1.82,1.55,-0.1073,1.003,1.50-1.65
+GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Jaylon Tyson 10+ pra,2,0.6274,0.5859,1.71,1.79,1.52,-0.1107,0.998,1.50-1.65
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6855,0.4949,2.02,2.12,1.97,-0.0259,1.0,1.85-2.10
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 10+ pr,2,0.6724,0.4821,2.07,2.18,2.01,-0.0302,0.993,1.85-2.10
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6779,0.5012,2.0,2.09,1.93,-0.034,0.999,1.85-2.10
