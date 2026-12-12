@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 15+ pra,2,0.6534,0.4604,2.17,2.28,2.13,-0.0204,0.996,2.10-2.50
-MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.4998,2.0,2.1,1.96,-0.0228,0.999,1.85-2.10
+MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.4995,2.0,2.1,1.96,-0.0226,0.999,1.85-2.10
 MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 10+ pr,2,0.6114,0.4389,2.28,2.39,2.23,-0.0232,0.999,2.10-2.50
 MIL @ MEM,Nate Ament pr under 12.5 + Jaime Jaquez Jr. 15+ pra,2,0.6408,0.4568,2.19,2.3,2.14,-0.0243,0.997,2.10-2.50
 MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pa,2,0.6745,0.4862,2.06,2.16,2.0,-0.0254,0.998,1.85-2.10
-MIL @ MEM,Nate Ament pr under 12.5 + Jaime Jaquez Jr. 10+ pr,2,0.6839,0.4956,2.02,2.12,1.96,-0.0271,0.999,1.85-2.10
+MIL @ MEM,Nate Ament pr under 12.5 + Jaime Jaquez Jr. 10+ pr,2,0.6839,0.4953,2.02,2.12,1.96,-0.027,0.999,1.85-2.10
 MIL @ MEM,Kel'el Ware pra under 25.5 + Tyler Herro 15+ pa,2,0.5913,0.4977,2.01,2.11,1.85,-0.081,0.997,1.65-1.85
 MIL @ MEM,Jaime Jaquez Jr. 15+ pra + Taylor Hendricks 10+ pr + Ryan Rollins 10+ pr,3,0.6634,0.5596,1.79,1.88,1.54,-0.1394,1.002,1.50-1.65
 MIL @ MEM,Jaime Jaquez Jr. 15+ pra + Taylor Hendricks 10+ pr + Jaylen Wells 1+ 3pm,3,0.6255,0.5294,1.89,1.98,1.62,-0.1405,1.001,1.50-1.65
@@ -45,30 +45,30 @@ GSW @ CLE,Stephen Curry 3pm under 4.5 + Evan Mobley 10+ pr,2,0.6282,0.515,1.94,2
 GSW @ CLE,Evan Mobley 15+ pr + Jaylon Tyson 10+ pra,2,0.6449,0.5957,1.68,1.76,1.51,-0.0997,1.007,1.50-1.65
 GSW @ CLE,Evan Mobley 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.6493,0.5958,1.68,1.76,1.5,-0.1045,0.999,1.50-1.65
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Jaylon Tyson 10+ pra,2,0.6274,0.5884,1.7,1.78,1.51,-0.1118,0.998,1.50-1.65
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6855,0.4961,2.02,2.12,1.96,-0.0268,1.0,1.85-2.10
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6779,0.5013,1.99,2.09,1.93,-0.0342,0.999,1.85-2.10
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6562,0.4861,2.06,2.16,1.99,-0.0343,0.999,1.85-2.10
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Mikal Bridges 10+ pra,2,0.7098,0.532,1.88,1.97,1.81,-0.0379,0.999,1.65-1.85
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Mikal Bridges 1+ 3pm,2,0.5934,0.448,2.23,2.34,2.14,-0.0394,1.0,2.10-2.50
-NYK @ MIA,game over 224.5 + Josh Hart 10+ pa,2,0.5244,0.4223,2.37,2.49,2.27,-0.0403,1.042,2.10-2.50
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6855,0.5071,1.97,2.07,1.9,-0.0352,1.0,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6562,0.4949,2.02,2.12,1.94,-0.0413,0.999,1.85-2.10
+NYK @ MIA,game over 224.5 + Josh Hart 10+ pa,2,0.5244,0.4245,2.36,2.47,2.26,-0.0417,1.042,2.10-2.50
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6779,0.5115,1.96,2.05,1.87,-0.042,0.999,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 15+ pra,2,0.6996,0.5274,1.9,1.99,1.81,-0.0452,0.995,1.65-1.85
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Mikal Bridges 10+ pra,2,0.7098,0.5428,1.84,1.93,1.76,-0.0456,0.999,1.65-1.85
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 15+ pa,2,0.6761,0.5182,1.93,2.03,1.84,-0.0473,0.998,1.65-1.85
 NYK @ MIA,game over 224.5 + Bam Adebayo 15+ pa,2,0.5399,0.436,2.29,2.41,2.18,-0.0475,1.035,2.10-2.50
-NYK @ MIA,Bam Adebayo 12+ ra + Davion Mitchell 15+ pra,2,0.6045,0.5027,1.99,2.09,1.85,-0.0705,1.003,1.65-1.85
-NYK @ MIA,Bam Adebayo 12+ ra + Mikal Bridges 10+ pra,2,0.6115,0.5169,1.93,2.03,1.79,-0.0742,1.004,1.65-1.85
+NYK @ MIA,Ryan Conwell pts under 9.5 + Landry Shamet 1+ 3pm,2,0.5777,0.445,2.25,2.36,2.14,-0.0489,1.001,2.10-2.50
 NYK @ MIA,Bobby Portis 3pm under 1.5 + Mikal Bridges 10+ pra,2,0.681,0.5924,1.69,1.77,1.54,-0.0871,1.001,1.50-1.65
 NYK @ MIA,Bobby Portis 3pm under 1.5 + Karl-Anthony Towns 8+ reb,2,0.6479,0.556,1.8,1.89,1.64,-0.0872,0.997,1.50-1.65
-NYK @ MIA,Bobby Portis 3pm under 1.5 + Davion Mitchell 15+ pra,2,0.6697,0.5732,1.74,1.83,1.59,-0.0882,0.995,1.50-1.65
+NYK @ MIA,Bobby Portis 3pm under 1.5 + Davion Mitchell 15+ pra,2,0.6697,0.5742,1.74,1.83,1.59,-0.0887,0.995,1.50-1.65
 MIN @ PHX,MIN win + Terrence Shannon Jr. 10+ pts,2,0.451,0.4417,2.26,2.38,2.22,-0.0202,1.024,2.10-2.50
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Jonathan Kuminga ast under 3.5,2,0.535,0.3909,2.56,2.69,2.48,-0.032,1.002,2.10-2.50
 MIN @ PHX,MIN win + Jonathan Kuminga 10+ pts,2,0.4445,0.4552,2.2,2.31,2.13,-0.032,1.026,2.10-2.50
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pr,2,0.6559,0.4947,2.02,2.12,1.92,-0.0478,0.996,1.85-2.10
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Terrence Shannon Jr. 10+ pts,2,0.6449,0.4888,2.05,2.15,1.95,-0.0485,0.997,1.85-2.10
-MIN @ PHX,MIN win + Jonathan Kuminga 10+ pa,2,0.4879,0.5085,1.97,2.06,1.87,-0.0485,1.014,1.85-2.10
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Bones Hyland 1+ 3pm,2,0.7142,0.5664,1.77,1.85,1.66,-0.0596,0.999,1.65-1.85
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dillon Brooks 10+ pts,2,0.6833,0.5477,1.83,1.92,1.71,-0.0629,0.999,1.65-1.85
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dillon Brooks 10+ pa,2,0.723,0.578,1.73,1.82,1.62,-0.0636,0.998,1.50-1.65
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Jonathan Kuminga 10+ pa,2,0.7058,0.5694,1.76,1.84,1.64,-0.0651,0.999,1.50-1.65
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.6685,0.5412,1.85,1.94,1.72,-0.0674,0.997,1.65-1.85
-MIN @ PHX,Dejounte Murray 10+ pr + Terrence Shannon Jr. 10+ pts,2,0.7181,0.5957,1.68,1.76,1.55,-0.074,1.001,1.50-1.65
+MIN @ PHX,MIN -2.5 + Terrence Shannon Jr. 10+ pts,2,0.4001,0.3952,2.53,2.66,2.45,-0.0326,1.026,2.10-2.50
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pr,2,0.6559,0.4821,2.07,2.18,1.99,-0.0384,0.996,1.85-2.10
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Terrence Shannon Jr. 10+ pts,2,0.6449,0.4762,2.1,2.21,2.02,-0.039,0.997,1.85-2.10
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pa,2,0.6512,0.4838,2.07,2.17,1.98,-0.0406,0.997,1.85-2.10
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Bones Hyland 1+ 3pm,2,0.7142,0.5517,1.81,1.9,1.72,-0.0503,0.999,1.65-1.85
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dillon Brooks 10+ pts,2,0.6833,0.5319,1.88,1.97,1.78,-0.0527,0.999,1.65-1.85
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dillon Brooks 10+ pa,2,0.723,0.5613,1.78,1.87,1.69,-0.0533,0.998,1.65-1.85
+MIN @ PHX,Terrence Shannon Jr. 10+ pts + Dejounte Murray 10+ pa + Dillon Brooks 10+ pa,3,0.6719,0.5411,1.85,1.94,1.62,-0.1243,1.004,1.50-1.65
+MIN @ PHX,Terrence Shannon Jr. 10+ pts + Dejounte Murray 10+ pa + Jonathan Kuminga 15+ pra,3,0.6491,0.5311,1.88,1.98,1.65,-0.1264,1.007,1.50-1.65
+MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 10+ pts + Dillon Brooks 10+ pts,3,0.6319,0.5278,1.89,1.99,1.65,-0.1301,1.009,1.50-1.65
 DEN @ UTA,DEN win + Keyonte George ast under 7.5,2,0.386,0.3947,2.53,2.66,2.48,-0.0207,1.039,2.10-2.50
 DEN @ UTA,DEN -6.5 + Cameron Johnson 10+ pa,2,0.321,0.3964,2.52,2.65,2.39,-0.0515,1.032,2.10-2.50
 DEN @ UTA,DEN -6.5 + Cameron Johnson 10+ pr,2,0.342,0.4134,2.42,2.54,2.29,-0.0533,1.024,2.10-2.50
