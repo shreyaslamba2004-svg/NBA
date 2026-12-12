@@ -132,15 +132,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1630573,Sam Hauser,ra,4.5,False,0.2728,,model only,0.2728
 401909456,SAS @ BOS,BOS,1630573,Sam Hauser,ra,5.5,False,0.1627,,model only,0.1627
 401909456,SAS @ BOS,BOS,1630573,Sam Hauser,ra,6.5,False,0.0925,,model only,0.0925
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,9.5,False,0.7221,0.7675,est,0.7573
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,10.5,False,0.6529,0.705,est,0.6933
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,11.5,False,0.5877,0.6442,est,0.6315
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,12.5,False,0.5191,0.5783,est,0.565
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,13.5,True,0.4548,0.5145,book,0.5011
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,14.5,False,0.3901,0.4483,est,0.4353
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,15.5,False,0.3361,0.3914,est,0.379
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,16.5,False,0.2846,0.3357,est,0.3243
-401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,17.5,False,0.2387,0.2848,est,0.2745
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,9.5,False,0.7221,0.7577,est,0.7497
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,10.5,False,0.6529,0.6936,est,0.6845
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,11.5,False,0.5877,0.6317,est,0.6218
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,12.5,False,0.5191,0.565,est,0.5547
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,13.5,True,0.4548,0.501,book,0.4907
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,14.5,False,0.3901,0.4797,book,0.4596
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,15.5,False,0.3361,0.3786,est,0.3691
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,16.5,False,0.2846,0.3238,est,0.315
+401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,pts,17.5,False,0.2387,0.274,est,0.2661
 401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,reb,0.5,False,0.9488,0.9511,est,0.9506
 401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,reb,1.5,False,0.8124,0.8198,est,0.8181
 401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,reb,2.5,False,0.6102,0.6101,book,0.6101
@@ -200,15 +200,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,ra,8.5,False,0.3518,0.3635,est,0.3609
 401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,ra,9.5,False,0.2502,0.2598,est,0.2577
 401909456,SAS @ BOS,BOS,1630202,Payton Pritchard,ra,10.5,False,0.1705,0.1778,est,0.1762
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,4.5,False,0.9013,0.8506,est,0.862
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,5.5,False,0.8455,0.7733,est,0.7895
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,6.5,False,0.7793,0.6876,est,0.7082
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,7.5,False,0.7042,0.5975,est,0.6214
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,8.5,True,0.6243,0.5088,book,0.5347
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,9.5,False,0.5491,0.4315,est,0.4579
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,10.5,False,0.4735,0.3592,est,0.3848
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,11.5,False,0.4067,0.2994,est,0.3234
-401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,12.5,False,0.3398,0.2429,est,0.2646
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,4.5,False,0.9013,0.8543,est,0.8648
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,5.5,False,0.8455,0.7784,est,0.7934
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,6.5,False,0.7793,0.6938,est,0.713
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,7.5,False,0.7042,0.6044,est,0.6268
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,8.5,True,0.6243,0.516,book,0.5403
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,9.5,False,0.5491,0.4386,est,0.4634
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,10.5,False,0.4735,0.3659,est,0.39
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,11.5,False,0.4067,0.3055,est,0.3281
+401909456,SAS @ BOS,BOS,1629674,Neemias Queta,pts,12.5,False,0.3398,0.2482,est,0.2687
 401909456,SAS @ BOS,BOS,1629674,Neemias Queta,reb,3.5,False,0.901,0.8411,book,0.8545
 401909456,SAS @ BOS,BOS,1629674,Neemias Queta,reb,4.5,False,0.8247,0.7502,book,0.7669
 401909456,SAS @ BOS,BOS,1629674,Neemias Queta,reb,5.5,False,0.7225,0.6407,book,0.659
@@ -264,15 +264,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1629674,Neemias Queta,ra,9.5,False,0.4838,0.3934,est,0.4136
 401909456,SAS @ BOS,BOS,1629674,Neemias Queta,ra,10.5,False,0.3863,0.3033,est,0.3219
 401909456,SAS @ BOS,BOS,1629674,Neemias Queta,ra,11.5,False,0.3043,0.2323,est,0.2484
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,0.5,False,0.9593,0.959,est,0.9591
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,1.5,False,0.8798,0.8789,est,0.8791
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,2.5,False,0.7698,0.7682,est,0.7686
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,3.5,False,0.6381,0.6362,est,0.6366
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,4.5,True,0.508,0.5059,book,0.5064
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,0.5,False,0.9593,0.9601,est,0.9599
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,1.5,False,0.8798,0.882,est,0.8815
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,2.5,False,0.7698,0.7733,est,0.7725
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,3.5,False,0.6381,0.6428,est,0.6418
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,4.5,True,0.508,0.5131,book,0.512
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,5.5,False,0.3904,0.4696,book,0.4518
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,6.5,False,0.2942,0.2924,est,0.2928
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,6.5,False,0.2942,0.2984,est,0.2975
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,7.5,False,0.2152,0.2948,book,0.277
-401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,8.5,False,0.1535,0.1524,est,0.1527
+401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,pts,8.5,False,0.1535,0.1562,est,0.1556
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,3.5,False,0.7709,0.8029,book,0.7957
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,4.5,False,0.6638,0.7094,book,0.6992
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,reb,5.5,False,0.5484,0.6032,book,0.5909
@@ -328,15 +328,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,ra,8.5,False,0.3125,,model only,0.3125
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,ra,9.5,False,0.2329,,model only,0.2329
 401909456,SAS @ BOS,BOS,1629011,Mitchell Robinson,ra,10.5,False,0.1702,,model only,0.1702
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,0.5,False,0.9581,0.9524,est,0.9537
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,1.5,False,0.8779,0.8628,est,0.8662
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,2.5,False,0.7678,0.7431,est,0.7487
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,3.5,False,0.6488,0.6179,est,0.6248
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,4.5,True,0.525,0.4917,book,0.4992
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,0.5,False,0.9581,0.9505,est,0.9522
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,1.5,False,0.8779,0.858,est,0.8625
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,2.5,False,0.7678,0.7354,est,0.7427
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,3.5,False,0.6488,0.5283,book,0.5553
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,4.5,True,0.525,0.4817,book,0.4914
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,5.5,False,0.4107,0.3894,book,0.3942
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,6.5,False,0.3116,0.2837,est,0.29
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,6.5,False,0.3116,0.2756,est,0.2837
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,7.5,False,0.2324,0.2479,book,0.2444
-401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,8.5,False,0.168,0.1501,est,0.1541
+401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,pts,8.5,False,0.168,0.1451,est,0.1502
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,reb,0.5,False,0.9077,0.9034,est,0.9044
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,reb,1.5,False,0.7446,0.7351,est,0.7372
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,reb,2.5,True,0.5599,0.5476,book,0.5504
@@ -391,15 +391,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,ra,5.5,False,0.2983,,model only,0.2983
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,ra,6.5,False,0.2007,,model only,0.2007
 401909456,SAS @ BOS,BOS,1631248,Baylor Scheierman,ra,7.5,False,0.1263,,model only,0.1263
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,21.5,False,0.6792,0.6461,est,0.6535
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,22.5,False,0.6394,0.6045,est,0.6123
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,23.5,False,0.6013,0.5653,est,0.5734
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,24.5,False,0.5634,0.5267,est,0.5349
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,25.5,True,0.5244,0.4874,book,0.4957
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,26.5,False,0.4838,0.4469,est,0.4552
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,27.5,False,0.4464,0.4102,est,0.4183
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,28.5,False,0.4084,0.3732,est,0.3811
-401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,29.5,False,0.3749,0.3408,est,0.3484
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,21.5,False,0.6792,0.6575,est,0.6624
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,22.5,False,0.6394,0.6165,est,0.6216
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,23.5,False,0.6013,0.5777,est,0.583
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,24.5,False,0.5634,0.5392,est,0.5447
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,25.5,True,0.5244,0.5,book,0.5055
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,26.5,False,0.4838,0.4848,book,0.4846
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,27.5,False,0.4464,0.4224,est,0.4278
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,28.5,False,0.4084,0.385,est,0.3903
+401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,pts,29.5,False,0.3749,0.3522,est,0.3573
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,4.5,False,0.8901,0.8246,book,0.8393
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,5.5,False,0.8045,0.7314,book,0.7478
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,reb,6.5,False,0.6972,0.6199,book,0.6372
@@ -459,15 +459,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,ra,14.5,False,0.5069,0.4433,est,0.4576
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,ra,15.5,False,0.4231,0.3623,est,0.3759
 401909456,SAS @ BOS,BOS,1628369,Jayson Tatum,ra,16.5,False,0.3418,0.2869,est,0.2992
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,8.5,False,0.7535,0.7654,est,0.7627
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,9.5,False,0.684,0.6979,est,0.6948
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,10.5,False,0.6117,0.6271,est,0.6236
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,11.5,False,0.5394,0.5555,est,0.5519
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,12.5,True,0.4712,0.4874,book,0.4838
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,13.5,False,0.4055,0.4213,est,0.4177
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,14.5,False,0.3426,0.3574,est,0.3541
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,15.5,False,0.2866,0.3001,est,0.2971
-401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,16.5,False,0.2388,0.2508,est,0.2481
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,8.5,False,0.7535,0.7598,est,0.7584
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,9.5,False,0.684,0.6914,est,0.6897
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,10.5,False,0.6117,0.6198,est,0.618
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,11.5,False,0.5394,0.5479,est,0.546
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,12.5,True,0.4712,0.4797,book,0.4778
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,13.5,False,0.4055,0.4797,book,0.4631
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,14.5,False,0.3426,0.3503,est,0.3486
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,15.5,False,0.2866,0.2937,est,0.2921
+401909456,SAS @ BOS,BOS,1628401,Derrick White,pts,16.5,False,0.2388,0.2451,est,0.2437
 401909456,SAS @ BOS,BOS,1628401,Derrick White,reb,0.5,False,0.9657,0.9609,est,0.962
 401909456,SAS @ BOS,BOS,1628401,Derrick White,reb,1.5,False,0.8572,0.8399,est,0.8438
 401909456,SAS @ BOS,BOS,1628401,Derrick White,reb,2.5,False,0.688,0.6522,book,0.6602
@@ -526,15 +526,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,BOS,1628401,Derrick White,ra,8.5,False,0.4403,0.4269,est,0.4299
 401909456,SAS @ BOS,BOS,1628401,Derrick White,ra,9.5,False,0.3303,0.3184,est,0.321
 401909456,SAS @ BOS,BOS,1628401,Derrick White,ra,10.5,False,0.2386,0.2289,est,0.2311
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,1.5,False,0.8954,,model only,0.8954
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,2.5,False,0.8017,,model only,0.8017
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,3.5,False,0.6999,,model only,0.6999
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,4.5,False,0.5893,,model only,0.5893
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,5.5,False,0.488,,model only,0.488
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,6.5,False,0.3901,,model only,0.3901
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,7.5,False,0.3105,,model only,0.3105
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,8.5,False,0.2421,,model only,0.2421
-401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,9.5,False,0.1848,,model only,0.1848
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,0.5,False,0.9624,0.91,est,0.9217
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,1.5,False,0.8954,0.7719,est,0.7996
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,2.5,False,0.8017,0.6151,est,0.6569
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,3.5,True,0.6999,0.4797,book,0.529
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,4.5,False,0.5893,0.3619,est,0.4128
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,5.5,False,0.488,0.2737,est,0.3217
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,6.5,False,0.3901,0.2018,est,0.244
+401909456,SAS @ BOS,SAS,203084,Harrison Barnes,pts,7.5,False,0.3105,0.1511,est,0.1868
 401909456,SAS @ BOS,SAS,203084,Harrison Barnes,reb,0.5,False,0.8422,,model only,0.8422
 401909456,SAS @ BOS,SAS,203084,Harrison Barnes,reb,1.5,False,0.6129,,model only,0.6129
 401909456,SAS @ BOS,SAS,203084,Harrison Barnes,reb,2.5,False,0.3842,,model only,0.3842
@@ -638,15 +637,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,905105337,Maliq Brown,ra,3.5,False,0.1713,,model only,0.1713
 401909456,SAS @ BOS,SAS,905105337,Maliq Brown,ra,4.5,False,0.0926,,model only,0.0926
 401909456,SAS @ BOS,SAS,905105337,Maliq Brown,ra,5.5,False,0.0463,,model only,0.0463
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,2.5,False,0.8558,,model only,0.8558
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,3.5,False,0.765,,model only,0.765
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,4.5,False,0.663,,model only,0.663
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,5.5,False,0.5608,,model only,0.5608
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,6.5,False,0.4646,,model only,0.4646
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,7.5,False,0.376,,model only,0.376
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,8.5,False,0.3011,,model only,0.3011
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,9.5,False,0.2344,,model only,0.2344
-401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,10.5,False,0.1831,,model only,0.1831
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,0.5,False,0.9774,0.9506,est,0.9566
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,1.5,False,0.9292,0.8538,est,0.8707
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,2.5,False,0.8558,0.7254,est,0.7546
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,3.5,False,0.765,0.5916,est,0.6305
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,4.5,True,0.663,0.4669,book,0.5108
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,5.5,False,0.5608,0.3624,est,0.4069
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,6.5,False,0.4646,0.2786,est,0.3203
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,7.5,False,0.376,0.2115,est,0.2484
+401909456,SAS @ BOS,SAS,1642868,Carter Bryant,pts,8.5,False,0.3011,0.1609,est,0.1923
 401909456,SAS @ BOS,SAS,1642868,Carter Bryant,reb,1.5,False,0.8368,,model only,0.8368
 401909456,SAS @ BOS,SAS,1642868,Carter Bryant,reb,2.5,False,0.6837,,model only,0.6837
 401909456,SAS @ BOS,SAS,1642868,Carter Bryant,reb,3.5,False,0.5156,,model only,0.5156
@@ -703,15 +702,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,1642868,Carter Bryant,ra,6.5,False,0.2813,,model only,0.2813
 401909456,SAS @ BOS,SAS,1642868,Carter Bryant,ra,7.5,False,0.1902,,model only,0.1902
 401909456,SAS @ BOS,SAS,1642868,Carter Bryant,ra,8.5,False,0.1237,,model only,0.1237
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,12.5,False,0.8149,0.7095,est,0.7331
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,13.5,False,0.7726,0.6534,est,0.6801
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,14.5,False,0.7255,0.5945,est,0.6239
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,15.5,False,0.6741,0.5343,est,0.5656
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,16.5,True,0.6213,0.4764,book,0.5088
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,17.5,False,0.5706,0.4243,est,0.4571
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,18.5,False,0.5208,0.3761,est,0.4085
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,19.5,False,0.4739,0.3332,est,0.3647
-401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,20.5,False,0.4246,0.2904,est,0.3205
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,12.5,False,0.8149,0.7238,est,0.7442
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,13.5,False,0.7726,0.6691,est,0.6923
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,14.5,False,0.7255,0.6114,est,0.637
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,15.5,False,0.6741,0.5217,book,0.5558
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,16.5,True,0.6213,0.494,book,0.5225
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,17.5,False,0.5706,0.4416,est,0.4705
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,18.5,False,0.5208,0.3927,est,0.4214
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,19.5,False,0.4739,0.349,est,0.377
+401909456,SAS @ BOS,SAS,1642264,Stephon Castle,pts,20.5,False,0.4246,0.3051,est,0.3319
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,reb,2.5,False,0.9129,0.8604,book,0.8722
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,reb,3.5,False,0.8095,0.7589,book,0.7702
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,reb,4.5,False,0.6775,0.6311,book,0.6415
@@ -771,15 +770,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,ra,13.5,False,0.4009,0.3756,est,0.3813
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,ra,14.5,False,0.319,0.2963,est,0.3014
 401909456,SAS @ BOS,SAS,1642264,Stephon Castle,ra,15.5,False,0.2471,0.2278,est,0.2321
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,6.5,False,0.8704,0.7984,est,0.8145
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,7.5,False,0.8159,0.7232,est,0.744
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,8.5,False,0.7523,0.6417,est,0.6665
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,9.5,False,0.6843,0.5611,est,0.5887
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,10.5,True,0.611,0.4809,book,0.5101
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,11.5,False,0.5425,0.4115,est,0.4408
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,12.5,False,0.4736,0.3466,est,0.3751
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,13.5,False,0.4123,0.2927,est,0.3195
-401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,14.5,False,0.353,0.2434,est,0.2679
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,5.5,False,0.9169,0.8396,est,0.8569
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,6.5,False,0.8704,0.761,est,0.7855
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,7.5,False,0.8159,0.6775,est,0.7085
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,8.5,False,0.7523,0.5902,est,0.6265
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,9.5,True,0.6843,0.5069,book,0.5466
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,10.5,False,0.611,0.4809,book,0.5101
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,11.5,False,0.5425,0.3599,est,0.4008
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,12.5,False,0.4736,0.299,est,0.3381
+401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,pts,13.5,False,0.4123,0.2496,est,0.2861
 401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,reb,1.5,False,0.9665,0.9401,est,0.946
 401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,reb,2.5,False,0.9018,0.8029,book,0.8251
 401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,reb,3.5,False,0.7934,0.6613,book,0.6909
@@ -839,15 +838,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,ra,8.5,False,0.349,,model only,0.349
 401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,ra,9.5,False,0.2466,,model only,0.2466
 401909456,SAS @ BOS,SAS,1630577,Julian Champagnie,ra,10.5,False,0.1668,,model only,0.1668
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,8.5,False,0.855,0.791,est,0.8053
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,9.5,False,0.8031,0.7236,est,0.7414
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,10.5,False,0.7488,0.6568,est,0.6774
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,11.5,False,0.6871,0.5849,est,0.6078
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,12.5,True,0.6264,0.5183,book,0.5425
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,13.5,False,0.5643,0.4539,est,0.4786
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,14.5,False,0.5036,0.3943,est,0.4188
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,15.5,False,0.4425,0.3375,est,0.361
-401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,16.5,False,0.3892,0.2902,est,0.3124
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,8.5,False,0.855,0.7862,est,0.8016
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,9.5,False,0.8031,0.7179,est,0.737
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,10.5,False,0.7488,0.6503,est,0.6724
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,11.5,False,0.6871,0.578,est,0.6025
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,12.5,True,0.6264,0.5112,book,0.537
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,13.5,False,0.5643,0.4469,est,0.4732
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,14.5,False,0.5036,0.3875,est,0.4135
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,15.5,False,0.4425,0.3311,est,0.3561
+401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,pts,16.5,False,0.3892,0.2844,est,0.3079
 401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,reb,0.5,False,0.9777,0.9685,est,0.9705
 401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,reb,1.5,False,0.9008,0.8642,est,0.8724
 401909456,SAS @ BOS,SAS,1628368,De'Aaron Fox,reb,2.5,False,0.7658,0.6683,book,0.6901
@@ -1023,15 +1022,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,1642357,David Jones Garcia,ra,3.5,False,0.3437,,model only,0.3437
 401909456,SAS @ BOS,SAS,1642357,David Jones Garcia,ra,4.5,False,0.2299,,model only,0.2299
 401909456,SAS @ BOS,SAS,1642357,David Jones Garcia,ra,5.5,False,0.1481,,model only,0.1481
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,0.5,False,0.9185,,model only,0.9185
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,1.5,False,0.7986,,model only,0.7986
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,2.5,False,0.6656,,model only,0.6656
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,3.5,False,0.5326,,model only,0.5326
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,4.5,False,0.4151,,model only,0.4151
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,5.5,False,0.3195,,model only,0.3195
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,6.5,False,0.2366,,model only,0.2366
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,7.5,False,0.1726,,model only,0.1726
-401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,8.5,False,0.1198,,model only,0.1198
+401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,0.5,True,0.9185,0.5331,book,0.6194
+401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,1.5,False,0.7986,0.2867,est,0.4014
+401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,2.5,False,0.6656,0.1678,est,0.2793
+401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,3.5,False,0.5326,0.1035,est,0.1997
+401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,pts,4.5,False,0.4151,0.0671,est,0.1451
 401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,reb,0.5,False,0.7828,,model only,0.7828
 401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,reb,1.5,False,0.5188,,model only,0.5188
 401909456,SAS @ BOS,SAS,1629162,Jordan McLaughlin,reb,2.5,False,0.3058,,model only,0.3058
@@ -1147,15 +1142,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909456,SAS @ BOS,SAS,905105809,Tarris Reed Jr.,ra,5.5,False,0.3498,,model only,0.3498
 401909456,SAS @ BOS,SAS,905105809,Tarris Reed Jr.,ra,6.5,False,0.2585,,model only,0.2585
 401909456,SAS @ BOS,SAS,905105809,Tarris Reed Jr.,ra,7.5,False,0.1863,,model only,0.1863
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,8.5,False,0.8262,0.7587,est,0.7738
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,9.5,False,0.7667,0.6849,est,0.7032
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,10.5,False,0.7071,0.6149,est,0.6355
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,11.5,False,0.6376,0.5379,est,0.5602
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,12.5,True,0.5713,0.4685,book,0.4915
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,13.5,False,0.508,0.4058,est,0.4287
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,14.5,False,0.4441,0.3457,est,0.3677
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,15.5,False,0.3832,0.2912,est,0.3118
-401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,16.5,False,0.3297,0.2454,est,0.2643
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,7.5,False,0.8762,0.8128,est,0.827
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,8.5,False,0.8262,0.7447,est,0.763
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,9.5,False,0.7667,0.6685,est,0.6905
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,10.5,False,0.7071,0.597,est,0.6216
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,11.5,True,0.6376,0.5192,book,0.5457
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,12.5,False,0.5713,0.4723,book,0.4945
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,13.5,False,0.508,0.3878,est,0.4147
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,14.5,False,0.4441,0.3289,est,0.3547
+401909456,SAS @ BOS,SAS,1630170,Devin Vassell,pts,15.5,False,0.3832,0.276,est,0.3
 401909456,SAS @ BOS,SAS,1630170,Devin Vassell,reb,0.5,False,0.9821,0.9775,est,0.9785
 401909456,SAS @ BOS,SAS,1630170,Devin Vassell,reb,1.5,False,0.9176,0.8981,est,0.9025
 401909456,SAS @ BOS,SAS,1630170,Devin Vassell,reb,2.5,False,0.7872,0.7296,book,0.7425
