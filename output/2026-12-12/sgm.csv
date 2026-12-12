@@ -2,15 +2,15 @@ matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,
 MIL @ MEM,Nate Ament pts under 8.5 + MEM win,2,0.54,0.4443,2.25,2.36,2.29,0.0182,1.027,2.10-2.50
 MIL @ MEM,Nate Ament pr under 12.5 + MEM win,2,0.5271,0.4412,2.27,2.38,2.28,0.0077,1.024,2.10-2.50
 MIL @ MEM,Kel'el Ware pts under 13.5 + MEM win,2,0.4723,0.4231,2.36,2.48,2.36,-0.0013,1.041,2.10-2.50
-MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 5+ pa,2,0.6897,0.4942,2.02,2.12,1.98,-0.0222,1.002,1.85-2.10
-MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 5+ pa,2,0.6754,0.4923,2.03,2.13,1.97,-0.0294,1.001,1.85-2.10
-MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.5124,1.95,2.05,1.89,-0.0321,0.999,1.85-2.10
-MIL @ MEM,MEM win + Taylor Hendricks 10+ pra,2,0.6316,0.6203,1.61,1.69,1.51,-0.0617,1.009,1.50-1.65
+MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 5+ pa,2,0.6897,0.4952,2.02,2.12,1.97,-0.0229,1.002,1.85-2.10
+MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 5+ pa,2,0.6754,0.4933,2.03,2.13,1.97,-0.0301,1.001,1.85-2.10
+MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.5128,1.95,2.05,1.89,-0.0324,0.999,1.85-2.10
+MIL @ MEM,Nate Ament pts under 8.5 + Tyler Herro 15+ pa,2,0.6871,0.518,1.93,2.03,1.85,-0.0418,0.997,1.65-1.85
+MIL @ MEM,Nate Ament pr under 12.5 + Tyler Herro 15+ pa,2,0.6724,0.5156,1.94,2.04,1.84,-0.0495,0.996,1.65-1.85
+MIL @ MEM,MEM win + Taylor Hendricks 10+ pra,2,0.6316,0.6215,1.61,1.69,1.51,-0.0623,1.009,1.50-1.65
 MIL @ MEM,MEM win + Jaylen Wells 10+ pr,2,0.5967,0.6018,1.66,1.74,1.55,-0.0656,1.013,1.50-1.65
-MIL @ MEM,Taylor Hendricks 10+ pa + Jaime Jaquez Jr. 10+ pr,2,0.633,0.5185,1.93,2.02,1.79,-0.0693,1.001,1.65-1.85
-MIL @ MEM,Taylor Hendricks 10+ pa + Tyler Herro 20+ pra,2,0.6118,0.5139,1.95,2.04,1.81,-0.0721,1.006,1.65-1.85
-MIL @ MEM,Taylor Hendricks 10+ pa + Brayden Burries 10+ pra,2,0.6269,0.5237,1.91,2.01,1.77,-0.0732,1.003,1.65-1.85
-MIL @ MEM,MEM win + Jaime Jaquez Jr. 10+ pts,2,0.5652,0.5664,1.77,1.85,1.6,-0.0953,0.979,1.50-1.65
+MIL @ MEM,Taylor Hendricks 10+ pa + Jaime Jaquez Jr. 10+ pr,2,0.633,0.5167,1.94,2.03,1.8,-0.0681,1.001,1.65-1.85
+MIL @ MEM,MEM win + Jaime Jaquez Jr. 10+ pts,2,0.5652,0.5675,1.76,1.85,1.59,-0.0959,0.979,1.50-1.65
 CHA @ WAS,WAS win + Kyshawn George 15+ pa,2,0.34,0.414,2.42,2.54,2.39,-0.0114,1.049,2.10-2.50
 CHA @ WAS,WAS win + Kyshawn George 10+ pts,2,0.3562,0.4287,2.33,2.45,2.28,-0.0222,1.034,2.10-2.50
 CHA @ WAS,Anthony Davis 3+ ast + Alex Sarr 5+ pa,2,0.598,0.4474,2.24,2.35,2.16,-0.0346,1.004,2.10-2.50
@@ -47,17 +47,15 @@ GSW @ CLE,Stephen Curry 3pm under 4.5 + Brandin Podziemski 10+ pr,2,0.6265,0.514
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Donovan Mitchell 1+ stl,2,0.6226,0.5826,1.72,1.8,1.53,-0.1081,1.001,1.50-1.65
 GSW @ CLE,Donovan Mitchell 1+ stl + Jaylon Tyson 10+ pra,2,0.615,0.5805,1.72,1.81,1.54,-0.1087,1.003,1.50-1.65
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Jaylon Tyson 10+ pra,2,0.6274,0.59,1.7,1.78,1.5,-0.1125,0.998,1.50-1.65
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6855,0.4958,2.02,2.12,1.96,-0.0265,1.0,1.85-2.10
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6779,0.49,2.04,2.14,1.98,-0.0273,0.999,1.85-2.10
-NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6562,0.4754,2.1,2.21,2.05,-0.0274,0.999,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Landry Shamet 1+ 3pm,2,0.6855,0.4941,2.02,2.13,1.97,-0.0254,1.0,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6779,0.4885,2.05,2.15,1.99,-0.0263,0.999,1.85-2.10
+NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6562,0.479,2.09,2.19,2.03,-0.0297,0.999,1.85-2.10
 NYK @ MIA,MIA -2.5 + Davion Mitchell 15+ pa,2,0.3842,0.436,2.29,2.41,2.18,-0.0486,1.038,2.10-2.50
-NYK @ MIA,MIA -2.5 + Davion Mitchell 10+ pr,2,0.3907,0.424,2.36,2.48,2.24,-0.0505,1.021,2.10-2.50
-NYK @ MIA,Landry Shamet 13+ pr + Davion Mitchell 10+ pr,2,0.5537,0.4402,2.27,2.39,2.14,-0.056,1.002,2.10-2.50
-NYK @ MIA,Bobby Portis 3pm under 1.5 + Davion Mitchell 10+ pr,2,0.6462,0.5362,1.86,1.96,1.72,-0.0774,0.997,1.65-1.85
-NYK @ MIA,Josh Hart stl under 1.5 + Davion Mitchell 10+ pr,2,0.6083,0.507,1.97,2.07,1.82,-0.0783,0.998,1.65-1.85
-NYK @ MIA,Bobby Portis 3pm under 1.5 + Landry Shamet 1+ 3pm,2,0.6566,0.5532,1.81,1.9,1.66,-0.0789,1.001,1.65-1.85
-NYK @ MIA,Bobby Portis 3pm under 1.5 + Davion Mitchell 15+ pra,2,0.6697,0.5724,1.75,1.83,1.59,-0.0878,0.995,1.50-1.65
-NYK @ MIA,Bobby Portis 3pm under 1.5 + Bam Adebayo 10+ pts,2,0.6618,0.5751,1.74,1.83,1.58,-0.0895,0.998,1.50-1.65
+NYK @ MIA,MIA -2.5 + Davion Mitchell 10+ pr,2,0.3907,0.4262,2.35,2.46,2.22,-0.0522,1.021,2.10-2.50
+NYK @ MIA,NYK +2.5 + Josh Hart 10+ pa,2,0.4961,0.4185,2.39,2.51,2.26,-0.0534,1.027,2.10-2.50
+NYK @ MIA,Bam Adebayo 12+ ra + Davion Mitchell 15+ pra,2,0.6045,0.5056,1.98,2.08,1.83,-0.0733,1.003,1.65-1.85
+NYK @ MIA,Davion Mitchell 10+ pr + Bam Adebayo 6+ reb + Josh Hart 10+ pa,3,0.6672,0.5674,1.76,1.85,1.52,-0.1389,1.005,1.50-1.65
+NYK @ MIA,Bam Adebayo 6+ reb + Josh Hart 10+ pa + Davion Mitchell 1+ 3pm,3,0.6232,0.5532,1.81,1.9,1.54,-0.1494,1.006,1.50-1.65
 MIN @ PHX,MIN win + Terrence Shannon Jr. 10+ pts,2,0.451,0.4195,2.38,2.5,2.31,-0.0328,1.024,2.10-2.50
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Terrence Shannon Jr. 10+ pts,2,0.6449,0.4787,2.09,2.19,2.0,-0.0409,0.997,1.85-2.10
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pr,2,0.6559,0.4886,2.05,2.15,1.96,-0.0428,0.996,1.85-2.10
