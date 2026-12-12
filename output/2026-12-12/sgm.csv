@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ MEM,Nate Ament pts under 8.5 + MEM win,2,0.54,0.4386,2.28,2.39,2.33,0.0237,1.027,2.10-2.50
-MIL @ MEM,Nate Ament pr under 12.5 + MEM win,2,0.5271,0.4333,2.31,2.42,2.34,0.015,1.024,2.10-2.50
-MIL @ MEM,Kel'el Ware pts under 13.5 + MEM win,2,0.4723,0.4182,2.39,2.51,2.4,0.003,1.041,2.10-2.50
+MIL @ MEM,Nate Ament pts under 8.5 + MEM win,2,0.54,0.4386,2.28,2.39,2.36,0.034,1.027,2.10-2.50
+MIL @ MEM,Nate Ament pr under 12.5 + MEM win,2,0.5271,0.4333,2.31,2.42,2.37,0.0253,1.024,2.10-2.50
+MIL @ MEM,Kel'el Ware pts under 13.5 + MEM win,2,0.4723,0.4182,2.39,2.51,2.42,0.0132,1.041,2.10-2.50
 MIL @ MEM,Nate Ament pts under 8.5 + Taylor Hendricks 5+ pa,2,0.6897,0.492,2.03,2.13,1.99,-0.0196,1.002,1.85-2.10
 MIL @ MEM,Nate Ament pr under 12.5 + Taylor Hendricks 5+ pa,2,0.6754,0.4875,2.05,2.15,2.0,-0.0249,1.001,1.85-2.10
 MIL @ MEM,Nate Ament pts under 8.5 + Jaime Jaquez Jr. 10+ pr,2,0.6977,0.5067,1.97,2.07,1.92,-0.0274,0.999,1.85-2.10
-MIL @ MEM,MEM win + Jaylen Wells 10+ pr,2,0.5967,0.6049,1.65,1.74,1.54,-0.0671,1.013,1.50-1.65
-MIL @ MEM,Taylor Hendricks 10+ pa + Jaime Jaquez Jr. 10+ pr,2,0.633,0.5238,1.91,2.0,1.77,-0.0725,1.001,1.65-1.85
-MIL @ MEM,Taylor Hendricks 10+ pa + Tyler Herro 20+ pra,2,0.6118,0.5185,1.93,2.02,1.78,-0.0749,1.006,1.65-1.85
-MIL @ MEM,Taylor Hendricks 10+ pa + Tyler Herro 15+ pa,2,0.6268,0.5311,1.88,1.98,1.74,-0.0762,1.004,1.65-1.85
-MIL @ MEM,MEM win + Jaime Jaquez Jr. 10+ pts,2,0.5652,0.5687,1.76,1.85,1.59,-0.0965,0.979,1.50-1.65
-MIL @ MEM,Jaime Jaquez Jr. 10+ pts + Jaylen Wells 10+ pr,2,0.6631,0.6006,1.67,1.75,1.5,-0.0987,1.002,1.50-1.65
+MIL @ MEM,MEM win + Taylor Hendricks 10+ pra,2,0.6316,0.6247,1.6,1.68,1.51,-0.0544,1.009,1.50-1.65
+MIL @ MEM,MEM win + Jaylen Wells 10+ pr,2,0.5967,0.6049,1.65,1.74,1.56,-0.0577,1.013,1.50-1.65
+MIL @ MEM,MEM win + Jaylen Wells 1+ 3pm,2,0.6053,0.6196,1.61,1.69,1.51,-0.0648,1.009,1.50-1.65
+MIL @ MEM,MEM win + Taylor Hendricks 10+ pra + Jaylen Wells 10+ pr,3,0.5282,0.4989,2.0,2.1,1.83,-0.0884,1.027,1.65-1.85
+MIL @ MEM,MEM win + Taylor Hendricks 5+ pa + Jaylen Wells 10+ pr,3,0.5661,0.5349,1.87,1.96,1.7,-0.0909,1.024,1.65-1.85
+MIL @ MEM,MEM win + Taylor Hendricks 10+ pra + Jaylen Wells 1+ 3pm,3,0.5335,0.5089,1.97,2.06,1.77,-0.0992,1.018,1.65-1.85
 CHA @ WAS,WAS win + Kyshawn George 15+ pa,2,0.3402,0.4165,2.4,2.52,2.38,-0.0092,1.052,2.10-2.50
 CHA @ WAS,WAS win + Kyshawn George 10+ pts,2,0.3539,0.429,2.33,2.45,2.28,-0.0223,1.034,2.10-2.50
 CHA @ WAS,WAS win + Alex Sarr 5+ pa,2,0.3771,0.4505,2.22,2.33,2.14,-0.036,1.015,2.10-2.50
@@ -35,18 +35,18 @@ ORL @ PHI,Anthony Black 7+ ra + Desmond Bane 15+ pra,2,0.6138,0.5123,1.95,2.05,1
 ORL @ PHI,Tristan da Silva 10+ pra + Jalen Suggs 1+ 3pm,2,0.6825,0.6041,1.66,1.74,1.5,-0.0938,1.0,1.50-1.65
 ORL @ PHI,Jalen Suggs 1+ 3pm + VJ Edgecombe 1+ 3pm,2,0.661,0.5971,1.67,1.76,1.51,-0.1002,0.999,1.50-1.65
 ORL @ PHI,Jalen Suggs 1+ 3pm + LeBron James 1+ 3pm,2,0.6309,0.5801,1.72,1.81,1.55,-0.1027,1.002,1.50-1.65
-GSW @ CLE,Sam Merrill 3pm under 1.5 + Brandin Podziemski 10+ pr,2,0.5786,0.4446,2.25,2.36,2.14,-0.048,1.0,2.10-2.50
-GSW @ CLE,Sam Merrill 3pm under 1.5 + Brandin Podziemski 10+ pts,2,0.5024,0.3864,2.59,2.72,2.46,-0.0482,1.0,2.10-2.50
-GSW @ CLE,Sam Merrill 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.5481,0.4275,2.34,2.46,2.22,-0.05,1.003,2.10-2.50
-GSW @ CLE,Stephen Curry pa under 30.5 + Jaylon Tyson 5+ pr,2,0.6026,0.4693,2.13,2.24,2.02,-0.0538,0.999,1.85-2.10
-GSW @ CLE,Stephen Curry pa under 30.5 + Brandin Podziemski 10+ pr,2,0.617,0.4786,2.09,2.19,1.97,-0.0554,0.996,1.85-2.10
-GSW @ CLE,Stephen Curry pts under 25.5 + Jaylon Tyson 5+ pr,2,0.5936,0.4678,2.14,2.24,2.02,-0.0568,1.0,1.85-2.10
-GSW @ CLE,CLE win + Jaylon Tyson 5+ pr,2,0.5242,0.5169,1.93,2.03,1.8,-0.071,1.011,1.65-1.85
-GSW @ CLE,Stephen Curry ra under 8.5 + Brandin Podziemski 10+ pr,2,0.5996,0.5036,1.99,2.08,1.83,-0.0797,0.997,1.65-1.85
-GSW @ CLE,Stephen Curry 3pm under 4.5 + Jaylon Tyson 5+ pr,2,0.6087,0.5183,1.93,2.03,1.77,-0.0816,1.001,1.65-1.85
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr,2,0.6595,0.5927,1.69,1.77,1.53,-0.0955,1.003,1.50-1.65
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 10+ pts + Jaylon Tyson 5+ pr,3,0.6392,0.5494,1.82,1.91,1.56,-0.1432,1.003,1.50-1.65
-GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr + Jaylon Tyson 5+ pr,3,0.6209,0.5332,1.88,1.97,1.6,-0.1443,1.002,1.50-1.65
+GSW @ CLE,Stephen Curry pa under 30.5 + Sam Merrill 5+ pa,2,0.5491,0.429,2.33,2.45,2.21,-0.0528,1.001,2.10-2.50
+GSW @ CLE,Stephen Curry pa under 30.5 + Jaylon Tyson 5+ pr,2,0.6026,0.4706,2.12,2.23,2.01,-0.0546,0.999,1.85-2.10
+GSW @ CLE,Stephen Curry pa under 30.5 + Brandin Podziemski 10+ pr,2,0.617,0.4791,2.09,2.19,1.97,-0.0558,0.996,1.85-2.10
+GSW @ CLE,Stephen Curry pts under 25.5 + Sam Merrill 5+ pa,2,0.5407,0.4275,2.34,2.46,2.21,-0.0561,1.002,2.10-2.50
+GSW @ CLE,Stephen Curry pa under 30.5 + Yaxel Lendeborg 1+ 3pm,2,0.5105,0.393,2.54,2.67,2.4,-0.0562,0.993,2.10-2.50
+GSW @ CLE,Stephen Curry pts under 25.5 + Jaylon Tyson 5+ pr,2,0.5936,0.4691,2.13,2.24,2.01,-0.0577,1.0,1.85-2.10
+GSW @ CLE,CLE win + Jaylon Tyson 5+ pr,2,0.5242,0.5183,1.93,2.03,1.79,-0.0719,1.011,1.65-1.85
+GSW @ CLE,Stephen Curry ra under 8.5 + Brandin Podziemski 10+ pr,2,0.5996,0.5042,1.98,2.08,1.82,-0.0801,0.997,1.65-1.85
+GSW @ CLE,Stephen Curry ra under 8.5 + Brandin Podziemski 10+ pa,2,0.5887,0.4988,2.0,2.11,1.84,-0.0818,0.997,1.65-1.85
+GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr,2,0.6595,0.5931,1.69,1.77,1.52,-0.0957,1.003,1.50-1.65
+GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 10+ pts + Jaylon Tyson 5+ pr,3,0.6392,0.5502,1.82,1.91,1.56,-0.1436,1.003,1.50-1.65
+GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr + Jaylon Tyson 5+ pr,3,0.6209,0.5351,1.87,1.96,1.6,-0.1453,1.002,1.50-1.65
 NYK @ MIA,MIA win + Davion Mitchell 10+ pr,2,0.4362,0.4687,2.13,2.24,2.05,-0.0381,1.021,1.85-2.10
 NYK @ MIA,MIA win + Davion Mitchell 15+ pa,2,0.4275,0.4777,2.09,2.2,2.01,-0.0385,1.033,1.85-2.10
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6438,0.4797,2.08,2.19,2.0,-0.0395,0.999,1.85-2.10
@@ -76,12 +76,12 @@ DEN @ UTA,DEN win + Christian Braun 10+ pa,2,0.498,0.5362,1.87,1.96,1.78,-0.046,
 DEN @ UTA,DEN win + Cameron Johnson 10+ pr,2,0.4945,0.5425,1.84,1.94,1.74,-0.0584,1.022,1.65-1.85
 DEN @ UTA,DEN win + Nikola Jokic 1+ 3pm,2,0.4619,0.5073,1.97,2.07,1.85,-0.0637,1.016,1.65-1.85
 DEN @ UTA,DEN win + Nikola Jokic 6+ ast,2,0.5209,0.5731,1.74,1.83,1.63,-0.0657,1.015,1.50-1.65
-DEN @ UTA,UTA +5.5 + Lauri Markkanen 15+ pra,2,0.5466,0.458,2.18,2.29,2.04,-0.0663,1.009,1.85-2.10
-DEN @ UTA,UTA +5.5 + Lauri Markkanen 10+ pa,2,0.5495,0.4599,2.17,2.28,2.03,-0.067,1.008,1.85-2.10
 DEN @ UTA,Ace Bailey pa under 17.5 + Nikola Jokic 1+ 3pm,2,0.4821,0.3975,2.52,2.64,2.34,-0.0701,1.002,2.10-2.50
 DEN @ UTA,Ace Bailey pra under 22.5 + Nikola Jokic 1+ 3pm,2,0.4645,0.382,2.62,2.75,2.43,-0.0705,1.001,2.10-2.50
 DEN @ UTA,DEN win + Nikola Jokic 20+ pa,2,0.5493,0.6124,1.63,1.71,1.52,-0.0711,1.013,1.50-1.65
 DEN @ UTA,Ace Bailey pa under 17.5 + Nikola Jokic 6+ ast,2,0.544,0.4492,2.23,2.34,2.07,-0.0716,1.001,1.85-2.10
+DEN @ UTA,Ace Bailey pts under 15.5 + Nikola Jokic 6+ ast,2,0.5544,0.4607,2.17,2.28,2.01,-0.0736,1.001,1.85-2.10
+DEN @ UTA,Ace Bailey pra under 22.5 + Nikola Jokic 20+ pa,2,0.5544,0.4627,2.16,2.27,2.0,-0.0745,1.001,1.85-2.10
 DEN @ UTA,DEN win + Lauri Markkanen 10+ pa,2,0.5384,0.6005,1.67,1.75,1.52,-0.0891,0.993,1.50-1.65
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 1+ stl,2,0.5561,0.4081,2.45,2.57,2.36,-0.0369,0.999,2.10-2.50
 ATL @ POR,ATL +1.5 + Aaron Wiggins 10+ pts,2,0.4526,0.4094,2.44,2.56,2.35,-0.0371,1.034,2.10-2.50
