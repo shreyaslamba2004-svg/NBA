@@ -1,6 +1,6 @@
 # NBA model · Sat 12 Dec 2026 (US date)
 
-Updated **Sun 13 Dec, 08:21 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-12/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 13 Dec, 08:26 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-12/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -36,8 +36,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Dyson Daniels STL over 4.5 (5+) | ATL @ POR | draftkings | 7.50 | 7.05 | 4.96 | 20.2% | 12.5% | 14.2% | +6.4% | +51.4% | 0.2% |
 | Joel Embiid PA over 44.5 (45+) | ORL @ PHI | draftkings | 22.00 | 20.70 | 14.56 | 6.9% | 4.2% | 4.8% | +6.4% | +51.1% | 0.1% |
 | Dyson Daniels STL over 5.5 (6+) | ATL @ POR | draftkings | 14.20 | 13.37 | 9.45 | 10.6% | 6.6% | 7.5% | +6.2% | +50.3% | 0.1% |
-| Franz Wagner PTS over 44.5 (45+) | ORL @ PHI | draftkings | 31.00 | 29.24 | 20.76 | 4.8% | 3.0% | 3.4% | +6.0% | +49.3% | 0.1% |
 | Bam Adebayo PRA over 49.5 (50+) | NYK @ MIA | draftkings | 24.00 | 22.62 | 16.07 | 6.2% | 3.9% | 4.4% | +6.0% | +49.3% | 0.1% |
+| Franz Wagner PTS over 44.5 (45+) | ORL @ PHI | draftkings | 31.00 | 29.24 | 20.76 | 4.8% | 3.0% | 3.4% | +6.0% | +49.3% | 0.1% |
 | Jaden McDaniels STL over 3.5 (4+) | MIN @ PHX | draftkings | 15.20 | 14.35 | 10.18 | 9.8% | 6.2% | 7.0% | +6.0% | +49.3% | 0.1% |
 | Devin Booker PRA over 54.5 (55+) | MIN @ PHX | draftkings | 23.00 | 21.74 | 15.46 | 6.5% | 4.1% | 4.6% | +5.9% | +48.8% | 0.1% |
 | Brayden Burries REB over 9.5 (10+) | MIL @ MEM | draftkings | 13.00 | 12.29 | 8.76 | 11.4% | 7.2% | 8.1% | +5.8% | +48.4% | 0.1% |
@@ -66,7 +66,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| MIL @ MEM | Sun 13 Dec 09:00 | 108.1–116.4 | MIL 28% | 3.61 / 1.38 | MEM -8.5 | 224.5 | MEM -8.5 covers 49%; o227.5 43% |
+| MIL @ MEM | Sun 13 Dec 09:00 | 108.1–116.4 | MIL 28% | 3.61 / 1.38 | MEM -8.5 | 224.5 | MEM -7.5 covers 52%; o226.5 45% |
 | CHA @ WAS | Sun 13 Dec 11:00 | 113.3–109.5 | CHA 61% | 1.64 / 2.56 | WAS +4.5 | 222.5 | WAS +1.5 covers 42%; o215.5 65% |
 | ORL @ PHI | Sun 13 Dec 11:30 | 111.5–111.3 | ORL 51% | 1.96 / 2.04 | PHI +0.5 | 222.5 | PHI -2.5 covers 43%; o213.5 69% |
 | GSW @ CLE | Sun 13 Dec 12:00 | 114.5–116.3 | GSW 45% | 2.23 / 1.81 | CLE -2.5 | 230.5 | CLE -2.5 covers 49%; o233.5 44% |
