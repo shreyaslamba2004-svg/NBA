@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ CHI,Kevin Durant 21+ pts + HOU win,2,0.4096,0.4113,2.43,2.55,2.45,0.0092,1.049,2.10-2.50
-HOU @ CHI,Isaac Okoro pts under 8.5 + HOU win,2,0.399,0.4171,2.4,2.52,2.41,0.0052,1.047,2.10-2.50
-HOU @ CHI,Jabari Smith Jr. 14+ pts + HOU win,2,0.4154,0.4194,2.38,2.5,2.39,0.002,1.039,2.10-2.50
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.5506,0.5005,2.0,2.1,1.96,-0.0196,1.019,1.85-2.10
-HOU @ CHI,Jalen Smith 12+ pts + Alperen Sengun 6+ reb,2,0.548,0.4583,2.18,2.29,2.07,-0.052,1.003,1.85-2.10
-HOU @ CHI,Jalen Smith 12+ pts + Josh Giddey 10+ pr,2,0.5948,0.4974,2.01,2.11,1.9,-0.0531,1.002,1.85-2.10
-HOU @ CHI,HOU win + Fred VanVleet 10+ pr,2,0.614,0.6221,1.61,1.69,1.52,-0.0573,1.015,1.50-1.65
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Jalen Smith 4+ reb,2,0.6695,0.5402,1.85,1.94,1.73,-0.0645,1.001,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.633,0.51,1.96,2.06,1.83,-0.0646,1.0,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ reb,2,0.6417,0.514,1.95,2.04,1.82,-0.0653,0.998,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7152,0.5768,1.73,1.82,1.62,-0.0664,0.999,1.50-1.65
-HOU @ CHI,HOU win + Tre Jones 10+ pr,2,0.5803,0.5852,1.71,1.79,1.57,-0.0835,0.986,1.50-1.65
+HOU @ CHI,Kevin Durant 21+ pts + HOU win,2,0.4332,0.4148,2.41,2.53,2.45,0.0179,1.042,2.10-2.50
+HOU @ CHI,Jabari Smith Jr. 14+ pts + HOU win,2,0.4354,0.423,2.36,2.48,2.39,0.0106,1.035,2.10-2.50
+HOU @ CHI,Isaac Okoro pts under 8.5 + HOU win,2,0.3947,0.4159,2.4,2.52,2.41,0.0023,1.046,2.10-2.50
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.552,0.5002,2.0,2.1,1.96,-0.0202,1.017,1.85-2.10
+HOU @ CHI,Jalen Smith 12+ pts + Jabari Smith Jr. 15+ pra,2,0.5543,0.462,2.16,2.27,2.07,-0.0457,1.009,1.85-2.10
+HOU @ CHI,Jalen Smith 12+ pts + Jabari Smith Jr. 10+ pa,2,0.5491,0.4577,2.18,2.29,2.08,-0.0474,1.007,1.85-2.10
+HOU @ CHI,HOU win + Jabari Smith Jr. 10+ pts,2,0.6031,0.606,1.65,1.73,1.56,-0.0571,1.013,1.50-1.65
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6449,0.5131,1.95,2.05,1.83,-0.059,1.002,1.65-1.85
+HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6198,0.6258,1.6,1.68,1.5,-0.0606,1.011,1.50-1.65
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.671,0.5341,1.87,1.97,1.76,-0.0608,1.0,1.65-1.85
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ reb,2,0.6466,0.5159,1.94,2.04,1.82,-0.0619,1.0,1.65-1.85
+HOU @ CHI,HOU win + Tre Jones 10+ pr,2,0.5874,0.5875,1.7,1.79,1.57,-0.0799,0.987,1.50-1.65
 LAC @ SAS,Luke Kornet pts under 7.5 + Brook Lopez 10+ pr,2,0.6313,0.4229,2.36,2.48,2.38,0.0082,1.0,2.10-2.50
 LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 1+ 3pm,2,0.6932,0.4656,2.15,2.26,2.16,0.0043,0.996,2.10-2.50
 LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 1+ 3pm,2,0.6954,0.4683,2.14,2.24,2.14,0.0039,0.997,2.10-2.50
