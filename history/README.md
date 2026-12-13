@@ -1,6 +1,7 @@
 # Past days
 Each day's final projections next to the actual box scores, newest first. Back to [TODAY.md](../TODAY.md) · [Model health](../HEALTH.md)
 
+- [2026-12-12](2026-12-12.md) · [sheet as it stood](../output/2026-12-12/today.md)
 - [2026-12-11](2026-12-11.md) · [sheet as it stood](../output/2026-12-11/today.md)
 - [2026-12-10](2026-12-10.md) · [sheet as it stood](../output/2026-12-10/today.md)
 - [2026-12-08](2026-12-08.md) · [sheet as it stood](../output/2026-12-08/today.md)
