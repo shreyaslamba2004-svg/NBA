@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Danny Wolf 10+ pr,2,0.522,0.3924,2.55,2.68,2.47,-0.0307,1.007,2.10-2.50
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Danny Wolf 5+ pa,2,0.574,0.4393,2.28,2.39,2.19,-0.039,1.004,2.10-2.50
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Derrick White 15+ pr,2,0.5014,0.3857,2.59,2.72,2.49,-0.0407,1.004,2.10-2.50
-BOS @ BKN,Sam Hauser 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.5929,0.4561,2.19,2.3,2.08,-0.0509,1.0,1.85-2.10
-BOS @ BKN,Sam Hauser 3pm under 2.5 + Jayson Tatum 6+ reb,2,0.5828,0.454,2.2,2.31,2.08,-0.0577,0.997,1.85-2.10
-BOS @ BKN,Sam Hauser 3pm under 2.5 + Danny Wolf 10+ pr,2,0.6082,0.4718,2.12,2.23,2.0,-0.0577,0.995,1.85-2.10
-BOS @ BKN,Sam Hauser 3pm under 2.5 + Danny Wolf 5+ pa,2,0.6721,0.5307,1.88,1.98,1.77,-0.0612,0.997,1.65-1.85
-BOS @ BKN,Sam Hauser 3pm under 2.5 + Noah Clowney 5+ pr,2,0.6872,0.5471,1.83,1.92,1.71,-0.0629,0.998,1.65-1.85
-BOS @ BKN,Jayson Tatum 3+ 3pm + Noah Clowney 5+ pr,2,0.634,0.5066,1.97,2.07,1.85,-0.063,0.999,1.65-1.85
-BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 6+ reb,2,0.7178,0.6052,1.65,1.73,1.52,-0.0777,1.002,1.50-1.65
-BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 6+ reb + Noah Clowney 5+ pr,3,0.7002,0.5552,1.8,1.89,1.58,-0.1213,1.003,1.50-1.65
-BOS @ BKN,Danny Wolf 10+ pr + Derrick White 15+ pr + Noah Clowney 5+ pr,3,0.7063,0.5707,1.75,1.84,1.53,-0.1249,1.005,1.50-1.65
-TOR @ OKC,Kenrich Williams 15+ pra + Jared McCain 10+ pts,2,0.5792,0.3992,2.5,2.63,2.48,-0.0081,1.004,2.10-2.50
-TOR @ OKC,Kenrich Williams 13+ pr + Jared McCain 10+ pts,2,0.6056,0.4195,2.38,2.5,2.36,-0.009,1.005,2.10-2.50
-TOR @ OKC,Kenrich Williams 10+ pa + Jared McCain 10+ pts,2,0.5911,0.412,2.43,2.55,2.4,-0.0112,1.005,2.10-2.50
-TOR @ OKC,Kenrich Williams 8+ pts + Jared McCain 10+ pa,2,0.6553,0.472,2.12,2.22,2.06,-0.027,1.0,1.85-2.10
-TOR @ OKC,OKC win + Jared McCain 10+ pts,2,0.5057,0.488,2.05,2.15,1.99,-0.0294,1.021,1.85-2.10
-TOR @ OKC,Kenrich Williams 10+ pra + OKC win,2,0.5265,0.5047,1.98,2.08,1.91,-0.0348,1.013,1.85-2.10
-TOR @ OKC,OKC win + Jared McCain 10+ pa,2,0.532,0.5283,1.89,1.99,1.81,-0.0457,1.013,1.65-1.85
-TOR @ OKC,OKC win + Kenrich Williams 5+ pa,2,0.5484,0.5429,1.84,1.93,1.75,-0.0486,1.009,1.65-1.85
-TOR @ OKC,OKC win + Ajay Mitchell 15+ pa,2,0.4896,0.5274,1.9,1.99,1.8,-0.0515,1.033,1.65-1.85
-TOR @ OKC,Kenrich Williams 1+ 3pm + Jared McCain 10+ pa,2,0.7612,0.6078,1.65,1.73,1.54,-0.0627,1.001,1.50-1.65
-TOR @ OKC,Kenrich Williams 1+ 3pm + Shai Gilgeous-Alexander 4+ ast,2,0.7261,0.5865,1.71,1.79,1.59,-0.0651,1.002,1.50-1.65
-TOR @ OKC,OKC win + Ajay Mitchell 15+ pra,2,0.5365,0.5701,1.75,1.84,1.64,-0.067,1.012,1.50-1.65
+BOS @ BKN,Trey Murphy III pa under 19.5 + BOS win,2,0.5008,0.4039,2.48,2.6,2.45,-0.0118,1.039,2.10-2.50
+BOS @ BKN,Trey Murphy III pts under 16.5 + BOS win,2,0.5039,0.4071,2.46,2.58,2.42,-0.0146,1.037,2.10-2.50
+BOS @ BKN,Jayson Tatum 37+ pr + BOS win,2,0.4839,0.3949,2.53,2.66,2.49,-0.0153,1.04,2.10-2.50
+BOS @ BKN,Day'Ron Sharpe 4+ ast + Noah Clowney 5+ pr,2,0.5845,0.4531,2.21,2.32,2.09,-0.0509,1.001,1.85-2.10
+BOS @ BKN,Sam Hauser 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.5929,0.467,2.14,2.25,2.02,-0.0584,1.0,1.85-2.10
+BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5855,0.4679,2.14,2.24,2.01,-0.0589,1.0,1.85-2.10
+BOS @ BKN,BOS win + Jayson Tatum 2+ 3pm,2,0.6512,0.5631,1.78,1.86,1.67,-0.0616,1.01,1.65-1.85
+BOS @ BKN,BOS win + Derrick White 15+ pr,2,0.6482,0.5692,1.76,1.84,1.64,-0.0637,1.013,1.50-1.65
+BOS @ BKN,Sam Hauser 3pm under 2.5 + Danny Wolf 5+ pa,2,0.6721,0.5351,1.87,1.96,1.75,-0.0639,0.997,1.65-1.85
+BOS @ BKN,Sam Hauser 3pm under 2.5 + Noah Clowney 5+ pr,2,0.6872,0.5517,1.81,1.9,1.69,-0.0657,0.998,1.65-1.85
+BOS @ BKN,Noah Clowney 10+ pra + Jayson Tatum 6+ reb,2,0.6835,0.5712,1.75,1.84,1.62,-0.076,1.001,1.50-1.65
+BOS @ BKN,Noah Clowney 10+ pra + Danny Wolf 10+ pr,2,0.7156,0.6015,1.66,1.75,1.54,-0.0762,1.003,1.50-1.65
+TOR @ OKC,Kenrich Williams 15+ pra + Jared McCain 10+ pts,2,0.5818,0.3993,2.5,2.63,2.48,-0.0078,1.003,2.10-2.50
+TOR @ OKC,Kenrich Williams 13+ pr + Jared McCain 10+ pts,2,0.6085,0.4197,2.38,2.5,2.36,-0.0085,1.004,2.10-2.50
+TOR @ OKC,Kenrich Williams 10+ pa + Jared McCain 10+ pts,2,0.5911,0.4118,2.43,2.55,2.4,-0.0116,1.005,2.10-2.50
+TOR @ OKC,Kenrich Williams 8+ pts + Jared McCain 10+ pa,2,0.6581,0.4731,2.11,2.22,2.06,-0.0247,1.002,1.85-2.10
+TOR @ OKC,OKC win + Jared McCain 10+ pts,2,0.5103,0.488,2.05,2.15,1.99,-0.0294,1.021,1.85-2.10
+TOR @ OKC,Kenrich Williams 10+ pra + OKC win,2,0.5318,0.5048,1.98,2.08,1.91,-0.0346,1.013,1.85-2.10
+TOR @ OKC,OKC win + Jared McCain 10+ pa,2,0.5365,0.5279,1.89,1.99,1.81,-0.0464,1.012,1.65-1.85
+TOR @ OKC,OKC win + Kenrich Williams 5+ pa,2,0.5534,0.543,1.84,1.93,1.75,-0.0484,1.009,1.65-1.85
+TOR @ OKC,OKC win + Ajay Mitchell 15+ pa,2,0.4918,0.5262,1.9,2.0,1.8,-0.0537,1.031,1.65-1.85
+TOR @ OKC,Kenrich Williams 1+ 3pm + Jared McCain 10+ pa,2,0.7606,0.6075,1.65,1.73,1.54,-0.0632,1.0,1.50-1.65
+TOR @ OKC,Kenrich Williams 1+ 3pm + Shai Gilgeous-Alexander 4+ ast,2,0.7293,0.5875,1.7,1.79,1.59,-0.0636,1.002,1.50-1.65
+TOR @ OKC,OKC win + Ajay Mitchell 15+ pra,2,0.5399,0.5693,1.76,1.84,1.64,-0.0683,1.011,1.50-1.65
 DET @ IND,Daniss Jenkins 8+ ra + Kevin Huerter 10+ pa,2,0.5878,0.4316,2.32,2.43,2.25,-0.0298,1.006,2.10-2.50
 DET @ IND,Kevin Huerter 18+ pra + Duncan Robinson 10+ pts,2,0.5342,0.4009,2.49,2.62,2.42,-0.0305,1.012,2.10-2.50
 DET @ IND,Andrew Nembhard 6+ ast + Kevin Huerter 15+ pra,2,0.5591,0.4119,2.43,2.55,2.35,-0.0311,1.0,2.10-2.50
