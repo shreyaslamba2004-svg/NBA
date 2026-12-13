@@ -1,37 +1,37 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+MIN @ PHX,MIN win + Jonathan Kuminga 20+ pra,2,0.3814,0.4149,2.41,2.53,2.41,-0.0009,1.046,2.10-2.50
 MIN @ PHX,Collin Gillespie 10+ pts + Bones Hyland 2+ 3pm,2,0.5207,0.4115,2.43,2.55,2.42,-0.0034,1.004,2.10-2.50
 MIN @ PHX,Collin Gillespie 10+ pts + Dejounte Murray 10+ pa,2,0.5003,0.4021,2.49,2.61,2.47,-0.0065,1.007,2.10-2.50
-MIN @ PHX,Bones Hyland 18+ pts + Jonathan Kuminga 20+ pra,2,0.502,0.4081,2.45,2.57,2.43,-0.0087,1.016,2.10-2.50
 MIN @ PHX,Bones Hyland 18+ pts + Jaden McDaniels 15+ pr,2,0.5843,0.4715,2.12,2.23,2.08,-0.0194,1.003,1.85-2.10
+MIN @ PHX,MIN win + Jaden McDaniels 15+ pr,2,0.4368,0.4716,2.12,2.23,2.06,-0.0275,1.015,1.85-2.10
 MIN @ PHX,Collin Gillespie 7+ ra + Jaden McDaniels 15+ pr,2,0.62,0.4687,2.13,2.24,2.05,-0.0375,1.003,1.85-2.10
-MIN @ PHX,Bones Hyland 26+ pra + Jaden McDaniels 20+ pra,2,0.5948,0.4579,2.18,2.29,2.1,-0.0405,1.008,1.85-2.10
 MIN @ PHX,Bones Hyland 2+ 3pm + Dejounte Murray 10+ pr,2,0.7522,0.6183,1.62,1.7,1.5,-0.0722,1.0,1.50-1.65
 MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 4+ reb,2,0.7147,0.6053,1.65,1.73,1.52,-0.0787,1.003,1.50-1.65
 MIN @ PHX,Bones Hyland 2+ 3pm + Jonathan Kuminga 20+ pra,2,0.7028,0.6003,1.67,1.75,1.53,-0.0792,1.005,1.50-1.65
 MIN @ PHX,Bones Hyland 2+ 3pm + Dejounte Murray 10+ pr + Jaden McDaniels 4+ reb,3,0.6568,0.4991,2.0,2.1,1.79,-0.1066,1.006,1.65-1.85
 MIN @ PHX,Bones Hyland 2+ 3pm + Dejounte Murray 10+ pa + Jaden McDaniels 4+ reb,3,0.6513,0.4999,2.0,2.1,1.78,-0.1081,1.008,1.65-1.85
 MIN @ PHX,Bones Hyland 2+ 3pm + Dejounte Murray 10+ pr + Jaden McDaniels 20+ pra,3,0.6815,0.5193,1.93,2.02,1.72,-0.1094,1.004,1.65-1.85
-DEN @ UTA,Brice Sensabaugh 10+ pts + Christian Braun 10+ pa,2,0.5373,0.4154,2.41,2.53,2.29,-0.0491,1.002,2.10-2.50
-DEN @ UTA,Brice Sensabaugh 10+ pts + Aaron Gordon 10+ pr,2,0.5568,0.441,2.27,2.38,2.14,-0.0543,1.004,2.10-2.50
-DEN @ UTA,Brice Sensabaugh 10+ pts + Nikola Jokic 6+ ast,2,0.5708,0.4508,2.22,2.33,2.1,-0.0549,1.002,1.85-2.10
-DEN @ UTA,Brice Sensabaugh 10+ pts + Christian Braun 10+ pra,2,0.6111,0.4783,2.09,2.2,1.97,-0.0554,0.999,1.85-2.10
-DEN @ UTA,DEN win + Christian Braun 10+ pa,2,0.475,0.539,1.86,1.95,1.75,-0.0558,1.025,1.65-1.85
-DEN @ UTA,Brice Sensabaugh 10+ pts + DeMar DeRozan 10+ pra,2,0.5091,0.4018,2.49,2.61,2.35,-0.0562,1.001,2.10-2.50
-DEN @ UTA,Brice Sensabaugh 10+ pts + Jamal Murray 1+ 3pm,2,0.5994,0.477,2.1,2.2,1.98,-0.0568,1.003,1.85-2.10
-DEN @ UTA,DEN win + DeMar DeRozan 10+ pra,2,0.4492,0.5203,1.92,2.02,1.8,-0.0649,1.022,1.65-1.85
-DEN @ UTA,DEN win + Nikola Jokic 6+ ast,2,0.5004,0.58,1.72,1.81,1.6,-0.0696,1.017,1.50-1.65
-DEN @ UTA,DEN win + Nikola Jokic 1+ 3pm,2,0.4431,0.5106,1.96,2.06,1.82,-0.0699,1.015,1.65-1.85
-DEN @ UTA,DEN win + Aaron Gordon 10+ pr,2,0.4868,0.5658,1.77,1.86,1.64,-0.0715,1.016,1.50-1.65
-DEN @ UTA,DEN win + Cameron Johnson 1+ 3pm,2,0.485,0.5657,1.77,1.86,1.64,-0.074,1.014,1.50-1.65
+DEN @ UTA,Brice Sensabaugh 10+ pts + Christian Braun 10+ pa,2,0.5373,0.4212,2.37,2.49,2.29,-0.0357,1.002,2.10-2.50
+DEN @ UTA,DeMar DeRozan pts under 10.5 + Brice Sensabaugh 1+ 3pm,2,0.4386,0.3921,2.55,2.68,2.45,-0.0384,1.001,2.10-2.50
+DEN @ UTA,Brice Sensabaugh 10+ pts + Aaron Gordon 10+ pr,2,0.5568,0.4472,2.24,2.35,2.14,-0.0409,1.004,2.10-2.50
+DEN @ UTA,Brice Sensabaugh 10+ pts + Nikola Jokic 6+ ast,2,0.5708,0.4572,2.19,2.3,2.1,-0.0416,1.002,1.85-2.10
+DEN @ UTA,Brice Sensabaugh 10+ pts + Christian Braun 10+ pra,2,0.6111,0.4851,2.06,2.16,1.97,-0.0421,0.999,1.85-2.10
+DEN @ UTA,Brice Sensabaugh 10+ pts + Jamal Murray 1+ 3pm,2,0.5994,0.4838,2.07,2.17,1.98,-0.0435,1.003,1.85-2.10
+DEN @ UTA,Brice Sensabaugh 1+ 3pm + Nikola Jokic 1+ 3pm,2,0.6556,0.5893,1.7,1.78,1.53,-0.099,0.999,1.50-1.65
+DEN @ UTA,Brice Sensabaugh 1+ 3pm + DeMar DeRozan 10+ pra,2,0.661,0.5971,1.67,1.76,1.51,-0.0991,1.001,1.50-1.65
+DEN @ UTA,Nikola Jokic 1+ 3pm + DeMar DeRozan 10+ pra,2,0.6348,0.5844,1.71,1.8,1.53,-0.1034,1.002,1.50-1.65
+DEN @ UTA,Brice Sensabaugh 1+ 3pm + Christian Braun 10+ pa + DeMar DeRozan 10+ pra,3,0.558,0.475,2.11,2.21,1.81,-0.1405,1.003,1.65-1.85
+DEN @ UTA,Christian Braun 10+ pa + DeMar DeRozan 10+ pra + Cameron Johnson 1+ 3pm,3,0.591,0.5189,1.93,2.02,1.65,-0.142,1.011,1.65-1.85
+DEN @ UTA,Brice Sensabaugh 1+ 3pm + Christian Braun 10+ pa + Aaron Gordon 10+ pr,3,0.6079,0.5193,1.93,2.02,1.65,-0.1422,1.003,1.65-1.85
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 1+ stl,2,0.5563,0.4139,2.42,2.54,2.34,-0.0333,1.003,2.10-2.50
 ATL @ POR,POR win + Toumani Camara 10+ pa,2,0.4203,0.4251,2.35,2.47,2.26,-0.0379,1.039,2.10-2.50
 ATL @ POR,POR -1.5 + Toumani Camara 10+ pa,2,0.3945,0.4079,2.45,2.57,2.35,-0.0398,1.041,2.10-2.50
-ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 10+ pts,2,0.6195,0.4929,2.03,2.13,1.91,-0.0602,1.0,1.85-2.10
+ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 10+ pts,2,0.6195,0.4941,2.02,2.13,1.9,-0.061,1.0,1.85-2.10
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 6+ reb,2,0.6171,0.5012,2.0,2.09,1.87,-0.0637,1.003,1.85-2.10
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 15+ pra,2,0.7181,0.579,1.73,1.81,1.62,-0.064,1.0,1.50-1.65
 ATL @ POR,Jalen Johnson 1+ stl + Dyson Daniels 15+ pr,2,0.6034,0.4922,2.03,2.13,1.9,-0.0656,1.002,1.85-2.10
 ATL @ POR,Jalen Johnson 1+ stl + Toumani Camara 10+ pa,2,0.6257,0.5123,1.95,2.05,1.82,-0.0671,1.001,1.65-1.85
 ATL @ POR,Jalen Johnson 1+ stl + Toumani Camara 10+ pra,2,0.7286,0.5977,1.67,1.76,1.56,-0.0672,1.002,1.50-1.65
-ATL @ POR,Onyeka Okongwu 1+ stl + Nickeil Alexander-Walker 15+ pra,2,0.693,0.573,1.75,1.83,1.62,-0.0691,1.001,1.50-1.65
+ATL @ POR,Jalen Johnson 1+ stl + Aaron Wiggins 10+ pts,2,0.619,0.5068,1.97,2.07,1.84,-0.0683,1.0,1.65-1.85
+ATL @ POR,Onyeka Okongwu 1+ stl + Toumani Camara 10+ pra,2,0.707,0.5823,1.72,1.8,1.6,-0.0695,1.0,1.50-1.65
 ATL @ POR,Onyeka Okongwu 1+ stl + Donovan Clingan 8+ reb,2,0.6457,0.5328,1.88,1.97,1.74,-0.0704,0.999,1.65-1.85
-ATL @ POR,Jalen Johnson 1+ stl + Donovan Clingan 8+ reb,2,0.6637,0.5455,1.83,1.92,1.7,-0.0706,0.999,1.65-1.85
