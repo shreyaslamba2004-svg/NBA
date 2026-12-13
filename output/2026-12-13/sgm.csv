@@ -2,14 +2,9 @@ matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,
 LAC @ SAS,Tobias Harris 9+ pts + Brook Lopez 10+ pr,2,0.5639,0.4006,2.5,2.62,2.49,-0.002,1.006,2.10-2.50
 LAC @ SAS,Tobias Harris 9+ pts + Darius Garland 1+ 3pm,2,0.6094,0.4466,2.24,2.35,2.21,-0.0131,1.004,2.10-2.50
 LAC @ SAS,Tobias Harris 9+ pts + Darius Garland 10+ pts,2,0.6022,0.4406,2.27,2.38,2.24,-0.0131,1.004,2.10-2.50
-LAC @ SAS,Victor Wembanyama 32+ pts + Darius Garland 1+ 3pm,2,0.5242,0.447,2.24,2.35,2.08,-0.0715,1.003,1.85-2.10
-LAC @ SAS,Brook Lopez 10+ pts + Darius Garland 10+ pts,2,0.4979,0.4409,2.27,2.38,2.08,-0.0836,1.009,1.85-2.10
-LAC @ SAS,Keaton Wagler ast under 2.5 + Brook Lopez 10+ pr,2,0.5776,0.4858,2.06,2.16,1.88,-0.0842,0.994,1.85-2.10
-LAC @ SAS,Keaton Wagler ast under 2.5 + Max Strus 5+ pa,2,0.6029,0.5198,1.92,2.02,1.75,-0.0892,0.996,1.65-1.85
-LAC @ SAS,Keaton Wagler ast under 2.5 + Darius Garland 10+ pts,2,0.62,0.5371,1.86,1.95,1.69,-0.0897,0.997,1.65-1.85
-LAC @ SAS,Keaton Wagler ast under 2.5 + Darius Garland 1+ 3pm,2,0.6273,0.5444,1.84,1.93,1.67,-0.0897,0.998,1.65-1.85
-LAC @ SAS,SAS win + Max Strus 5+ pa,2,0.6244,0.5777,1.73,1.82,1.56,-0.1009,0.988,1.50-1.65
-LAC @ SAS,SAS win + Darius Garland 10+ pts,2,0.6411,0.596,1.68,1.76,1.51,-0.1027,0.988,1.50-1.65
+LAC @ SAS,Brook Lopez 10+ pts + Darius Garland 10+ pts,2,0.4979,0.4532,2.21,2.32,2.08,-0.058,1.009,1.85-2.10
+LAC @ SAS,Brook Lopez 10+ pts + Darius Garland 1+ 3pm,2,0.503,0.4586,2.18,2.29,2.05,-0.0596,1.008,1.85-2.10
+LAC @ SAS,Victor Wembanyama 32+ pts + Darius Garland 1+ 3pm,2,0.5242,0.448,2.23,2.34,2.08,-0.0694,1.003,1.85-2.10
 NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4521,2.21,2.32,2.16,-0.0244,1.027,2.10-2.50
 NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6176,0.4565,2.19,2.3,2.11,-0.0347,1.001,2.10-2.50
 NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.6351,0.4627,2.16,2.27,2.09,-0.035,0.995,1.85-2.10

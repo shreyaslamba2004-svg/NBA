@@ -1,13 +1,13 @@
 game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,market_source,p_over_blend
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,1.5,False,0.8711,,model only,0.8711
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,2.5,False,0.7596,,model only,0.7596
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,3.5,False,0.6398,,model only,0.6398
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,4.5,False,0.5162,,model only,0.5162
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,5.5,False,0.3985,,model only,0.3985
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,6.5,False,0.3017,,model only,0.3017
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,7.5,False,0.2218,,model only,0.2218
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,8.5,False,0.1588,,model only,0.1588
-401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,9.5,False,0.1117,,model only,0.1117
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,2.5,False,0.7596,0.8827,est,0.8551
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,3.5,False,0.6398,0.8088,est,0.7709
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,4.5,False,0.5162,0.7176,est,0.6725
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,5.5,False,0.3985,0.612,est,0.5642
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,6.5,True,0.3017,0.5071,book,0.4611
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,7.5,False,0.2218,0.4043,est,0.3635
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,8.5,False,0.1588,0.3101,est,0.2762
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,9.5,False,0.1117,0.2304,est,0.2038
+401910102,LAC @ SAS,SAS,203084,Harrison Barnes,pts,10.5,False,0.0768,0.1654,est,0.1456
 401910102,LAC @ SAS,SAS,203084,Harrison Barnes,reb,0.5,False,0.8097,,model only,0.8097
 401910102,LAC @ SAS,SAS,203084,Harrison Barnes,reb,1.5,False,0.5488,,model only,0.5488
 401910102,LAC @ SAS,SAS,203084,Harrison Barnes,reb,2.5,False,0.3176,,model only,0.3176
@@ -62,15 +62,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,203084,Harrison Barnes,ra,4.5,False,0.2368,,model only,0.2368
 401910102,LAC @ SAS,SAS,203084,Harrison Barnes,ra,5.5,False,0.1393,,model only,0.1393
 401910102,LAC @ SAS,SAS,203084,Harrison Barnes,ra,6.5,False,0.0774,,model only,0.0774
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,1.5,False,0.923,,model only,0.923
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,2.5,False,0.8327,,model only,0.8327
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,3.5,False,0.7166,,model only,0.7166
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,4.5,False,0.5913,,model only,0.5913
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,5.5,False,0.4728,,model only,0.4728
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,6.5,False,0.369,,model only,0.369
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,7.5,False,0.2781,,model only,0.2781
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,8.5,False,0.2047,,model only,0.2047
-401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,9.5,False,0.1494,,model only,0.1494
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,2.5,False,0.8327,0.8817,est,0.8707
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,3.5,False,0.7166,0.7911,est,0.7744
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,4.5,False,0.5913,0.6842,est,0.6634
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,5.5,False,0.4728,0.5732,est,0.5507
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,6.5,True,0.369,0.4669,book,0.445
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,7.5,False,0.2781,0.3658,est,0.3462
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,8.5,False,0.2047,0.2782,est,0.2618
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,9.5,False,0.1494,0.2082,est,0.195
+401910102,LAC @ SAS,SAS,1642868,Carter Bryant,pts,10.5,False,0.1059,0.1507,est,0.1406
 401910102,LAC @ SAS,SAS,1642868,Carter Bryant,reb,0.5,False,0.9493,,model only,0.9493
 401910102,LAC @ SAS,SAS,1642868,Carter Bryant,reb,1.5,False,0.831,,model only,0.831
 401910102,LAC @ SAS,SAS,1642868,Carter Bryant,reb,2.5,False,0.6576,,model only,0.6576
@@ -127,15 +127,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1642868,Carter Bryant,ra,6.5,False,0.2638,,model only,0.2638
 401910102,LAC @ SAS,SAS,1642868,Carter Bryant,ra,7.5,False,0.1749,,model only,0.1749
 401910102,LAC @ SAS,SAS,1642868,Carter Bryant,ra,8.5,False,0.1099,,model only,0.1099
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,15.5,False,0.7227,0.7224,est,0.7224
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,16.5,False,0.6725,0.6722,est,0.6723
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,17.5,False,0.6231,0.6227,est,0.6228
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,18.5,False,0.5718,0.5713,est,0.5714
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,19.5,True,0.5222,0.5218,book,0.5219
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,20.5,False,0.4764,0.476,est,0.4761
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,21.5,False,0.4305,0.4301,est,0.4302
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,22.5,False,0.3861,0.3857,est,0.3858
-401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,23.5,False,0.3433,0.3429,est,0.343
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,18.5,False,0.5718,0.6798,est,0.6556
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,19.5,False,0.5222,0.5007,book,0.5055
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,20.5,False,0.4764,0.5913,est,0.5656
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,21.5,False,0.4305,0.5217,book,0.5013
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,22.5,True,0.3861,0.5,book,0.4745
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,23.5,False,0.3433,0.4539,est,0.4291
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,24.5,False,0.3042,0.4101,est,0.3864
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,25.5,False,0.2679,0.3678,est,0.3454
+401910102,LAC @ SAS,SAS,1642264,Stephon Castle,pts,26.5,False,0.235,0.3282,est,0.3073
 401910102,LAC @ SAS,SAS,1642264,Stephon Castle,reb,2.5,False,0.9058,,model only,0.9058
 401910102,LAC @ SAS,SAS,1642264,Stephon Castle,reb,3.5,False,0.797,,model only,0.797
 401910102,LAC @ SAS,SAS,1642264,Stephon Castle,reb,4.5,False,0.6568,,model only,0.6568
@@ -196,15 +196,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1642264,Stephon Castle,ra,15.5,False,0.3458,,model only,0.3458
 401910102,LAC @ SAS,SAS,1642264,Stephon Castle,ra,16.5,False,0.2729,,model only,0.2729
 401910102,LAC @ SAS,SAS,1642264,Stephon Castle,ra,17.5,False,0.2121,,model only,0.2121
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,7.5,False,0.7546,0.7694,est,0.7661
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,8.5,False,0.6772,0.6948,est,0.6909
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,9.5,False,0.6002,0.6196,est,0.6152
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,10.5,False,0.5222,0.5426,est,0.538
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,11.5,True,0.4466,0.4669,book,0.4624
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,12.5,False,0.3718,0.3911,est,0.3867
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,13.5,False,0.3067,0.3243,est,0.3203
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,14.5,False,0.25,0.2657,est,0.2622
-401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,15.5,False,0.2006,0.214,est,0.211
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,7.5,False,0.7546,0.7947,est,0.7857
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,8.5,False,0.6772,0.7254,est,0.7146
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,9.5,False,0.6002,0.654,est,0.6419
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,10.5,False,0.5222,0.5792,est,0.5664
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,11.5,True,0.4466,0.504,book,0.4912
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,12.5,False,0.3718,0.427,est,0.4146
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,13.5,False,0.3067,0.3577,est,0.3462
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,14.5,False,0.25,0.2956,est,0.2854
+401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,pts,15.5,False,0.2006,0.2401,est,0.2312
 401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,reb,2.5,False,0.8686,,model only,0.8686
 401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,reb,3.5,False,0.7452,,model only,0.7452
 401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,reb,4.5,False,0.5915,,model only,0.5915
@@ -264,15 +264,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,ra,8.5,False,0.35,,model only,0.35
 401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,ra,9.5,False,0.2483,,model only,0.2483
 401910102,LAC @ SAS,SAS,1630577,Julian Champagnie,ra,10.5,False,0.1703,,model only,0.1703
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,4.5,False,0.9202,0.8235,est,0.8452
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,5.5,False,0.8721,0.7339,est,0.7649
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,6.5,False,0.8143,0.6394,est,0.6786
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,7.5,False,0.7495,0.5476,est,0.5928
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,8.5,True,0.6805,0.4628,book,0.5116
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,9.5,False,0.6051,0.3827,est,0.4325
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,10.5,False,0.5317,0.3147,est,0.3633
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,11.5,False,0.4643,0.2596,est,0.3054
-401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,12.5,False,0.3985,0.2114,est,0.2533
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,5.5,False,0.8721,0.8159,est,0.8285
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,6.5,False,0.8143,0.7402,est,0.7568
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,7.5,False,0.7495,0.6604,est,0.6804
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,8.5,False,0.6805,0.4628,book,0.5116
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,9.5,True,0.6051,0.499,book,0.5228
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,10.5,False,0.5317,0.4246,est,0.4486
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,11.5,False,0.4643,0.3603,est,0.3836
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,12.5,False,0.3985,0.301,est,0.3228
+401910102,LAC @ SAS,SAS,202699,Tobias Harris,pts,13.5,False,0.3392,0.2502,est,0.2701
 401910102,LAC @ SAS,SAS,202699,Tobias Harris,reb,1.5,False,0.9141,,model only,0.9141
 401910102,LAC @ SAS,SAS,202699,Tobias Harris,reb,2.5,False,0.7951,,model only,0.7951
 401910102,LAC @ SAS,SAS,202699,Tobias Harris,reb,3.5,False,0.6468,,model only,0.6468
@@ -332,7 +332,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,202699,Tobias Harris,ra,9.5,False,0.1633,,model only,0.1633
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,2.5,False,0.6917,0.8834,est,0.8404
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,3.5,False,0.5446,0.8016,est,0.744
-401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,4.5,False,0.4165,0.7068,est,0.6417
+401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,4.5,False,0.4165,0.5438,book,0.5153
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,5.5,False,0.3057,0.5979,est,0.5325
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,6.5,True,0.2183,0.4854,book,0.4256
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,pts,7.5,False,0.1499,0.3732,est,0.3232
@@ -394,14 +394,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,ra,7.5,False,0.3028,,model only,0.3028
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,ra,8.5,False,0.2215,,model only,0.2215
 401910102,LAC @ SAS,SAS,1628436,Luke Kornet,ra,9.5,False,0.1571,,model only,0.1571
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,0.5,False,0.9167,,model only,0.9167
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,1.5,False,0.7873,,model only,0.7873
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,2.5,False,0.64,,model only,0.64
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,3.5,False,0.4975,,model only,0.4975
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,4.5,False,0.3628,,model only,0.3628
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,5.5,False,0.2605,,model only,0.2605
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,6.5,False,0.1785,,model only,0.1785
-401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,7.5,False,0.1206,,model only,0.1206
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,1.5,False,0.7873,0.902,est,0.8763
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,2.5,False,0.64,0.8155,est,0.7762
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,3.5,False,0.4975,0.7111,est,0.6633
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,4.5,False,0.3628,0.5861,est,0.5361
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,5.5,True,0.2605,0.4669,book,0.4207
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,6.5,False,0.1785,0.3508,est,0.3122
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,7.5,False,0.1206,0.2543,est,0.2243
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,8.5,False,0.0805,0.1789,est,0.1568
+401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,pts,9.5,False,0.0524,0.1208,est,0.1055
 401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,reb,0.5,False,0.7762,,model only,0.7762
 401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,reb,1.5,False,0.5061,,model only,0.5061
 401910102,LAC @ SAS,SAS,1629162,Jordan McLaughlin,reb,2.5,False,0.2864,,model only,0.2864
@@ -463,8 +464,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,12.5,False,0.5938,0.6365,est,0.6269
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,13.5,False,0.5264,0.5711,est,0.5611
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,14.5,True,0.4611,0.5062,book,0.4961
-401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,15.5,False,0.4025,0.4466,est,0.4367
-401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,16.5,False,0.3445,0.3864,est,0.377
+401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,15.5,False,0.4025,0.4929,book,0.4726
+401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,16.5,False,0.3445,0.4857,book,0.4541
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,17.5,False,0.2942,0.3331,est,0.3244
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,pts,18.5,False,0.2467,0.2818,est,0.274
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,reb,1.5,False,0.9137,,model only,0.9137
@@ -527,15 +528,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,ra,9.5,False,0.3025,,model only,0.3025
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,ra,10.5,False,0.2115,,model only,0.2115
 401910102,LAC @ SAS,SAS,1630170,Devin Vassell,ra,11.5,False,0.143,,model only,0.143
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,27.5,False,0.71,0.6256,est,0.6445
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,28.5,False,0.6804,0.5924,est,0.6121
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,29.5,False,0.6511,0.5601,est,0.5805
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,30.5,False,0.6183,0.525,est,0.5459
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,31.5,True,0.5863,0.4917,book,0.5129
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,32.5,False,0.5543,0.4591,est,0.4805
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,33.5,False,0.5222,0.4272,est,0.4485
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,34.5,False,0.4931,0.399,est,0.4201
-401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,35.5,False,0.4639,0.3713,est,0.3921
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,27.5,False,0.71,0.627,est,0.6456
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,28.5,False,0.6804,0.5938,est,0.6132
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,29.5,False,0.6511,0.5616,est,0.5816
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,30.5,False,0.6183,0.5265,est,0.5471
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,31.5,True,0.5863,0.4932,book,0.5141
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,32.5,False,0.5543,0.4606,est,0.4816
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,33.5,False,0.5222,0.4287,est,0.4496
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,34.5,False,0.4931,0.4004,est,0.4212
+401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,pts,35.5,False,0.4639,0.3727,est,0.3932
 401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,reb,9.5,False,0.7683,,model only,0.7683
 401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,reb,10.5,False,0.6824,,model only,0.6824
 401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,reb,11.5,False,0.5893,,model only,0.5893
@@ -597,15 +598,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,ra,18.5,False,0.3557,,model only,0.3557
 401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,ra,19.5,False,0.2882,,model only,0.2882
 401910102,LAC @ SAS,SAS,1641705,Victor Wembanyama,ra,20.5,False,0.2274,,model only,0.2274
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,0.5,False,0.967,,model only,0.967
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,1.5,False,0.8874,,model only,0.8874
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,2.5,False,0.7691,,model only,0.7691
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,3.5,False,0.6261,,model only,0.6261
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,4.5,False,0.4912,,model only,0.4912
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,5.5,False,0.3627,,model only,0.3627
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,6.5,False,0.2625,,model only,0.2625
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,7.5,False,0.1828,,model only,0.1828
-401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,8.5,False,0.1263,,model only,0.1263
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,0.5,False,0.967,0.9719,est,0.9708
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,1.5,False,0.8874,0.9031,est,0.8995
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,2.5,False,0.7691,0.7975,est,0.7911
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,3.5,False,0.6261,0.6645,est,0.6559
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,4.5,True,0.4912,0.5331,book,0.5237
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,5.5,False,0.3627,0.4023,est,0.3934
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,6.5,False,0.2625,0.2962,est,0.2886
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,7.5,False,0.1828,0.2091,est,0.2032
+401910102,LAC @ SAS,LAC,1627739,Kris Dunn,pts,8.5,False,0.1263,0.1459,est,0.1415
 401910102,LAC @ SAS,LAC,1627739,Kris Dunn,reb,0.5,False,0.9247,,model only,0.9247
 401910102,LAC @ SAS,LAC,1627739,Kris Dunn,reb,1.5,False,0.7591,,model only,0.7591
 401910102,LAC @ SAS,LAC,1627739,Kris Dunn,reb,2.5,False,0.5576,,model only,0.5576
@@ -663,15 +664,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1627739,Kris Dunn,ra,6.5,False,0.3561,,model only,0.3561
 401910102,LAC @ SAS,LAC,1627739,Kris Dunn,ra,7.5,False,0.2511,,model only,0.2511
 401910102,LAC @ SAS,LAC,1627739,Kris Dunn,ra,8.5,False,0.1692,,model only,0.1692
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,13.5,False,0.6926,0.7143,est,0.7094
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,14.5,False,0.64,0.6531,book,0.6502
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,15.5,False,0.5842,0.6093,est,0.6037
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,16.5,False,0.5316,0.5575,est,0.5517
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,17.5,True,0.4778,0.5039,book,0.4981
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,18.5,False,0.4279,0.4536,est,0.4479
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,15.5,False,0.5842,0.6498,est,0.6351
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,16.5,False,0.5316,0.5998,est,0.5845
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,17.5,False,0.4778,0.5039,book,0.4981
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,18.5,True,0.4279,0.4969,book,0.4814
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,19.5,False,0.3824,0.4099,book,0.4037
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,20.5,False,0.3381,0.3619,est,0.3566
-401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,21.5,False,0.2979,0.3202,est,0.3152
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,20.5,False,0.3381,0.4028,est,0.3884
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,21.5,False,0.2979,0.3591,est,0.3454
+401910102,LAC @ SAS,LAC,1629636,Darius Garland,pts,22.5,False,0.2598,0.3167,est,0.304
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,reb,0.5,False,0.8972,0.9054,est,0.9036
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,reb,1.5,False,0.6765,0.6963,est,0.6919
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,reb,2.5,True,0.431,0.4537,book,0.4486
@@ -731,15 +732,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,ra,9.5,False,0.3811,0.4164,est,0.4085
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,ra,10.5,False,0.2817,0.3124,est,0.3055
 401910102,LAC @ SAS,LAC,1629636,Darius Garland,ra,11.5,False,0.2016,0.2264,est,0.2208
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,8.5,False,0.7499,0.7548,est,0.7537
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,9.5,False,0.6822,0.6878,est,0.6865
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,10.5,False,0.6094,0.6155,est,0.6142
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,11.5,False,0.5366,0.5431,est,0.5416
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,12.5,True,0.4677,0.4742,book,0.4728
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,13.5,False,0.4054,0.4117,est,0.4103
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,14.5,False,0.3435,0.3494,est,0.3481
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,15.5,False,0.2895,0.2949,est,0.2937
-401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,16.5,False,0.2405,0.2453,est,0.2442
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,7.5,False,0.8139,0.8024,est,0.805
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,8.5,False,0.7499,0.7358,est,0.739
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,9.5,False,0.6822,0.666,est,0.6696
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,10.5,False,0.6094,0.5917,est,0.5956
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,11.5,True,0.5366,0.5182,book,0.5223
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,12.5,False,0.4677,0.4783,book,0.4759
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,13.5,False,0.4054,0.4797,book,0.4631
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,14.5,False,0.3435,0.327,est,0.3307
+401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,pts,15.5,False,0.2895,0.2746,est,0.2779
 401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,reb,2.5,False,0.8408,0.8464,book,0.8451
 401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,reb,3.5,False,0.6974,0.7357,book,0.7271
 401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,reb,4.5,False,0.5347,0.5972,book,0.5832
@@ -797,15 +798,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,ra,7.5,False,0.3419,,model only,0.3419
 401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,ra,8.5,False,0.2365,,model only,0.2365
 401910102,LAC @ SAS,LAC,1629060,Rui Hachimura,ra,9.5,False,0.1568,,model only,0.1568
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,15.5,False,0.6714,0.7075,est,0.6994
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,16.5,False,0.6212,0.6599,est,0.6512
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,15.5,False,0.6714,0.7084,est,0.7001
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,16.5,False,0.6212,0.6609,est,0.652
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,17.5,False,0.5684,0.6089,book,0.5998
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,18.5,False,0.5164,0.5583,est,0.5489
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,19.5,True,0.4649,0.5069,book,0.4975
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,20.5,False,0.4173,0.4587,est,0.4494
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,21.5,False,0.3703,0.4103,est,0.4013
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,22.5,False,0.3277,0.3658,est,0.3573
-401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,23.5,False,0.2844,0.3199,est,0.3119
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,18.5,False,0.5164,0.5593,est,0.5497
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,19.5,True,0.4649,0.508,book,0.4983
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,20.5,False,0.4173,0.4888,book,0.4728
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,21.5,False,0.3703,0.4113,est,0.4021
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,22.5,False,0.3277,0.3669,est,0.3581
+401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,pts,23.5,False,0.2844,0.3208,est,0.3127
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,reb,2.5,False,0.8899,0.8843,book,0.8856
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,reb,3.5,False,0.7711,0.7979,book,0.7919
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,reb,4.5,False,0.621,0.6778,book,0.6651
@@ -865,15 +866,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,ra,10.5,False,0.4011,0.4396,est,0.431
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,ra,11.5,False,0.3075,0.3421,est,0.3344
 401910102,LAC @ SAS,LAC,1627742,Brandon Ingram,ra,12.5,False,0.2267,0.2556,est,0.2492
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,2.5,False,0.7882,0.866,est,0.8486
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,3.5,False,0.6854,0.7909,est,0.7672
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,4.5,False,0.5749,0.7013,est,0.673
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,5.5,False,0.4725,0.6086,est,0.5781
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,6.5,True,0.3773,0.5126,book,0.4823
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,7.5,False,0.3035,0.4307,est,0.4022
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,8.5,False,0.2371,0.3505,est,0.3251
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,9.5,False,0.1837,0.2809,est,0.2591
-401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,10.5,False,0.1382,0.2177,est,0.1999
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,3.5,False,0.6854,0.8276,est,0.7958
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,4.5,False,0.5749,0.7488,est,0.7098
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,5.5,False,0.4725,0.6637,est,0.6209
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,6.5,False,0.3773,0.5126,book,0.4823
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,7.5,True,0.3035,0.4899,book,0.4481
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,8.5,False,0.2371,0.4066,est,0.3686
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,9.5,False,0.1837,0.3315,est,0.2984
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,10.5,False,0.1382,0.2611,est,0.2336
+401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,pts,11.5,False,0.1022,0.2005,est,0.1785
 401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,reb,1.5,False,0.8038,0.901,est,0.8792
 401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,reb,2.5,False,0.653,0.8011,book,0.7679
 401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,reb,3.5,False,0.4971,0.6873,book,0.6447
@@ -929,15 +930,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,ra,5.5,False,0.3804,,model only,0.3804
 401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,ra,6.5,False,0.2773,,model only,0.2773
 401910102,LAC @ SAS,LAC,1630543,Isaiah Jackson,ra,7.5,False,0.1976,,model only,0.1976
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,4.5,False,0.8676,0.836,est,0.8431
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,5.5,False,0.7913,0.7467,est,0.7567
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,6.5,False,0.7058,0.6511,est,0.6633
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,7.5,False,0.6127,0.5516,est,0.5653
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,8.5,True,0.5266,0.4638,book,0.4779
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,9.5,False,0.4412,0.3804,est,0.394
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,10.5,False,0.3617,0.3058,est,0.3183
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,11.5,False,0.2896,0.2407,est,0.2517
-401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,12.5,False,0.2292,0.1878,est,0.197
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,4.5,False,0.8676,0.8452,est,0.8502
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,5.5,False,0.7913,0.7594,est,0.7665
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,6.5,False,0.7058,0.6664,est,0.6752
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,7.5,False,0.6127,0.5684,est,0.5783
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,8.5,True,0.5266,0.4808,book,0.4911
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,9.5,False,0.4412,0.3966,est,0.4066
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,10.5,False,0.3617,0.3205,est,0.3297
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,11.5,False,0.2896,0.2534,est,0.2615
+401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,pts,12.5,False,0.2292,0.1984,est,0.2053
 401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,reb,1.5,False,0.8812,0.8996,est,0.8954
 401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,reb,2.5,False,0.7339,0.7576,book,0.7523
 401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,reb,3.5,False,0.5562,0.5972,book,0.588
@@ -994,15 +995,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,ra,6.5,False,0.294,,model only,0.294
 401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,ra,7.5,False,0.1911,,model only,0.1911
 401910102,LAC @ SAS,LAC,1627884,Derrick Jones Jr.,ra,8.5,False,0.1179,,model only,0.1179
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,5.5,False,0.8548,0.7549,book,0.7773
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,6.5,False,0.7884,0.7415,est,0.752
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,6.5,False,0.7884,0.7929,est,0.7919
 401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,7.5,False,0.7167,0.6282,book,0.648
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,8.5,False,0.6379,0.5757,est,0.5896
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,9.5,True,0.5599,0.4948,book,0.5094
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,10.5,False,0.4859,0.4212,est,0.4357
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,8.5,False,0.6379,0.6442,est,0.6428
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,9.5,False,0.5599,0.5131,book,0.5236
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,10.5,True,0.4859,0.4927,book,0.4912
 401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,11.5,False,0.4169,0.3679,book,0.3789
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,12.5,False,0.3519,0.2948,est,0.3076
-401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,13.5,False,0.2965,0.245,est,0.2566
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,12.5,False,0.3519,0.3581,est,0.3567
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,13.5,False,0.2965,0.3022,est,0.301
+401910102,LAC @ SAS,LAC,201572,Brook Lopez,pts,14.5,False,0.2442,0.2199,book,0.2253
 401910102,LAC @ SAS,LAC,201572,Brook Lopez,reb,1.5,False,0.9074,0.926,est,0.9218
 401910102,LAC @ SAS,LAC,201572,Brook Lopez,reb,2.5,False,0.7813,0.8116,book,0.8048
 401910102,LAC @ SAS,LAC,201572,Brook Lopez,reb,3.5,False,0.6248,0.6806,book,0.6681
@@ -1122,15 +1123,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1642920,Kobe Sanders,ra,4.5,False,0.1963,,model only,0.1963
 401910102,LAC @ SAS,LAC,1642920,Kobe Sanders,ra,5.5,False,0.1103,,model only,0.1103
 401910102,LAC @ SAS,LAC,1642920,Kobe Sanders,ra,6.5,False,0.0578,,model only,0.0578
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,3.5,False,0.8076,0.8613,est,0.8493
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,4.5,False,0.7076,0.7818,est,0.7652
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,2.5,False,0.8908,0.9003,est,0.8982
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,3.5,False,0.8076,0.8229,est,0.8194
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,4.5,False,0.7076,0.7282,est,0.7236
 401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,5.5,False,0.5941,0.621,book,0.615
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,6.5,False,0.4847,0.582,est,0.5602
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,7.5,True,0.3829,0.4787,book,0.4572
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,8.5,False,0.2974,0.3852,est,0.3656
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,6.5,True,0.4847,0.5101,book,0.5044
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,7.5,False,0.3829,0.4787,book,0.4572
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,8.5,False,0.2974,0.3191,est,0.3142
 401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,9.5,False,0.2252,0.3234,book,0.3014
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,10.5,False,0.1678,0.2298,est,0.2159
-401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,11.5,False,0.1229,0.2241,book,0.2014
+401910102,LAC @ SAS,LAC,1629622,Max Strus,pts,10.5,False,0.1678,0.1825,est,0.1792
 401910102,LAC @ SAS,LAC,1629622,Max Strus,reb,0.5,False,0.9565,0.9659,est,0.9638
 401910102,LAC @ SAS,LAC,1629622,Max Strus,reb,1.5,False,0.8462,0.8763,est,0.8695
 401910102,LAC @ SAS,LAC,1629622,Max Strus,reb,2.5,False,0.6791,0.7207,book,0.7114
@@ -1188,15 +1189,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910102,LAC @ SAS,LAC,1629622,Max Strus,ra,7.5,False,0.2826,0.3487,est,0.3339
 401910102,LAC @ SAS,LAC,1629622,Max Strus,ra,8.5,False,0.1934,0.2458,est,0.2341
 401910102,LAC @ SAS,LAC,1629622,Max Strus,ra,9.5,False,0.1257,0.1635,est,0.1551
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,4.5,False,0.7947,0.8,est,0.7988
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,5.5,False,0.7151,0.7216,est,0.7202
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,6.5,False,0.6301,0.6376,est,0.6359
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,7.5,False,0.5464,0.5545,est,0.5527
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,8.5,True,0.4615,0.4696,book,0.4678
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,9.5,False,0.3891,0.3968,est,0.3951
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,10.5,False,0.3235,0.3306,est,0.329
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,11.5,False,0.2646,0.271,est,0.2696
-401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,12.5,False,0.2129,0.2184,est,0.2171
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,4.5,False,0.7947,0.8111,est,0.8074
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,5.5,False,0.7151,0.7357,est,0.731
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,6.5,False,0.6301,0.6539,est,0.6485
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,7.5,False,0.5464,0.5719,est,0.5662
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,8.5,True,0.4615,0.4873,book,0.4815
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,9.5,False,0.3891,0.4669,book,0.4495
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,10.5,False,0.3235,0.3465,est,0.3414
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,11.5,False,0.2646,0.2852,est,0.2806
+401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,pts,12.5,False,0.2129,0.2307,est,0.2267
 401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,reb,0.5,False,0.9024,0.9165,est,0.9133
 401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,reb,1.5,False,0.7188,0.7521,est,0.7446
 401910102,LAC @ SAS,LAC,905254165,Keaton Wagler,reb,2.5,True,0.5066,0.5492,book,0.5397
