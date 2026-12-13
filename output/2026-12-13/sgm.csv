@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 BOS @ BKN,Trey Murphy III pa under 19.5 + BOS win,2,0.5238,0.4026,2.48,2.61,2.46,-0.0113,1.038,2.10-2.50
 BOS @ BKN,Trey Murphy III pts under 16.5 + BOS win,2,0.526,0.4021,2.49,2.61,2.46,-0.0125,1.035,2.10-2.50
-BOS @ BKN,Jayson Tatum 27+ pts + BOS win,2,0.5047,0.397,2.52,2.65,2.46,-0.0251,1.032,2.10-2.50
-BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5835,0.4628,2.16,2.27,2.03,-0.0605,1.0,1.85-2.10
-BOS @ BKN,Jayson Tatum 42+ pra + Danny Wolf 5+ pa,2,0.583,0.4718,2.12,2.23,1.99,-0.0615,1.0,1.85-2.10
-BOS @ BKN,Day'Ron Sharpe 12+ ra + Danny Wolf 5+ pa,2,0.5648,0.4581,2.18,2.29,2.05,-0.062,1.005,1.85-2.10
-BOS @ BKN,BOS win + Jayson Tatum 20+ pts,2,0.6857,0.587,1.7,1.79,1.59,-0.0668,1.016,1.50-1.65
-BOS @ BKN,BOS win + Jayson Tatum 2+ 3pm,2,0.6746,0.5726,1.75,1.83,1.62,-0.0733,1.006,1.50-1.65
-BOS @ BKN,BOS win + Danny Wolf 4+ reb,2,0.6574,0.5538,1.81,1.9,1.67,-0.0763,1.0,1.65-1.85
-BOS @ BKN,BOS win + Jayson Tatum 6+ reb,2,0.662,0.5556,1.8,1.89,1.66,-0.077,0.998,1.65-1.85
-BOS @ BKN,BOS win + Danny Wolf 10+ pr,2,0.6827,0.5617,1.78,1.87,1.64,-0.0791,0.99,1.50-1.65
-BOS @ BKN,BOS win + Mikel Brown Jr. 15+ pra,2,0.618,0.5287,1.89,1.99,1.7,-0.1,0.979,1.65-1.85
+BOS @ BKN,Jayson Tatum 27+ pts + BOS win,2,0.5047,0.3981,2.51,2.64,2.46,-0.0224,1.032,2.10-2.50
+BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5835,0.4646,2.15,2.26,2.03,-0.0578,1.0,1.85-2.10
+BOS @ BKN,Day'Ron Sharpe 12+ ra + Danny Wolf 5+ pa,2,0.5648,0.4585,2.18,2.29,2.05,-0.0621,1.005,1.85-2.10
+BOS @ BKN,Day'Ron Sharpe 13+ pa + Danny Wolf 5+ pa,2,0.5452,0.4509,2.22,2.33,2.07,-0.0653,1.007,1.85-2.10
+BOS @ BKN,BOS win + Jayson Tatum 20+ pts,2,0.6857,0.5876,1.7,1.79,1.59,-0.067,1.016,1.50-1.65
+BOS @ BKN,BOS win + Jayson Tatum 2+ 3pm,2,0.6746,0.574,1.74,1.83,1.61,-0.0739,1.006,1.50-1.65
+BOS @ BKN,BOS win + Danny Wolf 4+ reb,2,0.6574,0.5506,1.82,1.91,1.68,-0.0747,1.0,1.65-1.85
+BOS @ BKN,BOS win + Jayson Tatum 6+ reb,2,0.662,0.5558,1.8,1.89,1.66,-0.077,0.998,1.65-1.85
+BOS @ BKN,BOS win + Danny Wolf 10+ pr,2,0.6827,0.5609,1.78,1.87,1.64,-0.0787,0.99,1.50-1.65
+BOS @ BKN,BOS win + Day'Ron Sharpe 6+ reb,2,0.6379,0.5474,1.83,1.92,1.67,-0.084,0.998,1.65-1.85
 TOR @ OKC,Allen Graves 3pm under 1.5 + OKC win,2,0.4761,0.4195,2.38,2.5,2.35,-0.0137,1.024,2.10-2.50
 TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 5+ pa,2,0.5608,0.4145,2.41,2.53,2.34,-0.0282,1.004,2.10-2.50
 TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Jared McCain 10+ pa,2,0.54,0.4083,2.45,2.57,2.37,-0.0327,1.006,2.10-2.50
