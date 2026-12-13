@@ -1,14 +1,14 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ CHI,Kevin Durant 25+ pa + HOU win,2,0.4534,0.4201,2.38,2.5,2.38,-0.0007,1.044,2.10-2.50
-HOU @ CHI,Kevin Durant 30+ pra + HOU win,2,0.4584,0.4314,2.32,2.43,2.3,-0.006,1.042,2.10-2.50
-HOU @ CHI,HOU win + Kevin Durant 26+ pr,2,0.4411,0.4268,2.34,2.46,2.31,-0.0128,1.043,2.10-2.50
+HOU @ CHI,Kevin Durant 21+ pts + HOU win,2,0.4332,0.4154,2.41,2.53,2.45,0.0192,1.042,2.10-2.50
+HOU @ CHI,Jabari Smith Jr. 14+ pts + HOU win,2,0.4354,0.4227,2.37,2.48,2.39,0.0099,1.035,2.10-2.50
+HOU @ CHI,Buddy Hield pts under 12.5 + HOU win,2,0.4562,0.4334,2.31,2.42,2.32,0.0063,1.042,2.10-2.50
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.552,0.5042,1.98,2.08,1.94,-0.0238,1.017,1.85-2.10
-HOU @ CHI,Buddy Hield 3pm under 2.5 + Josh Giddey 10+ pr,2,0.6324,0.4653,2.15,2.26,2.07,-0.0355,0.996,1.85-2.10
+HOU @ CHI,Buddy Hield 3pm under 2.5 + Jabari Smith Jr. 10+ pr,2,0.642,0.4742,2.11,2.21,2.04,-0.0337,1.0,1.85-2.10
+HOU @ CHI,Buddy Hield 3pm under 2.5 + Josh Giddey 10+ pr,2,0.6324,0.4646,2.15,2.26,2.08,-0.0352,0.996,1.85-2.10
 HOU @ CHI,HOU win + Kevin Durant 20+ pa,2,0.5943,0.5972,1.67,1.76,1.59,-0.0483,1.023,1.50-1.65
 HOU @ CHI,HOU win + Jabari Smith Jr. 10+ pts,2,0.6031,0.6054,1.65,1.73,1.56,-0.0576,1.013,1.50-1.65
-HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6198,0.6221,1.61,1.69,1.51,-0.0596,1.011,1.50-1.65
+HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6198,0.6199,1.61,1.69,1.52,-0.0587,1.011,1.50-1.65
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6449,0.5183,1.93,2.03,1.81,-0.0623,1.002,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 20+ pa,2,0.5994,0.4798,2.08,2.19,1.95,-0.0626,1.0,1.85-2.10
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.671,0.5393,1.85,1.95,1.74,-0.064,1.0,1.65-1.85
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 15+ pts,2,0.626,0.5077,1.97,2.07,1.84,-0.0667,1.0,1.65-1.85
 LAC @ SAS,Luke Kornet pts under 7.5 + Brook Lopez 10+ pr,2,0.6313,0.4299,2.33,2.44,2.33,0.0008,1.0,2.10-2.50
@@ -23,15 +23,15 @@ LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.6149,1.63,1.71,1.53,-0.0572,
 LAC @ SAS,SAS win + Julian Champagnie 4+ reb,2,0.5543,0.5412,1.85,1.94,1.71,-0.0728,0.994,1.65-1.85
 LAC @ SAS,SAS win + Brook Lopez 10+ pr,2,0.5699,0.5414,1.85,1.94,1.71,-0.0762,0.982,1.65-1.85
 LAC @ SAS,SAS win + Max Strus 5+ pa,2,0.5931,0.5767,1.73,1.82,1.6,-0.0774,0.987,1.50-1.65
-NOP @ SAC,Precious Achiuwa pts under 11.5 + Saddiq Bey 15+ pra,2,0.5698,0.3954,2.53,2.66,2.48,-0.0188,0.996,2.10-2.50
-NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4491,2.23,2.34,2.18,-0.0221,1.027,2.10-2.50
-NOP @ SAC,Precious Achiuwa pr under 18.5 + Saddiq Bey 10+ pra,2,0.6752,0.4896,2.04,2.14,1.99,-0.0277,1.001,1.85-2.10
-NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.6351,0.458,2.18,2.29,2.12,-0.0314,0.995,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.647,0.4721,2.12,2.22,2.04,-0.0359,0.995,1.85-2.10
-NOP @ SAC,Precious Achiuwa pts under 11.5 + Saddiq Bey 1+ 3pm,2,0.6186,0.4668,2.14,2.25,2.06,-0.0397,1.001,1.85-2.10
-NOP @ SAC,Precious Achiuwa pts under 11.5 + Domantas Sabonis 10+ pa,2,0.6729,0.515,1.94,2.04,1.85,-0.048,0.997,1.65-1.85
-NOP @ SAC,Precious Achiuwa pts under 11.5 + Darius Acuff Jr. 1+ 3pm,2,0.6693,0.5154,1.94,2.04,1.85,-0.0485,0.998,1.65-1.85
-NOP @ SAC,NOP win + Saddiq Bey 1+ 3pm,2,0.5178,0.5179,1.93,2.03,1.8,-0.0653,1.009,1.65-1.85
-NOP @ SAC,Saddiq Bey 15+ pra + Domantas Sabonis 8+ reb,2,0.7236,0.6061,1.65,1.73,1.53,-0.0755,1.002,1.50-1.65
-NOP @ SAC,Saddiq Bey 15+ pra + De'Andre Hunter 15+ pra,2,0.7134,0.6001,1.67,1.75,1.54,-0.0775,1.001,1.50-1.65
-NOP @ SAC,Saddiq Bey 15+ pra + De'Andre Hunter 1+ 3pm,2,0.6971,0.5892,1.7,1.78,1.56,-0.0807,0.999,1.50-1.65
+NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4498,2.22,2.33,2.17,-0.0227,1.027,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.647,0.4673,2.14,2.25,2.07,-0.0318,0.995,1.85-2.10
+NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.6351,0.4588,2.18,2.29,2.11,-0.032,0.995,2.10-2.50
+NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6176,0.4556,2.19,2.3,2.12,-0.0342,1.001,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pr under 25.5 + Domantas Sabonis 15+ pr,2,0.6463,0.4833,2.07,2.17,1.99,-0.039,0.999,1.85-2.10
+NOP @ SAC,Michael Porter Jr. pra under 27.5 + Domantas Sabonis 15+ pr,2,0.6345,0.4746,2.11,2.21,2.02,-0.039,0.999,1.85-2.10
+NOP @ SAC,Michael Porter Jr. pts under 19.5 + Domantas Sabonis 10+ pa,2,0.6451,0.5088,1.97,2.06,1.85,-0.0586,0.998,1.65-1.85
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 8+ reb,2,0.6832,0.5423,1.84,1.94,1.74,-0.0589,1.001,1.65-1.85
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.7287,0.5809,1.72,1.81,1.62,-0.0592,1.002,1.50-1.65
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + De'Andre Hunter 1+ 3pm,2,0.6597,0.5282,1.89,1.99,1.78,-0.0621,1.0,1.65-1.85
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 10+ pa,2,0.7222,0.5825,1.72,1.8,1.61,-0.065,0.999,1.50-1.65
+NOP @ SAC,Saddiq Bey 15+ pra + Domantas Sabonis 20+ pr,2,0.6764,0.5652,1.77,1.86,1.64,-0.0734,1.003,1.50-1.65
