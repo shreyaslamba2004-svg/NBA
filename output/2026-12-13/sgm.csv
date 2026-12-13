@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ BKN,Trey Murphy III pa under 19.5 + BOS win,2,0.5238,0.4037,2.48,2.6,2.45,-0.0122,1.038,2.10-2.50
-BOS @ BKN,Trey Murphy III pts under 16.5 + BOS win,2,0.526,0.4043,2.47,2.6,2.44,-0.0143,1.035,2.10-2.50
+BOS @ BKN,Trey Murphy III pa under 19.5 + BOS win,2,0.5238,0.4026,2.48,2.61,2.46,-0.0113,1.038,2.10-2.50
+BOS @ BKN,Trey Murphy III pts under 16.5 + BOS win,2,0.526,0.4021,2.49,2.61,2.46,-0.0125,1.035,2.10-2.50
 BOS @ BKN,Jayson Tatum 27+ pts + BOS win,2,0.5047,0.397,2.52,2.65,2.46,-0.0251,1.032,2.10-2.50
-BOS @ BKN,Jayson Tatum 42+ pra + Danny Wolf 5+ pa,2,0.583,0.4722,2.12,2.22,1.99,-0.0616,1.0,1.85-2.10
-BOS @ BKN,Mikel Brown Jr. 6+ ra + Danny Wolf 10+ pr,2,0.5557,0.4518,2.21,2.32,2.07,-0.0628,1.005,1.85-2.10
-BOS @ BKN,Jayson Tatum 36+ pr + Danny Wolf 5+ pa,2,0.5606,0.4494,2.22,2.34,2.08,-0.0642,1.0,1.85-2.10
-BOS @ BKN,BOS win + Jayson Tatum 20+ pts,2,0.6857,0.5871,1.7,1.79,1.59,-0.0668,1.016,1.50-1.65
-BOS @ BKN,Mikel Brown Jr. 6+ ra + Danny Wolf 5+ pa,2,0.6155,0.5078,1.97,2.07,1.83,-0.07,1.002,1.65-1.85
+BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5835,0.4628,2.16,2.27,2.03,-0.0605,1.0,1.85-2.10
+BOS @ BKN,Jayson Tatum 42+ pra + Danny Wolf 5+ pa,2,0.583,0.4718,2.12,2.23,1.99,-0.0615,1.0,1.85-2.10
+BOS @ BKN,Day'Ron Sharpe 12+ ra + Danny Wolf 5+ pa,2,0.5648,0.4581,2.18,2.29,2.05,-0.062,1.005,1.85-2.10
+BOS @ BKN,BOS win + Jayson Tatum 20+ pts,2,0.6857,0.587,1.7,1.79,1.59,-0.0668,1.016,1.50-1.65
 BOS @ BKN,BOS win + Jayson Tatum 2+ 3pm,2,0.6746,0.5726,1.75,1.83,1.62,-0.0733,1.006,1.50-1.65
-BOS @ BKN,Mikel Brown Jr. 6+ ra + Day'Ron Sharpe 10+ pr,2,0.5967,0.5014,1.99,2.09,1.84,-0.075,1.002,1.65-1.85
 BOS @ BKN,BOS win + Danny Wolf 4+ reb,2,0.6574,0.5538,1.81,1.9,1.67,-0.0763,1.0,1.65-1.85
-BOS @ BKN,BOS win + Danny Wolf 10+ pr,2,0.6827,0.562,1.78,1.87,1.64,-0.0794,0.99,1.50-1.65
+BOS @ BKN,BOS win + Jayson Tatum 6+ reb,2,0.662,0.5556,1.8,1.89,1.66,-0.077,0.998,1.65-1.85
+BOS @ BKN,BOS win + Danny Wolf 10+ pr,2,0.6827,0.5617,1.78,1.87,1.64,-0.0791,0.99,1.50-1.65
+BOS @ BKN,BOS win + Mikel Brown Jr. 15+ pra,2,0.618,0.5287,1.89,1.99,1.7,-0.1,0.979,1.65-1.85
 TOR @ OKC,Allen Graves 3pm under 1.5 + OKC win,2,0.4761,0.4195,2.38,2.5,2.35,-0.0137,1.024,2.10-2.50
 TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 5+ pa,2,0.5608,0.4145,2.41,2.53,2.34,-0.0282,1.004,2.10-2.50
 TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Jared McCain 10+ pa,2,0.54,0.4083,2.45,2.57,2.37,-0.0327,1.006,2.10-2.50
@@ -59,15 +59,15 @@ LAC @ SAS,SAS win + Stephon Castle 1+ 3pm,2,0.6436,0.5934,1.69,1.77,1.55,-0.0792
 LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.5961,1.68,1.76,1.54,-0.0805,1.004,1.50-1.65
 LAC @ SAS,Devin Vassell 4+ reb + Darius Garland 10+ pts,2,0.5632,0.4964,2.01,2.12,1.85,-0.0824,1.004,1.65-1.85
 LAC @ SAS,SAS win + Darius Garland 1+ 3pm,2,0.6226,0.5895,1.7,1.78,1.53,-0.0974,0.992,1.50-1.65
-NOP @ SAC,Michael Porter Jr. pa under 22.5 + Saddiq Bey 15+ pra,2,0.5847,0.3955,2.53,2.65,2.5,-0.0113,0.993,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pra under 28.5 + Saddiq Bey 10+ pra,2,0.7024,0.4875,2.05,2.15,2.02,-0.0138,0.997,1.85-2.10
-NOP @ SAC,Michael Porter Jr. pts under 19.5 + Saddiq Bey 10+ pra,2,0.6764,0.4719,2.12,2.22,2.08,-0.0166,0.996,1.85-2.10
-NOP @ SAC,Michael Porter Jr. pr under 26.5 + Saddiq Bey 10+ pra,2,0.7084,0.5008,2.0,2.1,1.95,-0.0212,0.997,1.85-2.10
-NOP @ SAC,Michael Porter Jr. pra under 28.5 + Jalen Green 1+ 3pm,2,0.6064,0.4383,2.28,2.4,2.23,-0.0224,1.001,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pts under 19.5 + Jalen Green 1+ 3pm,2,0.5853,0.4252,2.35,2.47,2.3,-0.0231,1.002,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pr under 26.5 + Darius Acuff Jr. 15+ pr,2,0.7003,0.5219,1.92,2.01,1.85,-0.0353,0.999,1.65-1.85
-NOP @ SAC,Michael Porter Jr. pa under 22.5 + Darius Acuff Jr. 15+ pr,2,0.7008,0.5248,1.91,2.0,1.84,-0.0369,0.999,1.65-1.85
+NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.667,0.4671,2.14,2.25,2.1,-0.0179,0.996,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.6742,0.4787,2.09,2.19,2.04,-0.0238,0.996,1.85-2.10
+NOP @ SAC,Michael Porter Jr. pra under 27.5 + Jalen Green 1+ 3pm,2,0.5763,0.4202,2.38,2.5,2.32,-0.0258,1.001,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 1+ 3pm,2,0.6043,0.4368,2.29,2.4,2.23,-0.028,0.996,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pa under 21.5 + Saddiq Bey 10+ pra,2,0.6701,0.4822,2.07,2.18,2.01,-0.0286,0.997,1.85-2.10
+NOP @ SAC,Michael Porter Jr. pra under 27.5 + Domantas Sabonis 15+ pr,2,0.6518,0.4812,2.08,2.18,2.02,-0.0301,1.0,1.85-2.10
 NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Saddiq Bey 1+ 3pm,2,0.6696,0.5211,1.92,2.02,1.81,-0.0545,0.998,1.65-1.85
-NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + De'Andre Hunter 10+ pr,2,0.7295,0.5758,1.74,1.82,1.64,-0.0571,0.999,1.50-1.65
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + De'Andre Hunter 10+ pr,2,0.7295,0.5742,1.74,1.83,1.64,-0.0563,0.999,1.50-1.65
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + De'Andre Hunter 1+ 3pm,2,0.6494,0.5126,1.95,2.05,1.84,-0.0565,1.0,1.65-1.85
 NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Darius Acuff Jr. 15+ pr,2,0.7313,0.5811,1.72,1.81,1.62,-0.0577,1.001,1.50-1.65
 NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Darius Acuff Jr. 1+ 3pm,2,0.7219,0.5732,1.74,1.83,1.64,-0.0579,1.0,1.50-1.65
+NOP @ SAC,Michael Porter Jr. reb under 6.5 + De'Andre Hunter 10+ pr,2,0.6266,0.5111,1.96,2.05,1.82,-0.0685,1.0,1.65-1.85
