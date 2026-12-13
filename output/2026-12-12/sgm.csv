@@ -9,18 +9,18 @@ NYK @ MIA,Klay Thompson 3pm under 3.5 + Karl-Anthony Towns 8+ reb,2,0.6512,0.510
 NYK @ MIA,MIA win + OG Anunoby 10+ pr,2,0.4385,0.5088,1.97,2.06,1.84,-0.0613,0.996,1.65-1.85
 NYK @ MIA,Klay Thompson 3pm under 3.5 + Davion Mitchell 15+ pra,2,0.6824,0.539,1.86,1.95,1.74,-0.0623,0.994,1.65-1.85
 NYK @ MIA,Landry Shamet 1+ 3pm + Bam Adebayo 6+ reb + OG Anunoby 1+ 3pm,3,0.6826,0.574,1.74,1.83,1.5,-0.1377,1.003,1.50-1.65
-MIN @ PHX,Dillon Brooks 17+ pts + Dejounte Murray 10+ pa,2,0.4798,0.3986,2.51,2.63,2.49,-0.0085,1.016,2.10-2.50
-MIN @ PHX,Trey Lyles 10+ pts + Bones Hyland 2+ 3pm,2,0.4381,0.4013,2.49,2.62,2.47,-0.0095,1.013,2.10-2.50
+MIN @ PHX,Dillon Brooks 17+ pts + Dejounte Murray 10+ pa,2,0.4798,0.3974,2.52,2.64,2.5,-0.0075,1.016,2.10-2.50
+MIN @ PHX,Trey Lyles 10+ pts + Bones Hyland 2+ 3pm,2,0.4381,0.4011,2.49,2.62,2.47,-0.0093,1.013,2.10-2.50
 MIN @ PHX,Ayo Dosunmu 20+ pts + Dejounte Murray 10+ pr,2,0.4895,0.398,2.51,2.64,2.48,-0.0121,1.002,2.10-2.50
-MIN @ PHX,Ayo Dosunmu 20+ pts + Jonathan Kuminga 10+ pa,2,0.5446,0.4652,2.15,2.26,2.1,-0.0252,1.004,1.85-2.10
-MIN @ PHX,Bones Hyland 17+ pts + Ayo Dosunmu 20+ pra,2,0.5894,0.4638,2.16,2.26,2.09,-0.0308,1.006,1.85-2.10
-MIN @ PHX,Bones Hyland 17+ pts + Jonathan Kuminga 15+ pra,2,0.6223,0.4871,2.05,2.16,1.99,-0.0316,1.003,1.85-2.10
+MIN @ PHX,Bones Hyland 17+ pts + Jonathan Kuminga 15+ pra,2,0.6223,0.486,2.06,2.16,1.99,-0.0308,1.003,1.85-2.10
+MIN @ PHX,Bones Hyland 17+ pts + Ayo Dosunmu 15+ pr,2,0.6054,0.475,2.11,2.21,2.04,-0.0326,1.003,1.85-2.10
+MIN @ PHX,Bones Hyland 17+ pts + Ayo Dosunmu 10+ pts,2,0.6221,0.4904,2.04,2.14,1.97,-0.0333,1.004,1.85-2.10
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Jonathan Kuminga 15+ pr,2,0.6811,0.5229,1.91,2.01,1.82,-0.0509,0.998,1.65-1.85
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 20+ pra,2,0.6862,0.5338,1.87,1.97,1.78,-0.0524,1.001,1.65-1.85
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Jonathan Kuminga 15+ pra,2,0.7251,0.5611,1.78,1.87,1.69,-0.0525,0.999,1.65-1.85
-MIN @ PHX,Dejounte Murray 10+ pr + Ayo Dosunmu 15+ pts,2,0.6926,0.585,1.71,1.79,1.58,-0.0774,1.003,1.50-1.65
-MIN @ PHX,Dejounte Murray 10+ pa + Ayo Dosunmu 15+ pts,2,0.6894,0.5871,1.7,1.79,1.57,-0.081,1.002,1.50-1.65
-MIN @ PHX,Bones Hyland 2+ 3pm + Ayo Dosunmu 15+ pts,2,0.6869,0.5976,1.67,1.76,1.53,-0.0854,1.004,1.50-1.65
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 20+ pra,2,0.6862,0.5312,1.88,1.98,1.79,-0.0509,1.001,1.65-1.85
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 15+ pr,2,0.707,0.5484,1.82,1.91,1.73,-0.0513,1.001,1.65-1.85
+MIN @ PHX,Dejounte Murray 10+ pr + Bones Hyland 2+ 3pm + Ayo Dosunmu 15+ pr,3,0.6831,0.5413,1.85,1.94,1.63,-0.1183,1.006,1.50-1.65
+MIN @ PHX,Dejounte Murray 10+ pr + Bones Hyland 2+ 3pm + Jonathan Kuminga 15+ pra,3,0.7001,0.5522,1.81,1.9,1.59,-0.1192,1.004,1.50-1.65
+MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 15+ pr + Ayo Dosunmu 20+ pra,3,0.6947,0.5515,1.81,1.9,1.6,-0.1201,1.005,1.50-1.65
 DEN @ UTA,Keyonte George ast under 7.5 + DEN win,2,0.386,0.3981,2.51,2.64,2.45,-0.0255,1.039,2.10-2.50
 DEN @ UTA,game over 236.5 + Christian Braun 10+ pa,2,0.4065,0.408,2.45,2.57,2.35,-0.0395,1.043,2.10-2.50
 DEN @ UTA,DEN win + Christian Braun 10+ pa,2,0.498,0.5406,1.85,1.94,1.76,-0.0505,1.029,1.65-1.85
