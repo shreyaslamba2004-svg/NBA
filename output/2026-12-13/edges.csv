@@ -51,8 +51,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910102,LAC @ SAS,prop_blk,under,Luke Kornet,1628436.0,0.5,draftkings,150.0,2.5,0.5249,1.91,0.3738,0.3738,0.151,,0.3121,0.4077,0.0192,0.0032,True,True,True,,,
 401910101,HOU @ CHI,prop_ast,over,Josh Giddey,1630581.0,13.5,draftkings,1100.0,12.0,0.1093,9.15,0.0779,0.0779,0.0314,,0.3116,0.0849,0.019,0.0004,False,True,False,,,
 401910102,LAC @ SAS,prop_reb,over,Tobias Harris,202699.0,6.5,draftkings,476.0,5.76,0.2276,4.39,0.1623,0.1623,0.0653,,0.3109,0.1769,0.0189,0.001,False,False,False,Tobias Harris,0.0,0.2835
-401910100,DET @ IND,prop_ast,over,Andrew Nembhard,1629614.0,8.5,draftkings,244.0,3.44,0.3796,2.63,0.2717,0.2717,0.1079,,0.3057,0.2958,0.0177,0.0018,False,False,False,,,
 401910101,HOU @ CHI,prop_ast,over,Amen Thompson,1641708.0,4.5,draftkings,277.0,3.77,0.3464,2.89,0.2479,0.2479,0.0985,,0.3058,0.27,0.0177,0.0016,False,False,False,,,
+401910100,DET @ IND,prop_ast,over,Andrew Nembhard,1629614.0,8.5,draftkings,244.0,3.44,0.3796,2.63,0.2717,0.2717,0.1079,,0.3057,0.2958,0.0177,0.0018,False,False,False,,,
 401910100,DET @ IND,prop_pa,over,Kevin Huerter,1628989.0,13.5,draftkings,-107.0,1.93,0.6635,1.51,0.4831,0.4863,0.1772,,0.2836,0.526,0.0176,0.0047,True,True,True,,,
 401910101,HOU @ CHI,prop_stl,over,Alperen Sengun,1630578.0,1.5,draftkings,243.0,3.43,0.379,2.64,0.2725,0.2725,0.1066,,0.3001,0.2963,0.0164,0.0017,False,True,False,,,
 401910102,LAC @ SAS,prop_reb,over,Tobias Harris,202699.0,7.5,draftkings,800.0,9.0,0.1439,6.95,0.1038,0.1038,0.0401,,0.2954,0.1128,0.0154,0.0005,False,True,False,Tobias Harris,0.0,0.1841
@@ -68,10 +68,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910103,NOP @ SAC,prop_pr,under,Michael Porter Jr.,1629008.0,25.5,draftkings,-113.0,1.88,0.676,1.48,0.4958,0.4958,0.1802,,0.2742,0.5362,0.0107,0.003,True,True,True,,,
 401910101,HOU @ CHI,prop_ast,over,Kevin Durant,201142.0,4.5,draftkings,157.0,2.57,0.4929,2.03,0.3636,0.3636,0.1292,,0.2667,0.3926,0.009,0.0014,False,False,False,,,
 401910101,HOU @ CHI,prop_ast,over,Josh Giddey,1630581.0,12.5,draftkings,700.0,8.0,0.1584,6.31,0.1168,0.1168,0.0415,,0.2669,0.1261,0.009,0.0003,False,False,False,,,
-401910103,NOP @ SAC,prop_fg3m,under,Michael Porter Jr.,1629008.0,2.5,draftkings,133.0,2.33,0.5436,1.84,0.4011,0.4011,0.1425,,0.2667,0.433,0.009,0.0017,False,True,True,,,
 401910100,DET @ IND,prop_ast,over,Kevin Huerter,1628989.0,5.5,draftkings,509.0,6.09,0.2078,4.81,0.1535,0.1535,0.0543,,0.2653,0.1656,0.0087,0.0004,False,True,False,,,
 401910102,LAC @ SAS,moneyline,LAC,,,,tab,240.0,3.4,0.297,3.37,0.2827,0.2966,0.0003,4.03,0.0098,0.2966,0.0086,0.0009,False,True,True,Victor Wembanyama,0.3745,0.2673
-401910103,NOP @ SAC,prop_pts,under,Keegan Murray,1631099.0,13.5,draftkings,-113.0,1.88,0.6712,1.49,0.4958,0.4958,0.1754,,0.2651,0.5351,0.0086,0.0024,True,False,True,Keegan Murray,0.0,0.6734
 401910103,NOP @ SAC,prop_pra,under,Michael Porter Jr.,1629008.0,27.5,draftkings,-111.0,1.9,0.6652,1.5,0.4917,0.4917,0.1736,,0.2646,0.5305,0.0085,0.0024,True,True,True,,,
 401910100,DET @ IND,prop_reb,over,Duncan Robinson,1629130.0,4.5,draftkings,515.0,6.15,0.2054,4.87,0.152,0.152,0.0534,,0.2633,0.1639,0.0082,0.0004,False,False,False,,,
 401910100,DET @ IND,prop_pra,over,Kevin Huerter,1628989.0,17.5,draftkings,-108.0,1.93,0.6549,1.53,0.4853,0.4853,0.1696,,0.2613,0.5233,0.0078,0.0021,True,True,True,,,
@@ -86,10 +84,9 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910100,DET @ IND,prop_pa,over,Kevin Huerter,1628989.0,13.5,draftkings,-110.0,1.91,0.6635,1.51,0.4895,0.4863,0.1772,,0.2667,0.526,0.0042,0.0012,True,True,True,,,
 401910100,DET @ IND,prop_pr,over,Kevin Huerter,1628989.0,13.5,draftkings,-123.0,1.81,0.6811,1.47,0.5155,0.5164,0.1646,,0.2348,0.5533,0.0031,0.001,True,True,True,,,
 401910100,DET @ IND,prop_pr,under,Tolu Smith,1642449.0,13.5,draftkings,-105.0,1.95,0.6338,1.58,0.4787,0.4787,0.1551,,0.2375,0.5134,0.0024,0.0006,True,False,True,,,
+401910103,NOP @ SAC,prop_pts,under,Yves Missi,1642274.0,5.5,draftkings,-119.0,1.84,0.6715,1.49,0.5078,0.5078,0.1636,,0.2357,0.5445,0.002,0.0006,True,False,True,,,
 401910101,HOU @ CHI,moneyline,CHI,,,,pointsbetau,350.0,4.5,0.2722,3.67,0.2133,0.2226,0.0496,4.2,0.2249,0.2226,0.0015,0.0001,False,True,True,,,
 401910101,HOU @ CHI,moneyline,CHI,,,,tab,350.0,4.5,0.2722,3.67,0.2133,0.2226,0.0496,4.2,0.2249,0.2226,0.0015,0.0001,False,True,True,,,
-401910102,LAC @ SAS,prop_reb,over,Tobias Harris,202699.0,4.5,draftkings,155.0,2.55,0.4835,2.07,0.3665,0.3665,0.1169,,0.2328,0.3927,0.0014,0.0002,False,False,False,Tobias Harris,0.0,0.5547
 401910101,HOU @ CHI,prop_fg3m,under,Reed Sheppard,1642263.0,1.5,draftkings,125.0,2.25,0.5479,1.83,0.4154,0.4154,0.1325,,0.2327,0.445,0.0014,0.0003,False,True,True,,,
+401910102,LAC @ SAS,prop_reb,over,Tobias Harris,202699.0,4.5,draftkings,155.0,2.55,0.4835,2.07,0.3665,0.3665,0.1169,,0.2328,0.3927,0.0014,0.0002,False,False,False,Tobias Harris,0.0,0.5547
 401910102,LAC @ SAS,moneyline,LAC,,,,betfair_ex_au,237.5,3.38,0.297,3.37,0.2889,0.2966,0.0003,2.56,0.0024,0.2966,0.0012,0.0001,False,True,True,Victor Wembanyama,0.3745,0.2673
-401910103,NOP @ SAC,prop_pra,over,Saddiq Bey,1630180.0,29.5,draftkings,750.0,8.5,0.1447,6.91,0.11,0.11,0.0347,,0.2297,0.1177,0.0007,0.0,False,True,False,,,
-401910103,NOP @ SAC,prop_pa,over,Jeremiah Fears,1642847.0,34.5,draftkings,1900.0,20.0,0.0614,16.27,0.0467,0.0467,0.0147,,0.2289,0.05,0.0005,0.0,False,True,False,,,
