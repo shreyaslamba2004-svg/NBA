@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MIN @ PHX,MIN win + Jonathan Kuminga 20+ pra,2,0.3887,0.4147,2.41,2.53,2.4,-0.0038,1.036,2.10-2.50
-MIN @ PHX,Dillon Brooks 17+ pts + Dejounte Murray 10+ pa,2,0.4798,0.3978,2.51,2.64,2.49,-0.0079,1.016,2.10-2.50
-MIN @ PHX,Ayo Dosunmu 20+ pts + Trey Lyles 10+ pr,2,0.5138,0.4214,2.37,2.49,2.35,-0.008,1.009,2.10-2.50
-MIN @ PHX,MIN win + Ayo Dosunmu 15+ pa,2,0.4335,0.4725,2.12,2.22,2.06,-0.027,1.019,1.85-2.10
-MIN @ PHX,MIN win + Ayo Dosunmu 15+ pr,2,0.4316,0.4685,2.13,2.24,2.07,-0.0299,1.015,1.85-2.10
-MIN @ PHX,Bones Hyland 17+ pts + Ayo Dosunmu 15+ pa,2,0.607,0.4782,2.09,2.2,2.03,-0.0315,1.005,1.85-2.10
+MIN @ PHX,Dillon Brooks 17+ pts + Dejounte Murray 10+ pa,2,0.4798,0.3977,2.51,2.64,2.5,-0.0077,1.016,2.10-2.50
+MIN @ PHX,Ayo Dosunmu 20+ pts + Trey Lyles 10+ pr,2,0.5138,0.4222,2.37,2.49,2.35,-0.0087,1.009,2.10-2.50
+MIN @ PHX,MIN win + Ayo Dosunmu 15+ pr,2,0.4316,0.469,2.13,2.24,2.07,-0.0302,1.015,1.85-2.10
+MIN @ PHX,Bones Hyland 17+ pts + Ayo Dosunmu 15+ pr,2,0.6054,0.4755,2.1,2.21,2.03,-0.033,1.003,1.85-2.10
+MIN @ PHX,MIN -1.5 + Jonathan Kuminga 15+ pra,2,0.4121,0.4593,2.18,2.29,2.08,-0.0425,1.012,1.85-2.10
 MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 20+ pra,2,0.6862,0.5312,1.88,1.98,1.79,-0.0509,1.001,1.65-1.85
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 15+ pr,2,0.707,0.5484,1.82,1.91,1.73,-0.0513,1.001,1.65-1.85
-MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 15+ pa,2,0.707,0.5506,1.82,1.91,1.72,-0.0526,1.001,1.65-1.85
-MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 20+ pra,2,0.7029,0.587,1.7,1.79,1.57,-0.0762,1.001,1.50-1.65
-MIN @ PHX,Dejounte Murray 10+ pa + Jonathan Kuminga 20+ pra,2,0.6994,0.5894,1.7,1.78,1.56,-0.0802,0.999,1.50-1.65
-MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 4+ reb,2,0.725,0.6091,1.64,1.72,1.51,-0.0802,0.998,1.50-1.65
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 15+ pr,2,0.707,0.5489,1.82,1.91,1.73,-0.0517,1.001,1.65-1.85
+MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 20+ pra,2,0.7029,0.5868,1.7,1.79,1.57,-0.0761,1.001,1.50-1.65
+MIN @ PHX,Dejounte Murray 10+ pa + Jonathan Kuminga 20+ pra,2,0.6994,0.5892,1.7,1.78,1.56,-0.0801,0.999,1.50-1.65
+MIN @ PHX,Dejounte Murray 10+ pr + Jonathan Kuminga 4+ reb,2,0.725,0.6089,1.64,1.72,1.51,-0.0802,0.998,1.50-1.65
+MIN @ PHX,Collin Gillespie 3pm under 2.5 + Ayo Dosunmu 15+ pr + Jonathan Kuminga 15+ pra,3,0.673,0.4956,2.02,2.12,1.82,-0.0988,1.002,1.65-1.85
 DEN @ UTA,Jusuf Nurkic 7+ pts + Brice Sensabaugh 1+ 3pm,2,0.5766,0.4343,2.3,2.42,2.27,-0.0122,1.004,2.10-2.50
 DEN @ UTA,Jusuf Nurkic 7+ pts + Christian Braun 10+ pa,2,0.5841,0.4464,2.24,2.35,2.21,-0.0149,1.005,2.10-2.50
 DEN @ UTA,Jusuf Nurkic 7+ pts + DeMar DeRozan 10+ pra,2,0.561,0.4323,2.31,2.43,2.27,-0.0172,1.005,2.10-2.50
