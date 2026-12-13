@@ -1,10 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAC @ SAS,Tobias Harris 9+ pts + Brook Lopez 10+ pr,2,0.5639,0.4006,2.5,2.62,2.49,-0.002,1.006,2.10-2.50
-LAC @ SAS,Tobias Harris 9+ pts + Darius Garland 1+ 3pm,2,0.6094,0.4466,2.24,2.35,2.21,-0.0131,1.004,2.10-2.50
-LAC @ SAS,Tobias Harris 9+ pts + Darius Garland 10+ pts,2,0.6022,0.4406,2.27,2.38,2.24,-0.0131,1.004,2.10-2.50
-LAC @ SAS,Brook Lopez 10+ pts + Darius Garland 10+ pts,2,0.4979,0.4532,2.21,2.32,2.08,-0.058,1.009,1.85-2.10
-LAC @ SAS,Brook Lopez 10+ pts + Darius Garland 1+ 3pm,2,0.503,0.4586,2.18,2.29,2.05,-0.0596,1.008,1.85-2.10
-LAC @ SAS,Victor Wembanyama 32+ pts + Darius Garland 1+ 3pm,2,0.5242,0.448,2.23,2.34,2.08,-0.0694,1.003,1.85-2.10
+LAC @ SAS,Devin Vassell pts under 15.5 + Victor Wembanyama 1+ blk,2,0.5687,0.4785,2.09,2.19,2.04,-0.0222,0.997,1.85-2.10
+LAC @ SAS,Stephon Castle pts under 21.5 + Brook Lopez 10+ pr,2,0.4682,0.3962,2.52,2.65,2.47,-0.0226,0.998,2.10-2.50
+LAC @ SAS,Devin Vassell pts under 15.5 + Stephon Castle 1+ 3pm,2,0.5351,0.4492,2.23,2.34,2.17,-0.0232,0.995,2.10-2.50
+LAC @ SAS,Devin Vassell pts under 15.5 + Brook Lopez 10+ pr,2,0.4875,0.4035,2.48,2.6,2.42,-0.0237,0.991,2.10-2.50
+LAC @ SAS,Devin Vassell pts under 15.5 + Darius Garland 10+ pr,2,0.5593,0.4762,2.1,2.2,2.05,-0.0252,0.998,1.85-2.10
+LAC @ SAS,Devin Vassell pts under 15.5 + Brandon Ingram 10+ pts,2,0.5495,0.4704,2.13,2.23,2.07,-0.0254,0.999,1.85-2.10
+LAC @ SAS,Brook Lopez 10+ pr + Stephon Castle 1+ 3pm + Darius Garland 10+ pts,3,0.6555,0.5649,1.77,1.86,1.52,-0.1435,1.004,1.50-1.65
+LAC @ SAS,Brook Lopez 10+ pr + Stephon Castle 1+ 3pm + Max Strus 5+ pa,3,0.6376,0.5488,1.82,1.91,1.56,-0.1437,1.003,1.50-1.65
+LAC @ SAS,Brook Lopez 10+ pr + Max Strus 5+ pa + Darius Garland 10+ pts,3,0.6266,0.5479,1.83,1.92,1.56,-0.1451,1.006,1.50-1.65
 NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4521,2.21,2.32,2.16,-0.0244,1.027,2.10-2.50
 NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6176,0.4565,2.19,2.3,2.11,-0.0347,1.001,2.10-2.50
 NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.6351,0.4627,2.16,2.27,2.09,-0.035,0.995,1.85-2.10
