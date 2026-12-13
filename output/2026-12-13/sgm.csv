@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Danny Wolf 5+ pa,2,0.5711,0.4337,2.31,2.42,2.22,-0.039,1.004,2.10-2.50
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Mikel Brown Jr. 10+ pa,2,0.5452,0.4247,2.35,2.47,2.25,-0.0441,1.007,2.10-2.50
-BOS @ BKN,Day'Ron Sharpe 12+ ra + Danny Wolf 10+ pr,2,0.5097,0.3975,2.52,2.64,2.4,-0.0456,1.008,2.10-2.50
-BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5835,0.466,2.15,2.25,2.02,-0.0589,1.0,1.85-2.10
-BOS @ BKN,Jayson Tatum 42+ pra + Danny Wolf 5+ pa,2,0.583,0.4715,2.12,2.23,2.0,-0.0593,1.0,1.85-2.10
-BOS @ BKN,Day'Ron Sharpe 21+ pra + Danny Wolf 5+ pa,2,0.5562,0.452,2.21,2.32,2.08,-0.0593,1.005,1.85-2.10
-BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 6+ reb,2,0.7113,0.6081,1.64,1.73,1.51,-0.0828,1.001,1.50-1.65
-BOS @ BKN,Danny Wolf 10+ pr + Mikel Brown Jr. 15+ pra,2,0.6779,0.591,1.69,1.78,1.54,-0.087,1.003,1.50-1.65
-BOS @ BKN,Jayson Tatum 6+ reb + Danny Wolf 4+ reb,2,0.6793,0.597,1.67,1.76,1.53,-0.0889,1.003,1.50-1.65
-BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 6+ reb + Julius Randle 4+ reb,3,0.6179,0.4963,2.02,2.12,1.77,-0.1229,1.005,1.65-1.85
-BOS @ BKN,Danny Wolf 10+ pr + Julius Randle 4+ reb + Mikel Brown Jr. 15+ pra,3,0.5904,0.4835,2.07,2.17,1.81,-0.1248,1.009,1.65-1.85
-BOS @ BKN,Danny Wolf 10+ pr + Julius Randle 4+ reb + Jayson Tatum 2+ 3pm,3,0.6256,0.5093,1.96,2.06,1.72,-0.1258,1.006,1.65-1.85
+BOS @ BKN,Trey Murphy III pts under 16.5 + BOS win,2,0.526,0.4021,2.49,2.61,2.46,-0.0125,1.035,2.10-2.50
+BOS @ BKN,BOS win + Trey Murphy III 3pm under 2.5,2,0.4986,0.4023,2.49,2.61,2.4,-0.0329,1.033,2.10-2.50
+BOS @ BKN,BOS win + Jayson Tatum 25+ pts,2,0.5608,0.4538,2.2,2.31,2.12,-0.0376,1.029,2.10-2.50
+BOS @ BKN,Noah Clowney 10+ pr + Day'Ron Sharpe 10+ pa,2,0.596,0.4817,2.08,2.18,1.95,-0.0604,1.007,1.85-2.10
+BOS @ BKN,Trey Murphy III pts under 16.5 + Noah Clowney 5+ pr,2,0.6162,0.4928,2.03,2.13,1.9,-0.0642,0.999,1.85-2.10
+BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5835,0.4684,2.13,2.24,2.0,-0.0645,1.0,1.85-2.10
+BOS @ BKN,Noah Clowney 10+ pr + Danny Wolf 10+ pr,2,0.6544,0.5327,1.88,1.97,1.75,-0.0662,1.003,1.65-1.85
+BOS @ BKN,Noah Clowney 1+ 3pm + Day'Ron Sharpe 10+ pa,2,0.6337,0.524,1.91,2.0,1.77,-0.0713,1.003,1.65-1.85
+BOS @ BKN,Noah Clowney 10+ pr + Danny Wolf 5+ pa,2,0.7247,0.5976,1.67,1.76,1.55,-0.073,1.0,1.50-1.65
+BOS @ BKN,BOS win + Noah Clowney 1+ 3pm,2,0.6444,0.5224,1.91,2.01,1.77,-0.0733,0.991,1.65-1.85
+BOS @ BKN,BOS win + Jayson Tatum 2+ 3pm,2,0.6746,0.5736,1.74,1.83,1.61,-0.0738,1.006,1.50-1.65
+BOS @ BKN,Day'Ron Sharpe 10+ pa + Danny Wolf 10+ pr,2,0.6739,0.5666,1.76,1.85,1.63,-0.0741,1.005,1.50-1.65
 TOR @ OKC,Allen Graves 3pm under 1.5 + OKC win,2,0.4761,0.4195,2.38,2.5,2.35,-0.0137,1.024,2.10-2.50
 TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 5+ pa,2,0.5608,0.4145,2.41,2.53,2.34,-0.0282,1.004,2.10-2.50
 TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Jared McCain 10+ pa,2,0.54,0.4083,2.45,2.57,2.37,-0.0327,1.006,2.10-2.50
@@ -23,9 +23,9 @@ TOR @ OKC,RJ Barrett 8+ ra + Immanuel Quickley 10+ pr,2,0.6689,0.5321,1.88,1.97,
 TOR @ OKC,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 5+ pa,2,0.7419,0.5865,1.71,1.79,1.6,-0.0601,0.998,1.50-1.65
 TOR @ OKC,Allen Graves 3pm under 1.5 + Jared McCain 1+ 3pm,2,0.7108,0.5721,1.75,1.84,1.64,-0.0625,1.001,1.50-1.65
 TOR @ OKC,Allen Graves 3pm under 1.5 + Jakob Poeltl 5+ pa,2,0.7401,0.5957,1.68,1.76,1.57,-0.0648,0.999,1.50-1.65
+DET @ IND,DET +1.5 + Kevin Huerter 10+ pa,2,0.4962,0.3987,2.51,2.63,2.43,-0.0299,1.025,2.10-2.50
 DET @ IND,Daniss Jenkins 8+ ra + Kevin Huerter 10+ pa,2,0.5878,0.4323,2.31,2.43,2.24,-0.0303,1.006,2.10-2.50
 DET @ IND,Kevin Huerter 14+ pa + Duncan Robinson 10+ pts,2,0.54,0.4125,2.42,2.55,2.35,-0.0315,1.012,2.10-2.50
-DET @ IND,Kevin Huerter 14+ pa + Daniss Jenkins 10+ pts,2,0.5763,0.4431,2.26,2.37,2.18,-0.0327,1.013,2.10-2.50
 DET @ IND,Kevin Huerter 10+ pts + Daniss Jenkins 10+ pts,2,0.6005,0.4623,2.16,2.27,2.08,-0.0383,1.01,1.85-2.10
 DET @ IND,Kevin Huerter 14+ pr + Andrew Nembhard 4+ ast,2,0.6162,0.4646,2.15,2.26,2.07,-0.0385,1.003,1.85-2.10
 DET @ IND,Kevin Huerter 10+ pts + Andrew Nembhard 4+ ast,2,0.6229,0.4677,2.14,2.25,2.06,-0.0388,1.001,1.85-2.10
