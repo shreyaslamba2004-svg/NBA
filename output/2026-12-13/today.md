@@ -1,6 +1,6 @@
 # NBA model · Sun 13 Dec 2026 (US date)
 
-Updated **Mon 14 Dec, 07:59 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-13/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 14 Dec, 08:09 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-13/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -38,9 +38,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Huerter PRA over 24.5 (25+) | DET @ IND | draftkings | 5.91 | 5.36 | 3.52 | 28.4% | 15.8% | 18.6% | +10.2% | +68.0% | 0.5% |
 | Kevin Huerter PA over 19.5 (20+) | DET @ IND | draftkings | 5.48 | 4.99 | 3.29 | 30.3% | 17.1% | 20.0% | +9.8% | +66.3% | 0.5% |
 | Pascal Siakam PA over 39.5 (40+) | DET @ IND | draftkings | 16.60 | 15.22 | 10.19 | 9.8% | 5.6% | 6.6% | +9.0% | +62.9% | 0.1% |
-| Kevin Durant AST over 7.5 (8+) | HOU @ CHI | draftkings | 13.00 | 12.00 | 8.14 | 12.3% | 7.2% | 8.3% | +8.3% | +59.8% | 0.2% |
 | Reed Sheppard STL over 2.5 (3+) | HOU @ CHI | draftkings | 10.00 | 9.25 | 6.30 | 15.9% | 9.3% | 10.8% | +8.1% | +58.8% | 0.2% |
 | Amen Thompson STL over 2.5 (3+) | HOU @ CHI | draftkings | 7.20 | 6.68 | 4.57 | 21.9% | 13.0% | 15.0% | +7.8% | +57.5% | 0.3% |
+| Kevin Durant AST over 7.5 (8+) | HOU @ CHI | draftkings | 12.80 | 11.88 | 8.14 | 12.3% | 7.3% | 8.4% | +7.8% | +57.3% | 0.2% |
 | Andrew Nembhard AST over 13.5 (14+) | DET @ IND | draftkings | 28.00 | 26.18 | 18.20 | 5.5% | 3.3% | 3.8% | +7.0% | +53.8% | 0.1% |
 | Kevin Huerter PTS over 14.5 (15+) | DET @ IND | draftkings | 4.29 | 4.03 | 2.83 | 35.3% | 21.8% | 24.8% | +6.4% | +51.4% | 0.5% |
 | Andrew Nembhard AST over 9.5 (10+) | DET @ IND | draftkings | 5.27 | 4.99 | 3.57 | 28.0% | 17.7% | 20.0% | +5.5% | +47.4% | 0.3% |
