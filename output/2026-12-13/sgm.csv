@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ BKN,Trey Murphy III pa under 19.5 + BOS win,2,0.5008,0.4039,2.48,2.6,2.45,-0.0118,1.039,2.10-2.50
-BOS @ BKN,Trey Murphy III pts under 16.5 + BOS win,2,0.5039,0.4071,2.46,2.58,2.42,-0.0146,1.037,2.10-2.50
-BOS @ BKN,Jayson Tatum 37+ pr + BOS win,2,0.4839,0.3949,2.53,2.66,2.49,-0.0153,1.04,2.10-2.50
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Noah Clowney 5+ pr,2,0.5845,0.4531,2.21,2.32,2.09,-0.0509,1.001,1.85-2.10
-BOS @ BKN,Sam Hauser 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.5929,0.467,2.14,2.25,2.02,-0.0584,1.0,1.85-2.10
-BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5855,0.4679,2.14,2.24,2.01,-0.0589,1.0,1.85-2.10
-BOS @ BKN,BOS win + Jayson Tatum 2+ 3pm,2,0.6512,0.5631,1.78,1.86,1.67,-0.0616,1.01,1.65-1.85
-BOS @ BKN,BOS win + Derrick White 15+ pr,2,0.6482,0.5692,1.76,1.84,1.64,-0.0637,1.013,1.50-1.65
+BOS @ BKN,Sam Hauser pts under 9.5 + Jayson Tatum 6+ reb,2,0.4359,0.3955,2.53,2.65,2.47,-0.0229,0.997,2.10-2.50
+BOS @ BKN,Sam Hauser pts under 9.5 + Noah Clowney 10+ pra,2,0.4331,0.391,2.56,2.69,2.5,-0.024,0.994,2.10-2.50
+BOS @ BKN,Sam Hauser pts under 9.5 + Danny Wolf 5+ pa,2,0.5038,0.4657,2.15,2.25,2.09,-0.0258,1.0,1.85-2.10
+BOS @ BKN,Sam Hauser pts under 9.5 + Danny Wolf 10+ pr,2,0.4547,0.415,2.41,2.53,2.35,-0.0268,0.995,2.10-2.50
+BOS @ BKN,Sam Hauser pts under 9.5 + Noah Clowney 5+ pr,2,0.5144,0.4795,2.09,2.19,2.02,-0.0292,0.999,1.85-2.10
+BOS @ BKN,Jayson Tatum 28+ pts + Danny Wolf 5+ pa,2,0.5938,0.4726,2.12,2.22,2.04,-0.0374,1.003,1.85-2.10
 BOS @ BKN,Sam Hauser 3pm under 2.5 + Danny Wolf 5+ pa,2,0.6721,0.5351,1.87,1.96,1.75,-0.0639,0.997,1.65-1.85
 BOS @ BKN,Sam Hauser 3pm under 2.5 + Noah Clowney 5+ pr,2,0.6872,0.5517,1.81,1.9,1.69,-0.0657,0.998,1.65-1.85
 BOS @ BKN,Noah Clowney 10+ pra + Jayson Tatum 6+ reb,2,0.6835,0.5712,1.75,1.84,1.62,-0.076,1.001,1.50-1.65
 BOS @ BKN,Noah Clowney 10+ pra + Danny Wolf 10+ pr,2,0.7156,0.6015,1.66,1.75,1.54,-0.0762,1.003,1.50-1.65
-TOR @ OKC,Kenrich Williams 15+ pra + Jared McCain 10+ pts,2,0.5818,0.3993,2.5,2.63,2.48,-0.0078,1.003,2.10-2.50
-TOR @ OKC,Kenrich Williams 13+ pr + Jared McCain 10+ pts,2,0.6085,0.4197,2.38,2.5,2.36,-0.0085,1.004,2.10-2.50
-TOR @ OKC,Kenrich Williams 10+ pa + Jared McCain 10+ pts,2,0.5911,0.4118,2.43,2.55,2.4,-0.0116,1.005,2.10-2.50
-TOR @ OKC,Kenrich Williams 8+ pts + Jared McCain 10+ pa,2,0.6581,0.4731,2.11,2.22,2.06,-0.0247,1.002,1.85-2.10
-TOR @ OKC,OKC win + Jared McCain 10+ pts,2,0.5103,0.488,2.05,2.15,1.99,-0.0294,1.021,1.85-2.10
-TOR @ OKC,Kenrich Williams 10+ pra + OKC win,2,0.5318,0.5048,1.98,2.08,1.91,-0.0346,1.013,1.85-2.10
-TOR @ OKC,OKC win + Jared McCain 10+ pa,2,0.5365,0.5279,1.89,1.99,1.81,-0.0464,1.012,1.65-1.85
-TOR @ OKC,OKC win + Kenrich Williams 5+ pa,2,0.5534,0.543,1.84,1.93,1.75,-0.0484,1.009,1.65-1.85
-TOR @ OKC,OKC win + Ajay Mitchell 15+ pa,2,0.4918,0.5262,1.9,2.0,1.8,-0.0537,1.031,1.65-1.85
-TOR @ OKC,Kenrich Williams 1+ 3pm + Jared McCain 10+ pa,2,0.7606,0.6075,1.65,1.73,1.54,-0.0632,1.0,1.50-1.65
-TOR @ OKC,Kenrich Williams 1+ 3pm + Shai Gilgeous-Alexander 4+ ast,2,0.7293,0.5875,1.7,1.79,1.59,-0.0636,1.002,1.50-1.65
-TOR @ OKC,OKC win + Ajay Mitchell 15+ pra,2,0.5399,0.5693,1.76,1.84,1.64,-0.0683,1.011,1.50-1.65
+BOS @ BKN,Jayson Tatum 6+ reb + Danny Wolf 10+ pr,2,0.7178,0.6064,1.65,1.73,1.52,-0.0784,1.002,1.50-1.65
+BOS @ BKN,Sam Hauser 3pm under 2.5 + Danny Wolf 5+ pa + Jayson Tatum 4+ reb,3,0.6433,0.4842,2.07,2.17,1.84,-0.1101,0.998,1.65-1.85
+TOR @ OKC,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 10+ pra,2,0.5961,0.4098,2.44,2.56,2.43,-0.0028,1.002,2.10-2.50
+TOR @ OKC,RJ Barrett 8+ ra + Kenrich Williams 10+ pra,2,0.6874,0.4731,2.11,2.22,2.09,-0.0092,1.0,1.85-2.10
+TOR @ OKC,RJ Barrett 8+ ra + Jared McCain 10+ pts,2,0.6574,0.4589,2.18,2.29,2.16,-0.0094,1.005,2.10-2.50
+TOR @ OKC,Kenrich Williams 15+ pra + Jared McCain 10+ pts,2,0.5818,0.4021,2.49,2.61,2.46,-0.0102,1.003,2.10-2.50
+TOR @ OKC,Allen Graves 3pm under 1.5 + Kenrich Williams 10+ pra,2,0.6962,0.4828,2.07,2.17,2.04,-0.0163,0.999,1.85-2.10
+TOR @ OKC,RJ Barrett 8+ ra + Jared McCain 10+ pa,2,0.6967,0.4993,2.0,2.1,1.97,-0.0182,1.005,1.85-2.10
+TOR @ OKC,RJ Barrett 8+ ra + Ja'Kobe Walter 5+ pa,2,0.7288,0.5417,1.85,1.94,1.79,-0.0329,1.001,1.65-1.85
+TOR @ OKC,RJ Barrett 8+ ra + Immanuel Quickley 10+ pr,2,0.7165,0.5408,1.85,1.94,1.78,-0.0383,1.001,1.65-1.85
+TOR @ OKC,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 5+ pa,2,0.7386,0.5531,1.81,1.9,1.74,-0.0393,1.0,1.65-1.85
+TOR @ OKC,Kenrich Williams 10+ pra + Jared McCain 10+ pts + Ja'Kobe Walter 5+ pa,3,0.7704,0.5553,1.8,1.89,1.63,-0.0945,1.002,1.50-1.65
+TOR @ OKC,Kenrich Williams 10+ pra + Jared McCain 10+ pts + Immanuel Quickley 10+ pr,3,0.7583,0.5551,1.8,1.89,1.62,-0.0984,1.002,1.50-1.65
+TOR @ OKC,Kenrich Williams 5+ pa + Jared McCain 10+ pa + Shai Gilgeous-Alexander 4+ ast,3,0.778,0.5757,1.74,1.82,1.56,-0.1017,1.003,1.50-1.65
 DET @ IND,Daniss Jenkins 8+ ra + Kevin Huerter 10+ pa,2,0.5878,0.4316,2.32,2.43,2.25,-0.0298,1.006,2.10-2.50
 DET @ IND,Kevin Huerter 18+ pra + Duncan Robinson 10+ pts,2,0.5342,0.4009,2.49,2.62,2.42,-0.0305,1.012,2.10-2.50
 DET @ IND,Andrew Nembhard 6+ ast + Kevin Huerter 15+ pra,2,0.5591,0.4119,2.43,2.55,2.35,-0.0311,1.0,2.10-2.50
@@ -35,14 +35,14 @@ DET @ IND,Andrew Nembhard 1+ 3pm + Pascal Siakam 1+ 3pm,2,0.6711,0.583,1.72,1.8,
 DET @ IND,Ausar Thompson 15+ pr + Duncan Robinson 10+ pts,2,0.6634,0.582,1.72,1.8,1.57,-0.0855,1.007,1.50-1.65
 DET @ IND,Andrew Nembhard 1+ 3pm + Ausar Thompson 15+ pr,2,0.6679,0.5758,1.74,1.82,1.59,-0.0858,1.001,1.50-1.65
 DET @ IND,Kevin Huerter 10+ pa + Andrew Nembhard 4+ ast + Duncan Robinson 10+ pts,3,0.6385,0.492,2.03,2.13,1.81,-0.1097,1.007,1.65-1.85
-HOU @ CHI,Kevin Durant 24+ pa + HOU win,2,0.4877,0.4462,2.24,2.35,2.25,0.0058,1.039,2.10-2.50
-HOU @ CHI,Kevin Durant 30+ pra + HOU win,2,0.4547,0.4173,2.4,2.52,2.41,0.0056,1.038,2.10-2.50
-HOU @ CHI,HOU win + Kevin Durant 26+ pr,2,0.4382,0.4145,2.41,2.53,2.4,-0.0054,1.037,2.10-2.50
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.5552,0.5082,1.97,2.07,1.94,-0.0161,1.017,1.85-2.10
+HOU @ CHI,Kevin Durant 24+ pa + HOU win,2,0.4877,0.444,2.25,2.36,2.25,0.0008,1.039,2.10-2.50
+HOU @ CHI,Kevin Durant 30+ pra + HOU win,2,0.4547,0.4152,2.41,2.53,2.41,0.0006,1.038,2.10-2.50
+HOU @ CHI,HOU win + Kevin Durant 26+ pr,2,0.4382,0.4125,2.42,2.55,2.4,-0.0104,1.037,2.10-2.50
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.5552,0.5057,1.98,2.08,1.94,-0.021,1.017,1.85-2.10
 HOU @ CHI,Buddy Hield 3pm under 2.5 + Josh Giddey 10+ pr,2,0.6241,0.4652,2.15,2.26,2.07,-0.0385,0.998,1.85-2.10
-HOU @ CHI,HOU win + Amen Thompson 1+ stl,2,0.5643,0.5357,1.87,1.96,1.79,-0.0427,1.001,1.65-1.85
-HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6218,0.6178,1.62,1.7,1.54,-0.0468,1.013,1.50-1.65
-HOU @ CHI,HOU win + Reed Sheppard 1+ stl,2,0.4963,0.4687,2.13,2.24,2.03,-0.0495,0.993,1.85-2.10
+HOU @ CHI,HOU win + Amen Thompson 1+ stl,2,0.5643,0.533,1.88,1.97,1.79,-0.0474,1.001,1.65-1.85
+HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6218,0.6147,1.63,1.71,1.54,-0.0515,1.013,1.50-1.65
+HOU @ CHI,Kevin Durant 24+ pa + Jabari Smith Jr. 15+ pra,2,0.5824,0.4656,2.15,2.26,2.03,-0.0535,1.01,1.85-2.10
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.645,0.5177,1.93,2.03,1.81,-0.0642,1.0,1.65-1.85
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Jabari Smith Jr. 10+ pa,2,0.6663,0.5333,1.88,1.97,1.75,-0.0658,0.997,1.65-1.85
 HOU @ CHI,Amen Thompson 1+ stl + Jabari Smith Jr. 10+ pa,2,0.6912,0.5739,1.74,1.83,1.62,-0.0722,1.002,1.50-1.65
@@ -53,20 +53,21 @@ LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 1+ 3pm,2,0.6932,0.4673,2.14,
 LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pr,2,0.7265,0.491,2.04,2.14,2.04,0.0022,0.996,1.85-2.10
 LAC @ SAS,Luke Kornet pr under 14.5 + Stephon Castle 1+ 3pm,2,0.7042,0.4791,2.09,2.19,2.09,-0.0,0.999,1.85-2.10
 LAC @ SAS,Luke Kornet pts under 7.5 + Julian Champagnie 1+ 3pm,2,0.7126,0.4908,2.04,2.14,2.03,-0.0015,0.998,1.85-2.10
-LAC @ SAS,SAS win + Devin Vassell 15+ pr,2,0.5552,0.5185,1.93,2.02,1.79,-0.0728,1.015,1.65-1.85
 LAC @ SAS,Max Strus reb under 4.5 + Stephon Castle 1+ 3pm,2,0.6165,0.5122,1.95,2.05,1.81,-0.0746,1.0,1.65-1.85
-LAC @ SAS,SAS win + Stephon Castle 1+ 3pm,2,0.6436,0.5911,1.69,1.78,1.56,-0.0782,1.004,1.50-1.65
 LAC @ SAS,Max Strus reb under 4.5 + Devin Vassell 1+ 3pm,2,0.613,0.5136,1.95,2.04,1.79,-0.0797,0.997,1.65-1.85
-LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.5948,1.68,1.77,1.55,-0.0798,1.004,1.50-1.65
+LAC @ SAS,Keaton Wagler ast under 2.5 + Stephon Castle 1+ 3pm,2,0.6398,0.5403,1.85,1.94,1.7,-0.0807,0.999,1.65-1.85
 LAC @ SAS,Keaton Wagler ast under 2.5 + Devin Vassell 10+ pr,2,0.6693,0.5714,1.75,1.84,1.6,-0.083,1.0,1.50-1.65
+LAC @ SAS,Keaton Wagler ast under 2.5 + Devin Vassell 10+ pa,2,0.663,0.5707,1.75,1.84,1.6,-0.0852,1.0,1.50-1.65
+LAC @ SAS,Keaton Wagler ast under 2.5 + Julian Champagnie 1+ 3pm,2,0.6559,0.5707,1.75,1.84,1.6,-0.0873,1.001,1.50-1.65
 NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.6742,0.4782,2.09,2.2,2.04,-0.0235,0.996,1.85-2.10
 NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.667,0.474,2.11,2.22,2.06,-0.0239,0.996,1.85-2.10
 NOP @ SAC,Michael Porter Jr. pts under 18.5 + Saddiq Bey 10+ pra,2,0.6346,0.4552,2.2,2.31,2.14,-0.0282,0.996,2.10-2.50
 NOP @ SAC,Michael Porter Jr. pr under 25.5 + Jalen Green 1+ 3pm,2,0.583,0.4309,2.32,2.44,2.25,-0.0308,1.002,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pra under 27.5 + Jalen Green 1+ 3pm,2,0.5763,0.4267,2.34,2.46,2.27,-0.032,1.001,2.10-2.50
+NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4786,0.4427,2.26,2.37,2.19,-0.0319,1.022,2.10-2.50
 NOP @ SAC,Michael Porter Jr. pa under 21.5 + Saddiq Bey 10+ pra,2,0.6701,0.4884,2.05,2.15,1.98,-0.0336,0.997,1.85-2.10
+NOP @ SAC,NOP win + Saddiq Bey 1+ 3pm,2,0.5186,0.5176,1.93,2.03,1.81,-0.0641,1.013,1.65-1.85
 NOP @ SAC,Michael Porter Jr. reb under 6.5 + De'Andre Hunter 10+ pr,2,0.6266,0.5104,1.96,2.06,1.83,-0.0679,1.0,1.65-1.85
 NOP @ SAC,Michael Porter Jr. reb under 6.5 + Darius Acuff Jr. 1+ 3pm,2,0.6199,0.5072,1.97,2.07,1.84,-0.0684,1.0,1.65-1.85
-NOP @ SAC,Michael Porter Jr. reb under 6.5 + Darius Acuff Jr. 15+ pr,2,0.6281,0.5151,1.94,2.04,1.81,-0.0685,1.001,1.65-1.85
+NOP @ SAC,NOP win + Jeremiah Fears 10+ pr,2,0.5553,0.5642,1.77,1.86,1.65,-0.0719,1.01,1.50-1.65
 NOP @ SAC,Saddiq Bey 15+ pra + De'Andre Hunter 1+ 3pm,2,0.6661,0.5676,1.76,1.85,1.62,-0.0818,1.0,1.50-1.65
-NOP @ SAC,Saddiq Bey 15+ pra + Darius Acuff Jr. 1+ 3pm + Jeremiah Fears 10+ pr,3,0.691,0.576,1.74,1.82,1.5,-0.1347,1.002,1.50-1.65
+NOP @ SAC,NOP win + Darius Acuff Jr. 1+ 3pm,2,0.5484,0.5566,1.8,1.89,1.65,-0.0844,0.996,1.50-1.65
