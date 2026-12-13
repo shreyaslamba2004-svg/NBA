@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+HOU @ CHI,Kevin Durant 21+ pts + HOU win,2,0.4096,0.4113,2.43,2.55,2.45,0.0092,1.049,2.10-2.50
 HOU @ CHI,Isaac Okoro pts under 8.5 + HOU win,2,0.399,0.4171,2.4,2.52,2.41,0.0052,1.047,2.10-2.50
-HOU @ CHI,Kevin Durant 21+ pts + HOU win,2,0.4096,0.4091,2.44,2.57,2.45,0.0038,1.049,2.10-2.50
 HOU @ CHI,Jabari Smith Jr. 14+ pts + HOU win,2,0.4154,0.4194,2.38,2.5,2.39,0.002,1.039,2.10-2.50
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.5506,0.5005,2.0,2.1,1.96,-0.0196,1.019,1.85-2.10
-HOU @ CHI,Jalen Smith 12+ pts + Josh Giddey 10+ pr,2,0.5948,0.4962,2.02,2.12,1.91,-0.0525,1.002,1.85-2.10
-HOU @ CHI,HOU win + Fred VanVleet 10+ pr,2,0.614,0.6265,1.6,1.68,1.5,-0.0594,1.015,1.50-1.65
-HOU @ CHI,Jabari Smith Jr. 14+ pts + Josh Giddey 10+ pr,2,0.5312,0.4747,2.11,2.21,1.98,-0.06,1.003,1.85-2.10
-HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6025,0.6169,1.62,1.7,1.52,-0.0611,1.015,1.50-1.65
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.6585,0.5245,1.91,2.0,1.79,-0.0623,0.999,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Jalen Smith 1+ 3pm,2,0.6388,0.5158,1.94,2.04,1.81,-0.0643,1.001,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Jalen Smith 4+ reb,2,0.6695,0.5406,1.85,1.94,1.73,-0.0648,1.001,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7152,0.5754,1.74,1.82,1.62,-0.0657,0.999,1.50-1.65
-LAC @ SAS,Luke Kornet pts under 7.5 + Brook Lopez 10+ pr,2,0.6313,0.4299,2.33,2.44,2.33,0.0008,1.0,2.10-2.50
-LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 1+ 3pm,2,0.6954,0.4717,2.12,2.23,2.12,-0.0007,0.997,2.10-2.50
-LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 1+ 3pm,2,0.6932,0.4725,2.12,2.22,2.11,-0.0026,0.996,2.10-2.50
-LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pr,2,0.7265,0.4988,2.0,2.1,1.99,-0.005,0.996,1.85-2.10
-LAC @ SAS,Luke Kornet pts under 7.5 + Julian Champagnie 1+ 3pm,2,0.7126,0.4968,2.01,2.11,2.0,-0.0077,0.998,1.85-2.10
-LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 4+ ast,2,0.7156,0.4995,2.0,2.1,1.98,-0.0088,0.997,1.85-2.10
-LAC @ SAS,Luke Kornet pra under 16.5 + Stephon Castle 4+ ast,2,0.7199,0.5276,1.9,1.99,1.84,-0.0283,0.999,1.65-1.85
-LAC @ SAS,Luke Kornet pra under 16.5 + Devin Vassell 10+ pa,2,0.7221,0.5249,1.91,2.0,1.85,-0.0295,0.995,1.65-1.85
-LAC @ SAS,SAS win + Devin Vassell 15+ pr,2,0.5552,0.5349,1.87,1.96,1.78,-0.0494,1.015,1.65-1.85
-LAC @ SAS,SAS win + Stephon Castle 1+ 3pm,2,0.6436,0.609,1.64,1.72,1.55,-0.0544,1.004,1.50-1.65
-LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.6106,1.64,1.72,1.55,-0.0552,1.004,1.50-1.65
-LAC @ SAS,Brook Lopez 10+ pr + Devin Vassell 15+ pr,2,0.6454,0.5914,1.69,1.78,1.52,-0.1,1.004,1.50-1.65
+HOU @ CHI,Jalen Smith 12+ pts + Alperen Sengun 6+ reb,2,0.548,0.4583,2.18,2.29,2.07,-0.052,1.003,1.85-2.10
+HOU @ CHI,Jalen Smith 12+ pts + Josh Giddey 10+ pr,2,0.5948,0.4974,2.01,2.11,1.9,-0.0531,1.002,1.85-2.10
+HOU @ CHI,HOU win + Fred VanVleet 10+ pr,2,0.614,0.6221,1.61,1.69,1.52,-0.0573,1.015,1.50-1.65
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Jalen Smith 4+ reb,2,0.6695,0.5402,1.85,1.94,1.73,-0.0645,1.001,1.65-1.85
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.633,0.51,1.96,2.06,1.83,-0.0646,1.0,1.65-1.85
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ reb,2,0.6417,0.514,1.95,2.04,1.82,-0.0653,0.998,1.65-1.85
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7152,0.5768,1.73,1.82,1.62,-0.0664,0.999,1.50-1.65
+HOU @ CHI,HOU win + Tre Jones 10+ pr,2,0.5803,0.5852,1.71,1.79,1.57,-0.0835,0.986,1.50-1.65
+LAC @ SAS,Luke Kornet pts under 7.5 + Brook Lopez 10+ pr,2,0.6313,0.4229,2.36,2.48,2.38,0.0082,1.0,2.10-2.50
+LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 1+ 3pm,2,0.6932,0.4656,2.15,2.26,2.16,0.0043,0.996,2.10-2.50
+LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 1+ 3pm,2,0.6954,0.4683,2.14,2.24,2.14,0.0039,0.997,2.10-2.50
+LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pr,2,0.7265,0.4918,2.03,2.13,2.04,0.0016,0.996,1.85-2.10
+LAC @ SAS,Luke Kornet pts under 7.5 + Julian Champagnie 1+ 3pm,2,0.7126,0.4899,2.04,2.14,2.04,-0.0011,0.998,1.85-2.10
+LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 4+ ast,2,0.7156,0.492,2.03,2.13,2.03,-0.0018,0.997,1.85-2.10
+LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.6114,1.64,1.72,1.54,-0.0556,1.004,1.50-1.65
+LAC @ SAS,SAS win + Stephon Castle 1+ 3pm,2,0.6436,0.6142,1.63,1.71,1.54,-0.0569,1.004,1.50-1.65
+LAC @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pr,2,0.6512,0.5122,1.95,2.05,1.84,-0.0572,0.997,1.65-1.85
+LAC @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pa,2,0.6446,0.5104,1.96,2.06,1.84,-0.0596,0.997,1.65-1.85
+LAC @ SAS,Luke Kornet ra under 8.5 + Stephon Castle 4+ ast,2,0.6419,0.5128,1.95,2.05,1.83,-0.0596,0.999,1.65-1.85
+LAC @ SAS,SAS win + Max Strus 5+ pa,2,0.5931,0.5788,1.73,1.81,1.59,-0.0783,0.987,1.50-1.65
 NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4521,2.21,2.32,2.16,-0.0244,1.027,2.10-2.50
 NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6176,0.4565,2.19,2.3,2.11,-0.0347,1.001,2.10-2.50
 NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.6351,0.4627,2.16,2.27,2.09,-0.035,0.995,1.85-2.10
