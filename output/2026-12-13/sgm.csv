@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 10+ pr,2,0.536,0.4246,2.36,2.47,2.24,-0.0479,1.009,2.10-2.50
+BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 10+ pr,2,0.536,0.4267,2.34,2.46,2.23,-0.0495,1.009,2.10-2.50
 BOS @ BKN,Mikel Brown Jr. 4+ ast + Danny Wolf 5+ pa,2,0.5893,0.4709,2.12,2.23,2.01,-0.0546,1.004,1.85-2.10
 BOS @ BKN,Mikel Brown Jr. 4+ ast + Jayson Tatum 2+ 3pm,2,0.5135,0.4121,2.43,2.55,2.29,-0.0549,1.005,2.10-2.50
-BOS @ BKN,Day'Ron Sharpe 4+ ast + Danny Wolf 10+ pr,2,0.5112,0.4103,2.44,2.56,2.3,-0.056,1.002,2.10-2.50
+BOS @ BKN,Day'Ron Sharpe 4+ ast + Danny Wolf 10+ pr,2,0.5112,0.4124,2.42,2.55,2.29,-0.0576,1.002,2.10-2.50
 BOS @ BKN,Day'Ron Sharpe 4+ ast + Danny Wolf 5+ pa,2,0.5642,0.4568,2.19,2.3,2.06,-0.0591,1.002,1.85-2.10
-BOS @ BKN,Mikel Brown Jr. 4+ ast + Day'Ron Sharpe 10+ pr,2,0.5716,0.4624,2.16,2.27,2.03,-0.0609,1.001,1.85-2.10
+BOS @ BKN,Mikel Brown Jr. 4+ ast + Day'Ron Sharpe 10+ pr,2,0.5716,0.464,2.16,2.26,2.02,-0.062,1.001,1.85-2.10
 BOS @ BKN,Mikel Brown Jr. 6+ ra + Danny Wolf 5+ pa,2,0.6162,0.5092,1.96,2.06,1.83,-0.0691,1.003,1.65-1.85
-BOS @ BKN,Derrick White 3+ reb + Day'Ron Sharpe 10+ pr,2,0.6343,0.5224,1.91,2.01,1.78,-0.0701,1.003,1.65-1.85
-BOS @ BKN,Derrick White 3+ reb + Danny Wolf 5+ pa,2,0.6495,0.5283,1.89,1.99,1.76,-0.0704,0.999,1.65-1.85
-BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 2+ 3pm + Day'Ron Sharpe 10+ pr,3,0.662,0.5485,1.82,1.91,1.58,-0.134,1.002,1.50-1.65
-BOS @ BKN,Danny Wolf 5+ pa + Jayson Tatum 2+ 3pm + Julius Randle 4+ reb,3,0.6848,0.5715,1.75,1.84,1.51,-0.1348,1.004,1.50-1.65
-BOS @ BKN,Danny Wolf 10+ pr + Julius Randle 4+ reb + Mikel Brown Jr. 1+ 3pm,3,0.6817,0.5728,1.75,1.83,1.51,-0.1351,1.005,1.50-1.65
+BOS @ BKN,Derrick White 3+ reb + Danny Wolf 5+ pa,2,0.6495,0.5288,1.89,1.99,1.76,-0.0696,0.999,1.65-1.85
+BOS @ BKN,Derrick White 3+ reb + Day'Ron Sharpe 10+ pr,2,0.6343,0.5247,1.91,2.0,1.77,-0.0703,1.003,1.65-1.85
+BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 2+ 3pm + Day'Ron Sharpe 10+ pr,3,0.662,0.5532,1.81,1.9,1.56,-0.1364,1.002,1.50-1.65
+BOS @ BKN,Danny Wolf 10+ pr + Jayson Tatum 2+ 3pm + Mikel Brown Jr. 1+ 3pm,3,0.6502,0.5455,1.83,1.92,1.58,-0.1373,1.003,1.50-1.65
+BOS @ BKN,Danny Wolf 10+ pr + Mikel Brown Jr. 1+ 3pm + Jayson Tatum 20+ pts,3,0.6346,0.5426,1.84,1.94,1.58,-0.1422,1.003,1.50-1.65
 TOR @ OKC,Allen Graves 3pm under 1.5 + RJ Barrett 4+ reb,2,0.6245,0.448,2.23,2.34,2.17,-0.0264,1.001,2.10-2.50
 TOR @ OKC,RJ Barrett 5+ reb + Jared McCain 10+ pts,2,0.5529,0.4094,2.44,2.56,2.38,-0.0277,1.006,2.10-2.50
 TOR @ OKC,RJ Barrett 5+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5738,0.419,2.39,2.51,2.32,-0.0286,1.0,2.10-2.50
