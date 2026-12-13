@@ -47,18 +47,18 @@ HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6536,0.5233,1.91,2
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Jabari Smith Jr. 15+ pra,2,0.6746,0.5371,1.86,1.95,1.74,-0.0636,0.997,1.65-1.85
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7249,0.5867,1.7,1.79,1.59,-0.0661,1.0,1.50-1.65
 HOU @ CHI,Amen Thompson 1+ stl + Jabari Smith Jr. 15+ pra,2,0.6917,0.5752,1.74,1.83,1.61,-0.0745,1.0,1.50-1.65
-LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 1+ 3pm,2,0.6954,0.4683,2.14,2.24,2.14,0.0036,0.997,2.10-2.50
-LAC @ SAS,Luke Kornet pts under 7.5 + Max Strus 5+ pa,2,0.6537,0.4459,2.24,2.35,2.25,0.0032,1.0,2.10-2.50
-LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 1+ 3pm,2,0.6932,0.4698,2.13,2.23,2.13,0.0011,0.996,2.10-2.50
-LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pr,2,0.7265,0.4926,2.03,2.13,2.03,0.0008,0.996,1.85-2.10
-LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pa,2,0.7185,0.4898,2.04,2.14,2.04,-0.0023,0.995,1.85-2.10
-LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 4+ ast,2,0.7156,0.4945,2.02,2.12,2.01,-0.0037,0.997,1.85-2.10
-LAC @ SAS,SAS win + Devin Vassell 15+ pr,2,0.5552,0.5214,1.92,2.01,1.78,-0.0744,1.015,1.65-1.85
-LAC @ SAS,Max Strus reb under 4.5 + Stephon Castle 1+ 3pm,2,0.6165,0.5189,1.93,2.02,1.78,-0.0786,1.0,1.65-1.85
-LAC @ SAS,SAS win + Stephon Castle 1+ 3pm,2,0.6436,0.5934,1.69,1.77,1.55,-0.0792,1.004,1.50-1.65
-LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.5961,1.68,1.76,1.54,-0.0805,1.004,1.50-1.65
-LAC @ SAS,Devin Vassell 4+ reb + Darius Garland 10+ pts,2,0.5632,0.4964,2.01,2.12,1.85,-0.0824,1.004,1.65-1.85
-LAC @ SAS,SAS win + Darius Garland 1+ 3pm,2,0.6226,0.5895,1.7,1.78,1.53,-0.0974,0.992,1.50-1.65
+LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 1+ 3pm,2,0.6954,0.4649,2.15,2.26,2.16,0.0061,0.997,2.10-2.50
+LAC @ SAS,Luke Kornet pts under 7.5 + Max Strus 5+ pa,2,0.6537,0.4437,2.25,2.37,2.27,0.0051,1.0,2.10-2.50
+LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 1+ 3pm,2,0.6932,0.4673,2.14,2.25,2.15,0.0032,0.996,2.10-2.50
+LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pr,2,0.7265,0.491,2.04,2.14,2.04,0.0022,0.996,1.85-2.10
+LAC @ SAS,Luke Kornet pr under 14.5 + Stephon Castle 1+ 3pm,2,0.7042,0.4791,2.09,2.19,2.09,-0.0,0.999,1.85-2.10
+LAC @ SAS,Luke Kornet pts under 7.5 + Julian Champagnie 1+ 3pm,2,0.7126,0.4908,2.04,2.14,2.03,-0.0015,0.998,1.85-2.10
+LAC @ SAS,SAS win + Devin Vassell 15+ pr,2,0.5552,0.5185,1.93,2.02,1.79,-0.0728,1.015,1.65-1.85
+LAC @ SAS,Max Strus reb under 4.5 + Stephon Castle 1+ 3pm,2,0.6165,0.5122,1.95,2.05,1.81,-0.0746,1.0,1.65-1.85
+LAC @ SAS,SAS win + Stephon Castle 1+ 3pm,2,0.6436,0.5911,1.69,1.78,1.56,-0.0782,1.004,1.50-1.65
+LAC @ SAS,Max Strus reb under 4.5 + Devin Vassell 1+ 3pm,2,0.613,0.5136,1.95,2.04,1.79,-0.0797,0.997,1.65-1.85
+LAC @ SAS,SAS win + Devin Vassell 1+ 3pm,2,0.6423,0.5948,1.68,1.77,1.55,-0.0798,1.004,1.50-1.65
+LAC @ SAS,Keaton Wagler ast under 2.5 + Devin Vassell 10+ pr,2,0.6693,0.5714,1.75,1.84,1.6,-0.083,1.0,1.50-1.65
 NOP @ SAC,Michael Porter Jr. pra under 27.5 + Saddiq Bey 10+ pra,2,0.667,0.4666,2.14,2.25,2.11,-0.0176,0.996,2.10-2.50
 NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.6742,0.4782,2.09,2.2,2.04,-0.0235,0.996,1.85-2.10
 NOP @ SAC,Michael Porter Jr. pra under 27.5 + Jalen Green 1+ 3pm,2,0.5763,0.4192,2.39,2.51,2.33,-0.0251,1.001,2.10-2.50
