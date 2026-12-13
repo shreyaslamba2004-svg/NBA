@@ -23,18 +23,18 @@ TOR @ OKC,Allen Graves 3pm under 1.5 + Jakob Poeltl 5+ pa,2,0.7429,0.5909,1.69,1
 TOR @ OKC,Allen Graves 3pm under 1.5 + Immanuel Quickley 10+ pr,2,0.7302,0.5813,1.72,1.81,1.61,-0.062,0.998,1.50-1.65
 TOR @ OKC,OKC win + RJ Barrett 10+ pts,2,0.5047,0.5277,1.89,1.99,1.75,-0.0786,0.98,1.65-1.85
 TOR @ OKC,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 5+ pa + RJ Barrett 10+ pts,3,0.6756,0.5006,2.0,2.1,1.79,-0.1046,0.997,1.65-1.85
-DET @ IND,Daniss Jenkins 8+ ra + Kevin Huerter 10+ pa,2,0.5878,0.4323,2.31,2.43,2.24,-0.0303,1.006,2.10-2.50
-DET @ IND,Kevin Huerter 14+ pa + Duncan Robinson 10+ pts,2,0.54,0.4125,2.42,2.55,2.35,-0.0315,1.012,2.10-2.50
-DET @ IND,Kevin Huerter 14+ pa + Daniss Jenkins 10+ pts,2,0.5763,0.4431,2.26,2.37,2.18,-0.0327,1.013,2.10-2.50
-DET @ IND,Kevin Huerter 10+ pts + Daniss Jenkins 10+ pts,2,0.6005,0.4623,2.16,2.27,2.08,-0.0383,1.01,1.85-2.10
-DET @ IND,Kevin Huerter 14+ pr + Andrew Nembhard 4+ ast,2,0.6162,0.4646,2.15,2.26,2.07,-0.0385,1.003,1.85-2.10
-DET @ IND,Kevin Huerter 10+ pts + Andrew Nembhard 4+ ast,2,0.6229,0.4677,2.14,2.25,2.06,-0.0388,1.001,1.85-2.10
-DET @ IND,Andrew Nembhard 1+ 3pm + Pascal Siakam 1+ 3pm,2,0.6711,0.5823,1.72,1.8,1.57,-0.084,1.005,1.50-1.65
-DET @ IND,Ausar Thompson 15+ pr + Duncan Robinson 10+ pts,2,0.6634,0.5825,1.72,1.8,1.57,-0.0857,1.007,1.50-1.65
-DET @ IND,Andrew Nembhard 1+ 3pm + Ausar Thompson 15+ pr,2,0.6679,0.5763,1.74,1.82,1.59,-0.086,1.001,1.50-1.65
-DET @ IND,Kevin Huerter 10+ pa + Andrew Nembhard 4+ ast + Duncan Robinson 10+ pts,3,0.6385,0.4928,2.03,2.13,1.81,-0.1101,1.007,1.65-1.85
-DET @ IND,Kevin Huerter 10+ pa + Andrew Nembhard 4+ ast + Pascal Siakam 1+ 3pm,3,0.6474,0.499,2.0,2.1,1.78,-0.1103,1.006,1.65-1.85
-DET @ IND,Kevin Huerter 10+ pa + Duncan Robinson 10+ pts + Daniss Jenkins 10+ pts,3,0.615,0.4867,2.05,2.16,1.83,-0.1104,1.015,1.65-1.85
+DET @ IND,Kevin Huerter 18+ pra + Duncan Robinson 10+ pts,2,0.5342,0.4034,2.48,2.6,2.42,-0.0243,1.012,2.10-2.50
+DET @ IND,Kevin Huerter 18+ pra + Ausar Thompson 15+ pr,2,0.5397,0.4045,2.47,2.6,2.41,-0.0252,1.009,2.10-2.50
+DET @ IND,Kevin Huerter 18+ pra + Daniss Jenkins 10+ pts,2,0.5698,0.4333,2.31,2.42,2.25,-0.0262,1.012,2.10-2.50
+DET @ IND,Kevin Huerter 14+ pr + Andrew Nembhard 4+ ast,2,0.6162,0.4604,2.17,2.28,2.1,-0.0333,1.003,1.85-2.10
+DET @ IND,Kevin Huerter 18+ pra + Duncan Robinson 10+ pra,2,0.6278,0.479,2.09,2.19,2.01,-0.0356,1.004,1.85-2.10
+DET @ IND,Kevin Huerter 10+ pts + Daniss Jenkins 10+ pts,2,0.6005,0.462,2.16,2.27,2.08,-0.0397,1.01,1.85-2.10
+DET @ IND,Andrew Nembhard 6+ ast + Duncan Robinson 10+ pra,2,0.6633,0.5423,1.84,1.94,1.72,-0.0696,1.0,1.65-1.85
+DET @ IND,Andrew Nembhard 9+ ra + Duncan Robinson 10+ pra,2,0.6057,0.5019,1.99,2.09,1.85,-0.0716,1.0,1.65-1.85
+DET @ IND,Andrew Nembhard 1+ 3pm + Pascal Siakam 1+ 3pm,2,0.6711,0.583,1.72,1.8,1.57,-0.0842,1.005,1.50-1.65
+DET @ IND,Ausar Thompson 15+ pr + Duncan Robinson 10+ pts,2,0.6634,0.582,1.72,1.8,1.57,-0.0855,1.007,1.50-1.65
+DET @ IND,Andrew Nembhard 1+ 3pm + Ausar Thompson 15+ pr,2,0.6679,0.5758,1.74,1.82,1.59,-0.0858,1.001,1.50-1.65
+DET @ IND,Kevin Huerter 15+ pra + Ausar Thompson 15+ pr + Duncan Robinson 10+ pra,3,0.6353,0.4856,2.06,2.16,1.84,-0.1045,1.009,1.65-1.85
 HOU @ CHI,Kevin Durant 24+ pa + HOU win,2,0.4877,0.4462,2.24,2.35,2.25,0.0058,1.039,2.10-2.50
 HOU @ CHI,Kevin Durant 30+ pra + HOU win,2,0.4547,0.4173,2.4,2.52,2.41,0.0056,1.038,2.10-2.50
 HOU @ CHI,HOU win + Kevin Durant 26+ pr,2,0.4382,0.4145,2.41,2.53,2.4,-0.0054,1.037,2.10-2.50
