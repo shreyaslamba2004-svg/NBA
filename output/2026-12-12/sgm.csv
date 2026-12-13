@@ -1,15 +1,15 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 GSW @ CLE,Charles Bassey pts under 10.5 + Brandin Podziemski 10+ pr,2,0.6188,0.4808,2.08,2.18,2.06,-0.0074,0.996,1.85-2.10
-GSW @ CLE,Charles Bassey pts under 10.5 + Donovan Mitchell 1+ 3pm,2,0.589,0.4654,2.15,2.26,2.13,-0.0079,1.001,2.10-2.50
+GSW @ CLE,Charles Bassey pts under 10.5 + Donovan Mitchell 1+ 3pm,2,0.589,0.4662,2.14,2.25,2.13,-0.0085,1.001,2.10-2.50
 GSW @ CLE,Charles Bassey pts under 10.5 + Jaylon Tyson 5+ pr,2,0.596,0.4724,2.12,2.22,2.1,-0.0101,1.0,1.85-2.10
 GSW @ CLE,Charles Bassey pts under 10.5 + Yaxel Lendeborg 1+ 3pm,2,0.5115,0.3979,2.51,2.64,2.49,-0.0102,0.994,2.10-2.50
 GSW @ CLE,Charles Bassey pts under 10.5 + Brandin Podziemski 15+ pra,2,0.5889,0.4602,2.17,2.28,2.15,-0.012,0.993,2.10-2.50
-GSW @ CLE,Charles Bassey pts under 10.5 + Brandin Podziemski 10+ pa,2,0.6039,0.4745,2.11,2.21,2.08,-0.0131,0.994,1.85-2.10
+GSW @ CLE,Charles Bassey pts under 10.5 + Brandin Podziemski 10+ pa,2,0.6039,0.475,2.11,2.21,2.08,-0.0134,0.994,1.85-2.10
 GSW @ CLE,Meleek Thomas 3pm under 2.5 + Brandin Podziemski 10+ pr,2,0.721,0.5752,1.74,1.83,1.63,-0.061,1.0,1.50-1.65
 GSW @ CLE,Meleek Thomas 3pm under 2.5 + Brandin Podziemski 15+ pra,2,0.6885,0.5524,1.81,1.9,1.7,-0.0622,1.001,1.65-1.85
-GSW @ CLE,Meleek Thomas 3pm under 2.5 + Brandin Podziemski 10+ pa,2,0.7043,0.5681,1.76,1.85,1.64,-0.0657,0.999,1.50-1.65
-GSW @ CLE,Meleek Thomas 3pm under 2.5 + Gui Santos 10+ pra,2,0.6444,0.5202,1.92,2.02,1.8,-0.0662,0.998,1.65-1.85
-GSW @ CLE,Meleek Thomas 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6821,0.5534,1.81,1.9,1.69,-0.0673,0.999,1.65-1.85
+GSW @ CLE,Meleek Thomas 3pm under 2.5 + Brandin Podziemski 10+ pa,2,0.7043,0.5688,1.76,1.85,1.64,-0.0659,0.999,1.50-1.65
+GSW @ CLE,Meleek Thomas 3pm under 2.5 + Jaylon Tyson 5+ pr,2,0.6917,0.5629,1.78,1.87,1.66,-0.0675,0.999,1.65-1.85
+GSW @ CLE,Meleek Thomas 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6821,0.5544,1.8,1.89,1.68,-0.0678,0.999,1.65-1.85
 GSW @ CLE,Yaxel Lendeborg 1+ 3pm + Brandin Podziemski 15+ pr,2,0.6444,0.5872,1.7,1.79,1.54,-0.0966,1.006,1.50-1.65
 NYK @ MIA,Landry Shamet 10+ pts + OG Anunoby 15+ pr,2,0.5258,0.4175,2.4,2.52,2.34,-0.0249,1.008,2.10-2.50
 NYK @ MIA,Davion Mitchell 14+ pts + OG Anunoby 15+ pr,2,0.4532,0.4019,2.49,2.61,2.43,-0.0251,1.006,2.10-2.50
