@@ -1,6 +1,6 @@
 # NBA model · Sat 12 Dec 2026 (US date)
 
-Updated **Sun 13 Dec, 01:51 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-12/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 13 Dec, 02:01 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-12/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -21,10 +21,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jalen Johnson STL over 2.5 (3+) | ATL @ POR | draftkings | 8.40 | 7.69 | 5.12 | 19.5% | 11.1% | 13.0% | +9.3% | +64.1% | 0.3% |
 | Robert Williams III REB over 11.5 (12+) | ATL @ POR | draftkings | 11.00 | 10.24 | 7.05 | 14.2% | 8.5% | 9.8% | +7.5% | +56.1% | 0.2% |
 | Onyeka Okongwu STL over 2.5 (3+) | ATL @ POR | draftkings | 8.90 | 8.33 | 5.81 | 17.2% | 10.5% | 12.0% | +6.8% | +53.1% | 0.2% |
-| Ja Morant PA over 39.5 (40+) | ATL @ POR | draftkings | 14.20 | 13.37 | 9.45 | 10.6% | 6.6% | 7.5% | +6.2% | +50.3% | 0.1% |
 | Ja Morant PRA over 44.5 (45+) | ATL @ POR | draftkings | 15.60 | 14.77 | 10.54 | 9.5% | 6.0% | 6.8% | +5.7% | +48.0% | 0.1% |
 | Robert Williams III REB over 13.5 (14+) | ATL @ POR | draftkings | 21.00 | 19.88 | 14.19 | 7.0% | 4.5% | 5.0% | +5.7% | +48.0% | 0.1% |
 | Jalen Johnson STL over 3.5 (4+) | ATL @ POR | draftkings | 20.00 | 18.94 | 13.58 | 7.4% | 4.7% | 5.3% | +5.5% | +47.3% | 0.1% |
+| Ja Morant PA over 39.5 (40+) | ATL @ POR | draftkings | 13.80 | 13.11 | 9.45 | 10.6% | 6.8% | 7.6% | +5.2% | +46.1% | 0.1% |
 | Ja Morant PTS over 34.5 (35+) | ATL @ POR | draftkings | 21.00 | 20.00 | 14.47 | 6.9% | 4.5% | 5.0% | +5.0% | +45.1% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
@@ -41,7 +41,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| ATL @ POR | Sun 13 Dec 14:00 | 112.6–112.3 | ATL 51% | 1.96 / 2.05 | POR +0.5 | 224.5 | POR -1.5 covers 46%; o226.5 46% |
+| ATL @ POR | Sun 13 Dec 14:00 | 112.6–112.3 | ATL 51% | 1.96 / 2.05 | POR +0.5 | 224.5 | POR -1.5 covers 46%; o227.5 44% |
 
 ### ATL @ POR
 Out: Jrue Holiday (POR), Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe (POR), Luguentz Dort (ATL), Mouhamed Gueye (ATL), CJ McCollum (ATL), Asa Newell (ATL)

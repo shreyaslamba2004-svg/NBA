@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ATL @ POR,Toumani Camara pts under 12.5 + Sidy Cissoko 5+ pr,2,0.5239,0.431,2.32,2.44,2.29,-0.0125,0.997,2.10-2.50
-ATL @ POR,Deni Avdija pts under 25.5 + Sidy Cissoko 5+ pr,2,0.599,0.458,2.18,2.29,2.14,-0.0185,0.998,2.10-2.50
+ATL @ POR,Toumani Camara pts under 12.5 + Sidy Cissoko 5+ pr,2,0.5239,0.4326,2.31,2.43,2.28,-0.0136,0.997,2.10-2.50
+ATL @ POR,Deni Avdija pts under 25.5 + Sidy Cissoko 5+ pr,2,0.599,0.4597,2.18,2.28,2.13,-0.0196,0.998,2.10-2.50
 ATL @ POR,Toumani Camara pts under 12.5 + Onyeka Okongwu 15+ pra,2,0.5298,0.4453,2.25,2.36,2.2,-0.0201,0.997,2.10-2.50
 ATL @ POR,Deni Avdija pts under 25.5 + Onyeka Okongwu 15+ pra,2,0.6064,0.4736,2.11,2.22,2.06,-0.0252,0.998,1.85-2.10
-ATL @ POR,Deni Avdija pts under 25.5 + Kingston Flemings 5+ pr,2,0.6049,0.4812,2.08,2.18,2.02,-0.0298,0.999,1.85-2.10
 ATL @ POR,Deni Avdija pts under 25.5 + Dyson Daniels 10+ pr,2,0.6148,0.4916,2.03,2.14,1.97,-0.0306,0.999,1.85-2.10
-ATL @ POR,Jalen Johnson 1+ stl + Sidy Cissoko 5+ pr,2,0.7162,0.5608,1.78,1.87,1.69,-0.0535,0.998,1.65-1.85
-ATL @ POR,Onyeka Okongwu 1+ stl + Sidy Cissoko 5+ pr,2,0.6931,0.5504,1.82,1.91,1.72,-0.0542,1.001,1.65-1.85
+ATL @ POR,Deni Avdija pts under 25.5 + Kingston Flemings 5+ pr,2,0.6049,0.4825,2.07,2.18,2.01,-0.0307,0.999,1.85-2.10
+ATL @ POR,Jalen Johnson 1+ stl + Sidy Cissoko 5+ pr,2,0.7162,0.5628,1.78,1.87,1.68,-0.0546,0.998,1.65-1.85
+ATL @ POR,Onyeka Okongwu 1+ stl + Sidy Cissoko 5+ pr,2,0.6931,0.5524,1.81,1.9,1.71,-0.0553,1.001,1.65-1.85
 ATL @ POR,Jalen Johnson 1+ stl + Onyeka Okongwu 15+ pra,2,0.7269,0.5813,1.72,1.81,1.62,-0.0575,1.001,1.50-1.65
-ATL @ POR,Jalen Johnson 1+ stl + Kingston Flemings 5+ pr,2,0.7244,0.59,1.69,1.78,1.59,-0.063,1.001,1.50-1.65
-ATL @ POR,Jalen Johnson 1+ stl + Dyson Daniels 10+ pr,2,0.7353,0.602,1.66,1.74,1.55,-0.0648,1.0,1.50-1.65
-ATL @ POR,Toumani Camara 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6296,0.5131,1.95,2.05,1.81,-0.0693,0.999,1.65-1.85
+ATL @ POR,Jalen Johnson 1+ stl + Kingston Flemings 5+ pr,2,0.7244,0.5917,1.69,1.77,1.58,-0.0638,1.001,1.50-1.65
+ATL @ POR,Jalen Johnson 1+ stl + Nickeil Alexander-Walker 15+ pra,2,0.7175,0.5888,1.7,1.78,1.59,-0.0654,1.0,1.50-1.65
+ATL @ POR,Toumani Camara 3pm under 2.5 + Kingston Flemings 5+ pr,2,0.6203,0.5044,1.98,2.08,1.85,-0.0681,1.0,1.65-1.85
