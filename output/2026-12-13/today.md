@@ -1,6 +1,6 @@
 # NBA model · Sun 13 Dec 2026 (US date)
 
-Updated **Mon 14 Dec, 07:49 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-13/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 14 Dec, 07:54 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-13/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -17,7 +17,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | IND to win | DET @ IND | draftkings | 1.97 | 1.84 | 2.25 | 44.5% | 54.3% | 54.3% | +7.0% | -12.3% | 1.8% |
-| Kevin Durant PA over 29.5 (30+) | HOU @ CHI | draftkings | 3.72 | 3.53 | 2.54 | 39.4% | 25.1% | 28.3% | +5.3% | +46.4% | 0.5% |
+| Kevin Durant PA over 29.5 (30+) | HOU @ CHI | draftkings | 3.78 | 3.57 | 2.54 | 39.4% | 24.7% | 28.0% | +5.8% | +48.7% | 0.5% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -25,14 +25,14 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Kevin Durant PA over 39.5 (40+) | HOU @ CHI | draftkings | 19.60 | 15.50 | 8.15 | 12.3% | 4.8% | 6.5% | +26.4% | +140.4% | 0.4% |
+| Kevin Durant PA over 39.5 (40+) | HOU @ CHI | draftkings | 19.40 | 15.41 | 8.15 | 12.3% | 4.8% | 6.5% | +25.8% | +138.0% | 0.4% |
 | Kevin Durant PTS over 34.5 (35+) | HOU @ CHI | draftkings | 19.20 | 15.62 | 8.54 | 11.7% | 4.9% | 6.4% | +22.9% | +124.7% | 0.3% |
-| Kevin Durant PRA over 44.5 (45+) | HOU @ CHI | draftkings | 15.20 | 12.56 | 7.02 | 14.2% | 6.2% | 8.0% | +21.0% | +116.4% | 0.4% |
-| Kevin Durant PA over 34.5 (35+) | HOU @ CHI | draftkings | 8.40 | 7.24 | 4.33 | 23.1% | 11.1% | 13.8% | +16.0% | +94.1% | 0.5% |
+| Kevin Durant PRA over 44.5 (45+) | HOU @ CHI | draftkings | 15.00 | 12.47 | 7.02 | 14.2% | 6.2% | 8.0% | +20.4% | +113.5% | 0.4% |
+| Kevin Durant PA over 34.5 (35+) | HOU @ CHI | draftkings | 8.70 | 7.40 | 4.33 | 23.1% | 10.7% | 13.5% | +17.5% | +101.0% | 0.6% |
 | Kevin Huerter PRA over 29.5 (30+) | DET @ IND | draftkings | 15.20 | 13.16 | 7.91 | 12.6% | 6.2% | 7.6% | +15.6% | +92.2% | 0.3% |
 | Kevin Huerter PA over 24.5 (25+) | DET @ IND | draftkings | 14.60 | 12.95 | 8.14 | 12.3% | 6.4% | 7.7% | +12.7% | +79.3% | 0.2% |
-| Kevin Durant PRA over 39.5 (40+) | HOU @ CHI | draftkings | 7.00 | 6.25 | 3.97 | 25.2% | 13.4% | 16.0% | +12.0% | +76.4% | 0.5% |
-| Kevin Durant PTS over 29.5 (30+) | HOU @ CHI | draftkings | 7.70 | 6.91 | 4.43 | 22.6% | 12.1% | 14.5% | +11.4% | +73.7% | 0.4% |
+| Kevin Durant PTS over 29.5 (30+) | HOU @ CHI | draftkings | 7.90 | 7.03 | 4.43 | 22.6% | 11.8% | 14.2% | +12.4% | +78.2% | 0.4% |
+| Kevin Durant PRA over 39.5 (40+) | HOU @ CHI | draftkings | 6.99 | 6.24 | 3.97 | 25.2% | 13.4% | 16.0% | +12.0% | +76.2% | 0.5% |
 | Kevin Huerter PTS over 19.5 (20+) | DET @ IND | draftkings | 13.00 | 11.71 | 7.58 | 13.2% | 7.2% | 8.5% | +11.0% | +71.6% | 0.2% |
 | Kevin Huerter PRA over 24.5 (25+) | DET @ IND | draftkings | 5.91 | 5.36 | 3.52 | 28.4% | 15.8% | 18.6% | +10.2% | +68.0% | 0.5% |
 | Kevin Huerter PA over 19.5 (20+) | DET @ IND | draftkings | 5.48 | 4.99 | 3.29 | 30.3% | 17.1% | 20.0% | +9.8% | +66.3% | 0.5% |
@@ -128,13 +128,13 @@ Out: Tobe Awaka (CHI), Leonard Miller (CHI), Norman Powell (CHI), Jaylin Sellers
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Alperen Sengun | 98% | 34.5<br><sub>31,36,39,37,33</sub> | 23.1<br><sub>21,27,19,35,21</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.9<br><sub>7,3,10,12,10</sub> | 9.5<br><sub>o 49% · u 51%</sub> | 7.1<br><sub>4,8,8,8,11</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 0.8<br><sub>0,1,0,1,0</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.3 | 0.9 | 2.9 | 40.1 |
+| Alperen Sengun | 98% | 34.5<br><sub>31,36,39,37,33</sub> | 23.1<br><sub>21,27,19,35,21</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.9<br><sub>7,3,10,12,10</sub> | 9.5<br><sub>o 48% · u 52%</sub> | 7.1<br><sub>4,8,8,8,11</sub> | 6.5<br><sub>o 52% · u 48%</sub> | 0.8<br><sub>0,1,0,1,0</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.3 | 0.9 | 2.9 | 40.1 |
 | Kevin Durant | 99% | 34.5<br><sub>25,32,39,30,34</sub> | 23.2<br><sub>16,15,23,15,33</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>2,4,6,1,3</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 4.7<br><sub>4,0,9,3,8</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 2.0<br><sub>1,2,3,0,5</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.8 | 0.8 | 2.6 | 33.2 |
 | Amen Thompson | 96% | 33.3<br><sub>26,39,36,31,27</sub> | 16.9<br><sub>20,22,18,11,12</sub> | 16.5 · –<br><sub>o 48% · u 52%</sub> | 7.1<br><sub>5,6,2,7,8</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 3.8<br><sub>5,2,1,4,1</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 0.3<br><sub>0,2,1,0,0</sub> |  | 1.6 | 0.7 | 1.8 | 27.8 |
-| Jabari Smith Jr. | 99% | 32.5<br><sub>27,36,24,36,30</sub> | 15.6<br><sub>17,18,14,20,17</sub> | 13.5 · –<br><sub>o 53% · u 47%</sub> | 6.4<br><sub>6,11,4,6,5</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 1.7<br><sub>0,2,0,3,1</sub> |  | 2.0<br><sub>4,2,2,1,5</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.7 | 1.1 | 23.7 |
-| Fred VanVleet | 86% | 30.3<br><sub>23,32,-,24,29</sub> | 12.4<br><sub>13,9,-,9,8</sub> | 11.5 · –<br><sub>o 49% · u 51%</sub> | 3.0<br><sub>3,1,-,2,3</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 5.2<br><sub>3,10,-,8,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 2.1<br><sub>3,2,-,1,2</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.4 | 0.4 | 1.2 | 20.6 |
-| Tari Eason | 99% | 21.4<br><sub>23,14,26,19,23</sub> | 8.9<br><sub>15,2,13,8,11</sub> | 8.5 · –<br><sub>o 48% · u 52%</sub> | 5.4<br><sub>4,4,11,6,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 1.4<br><sub>4,2,3,0,0</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 0.9<br><sub>3,0,0,1,3</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 1.1 | 0.7 | 1.1 | 15.8 |
-| Marcus Smart | 91% | 20.6<br><sub>21,25,28,25,19</sub> | 6.5<br><sub>6,2,11,2,3</sub> | 5.5 · –<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>3,1,2,4,3</sub> |  | 2.5<br><sub>6,5,4,2,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.8<br><sub>2,0,0,0,0</sub> | 0.5<br><sub>o 60% · u 40%</sub> | 1.1 | 0.4 | 1.4 | 11.3 |
+| Jabari Smith Jr. | 99% | 32.5<br><sub>27,36,24,36,30</sub> | 15.6<br><sub>17,18,14,20,17</sub> | 13.5 · –<br><sub>o 53% · u 47%</sub> | 6.4<br><sub>6,11,4,6,5</sub> | 5.5<br><sub>o 57% · u 43%</sub> | 1.7<br><sub>0,2,0,3,1</sub> |  | 2.0<br><sub>4,2,2,1,5</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.7 | 1.1 | 23.7 |
+| Fred VanVleet | 86% | 30.3<br><sub>23,32,-,24,29</sub> | 12.4<br><sub>13,9,-,9,8</sub> | 11.5 · –<br><sub>o 49% · u 51%</sub> | 3.0<br><sub>3,1,-,2,3</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 5.2<br><sub>3,10,-,8,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 2.1<br><sub>3,2,-,1,2</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.4 | 0.4 | 1.2 | 20.6 |
+| Tari Eason | 99% | 21.4<br><sub>23,14,26,19,23</sub> | 8.9<br><sub>15,2,13,8,11</sub> | 8.5 · –<br><sub>o 49% · u 51%</sub> | 5.4<br><sub>4,4,11,6,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 1.4<br><sub>4,2,3,0,0</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 0.9<br><sub>3,0,0,1,3</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 1.1 | 0.7 | 1.1 | 15.8 |
+| Marcus Smart | 91% | 20.6<br><sub>21,25,28,25,19</sub> | 6.5<br><sub>6,2,11,2,3</sub> | 5.5 · –<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>3,1,2,4,3</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 2.5<br><sub>6,5,4,2,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.8<br><sub>2,0,0,0,0</sub> | 0.5<br><sub>o 60% · u 40%</sub> | 1.1 | 0.4 | 1.4 | 11.3 |
 | Reed Sheppard | 98% | 18.9<br><sub>19,16,21,24,18</sub> | 8.9<br><sub>9,13,12,18,14</sub> | 8.5 · –<br><sub>o 50% · u 50%</sub> | 1.8<br><sub>3,1,1,2,2</sub> |  | 2.3<br><sub>6,0,1,3,1</sub> |  | 1.5<br><sub>2,3,2,4,4</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.3 | 0.4 | 0.9 | 13.0 |
 | Steven Adams | 67% | 13.9<br><sub>-,-,16,9,15</sub> | 3.7<br><sub>-,-,1,3,6</sub> |  | 5.4<br><sub>-,-,3,2,6</sub> |  | 0.8<br><sub>-,-,1,0,0</sub> |  | 0.0<br><sub>-,-,0,0,0</sub> |  | 0.4 | 0.5 | 0.7 | 9.8 |
 | Bogdan Bogdanovic | 67% | 11.0<br><sub>13,-,12,-,10</sub> | 4.1<br><sub>2,-,8,-,2</sub> |  | 1.3<br><sub>3,-,1,-,2</sub> |  | 1.1<br><sub>2,-,0,-,2</sub> |  | 0.5<br><sub>0,-,2,-,0</sub> |  | 0.4 | 0.1 | 0.5 | 6.5 |
