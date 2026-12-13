@@ -1,28 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ IND,IND win + Andrew Nembhard 15+ pa,2,0.3893,0.4408,2.27,2.38,2.42,0.0667,1.043,2.10-2.50
-DET @ IND,IND win + Andrew Nembhard 4+ ast,2,0.4141,0.4727,2.12,2.22,2.18,0.0297,1.01,2.10-2.50
-DET @ IND,IND win + Kevin Huerter 10+ pra,2,0.4277,0.4869,2.05,2.16,2.09,0.0161,0.996,1.85-2.10
-DET @ IND,Kevin Huerter 10+ pts + Andrew Nembhard 15+ pa,2,0.5833,0.4419,2.26,2.38,2.3,0.0144,1.005,2.10-2.50
-DET @ IND,Kevin Huerter 10+ pts + Andrew Nembhard 4+ ast,2,0.6386,0.4878,2.05,2.15,2.07,0.008,1.001,1.85-2.10
-DET @ IND,John Collins pts under 13.5 + Kevin Huerter 10+ pra,2,0.5007,0.4672,2.14,2.25,2.07,-0.0341,0.998,1.85-2.10
-DET @ IND,Andrew Nembhard 15+ pa + Ausar Thompson 15+ pr,2,0.6907,0.6031,1.66,1.74,1.52,-0.0845,1.006,1.50-1.65
-DET @ IND,Andrew Nembhard 15+ pa + Duncan Robinson 10+ pts,2,0.6817,0.5967,1.68,1.76,1.53,-0.0874,1.004,1.50-1.65
-DET @ IND,Ausar Thompson 15+ pr + Duncan Robinson 10+ pts,2,0.6682,0.5924,1.69,1.77,1.54,-0.0876,1.008,1.50-1.65
-DET @ IND,Kevin Huerter 10+ pa + Daniss Jenkins 10+ pts + Duncan Robinson 10+ pts,3,0.6205,0.4846,2.06,2.17,1.84,-0.1091,1.012,1.65-1.85
-DET @ IND,Kevin Huerter 10+ pa + Ausar Thompson 15+ pr + Daniss Jenkins 15+ pa,3,0.6117,0.4817,2.08,2.18,1.85,-0.1096,1.014,1.65-1.85
-DET @ IND,Kevin Huerter 10+ pa + Daniss Jenkins 10+ pts + Ausar Thompson 15+ pr,3,0.626,0.4878,2.05,2.15,1.82,-0.11,1.01,1.65-1.85
-HOU @ CHI,Kevin Durant 25+ pa + HOU win,2,0.4534,0.4154,2.41,2.53,2.41,0.0011,1.044,2.10-2.50
-HOU @ CHI,Kevin Durant 30+ pra + HOU win,2,0.4584,0.4296,2.33,2.44,2.31,-0.0065,1.042,2.10-2.50
-HOU @ CHI,HOU win + Kevin Durant 21+ pts,2,0.4332,0.4081,2.45,2.57,2.43,-0.0078,1.042,2.10-2.50
+HOU @ CHI,Kevin Durant 25+ pa + HOU win,2,0.4534,0.4201,2.38,2.5,2.38,-0.0007,1.044,2.10-2.50
+HOU @ CHI,Kevin Durant 30+ pra + HOU win,2,0.4584,0.4314,2.32,2.43,2.3,-0.006,1.042,2.10-2.50
+HOU @ CHI,HOU win + Kevin Durant 26+ pr,2,0.4411,0.4268,2.34,2.46,2.31,-0.0128,1.043,2.10-2.50
 HOU @ CHI,Isaac Okoro 3pm under 1.5 + HOU win,2,0.552,0.5042,1.98,2.08,1.94,-0.0238,1.017,1.85-2.10
-HOU @ CHI,Buddy Hield 3pm under 2.5 + Jabari Smith Jr. 10+ pr,2,0.642,0.4752,2.1,2.21,2.03,-0.0343,1.0,1.85-2.10
 HOU @ CHI,Buddy Hield 3pm under 2.5 + Josh Giddey 10+ pr,2,0.6324,0.4653,2.15,2.26,2.07,-0.0355,0.996,1.85-2.10
-HOU @ CHI,HOU win + Jabari Smith Jr. 10+ pts,2,0.6031,0.6037,1.66,1.74,1.56,-0.0567,1.013,1.50-1.65
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6449,0.5169,1.93,2.03,1.82,-0.0615,1.002,1.65-1.85
-HOU @ CHI,Kevin Durant 4+ ast + Josh Giddey 10+ pr,2,0.6416,0.5189,1.93,2.02,1.81,-0.0621,1.0,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.671,0.5375,1.86,1.95,1.74,-0.063,1.0,1.65-1.85
-HOU @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7209,0.582,1.72,1.8,1.6,-0.066,0.999,1.50-1.65
-HOU @ CHI,HOU win + Tre Jones 10+ pr,2,0.5874,0.5994,1.67,1.75,1.52,-0.0864,0.987,1.50-1.65
+HOU @ CHI,HOU win + Kevin Durant 20+ pa,2,0.5943,0.5972,1.67,1.76,1.59,-0.0483,1.023,1.50-1.65
+HOU @ CHI,HOU win + Jabari Smith Jr. 10+ pts,2,0.6031,0.6054,1.65,1.73,1.56,-0.0576,1.013,1.50-1.65
+HOU @ CHI,HOU win + Jabari Smith Jr. 15+ pr,2,0.6198,0.6221,1.61,1.69,1.51,-0.0596,1.011,1.50-1.65
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6449,0.5183,1.93,2.03,1.81,-0.0623,1.002,1.65-1.85
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 20+ pa,2,0.5994,0.4798,2.08,2.19,1.95,-0.0626,1.0,1.85-2.10
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.671,0.5393,1.85,1.95,1.74,-0.064,1.0,1.65-1.85
+HOU @ CHI,Isaac Okoro 3pm under 1.5 + Kevin Durant 15+ pts,2,0.626,0.5077,1.97,2.07,1.84,-0.0667,1.0,1.65-1.85
 LAC @ SAS,Luke Kornet pts under 7.5 + Brook Lopez 10+ pr,2,0.6313,0.4299,2.33,2.44,2.33,0.0008,1.0,2.10-2.50
 LAC @ SAS,Luke Kornet pts under 7.5 + Stephon Castle 1+ 3pm,2,0.6954,0.4736,2.11,2.22,2.11,-0.0019,0.997,2.10-2.50
 LAC @ SAS,Luke Kornet pts under 7.5 + Devin Vassell 10+ pr,2,0.7265,0.4978,2.01,2.11,2.0,-0.0044,0.996,1.85-2.10
