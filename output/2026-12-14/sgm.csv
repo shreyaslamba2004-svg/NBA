@@ -2,12 +2,12 @@ matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,
 TOR @ CHA,TOR win + Ja'Kobe Walter 10+ pr,2,0.3819,0.4117,2.43,2.55,2.37,-0.0245,1.025,2.10-2.50
 TOR @ CHA,CHA win + Brandon Miller 20+ pra,2,0.4734,0.3901,2.56,2.69,2.48,-0.0344,1.034,2.10-2.50
 TOR @ CHA,Coby White pts under 20.5 + Ja'Kobe Walter 10+ pr,2,0.5264,0.4044,2.47,2.6,2.36,-0.0452,0.998,2.10-2.50
-TOR @ CHA,TOR win + Jakob Poeltl 10+ pr,2,0.4205,0.4693,2.13,2.24,2.02,-0.0533,1.006,1.85-2.10
 TOR @ CHA,Grant Williams 3pm under 1.5 + Ja'Kobe Walter 10+ pr,2,0.6265,0.4927,2.03,2.13,1.92,-0.0534,0.999,1.85-2.10
-TOR @ CHA,Coby White pts under 20.5 + Jakob Poeltl 10+ pr,2,0.5917,0.4704,2.13,2.23,2.01,-0.0542,1.0,1.85-2.10
+TOR @ CHA,TOR win + Jakob Poeltl 10+ pr,2,0.4205,0.4697,2.13,2.24,2.02,-0.0536,1.006,1.85-2.10
+TOR @ CHA,Coby White pts under 20.5 + Brandon Miller 15+ pra,2,0.5872,0.4599,2.17,2.28,2.06,-0.0543,0.995,1.85-2.10
 TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pr,2,0.665,0.5283,1.89,1.99,1.79,-0.0561,0.999,1.65-1.85
 TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pra,2,0.7015,0.5625,1.78,1.87,1.67,-0.0588,1.0,1.65-1.85
-TOR @ CHA,Grant Williams 3pm under 1.5 + Jakob Poeltl 10+ pr,2,0.705,0.5739,1.74,1.83,1.64,-0.0612,1.002,1.50-1.65
+TOR @ CHA,Grant Williams 3pm under 1.5 + Jakob Poeltl 10+ pr,2,0.705,0.5743,1.74,1.83,1.63,-0.0615,1.002,1.50-1.65
 TOR @ CHA,Grant Williams 3pm under 1.5 + Grayson Allen 10+ pr,2,0.6428,0.5236,1.91,2.01,1.79,-0.0645,0.999,1.65-1.85
 TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6996,0.5695,1.76,1.84,1.64,-0.0648,0.998,1.50-1.65
 TOR @ CHA,Ja'Kobe Walter 10+ pr + Brandon Miller 20+ pra,2,0.6932,0.6072,1.65,1.73,1.5,-0.087,1.001,1.50-1.65
@@ -58,18 +58,18 @@ MIA @ CHI,Klay Thompson ast under 2.5 + Andrew Wiggins 5+ pr,2,0.6497,0.5357,1.8
 MIA @ CHI,Klay Thompson ast under 2.5 + Andrew Wiggins 5+ pra,2,0.6722,0.5633,1.78,1.86,1.65,-0.0723,1.002,1.50-1.65
 MIA @ CHI,Klay Thompson ast under 2.5 + Davion Mitchell 15+ pra,2,0.6678,0.5688,1.76,1.85,1.62,-0.0798,0.999,1.50-1.65
 MIA @ CHI,Andrew Wiggins 5+ pa + Matas Buzelis 10+ pts + Bam Adebayo 20+ pr,3,0.6476,0.5537,1.81,1.9,1.56,-0.1368,1.006,1.50-1.65
-MIL @ DAL,Naji Marshall pra under 18.5 + Tyler Herro 2+ 3pm,2,0.5442,0.4011,2.49,2.62,2.42,-0.0303,0.996,2.10-2.50
-MIL @ DAL,Naji Marshall pra under 18.5 + Brayden Burries 4+ reb,2,0.5379,0.4044,2.47,2.6,2.4,-0.0313,1.001,2.10-2.50
 MIL @ DAL,Naji Marshall pa under 15.5 + Tyler Herro 2+ 3pm,2,0.5501,0.4077,2.45,2.58,2.37,-0.0322,0.996,2.10-2.50
-MIL @ DAL,Naji Marshall pra under 18.5 + Brayden Burries 10+ pr,2,0.6228,0.4714,2.12,2.23,2.05,-0.0334,1.001,1.85-2.10
-MIL @ DAL,Naji Marshall pra under 18.5 + Daniel Gafford 4+ reb,2,0.6115,0.4635,2.16,2.27,2.08,-0.0361,0.999,1.85-2.10
+MIL @ DAL,Morez Johnson Jr. reb under 4.5 + Zaccharie Risacher 3pm under 1.5,2,0.5237,0.3891,2.57,2.7,2.48,-0.0349,0.998,2.10-2.50
+MIL @ DAL,Naji Marshall pa under 15.5 + Brayden Burries 4+ reb,2,0.5426,0.4104,2.44,2.56,2.35,-0.0356,0.999,2.10-2.50
 MIL @ DAL,Naji Marshall pa under 15.5 + Brayden Burries 10+ pr,2,0.629,0.4787,2.09,2.19,2.01,-0.0362,1.001,1.85-2.10
+MIL @ DAL,Naji Marshall pa under 15.5 + Daniel Gafford 10+ pr,2,0.6424,0.4857,2.06,2.16,1.98,-0.0363,0.999,1.85-2.10
+MIL @ DAL,Naji Marshall pra under 19.5 + Daniel Gafford 10+ pr,2,0.6799,0.5195,1.92,2.02,1.85,-0.04,0.999,1.65-1.85
+MIL @ DAL,Naji Marshall pra under 19.5 + P.J. Washington 4+ reb,2,0.6336,0.4825,2.07,2.18,1.99,-0.0405,0.998,1.85-2.10
 MIL @ DAL,Naji Marshall ast under 3.5 + Brayden Burries 10+ pr,2,0.6694,0.53,1.89,1.98,1.79,-0.0529,1.0,1.65-1.85
-MIL @ DAL,Naji Marshall ast under 3.5 + P.J. Washington 15+ pra,2,0.6489,0.5146,1.94,2.04,1.84,-0.0548,0.998,1.65-1.85
-MIL @ DAL,Naji Marshall ast under 3.5 + Daniel Gafford 4+ reb,2,0.6573,0.5213,1.92,2.01,1.81,-0.0553,0.998,1.65-1.85
+MIL @ DAL,Morez Johnson Jr. reb under 4.5 + Brayden Burries 10+ pr,2,0.6478,0.5317,1.88,1.97,1.76,-0.0659,1.0,1.65-1.85
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Brayden Burries 10+ pr,2,0.7142,0.6004,1.67,1.75,1.54,-0.0734,1.001,1.50-1.65
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 10+ pr,2,0.729,0.6089,1.64,1.72,1.52,-0.0739,0.998,1.50-1.65
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + P.J. Washington 4+ reb,2,0.6792,0.5653,1.77,1.86,1.64,-0.0748,0.996,1.50-1.65
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.7014,0.5907,1.69,1.78,1.57,-0.0756,0.999,1.50-1.65
 GSW @ MEM,Cam Spencer pra under 28.5 + Taylor Hendricks 5+ pa,2,0.6071,0.4488,2.23,2.34,2.16,-0.0292,0.997,2.10-2.50
 GSW @ MEM,Cam Spencer pra under 28.5 + Brandin Podziemski 1+ 3pm,2,0.6233,0.4725,2.12,2.22,2.05,-0.0319,1.003,1.85-2.10
 GSW @ MEM,Cam Spencer 3pm under 2.5 + Brandin Podziemski 1+ 3pm,2,0.6183,0.4717,2.12,2.23,2.05,-0.0337,1.003,1.85-2.10
