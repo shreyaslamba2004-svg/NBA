@@ -34,27 +34,27 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910104,TOR,1642347,Jamal Shead,,,1.0,,,
 401910104,TOR,1641869,Malachi Smith,,,1.0,,,
 401910104,TOR,1642266,Ja'Kobe Walter,,,1.0,,,
-401910105,DET,1628381,John Collins,,,1.0,,,
+401910105,DET,1628381,John Collins,Starting,,1.0,,,1.0
 401910105,DET,1630595,Cade Cunningham,Out,,0.0,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,
 401910105,DET,1631105,Jalen Duren,Out,,0.0,Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.,,
 401910105,DET,1629750,Javonte Green,Out,Injury/Illness-LeftAdductorStrain,0.0,Green (adductor) has been ruled out for Monday's game against the Nets.,,
 401910105,DET,904397449,Elijah Harkless,,,1.0,,,
 401910105,DET,1641842,Ronald Holland II,,,1.0,,,
 401910105,DET,1628989,Kevin Huerter,,,1.0,,,
-401910105,DET,1642450,Daniss Jenkins,,,1.0,,,
-401910105,DET,1630198,Isaiah Joe,,,1.0,,,
+401910105,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
+401910105,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
 401910105,DET,905107818,Isaac Jones,,,1.0,,,
 401910105,DET,1642404,Chaz Lanier,,,1.0,,,
 401910105,DET,905258459,Ebuka Okorie,,,1.0,,,
 401910105,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401910105,DET,1627752,Taurean Prince,Out,,0.0,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,
 401910105,DET,1630194,Paul Reed,Out,Injury/Illness-RightAnkleSprain,0.0,Reed (ankle) has been ruled out for Monday's game against the Nets.,,
-401910105,DET,1629130,Duncan Robinson,,,1.0,,,
+401910105,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
 401910105,DET,1642449,Tolu Smith,,,1.0,,,
-401910105,DET,1641709,Ausar Thompson,,,1.0,,,
+401910105,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
 401910105,BKN,905105626,Tyler Bilodeau,,,1.0,,,
-401910105,BKN,905101761,Mikel Brown Jr.,,,1.0,,,
-401910105,BKN,1641730,Noah Clowney,,,1.0,,,
+401910105,BKN,905101761,Mikel Brown Jr.,Starting,,1.0,,,1.0
+401910105,BKN,1641730,Noah Clowney,Starting,,1.0,,,1.0
 401910105,BKN,1642856,Egor Demin,,,1.0,,,
 401910105,BKN,1631165,Keon Ellis,,,1.0,,,
 401910105,BKN,904870564,Joshua Jefferson,Out,GLeague-OnAssignment,0.0,,,
@@ -64,12 +64,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910105,BKN,1641761,Grant Nelson,,,1.0,,,
 401910105,BKN,1629673,Jordan Poole,,,1.0,,,
 401910105,BKN,1642962,Drake Powell,Out,GLeague-OnAssignment,0.0,,,
-401910105,BKN,203944,Julius Randle,,,1.0,,,
+401910105,BKN,203944,Julius Randle,Starting,,1.0,,,1.0
 401910105,BKN,1642879,Ben Saraf,Out,GLeague-Two-Way,0.0,,,
-401910105,BKN,1630549,Day'Ron Sharpe,,,1.0,,,
+401910105,BKN,1630549,Day'Ron Sharpe,Starting,,1.0,,,1.0
 401910105,BKN,1642849,Nolan Traore,Out,Injury/Illness-RightHamstringStrain,0.0,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,
 401910105,BKN,1629021,Moritz Wagner,Out,,0.0,Wagner (knee) has been ruled out for Thursday's game against the Pelicans.,,
-401910105,BKN,1642874,Danny Wolf,,,1.0,,,
+401910105,BKN,1642874,Danny Wolf,Starting,,1.0,,,1.0
 401910106,ORL,1631094,Paolo Banchero,Out,,0.0,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",,
 401910106,ORL,1630217,Desmond Bane,,,1.0,,,
 401910106,ORL,1629048,Goga Bitadze,Available,Injury/Illness-Facemask,1.0,,,
