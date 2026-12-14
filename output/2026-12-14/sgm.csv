@@ -11,13 +11,13 @@ TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pr,2,0.6649,0.5334,1
 TOR @ CHA,Grant Williams 3pm under 1.5 + Jakob Poeltl 10+ pr,2,0.7132,0.5796,1.73,1.81,1.62,-0.0628,1.0,1.50-1.65
 TOR @ CHA,Brandon Miller 20+ pra + Jakob Poeltl 10+ pa,2,0.6613,0.584,1.71,1.8,1.56,-0.0875,1.004,1.50-1.65
 TOR @ CHA,Brandon Miller 20+ pra + Jakob Poeltl 15+ pr,2,0.6617,0.5898,1.7,1.78,1.54,-0.0922,1.002,1.50-1.65
-BKN @ DET,Julius Randle pr under 29.5 + DET win,2,0.4411,0.4084,2.45,2.57,2.45,0.0012,1.055,2.10-2.50
+BKN @ DET,Julius Randle pr under 29.5 + DET win,2,0.4411,0.4038,2.48,2.6,2.49,0.0056,1.055,2.10-2.50
 BKN @ DET,Kevin Huerter 7+ ra + DET win,2,0.4243,0.3918,2.55,2.68,2.48,-0.028,1.023,2.10-2.50
 BKN @ DET,Isaiah Joe pr under 20.5 + Noah Clowney 1+ 3pm,2,0.5258,0.3911,2.56,2.68,2.48,-0.0319,0.999,2.10-2.50
 BKN @ DET,Isaiah Joe pr under 20.5 + Danny Wolf 10+ pra,2,0.6152,0.4665,2.14,2.25,2.06,-0.0391,0.998,1.85-2.10
 BKN @ DET,Isaiah Joe pts under 17.5 + Danny Wolf 10+ pra,2,0.6339,0.483,2.07,2.17,1.99,-0.04,0.999,1.85-2.10
 BKN @ DET,Isaiah Joe pa under 20.5 + Danny Wolf 10+ pra,2,0.6162,0.4764,2.1,2.2,2.0,-0.045,1.0,1.85-2.10
-BKN @ DET,DET win + Kevin Huerter 10+ pa,2,0.6011,0.5849,1.71,1.8,1.63,-0.0484,1.021,1.50-1.65
+BKN @ DET,DET win + Kevin Huerter 10+ pa,2,0.6011,0.5856,1.71,1.79,1.62,-0.0488,1.021,1.50-1.65
 BKN @ DET,Julius Randle 4+ ast + Danny Wolf 10+ pra,2,0.6524,0.5209,1.92,2.02,1.82,-0.0509,1.002,1.65-1.85
 BKN @ DET,DET win + Kevin Huerter 10+ pr,2,0.5948,0.5818,1.72,1.8,1.62,-0.0546,1.016,1.50-1.65
 BKN @ DET,DET win + Duncan Robinson 10+ pts,2,0.5787,0.5791,1.73,1.81,1.63,-0.0578,1.02,1.50-1.65
@@ -35,14 +35,14 @@ PHI @ ORL,Kentavious Caldwell-Pope 3pm under 1.5 + Desmond Bane 10+ pts,2,0.7264
 PHI @ ORL,Jalen Suggs ast under 5.5 + Desmond Bane 10+ pts,2,0.6136,0.5101,1.96,2.06,1.81,-0.0756,0.995,1.65-1.85
 WAS @ BOS,BOS win + Baylor Scheierman 15+ pr,2,0.4574,0.4317,2.32,2.43,2.48,0.0692,1.03,2.10-2.50
 WAS @ BOS,BOS win + Anthony Davis 13+ ra,2,0.4566,0.4201,2.38,2.5,2.49,0.0447,0.996,2.10-2.50
-WAS @ BOS,BOS win + Anthony Davis 10+ reb,2,0.4614,0.4594,2.18,2.29,2.21,0.017,1.003,2.10-2.50
-WAS @ BOS,BOS win + Sam Hauser 10+ pr,2,0.5837,0.6192,1.61,1.7,1.62,0.0046,1.014,1.50-1.65
-WAS @ BOS,BOS win + Baylor Scheierman 10+ pr + Sam Hauser 10+ pr,3,0.539,0.508,1.97,2.07,1.94,-0.0143,1.023,1.85-2.10
+WAS @ BOS,BOS win + Sam Hauser 4+ reb,2,0.4353,0.4317,2.32,2.43,2.37,0.022,1.006,2.10-2.50
+WAS @ BOS,BOS win + Sam Hauser 10+ pr,2,0.5837,0.6141,1.63,1.71,1.64,0.0076,1.014,1.50-1.65
+WAS @ BOS,BOS win + Baylor Scheierman 4+ reb,2,0.5547,0.5807,1.72,1.81,1.71,-0.0084,0.996,1.65-1.85
+WAS @ BOS,BOS win + Baylor Scheierman 10+ pr + Sam Hauser 10+ pr,3,0.539,0.5037,1.99,2.08,1.96,-0.0114,1.023,1.85-2.10
 WAS @ BOS,Anthony Davis 13+ ra + Alex Sarr 5+ pa,2,0.6522,0.4771,2.1,2.2,2.05,-0.0214,1.001,1.85-2.10
-WAS @ BOS,BOS win + Anthony Davis 8+ reb + Sam Hauser 10+ pr,3,0.5006,0.4794,2.09,2.19,2.03,-0.0253,1.018,1.85-2.10
+WAS @ BOS,BOS win + Sam Hauser 10+ pr + Anthony Davis 8+ reb,3,0.5006,0.4759,2.1,2.21,2.05,-0.0229,1.018,1.85-2.10
 WAS @ BOS,BOS win + Baylor Scheierman 10+ pr + Derrick White 10+ pts,3,0.5709,0.5631,1.78,1.86,1.72,-0.0295,1.023,1.65-1.85
-WAS @ BOS,BOS win + Sam Hauser 10+ pr + Derrick White 10+ pts,3,0.5429,0.5481,1.82,1.92,1.76,-0.0328,1.028,1.65-1.85
-WAS @ BOS,BOS win + Sam Hauser 10+ pr + Anthony Davis 6+ reb,3,0.5569,0.5533,1.81,1.9,1.73,-0.0408,1.014,1.65-1.85
+WAS @ BOS,BOS win + Sam Hauser 10+ pr + Derrick White 10+ pts,3,0.5429,0.5435,1.84,1.93,1.78,-0.03,1.028,1.65-1.85
 WAS @ BOS,BOS win + Trae Young 6+ ast,2,0.5461,0.6067,1.65,1.73,1.58,-0.0421,0.982,1.50-1.65
 WAS @ BOS,BOS win + AJ Dybantsa 4+ reb + Derrick White 10+ pts,3,0.5804,0.6112,1.64,1.72,1.54,-0.0598,1.014,1.50-1.65
 MIA @ CHI,Klay Thompson 3pm under 3.5 + Bobby Portis 3pm under 1.5,2,0.6357,0.4232,2.36,2.48,2.39,0.0134,1.002,2.10-2.50
@@ -69,16 +69,15 @@ MIL @ DAL,Naji Marshall ast under 3.5 + Brayden Burries 10+ pr,2,0.6694,0.5277,1
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Brayden Burries 10+ pr,2,0.7142,0.599,1.67,1.75,1.55,-0.0726,1.001,1.50-1.65
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Tyler Herro 1+ 3pm,2,0.7273,0.6088,1.64,1.72,1.52,-0.0734,1.0,1.50-1.65
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 10+ pr,2,0.729,0.6086,1.64,1.73,1.52,-0.0738,0.998,1.50-1.65
-GSW @ MEM,GSW win + Brandin Podziemski 15+ pr,2,0.3591,0.4105,2.44,2.56,2.4,-0.0168,1.035,2.10-2.50
 GSW @ MEM,GSW win + Brandin Podziemski 10+ pts,2,0.369,0.4253,2.35,2.47,2.3,-0.0203,1.034,2.10-2.50
-GSW @ MEM,Cam Spencer pra under 28.5 + Brandin Podziemski 10+ pts,2,0.5704,0.427,2.34,2.46,2.27,-0.0292,1.002,2.10-2.50
-GSW @ MEM,Cam Spencer pra under 28.5 + Brandin Podziemski 1+ 3pm,2,0.6233,0.4715,2.12,2.23,2.05,-0.0316,1.003,1.85-2.10
-GSW @ MEM,Cam Spencer 3pm under 2.5 + Brandin Podziemski 1+ 3pm,2,0.6183,0.4692,2.13,2.24,2.06,-0.0321,1.003,1.85-2.10
-GSW @ MEM,Cam Spencer 3pm under 2.5 + Gui Santos 5+ pr,2,0.6357,0.4886,2.05,2.15,1.97,-0.0371,1.002,1.85-2.10
+GSW @ MEM,Cam Spencer pra under 28.5 + Brandin Podziemski 10+ pts,2,0.5704,0.4218,2.37,2.49,2.31,-0.0239,1.002,2.10-2.50
+GSW @ MEM,Cam Spencer pra under 28.5 + Brandin Podziemski 1+ 3pm,2,0.6233,0.4646,2.15,2.26,2.1,-0.0255,1.003,1.85-2.10
+GSW @ MEM,Cam Spencer pra under 28.5 + Taylor Hendricks 5+ pa,2,0.6071,0.4465,2.24,2.35,2.18,-0.0266,0.997,2.10-2.50
+GSW @ MEM,Cam Spencer 3pm under 2.5 + Brandin Podziemski 1+ 3pm,2,0.6183,0.4681,2.14,2.24,2.07,-0.0313,1.003,1.85-2.10
+GSW @ MEM,Cam Spencer pra under 28.5 + Gui Santos 5+ pr,2,0.6383,0.4831,2.07,2.17,2.0,-0.0351,0.998,1.85-2.10
 GSW @ MEM,Cam Spencer pts under 17.5 + Gui Santos 5+ pr,2,0.645,0.5125,1.95,2.05,1.84,-0.0552,0.997,1.65-1.85
-GSW @ MEM,Zach Edey pr under 18.5 + Brandin Podziemski 10+ pr,2,0.6084,0.5026,1.99,2.09,1.85,-0.0703,0.998,1.65-1.85
-GSW @ MEM,Zach Edey pr under 18.5 + Gui Santos 5+ pr,2,0.589,0.4982,2.01,2.11,1.85,-0.0783,0.997,1.65-1.85
-GSW @ MEM,Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.641,0.588,1.7,1.79,1.53,-0.0995,1.003,1.50-1.65
+GSW @ MEM,Zach Edey pr under 18.5 + Gui Santos 5+ pr,2,0.589,0.499,2.0,2.1,1.85,-0.0769,0.997,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 10+ pts + Yaxel Lendeborg 1+ 3pm,3,0.586,0.518,1.93,2.03,1.65,-0.1469,1.005,1.50-1.65
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pts,2,0.3917,0.4983,2.01,2.11,2.0,-0.0031,1.033,1.85-2.10
 NYK @ HOU,HOU win + OG Anunoby 4+ reb,2,0.3491,0.4104,2.44,2.56,2.41,-0.012,0.996,2.10-2.50
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pa,2,0.4193,0.5403,1.85,1.94,1.82,-0.016,1.023,1.65-1.85
