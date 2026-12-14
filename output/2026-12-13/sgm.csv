@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ SAC,Zion Williamson pts under 23.5 + Zach LaVine 1+ 3pm,2,0.5289,0.4375,2.29,2.4,2.26,-0.0116,0.997,2.10-2.50
-NOP @ SAC,Zion Williamson pts under 23.5 + Saddiq Bey 10+ pra,2,0.5531,0.4639,2.16,2.26,2.12,-0.0167,0.996,2.10-2.50
-NOP @ SAC,Zion Williamson pts under 23.5 + Zach LaVine 10+ pa,2,0.5376,0.4559,2.19,2.3,2.15,-0.0193,0.997,2.10-2.50
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6303,0.4778,2.09,2.2,2.03,-0.0278,0.999,1.85-2.10
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Herbert Jones 5+ pra,2,0.6145,0.4742,2.11,2.21,2.04,-0.0313,1.001,1.85-2.10
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Zach LaVine 10+ pa,2,0.6101,0.4677,2.14,2.25,2.06,-0.0344,0.996,1.85-2.10
-NOP @ SAC,Zach LaVine 2+ 3pm + Saddiq Bey 10+ pra,2,0.6985,0.5418,1.85,1.94,1.76,-0.046,1.001,1.65-1.85
-NOP @ SAC,Zach LaVine 2+ 3pm + Herbert Jones 5+ pra,2,0.6787,0.536,1.87,1.96,1.77,-0.0524,1.0,1.65-1.85
-NOP @ SAC,Zach LaVine 2+ 3pm + Domantas Sabonis 8+ reb,2,0.6445,0.5159,1.94,2.04,1.83,-0.0569,0.999,1.65-1.85
-NOP @ SAC,Herbert Jones 5+ pa + Yves Missi 4+ reb,2,0.6688,0.5912,1.69,1.78,1.53,-0.0936,1.0,1.50-1.65
-NOP @ SAC,Herbert Jones 5+ pa + Saddiq Bey 10+ pra + Jeremiah Fears 10+ pts,3,0.6646,0.5457,1.83,1.92,1.6,-0.128,1.007,1.50-1.65
-NOP @ SAC,Herbert Jones 5+ pa + Saddiq Bey 10+ pra + De'Andre Hunter 1+ 3pm,3,0.6899,0.5646,1.77,1.86,1.54,-0.1304,1.003,1.50-1.65
+NOP @ SAC,Saddiq Bey 13+ pts + Herbert Jones 5+ pr,2,0.542,0.4147,2.41,2.53,2.39,-0.0101,1.007,2.10-2.50
+NOP @ SAC,Saddiq Bey 15+ pra + NOP win,2,0.5032,0.4601,2.17,2.28,2.14,-0.0165,1.026,2.10-2.50
+NOP @ SAC,Precious Achiuwa pts under 11.5 + Saddiq Bey 15+ pra,2,0.5965,0.4147,2.41,2.53,2.37,-0.0168,1.0,2.10-2.50
+NOP @ SAC,Precious Achiuwa pts under 10.5 + Herbert Jones 5+ pra,2,0.6116,0.4704,2.13,2.23,2.06,-0.03,1.002,1.85-2.10
+NOP @ SAC,Saddiq Bey 13+ pts + Domantas Sabonis 15+ pr,2,0.5809,0.4696,2.13,2.24,2.06,-0.0324,1.001,1.85-2.10
+NOP @ SAC,NOP win + Herbert Jones 5+ pa,2,0.5023,0.4794,2.09,2.19,2.01,-0.0344,1.023,1.85-2.10
+NOP @ SAC,Saddiq Bey 15+ pra + Herbert Jones 5+ pa,2,0.7113,0.5509,1.82,1.91,1.73,-0.0491,1.004,1.65-1.85
+NOP @ SAC,NOP win + Saddiq Bey 10+ pra,2,0.5701,0.5557,1.8,1.89,1.7,-0.057,1.005,1.65-1.85
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Herbert Jones 5+ pra,2,0.7078,0.5537,1.81,1.9,1.7,-0.058,0.997,1.65-1.85
+NOP @ SAC,Saddiq Bey 15+ pra + Jeremiah Fears 10+ pts,2,0.7129,0.5773,1.73,1.82,1.63,-0.0608,1.006,1.50-1.65
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Jeremiah Fears 10+ pr,2,0.7096,0.568,1.76,1.85,1.65,-0.0638,0.998,1.50-1.65
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.7179,0.5789,1.73,1.81,1.62,-0.0647,1.0,1.50-1.65
