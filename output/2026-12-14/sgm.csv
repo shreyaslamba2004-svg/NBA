@@ -2,23 +2,22 @@ matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,
 TOR @ CHA,Immanuel Quickley pts under 16.5 + Brandon Miller 10+ pts,2,0.6868,0.4703,2.13,2.23,2.14,0.0064,0.999,2.10-2.50
 TOR @ CHA,Immanuel Quickley pts under 16.5 + Brandon Miller 15+ pr,2,0.662,0.4543,2.2,2.31,2.21,0.0054,0.999,2.10-2.50
 TOR @ CHA,Immanuel Quickley pts under 16.5 + Brandon Miller 20+ pra,2,0.6009,0.4134,2.42,2.54,2.43,0.0041,0.999,2.10-2.50
+TOR @ CHA,Immanuel Quickley pts under 16.5 + Brandon Miller 10+ pa,2,0.7172,0.4983,2.01,2.11,2.01,0.0025,1.0,1.85-2.10
 TOR @ CHA,Immanuel Quickley pr under 20.5 + Brandon Miller 15+ pra,2,0.7041,0.4895,2.04,2.14,2.04,0.0002,0.999,1.85-2.10
 TOR @ CHA,Immanuel Quickley pa under 23.5 + Brandon Miller 15+ pra,2,0.6978,0.4868,2.05,2.16,2.05,-0.0009,1.0,1.85-2.10
-TOR @ CHA,Immanuel Quickley pts under 16.5 + Brandon Miller 1+ 3pm,2,0.6939,0.4881,2.05,2.15,2.04,-0.0027,0.999,1.85-2.10
 TOR @ CHA,Jakob Poeltl reb under 8.5 + Brandon Miller 15+ pra,2,0.7263,0.5402,1.85,1.94,1.79,-0.0304,0.999,1.65-1.85
+TOR @ CHA,Jakob Poeltl reb under 8.5 + Brandon Miller 10+ pa,2,0.7427,0.5556,1.8,1.89,1.74,-0.0317,0.999,1.65-1.85
 TOR @ CHA,Jakob Poeltl reb under 8.5 + Brandon Miller 1+ 3pm,2,0.7199,0.5452,1.83,1.93,1.77,-0.035,1.0,1.65-1.85
-TOR @ CHA,Jakob Poeltl reb under 8.5 + Naz Reid 15+ pr,2,0.7067,0.5352,1.87,1.96,1.8,-0.0358,0.999,1.65-1.85
-TOR @ CHA,Brandon Miller 20+ pra + Naz Reid 1+ 3pm + Grayson Allen 10+ pr,3,0.6244,0.5528,1.81,1.9,1.55,-0.1453,1.007,1.50-1.65
-BKN @ DET,Isaiah Joe pra under 22.5 + Danny Wolf 5+ pa,2,0.6041,0.4607,2.17,2.28,2.08,-0.0401,0.999,1.85-2.10
-BKN @ DET,Isaiah Joe pr under 19.5 + Danny Wolf 5+ pa,2,0.6159,0.4705,2.13,2.23,2.04,-0.041,0.999,1.85-2.10
-BKN @ DET,Danny Wolf 3pm under 1.5 + Ausar Thompson 1+ stl,2,0.5071,0.3975,2.52,2.64,2.41,-0.043,1.005,2.10-2.50
-BKN @ DET,Mikel Brown Jr. pr under 17.5 + Danny Wolf 5+ pa,2,0.5944,0.453,2.21,2.32,2.11,-0.0431,0.996,2.10-2.50
-BKN @ DET,Mikel Brown Jr. pra under 21.5 + Danny Wolf 5+ pa,2,0.6041,0.4628,2.16,2.27,2.06,-0.0444,0.997,1.85-2.10
-BKN @ DET,Isaiah Joe pra under 22.5 + Daniss Jenkins 1+ 3pm,2,0.5529,0.4288,2.33,2.45,2.23,-0.0447,1.0,2.10-2.50
-BKN @ DET,Isaiah Joe 3pm under 3.5 + Danny Wolf 5+ pa,2,0.6564,0.523,1.91,2.01,1.8,-0.0562,1.0,1.65-1.85
-BKN @ DET,Mikel Brown Jr. 3pm under 2.5 + Danny Wolf 5+ pa,2,0.664,0.5284,1.89,1.99,1.79,-0.0566,0.999,1.65-1.85
-BKN @ DET,Mikel Brown Jr. pa under 19.5 + Duncan Robinson 1+ 3pm,2,0.6388,0.5145,1.94,2.04,1.83,-0.058,1.0,1.65-1.85
-BKN @ DET,Danny Wolf 5+ pa + Daniss Jenkins 1+ 3pm + Duncan Robinson 10+ pts,3,0.6258,0.5579,1.79,1.88,1.53,-0.1487,1.006,1.50-1.65
+BKN @ DET,Isaiah Joe pts under 16.5 + Danny Wolf 5+ pa,2,0.6179,0.4644,2.15,2.26,2.08,-0.0357,0.998,1.85-2.10
+BKN @ DET,Isaiah Joe pa under 19.5 + Danny Wolf 5+ pa,2,0.6048,0.4557,2.19,2.3,2.11,-0.0362,0.998,2.10-2.50
+BKN @ DET,Danny Wolf 3pm under 1.5 + Ausar Thompson 1+ stl,2,0.5071,0.3924,2.55,2.68,2.45,-0.0376,1.005,2.10-2.50
+BKN @ DET,Isaiah Joe pr under 20.5 + Danny Wolf 5+ pa,2,0.6576,0.4993,2.0,2.1,1.93,-0.0378,1.0,1.85-2.10
+BKN @ DET,Danny Wolf 3pm under 1.5 + Duncan Robinson 10+ pra,2,0.5834,0.4475,2.23,2.35,2.15,-0.0381,1.002,2.10-2.50
+BKN @ DET,Isaiah Joe pra under 23.5 + Danny Wolf 5+ pa,2,0.6415,0.488,2.05,2.15,1.97,-0.039,0.999,1.85-2.10
+BKN @ DET,Isaiah Joe pr under 20.5 + Duncan Robinson 1+ 3pm,2,0.6616,0.5178,1.93,2.03,1.84,-0.0488,0.998,1.65-1.85
+BKN @ DET,Isaiah Joe 3pm under 3.5 + Danny Wolf 5+ pa,2,0.6564,0.5153,1.94,2.04,1.84,-0.0505,1.0,1.65-1.85
+BKN @ DET,Mikel Brown Jr. 3pm under 2.5 + Danny Wolf 5+ pa,2,0.664,0.528,1.89,1.99,1.79,-0.0563,0.999,1.65-1.85
+BKN @ DET,Danny Wolf 5+ pa + Duncan Robinson 10+ pts + Daniss Jenkins 1+ 3pm,3,0.6258,0.5521,1.81,1.9,1.55,-0.1457,1.006,1.50-1.65
 PHI @ ORL,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pa,2,0.5841,0.4367,2.29,2.4,2.22,-0.0284,1.005,2.10-2.50
 PHI @ ORL,Kentavious Caldwell-Pope 3pm under 1.5 + Wendell Carter Jr. 20+ pra,2,0.5592,0.4119,2.43,2.55,2.34,-0.0352,0.994,2.10-2.50
 PHI @ ORL,Wendell Carter Jr. 10+ ra + Desmond Bane 15+ pts,2,0.5379,0.4195,2.38,2.5,2.29,-0.0373,1.01,2.10-2.50
@@ -31,51 +30,52 @@ PHI @ ORL,Kentavious Caldwell-Pope 3pm under 1.5 + Anthony Black 15+ pra,2,0.699
 PHI @ ORL,Wendell Carter Jr. 10+ pa + Desmond Bane 15+ pts,2,0.6697,0.5804,1.72,1.81,1.59,-0.077,1.009,1.50-1.65
 PHI @ ORL,Wendell Carter Jr. 10+ pa + Jalen Suggs 1+ 3pm + Anthony Black 15+ pra,3,0.6593,0.5386,1.86,1.95,1.63,-0.1216,1.008,1.50-1.65
 PHI @ ORL,Wendell Carter Jr. 10+ pa + Kentavious Caldwell-Pope 5+ pr + Anthony Black 15+ pra,3,0.6546,0.5359,1.87,1.96,1.64,-0.1219,1.008,1.50-1.65
-WAS @ BOS,Derrick White pra under 26.5 + Anthony Davis 8+ reb,2,0.5876,0.4117,2.43,2.55,2.4,-0.013,0.995,2.10-2.50
-WAS @ BOS,Derrick White pa under 23.5 + Anthony Davis 8+ reb,2,0.6227,0.439,2.28,2.39,2.24,-0.0146,0.996,2.10-2.50
-WAS @ BOS,Derrick White pts under 16.5 + Anthony Davis 8+ reb,2,0.5637,0.3978,2.51,2.64,2.47,-0.0155,0.996,2.10-2.50
-WAS @ BOS,Derrick White pa under 23.5 + Alex Sarr 5+ pa,2,0.6896,0.4971,2.01,2.11,1.97,-0.0198,0.999,1.85-2.10
-WAS @ BOS,Derrick White pa under 23.5 + Anthony Davis 25+ pra,2,0.6593,0.4804,2.08,2.19,2.03,-0.0253,0.997,1.85-2.10
-WAS @ BOS,Derrick White pra under 26.5 + Trae Young 15+ pa,2,0.6464,0.4741,2.11,2.21,2.05,-0.0262,0.998,1.85-2.10
-WAS @ BOS,BOS win + Anthony Davis 8+ reb,2,0.6148,0.5977,1.67,1.76,1.59,-0.0509,1.0,1.50-1.65
-WAS @ BOS,BOS win + Trae Young 6+ ast,2,0.5919,0.6081,1.64,1.73,1.51,-0.0829,0.985,1.50-1.65
-WAS @ BOS,BOS win + Anthony Davis 8+ reb + Alex Sarr 5+ pa,3,0.5787,0.5183,1.93,2.03,1.75,-0.0921,0.997,1.65-1.85
-WAS @ BOS,BOS win + Anthony Davis 8+ reb + AJ Dybantsa 4+ reb,3,0.5774,0.5336,1.87,1.97,1.69,-0.0976,1.001,1.65-1.85
-WAS @ BOS,BOS win + Anthony Davis 8+ reb + Trae Young 1+ 3pm,3,0.556,0.5123,1.95,2.05,1.75,-0.1034,0.994,1.65-1.85
-WAS @ BOS,BOS win + Alex Sarr 5+ pa + Anthony Davis 25+ pra,3,0.6061,0.5611,1.78,1.87,1.58,-0.1115,0.987,1.50-1.65
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Bobby Portis 3pm under 1.5,2,0.5927,0.4121,2.43,2.55,2.43,0.002,1.007,2.10-2.50
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Isaac Okoro 3pm under 1.5,2,0.5844,0.4065,2.46,2.58,2.45,-0.0037,1.002,2.10-2.50
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 25+ pra,2,0.649,0.4802,2.08,2.19,2.02,-0.0301,0.996,1.85-2.10
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6982,0.5203,1.92,2.02,1.86,-0.0309,0.998,1.85-2.10
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pr,2,0.6831,0.5108,1.96,2.06,1.89,-0.0334,0.996,1.85-2.10
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Isaac Okoro 5+ pr,2,0.721,0.5429,1.84,1.93,1.78,-0.0335,0.999,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Davion Mitchell 15+ pra,2,0.7316,0.5484,1.82,1.91,1.76,-0.0335,0.997,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Isaac Okoro 5+ pa,2,0.69,0.5222,1.91,2.01,1.85,-0.0361,0.997,1.65-1.85
-MIA @ CHI,Klay Thompson ast under 2.5 + Bobby Portis 3pm under 1.5,2,0.5322,0.4212,2.37,2.49,2.26,-0.0468,1.009,2.10-2.50
-MIA @ CHI,Klay Thompson ast under 2.5 + Bam Adebayo 20+ pra,2,0.6571,0.5588,1.79,1.88,1.64,-0.081,0.997,1.50-1.65
-MIA @ CHI,Bobby Portis 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6837,0.5857,1.71,1.79,1.57,-0.0813,1.0,1.50-1.65
-MIA @ CHI,Klay Thompson ast under 2.5 + Davion Mitchell 15+ pra,2,0.6561,0.5599,1.79,1.88,1.64,-0.0817,0.998,1.50-1.65
-MIL @ DAL,Naji Marshall pa under 15.5 + Jaime Jaquez Jr. 10+ pa,2,0.6223,0.4559,2.19,2.3,2.14,-0.0229,0.999,2.10-2.50
-MIL @ DAL,Naji Marshall pa under 15.5 + P.J. Washington 4+ reb,2,0.613,0.4531,2.21,2.32,2.15,-0.0258,0.999,2.10-2.50
-MIL @ DAL,Naji Marshall pa under 15.5 + Tyler Herro 1+ 3pm,2,0.6412,0.4739,2.11,2.22,2.05,-0.0263,0.999,1.85-2.10
-MIL @ DAL,Naji Marshall pa under 15.5 + Cooper Flagg 4+ reb,2,0.6148,0.459,2.18,2.29,2.11,-0.0294,0.999,2.10-2.50
-MIL @ DAL,Naji Marshall pa under 15.5 + Brayden Burries 10+ pra,2,0.6381,0.479,2.09,2.19,2.02,-0.0301,1.0,1.85-2.10
-MIL @ DAL,Naji Marshall pa under 15.5 + Daniel Gafford 4+ reb,2,0.6288,0.4726,2.12,2.22,2.05,-0.0327,0.998,1.85-2.10
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Tyler Herro 1+ 3pm,2,0.7124,0.5761,1.74,1.82,1.64,-0.0575,1.004,1.50-1.65
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Jaime Jaquez Jr. 10+ pa,2,0.688,0.5515,1.81,1.9,1.71,-0.0589,0.999,1.65-1.85
-MIL @ DAL,Kel'el Ware pa under 15.5 + Brayden Burries 10+ pra,2,0.6383,0.5111,1.96,2.05,1.84,-0.0602,0.996,1.65-1.85
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + P.J. Washington 4+ reb,2,0.6778,0.5482,1.82,1.92,1.71,-0.0615,0.999,1.65-1.85
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Brayden Burries 10+ pra,2,0.7054,0.5794,1.73,1.81,1.61,-0.0658,1.0,1.50-1.65
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.6942,0.5709,1.75,1.84,1.63,-0.0696,0.996,1.50-1.65
+WAS @ BOS,Derrick White pra under 26.5 + Anthony Davis 8+ reb,2,0.5876,0.4081,2.45,2.57,2.43,-0.0091,0.995,2.10-2.50
+WAS @ BOS,Derrick White pra under 26.5 + Alex Sarr 10+ pr,2,0.5919,0.4167,2.4,2.52,2.38,-0.0099,0.999,2.10-2.50
+WAS @ BOS,Derrick White pa under 23.5 + Anthony Davis 8+ reb,2,0.6227,0.437,2.29,2.4,2.26,-0.0127,0.996,2.10-2.50
+WAS @ BOS,Derrick White pa under 23.5 + Alex Sarr 5+ pa,2,0.6896,0.4964,2.01,2.12,1.98,-0.019,0.999,1.85-2.10
+WAS @ BOS,Derrick White pa under 23.5 + Anthony Davis 25+ pra,2,0.6593,0.4744,2.11,2.21,2.06,-0.0206,0.997,1.85-2.10
+WAS @ BOS,Derrick White pra under 26.5 + Trae Young 15+ pa,2,0.6464,0.4706,2.13,2.23,2.08,-0.0227,0.998,1.85-2.10
+WAS @ BOS,BOS win + Anthony Davis 8+ reb,2,0.6148,0.5979,1.67,1.76,1.59,-0.051,1.0,1.50-1.65
+WAS @ BOS,BOS win + Alex Sarr 10+ pr,2,0.6108,0.6022,1.66,1.74,1.55,-0.0647,0.99,1.50-1.65
+WAS @ BOS,BOS win + Trae Young 6+ ast,2,0.5919,0.606,1.65,1.73,1.51,-0.0819,0.985,1.50-1.65
+WAS @ BOS,BOS win + Anthony Davis 8+ reb + Alex Sarr 5+ pa,3,0.5787,0.5203,1.92,2.02,1.74,-0.0933,0.997,1.65-1.85
+WAS @ BOS,BOS win + Anthony Davis 8+ reb + Trae Young 1+ 3pm,3,0.556,0.5129,1.95,2.05,1.75,-0.1037,0.994,1.65-1.85
+WAS @ BOS,BOS win + Anthony Davis 8+ reb + Trae Young 15+ pa,3,0.572,0.5256,1.9,2.0,1.7,-0.1044,0.992,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.695,0.5124,1.95,2.05,1.9,-0.0266,0.998,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7327,0.5405,1.85,1.94,1.8,-0.0275,0.997,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Matas Buzelis 1+ 3pm,2,0.6835,0.5098,1.96,2.06,1.9,-0.0289,0.999,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Davion Mitchell 15+ pra,2,0.7264,0.54,1.85,1.94,1.79,-0.0313,0.996,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Isaac Okoro 5+ pa,2,0.6744,0.5097,1.96,2.06,1.9,-0.0334,0.999,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Davion Mitchell 10+ pts,2,0.6015,0.4478,2.23,2.34,2.16,-0.034,0.993,2.10-2.50
+MIA @ CHI,Josh Giddey ra under 15.5 + Bam Adebayo 25+ pra,2,0.5317,0.4261,2.35,2.46,2.21,-0.0591,0.997,2.10-2.50
+MIA @ CHI,Bam Adebayo 32+ pra + Davion Mitchell 10+ pts,2,0.4686,0.4,2.5,2.63,2.35,-0.0599,1.021,2.10-2.50
+MIA @ CHI,Klay Thompson ast under 2.5 + Matas Buzelis 1+ 3pm,2,0.6214,0.5301,1.89,1.98,1.74,-0.0771,1.002,1.65-1.85
+MIA @ CHI,Klay Thompson ast under 2.5 + Bam Adebayo 20+ pra,2,0.665,0.5611,1.78,1.87,1.64,-0.0773,0.999,1.50-1.65
+MIA @ CHI,Klay Thompson ast under 2.5 + Davion Mitchell 15+ pra,2,0.6592,0.5604,1.78,1.87,1.64,-0.081,0.997,1.50-1.65
+MIA @ CHI,Bam Adebayo 25+ pra + Davion Mitchell 10+ pts + Matas Buzelis 1+ 3pm,3,0.5886,0.5211,1.92,2.02,1.64,-0.1449,1.008,1.50-1.65
+MIL @ DAL,Naji Marshall pra under 19.5 + Jaime Jaquez Jr. 10+ pa,2,0.6521,0.4831,2.07,2.17,2.01,-0.0286,0.999,1.85-2.10
+MIL @ DAL,Naji Marshall pra under 19.5 + P.J. Washington 4+ reb,2,0.6433,0.4788,2.09,2.19,2.03,-0.0288,1.0,1.85-2.10
+MIL @ DAL,Naji Marshall pa under 16.5 + Jaime Jaquez Jr. 10+ pa,2,0.6679,0.4972,2.01,2.11,1.95,-0.029,1.0,1.85-2.10
+MIL @ DAL,Naji Marshall pra under 19.5 + Daniel Gafford 1+ blk,2,0.5795,0.4351,2.3,2.41,2.23,-0.0315,1.0,2.10-2.50
+MIL @ DAL,Naji Marshall pa under 16.5 + Daniel Gafford 1+ blk,2,0.5916,0.4463,2.24,2.35,2.16,-0.0351,0.998,2.10-2.50
+MIL @ DAL,Naji Marshall pa under 16.5 + Brayden Burries 10+ pra,2,0.6847,0.5214,1.92,2.01,1.85,-0.0359,1.0,1.65-1.85
+MIL @ DAL,Naji Marshall ast under 3.5 + Daniel Gafford 1+ blk,2,0.5762,0.4371,2.29,2.4,2.2,-0.0379,0.998,2.10-2.50
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Tyler Herro 1+ 3pm,2,0.7124,0.5826,1.72,1.8,1.61,-0.0615,1.004,1.50-1.65
+MIL @ DAL,Morez Johnson Jr. reb under 4.5 + Tyler Herro 1+ 3pm,2,0.6497,0.5264,1.9,1.99,1.78,-0.0629,0.999,1.65-1.85
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Jaime Jaquez Jr. 10+ pa,2,0.688,0.5578,1.79,1.88,1.68,-0.0629,0.999,1.65-1.85
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Brayden Burries 10+ pra,2,0.7054,0.585,1.71,1.79,1.59,-0.0695,1.0,1.50-1.65
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.6942,0.5774,1.73,1.82,1.6,-0.0736,0.996,1.50-1.65
 GSW @ MEM,Cam Spencer pra under 29.5 + Taylor Hendricks 5+ pa,2,0.64,0.4585,2.18,2.29,2.15,-0.0152,0.998,2.10-2.50
-GSW @ MEM,Cam Spencer pra under 29.5 + Brandin Podziemski 1+ 3pm,2,0.6564,0.4815,2.08,2.18,2.04,-0.0184,1.002,1.85-2.10
+GSW @ MEM,GSW -1.5 + Brandin Podziemski 15+ pr,2,0.3357,0.4004,2.5,2.62,2.46,-0.0155,1.038,2.10-2.50
+GSW @ MEM,Cam Spencer pra under 29.5 + Brandin Podziemski 10+ pr,2,0.6956,0.5032,1.99,2.09,1.96,-0.0162,1.0,1.85-2.10
 GSW @ MEM,Cam Spencer pa under 25.5 + Taylor Hendricks 5+ pa,2,0.6227,0.4489,2.23,2.34,2.19,-0.0188,0.997,2.10-2.50
-GSW @ MEM,Cam Spencer pra under 29.5 + Yaxel Lendeborg 1+ 3pm,2,0.5717,0.418,2.39,2.51,2.34,-0.021,0.998,2.10-2.50
-GSW @ MEM,Cam Spencer pa under 25.5 + Brandin Podziemski 1+ 3pm,2,0.6383,0.4712,2.12,2.23,2.07,-0.0224,1.001,1.85-2.10
-GSW @ MEM,Cam Spencer pra under 29.5 + Yaxel Lendeborg 4+ reb,2,0.6553,0.4859,2.06,2.16,2.0,-0.0267,0.997,1.85-2.10
-GSW @ MEM,Cam Spencer ast under 8.5 + Brandin Podziemski 1+ 3pm,2,0.6446,0.5221,1.92,2.01,1.8,-0.0592,1.002,1.65-1.85
-GSW @ MEM,Cam Spencer ast under 8.5 + Yaxel Lendeborg 4+ reb,2,0.6445,0.5276,1.9,1.99,1.77,-0.0659,0.998,1.65-1.85
-GSW @ MEM,Yaxel Lendeborg 1+ 3pm + Taylor Hendricks 10+ pra,2,0.6095,0.5775,1.73,1.82,1.54,-0.1115,1.0,1.50-1.65
+GSW @ MEM,Cam Spencer pra under 29.5 + Brandin Podziemski 1+ 3pm,2,0.6564,0.4822,2.07,2.18,2.03,-0.0188,1.002,1.85-2.10
+GSW @ MEM,Cam Spencer pa under 25.5 + Brandin Podziemski 10+ pr,2,0.6765,0.4925,2.03,2.13,1.99,-0.0201,0.999,1.85-2.10
+GSW @ MEM,Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.641,0.5943,1.68,1.77,1.51,-0.1026,1.003,1.50-1.65
+GSW @ MEM,Brandin Podziemski 15+ pr + Taylor Hendricks 10+ pra,2,0.623,0.5842,1.71,1.8,1.53,-0.1057,1.003,1.50-1.65
+GSW @ MEM,Yaxel Lendeborg 1+ 3pm + Taylor Hendricks 10+ pra,2,0.6095,0.5801,1.72,1.81,1.53,-0.1127,1.0,1.50-1.65
+GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,3,0.5694,0.5007,2.0,2.1,1.71,-0.1458,1.004,1.65-1.85
 NYK @ HOU,Reed Sheppard 3pm under 2.5 + Tari Eason stl under 1.5,2,0.6983,0.4567,2.19,2.3,2.23,0.0196,1.0,2.10-2.50
 NYK @ HOU,Reed Sheppard 3pm under 2.5 + Tari Eason 3pm under 1.5,2,0.6766,0.4543,2.2,2.31,2.22,0.0105,1.0,2.10-2.50
 NYK @ HOU,Reed Sheppard 3pm under 2.5 + OG Anunoby 15+ pra,2,0.8096,0.5717,1.75,1.84,1.74,-0.0071,1.0,1.65-1.85
@@ -88,18 +88,18 @@ NYK @ HOU,Reed Sheppard 3pm under 2.5 + Tari Eason stl under 1.5 + OG Anunoby 15
 NYK @ HOU,Tari Eason stl under 1.5 + OG Anunoby 15+ pra,2,0.7241,0.5934,1.69,1.77,1.58,-0.0643,1.003,1.50-1.65
 NYK @ HOU,Tari Eason stl under 1.5 + Alperen Sengun 25+ pra,2,0.7088,0.5834,1.71,1.8,1.6,-0.0694,0.998,1.50-1.65
 NYK @ HOU,Tari Eason stl under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.7032,0.582,1.72,1.8,1.6,-0.0715,0.998,1.50-1.65
-ATL @ PHX,PHX win + Dillon Brooks 15+ pa,2,0.3946,0.4256,2.35,2.47,2.3,-0.022,1.048,2.10-2.50
-ATL @ PHX,PHX -1.5 + Dillon Brooks 15+ pa,2,0.3725,0.4005,2.5,2.62,2.42,-0.0318,1.049,2.10-2.50
-ATL @ PHX,PHX win + Dillon Brooks 15+ pra,2,0.44,0.4684,2.13,2.24,2.04,-0.0445,1.02,1.85-2.10
-ATL @ PHX,PHX win + Dillon Brooks 1+ 3pm,2,0.4315,0.4555,2.2,2.31,2.1,-0.0449,1.016,1.85-2.10
-ATL @ PHX,PHX win + Jordan Goodwin 5+ pa,2,0.4325,0.4571,2.19,2.3,2.09,-0.0459,1.016,1.85-2.10
-ATL @ PHX,PHX win + Miles Bridges 1+ 3pm,2,0.39,0.4153,2.41,2.53,2.29,-0.0506,1.013,2.10-2.50
-ATL @ PHX,Dejounte Murray 1+ 3pm + Dillon Brooks 15+ pra,2,0.6517,0.5187,1.93,2.02,1.82,-0.0553,1.0,1.65-1.85
-ATL @ PHX,Dillon Brooks 2+ 3pm + Jordan Goodwin 5+ pa,2,0.6273,0.5108,1.96,2.06,1.84,-0.0575,1.008,1.65-1.85
-ATL @ PHX,Dejounte Murray 1+ 3pm + Aaron Wiggins 10+ pa,2,0.6685,0.5364,1.86,1.96,1.76,-0.0579,1.0,1.65-1.85
-ATL @ PHX,Jordan Goodwin 5+ pa + Dillon Brooks 15+ pra + Miles Bridges 1+ 3pm,3,0.6866,0.5648,1.77,1.86,1.54,-0.128,1.003,1.50-1.65
-ATL @ PHX,Jordan Goodwin 5+ pa + Aaron Wiggins 10+ pts + Dillon Brooks 15+ pa,3,0.6482,0.5423,1.84,1.94,1.6,-0.1304,1.006,1.50-1.65
-ATL @ PHX,Jordan Goodwin 5+ pa + Miles Bridges 1+ 3pm + Aaron Wiggins 10+ pts,3,0.6598,0.545,1.83,1.93,1.6,-0.1306,1.001,1.50-1.65
+ATL @ PHX,PHX win + Dillon Brooks 15+ pa,2,0.3946,0.4228,2.37,2.48,2.29,-0.0297,1.048,2.10-2.50
+ATL @ PHX,PHX -1.5 + Dillon Brooks 15+ pa,2,0.3725,0.401,2.49,2.62,2.41,-0.0321,1.049,2.10-2.50
+ATL @ PHX,Dejounte Murray 1+ 3pm + Dillon Brooks 1+ 3pm,2,0.6422,0.5058,1.98,2.08,1.88,-0.05,1.001,1.85-2.10
+ATL @ PHX,Dejounte Murray 1+ 3pm + Jordan Goodwin 5+ pa,2,0.6442,0.5083,1.97,2.07,1.87,-0.0507,1.001,1.85-2.10
+ATL @ PHX,Dillon Brooks 4+ reb + Aaron Wiggins 10+ pts,2,0.4991,0.4029,2.48,2.61,2.35,-0.0525,1.005,2.10-2.50
+ATL @ PHX,PHX win + Dillon Brooks 15+ pra,2,0.44,0.4662,2.14,2.25,2.03,-0.0526,1.02,1.85-2.10
+ATL @ PHX,Dejounte Murray 1+ 3pm + Dillon Brooks 15+ pra,2,0.6517,0.5173,1.93,2.03,1.83,-0.0542,1.0,1.65-1.85
+ATL @ PHX,Dillon Brooks 2+ 3pm + Jordan Goodwin 5+ pa,2,0.6273,0.5153,1.94,2.04,1.83,-0.0547,1.008,1.65-1.85
+ATL @ PHX,Dejounte Murray 1+ 3pm + Aaron Wiggins 10+ pa,2,0.6685,0.5345,1.87,1.96,1.76,-0.0566,1.0,1.65-1.85
+ATL @ PHX,Jordan Goodwin 5+ pa + Miles Bridges 1+ 3pm + Dillon Brooks 15+ pra,3,0.6866,0.568,1.76,1.85,1.53,-0.1297,1.003,1.50-1.65
+ATL @ PHX,Miles Bridges 1+ 3pm + Aaron Wiggins 10+ pts + Dillon Brooks 15+ pra,3,0.6703,0.5562,1.8,1.89,1.56,-0.1299,1.004,1.50-1.65
+ATL @ PHX,Jordan Goodwin 5+ pa + Miles Bridges 1+ 3pm + Aaron Wiggins 10+ pts,3,0.6598,0.5444,1.84,1.93,1.6,-0.1302,1.001,1.50-1.65
 MIN @ UTA,Ayo Dosunmu 21+ pa + Jonathan Kuminga 15+ pr,2,0.501,0.4072,2.46,2.58,2.36,-0.0373,1.025,2.10-2.50
 MIN @ UTA,Ayo Dosunmu 25+ pra + Jonathan Kuminga 15+ pr,2,0.5,0.4149,2.41,2.53,2.31,-0.0405,1.025,2.10-2.50
 MIN @ UTA,Ayo Dosunmu 17+ pts + Jonathan Kuminga 15+ pr,2,0.4998,0.4126,2.42,2.54,2.31,-0.0459,1.022,2.10-2.50
@@ -114,12 +114,13 @@ MIN @ UTA,MIN win + Jusuf Nurkic 4+ reb,2,0.5703,0.574,1.74,1.83,1.58,-0.0915,1.
 MIN @ UTA,MIN win + Darryn Peterson 10+ pr,2,0.5669,0.5687,1.76,1.85,1.59,-0.0984,0.992,1.50-1.65
 NOP @ LAL,Jalen Green pra under 20.5 + Matisse Thybulle 5+ pr,2,0.6139,0.4495,2.22,2.34,2.17,-0.0262,0.999,2.10-2.50
 NOP @ LAL,Jalen Green pa under 17.5 + Matisse Thybulle 5+ pr,2,0.6311,0.4698,2.13,2.24,2.06,-0.0342,0.998,1.85-2.10
-NOP @ LAL,Jalen Green pra under 20.5 + Walker Kessler 8+ reb,2,0.6051,0.4522,2.21,2.32,2.14,-0.0344,0.998,2.10-2.50
+NOP @ LAL,Jalen Green pts under 13.5 + Matisse Thybulle 5+ pr,2,0.5716,0.4274,2.34,2.46,2.26,-0.0342,1.0,2.10-2.50
 NOP @ LAL,Jalen Green pr under 17.5 + Matisse Thybulle 5+ pr,2,0.6051,0.4532,2.21,2.32,2.13,-0.0348,1.0,2.10-2.50
-NOP @ LAL,Jalen Green pa under 17.5 + Walker Kessler 8+ reb,2,0.6226,0.473,2.11,2.22,2.03,-0.0414,0.997,1.85-2.10
-NOP @ LAL,Jalen Green pts under 14.5 + Matisse Thybulle 5+ pr,2,0.6238,0.4743,2.11,2.21,2.02,-0.0421,0.998,1.85-2.10
+NOP @ LAL,Jalen Green pa under 17.5 + Walker Kessler 8+ reb,2,0.6226,0.4738,2.11,2.22,2.02,-0.042,0.997,1.85-2.10
+NOP @ LAL,Jalen Green pr under 17.5 + Walker Kessler 8+ reb,2,0.5958,0.4562,2.19,2.3,2.09,-0.0444,0.997,1.85-2.10
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 5+ pr,2,0.7252,0.5599,1.79,1.88,1.7,-0.0463,1.0,1.65-1.85
-NOP @ LAL,Yves Missi blk under 1.5 + Walker Kessler 8+ reb,2,0.7141,0.5627,1.78,1.87,1.68,-0.0552,0.998,1.65-1.85
+NOP @ LAL,Yves Missi blk under 1.5 + Walker Kessler 8+ reb,2,0.7141,0.5637,1.77,1.86,1.68,-0.0558,0.998,1.65-1.85
 NOP @ LAL,Yves Missi blk under 1.5 + Walker Kessler 1+ blk,2,0.6901,0.5569,1.8,1.89,1.68,-0.0616,0.999,1.65-1.85
-NOP @ LAL,Yves Missi blk under 1.5 + Quentin Grimes 1+ 3pm,2,0.695,0.5685,1.76,1.85,1.65,-0.0621,1.003,1.50-1.65
-NOP @ LAL,Yves Missi blk under 1.5 + Austin Reaves 1+ 3pm,2,0.7242,0.592,1.69,1.77,1.58,-0.065,0.999,1.50-1.65
+NOP @ LAL,Yves Missi blk under 1.5 + Quentin Grimes 1+ 3pm,2,0.695,0.5705,1.75,1.84,1.64,-0.0631,1.003,1.50-1.65
+NOP @ LAL,Yves Missi blk under 1.5 + Austin Reaves 1+ 3pm,2,0.7242,0.5937,1.68,1.77,1.57,-0.0659,0.999,1.50-1.65
+NOP @ LAL,Yves Missi blk under 1.5 + Michael Porter Jr. 10+ pts,2,0.7115,0.5862,1.71,1.79,1.59,-0.0665,1.0,1.50-1.65
