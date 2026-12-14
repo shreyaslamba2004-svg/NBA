@@ -30,15 +30,15 @@ PHI @ ORL,Tristan da Silva 10+ pa + Wendell Carter Jr. 15+ pra + Desmond Bane 15
 PHI @ ORL,Tristan da Silva 10+ pa + Wendell Carter Jr. 15+ pr + Kentavious Caldwell-Pope 5+ pr,3,0.6463,0.4931,2.03,2.13,1.81,-0.108,1.006,1.65-1.85
 PHI @ ORL,Tristan da Silva 10+ pa + Wendell Carter Jr. 15+ pra + Kentavious Caldwell-Pope 5+ pr,3,0.6908,0.5321,1.88,1.97,1.67,-0.1099,1.007,1.65-1.85
 PHI @ ORL,Tristan da Silva 10+ pa + Desmond Bane 15+ pts + Wendell Carter Jr. 10+ pr,3,0.6892,0.5428,1.84,1.93,1.63,-0.116,1.007,1.50-1.65
-WAS @ BOS,AJ Dybantsa 10+ ra + Anthony Davis 30+ pra,2,0.5112,0.3881,2.58,2.71,2.5,-0.0298,1.016,2.10-2.50
-WAS @ BOS,AJ Dybantsa 7+ reb + Anthony Davis 30+ pra,2,0.5165,0.3913,2.56,2.68,2.47,-0.0319,1.01,2.10-2.50
+WAS @ BOS,AJ Dybantsa 10+ ra + Anthony Davis 30+ pra,2,0.5112,0.3941,2.54,2.66,2.45,-0.0343,1.016,2.10-2.50
 WAS @ BOS,Anthony Davis 13+ ra + Alex Sarr 10+ pr,2,0.586,0.4505,2.22,2.33,2.14,-0.0373,1.01,2.10-2.50
+WAS @ BOS,AJ Dybantsa 7+ reb + Anthony Davis 30+ pra,2,0.5165,0.3936,2.54,2.67,2.44,-0.0416,1.01,2.10-2.50
 WAS @ BOS,Anthony Davis 13+ ra + Alex Sarr 5+ pa,2,0.643,0.4949,2.02,2.12,1.93,-0.0441,1.003,1.85-2.10
 WAS @ BOS,Anthony Davis 13+ ra + AJ Dybantsa 4+ reb,2,0.641,0.4896,2.04,2.14,1.95,-0.0452,0.999,1.85-2.10
-WAS @ BOS,AJ Dybantsa 7+ reb + Alex Sarr 5+ pa,2,0.6372,0.4996,2.0,2.1,1.91,-0.0479,1.004,1.85-2.10
+WAS @ BOS,Anthony Davis 13+ ra + Trae Young 15+ pa,2,0.6361,0.5,2.0,2.1,1.9,-0.0476,1.006,1.85-2.10
+WAS @ BOS,AJ Dybantsa 7+ reb + Trae Young 15+ pa,2,0.6278,0.5057,1.98,2.08,1.85,-0.0648,1.003,1.65-1.85
 WAS @ BOS,Alex Sarr 10+ pa + AJ Dybantsa 4+ reb,2,0.604,0.5019,1.99,2.09,1.85,-0.0723,1.003,1.65-1.85
 WAS @ BOS,Anthony Davis 30+ pra + BOS win,2,0.5387,0.5189,1.93,2.02,1.73,-0.0998,0.972,1.65-1.85
-WAS @ BOS,Anthony Davis 30+ pra + AJ Dybantsa 4+ reb + Alex Sarr 10+ pr,3,0.6177,0.4854,2.06,2.16,1.83,-0.1115,1.011,1.65-1.85
 WAS @ BOS,BOS win + AJ Dybantsa 4+ reb + Alex Sarr 10+ pr,3,0.5822,0.5386,1.86,1.95,1.61,-0.1313,0.992,1.50-1.65
 WAS @ BOS,BOS win + Anthony Davis 25+ pra + AJ Dybantsa 4+ reb,3,0.6094,0.5601,1.79,1.87,1.55,-0.1334,0.988,1.50-1.65
 WAS @ BOS,BOS win + Alex Sarr 10+ pr + Anthony Davis 6+ reb,3,0.5857,0.5495,1.82,1.91,1.57,-0.1349,0.992,1.50-1.65
@@ -54,24 +54,24 @@ MIA @ CHI,Isaac Okoro 3pm under 1.5 + Davion Mitchell 15+ pra,2,0.7175,0.6023,1.
 MIA @ CHI,Isaac Okoro 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6821,0.5677,1.76,1.85,1.62,-0.0777,0.998,1.50-1.65
 MIA @ CHI,Klay Thompson ast under 2.5 + Isaac Okoro 5+ pr,2,0.6738,0.5664,1.77,1.85,1.63,-0.0788,1.0,1.50-1.65
 MIA @ CHI,Klay Thompson ast under 2.5 + Isaac Okoro 5+ pa,2,0.6511,0.5469,1.83,1.92,1.68,-0.0791,0.999,1.65-1.85
-MIL @ DAL,Naji Marshall pra under 19.5 + Jaime Jaquez Jr. 10+ pa,2,0.654,0.4835,2.07,2.17,1.99,-0.0357,0.998,1.85-2.10
-MIL @ DAL,Naji Marshall pa under 16.5 + Jaime Jaquez Jr. 10+ pa,2,0.6661,0.4937,2.03,2.13,1.95,-0.0361,0.999,1.85-2.10
 MIL @ DAL,Naji Marshall pa under 16.5 + Daniel Gafford 1+ blk,2,0.5919,0.4388,2.28,2.39,2.2,-0.0365,0.999,2.10-2.50
-MIL @ DAL,Naji Marshall pa under 16.5 + Jaime Jaquez Jr. 15+ pra,2,0.6368,0.4722,2.12,2.22,2.04,-0.0371,0.998,1.85-2.10
 MIL @ DAL,Kel'el Ware pts under 13.5 + Daniel Gafford 1+ blk,2,0.5389,0.3999,2.5,2.63,2.41,-0.0377,0.998,2.10-2.50
+MIL @ DAL,Naji Marshall pra under 19.5 + Tyler Herro 1+ 3pm,2,0.668,0.5035,1.99,2.09,1.91,-0.0379,1.002,1.85-2.10
 MIL @ DAL,Naji Marshall pra under 19.5 + Daniel Gafford 1+ blk,2,0.5797,0.4288,2.33,2.45,2.24,-0.0383,0.996,2.10-2.50
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Jaime Jaquez Jr. 15+ pra,2,0.6687,0.5308,1.88,1.98,1.77,-0.062,0.998,1.65-1.85
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Jaime Jaquez Jr. 10+ pa,2,0.6986,0.5543,1.8,1.89,1.69,-0.0622,0.997,1.65-1.85
+MIL @ DAL,Naji Marshall pa under 16.5 + Tyler Herro 1+ 3pm,2,0.6796,0.5136,1.95,2.04,1.87,-0.0394,1.001,1.85-2.10
+MIL @ DAL,Naji Marshall pts under 12.5 + Tyler Herro 1+ 3pm,2,0.6422,0.4903,2.04,2.14,1.96,-0.0413,1.004,1.85-2.10
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + P.J. Washington 4+ reb,2,0.6805,0.5446,1.84,1.93,1.72,-0.0639,0.998,1.65-1.85
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 10+ pa,2,0.63,0.5071,1.97,2.07,1.84,-0.0645,0.999,1.65-1.85
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Tyler Herro 1+ 3pm,2,0.7126,0.5765,1.73,1.82,1.62,-0.0657,1.0,1.50-1.65
 MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.7065,0.5722,1.75,1.84,1.63,-0.0661,1.0,1.50-1.65
-MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Tyler Herro 1+ 3pm,2,0.7126,0.5784,1.73,1.82,1.61,-0.0667,1.0,1.50-1.65
-MIL @ DAL,Jaime Jaquez Jr. 15+ pra + Daniel Gafford 1+ blk + P.J. Washington 15+ pr,3,0.6209,0.5328,1.88,1.97,1.62,-0.1392,1.007,1.50-1.65
+MIL @ DAL,Zaccharie Risacher 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6891,0.5612,1.78,1.87,1.66,-0.0672,1.0,1.65-1.85
+MIL @ DAL,Daniel Gafford 1+ blk + Jaime Jaquez Jr. 10+ pts,2,0.6486,0.5868,1.7,1.79,1.54,-0.0964,1.004,1.50-1.65
 GSW @ MEM,Cam Spencer pa under 25.5 + Brandin Podziemski 10+ pr,2,0.6889,0.4944,2.02,2.12,1.98,-0.0206,1.0,1.85-2.10
-GSW @ MEM,Cam Spencer pts under 17.5 + Brandin Podziemski 10+ pr,2,0.6829,0.4928,2.03,2.13,1.98,-0.0238,0.999,1.85-2.10
-GSW @ MEM,Cam Spencer pts under 17.5 + Taylor Hendricks 5+ pa,2,0.6278,0.4457,2.24,2.36,2.19,-0.024,0.994,2.10-2.50
 GSW @ MEM,Cam Spencer pa under 25.5 + Taylor Hendricks 5+ pa,2,0.6308,0.4454,2.25,2.36,2.19,-0.0247,0.991,2.10-2.50
 GSW @ MEM,Cam Spencer pra under 29.5 + Brandin Podziemski 10+ pr,2,0.7041,0.5105,1.96,2.06,1.91,-0.026,0.999,1.85-2.10
 GSW @ MEM,Cam Spencer pr under 21.5 + Taylor Hendricks 5+ pa,2,0.6457,0.4629,2.16,2.27,2.1,-0.0278,0.994,2.10-2.50
+GSW @ MEM,Cam Spencer pr under 21.5 + Brandin Podziemski 10+ pr,2,0.7018,0.5113,1.96,2.05,1.9,-0.0285,0.999,1.85-2.10
+GSW @ MEM,Cam Spencer pra under 29.5 + Taylor Hendricks 5+ pa,2,0.6456,0.4606,2.17,2.28,2.11,-0.0287,0.991,2.10-2.50
 GSW @ MEM,Charles Bassey pts under 10.5 + Brandin Podziemski 10+ pr,2,0.6659,0.5145,1.94,2.04,1.84,-0.0508,0.999,1.65-1.85
 GSW @ MEM,Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.6405,0.5857,1.71,1.79,1.53,-0.1018,1.001,1.50-1.65
 GSW @ MEM,Brandin Podziemski 15+ pr + Taylor Hendricks 10+ pra,2,0.622,0.5745,1.74,1.83,1.56,-0.1035,1.003,1.50-1.65
