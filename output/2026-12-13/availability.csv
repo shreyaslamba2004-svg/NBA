@@ -1,25 +1,25 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910103,SAC,1630173,Precious Achiuwa,,,1.0,,,
-401910103,SAC,905142620,Darius Acuff Jr.,,,1.0,,,
-401910103,SAC,1641778,Leaky Black,,,1.0,,,
+401910103,SAC,905142620,Darius Acuff Jr.,Starting,,1.0,,,1.0
+401910103,SAC,1641778,Leaky Black,Starting,,1.0,,,1.0
 401910103,SAC,1642928,Dylan Cardwell,,,1.0,,,
-401910103,SAC,1629631,De'Andre Hunter,,,1.0,,,
+401910103,SAC,1629631,De'Andre Hunter,Starting,,1.0,,,1.0
 401910103,SAC,904917149,Alex Karaban,,,1.0,,,
-401910103,SAC,203897,Zach LaVine,,,1.0,,,
+401910103,SAC,203897,Zach LaVine,Starting,,1.0,,,1.0
 401910103,SAC,905107897,Jonathan Mogbo,Out,GLeague-Two-Way,0.0,,,
 401910103,SAC,1628370,Malik Monk,,,1.0,,,
 401910103,SAC,1631099,Keegan Murray,Out,,0.0,Murray (ankle) is listed as out for Sunday's game versus New Orleans.,,
 401910103,SAC,904709131,Sean Pedulla,Out,GLeague-Two-Way,0.0,,,
 401910103,SAC,1631342,Daeqwon Plowden,,,1.0,,,
 401910103,SAC,1642875,Maxime Raynaud,,,1.0,,,
-401910103,SAC,1627734,Domantas Sabonis,,,1.0,,,
+401910103,SAC,1627734,Domantas Sabonis,Starting,,1.0,,,1.0
 401910103,SAC,905106058,Emanuel Sharp,,,1.0,,,
 401910103,SAC,1627732,Ben Simmons,Out,,0.0,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,
 401910103,SAC,1629216,Gabe Vincent,,,1.0,,,
 401910103,NOP,1630180,Saddiq Bey,,,1.0,,,
 401910103,NOP,904712862,Malik Dia,Out,GLeague-Two-Way,0.0,,,
-401910103,NOP,1642847,Jeremiah Fears,,,1.0,,,
-401910103,NOP,1630224,Jalen Green,,,1.0,,,
+401910103,NOP,1642847,Jeremiah Fears,Starting,,1.0,,,1.0
+401910103,NOP,1630224,Jalen Green,Starting,,1.0,,,1.0
 401910103,NOP,905170947,AJ Johnson,Out,GLeague-OnAssignment,0.0,,,
 401910103,NOP,1630529,Herbert Jones,,,1.0,,,
 401910103,NOP,201599,DeAndre Jordan,,,1.0,,,
@@ -27,10 +27,10 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910103,NOP,1631097,Bennedict Mathurin,Out,Injury/Illness-LeftPlantarFasciitis,0.0,Mathurin (foot) is out for Sunday's game against the Kings.,,
 401910103,NOP,1631255,Karlo Matkovic,Out,Injury/Illness-LeftAchillesTendinitis,0.0,Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.,,
 401910103,NOP,1631121,Bryce McGowens,,,1.0,,,
-401910103,NOP,1642274,Yves Missi,,,1.0,,,
+401910103,NOP,1642274,Yves Missi,Starting,,1.0,,,1.0
 401910103,NOP,904703115,Jaron Pierre Jr.,Out,GLeague-Two-Way,0.0,,,
-401910103,NOP,1629008,Michael Porter Jr.,,,1.0,,,
+401910103,NOP,1629008,Michael Porter Jr.,Starting,,1.0,,,1.0
 401910103,NOP,1642852,Derik Queen,,,1.0,,,
 401910103,NOP,904683742,Julian Reese,Out,GLeague-Two-Way,0.0,,,
 401910103,NOP,1630570,Trendon Watford,,,1.0,,,
-401910103,NOP,1629627,Zion Williamson,,,1.0,,,
+401910103,NOP,1629627,Zion Williamson,Starting,,1.0,,,1.0

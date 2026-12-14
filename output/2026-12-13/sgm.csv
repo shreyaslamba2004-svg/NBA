@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6264,0.475,2.11,2.21,2.11,0.0013,0.999,2.10-2.50
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Jeremiah Fears 10+ pts,2,0.5415,0.4199,2.38,2.5,2.36,-0.0084,0.997,2.10-2.50
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 1+ 3pm,2,0.5659,0.4419,2.26,2.38,2.24,-0.0095,0.998,2.10-2.50
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Jeremiah Fears 10+ pr,2,0.6106,0.4817,2.08,2.18,2.05,-0.0121,0.999,1.85-2.10
-NOP @ SAC,Precious Achiuwa pts under 10.5 + De'Andre Hunter 10+ pr,2,0.6192,0.487,2.05,2.16,2.03,-0.0128,0.997,1.85-2.10
-NOP @ SAC,Saddiq Bey 13+ pts + Jeremiah Fears 10+ pr,2,0.576,0.4667,2.14,2.25,2.09,-0.0242,1.003,1.85-2.10
-NOP @ SAC,NOP win + Saddiq Bey 10+ pra,2,0.5701,0.5557,1.8,1.89,1.7,-0.057,1.005,1.65-1.85
-NOP @ SAC,Saddiq Bey 15+ pra + Jeremiah Fears 10+ pts,2,0.7129,0.5729,1.75,1.83,1.64,-0.0584,1.006,1.50-1.65
-NOP @ SAC,NOP win + Saddiq Bey 1+ 3pm,2,0.5193,0.5213,1.92,2.01,1.8,-0.0592,1.012,1.65-1.85
-NOP @ SAC,NOP win + Jeremiah Fears 10+ pr,2,0.5582,0.5662,1.77,1.85,1.65,-0.0652,1.009,1.65-1.85
-NOP @ SAC,NOP win + De'Andre Hunter 10+ pr,2,0.5579,0.5641,1.77,1.86,1.63,-0.0795,0.993,1.50-1.65
-NOP @ SAC,Jeremiah Fears 10+ pts + Jalen Green 1+ 3pm + Saddiq Bey 1+ 3pm,3,0.6298,0.5279,1.89,1.99,1.64,-0.1352,1.005,1.50-1.65
+NOP @ SAC,Precious Achiuwa pts under 10.5 + Zach LaVine 1+ 3pm,2,0.6024,0.4545,2.2,2.31,2.21,0.0031,0.999,2.10-2.50
+NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6303,0.4757,2.1,2.21,2.11,0.0027,0.999,2.10-2.50
+NOP @ SAC,Precious Achiuwa pts under 10.5 + Jeremiah Fears 10+ pts,2,0.5441,0.4218,2.37,2.49,2.36,-0.0039,1.001,2.10-2.50
+NOP @ SAC,Precious Achiuwa pts under 10.5 + Jeremiah Fears 10+ pr,2,0.6174,0.4838,2.07,2.17,2.05,-0.0078,1.0,1.85-2.10
+NOP @ SAC,Precious Achiuwa pts under 10.5 + De'Andre Hunter 10+ pr,2,0.6293,0.4893,2.04,2.15,2.03,-0.0082,0.997,1.85-2.10
+NOP @ SAC,Precious Achiuwa pr under 17.5 + Saddiq Bey 10+ pra,2,0.6417,0.4752,2.1,2.21,2.03,-0.0374,0.999,1.85-2.10
+NOP @ SAC,Saddiq Bey 10+ pra + Jeremiah Fears 10+ pts + Jalen Green 1+ 3pm,3,0.6787,0.5643,1.77,1.86,1.54,-0.1307,1.007,1.50-1.65
+NOP @ SAC,Zach LaVine 1+ 3pm + Jeremiah Fears 10+ pts + Jalen Green 1+ 3pm,3,0.6474,0.5381,1.86,1.95,1.61,-0.1322,1.006,1.50-1.65
+NOP @ SAC,Saddiq Bey 10+ pra + Jeremiah Fears 10+ pts + De'Andre Hunter 15+ pr,3,0.6486,0.5444,1.84,1.93,1.59,-0.1329,1.008,1.50-1.65
+NOP @ SAC,Zach LaVine 1+ 3pm + Jeremiah Fears 10+ pts + De'Andre Hunter 15+ pr,3,0.618,0.5186,1.93,2.02,1.67,-0.1353,1.005,1.65-1.85
+NOP @ SAC,Jeremiah Fears 10+ pts + Jalen Green 1+ 3pm + De'Andre Hunter 15+ pr,3,0.5669,0.4888,2.05,2.15,1.76,-0.1375,1.011,1.65-1.85
+NOP @ SAC,Jeremiah Fears 10+ pts + Saddiq Bey 1+ 3pm + De'Andre Hunter 15+ pr,3,0.587,0.5076,1.97,2.07,1.69,-0.1402,1.009,1.65-1.85
