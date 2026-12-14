@@ -47,18 +47,18 @@ WAS @ BOS,BOS win + Sam Hauser 10+ pr + Derrick White 10+ pts,3,0.5429,0.5481,1.
 WAS @ BOS,BOS win + Sam Hauser 10+ pr + Anthony Davis 6+ reb,3,0.5569,0.5533,1.81,1.9,1.73,-0.0408,1.014,1.65-1.85
 WAS @ BOS,BOS win + Trae Young 6+ ast,2,0.5461,0.6067,1.65,1.73,1.58,-0.0421,0.982,1.50-1.65
 WAS @ BOS,BOS win + AJ Dybantsa 4+ reb + Derrick White 10+ pts,3,0.5804,0.6112,1.64,1.72,1.54,-0.0598,1.014,1.50-1.65
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Bobby Portis 3pm under 1.5,2,0.6357,0.4257,2.35,2.47,2.38,0.0112,1.002,2.10-2.50
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pr,2,0.7328,0.5307,1.88,1.98,1.84,-0.0214,0.997,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pa,2,0.6961,0.5071,1.97,2.07,1.93,-0.0238,0.997,1.85-2.10
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7589,0.5575,1.79,1.88,1.75,-0.025,0.998,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Matas Buzelis 1+ 3pm,2,0.7151,0.5338,1.87,1.97,1.82,-0.0283,1.0,1.65-1.85
-MIA @ CHI,Bobby Portis 3pm under 1.5 + Klay Thompson ast under 2.5,2,0.5607,0.4295,2.33,2.44,2.23,-0.0427,1.002,2.10-2.50
-MIA @ CHI,Klay Thompson pra under 17.5 + Andrew Wiggins 5+ pr,2,0.5808,0.4448,2.25,2.36,2.15,-0.0429,0.999,2.10-2.50
-MIA @ CHI,Klay Thompson pra under 17.5 + Andrew Wiggins 5+ pra,2,0.6013,0.4671,2.14,2.25,2.04,-0.0467,1.0,1.85-2.10
-MIA @ CHI,Klay Thompson pa under 15.5 + Andrew Wiggins 5+ pr,2,0.5876,0.4572,2.19,2.3,2.08,-0.0491,0.999,1.85-2.10
-MIA @ CHI,Bobby Portis 3pm under 1.5 + Andrew Wiggins 5+ pr,2,0.7195,0.5865,1.71,1.79,1.59,-0.0652,1.0,1.50-1.65
-MIA @ CHI,Bobby Portis 3pm under 1.5 + Andrew Wiggins 5+ pra,2,0.7446,0.6157,1.62,1.71,1.51,-0.0693,1.0,1.50-1.65
-MIA @ CHI,Klay Thompson ast under 2.5 + Andrew Wiggins 5+ pra,2,0.6722,0.5648,1.77,1.86,1.64,-0.0732,1.002,1.50-1.65
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Bobby Portis 3pm under 1.5,2,0.6357,0.4232,2.36,2.48,2.39,0.0134,1.002,2.10-2.50
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pr,2,0.7328,0.532,1.88,1.97,1.84,-0.0222,0.997,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pa,2,0.6961,0.5087,1.97,2.06,1.92,-0.0248,0.997,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7589,0.5584,1.79,1.88,1.75,-0.0255,0.998,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Matas Buzelis 1+ 3pm,2,0.7151,0.5315,1.88,1.98,1.83,-0.027,1.0,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Davion Mitchell 10+ pts,2,0.6237,0.4675,2.14,2.25,2.06,-0.0355,0.994,1.85-2.10
+MIA @ CHI,Bobby Portis 3pm under 1.5 + Klay Thompson ast under 2.5,2,0.5607,0.427,2.34,2.46,2.25,-0.0406,1.002,2.10-2.50
+MIA @ CHI,Klay Thompson pra under 17.5 + Andrew Wiggins 5+ pr,2,0.5808,0.4459,2.24,2.35,2.14,-0.0437,0.999,2.10-2.50
+MIA @ CHI,Klay Thompson pra under 17.5 + Andrew Wiggins 5+ pra,2,0.6013,0.4679,2.14,2.24,2.04,-0.0472,1.0,1.85-2.10
+MIA @ CHI,Bobby Portis 3pm under 1.5 + Andrew Wiggins 5+ pr,2,0.7195,0.5845,1.71,1.8,1.6,-0.0639,1.0,1.50-1.65
+MIA @ CHI,Bobby Portis 3pm under 1.5 + Andrew Wiggins 5+ pra,2,0.7446,0.6132,1.63,1.71,1.52,-0.0677,1.0,1.50-1.65
+MIA @ CHI,Bobby Portis 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.7066,0.5869,1.7,1.79,1.58,-0.0723,0.998,1.50-1.65
 MIL @ DAL,Naji Marshall pa under 15.5 + Brayden Burries 4+ reb,2,0.5426,0.4054,2.47,2.59,2.39,-0.0311,0.999,2.10-2.50
 MIL @ DAL,Naji Marshall pa under 15.5 + P.J. Washington 4+ reb,2,0.5994,0.4472,2.24,2.35,2.16,-0.0321,0.998,2.10-2.50
 MIL @ DAL,Naji Marshall pa under 15.5 + Brayden Burries 10+ pr,2,0.629,0.4757,2.1,2.21,2.03,-0.0336,1.001,1.85-2.10
@@ -83,13 +83,13 @@ GSW @ MEM,Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.641,0.588,1.7,1
 GSW @ MEM,Brandin Podziemski 15+ pr + Taylor Hendricks 5+ pa + Yaxel Lendeborg 1+ 3pm,3,0.5694,0.4985,2.01,2.11,1.72,-0.1447,1.004,1.65-1.85
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pts,2,0.3917,0.498,2.01,2.11,2.0,-0.003,1.033,1.85-2.10
 NYK @ HOU,HOU win + OG Anunoby 4+ reb,2,0.3491,0.4124,2.42,2.55,2.39,-0.0137,0.996,2.10-2.50
+NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pa,2,0.4193,0.539,1.86,1.95,1.83,-0.0153,1.023,1.65-1.85
 NYK @ HOU,HOU win + Jabari Smith Jr. 15+ pra,2,0.4216,0.537,1.86,1.96,1.82,-0.0222,1.013,1.65-1.85
 NYK @ HOU,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.4199,0.5267,1.9,1.99,1.86,-0.0223,1.008,1.85-2.10
 NYK @ HOU,HOU win + Kevin Durant 1+ 3pm,2,0.4009,0.5139,1.95,2.04,1.9,-0.0228,1.015,1.85-2.10
 NYK @ HOU,HOU win + Karl-Anthony Towns 6+ reb,2,0.4375,0.5617,1.78,1.87,1.71,-0.037,1.0,1.65-1.85
 NYK @ HOU,Kevin Durant 4+ ast + Jabari Smith Jr. 2+ 3pm,2,0.4952,0.396,2.53,2.65,2.42,-0.0413,1.013,2.10-2.50
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pts + Kevin Durant 1+ 3pm,3,0.3415,0.4197,2.38,2.5,2.28,-0.0414,1.051,2.10-2.50
-NYK @ HOU,HOU win + OG Anunoby 15+ pra,2,0.4154,0.5174,1.93,2.03,1.85,-0.0439,0.983,1.65-1.85
 NYK @ HOU,Kevin Durant 4+ ast + OG Anunoby 10+ pa,2,0.6825,0.5676,1.76,1.85,1.64,-0.0703,1.001,1.50-1.65
 NYK @ HOU,Kevin Durant 4+ ast + Karl-Anthony Towns 6+ reb,2,0.6906,0.583,1.72,1.8,1.58,-0.0762,0.999,1.50-1.65
 NYK @ HOU,Landry Shamet 3pm under 2.5 + OG Anunoby 10+ pa,2,0.6634,0.5608,1.78,1.87,1.63,-0.0832,0.993,1.50-1.65
@@ -105,18 +105,18 @@ ATL @ PHX,Collin Gillespie 3pm under 2.5 + Jordan Goodwin 5+ pa,2,0.6424,0.5284,
 ATL @ PHX,Collin Gillespie 3pm under 2.5 + Aaron Wiggins 10+ pa,2,0.6674,0.5638,1.77,1.86,1.64,-0.0773,0.999,1.50-1.65
 ATL @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pra,2,0.6755,0.5726,1.75,1.83,1.61,-0.0796,0.998,1.50-1.65
 ATL @ PHX,Miles Bridges 1+ 3pm + Devin Booker 4+ ast,2,0.6693,0.578,1.73,1.82,1.59,-0.0822,1.002,1.50-1.65
-MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 20+ pra,2,0.6537,0.4292,2.33,2.45,2.4,0.0304,1.011,2.10-2.50
+MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 20+ pra,2,0.6537,0.4281,2.34,2.45,2.4,0.0276,1.011,2.10-2.50
 MIN @ UTA,Bones Hyland 18+ pr + Ayo Dosunmu 20+ pra,2,0.6425,0.4232,2.36,2.48,2.42,0.0241,1.011,2.10-2.50
 MIN @ UTA,Bones Hyland 15+ pts + Ayo Dosunmu 20+ pra,2,0.6424,0.4315,2.32,2.43,2.36,0.0203,1.012,2.10-2.50
-MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 10+ pts,2,0.714,0.4896,2.04,2.14,2.06,0.0074,1.004,1.85-2.10
-MIN @ UTA,Bones Hyland 22+ pra + Ace Bailey 10+ pra,2,0.696,0.4827,2.07,2.18,2.08,0.0031,1.004,1.85-2.10
+MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 10+ pts,2,0.714,0.4883,2.05,2.15,2.06,0.0046,1.004,1.85-2.10
 MIN @ UTA,Bones Hyland 18+ pr + Ayo Dosunmu 10+ pts,2,0.7024,0.4832,2.07,2.17,2.07,0.002,1.004,1.85-2.10
+MIN @ UTA,Bones Hyland 22+ pra + Ace Bailey 10+ pra,2,0.696,0.4809,2.08,2.18,2.08,0.0009,1.004,1.85-2.10
 MIN @ UTA,Bones Hyland 3+ 3pm + Brice Sensabaugh 5+ pr,2,0.6954,0.5283,1.89,1.99,1.82,-0.0396,0.999,1.65-1.85
-MIN @ UTA,Bones Hyland 10+ pts + Ayo Dosunmu 20+ pra + Ace Bailey 10+ pra,3,0.7219,0.5128,1.95,2.05,1.79,-0.0809,1.004,1.65-1.85
-MIN @ UTA,Bones Hyland 10+ pts + Ace Bailey 10+ pr + Jonathan Kuminga 10+ pts,3,0.6899,0.5163,1.94,2.03,1.76,-0.0932,1.009,1.65-1.85
-MIN @ UTA,Ayo Dosunmu 10+ pts + Jusuf Nurkic 10+ pr + Ace Bailey 10+ pr,3,0.7228,0.5685,1.76,1.85,1.56,-0.1149,1.003,1.50-1.65
+MIN @ UTA,Bones Hyland 4+ ast + Brice Sensabaugh 5+ pr,2,0.6728,0.5323,1.88,1.97,1.78,-0.0524,0.999,1.65-1.85
+MIN @ UTA,Bones Hyland 10+ pts + Ayo Dosunmu 20+ pra + Ace Bailey 10+ pra,3,0.7219,0.5122,1.95,2.05,1.8,-0.0805,1.004,1.65-1.85
 MIN @ UTA,Ayo Dosunmu 10+ pts + Ace Bailey 10+ pr + Jonathan Kuminga 10+ pts,3,0.6999,0.5548,1.8,1.89,1.59,-0.1151,1.005,1.50-1.65
-MIN @ UTA,Ayo Dosunmu 10+ pts + Jusuf Nurkic 10+ pr + Jonathan Kuminga 10+ pts,3,0.7133,0.5635,1.77,1.86,1.57,-0.1162,1.003,1.50-1.65
+MIN @ UTA,Ayo Dosunmu 10+ pts + Jusuf Nurkic 10+ pr + Ace Bailey 10+ pr,3,0.7228,0.5694,1.76,1.84,1.55,-0.1154,1.003,1.50-1.65
+MIN @ UTA,Ayo Dosunmu 10+ pts + Jusuf Nurkic 10+ pr + Jonathan Kuminga 10+ pts,3,0.7133,0.5644,1.77,1.86,1.57,-0.1166,1.003,1.50-1.65
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 10+ pra,2,0.5455,0.4126,2.42,2.54,2.33,-0.0377,1.002,2.10-2.50
 NOP @ LAL,Ziaire Williams 3pm under 1.5 + Matisse Thybulle 5+ pa,2,0.5213,0.3943,2.54,2.66,2.43,-0.0399,0.999,2.10-2.50
 NOP @ LAL,Ziaire Williams 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.515,0.3895,2.57,2.7,2.46,-0.0401,0.999,2.10-2.50
