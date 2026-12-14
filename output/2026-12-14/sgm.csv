@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-TOR @ CHA,TOR win + Ja'Kobe Walter 10+ pr,2,0.3819,0.4117,2.43,2.55,2.37,-0.0245,1.025,2.10-2.50
 TOR @ CHA,CHA win + Brandon Miller 20+ pra,2,0.4734,0.3901,2.56,2.69,2.48,-0.0344,1.034,2.10-2.50
-TOR @ CHA,Coby White pts under 20.5 + Ja'Kobe Walter 10+ pr,2,0.5264,0.4044,2.47,2.6,2.36,-0.0452,0.998,2.10-2.50
-TOR @ CHA,Grant Williams 3pm under 1.5 + Ja'Kobe Walter 10+ pr,2,0.6265,0.4919,2.03,2.13,1.93,-0.0528,0.999,1.85-2.10
+TOR @ CHA,game over 210.5 + Brandon Miller 20+ pra,2,0.5649,0.4058,2.46,2.59,2.35,-0.0454,1.039,2.10-2.50
+TOR @ CHA,TOR win + Ja'Kobe Walter 1+ 3pm,2,0.3879,0.4337,2.31,2.42,2.2,-0.0473,1.013,2.10-2.50
 TOR @ CHA,TOR win + Jakob Poeltl 10+ pr,2,0.4205,0.4693,2.13,2.24,2.02,-0.0533,1.006,1.85-2.10
 TOR @ CHA,Coby White pts under 20.5 + Jakob Poeltl 10+ pr,2,0.5917,0.4704,2.13,2.23,2.01,-0.0542,1.0,1.85-2.10
-TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pr,2,0.665,0.5274,1.9,1.99,1.79,-0.0556,0.999,1.65-1.85
-TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pra,2,0.7015,0.5616,1.78,1.87,1.68,-0.0583,1.0,1.65-1.85
-TOR @ CHA,Grant Williams 3pm under 1.5 + Jakob Poeltl 10+ pr,2,0.705,0.573,1.75,1.83,1.64,-0.0607,1.002,1.50-1.65
-TOR @ CHA,Grant Williams 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.6447,0.5237,1.91,2.01,1.79,-0.0623,1.0,1.65-1.85
-TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6996,0.5686,1.76,1.85,1.65,-0.0643,0.998,1.50-1.65
-TOR @ CHA,Ja'Kobe Walter 10+ pr + Brandon Miller 20+ pra,2,0.6932,0.6072,1.65,1.73,1.5,-0.087,1.001,1.50-1.65
-BKN @ DET,Isaiah Joe pts under 17.5 + Noah Clowney 1+ 3pm,2,0.5466,0.4193,2.39,2.5,2.28,-0.0439,0.998,2.10-2.50
-BKN @ DET,Isaiah Joe pts under 17.5 + Kevin Huerter 1+ 3pm,2,0.5413,0.4099,2.44,2.56,2.33,-0.0465,0.991,2.10-2.50
-BKN @ DET,Kevin Huerter 14+ pa + Duncan Robinson 15+ pra,2,0.4884,0.3955,2.53,2.65,2.41,-0.0477,1.015,2.10-2.50
-BKN @ DET,Isaiah Joe pts under 17.5 + Day'Ron Sharpe 10+ pr,2,0.6279,0.4911,2.04,2.14,1.93,-0.0507,0.998,1.85-2.10
+TOR @ CHA,Coby White pts under 20.5 + Brandon Miller 15+ pra,2,0.5872,0.4599,2.17,2.28,2.06,-0.0543,0.995,1.85-2.10
+TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pr,2,0.665,0.5283,1.89,1.99,1.79,-0.0561,0.999,1.65-1.85
+TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 15+ pra,2,0.7015,0.5625,1.78,1.87,1.67,-0.0588,1.0,1.65-1.85
+TOR @ CHA,Grant Williams 3pm under 1.5 + Jakob Poeltl 10+ pr,2,0.705,0.5739,1.74,1.83,1.64,-0.0612,1.002,1.50-1.65
+TOR @ CHA,Grant Williams 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.6447,0.5256,1.9,2.0,1.78,-0.0635,1.0,1.65-1.85
+TOR @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6996,0.5695,1.76,1.84,1.64,-0.0648,0.998,1.50-1.65
+TOR @ CHA,Grant Williams 5+ pr + Brandon Miller 20+ pra + Grayson Allen 10+ pr,3,0.6363,0.5421,1.84,1.94,1.61,-0.1288,1.014,1.50-1.65
+BKN @ DET,Isaiah Joe pts under 17.5 + Noah Clowney 1+ 3pm,2,0.5466,0.4157,2.41,2.53,2.31,-0.041,0.998,2.10-2.50
+BKN @ DET,Isaiah Joe pr under 20.5 + Noah Clowney 1+ 3pm,2,0.5306,0.4088,2.45,2.57,2.33,-0.0458,0.999,2.10-2.50
+BKN @ DET,Kevin Huerter 14+ pa + Duncan Robinson 10+ pts,2,0.5101,0.4103,2.44,2.56,2.32,-0.0475,1.013,2.10-2.50
+BKN @ DET,Isaiah Joe pts under 17.5 + Day'Ron Sharpe 10+ pr,2,0.6279,0.4918,2.03,2.14,1.93,-0.051,0.998,1.85-2.10
 BKN @ DET,Isaiah Joe pts under 17.5 + John Collins 10+ pr,2,0.6365,0.5001,2.0,2.1,1.9,-0.0516,0.998,1.85-2.10
-BKN @ DET,Isaiah Joe pts under 17.5 + Duncan Robinson 10+ pra,2,0.6356,0.4994,2.0,2.1,1.9,-0.0517,0.998,1.85-2.10
-BKN @ DET,Julius Randle 4+ ast + Day'Ron Sharpe 10+ pr,2,0.6365,0.5161,1.94,2.03,1.82,-0.0586,1.001,1.65-1.85
-BKN @ DET,Julius Randle 4+ ast + John Collins 10+ pr,2,0.6453,0.5257,1.9,2.0,1.79,-0.0593,1.001,1.65-1.85
-BKN @ DET,Julius Randle 4+ ast + Daniss Jenkins 10+ pr,2,0.6407,0.5224,1.91,2.01,1.8,-0.0615,0.999,1.65-1.85
-BKN @ DET,Kevin Huerter 1+ 3pm + Noah Clowney 1+ 3pm,2,0.6683,0.5804,1.72,1.81,1.58,-0.084,1.002,1.50-1.65
-BKN @ DET,Kevin Huerter 1+ 3pm + John Collins 10+ pts,2,0.6459,0.5759,1.74,1.82,1.58,-0.0888,1.005,1.50-1.65
-BKN @ DET,Kevin Huerter 1+ 3pm + Duncan Robinson 10+ pts,2,0.6702,0.5945,1.68,1.77,1.53,-0.0904,1.002,1.50-1.65
+BKN @ DET,Isaiah Joe pts under 17.5 + Day'Ron Sharpe 15+ pra,2,0.5799,0.4525,2.21,2.32,2.1,-0.0518,0.996,1.85-2.10
+BKN @ DET,Julius Randle 4+ ast + Day'Ron Sharpe 10+ pr,2,0.6365,0.5196,1.92,2.02,1.81,-0.0595,1.001,1.65-1.85
+BKN @ DET,Julius Randle 4+ ast + John Collins 10+ pr,2,0.6453,0.5285,1.89,1.99,1.78,-0.0599,1.001,1.65-1.85
+BKN @ DET,Julius Randle 4+ ast + Daniss Jenkins 10+ pr,2,0.6407,0.5253,1.9,2.0,1.79,-0.0621,0.999,1.65-1.85
+BKN @ DET,Noah Clowney 1+ 3pm + Kevin Huerter 1+ 3pm,2,0.6683,0.5778,1.73,1.82,1.59,-0.0826,1.002,1.50-1.65
+BKN @ DET,Kevin Huerter 1+ 3pm + Duncan Robinson 10+ pts,2,0.6702,0.5932,1.69,1.77,1.53,-0.0898,1.002,1.50-1.65
+BKN @ DET,Noah Clowney 1+ 3pm + Julius Randle 1+ 3pm,2,0.6552,0.5843,1.71,1.8,1.56,-0.0905,1.004,1.50-1.65
 PHI @ ORL,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pa,2,0.5841,0.4306,2.32,2.44,2.27,-0.0235,1.005,2.10-2.50
 PHI @ ORL,Kentavious Caldwell-Pope 3pm under 1.5 + Wendell Carter Jr. 20+ pra,2,0.557,0.4035,2.48,2.6,2.4,-0.0298,0.994,2.10-2.50
 PHI @ ORL,Wendell Carter Jr. 2+ ast + Tristan da Silva 10+ pa,2,0.59,0.4458,2.24,2.36,2.17,-0.0329,1.006,2.10-2.50
@@ -59,7 +59,7 @@ MIA @ CHI,Klay Thompson ast under 2.5 + Andrew Wiggins 5+ pra,2,0.6722,0.563,1.7
 MIA @ CHI,Klay Thompson ast under 2.5 + Davion Mitchell 15+ pra,2,0.6678,0.5674,1.76,1.85,1.62,-0.0791,0.999,1.50-1.65
 MIA @ CHI,Andrew Wiggins 5+ pa + Matas Buzelis 10+ pts + Bam Adebayo 6+ reb,3,0.6554,0.5555,1.8,1.89,1.55,-0.1364,1.003,1.50-1.65
 MIL @ DAL,Naji Marshall pra under 18.5 + Tyler Herro 2+ 3pm,2,0.5442,0.4011,2.49,2.62,2.42,-0.0303,0.996,2.10-2.50
-MIL @ DAL,Naji Marshall pra under 18.5 + Brayden Burries 4+ reb,2,0.5379,0.404,2.48,2.6,2.4,-0.0311,1.001,2.10-2.50
+MIL @ DAL,Naji Marshall pra under 18.5 + Brayden Burries 4+ reb,2,0.5379,0.4044,2.47,2.6,2.4,-0.0313,1.001,2.10-2.50
 MIL @ DAL,Naji Marshall pa under 15.5 + Tyler Herro 2+ 3pm,2,0.5501,0.4077,2.45,2.58,2.37,-0.0322,0.996,2.10-2.50
 MIL @ DAL,Naji Marshall pra under 18.5 + Brayden Burries 10+ pr,2,0.6228,0.4714,2.12,2.23,2.05,-0.0334,1.001,1.85-2.10
 MIL @ DAL,Naji Marshall pra under 18.5 + Daniel Gafford 4+ reb,2,0.6115,0.4635,2.16,2.27,2.08,-0.0361,0.999,1.85-2.10
@@ -77,7 +77,6 @@ GSW @ MEM,Cam Spencer 3pm under 2.5 + Brandin Podziemski 1+ 3pm,2,0.6183,0.4719,
 GSW @ MEM,Cam Spencer 3pm under 2.5 + Taylor Hendricks 5+ pa,2,0.6004,0.4465,2.24,2.35,2.16,-0.0341,0.995,2.10-2.50
 GSW @ MEM,Cam Spencer 3pm under 2.5 + Gui Santos 5+ pr,2,0.6357,0.4883,2.05,2.15,1.97,-0.0369,1.002,1.85-2.10
 GSW @ MEM,Cam Spencer pa under 25.5 + Gui Santos 5+ pr,2,0.6553,0.515,1.94,2.04,1.84,-0.05,0.998,1.65-1.85
-GSW @ MEM,Zach Edey pts under 10.5 + Gui Santos 5+ pr,2,0.5974,0.5022,1.99,2.09,1.84,-0.0767,0.997,1.65-1.85
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pts,2,0.3917,0.4974,2.01,2.11,2.01,-0.0026,1.033,1.85-2.10
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pa,2,0.4193,0.5383,1.86,1.95,1.83,-0.0149,1.023,1.65-1.85
 NYK @ HOU,HOU win + Kevin Durant 1+ 3pm,2,0.4009,0.5088,1.97,2.06,1.93,-0.0196,1.015,1.85-2.10
