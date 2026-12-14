@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4535,2.21,2.32,2.15,-0.0253,1.027,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.647,0.4667,2.14,2.25,2.08,-0.031,0.995,1.85-2.10
-NOP @ SAC,Precious Achiuwa pts under 10.5 + Saddiq Bey 10+ pra,2,0.6176,0.4565,2.19,2.3,2.11,-0.0347,1.001,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pra under 28.5 + Saddiq Bey 15+ pra,2,0.5573,0.395,2.53,2.66,2.44,-0.0357,0.986,2.10-2.50
-NOP @ SAC,Michael Porter Jr. pr under 25.5 + Domantas Sabonis 15+ pr,2,0.6463,0.4823,2.07,2.18,1.99,-0.0379,0.999,1.85-2.10
-NOP @ SAC,Michael Porter Jr. pts under 19.5 + Saddiq Bey 10+ pra,2,0.6511,0.482,2.07,2.18,1.99,-0.04,0.996,1.85-2.10
-NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 8+ reb,2,0.6832,0.5351,1.87,1.96,1.77,-0.0545,1.001,1.65-1.85
-NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.7287,0.5753,1.74,1.83,1.64,-0.0557,1.002,1.50-1.65
-NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Saddiq Bey 1+ 3pm,2,0.6599,0.5181,1.93,2.03,1.82,-0.0582,0.997,1.65-1.85
-NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + De'Andre Hunter 1+ 3pm,2,0.6597,0.5232,1.91,2.01,1.8,-0.0588,1.0,1.65-1.85
-NOP @ SAC,Saddiq Bey 15+ pra + Jeremiah Fears 10+ pts,2,0.6595,0.5643,1.77,1.86,1.64,-0.0749,1.009,1.50-1.65
-NOP @ SAC,Saddiq Bey 15+ pra + Domantas Sabonis 8+ reb,2,0.7236,0.6084,1.64,1.73,1.52,-0.0768,1.002,1.50-1.65
+NOP @ SAC,NOP win + Saddiq Bey 15+ pra,2,0.4884,0.4505,2.22,2.33,2.17,-0.0232,1.027,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pr under 25.5 + Saddiq Bey 10+ pra,2,0.647,0.4658,2.15,2.25,2.08,-0.0305,0.995,1.85-2.10
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Saddiq Bey 15+ pra,2,0.6099,0.4385,2.28,2.39,2.21,-0.0329,0.995,2.10-2.50
+NOP @ SAC,Michael Porter Jr. pra under 28.5 + Saddiq Bey 15+ pra,2,0.5573,0.3924,2.55,2.68,2.46,-0.0335,0.986,2.10-2.50
+NOP @ SAC,Precious Achiuwa pr under 17.5 + Saddiq Bey 10+ pra,2,0.6287,0.4656,2.15,2.26,2.07,-0.0352,1.001,1.85-2.10
+NOP @ SAC,Michael Porter Jr. pr under 25.5 + Domantas Sabonis 15+ pr,2,0.6463,0.4835,2.07,2.17,1.99,-0.0387,0.999,1.85-2.10
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.7287,0.5712,1.75,1.84,1.66,-0.053,1.002,1.65-1.85
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + Domantas Sabonis 8+ reb,2,0.6832,0.5343,1.87,1.97,1.77,-0.0534,1.001,1.65-1.85
+NOP @ SAC,Michael Porter Jr. 3pm under 3.5 + De'Andre Hunter 1+ 3pm,2,0.6597,0.5182,1.93,2.03,1.82,-0.0553,1.0,1.65-1.85
+NOP @ SAC,Saddiq Bey 15+ pra + De'Andre Hunter 15+ pra,2,0.7134,0.5991,1.67,1.75,1.54,-0.0771,1.001,1.50-1.65
+NOP @ SAC,Saddiq Bey 15+ pra + Domantas Sabonis 8+ reb,2,0.7236,0.6093,1.64,1.72,1.51,-0.0771,1.002,1.50-1.65
+NOP @ SAC,Saddiq Bey 15+ pra + Domantas Sabonis 20+ pr,2,0.6764,0.573,1.75,1.83,1.61,-0.0773,1.003,1.50-1.65
