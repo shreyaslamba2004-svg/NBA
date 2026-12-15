@@ -88,11 +88,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,201935,James Harden,ast,7.5,False,0.3341,0.3245,book,0.3268
 401910115,SAS @ CLE,CLE,201935,James Harden,ast,8.5,False,0.2328,0.2163,book,0.2202
 401910115,SAS @ CLE,CLE,201935,James Harden,ast,9.5,False,0.1512,0.1358,book,0.1394
-401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,0.5,False,0.9104,0.8697,book,0.8793
-401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,1.5,False,0.6943,0.6698,book,0.6756
-401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,2.5,True,0.4346,0.4419,book,0.4402
-401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,3.5,False,0.2215,0.2472,book,0.2411
-401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,4.5,False,0.0954,0.1263,book,0.119
+401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,0.5,False,0.9104,0.8714,book,0.8806
+401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,1.5,False,0.6943,0.6728,book,0.6779
+401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,2.5,True,0.4346,0.4429,book,0.4409
+401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,3.5,False,0.2215,0.2512,book,0.2442
+401910115,SAS @ CLE,CLE,201935,James Harden,fg3m,4.5,False,0.0954,0.1298,book,0.1217
 401910115,SAS @ CLE,CLE,201935,James Harden,stl,0.5,False,0.6216,,model only,0.6216
 401910115,SAS @ CLE,CLE,201935,James Harden,stl,1.5,False,0.2671,,model only,0.2671
 401910115,SAS @ CLE,CLE,201935,James Harden,stl,2.5,False,0.0907,,model only,0.0907
@@ -223,7 +223,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ast,7.5,False,0.129,0.114,book,0.1175
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,fg3m,0.5,False,0.9111,0.8638,book,0.875
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,fg3m,1.5,False,0.7015,0.6637,book,0.6726
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,fg3m,2.5,True,0.4582,0.4317,book,0.438
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,fg3m,2.5,True,0.4582,0.4357,book,0.441
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,fg3m,3.5,False,0.2488,0.2434,book,0.2447
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,fg3m,4.5,False,0.1167,0.1246,book,0.1227
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,stl,0.5,False,0.746,,model only,0.746
@@ -861,29 +861,29 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,905107968,Ja'Kobi Gillespie,ra,4.5,False,0.2354,,model only,0.2354
 401910115,SAS @ CLE,SAS,905107968,Ja'Kobi Gillespie,ra,5.5,False,0.1371,,model only,0.1371
 401910115,SAS @ CLE,SAS,905107968,Ja'Kobi Gillespie,ra,6.5,False,0.0772,,model only,0.0772
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,4.5,False,0.7999,0.8265,est,0.8202
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,5.5,False,0.7211,0.7549,est,0.7469
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,6.5,False,0.6346,0.6742,est,0.6648
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,7.5,False,0.5463,0.5893,est,0.5791
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,8.5,True,0.4622,0.5059,book,0.4956
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,9.5,False,0.3876,0.4299,est,0.4199
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,10.5,False,0.3166,0.3557,est,0.3464
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,11.5,False,0.2561,0.2908,est,0.2826
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,12.5,False,0.2091,0.2396,est,0.2324
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,0.5,False,0.9537,0.9511,est,0.9517
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,1.5,False,0.8453,0.8377,est,0.8395
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,2.5,False,0.6864,0.6589,book,0.6654
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,3.5,True,0.51,0.4958,book,0.4992
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,4.5,False,0.7999,0.8276,est,0.8211
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,5.5,False,0.7211,0.7563,est,0.748
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,6.5,False,0.6346,0.6758,est,0.6661
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,7.5,False,0.5463,0.5911,est,0.5805
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,8.5,True,0.4622,0.5078,book,0.497
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,9.5,False,0.3876,0.4317,est,0.4213
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,10.5,False,0.3166,0.3574,est,0.3478
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,11.5,False,0.2561,0.2924,est,0.2838
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,12.5,False,0.2091,0.241,est,0.2334
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,0.5,False,0.9537,0.9513,est,0.9518
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,1.5,False,0.8453,0.8383,est,0.8399
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,2.5,False,0.6864,0.6597,book,0.666
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,3.5,True,0.51,0.4968,book,0.4999
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,4.5,False,0.3492,0.3461,book,0.3468
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,5.5,False,0.2271,0.2252,book,0.2256
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,6.5,False,0.1404,0.1412,book,0.141
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,5.5,False,0.2271,0.2257,book,0.226
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,6.5,False,0.1404,0.142,book,0.1416
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,0.5,False,0.699,,model only,0.699
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,1.5,False,0.3637,,model only,0.3637
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,2.5,False,0.155,,model only,0.155
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,3.5,False,0.0541,,model only,0.0541
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,4.5,False,0.0166,,model only,0.0166
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,0.5,True,0.4968,0.5826,book,0.5623
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,1.5,False,0.1495,0.2526,book,0.2283
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,0.5,True,0.4968,0.5839,book,0.5633
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,1.5,False,0.1495,0.254,book,0.2293
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,2.5,False,0.033,0.0974,book,0.0822
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,stl,0.5,False,0.5609,,model only,0.5609
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,stl,1.5,False,0.2279,,model only,0.2279
@@ -901,15 +901,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pra,16.5,False,0.3136,,model only,0.3136
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pra,17.5,False,0.2651,,model only,0.2651
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pra,18.5,False,0.2248,,model only,0.2248
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,8.5,False,0.7333,0.7548,est,0.7497
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,9.5,False,0.6664,0.691,est,0.6852
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,10.5,False,0.5964,0.6233,est,0.6169
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,11.5,False,0.5302,0.5582,est,0.5516
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,12.5,True,0.4635,0.4917,book,0.4851
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,13.5,False,0.4006,0.428,est,0.4215
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,14.5,False,0.3423,0.3681,est,0.362
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,15.5,False,0.2866,0.3103,est,0.3047
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,16.5,False,0.2411,0.2624,est,0.2574
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,8.5,False,0.7333,0.7563,est,0.7509
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,9.5,False,0.6664,0.6927,est,0.6865
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,10.5,False,0.5964,0.6252,est,0.6184
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,11.5,False,0.5302,0.5602,est,0.5531
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,12.5,True,0.4635,0.4937,book,0.4866
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,13.5,False,0.4006,0.43,est,0.423
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,14.5,False,0.3423,0.37,est,0.3635
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,15.5,False,0.2866,0.312,est,0.306
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,pr,16.5,False,0.2411,0.264,est,0.2586
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pa,5.5,False,0.7989,,model only,0.7989
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pa,6.5,False,0.7257,,model only,0.7257
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pa,7.5,False,0.646,,model only,0.646
