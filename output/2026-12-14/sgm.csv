@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ATL @ PHX,Luguentz Dort 10+ pts + Onyeka Okongwu 10+ pts,2,0.5064,0.4116,2.43,2.55,2.49,0.0238,1.015,2.10-2.50
-ATL @ PHX,Luguentz Dort 10+ pts + Jordan Goodwin 5+ pa,2,0.5555,0.4387,2.28,2.39,2.33,0.0226,1.004,2.10-2.50
-ATL @ PHX,Luguentz Dort 10+ pts + Dillon Brooks 1+ 3pm,2,0.5436,0.4367,2.29,2.4,2.32,0.0116,0.999,2.10-2.50
-ATL @ PHX,Collin Gillespie 4+ ast + Dillon Brooks 15+ pra,2,0.5833,0.4584,2.18,2.29,2.09,-0.0408,1.004,1.85-2.10
-ATL @ PHX,Dejounte Murray 1+ 3pm + Luguentz Dort 10+ pra,2,0.6027,0.4651,2.15,2.26,2.05,-0.0455,1.0,1.85-2.10
-ATL @ PHX,Dejounte Murray 1+ 3pm + Jordan Goodwin 5+ pa,2,0.6316,0.4956,2.02,2.12,1.92,-0.0479,1.003,1.85-2.10
-ATL @ PHX,Devin Booker 4+ ast + Luguentz Dort 1+ 3pm,2,0.7011,0.6035,1.66,1.74,1.52,-0.0836,0.999,1.50-1.65
-ATL @ PHX,Devin Booker 4+ ast + Miles Bridges 1+ 3pm,2,0.6716,0.5818,1.72,1.8,1.57,-0.086,0.999,1.50-1.65
-ATL @ PHX,Luguentz Dort 1+ 3pm + Miles Bridges 1+ 3pm,2,0.6956,0.6079,1.64,1.73,1.5,-0.0863,1.001,1.50-1.65
-ATL @ PHX,Luguentz Dort 10+ pra + Jordan Goodwin 5+ pa + Devin Booker 4+ ast,3,0.6676,0.5134,1.95,2.05,1.74,-0.1069,1.004,1.65-1.85
-ATL @ PHX,Luguentz Dort 10+ pra + Jordan Goodwin 5+ pa + Onyeka Okongwu 10+ pts,3,0.6724,0.5301,1.89,1.98,1.68,-0.1119,1.007,1.65-1.85
-ATL @ PHX,Luguentz Dort 10+ pra + Jordan Goodwin 5+ pa + Miles Bridges 1+ 3pm,3,0.6603,0.5155,1.94,2.04,1.72,-0.1123,1.003,1.65-1.85
+ATL @ PHX,Luguentz Dort 10+ pts + Jordan Goodwin 5+ pa,2,0.5555,0.437,2.29,2.4,2.34,0.0239,1.004,2.10-2.50
+ATL @ PHX,Luguentz Dort 10+ pts + Collin Gillespie 10+ pr,2,0.513,0.4132,2.42,2.54,2.46,0.0171,1.005,2.10-2.50
+ATL @ PHX,Luguentz Dort 10+ pts + Collin Gillespie 10+ pa,2,0.5239,0.4204,2.38,2.5,2.41,0.0153,1.002,2.10-2.50
+ATL @ PHX,Collin Gillespie 4+ ast + Luguentz Dort 10+ pra,2,0.5636,0.4512,2.22,2.33,2.1,-0.0538,1.004,1.85-2.10
+ATL @ PHX,Collin Gillespie 4+ ast + Jordan Goodwin 5+ pa,2,0.5869,0.4673,2.14,2.25,2.02,-0.0551,1.001,1.85-2.10
+ATL @ PHX,Dillon Brooks 2+ 3pm + Devin Booker 4+ ast,2,0.5652,0.4614,2.17,2.28,2.05,-0.056,1.009,1.85-2.10
+ATL @ PHX,Dillon Brooks 2+ 3pm + Onyeka Okongwu 10+ pa,2,0.6326,0.5362,1.87,1.96,1.73,-0.0736,1.003,1.65-1.85
+ATL @ PHX,Devin Booker 4+ ast + Collin Gillespie 10+ pr,2,0.7012,0.608,1.64,1.73,1.51,-0.0808,1.005,1.50-1.65
+ATL @ PHX,Devin Booker 4+ ast + Luguentz Dort 1+ 3pm,2,0.7011,0.6059,1.65,1.73,1.51,-0.0849,0.999,1.50-1.65
+ATL @ PHX,Devin Booker 4+ ast + Miles Bridges 1+ 3pm,2,0.6716,0.5806,1.72,1.81,1.58,-0.0854,0.999,1.50-1.65
+ATL @ PHX,Jordan Goodwin 5+ pa + Devin Booker 4+ ast + Collin Gillespie 10+ pa,3,0.6621,0.5243,1.91,2.0,1.69,-0.1113,1.009,1.65-1.85
+ATL @ PHX,Jordan Goodwin 5+ pa + Luguentz Dort 10+ pra + Devin Booker 4+ ast,3,0.6676,0.521,1.92,2.02,1.71,-0.1114,1.004,1.65-1.85
+MIN @ UTA,Jaren Jackson Jr. 15+ pr + Jusuf Nurkic 10+ pr,2,0.5787,0.4103,2.44,2.56,2.48,0.0156,1.004,2.10-2.50
 MIN @ UTA,Darryn Peterson pts under 14.5 + Jaren Jackson Jr. 10+ pra,2,0.5601,0.4191,2.39,2.51,2.41,0.0084,0.997,2.10-2.50
-MIN @ UTA,Jaren Jackson Jr. 11+ pts + Bones Hyland 10+ pts,2,0.5595,0.4058,2.46,2.59,2.48,0.0059,1.002,2.10-2.50
-MIN @ UTA,Jaren Jackson Jr. 11+ pts + Jusuf Nurkic 10+ pr,2,0.5773,0.4219,2.37,2.49,2.38,0.0041,1.003,2.10-2.50
-MIN @ UTA,Darryn Peterson pts under 14.5 + Jaren Jackson Jr. 5+ pr,2,0.6063,0.4819,2.08,2.18,2.05,-0.0097,1.0,1.85-2.10
-MIN @ UTA,Darryn Peterson pts under 14.5 + Brice Sensabaugh 5+ pr,2,0.5938,0.4724,2.12,2.22,2.09,-0.0116,0.998,1.85-2.10
-MIN @ UTA,Bones Hyland 15+ pts + Brice Sensabaugh 5+ pr,2,0.5867,0.4674,2.14,2.25,2.09,-0.0221,1.002,1.85-2.10
-MIN @ UTA,Jaren Jackson Jr. 15+ pra + Brice Sensabaugh 5+ pr,2,0.7028,0.5272,1.9,1.99,1.83,-0.033,1.001,1.65-1.85
-MIN @ UTA,Jaren Jackson Jr. 10+ pr + Jusuf Nurkic 10+ pr + Bones Hyland 10+ pr,3,0.7185,0.5172,1.93,2.03,1.77,-0.0843,1.005,1.65-1.85
-MIN @ UTA,Jaren Jackson Jr. 10+ pr + Bones Hyland 10+ pts + Brice Sensabaugh 5+ pr,3,0.727,0.5219,1.92,2.01,1.75,-0.085,1.003,1.65-1.85
+MIN @ UTA,Jaren Jackson Jr. 15+ pr + Brice Sensabaugh 5+ pa,2,0.6211,0.4513,2.22,2.33,2.23,0.0062,1.003,2.10-2.50
+MIN @ UTA,Jaren Jackson Jr. 11+ pts + Brice Sensabaugh 5+ pr,2,0.633,0.4737,2.11,2.22,2.1,-0.0066,1.001,1.85-2.10
+MIN @ UTA,Darryn Peterson pts under 14.5 + Jaren Jackson Jr. 5+ pr,2,0.6063,0.4796,2.09,2.19,2.07,-0.0081,1.0,1.85-2.10
+MIN @ UTA,Darryn Peterson pts under 14.5 + Brice Sensabaugh 5+ pr,2,0.5938,0.4732,2.11,2.22,2.09,-0.0122,0.998,1.85-2.10
+MIN @ UTA,Jaren Jackson Jr. 15+ pra + Brice Sensabaugh 5+ pr,2,0.7028,0.5282,1.89,1.99,1.83,-0.0336,1.001,1.65-1.85
+MIN @ UTA,Brice Sensabaugh 10+ pra + LaMelo Ball 2+ 3pm,2,0.6732,0.5802,1.72,1.81,1.58,-0.0836,1.0,1.50-1.65
+MIN @ UTA,Jaren Jackson Jr. 10+ pra + Jusuf Nurkic 10+ pr + Brice Sensabaugh 10+ pra,3,0.6726,0.4935,2.03,2.13,1.84,-0.0917,1.004,1.65-1.85
 MIN @ UTA,Bones Hyland 10+ pts + Jusuf Nurkic 10+ pr + Jaren Jackson Jr. 5+ pa,3,0.7265,0.548,1.82,1.92,1.64,-0.1027,1.002,1.50-1.65
-MIN @ UTA,Bones Hyland 10+ pts + Jusuf Nurkic 10+ pr + Brice Sensabaugh 5+ pr,3,0.7265,0.5536,1.81,1.9,1.62,-0.1032,1.005,1.50-1.65
-MIN @ UTA,Jusuf Nurkic 10+ pr + Jaren Jackson Jr. 5+ pa + Brice Sensabaugh 10+ pra,3,0.7132,0.5506,1.82,1.91,1.62,-0.1092,1.003,1.50-1.65
+MIN @ UTA,Bones Hyland 10+ pts + Jusuf Nurkic 10+ pr + Brice Sensabaugh 5+ pa,3,0.7103,0.5427,1.84,1.93,1.65,-0.1035,1.005,1.65-1.85
+MIN @ UTA,Bones Hyland 10+ pts + Jusuf Nurkic 10+ pr + Brice Sensabaugh 5+ pr,3,0.7265,0.5546,1.8,1.89,1.62,-0.1038,1.005,1.50-1.65
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 10+ pra,2,0.5455,0.4108,2.43,2.56,2.35,-0.0361,1.002,2.10-2.50
 NOP @ LAL,Matisse Thybulle 10+ pr + Saddiq Bey 10+ pr,2,0.5221,0.397,2.52,2.64,2.42,-0.0372,1.002,2.10-2.50
 NOP @ LAL,Yves Missi blk under 1.5 + Saddiq Bey 10+ pr,2,0.6766,0.512,1.95,2.05,1.88,-0.0393,1.0,1.85-2.10
