@@ -4469,3 +4469,6 @@ checked_utc,game,mins_to_tip,nba_id_found,source
 2026-12-15T01:58Z,ATL@PHX,2,False,espn
 2026-12-15T01:58Z,MIN@UTA,2,False,espn
 2026-12-15T01:58Z,NOP@LAL,62,False,none
+2026-12-15T02:03Z,ATL@PHX,-3,False,espn
+2026-12-15T02:03Z,MIN@UTA,-3,False,espn
+2026-12-15T02:03Z,NOP@LAL,57,False,none

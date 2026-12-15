@@ -1,6 +1,6 @@
 # NBA model · Mon 14 Dec 2026 (US date)
 
-Updated **Tue 15 Dec, 12:58 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-14/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 15 Dec, 01:03 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-14/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -22,27 +22,29 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Jaren Jackson Jr. PRA over 29.5 (30+) | MIN @ UTA | draftkings | 13.40 | 11.72 | 7.38 | 13.6% | 7.0% | 8.5% | +14.2% | +81.5% | 0.3% |
 | Jaren Jackson Jr. PA over 24.5 (25+) | MIN @ UTA | draftkings | 14.40 | 12.71 | 8.10 | 12.3% | 6.5% | 7.9% | +13.3% | +77.7% | 0.2% |
-| Devin Booker AST over 9.5 (10+) | ATL @ PHX | draftkings | 15.20 | 13.44 | 8.60 | 11.6% | 6.2% | 7.4% | +13.1% | +76.7% | 0.2% |
 | Jaren Jackson Jr. PRA over 24.5 (25+) | MIN @ UTA | draftkings | 6.36 | 5.64 | 3.62 | 27.6% | 14.7% | 17.7% | +12.8% | +75.5% | 0.6% |
+| Jaren Jackson Jr. PR over 24.5 (25+) | MIN @ UTA | draftkings | 8.40 | 7.45 | 4.79 | 20.9% | 11.1% | 13.4% | +12.8% | +75.4% | 0.4% |
 | Jaren Jackson Jr. PTS over 24.5 (25+) | MIN @ UTA | draftkings | 21.00 | 18.66 | 12.02 | 8.3% | 4.5% | 5.4% | +12.6% | +74.7% | 0.2% |
-| Devin Booker PA over 44.5 (45+) | ATL @ PHX | draftkings | 14.00 | 12.47 | 8.09 | 12.4% | 6.7% | 8.0% | +12.3% | +73.1% | 0.2% |
 | Jaren Jackson Jr. PTS over 19.5 (20+) | MIN @ UTA | draftkings | 8.60 | 7.67 | 5.00 | 20.0% | 10.9% | 13.0% | +12.0% | +72.1% | 0.4% |
 | Devin Booker PA over 49.5 (50+) | ATL @ PHX | draftkings | 26.00 | 23.31 | 15.29 | 6.5% | 3.6% | 4.3% | +11.5% | +70.0% | 0.1% |
 | Jaren Jackson Jr. PA over 19.5 (20+) | MIN @ UTA | draftkings | 6.22 | 5.59 | 3.68 | 27.2% | 15.0% | 17.9% | +11.3% | +69.2% | 0.5% |
-| Devin Booker PTS over 39.5 (40+) | ATL @ PHX | draftkings | 17.20 | 15.62 | 10.49 | 9.5% | 5.4% | 6.4% | +10.1% | +63.9% | 0.2% |
+| Jaren Jackson Jr. PR over 29.5 (30+) | MIN @ UTA | draftkings | 17.40 | 15.67 | 10.35 | 9.7% | 5.4% | 6.4% | +11.1% | +68.1% | 0.2% |
+| Devin Booker AST over 9.5 (10+) | ATL @ PHX | draftkings | 14.40 | 12.99 | 8.60 | 11.6% | 6.5% | 7.7% | +10.9% | +67.4% | 0.2% |
+| Devin Booker PA over 44.5 (45+) | ATL @ PHX | draftkings | 13.40 | 12.12 | 8.09 | 12.4% | 7.0% | 8.2% | +10.5% | +65.7% | 0.2% |
 | Jusuf Nurkic PR over 24.5 (25+) | MIN @ UTA | draftkings | 10.30 | 9.39 | 6.35 | 15.7% | 9.1% | 10.7% | +9.7% | +62.1% | 0.3% |
 | Bones Hyland PTS over 29.5 (30+) | MIN @ UTA | draftkings | 18.20 | 16.64 | 11.32 | 8.8% | 5.1% | 6.0% | +9.3% | +60.7% | 0.1% |
 | Collin Gillespie AST over 7.5 (8+) | ATL @ PHX | draftkings | 13.20 | 12.18 | 8.42 | 11.9% | 7.1% | 8.2% | +8.4% | +56.8% | 0.2% |
 | Austin Reaves PTS over 49.5 (50+) | NOP @ LAL | draftkings | 26.00 | 24.04 | 16.67 | 6.0% | 3.6% | 4.2% | +8.2% | +55.9% | 0.1% |
 | Austin Reaves PRA over 59.5 (60+) | NOP @ LAL | draftkings | 18.20 | 16.86 | 11.77 | 8.5% | 5.1% | 5.9% | +7.9% | +54.7% | 0.1% |
-| Devin Booker AST over 7.5 (8+) | ATL @ PHX | draftkings | 5.28 | 4.93 | 3.49 | 28.6% | 17.7% | 20.3% | +7.1% | +51.1% | 0.4% |
+| Devin Booker PTS over 39.5 (40+) | ATL @ PHX | draftkings | 16.20 | 15.02 | 10.49 | 9.5% | 5.8% | 6.7% | +7.8% | +54.4% | 0.1% |
+| Bones Hyland PR over 29.5 (30+) | MIN @ UTA | draftkings | 10.00 | 9.35 | 6.63 | 15.1% | 9.3% | 10.7% | +7.0% | +50.9% | 0.2% |
 | Jaren Jackson Jr. PRA over 34.5 (35+) | MIN @ UTA | draftkings | 24.00 | 22.42 | 15.92 | 6.3% | 3.9% | 4.5% | +7.0% | +50.7% | 0.1% |
 | Bones Hyland PTS over 24.5 (25+) | MIN @ UTA | draftkings | 8.10 | 7.59 | 5.42 | 18.5% | 11.5% | 13.2% | +6.7% | +49.5% | 0.2% |
+| Devin Booker AST over 7.5 (8+) | ATL @ PHX | draftkings | 5.22 | 4.89 | 3.49 | 28.6% | 17.9% | 20.4% | +6.7% | +49.4% | 0.4% |
 | Austin Reaves PTS over 44.5 (45+) | NOP @ LAL | draftkings | 13.80 | 12.95 | 9.26 | 10.8% | 6.8% | 7.7% | +6.6% | +49.0% | 0.1% |
 | Jusuf Nurkic PR over 19.5 (20+) | MIN @ UTA | draftkings | 4.17 | 3.93 | 2.83 | 35.4% | 22.4% | 25.5% | +6.2% | +47.5% | 0.5% |
 | Jaren Jackson Jr. REB over 7.5 (8+) | MIN @ UTA | draftkings | 12.60 | 11.90 | 8.63 | 11.6% | 7.4% | 8.4% | +5.9% | +46.0% | 0.1% |
 | Jaren Jackson Jr. REB over 5.5 (6+) | MIN @ UTA | draftkings | 4.91 | 4.64 | 3.38 | 29.6% | 19.0% | 21.5% | +5.7% | +45.3% | 0.4% |
-| Austin Reaves PRA over 54.5 (55+) | NOP @ LAL | draftkings | 10.00 | 9.52 | 7.02 | 14.2% | 9.3% | 10.5% | +5.0% | +42.4% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -56,6 +58,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Jaren Jackson Jr. PR over 19.5 (20+) | MIN @ UTA | draftkings | 3.99 | 3.65 | 2.48 | 40.3% | 23.4% | 27.4% | +9.3% | +60.8% | 0.8% |
 | Jaren Jackson Jr. PRA over 19.5 (20+) | MIN @ UTA | draftkings | 3.17 | 2.94 | 2.06 | 48.5% | 29.5% | 34.0% | +7.7% | +53.9% | 0.9% |
 | Jaren Jackson Jr. PTS over 14.5 (15+) | MIN @ UTA | draftkings | 3.61 | 3.37 | 2.38 | 42.0% | 25.9% | 29.7% | +7.2% | +51.8% | 0.7% |
 | Jaren Jackson Jr. PA over 14.5 (15+) | MIN @ UTA | draftkings | 2.82 | 2.67 | 1.93 | 51.7% | 33.1% | 37.5% | +5.8% | +45.8% | 0.8% |
@@ -80,15 +83,17 @@ Out: Luke Kennard (PHX), Pat Spencer (PHX), Mark Williams (PHX), Mouhamed Gueye 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Luguentz Dort PTS over 9.5 (10+) | ATL @ PHX | sportsbet | 2.05 | 1.93 | 1.66 | 60.3% | 49.1% | 51.7% | +6.0% | +23.5% | 1.4% |
+| Kingston Flemings PTS under 10.5 | ATL @ PHX | draftkings | 1.95 | 1.93 | 1.82 | 55.0% | 50.9% | 51.9% | +1.3% | +7.4% | 0.3% |
 | Collin Gillespie PTS over 10.5 (11+) | ATL @ PHX | sportsbet | 2.05 | 2.03 | 1.87 | 53.5% | 48.1% | 49.4% | +1.2% | +9.8% | 0.3% |
 | Collin Gillespie PTS under 10.5 | ATL @ PHX | draftkings | 1.98 | 1.96 | 2.15 | 46.5% | 52.4% | 51.0% | +1.0% | -8.0% | 0.3% |
+| Devin Booker AST over 5.5 (6+) | ATL @ PHX | draftkings | 2.19 | 2.19 | 1.82 | 55.1% | 42.9% | 45.8% | +0.2% | +20.6% | 0.0% |
 
 <details><summary>ATL players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Dyson Daniels | 100% | 34.6<br><sub>35,36,38,36,27</sub> | 11.8<br><sub>0,16,17,11,2</sub> | 11.5 · 11.5<br><sub>o 48% · u 52%</sub> | 7.9<br><sub>10,7,10,10,4</sub> | 8.5<br><sub>o 46% · u 54%</sub> | 5.8<br><sub>5,6,3,4,3</sub> | 6.5<br><sub>o 42% · u 58%</sub> | 0.6<br><sub>0,0,1,0,0</sub> |  | 2.6 | 0.4 | 1.9 | 25.5 |
-| Nickeil Alexander-Walker | 100% | 33.8<br><sub>31,32,31,36,34</sub> | 22.3<br><sub>17,9,21,20,24</sub> | 22.5 · 22.5<br><sub>o 50% · u 50%</sub> | 3.7<br><sub>2,2,3,6,3</sub> | 3.5<br><sub>o 46% · u 53%</sub> | 3.3<br><sub>3,3,2,4,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.1<br><sub>2,0,3,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.5 | 2.2 | 29.3 |
+| Dyson Daniels | 100% | 34.6<br><sub>35,36,38,36,27</sub> | 11.8<br><sub>0,16,17,11,2</sub> | 11.5 · 11.5<br><sub>o 49% · u 51%</sub> | 7.9<br><sub>10,7,10,10,4</sub> | 8.5<br><sub>o 46% · u 54%</sub> | 5.8<br><sub>5,6,3,4,3</sub> | 6.5<br><sub>o 42% · u 58%</sub> | 0.6<br><sub>0,0,1,0,0</sub> |  | 2.6 | 0.4 | 1.9 | 25.5 |
+| Nickeil Alexander-Walker | 100% | 33.8<br><sub>31,32,31,36,34</sub> | 22.3<br><sub>17,9,21,20,24</sub> | 21.5 · 22.5<br><sub>o 50% · u 50%</sub> | 3.7<br><sub>2,2,3,6,3</sub> | 3.5<br><sub>o 46% · u 53%</sub> | 3.3<br><sub>3,3,2,4,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.1<br><sub>2,0,3,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.5 | 2.2 | 29.3 |
 | Onyeka Okongwu | 100% | 33.2<br><sub>34,31,28,37,25</sub> | 15.8<br><sub>15,11,10,19,22</sub> | 15.5 · 14.5<br><sub>o 50% · u 50%</sub> | 8.1<br><sub>10,3,4,14,5</sub> | 8.5<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>2,1,2,8,3</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.8<br><sub>1,1,0,5,2</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 1.1 | 1.0 | 1.8 | 27.0 |
 | Kingston Flemings | 100% | 31.0<br><sub>21,25,31,25,39</sub> | 10.6<br><sub>2,11,4,5,16</sub> | 10.5 · 10.5<br><sub>o 48% · u 52%</sub> | 3.8<br><sub>4,5,6,0,4</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 6.1<br><sub>3,4,9,3,17</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 0.7<br><sub>0,0,0,1,0</sub> | 0.5<br><sub>o 55% · u 45%</sub> | 1.0 | 0.3 | 2.5 | 20.5 |
 | Aaron Wiggins | 99% | 30.6<br><sub>21,26,31,34,35</sub> | 16.7<br><sub>11,16,18,16,12</sub> | 15.5 · 16.5<br><sub>o 49% · u 51%</sub> | 3.9<br><sub>3,4,7,0,7</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 2.4<br><sub>1,1,3,2,1</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.6<br><sub>2,3,2,4,2</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.4 | 1.8 | 23.0 |
@@ -108,11 +113,11 @@ Out: Luke Kennard (PHX), Pat Spencer (PHX), Mark Williams (PHX), Mouhamed Gueye 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Devin Booker | 100% | 37.3<br><sub>36,35,35,39,36</sub> | 25.7<br><sub>13,31,31,19,22</sub> | 24.5 · 24.5<br><sub>o 51% · u 49%</sub> | 3.2<br><sub>2,5,0,3,0</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 6.1<br><sub>6,4,5,7,3</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 2.1<br><sub>2,3,1,1,1</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.3 | 3.4 | 35.0 |
 | Dillon Brooks | 100% | 32.8<br><sub>31,27,36,36,31</sub> | 19.2<br><sub>25,20,32,33,28</sub> | 18.5 · 18.5<br><sub>o 52% · u 48%</sub> | 4.0<br><sub>4,3,2,3,4</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 2.1<br><sub>0,2,0,2,1</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 2.4<br><sub>3,2,3,5,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.9 | 0.2 | 1.9 | 25.3 |
-| Miles Bridges | 100% | 30.2<br><sub>32,28,27,25,29</sub> | 14.4<br><sub>18,13,13,11,26</sub> | 13.5 · 14.5<br><sub>o 47% · u 53%</sub> | 6.5<br><sub>6,4,8,3,6</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 2.9<br><sub>4,4,2,2,2</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.7<br><sub>2,1,3,1,2</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.9 | 0.5 | 1.3 | 23.7 |
+| Miles Bridges | 100% | 30.2<br><sub>32,28,27,25,29</sub> | 14.4<br><sub>18,13,13,11,26</sub> | 14.5 · 14.5<br><sub>o 51% · u 49%</sub> | 6.5<br><sub>6,4,8,3,6</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 2.9<br><sub>4,4,2,2,2</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.7<br><sub>2,1,3,1,2</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.9 | 0.5 | 1.3 | 23.7 |
 | Collin Gillespie | 100% | 30.2<br><sub>18,29,32,27,27</sub> | 11.7<br><sub>5,17,12,3,6</sub> | 10.5 · 10.5<br><sub>o 49% · u 51%</sub> | 3.9<br><sub>1,8,6,0,3</sub> | 3.5<br><sub>o 50% · u 50%</sub> | 4.6<br><sub>0,4,8,3,8</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 2.1<br><sub>1,3,3,1,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.4 | 0.2 | 1.8 | 20.2 |
-| Dejounte Murray | 98% | 25.3<br><sub>-,-,-,18,20</sub> | 12.1<br><sub>-,-,-,12,8</sub> | – · 11.5<br><sub>o 48% · u 52%</sub> | 4.3<br><sub>-,-,-,2,6</sub> |  | 4.5<br><sub>-,-,-,2,4</sub> |  | 1.1<br><sub>-,-,-,1,0</sub> |  | 1.4 | 0.3 | 2.2 | 20.8 |
+| Dejounte Murray | 98% | 25.3<br><sub>-,-,-,18,20</sub> | 12.1<br><sub>-,-,-,12,8</sub> | 11.5 · 11.5<br><sub>o 48% · u 52%</sub> | 4.3<br><sub>-,-,-,2,6</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 4.5<br><sub>-,-,-,2,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 1.1<br><sub>-,-,-,1,0</sub> | 0.5<br><sub>o 57% · u 43%</sub> | 1.4 | 0.3 | 2.2 | 20.8 |
 | Khaman Maluach | 100% | 23.8<br><sub>13,26,25,28,19</sub> | 8.3<br><sub>5,11,10,4,0</sub> | 8.5 · 7.5<br><sub>o 47% · u 53%</sub> | 8.1<br><sub>9,11,7,9,5</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 0.9<br><sub>0,0,3,0,0</sub> |  | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.5 | 1.2 | 1.4 | 17.3 |
-| Jordan Goodwin | 99% | 22.7<br><sub>17,27,16,24,22</sub> | 8.8<br><sub>0,5,0,14,10</sub> | 7.5 · 7.5<br><sub>o 51% · u 49%</sub> | 4.5<br><sub>2,7,4,8,2</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 2.4<br><sub>1,7,1,0,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 1.3<br><sub>0,1,0,2,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.3 | 0.2 | 1.0 | 15.6 |
+| Jordan Goodwin | 99% | 22.7<br><sub>17,27,16,24,22</sub> | 8.8<br><sub>0,5,0,14,10</sub> | 7.5 · 7.5<br><sub>o 51% · u 49%</sub> | 4.5<br><sub>2,7,4,8,2</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 2.4<br><sub>1,7,1,0,2</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.3<br><sub>0,1,0,2,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.3 | 0.2 | 1.0 | 15.6 |
 | Oso Ighodaro | 99% | 20.8<br><sub>26,20,19,19,14</sub> | 5.9<br><sub>6,4,4,3,2</sub> |  | 4.7<br><sub>7,2,3,4,2</sub> |  | 2.4<br><sub>1,3,3,2,1</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 0.6 | 1.1 | 13.0 |
 | Ryan Dunn | 99% | 16.6<br><sub>13,12,19,20,19</sub> | 4.6<br><sub>0,10,2,5,0</sub> |  | 3.6<br><sub>2,7,2,6,2</sub> |  | 1.1<br><sub>2,0,1,1,2</sub> |  | 0.5<br><sub>0,2,0,1,0</sub> |  | 0.7 | 0.4 | 0.5 | 9.3 |
 | Drew Timme | 3% | 7.9 | 3.0 |  | 1.5 |  | 0.7 |  | 0.2 |  | 0.2 | 0.1 | 0.5 | 5.1 |
