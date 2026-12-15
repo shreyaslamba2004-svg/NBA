@@ -4,34 +4,34 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910111,HOU,203991,Clint Capela,,,1.0,,,
 401910111,HOU,904683860,Quadir Copeland,Out,GLeague-Two-Way,0.0,,,
 401910111,HOU,1642384,Isaiah Crawford,,,1.0,,,
-401910111,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
-401910111,HOU,1631106,Tari Eason,Starting,,1.0,,,1.0
+401910111,HOU,201142,Kevin Durant,,,1.0,,,
+401910111,HOU,1631106,Tari Eason,,,1.0,,,
 401910111,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,,,
 401910111,HOU,1630578,Alperen Sengun,Out,Injury/Illness-Illness,0.0,Sengun (illness) is listed as out for Monday's game against New York.,,
 401910111,HOU,1642263,Reed Sheppard,,,1.0,,,
-401910111,HOU,203935,Marcus Smart,Starting,,1.0,,,1.0
-401910111,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
+401910111,HOU,203935,Marcus Smart,,,1.0,,,
+401910111,HOU,1631095,Jabari Smith Jr.,,,1.0,,,
 401910111,HOU,1630256,Jae'Sean Tate,,,1.0,,,
-401910111,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
+401910111,HOU,1641708,Amen Thompson,,,1.0,,,
 401910111,HOU,905105837,Bruce Thornton,,,1.0,,,
 401910111,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
 401910111,HOU,1627832,Fred VanVleet,Out,,0.0,VanVleet (knee) has been ruled out for Monday's game against the Knicks.,,
 401910111,NYK,904683730,Jaden Akins,,,1.0,,,
 401910111,NYK,1630631,Jose Alvarado,,,1.0,,,
-401910111,NYK,1628384,OG Anunoby,Starting,,1.0,,,1.0
-401910111,NYK,1628969,Mikal Bridges,Starting,,1.0,,,1.0
-401910111,NYK,1628973,Jalen Brunson,Starting,Injury/Illness-LeftWristSoreness,1.0,,,1.0
+401910111,NYK,1628384,OG Anunoby,,,1.0,,,
+401910111,NYK,1628969,Mikal Bridges,,,1.0,,,
+401910111,NYK,1628973,Jalen Brunson,Available,Injury/Illness-LeftWristSoreness,1.0,,,
 401910111,NYK,203903,Jordan Clarkson,Out,Injury/Illness-RightPlantarFasciitis,0.0,"Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",,
 401910111,NYK,1642359,Pacome Dadiet,,,1.0,,,
 401910111,NYK,1642885,Mohamed Diawara,,,1.0,,,
 401910111,NYK,203083,Andre Drummond,Available,Injury/Illness-Illness,1.0,,,
-401910111,NYK,1628404,Josh Hart,Starting,,1.0,,,1.0
+401910111,NYK,1628404,Josh Hart,,,1.0,,,
 401910111,NYK,1642261,Dalton Knecht,,,1.0,,,
 401910111,NYK,1642278,Tyler Kolek,,,1.0,,,
 401910111,NYK,1630540,Miles McBride,Out,Injury/Illness-LeftAthleticPubalgia,0.0,McBride (groin) has been ruled out for Monday's game against the Rockets.,,
 401910111,NYK,904838721,Tyler Nickel,,,1.0,,,
 401910111,NYK,1629013,Landry Shamet,,,1.0,,,
-401910111,NYK,1626157,Karl-Anthony Towns,Starting,,1.0,,,1.0
+401910111,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
 401910111,NYK,1630164,James Wiseman,,,1.0,,,
 401910112,PHX,1626164,Devin Booker,Starting,,1.0,,,1.0
 401910112,PHX,1631123,Jamaree Bouyea,,,1.0,,,
@@ -69,36 +69,36 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910112,ATL,1630598,Aaron Wiggins,,,1.0,,,
 401910112,ATL,1630592,Jalen Wilson,,,1.0,,,
 401910113,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401910113,UTA,1642846,Ace Bailey,,,1.0,,,
+401910113,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
 401910113,UTA,1628964,Mo Bamba,,,1.0,,,
 401910113,UTA,1641723,Kobe Bufkin,Out,GLeague-Two-Way,0.0,,,
 401910113,UTA,1642268,Isaiah Collier,,,1.0,,,
 401910113,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401910113,UTA,1641718,Keyonte George,,,1.0,,,
+401910113,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
 401910113,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,
 401910113,UTA,1629637,Jaxson Hayes,,,1.0,,,
 401910113,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
 401910113,UTA,1628991,Jaren Jackson Jr.,Available,Injury/Illness-RightMCLTear,1.0,,,
-401910113,UTA,1628374,Lauri Markkanen,,,1.0,,,
+401910113,UTA,1628374,Lauri Markkanen,Starting,,1.0,,,1.0
 401910113,UTA,1629004,Svi Mykhailiuk,,,1.0,,,
-401910113,UTA,203994,Jusuf Nurkic,,,1.0,,,
+401910113,UTA,203994,Jusuf Nurkic,Starting,,1.0,,,1.0
 401910113,UTA,1629006,Josh Okogie,,,1.0,,,
-401910113,UTA,905041955,Darryn Peterson,,,1.0,,,
+401910113,UTA,905041955,Darryn Peterson,Starting,,1.0,,,1.0
 401910113,UTA,1641729,Brice Sensabaugh,,,1.0,,,
 401910113,UTA,1630560,Cam Thomas,,,1.0,,,
-401910113,MIN,1630163,LaMelo Ball,Available,Injury/Illness-LeftAnkleSprain,1.0,,,
+401910113,MIN,1630163,LaMelo Ball,Starting,Injury/Illness-LeftAnkleSprain,1.0,,,1.0
 401910113,MIN,1642866,Joan Beringer,Available,Injury/Illness-LeftKneeSprain,1.0,,,
 401910113,MIN,1641780,Johni Broome,,,1.0,,,
 401910113,MIN,1641740,Jaylen Clark,Out,Injury/Illness-RightHamstringStrain,0.0,Clark (hamstring) has been ruled out for Monday's game against Utah.,,
 401910113,MIN,1628978,Donte DiVincenzo,Out,,0.0,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,
-401910113,MIN,1630245,Ayo Dosunmu,,,1.0,,,
+401910113,MIN,1630245,Ayo Dosunmu,Starting,,1.0,,,1.0
 401910113,MIN,1630162,Anthony Edwards,Out,,0.0,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,
 401910113,MIN,905061585,Isaiah Evans,,,1.0,,,
-401910113,MIN,203497,Rudy Gobert,,,1.0,,,
+401910113,MIN,203497,Rudy Gobert,Starting,,1.0,,,1.0
 401910113,MIN,1630538,Bones Hyland,,,1.0,,,
-401910113,MIN,1630228,Jonathan Kuminga,,,1.0,,,
+401910113,MIN,1630228,Jonathan Kuminga,Starting,,1.0,,,1.0
 401910113,MIN,1626168,Trey Lyles,,,1.0,,,
-401910113,MIN,1630183,Jaden McDaniels,,,1.0,,,
+401910113,MIN,1630183,Jaden McDaniels,Starting,,1.0,,,1.0
 401910113,MIN,1642389,Zyon Pullin,,,1.0,,,
 401910113,MIN,1630545,Terrence Shannon Jr.,Out,Injury/Illness-LeftWristContusion,0.0,Shannon (wrist) has been ruled out for Monday's game against Utah.,,
 401910113,MIN,904895758,Cody Williams,,,1.0,,,
