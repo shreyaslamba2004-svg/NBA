@@ -1,7 +1,7 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAS @ CLE,game over 224.5 + Stephon Castle 25+ pra,2,0.4889,0.4132,2.42,2.54,2.41,-0.0025,1.053,2.10-2.50
 SAS @ CLE,game over 224.5 + Stephon Castle 15+ pr,2,0.5365,0.4516,2.21,2.32,2.15,-0.0269,1.025,2.10-2.50
-SAS @ CLE,game over 224.5 + Devin Vassell 10+ pa,2,0.5244,0.4484,2.23,2.34,2.17,-0.0285,1.029,2.10-2.50
+SAS @ CLE,game over 224.5 + Stephon Castle 4+ reb,2,0.4735,0.4044,2.47,2.6,2.4,-0.0305,1.027,2.10-2.50
 SAS @ CLE,Meleek Thomas pts under 9.5 + Stephon Castle 20+ pra,2,0.5969,0.4596,2.18,2.28,2.08,-0.0438,1.0,1.85-2.10
 SAS @ CLE,Meleek Thomas pts under 9.5 + Julian Champagnie 5+ pa,2,0.6132,0.4751,2.11,2.21,2.01,-0.045,1.0,1.85-2.10
 SAS @ CLE,Meleek Thomas pts under 9.5 + Victor Wembanyama 1+ 3pm,2,0.5831,0.4541,2.2,2.31,2.1,-0.0485,0.998,1.85-2.10
@@ -9,14 +9,14 @@ SAS @ CLE,Meleek Thomas 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6186,0.5065,1
 SAS @ CLE,Meleek Thomas 3pm under 1.5 + Devin Vassell 10+ pr,2,0.6187,0.5108,1.96,2.06,1.82,-0.069,1.0,1.65-1.85
 SAS @ CLE,Meleek Thomas 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.6427,0.5344,1.87,1.96,1.74,-0.0712,1.0,1.65-1.85
 DEN @ POR,Scoot Henderson 6+ ra + Sidy Cissoko 10+ pra,2,0.5614,0.4147,2.41,2.53,2.35,-0.0248,1.005,2.10-2.50
+DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 10+ pr,2,0.5667,0.4239,2.36,2.48,2.29,-0.0296,1.004,2.10-2.50
 DEN @ POR,Scoot Henderson 21+ pra + Sidy Cissoko 10+ pra,2,0.5171,0.408,2.45,2.57,2.36,-0.0366,1.017,2.10-2.50
-DEN @ POR,Scoot Henderson 3+ ast + Sidy Cissoko 10+ pra,2,0.5788,0.4434,2.26,2.37,2.17,-0.037,1.007,2.10-2.50
 DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 10+ pra,2,0.6063,0.4648,2.15,2.26,2.07,-0.0396,1.003,1.85-2.10
 DEN @ POR,Scoot Henderson 6+ ra + Sidy Cissoko 5+ pa,2,0.6124,0.4658,2.15,2.25,2.06,-0.0407,0.999,1.85-2.10
-DEN @ POR,Scoot Henderson 6+ ra + Cameron Johnson 10+ pra,2,0.5923,0.4645,2.15,2.26,2.05,-0.0462,1.003,1.85-2.10
+DEN @ POR,Scoot Henderson 6+ ra + Donovan Clingan 15+ pr,2,0.6068,0.4771,2.1,2.2,2.0,-0.0465,1.004,1.85-2.10
 DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.647,0.5216,1.92,2.01,1.8,-0.0596,1.001,1.65-1.85
+DEN @ POR,Scoot Henderson 3+ ast + Donovan Clingan 15+ pr,2,0.6244,0.5091,1.96,2.06,1.85,-0.0604,1.004,1.65-1.85
 DEN @ POR,Sidy Cissoko 10+ pra + Nikola Jokic 1+ stl,2,0.6964,0.5845,1.71,1.8,1.59,-0.0732,1.002,1.50-1.65
 DEN @ POR,Sidy Cissoko 3pm under 1.5 + Aaron Gordon 5+ pa,2,0.6133,0.5201,1.92,2.02,1.77,-0.0793,0.999,1.65-1.85
-DEN @ POR,Sidy Cissoko 3pm under 1.5 + Donovan Clingan 15+ pra,2,0.6096,0.5235,1.91,2.01,1.75,-0.0834,0.998,1.65-1.85
+DEN @ POR,Aaron Gordon 10+ pr + Nikola Jokic 1+ stl,2,0.7003,0.5952,1.68,1.76,1.54,-0.0812,0.998,1.50-1.65
 DEN @ POR,Nikola Jokic 1+ stl + Scoot Henderson 10+ pts,2,0.6672,0.589,1.7,1.78,1.54,-0.0901,1.001,1.50-1.65
-DEN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 10+ pts + Aaron Gordon 5+ pa,3,0.697,0.5624,1.78,1.87,1.57,-0.1167,1.009,1.50-1.65
