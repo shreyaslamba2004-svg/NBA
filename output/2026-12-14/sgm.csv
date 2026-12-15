@@ -23,18 +23,18 @@ MIL @ DAL,Caleb Martin 3pm under 1.5 + Daniel Gafford 15+ pr,2,0.6363,0.51,1.96,
 MIL @ DAL,Caleb Martin 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.7135,0.586,1.71,1.79,1.59,-0.0691,0.998,1.50-1.65
 MIL @ DAL,Caleb Martin 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6892,0.569,1.76,1.85,1.63,-0.0719,0.996,1.50-1.65
 MIL @ DAL,Daniel Gafford 15+ pr + Tyler Herro 2+ 3pm,2,0.6856,0.6042,1.65,1.74,1.51,-0.0881,1.002,1.50-1.65
-GSW @ MEM,Draymond Green 5+ pts + Gui Santos 10+ pra,2,0.4944,0.4153,2.41,2.53,2.44,0.0137,1.015,2.10-2.50
+GSW @ MEM,Draymond Green 5+ pts + Gui Santos 10+ pra,2,0.4944,0.419,2.39,2.51,2.41,0.0109,1.015,2.10-2.50
 GSW @ MEM,Draymond Green 5+ pts + Gui Santos 5+ pr,2,0.5632,0.4782,2.09,2.2,2.09,-0.0018,1.003,1.85-2.10
 GSW @ MEM,Draymond Green 5+ pts + Yaxel Lendeborg 1+ 3pm,2,0.4649,0.4,2.5,2.63,2.5,-0.0019,1.007,2.10-2.50
 GSW @ MEM,Draymond Green 5+ pts + Kris Murray 5+ pr,2,0.5327,0.4526,2.21,2.32,2.2,-0.0026,1.002,2.10-2.50
 GSW @ MEM,Draymond Green 5+ pts + Brandin Podziemski 10+ pr,2,0.5591,0.4762,2.1,2.2,2.09,-0.0048,1.001,1.85-2.10
-GSW @ MEM,Draymond Green 5+ pts + Taylor Hendricks 5+ pra,2,0.5619,0.4799,2.08,2.19,2.07,-0.0086,0.998,1.85-2.10
-GSW @ MEM,Draymond Green ast under 6.5 + Kris Murray 5+ pr,2,0.6903,0.5307,1.88,1.98,1.8,-0.0427,0.999,1.65-1.85
-GSW @ MEM,Draymond Green ast under 6.5 + Gui Santos 5+ pr,2,0.729,0.5601,1.79,1.87,1.71,-0.0429,0.999,1.65-1.85
-GSW @ MEM,Draymond Green ast under 6.5 + Taylor Hendricks 5+ pra,2,0.732,0.5657,1.77,1.86,1.69,-0.0433,1.0,1.65-1.85
-GSW @ MEM,Taylor Hendricks 5+ pa + Gui Santos 10+ pra + Draymond Green 5+ pr,3,0.6699,0.5677,1.76,1.85,1.52,-0.1345,1.006,1.50-1.65
-GSW @ MEM,Gui Santos 10+ pra + Draymond Green 5+ pr + Jaylen Wells 10+ pra,3,0.6227,0.5383,1.86,1.95,1.6,-0.1372,1.009,1.50-1.65
-GSW @ MEM,Taylor Hendricks 5+ pa + Draymond Green 5+ pr + Jaylen Wells 10+ pra,3,0.6585,0.5677,1.76,1.85,1.52,-0.1378,1.007,1.50-1.65
+GSW @ MEM,Stephen Curry pts under 24.5 + Gui Santos 5+ pr,2,0.6026,0.4924,2.03,2.13,1.99,-0.0201,0.999,1.85-2.10
+GSW @ MEM,Taylor Hendricks 5+ pa + Draymond Green 5+ pr + Gui Santos 10+ pra,3,0.6699,0.5718,1.75,1.84,1.51,-0.1365,1.006,1.50-1.65
+GSW @ MEM,Taylor Hendricks 5+ pa + Draymond Green 5+ pr + Jaylen Wells 10+ pra,3,0.6585,0.5669,1.76,1.85,1.52,-0.1374,1.007,1.50-1.65
+GSW @ MEM,Taylor Hendricks 5+ pa + Gui Santos 10+ pra + Jaylen Wells 10+ pra,3,0.6041,0.5225,1.91,2.01,1.65,-0.1383,1.008,1.50-1.65
+GSW @ MEM,Taylor Hendricks 5+ pa + Jaylen Wells 10+ pra + Yaxel Lendeborg 1+ 3pm,3,0.5717,0.5021,1.99,2.09,1.71,-0.1436,1.007,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Gui Santos 10+ pra + Brandin Podziemski 10+ pts,3,0.5916,0.518,1.93,2.03,1.65,-0.1442,1.005,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Jaylen Wells 10+ pra + Brandin Podziemski 10+ pts,3,0.5815,0.5135,1.95,2.04,1.66,-0.1451,1.007,1.65-1.85
 NYK @ HOU,HOU win + Tari Eason 15+ pra,2,0.3338,0.4538,2.2,2.31,2.34,0.06,1.04,2.10-2.50
 NYK @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.3698,0.4923,2.03,2.13,2.14,0.0519,1.025,2.10-2.50
 NYK @ HOU,HOU win + Reed Sheppard 1+ 3pm,2,0.3747,0.5026,1.99,2.09,2.07,0.0408,1.017,1.85-2.10
@@ -42,15 +42,15 @@ NYK @ HOU,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.3766,0.5048,1.98,2.08,2.05,0.036
 NYK @ HOU,HOU win + Jabari Smith Jr. 4+ reb,2,0.3606,0.4825,2.07,2.18,2.13,0.029,1.004,2.10-2.50
 NYK @ HOU,HOU win + OG Anunoby 10+ pr,2,0.3948,0.5261,1.9,2.0,1.94,0.0188,0.993,1.85-2.10
 NYK @ HOU,Reed Sheppard 3+ ast + Tari Eason 10+ pra,2,0.6227,0.5105,1.96,2.06,1.83,-0.0646,1.001,1.65-1.85
-NYK @ HOU,Reed Sheppard 5+ ra + Tari Eason 10+ pra,2,0.6373,0.5305,1.88,1.98,1.75,-0.069,1.001,1.65-1.85
-NYK @ HOU,Josh Hart ra under 11.5 + Tari Eason 10+ pra,2,0.6196,0.5206,1.92,2.02,1.78,-0.0757,0.997,1.65-1.85
 NYK @ HOU,OG Anunoby 15+ pr + Tari Eason 15+ pra,2,0.6451,0.5855,1.71,1.79,1.54,-0.0956,1.004,1.50-1.65
+NYK @ HOU,Kevin Durant 4+ ast + Jabari Smith Jr. 1+ 3pm + Reed Sheppard 1+ 3pm,3,0.6705,0.4998,2.0,2.1,1.81,-0.0971,1.0,1.65-1.85
+NYK @ HOU,OG Anunoby 15+ pr + Jabari Smith Jr. 15+ pr + Mikal Bridges 10+ pa,3,0.6192,0.5236,1.91,2.01,1.66,-0.1287,1.011,1.65-1.85
 NYK @ HOU,OG Anunoby 15+ pr + Mikal Bridges 10+ pa + Jabari Smith Jr. 1+ 3pm,3,0.6397,0.5446,1.84,1.93,1.6,-0.1293,1.013,1.50-1.65
 NYK @ HOU,OG Anunoby 15+ pr + Jabari Smith Jr. 15+ pr + Mikal Bridges 10+ pr,3,0.6303,0.5373,1.86,1.95,1.62,-0.1308,1.012,1.50-1.65
 ATL @ PHX,ATL win + Onyeka Okongwu 10+ pts,2,0.4544,0.3872,2.58,2.71,2.49,-0.0352,1.029,2.10-2.50
-ATL @ PHX,game over 222.5 + Onyeka Okongwu 10+ pts,2,0.5462,0.4071,2.46,2.58,2.35,-0.0431,1.032,2.10-2.50
 ATL @ PHX,Dejounte Murray 1+ 3pm + Dillon Brooks 1+ 3pm,2,0.618,0.4774,2.09,2.2,2.0,-0.0441,1.002,1.85-2.10
-ATL @ PHX,game over 222.5 + Jordan Goodwin 10+ pra,2,0.5188,0.3918,2.55,2.68,2.44,-0.0444,1.035,2.10-2.50
+ATL @ PHX,Dejounte Murray 1+ 3pm + Miles Bridges 1+ 3pm,2,0.5572,0.432,2.31,2.43,2.21,-0.0461,1.001,2.10-2.50
+ATL @ PHX,Dejounte Murray 1+ 3pm + Onyeka Okongwu 10+ pts,2,0.5766,0.4491,2.23,2.34,2.12,-0.0482,1.0,2.10-2.50
 ATL @ PHX,Dejounte Murray 1+ 3pm + Jordan Goodwin 5+ pa,2,0.6153,0.4776,2.09,2.2,1.99,-0.0503,0.997,1.85-2.10
 ATL @ PHX,Dejounte Murray 1+ 3pm + Dillon Brooks 15+ pra,2,0.6268,0.4973,2.01,2.11,1.91,-0.0511,1.003,1.85-2.10
 ATL @ PHX,Dejounte Murray 1+ 3pm + Dillon Brooks 10+ pa,2,0.6547,0.5224,1.91,2.01,1.81,-0.0543,1.002,1.65-1.85
