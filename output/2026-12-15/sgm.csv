@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ CLE,Devin Vassell 20+ pra + Stephon Castle 25+ pra,2,0.504,0.4085,2.45,2.57,2.37,-0.0338,1.025,2.10-2.50
-SAS @ CLE,Stephon Castle 18+ pts + Devin Vassell 15+ pra,2,0.5107,0.3995,2.5,2.63,2.41,-0.0357,1.016,2.10-2.50
-SAS @ CLE,Stephon Castle 15+ pts + Devin Vassell 15+ pr,2,0.532,0.4223,2.37,2.49,2.28,-0.0388,1.019,2.10-2.50
-SAS @ CLE,Sam Merrill 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6185,0.4727,2.12,2.22,2.03,-0.0408,1.001,1.85-2.10
-SAS @ CLE,Sam Merrill 3pm under 1.5 + Devin Vassell 10+ pr,2,0.618,0.4747,2.11,2.21,2.01,-0.0445,0.999,1.85-2.10
-SAS @ CLE,Sam Merrill 3pm under 1.5 + Devin Vassell 10+ pa,2,0.5959,0.4591,2.18,2.29,2.07,-0.0482,0.996,1.85-2.10
-SAS @ CLE,Meleek Thomas 3pm under 1.5 + Devin Vassell 10+ pa,2,0.6265,0.5105,1.96,2.06,1.83,-0.0672,0.997,1.65-1.85
-SAS @ CLE,Meleek Thomas 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.6738,0.5559,1.8,1.89,1.67,-0.0693,0.999,1.65-1.85
-SAS @ CLE,Meleek Thomas 3pm under 1.5 + Julian Champagnie 10+ pr,2,0.6147,0.5085,1.97,2.06,1.83,-0.0694,1.0,1.65-1.85
+SAS @ CLE,Devin Vassell 20+ pra + Stephon Castle 25+ pra,2,0.504,0.4006,2.5,2.62,2.42,-0.0322,1.025,2.10-2.50
+SAS @ CLE,Devin Vassell 16+ pa + Stephon Castle 25+ pra,2,0.4816,0.3879,2.58,2.71,2.49,-0.0359,1.026,2.10-2.50
+SAS @ CLE,Stephon Castle 18+ pts + Devin Vassell 15+ pra,2,0.5107,0.4035,2.48,2.6,2.38,-0.0398,1.016,2.10-2.50
+SAS @ CLE,Sam Merrill 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6185,0.4762,2.1,2.2,2.01,-0.0432,1.001,1.85-2.10
+SAS @ CLE,Sam Merrill 3pm under 1.5 + Stephon Castle 15+ pr,2,0.6119,0.4715,2.12,2.23,2.02,-0.0452,0.999,1.85-2.10
+SAS @ CLE,Sam Merrill 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.6422,0.5009,2.0,2.1,1.9,-0.0485,1.0,1.85-2.10
+SAS @ CLE,Devin Vassell 16+ pr + Julian Champagnie 5+ pa,2,0.6221,0.5083,1.97,2.07,1.85,-0.0615,1.002,1.65-1.85
+SAS @ CLE,Meleek Thomas 3pm under 1.5 + Stephon Castle 15+ pr,2,0.6417,0.523,1.91,2.01,1.78,-0.0666,0.998,1.65-1.85
+SAS @ CLE,Meleek Thomas 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6466,0.5266,1.9,1.99,1.77,-0.0675,0.997,1.65-1.85
 DEN @ POR,Aaron Gordon 15+ pr + Cameron Johnson 10+ pr,2,0.4808,0.4013,2.49,2.62,2.34,-0.0599,1.011,2.10-2.50
 DEN @ POR,Aaron Gordon 17+ pra + Cameron Johnson 10+ pr,2,0.494,0.4176,2.39,2.51,2.24,-0.0665,1.011,2.10-2.50
 DEN @ POR,Aaron Gordon 15+ pr + Christian Braun 10+ pr,2,0.5075,0.4357,2.3,2.41,2.14,-0.0687,1.011,2.10-2.50
@@ -17,6 +17,5 @@ DEN @ POR,Aaron Gordon 10+ pts + Christian Braun 10+ pr,2,0.5091,0.4465,2.24,2.3
 DEN @ POR,Jamal Murray ast under 5.5 + Aaron Gordon 5+ pa,2,0.5884,0.5127,1.95,2.05,1.77,-0.09,0.996,1.65-1.85
 DEN @ POR,Aaron Gordon 7+ ra + Nikola Jokic 6+ reb,2,0.5542,0.4984,2.01,2.11,1.82,-0.0906,1.002,1.65-1.85
 DEN @ POR,Aaron Gordon 12+ pa + Nikola Jokic 6+ reb,2,0.5594,0.5015,1.99,2.09,1.81,-0.0942,1.001,1.65-1.85
-DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Donovan Clingan 20+ pra,3,0.6185,0.5292,1.89,1.98,1.64,-0.1344,1.008,1.50-1.65
 DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Christian Braun 10+ pr,3,0.6354,0.543,1.84,1.93,1.59,-0.1352,1.007,1.50-1.65
 DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Donovan Clingan 8+ reb,3,0.638,0.5463,1.83,1.92,1.58,-0.1359,1.007,1.50-1.65
