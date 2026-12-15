@@ -11,30 +11,30 @@ WAS @ BOS,Baylor Scheierman 2+ ast + Trae Young 10+ pts,2,0.6519,0.5157,1.94,2.0
 WAS @ BOS,Baylor Scheierman 2+ ast + Kyshawn George 10+ pr,2,0.7347,0.5892,1.7,1.78,1.6,-0.0564,1.001,1.50-1.65
 WAS @ BOS,Tre Johnson 3pm under 1.5 + Kyshawn George 10+ pr,2,0.7229,0.5764,1.74,1.82,1.63,-0.0581,0.999,1.50-1.65
 WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Kyshawn George 15+ pra,3,0.7405,0.5569,1.8,1.89,1.62,-0.0978,1.006,1.50-1.65
-MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5205,0.4197,2.38,2.5,2.39,0.0015,0.999,2.10-2.50
-MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pr,2,0.5451,0.4401,2.27,2.39,2.28,0.0014,0.999,2.10-2.50
-MIA @ CHI,Pelle Larsson pts under 10.5 + Norman Powell 10+ pts,2,0.5381,0.4394,2.28,2.39,2.27,-0.0023,0.999,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5205,0.4164,2.4,2.52,2.39,-0.0041,0.999,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pr,2,0.5451,0.4373,2.29,2.4,2.28,-0.0049,0.999,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Norman Powell 10+ pts,2,0.5381,0.4367,2.29,2.4,2.27,-0.0086,0.999,2.10-2.50
 MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Norman Powell 10+ pr,2,0.5609,0.4699,2.13,2.23,2.09,-0.0175,0.997,1.85-2.10
 MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Isaac Okoro 5+ pr,2,0.5508,0.4684,2.13,2.24,2.1,-0.0186,1.001,1.85-2.10
 MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Norman Powell 10+ pa,2,0.5564,0.468,2.14,2.24,2.1,-0.0193,0.997,1.85-2.10
 MIA @ CHI,Klay Thompson 3pm under 3.5 + Norman Powell 10+ pa,2,0.7517,0.5533,1.81,1.9,1.77,-0.0233,1.001,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7487,0.5487,1.82,1.91,1.78,-0.0241,0.998,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.7086,0.5275,1.9,1.99,1.84,-0.0274,1.0,1.65-1.85
-MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6304,0.5377,1.86,1.95,1.6,-0.1382,1.003,1.50-1.65
-MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Isaac Okoro 5+ pr,3,0.658,0.5611,1.78,1.87,1.53,-0.139,1.002,1.50-1.65
-MIA @ CHI,Andrew Wiggins 5+ pr + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6593,0.563,1.78,1.86,1.53,-0.1395,1.002,1.50-1.65
-MIL @ DAL,Santi Aldama pts under 9.5 + P.J. Washington 4+ reb,2,0.5851,0.4421,2.26,2.38,2.3,0.0181,1.002,2.10-2.50
-MIL @ DAL,Santi Aldama pts under 9.5 + Cooper Flagg 4+ reb,2,0.5863,0.4497,2.22,2.33,2.25,0.0106,1.0,2.10-2.50
-MIL @ DAL,Santi Aldama pts under 9.5 + Daniel Gafford 10+ pa,2,0.5402,0.4082,2.45,2.57,2.47,0.0093,0.993,2.10-2.50
-MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 10+ pr,2,0.582,0.4796,2.08,2.19,2.07,-0.0064,1.001,1.85-2.10
-MIL @ DAL,Kel'el Ware pts under 14.5 + Tyler Herro 1+ 3pm,2,0.5754,0.4793,2.09,2.19,2.06,-0.0105,1.0,1.85-2.10
-MIL @ DAL,Naji Marshall pts under 12.5 + Cooper Flagg 4+ reb,2,0.5934,0.466,2.15,2.25,2.08,-0.029,0.998,1.85-2.10
-MIL @ DAL,Naji Marshall ast under 3.5 + Daniel Gafford 4+ reb,2,0.6474,0.519,1.93,2.02,1.81,-0.0584,1.0,1.65-1.85
-MIL @ DAL,Naji Marshall ast under 3.5 + P.J. Washington 15+ pra,2,0.6434,0.516,1.94,2.04,1.82,-0.0615,0.996,1.65-1.85
-MIL @ DAL,Morez Johnson Jr. reb under 4.5 + P.J. Washington 15+ pra,2,0.622,0.507,1.97,2.07,1.85,-0.064,1.0,1.65-1.85
-MIL @ DAL,P.J. Washington 4+ reb + Tyler Herro 2+ 3pm + Cooper Flagg 4+ reb,3,0.681,0.5751,1.74,1.83,1.5,-0.1354,1.003,1.50-1.65
-MIL @ DAL,Daniel Gafford 10+ pa + Cooper Flagg 4+ reb + Brayden Burries 4+ reb,3,0.626,0.5354,1.87,1.96,1.61,-0.1369,1.006,1.50-1.65
-MIL @ DAL,Daniel Gafford 10+ pa + P.J. Washington 15+ pra + Brayden Burries 4+ reb,3,0.6386,0.5479,1.83,1.92,1.57,-0.1374,1.006,1.50-1.65
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7487,0.5492,1.82,1.91,1.78,-0.0243,0.998,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Isaac Okoro 5+ pr,2,0.7403,0.551,1.81,1.91,1.77,-0.0274,1.0,1.65-1.85
+MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6304,0.538,1.86,1.95,1.6,-0.1383,1.003,1.50-1.65
+MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Isaac Okoro 5+ pr,3,0.658,0.5602,1.79,1.87,1.54,-0.1384,1.002,1.50-1.65
+MIA @ CHI,Andrew Wiggins 5+ pr + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6593,0.5644,1.77,1.86,1.52,-0.1401,1.002,1.50-1.65
+MIL @ DAL,Kel'el Ware pts under 14.5 + Caleb Martin 5+ pr,2,0.5557,0.4551,2.2,2.31,2.19,-0.0055,1.0,2.10-2.50
+MIL @ DAL,Kel'el Ware pts under 14.5 + P.J. Washington 4+ reb,2,0.5412,0.442,2.26,2.38,2.25,-0.0068,0.997,2.10-2.50
+MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 10+ pr,2,0.5808,0.4788,2.09,2.19,2.07,-0.0081,0.999,1.85-2.10
+MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 1+ blk,2,0.4935,0.4108,2.43,2.56,2.41,-0.0086,1.002,2.10-2.50
+MIL @ DAL,Naji Marshall pts under 12.5 + Caleb Martin 5+ pr,2,0.6119,0.4705,2.13,2.23,2.08,-0.0228,0.996,1.85-2.10
+MIL @ DAL,Naji Marshall pts under 12.5 + Cooper Flagg 4+ reb,2,0.6011,0.4689,2.13,2.24,2.08,-0.0229,1.001,1.85-2.10
+MIL @ DAL,Naji Marshall ast under 3.5 + Daniel Gafford 4+ reb,2,0.6626,0.5218,1.92,2.01,1.81,-0.0534,0.998,1.65-1.85
+MIL @ DAL,Nate Ament 4+ reb + Caleb Martin 5+ pr,2,0.6117,0.5104,1.96,2.06,1.83,-0.0655,1.004,1.65-1.85
+MIL @ DAL,Nate Ament 4+ reb + Daniel Gafford 4+ reb,2,0.6176,0.5202,1.92,2.02,1.79,-0.0693,1.003,1.65-1.85
+MIL @ DAL,Daniel Gafford 15+ pr + Tyler Herro 2+ 3pm,2,0.6856,0.5985,1.67,1.75,1.53,-0.0853,1.002,1.50-1.65
+MIL @ DAL,Daniel Gafford 15+ pr + P.J. Washington 4+ reb + Caleb Martin 5+ pr,3,0.6952,0.5689,1.76,1.85,1.54,-0.1258,1.004,1.50-1.65
+MIL @ DAL,Daniel Gafford 15+ pr + P.J. Washington 4+ reb + Caleb Martin 5+ pa,3,0.6647,0.553,1.81,1.9,1.57,-0.1297,1.005,1.50-1.65
 GSW @ MEM,Draymond Green 5+ pts + Gui Santos 10+ pra,2,0.4944,0.4153,2.41,2.53,2.44,0.0137,1.015,2.10-2.50
 GSW @ MEM,Draymond Green 5+ pts + Gui Santos 5+ pr,2,0.5632,0.4782,2.09,2.2,2.09,-0.0018,1.003,1.85-2.10
 GSW @ MEM,Draymond Green 5+ pts + Yaxel Lendeborg 1+ 3pm,2,0.4649,0.4,2.5,2.63,2.5,-0.0019,1.007,2.10-2.50
@@ -71,18 +71,18 @@ ATL @ PHX,Collin Gillespie 3pm under 2.5 + Jordan Goodwin 5+ pa,2,0.6404,0.5278,
 ATL @ PHX,Miles Bridges 1+ 3pm + Jordan Goodwin 10+ pra,2,0.662,0.5784,1.73,1.82,1.58,-0.085,1.003,1.50-1.65
 ATL @ PHX,Miles Bridges 1+ 3pm + Dejounte Murray 15+ pra,2,0.6609,0.5794,1.73,1.81,1.58,-0.0866,1.002,1.50-1.65
 ATL @ PHX,Jordan Goodwin 10+ pra + Collin Gillespie 10+ pr,2,0.6559,0.5879,1.7,1.79,1.55,-0.0869,1.009,1.50-1.65
-MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 20+ pra,2,0.6537,0.4281,2.34,2.45,2.42,0.0346,1.011,2.10-2.50
-MIN @ UTA,Bones Hyland 18+ pr + Ayo Dosunmu 20+ pra,2,0.6425,0.4225,2.37,2.48,2.44,0.0297,1.011,2.10-2.50
-MIN @ UTA,Bones Hyland 19+ pa + Ayo Dosunmu 20+ pra,2,0.6542,0.4389,2.28,2.39,2.33,0.0245,1.011,2.10-2.50
-MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 10+ pts,2,0.714,0.4858,2.06,2.16,2.09,0.0133,1.004,1.85-2.10
-MIN @ UTA,Bones Hyland 19+ pa + Ayo Dosunmu 10+ pts,2,0.7144,0.498,2.01,2.11,2.01,0.0032,1.004,1.85-2.10
-MIN @ UTA,Bones Hyland 19+ pa + Ace Bailey 10+ pra,2,0.6957,0.4891,2.04,2.15,2.04,-0.001,1.002,1.85-2.10
-MIN @ UTA,Bones Hyland 10+ pts + Ayo Dosunmu 20+ pra + Jusuf Nurkic 10+ pr,3,0.7006,0.4983,2.01,2.11,1.85,-0.079,1.007,1.65-1.85
-MIN @ UTA,Bones Hyland 10+ pts + Ayo Dosunmu 20+ pra + Ace Bailey 10+ pra,3,0.7219,0.5152,1.94,2.04,1.78,-0.0822,1.004,1.65-1.85
-MIN @ UTA,Bones Hyland 2+ 3pm + Ayo Dosunmu 20+ pra + Ace Bailey 10+ pra,3,0.6856,0.4964,2.01,2.12,1.85,-0.0838,1.008,1.65-1.85
-MIN @ UTA,Ayo Dosunmu 10+ pts + Ace Bailey 10+ pr + Jonathan Kuminga 15+ pr,3,0.6988,0.5536,1.81,1.9,1.6,-0.1136,1.007,1.50-1.65
-MIN @ UTA,Ayo Dosunmu 10+ pts + Ace Bailey 10+ pr + Jonathan Kuminga 10+ pts,3,0.6999,0.5534,1.81,1.9,1.6,-0.1142,1.005,1.50-1.65
-MIN @ UTA,Ayo Dosunmu 10+ pts + Ace Bailey 10+ pr + Jusuf Nurkic 10+ pr,3,0.7228,0.5695,1.76,1.84,1.55,-0.1153,1.003,1.50-1.65
+MIN @ UTA,Bones Hyland 18+ pr + Ayo Dosunmu 15+ pr,2,0.6725,0.4512,2.22,2.33,2.26,0.0202,1.006,2.10-2.50
+MIN @ UTA,Bones Hyland 22+ pra + Jonathan Kuminga 10+ pts,2,0.6575,0.4493,2.23,2.34,2.27,0.0199,1.014,2.10-2.50
+MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 15+ pr,2,0.6835,0.4567,2.19,2.3,2.23,0.0197,1.006,2.10-2.50
+MIN @ UTA,Bones Hyland 22+ pra + Ayo Dosunmu 15+ pra,2,0.7312,0.5004,2.0,2.1,2.01,0.0074,1.002,1.85-2.10
+MIN @ UTA,Bones Hyland 18+ pr + Ayo Dosunmu 15+ pra,2,0.7187,0.4939,2.02,2.13,2.04,0.0069,1.001,1.85-2.10
+MIN @ UTA,Bones Hyland 18+ pr + Brice Sensabaugh 5+ pa,2,0.7187,0.4949,2.02,2.12,2.03,0.0051,1.0,1.85-2.10
+MIN @ UTA,Bones Hyland 4+ ast + Ayo Dosunmu 15+ pra,2,0.6625,0.5179,1.93,2.03,1.84,-0.0478,1.001,1.65-1.85
+MIN @ UTA,Bones Hyland 4+ ast + Brice Sensabaugh 5+ pa,2,0.6618,0.5183,1.93,2.03,1.83,-0.0506,0.999,1.65-1.85
+MIN @ UTA,Bones Hyland 10+ pts + Ayo Dosunmu 15+ pr + Jonathan Kuminga 10+ pts,3,0.7123,0.5162,1.94,2.03,1.77,-0.0841,1.008,1.65-1.85
+MIN @ UTA,Ace Bailey 10+ pr + Jonathan Kuminga 10+ pts + Ayo Dosunmu 15+ pra,3,0.7174,0.5696,1.76,1.84,1.55,-0.1164,1.004,1.50-1.65
+MIN @ UTA,Ace Bailey 10+ pr + Jonathan Kuminga 10+ pts + Brice Sensabaugh 5+ pa,3,0.7181,0.5713,1.75,1.84,1.55,-0.1172,1.004,1.50-1.65
+MIN @ UTA,Ace Bailey 10+ pr + Ayo Dosunmu 15+ pra + Jonathan Kuminga 15+ pr,3,0.7158,0.5711,1.75,1.84,1.55,-0.1172,1.005,1.50-1.65
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 10+ pra,2,0.5455,0.4126,2.42,2.54,2.33,-0.0377,1.002,2.10-2.50
 NOP @ LAL,Matisse Thybulle 10+ pr + Saddiq Bey 10+ pr,2,0.5221,0.3987,2.51,2.63,2.41,-0.0388,1.002,2.10-2.50
 NOP @ LAL,Saddiq Bey 4+ reb + Matisse Thybulle 5+ pr,2,0.5341,0.4084,2.45,2.57,2.35,-0.0401,1.003,2.10-2.50
