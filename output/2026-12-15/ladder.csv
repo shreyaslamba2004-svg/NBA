@@ -15,11 +15,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,reb,9.5,False,0.3055,0.3513,book,0.3405
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,reb,10.5,False,0.2177,0.2648,book,0.2537
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,reb,11.5,False,0.1535,0.1947,book,0.185
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,0.5,False,0.7924,0.7952,est,0.7946
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,1.5,True,0.4841,0.4885,book,0.4875
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,2.5,False,0.2458,0.2526,book,0.251
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,3.5,False,0.1022,0.114,book,0.1112
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,4.5,False,0.0378,0.0537,book,0.0499
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,0.5,False,0.7924,0.8038,est,0.8011
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,1.5,True,0.4841,0.5019,book,0.4977
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,2.5,False,0.2458,0.2663,book,0.2615
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,3.5,False,0.1022,0.123,book,0.1181
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ast,4.5,False,0.0378,0.057,book,0.0525
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,fg3m,0.5,False,0.037,,model only,0.037
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,fg3m,1.5,False,0.0006,,model only,0.0006
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,fg3m,2.5,False,0.0,,model only,0.0
@@ -49,22 +49,22 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pr,22.5,False,0.346,0.3778,est,0.3703
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pr,23.5,False,0.3015,0.3313,est,0.3243
 401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pr,24.5,False,0.2615,0.2889,est,0.2825
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,9.5,False,0.7476,0.7586,est,0.756
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,10.5,False,0.6827,0.6954,est,0.6924
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,11.5,False,0.618,0.6319,est,0.6286
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,12.5,False,0.5498,0.5644,est,0.561
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,13.5,True,0.4841,0.4989,book,0.4954
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,14.5,False,0.4204,0.4349,est,0.4315
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,15.5,False,0.3606,0.3744,est,0.3711
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,16.5,False,0.3038,0.3164,est,0.3134
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,17.5,False,0.2547,0.266,est,0.2633
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,6.5,False,0.7812,0.8078,est,0.8015
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,7.5,False,0.6871,0.7211,est,0.7131
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,8.5,False,0.5839,0.623,est,0.6138
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,9.5,True,0.4803,0.5212,book,0.5116
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,10.5,False,0.3837,0.423,est,0.4137
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,11.5,False,0.2945,0.3296,est,0.3213
-401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,12.5,False,0.2196,0.2488,est,0.2419
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,9.5,False,0.7476,0.7601,est,0.7571
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,10.5,False,0.6827,0.6971,est,0.6937
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,11.5,False,0.618,0.6337,est,0.63
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,12.5,False,0.5498,0.5664,est,0.5625
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,13.5,True,0.4841,0.5009,book,0.4969
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,14.5,False,0.4204,0.4369,est,0.433
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,15.5,False,0.3606,0.3762,est,0.3726
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,16.5,False,0.3038,0.3182,est,0.3148
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,pa,17.5,False,0.2547,0.2676,est,0.2645
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,6.5,False,0.7812,0.8129,est,0.8054
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,7.5,False,0.6871,0.7277,est,0.7181
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,8.5,False,0.5839,0.6307,est,0.6197
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,9.5,True,0.4803,0.5294,book,0.5178
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,10.5,False,0.3837,0.431,est,0.4199
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,11.5,False,0.2945,0.3369,est,0.3269
+401910115,SAS @ CLE,CLE,1628386,Jarrett Allen,ra,12.5,False,0.2196,0.255,est,0.2467
 401910115,SAS @ CLE,CLE,201935,James Harden,pts,13.5,False,0.7259,0.712,est,0.7153
 401910115,SAS @ CLE,CLE,201935,James Harden,pts,14.5,False,0.6729,0.6514,book,0.6565
 401910115,SAS @ CLE,CLE,201935,James Harden,pts,15.5,False,0.6181,0.6017,est,0.6056
@@ -260,13 +260,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,pa,32.5,False,0.3784,0.4141,est,0.4057
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,pa,33.5,False,0.3473,0.3819,est,0.3737
 401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,pa,34.5,False,0.3146,0.3477,est,0.3399
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,6.5,False,0.7984,0.7995,est,0.7993
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,7.5,False,0.6978,0.6993,est,0.6989
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,8.5,False,0.5862,0.5879,est,0.5875
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,9.5,True,0.475,0.4768,book,0.4764
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,10.5,False,0.3692,0.3709,est,0.3705
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,11.5,False,0.2738,0.2753,est,0.2749
-401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,12.5,False,0.1968,0.198,est,0.1977
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,6.5,False,0.7984,0.7942,est,0.7952
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,7.5,False,0.6978,0.6923,est,0.6936
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,8.5,False,0.5862,0.58,est,0.5814
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,9.5,True,0.475,0.4686,book,0.4701
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,10.5,False,0.3692,0.3632,est,0.3646
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,11.5,False,0.2738,0.2687,est,0.2699
+401910115,SAS @ CLE,CLE,1628378,Donovan Mitchell,ra,12.5,False,0.1968,0.1928,est,0.1937
 401910115,SAS @ CLE,CLE,1641807,Norchad Omier,pts,0.5,False,0.9044,,model only,0.9044
 401910115,SAS @ CLE,CLE,1641807,Norchad Omier,pts,1.5,False,0.7699,,model only,0.7699
 401910115,SAS @ CLE,CLE,1641807,Norchad Omier,pts,2.5,False,0.6262,,model only,0.6262
@@ -408,10 +408,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,reb,4.5,False,0.0961,0.2773,book,0.2345
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,reb,5.5,False,0.043,0.1721,book,0.1416
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,0.5,False,0.745,,model only,0.745
-401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,1.5,False,0.4347,0.5435,book,0.5178
-401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,2.5,False,0.2134,0.3084,book,0.286
+401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,1.5,False,0.4347,0.5402,book,0.5153
+401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,2.5,False,0.2134,0.3074,book,0.2852
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,3.5,False,0.0902,0.1522,book,0.1376
-401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,4.5,False,0.0333,0.0754,book,0.0655
+401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,ast,4.5,False,0.0333,0.0719,book,0.0628
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,fg3m,0.5,False,0.6974,0.7628,book,0.7474
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,fg3m,1.5,True,0.3351,0.4742,book,0.4414
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,fg3m,2.5,False,0.1182,0.2415,book,0.2124
@@ -809,11 +809,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,ast,3.5,False,0.1165,0.1335,book,0.1295
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,ast,4.5,False,0.044,0.0615,book,0.0574
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,ast,5.5,False,0.0148,0.0322,book,0.0281
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,0.5,False,0.9169,0.8688,book,0.8802
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,1.5,False,0.6774,0.6854,book,0.6835
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,0.5,False,0.9169,0.8678,book,0.8794
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,1.5,False,0.6774,0.686,book,0.684
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,2.5,True,0.3862,0.4731,book,0.4526
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,3.5,False,0.1676,0.2893,book,0.2606
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,4.5,False,0.0571,0.1631,book,0.1381
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,3.5,False,0.1676,0.2876,book,0.2593
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,fg3m,4.5,False,0.0571,0.1617,book,0.137
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,stl,0.5,False,0.6118,0.6123,book,0.6122
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,stl,1.5,False,0.264,0.279,book,0.2754
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,stl,2.5,False,0.0878,0.1027,book,0.0992
@@ -839,15 +839,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pr,17.5,False,0.3939,0.3885,est,0.3898
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pr,18.5,False,0.3375,0.3325,est,0.3337
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pr,19.5,False,0.2861,0.3105,book,0.3047
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,8.5,False,0.7905,0.7872,est,0.788
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,9.5,False,0.7227,0.6743,book,0.6857
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,10.5,False,0.6494,0.6447,est,0.6458
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,11.5,False,0.5728,0.5678,est,0.569
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,12.5,True,0.4999,0.4948,book,0.496
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,13.5,False,0.4306,0.4256,est,0.4268
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,14.5,False,0.3653,0.3753,book,0.3729
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,15.5,False,0.3041,0.2998,est,0.3008
-401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,16.5,False,0.2525,0.2487,est,0.2496
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,8.5,False,0.7905,0.7864,est,0.7874
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,9.5,False,0.7227,0.6713,book,0.6834
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,10.5,False,0.6494,0.6437,est,0.645
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,11.5,False,0.5728,0.5667,est,0.5682
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,12.5,True,0.4999,0.4937,book,0.4952
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,13.5,False,0.4306,0.4246,est,0.426
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,14.5,False,0.3653,0.3768,book,0.3741
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,15.5,False,0.3041,0.2989,est,0.3001
+401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,pa,16.5,False,0.2525,0.2479,est,0.249
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,ra,3.5,False,0.8796,0.8926,est,0.8895
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,ra,4.5,False,0.7799,0.8012,est,0.7961
 401910115,SAS @ CLE,SAS,1630577,Julian Champagnie,ra,5.5,False,0.6522,0.6808,est,0.674
@@ -929,21 +929,21 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,10.5,False,0.3152,0.3224,est,0.3207
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,11.5,False,0.2554,0.2618,est,0.2603
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,pts,12.5,False,0.204,0.2094,est,0.2082
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,0.5,False,0.953,0.95,est,0.9507
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,1.5,False,0.8445,0.8358,est,0.8379
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,2.5,False,0.6831,0.6668,book,0.6706
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,3.5,True,0.5119,0.4958,book,0.4996
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,0.5,False,0.953,0.9504,est,0.951
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,1.5,False,0.8445,0.837,est,0.8387
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,2.5,False,0.6831,0.6652,book,0.6694
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,3.5,True,0.5119,0.4979,book,0.5012
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,4.5,False,0.3561,0.3411,book,0.3446
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,5.5,False,0.2274,0.2199,book,0.2217
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,6.5,False,0.1379,0.1316,book,0.1331
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,5.5,False,0.2274,0.2204,book,0.222
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,reb,6.5,False,0.1379,0.1335,book,0.1345
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,0.5,False,0.692,,model only,0.692
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,1.5,False,0.3644,,model only,0.3644
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,2.5,False,0.1533,,model only,0.1533
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,3.5,False,0.0558,,model only,0.0558
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,ast,4.5,False,0.0179,,model only,0.0179
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,0.5,True,0.4981,0.5953,book,0.5724
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,1.5,False,0.1533,0.2725,book,0.2444
-401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,2.5,False,0.0321,0.1074,book,0.0896
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,0.5,True,0.4981,0.5972,book,0.5738
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,1.5,False,0.1533,0.2733,book,0.245
+401910115,SAS @ CLE,SAS,202699,Tobias Harris,fg3m,2.5,False,0.0321,0.1087,book,0.0906
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,stl,0.5,False,0.5634,,model only,0.5634
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,stl,1.5,False,0.2233,,model only,0.2233
 401910115,SAS @ CLE,SAS,202699,Tobias Harris,stl,2.5,False,0.0736,,model only,0.0736

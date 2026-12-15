@@ -3,8 +3,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,11.5,draftkings,1600.0,17.0,0.122,8.2,0.055,0.055,0.067,,1.0738,0.0708,0.2034,0.0032,False,True,False,Damian Lillard,0.1527,0.0908
 401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,49.5,draftkings,1420.0,15.2,0.1306,7.66,0.0615,0.0615,0.0691,,0.985,0.0778,0.1825,0.0032,False,True,False,Dylan Harper,0.1483,0.1079
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,12.5,draftkings,2300.0,24.0,0.0788,12.7,0.0389,0.0389,0.0398,,0.8903,0.0483,0.1601,0.0017,False,False,False,Damian Lillard,0.1033,0.0571
-401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1200.0,13.0,0.1452,6.89,0.0719,0.0719,0.0734,,0.8881,0.0892,0.1596,0.0033,False,True,False,Damian Lillard,0.1945,0.1028
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,10.5,draftkings,940.0,10.4,0.1816,5.51,0.0899,0.0899,0.0917,,0.8881,0.1115,0.1596,0.0042,False,False,False,Damian Lillard,0.221,0.1419
+401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1200.0,13.0,0.1452,6.89,0.0719,0.0719,0.0734,,0.8881,0.0892,0.1596,0.0033,False,True,False,Damian Lillard,0.1945,0.1028
 401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,44.5,draftkings,2100.0,22.0,0.0824,12.14,0.0425,0.0425,0.0399,,0.8128,0.0519,0.1418,0.0017,False,True,False,Damian Lillard,0.1166,0.0537
 401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,49.5,draftkings,2300.0,24.0,0.0752,13.29,0.0389,0.0389,0.0363,,0.8059,0.0475,0.1402,0.0015,False,True,False,Damian Lillard,0.1081,0.0498
 401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,39.5,draftkings,1000.0,11.0,0.1606,6.23,0.085,0.085,0.0757,,0.7669,0.1028,0.131,0.0033,False,True,False,Damian Lillard,0.2161,0.1135
@@ -36,8 +36,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,3.5,draftkings,171.0,2.71,0.474,2.11,0.3449,0.3449,0.1291,,0.2845,0.3753,0.0172,0.0025,False,True,False,Damian Lillard,0.5316,0.3985
 401910116,DEN @ POR,prop_pra,under,Julian Strawther,1631124.0,12.5,draftkings,-107.0,1.93,0.662,1.51,0.4831,0.4831,0.1789,,0.2807,0.5253,0.0163,0.0043,True,False,True,,,
 401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,34.5,draftkings,210.0,3.1,0.4125,2.42,0.3015,0.3015,0.111,,0.2787,0.3277,0.0158,0.0019,False,True,False,Damian Lillard,0.4966,0.3457
-401910116,DEN @ POR,prop_reb,over,Ja Morant,1629630.0,5.5,draftkings,584.0,6.84,0.1858,5.38,0.1366,0.1366,0.0492,,0.2708,0.1482,0.0139,0.0006,False,True,False,,,
 401910116,DEN @ POR,prop_ast,over,Nikola Jokic,203999.0,13.5,draftkings,940.0,10.4,0.1222,8.18,0.0899,0.0899,0.0323,,0.2709,0.0975,0.0139,0.0004,False,True,False,,,
+401910116,DEN @ POR,prop_reb,over,Ja Morant,1629630.0,5.5,draftkings,584.0,6.84,0.1858,5.38,0.1366,0.1366,0.0492,,0.2708,0.1482,0.0139,0.0006,False,True,False,,,
 401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,4.5,draftkings,1360.0,14.6,0.0869,11.51,0.064,0.064,0.0229,,0.2689,0.0694,0.0135,0.0002,False,False,False,Toumani Camara,0.0,0.0904
 401910116,DEN @ POR,prop_ra,under,Julian Strawther,1631124.0,4.5,draftkings,-136.0,1.74,0.7289,1.37,0.5391,0.5391,0.1897,6.89,0.2648,0.5839,0.0133,0.0045,True,False,True,,,
 401910116,DEN @ POR,prop_fg3m,under,Julian Strawther,1631124.0,1.5,draftkings,-153.0,1.65,0.7667,1.3,0.5652,0.5652,0.2015,,0.2677,0.6127,0.0132,0.0051,True,True,True,,,
