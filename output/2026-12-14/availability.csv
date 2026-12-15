@@ -2,26 +2,26 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910114,LAL,905113969,Cameron Carr,,,1.0,,,
 401910114,LAL,905105817,Carson Cooper,,,1.0,,,
 401910114,LAL,1629029,Luka Doncic,Out,Injury/Illness-RightCalfContusion,0.0,"Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",,
-401910114,LAL,1629656,Quentin Grimes,Starting,Injury/Illness-RightFingerSplint,1.0,,,1.0
+401910114,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
 401910114,LAL,1630702,Jaden Hardy,,,1.0,,,
 401910114,LAL,904683774,Bronny James,Out,Injury/Illness-Illness,0.0,"James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",,
 401910114,LAL,904433599,Arthur Kaluma,,,1.0,,,
-401910114,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
-401910114,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
+401910114,LAL,1631117,Walker Kessler,,,1.0,,,
+401910114,LAL,1631222,Jake LaRavia,,,1.0,,,
 401910114,LAL,1626172,Kevon Looney,,,1.0,,,
 401910114,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401910114,LAL,1643024,Chris Manon,,,1.0,,,
 401910114,LAL,905114350,AK Okereke,,,1.0,,,
-401910114,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
+401910114,LAL,1630559,Austin Reaves,,,1.0,,,
 401910114,LAL,1629012,Collin Sexton,,,1.0,,,
 401910114,LAL,1642876,Adou Thiero,,,1.0,,,
-401910114,LAL,1629680,Matisse Thybulle,Starting,,1.0,,,1.0
+401910114,LAL,1629680,Matisse Thybulle,,,1.0,,,
 401910114,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
 401910114,LAL,1630533,Ziaire Williams,,,1.0,,,
 401910114,NOP,1630180,Saddiq Bey,,,1.0,,,
 401910114,NOP,904712862,Malik Dia,Out,GLeague-Two-Way,0.0,,,
-401910114,NOP,1642847,Jeremiah Fears,Starting,,1.0,,,1.0
-401910114,NOP,1630224,Jalen Green,Starting,,1.0,,,1.0
+401910114,NOP,1642847,Jeremiah Fears,,,1.0,,,
+401910114,NOP,1630224,Jalen Green,,,1.0,,,
 401910114,NOP,905170947,AJ Johnson,Out,GLeague-OnAssignment,0.0,,,
 401910114,NOP,1630529,Herbert Jones,,,1.0,,,
 401910114,NOP,201599,DeAndre Jordan,,,1.0,,,
@@ -29,10 +29,10 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910114,NOP,1631097,Bennedict Mathurin,Out,Injury/Illness-LeftPlantarFasciitis,0.0,Mathurin (foot) has been ruled out for Monday's game against the Lakers.,,
 401910114,NOP,1631255,Karlo Matkovic,Out,Injury/Illness-LeftAchillesTendinitis,0.0,Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.,,
 401910114,NOP,1631121,Bryce McGowens,,,1.0,,,
-401910114,NOP,1642274,Yves Missi,Starting,,1.0,,,1.0
+401910114,NOP,1642274,Yves Missi,,,1.0,,,
 401910114,NOP,904703115,Jaron Pierre Jr.,Out,GLeague-Two-Way,0.0,,,
-401910114,NOP,1629008,Michael Porter Jr.,Starting,,1.0,,,1.0
+401910114,NOP,1629008,Michael Porter Jr.,,,1.0,,,
 401910114,NOP,1642852,Derik Queen,,,1.0,,,
 401910114,NOP,904683742,Julian Reese,Out,GLeague-Two-Way,0.0,,,
 401910114,NOP,1630570,Trendon Watford,,,1.0,,,
-401910114,NOP,1629627,Zion Williamson,Starting,,1.0,,,1.0
+401910114,NOP,1629627,Zion Williamson,,,1.0,,,
