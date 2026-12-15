@@ -1,3 +1,5 @@
 snapshot_utc,game_id,date,matchup,book,spread_home,total,over_price,under_price,ml_home,ml_away,spread_home_price,spread_away_price,spread_home_open,total_open
 2026-12-15T13:17Z,401910115,2026-12-15,SAS @ CLE,DraftKings,4.5,224.5,-112.0,-108.0,162,-194,-105.0,-115.0,4.5,227.5
 2026-12-15T13:17Z,401910116,2026-12-15,DEN @ POR,DraftKings,1.5,232.5,-105.0,-115.0,105,-124,-107.0,-113.0,1.5,230.5
+2026-12-15T23:02Z,401910115,2026-12-15,SAS @ CLE,DraftKings,5.5,223.5,-108.0,-112.0,183,-220,-110.0,-110.0,4.5,227.5
+2026-12-15T23:02Z,401910116,2026-12-15,DEN @ POR,DraftKings,2.5,235.5,-105.0,-115.0,109,-129,-116.0,-104.0,1.5,230.5
