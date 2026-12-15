@@ -1988,12 +1988,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,reb,3.5,False,0.1624,0.2296,book,0.2137
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,reb,4.5,False,0.0701,0.1214,book,0.1093
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,reb,5.5,False,0.0276,0.0615,book,0.0535
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,0.5,False,0.8699,,model only,0.8699
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,1.5,False,0.6312,0.5872,book,0.5976
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,0.5,False,0.8699,0.8471,est,0.8525
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,1.5,True,0.6312,0.5865,book,0.5971
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,2.5,False,0.3969,0.3527,book,0.3631
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,3.5,False,0.2141,0.1865,book,0.193
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,4.5,False,0.1051,0.0916,book,0.0948
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ast,5.5,False,0.0466,0.0472,book,0.047
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,fg3m,0.5,False,0.1827,,model only,0.1827
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,fg3m,1.5,False,0.0188,,model only,0.0188
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,fg3m,2.5,False,0.0012,,model only,0.0012
@@ -2022,15 +2021,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pr,14.5,False,0.3196,0.3581,book,0.349
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pr,15.5,False,0.263,,model only,0.263
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pr,16.5,False,0.2193,,model only,0.2193
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,8.5,False,0.7335,,model only,0.7335
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,9.5,False,0.6655,0.6548,book,0.6573
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,10.5,False,0.594,,model only,0.594
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,11.5,False,0.523,,model only,0.523
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,12.5,False,0.4563,,model only,0.4563
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,13.5,False,0.3912,,model only,0.3912
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,14.5,False,0.3327,0.3398,book,0.3381
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,15.5,False,0.2807,,model only,0.2807
-401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,16.5,False,0.2342,,model only,0.2342
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,7.5,False,0.795,0.7967,est,0.7963
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,8.5,False,0.7335,0.7356,est,0.7351
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,9.5,False,0.6655,0.6678,est,0.6673
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,10.5,False,0.594,0.5965,est,0.5959
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,11.5,True,0.523,0.5256,book,0.525
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,12.5,False,0.4563,0.4589,est,0.4583
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,13.5,False,0.3912,0.3937,est,0.3931
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,14.5,False,0.3327,0.335,est,0.3344
+401910116,DEN @ POR,DEN,201942,DeMar DeRozan,pa,15.5,False,0.2807,0.2829,est,0.2824
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ra,1.5,False,0.8888,,model only,0.8888
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ra,2.5,False,0.7535,,model only,0.7535
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ra,3.5,False,0.5892,,model only,0.5892
@@ -2038,15 +2037,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ra,5.5,False,0.2865,,model only,0.2865
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ra,6.5,False,0.179,,model only,0.179
 401910116,DEN @ POR,DEN,201942,DeMar DeRozan,ra,7.5,False,0.106,,model only,0.106
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,5.5,False,0.871,0.7592,book,0.7856
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,6.5,False,0.8093,0.7355,est,0.7529
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,7.5,False,0.7376,0.6241,book,0.6509
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,8.5,False,0.6619,0.562,est,0.5856
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,9.5,True,0.5792,0.4742,book,0.499
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,10.5,False,0.4962,0.3922,est,0.4168
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,11.5,False,0.4247,0.3386,book,0.3589
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,12.5,False,0.3574,0.2671,est,0.2884
-401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,13.5,False,0.2935,0.214,est,0.2327
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,5.5,False,0.871,0.7576,book,0.7844
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,6.5,False,0.8093,0.7364,est,0.7536
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,7.5,False,0.7376,0.622,book,0.6493
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,8.5,False,0.6619,0.5631,est,0.5864
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,9.5,True,0.5792,0.4753,book,0.4998
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,10.5,False,0.4962,0.3933,est,0.4176
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,11.5,False,0.4247,0.3436,book,0.3628
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,12.5,False,0.3574,0.2679,est,0.2891
+401910116,DEN @ POR,DEN,203932,Aaron Gordon,pts,13.5,False,0.2935,0.2147,est,0.2333
 401910116,DEN @ POR,DEN,203932,Aaron Gordon,reb,1.5,False,0.9462,0.9276,est,0.932
 401910116,DEN @ POR,DEN,203932,Aaron Gordon,reb,2.5,False,0.8611,0.7955,book,0.811
 401910116,DEN @ POR,DEN,203932,Aaron Gordon,reb,3.5,False,0.7216,0.6514,book,0.668
@@ -2113,9 +2112,9 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910116,DEN @ POR,DEN,1629661,Cameron Johnson,pts,13.5,False,0.3407,0.3541,est,0.3509
 401910116,DEN @ POR,DEN,1629661,Cameron Johnson,pts,14.5,False,0.2846,0.3084,book,0.3028
 401910116,DEN @ POR,DEN,1629661,Cameron Johnson,pts,15.5,False,0.236,0.2468,est,0.2443
-401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,0.5,False,0.9602,0.9459,est,0.9493
-401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,1.5,False,0.8457,0.7987,est,0.8098
-401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,2.5,True,0.661,0.5852,book,0.6031
+401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,0.5,False,0.9602,0.9467,est,0.9499
+401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,1.5,False,0.8457,0.8012,est,0.8117
+401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,2.5,True,0.661,0.589,book,0.606
 401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,3.5,False,0.4607,0.391,book,0.4074
 401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,4.5,False,0.2918,0.2336,book,0.2473
 401910116,DEN @ POR,DEN,1629661,Cameron Johnson,reb,5.5,False,0.1687,0.1298,book,0.139
@@ -2371,28 +2370,28 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910116,DEN @ POR,DEN,904433629,Ryan Nembhard,ra,4.5,False,0.2817,,model only,0.2817
 401910116,DEN @ POR,DEN,904433629,Ryan Nembhard,ra,5.5,False,0.1799,,model only,0.1799
 401910116,DEN @ POR,DEN,904433629,Ryan Nembhard,ra,6.5,False,0.1084,,model only,0.1084
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,4.5,False,0.7005,0.7945,est,0.7723
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,5.5,False,0.6081,0.7195,est,0.6932
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,6.5,False,0.5104,0.6328,est,0.6039
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,7.5,False,0.4237,0.5486,est,0.5191
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,8.5,True,0.3446,0.465,book,0.4366
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,9.5,False,0.2765,0.3871,est,0.361
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,10.5,False,0.2212,0.3194,est,0.2962
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,11.5,False,0.172,0.2556,est,0.2358
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,12.5,False,0.1331,0.2024,est,0.186
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,4.5,False,0.7005,0.796,est,0.7735
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,5.5,False,0.6081,0.7213,est,0.6946
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,6.5,False,0.5104,0.6349,est,0.6056
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,7.5,False,0.4237,0.5509,est,0.5209
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,8.5,True,0.3446,0.4673,book,0.4384
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,9.5,False,0.2765,0.3893,est,0.3627
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,10.5,False,0.2212,0.3214,est,0.2978
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,11.5,False,0.172,0.2573,est,0.2372
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pts,12.5,False,0.1331,0.2039,est,0.1872
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,0.5,False,0.8482,0.9058,est,0.8922
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,1.5,False,0.6157,0.734,est,0.7061
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,2.5,True,0.3871,0.521,book,0.4894
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,3.5,False,0.221,0.3338,book,0.3072
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,4.5,False,0.1143,0.1947,book,0.1757
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,3.5,False,0.221,0.335,book,0.3081
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,4.5,False,0.1143,0.1955,book,0.1763
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,reb,5.5,False,0.0535,0.1087,book,0.0957
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,0.5,False,0.6236,,model only,0.6236
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,1.5,False,0.283,0.4874,book,0.4392
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,2.5,False,0.1084,0.256,book,0.2212
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,3.5,False,0.0345,0.123,book,0.1021
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,4.5,False,0.0101,0.0599,book,0.0481
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,fg3m,0.5,False,0.5907,0.725,book,0.6933
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,fg3m,1.5,True,0.2333,0.4258,book,0.3804
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,0.5,False,0.6236,0.791,est,0.7515
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,1.5,True,0.283,0.4742,book,0.4291
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,2.5,False,0.1084,0.2459,book,0.2135
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,3.5,False,0.0345,0.1168,book,0.0974
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ast,4.5,False,0.0101,0.057,book,0.0459
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,fg3m,0.5,False,0.5907,0.7269,book,0.6948
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,fg3m,1.5,True,0.2333,0.4267,book,0.3811
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,fg3m,2.5,False,0.068,0.2119,book,0.1779
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,fg3m,3.5,False,0.0163,0.0954,book,0.0767
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,stl,0.5,False,0.378,,model only,0.378
@@ -2410,28 +2409,28 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,pra,15.5,False,0.1945,0.3245,est,0.2938
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,pra,16.5,False,0.1599,0.2746,est,0.2475
 401910116,DEN @ POR,DEN,1631124,Julian Strawther,pra,17.5,False,0.1292,0.2279,est,0.2046
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,6.5,False,0.6864,0.7919,est,0.767
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,7.5,False,0.6082,0.7297,est,0.7011
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,8.5,False,0.5287,0.6611,est,0.6299
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,9.5,False,0.455,0.5922,est,0.5598
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,10.5,True,0.3883,0.5247,book,0.4925
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,11.5,False,0.3234,0.454,est,0.4232
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,12.5,False,0.2658,0.3864,est,0.3579
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,13.5,False,0.2155,0.3233,est,0.2979
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,14.5,False,0.1788,0.2746,est,0.252
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,4.5,False,0.7663,0.8259,book,0.8118
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,5.5,False,0.6866,,model only,0.6866
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,6.5,False,0.6038,,model only,0.6038
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,7.5,False,0.5178,,model only,0.5178
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,8.5,False,0.435,,model only,0.435
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,9.5,False,0.3609,0.5155,book,0.479
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,10.5,False,0.2942,,model only,0.2942
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,11.5,False,0.2393,,model only,0.2393
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,12.5,False,0.1908,,model only,0.1908
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,0.5,False,0.9196,,model only,0.9196
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,1.5,False,0.7741,,model only,0.7741
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,2.5,False,0.5937,,model only,0.5937
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,3.5,False,0.4149,,model only,0.4149
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,4.5,False,0.2711,,model only,0.2711
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,5.5,False,0.1679,,model only,0.1679
-401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,6.5,False,0.0961,,model only,0.0961
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,6.5,False,0.6864,0.7931,est,0.7679
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,7.5,False,0.6082,0.7312,est,0.7022
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,8.5,False,0.5287,0.6627,est,0.6311
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,9.5,False,0.455,0.5939,est,0.5611
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,10.5,True,0.3883,0.5265,book,0.4939
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,11.5,False,0.3234,0.4558,est,0.4245
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,12.5,False,0.2658,0.3881,est,0.3593
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,13.5,False,0.2155,0.3249,est,0.2991
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pr,14.5,False,0.1788,0.2761,est,0.2531
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,5.5,False,0.6866,0.805,est,0.777
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,6.5,False,0.6038,0.7417,est,0.7091
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,7.5,False,0.5178,0.6693,est,0.6335
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,8.5,False,0.435,0.592,est,0.5549
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,9.5,True,0.3609,0.5155,book,0.479
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,10.5,False,0.2942,0.4399,est,0.4055
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,11.5,False,0.2393,0.3722,est,0.3409
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,12.5,False,0.1908,0.3077,est,0.2801
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,pa,13.5,False,0.1527,0.2535,est,0.2297
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,1.5,False,0.7741,0.8865,est,0.86
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,2.5,False,0.5937,0.7691,est,0.7277
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,3.5,False,0.4149,0.6178,est,0.5699
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,4.5,True,0.2711,0.4589,book,0.4146
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,5.5,False,0.1679,0.315,est,0.2803
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,6.5,False,0.0961,0.1952,est,0.1718
+401910116,DEN @ POR,DEN,1631124,Julian Strawther,ra,7.5,False,0.0536,0.1144,est,0.1001
