@@ -1,72 +1,71 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
 401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,54.5,draftkings,2800.0,29.0,0.0714,14.01,0.0322,0.0322,0.0392,,1.0701,0.0415,0.2026,0.0018,False,True,False,,,
-401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,5.5,draftkings,1060.0,11.6,0.1715,5.83,0.0806,0.0806,0.0909,,0.9896,0.102,0.1836,0.0043,False,True,False,Damian Lillard,0.2159,0.1241
-401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,49.5,draftkings,1500.0,16.0,0.1218,8.21,0.0584,0.0584,0.0634,,0.9485,0.0734,0.1739,0.0029,False,True,False,,,
-401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,6.5,draftkings,2000.0,21.0,0.0912,10.96,0.0445,0.0445,0.0467,,0.9157,0.0555,0.1661,0.0021,False,False,False,Damian Lillard,0.1214,0.0629
-401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1300.0,14.0,0.132,7.58,0.0668,0.0668,0.0653,,0.8481,0.0822,0.1502,0.0029,False,True,False,Damian Lillard,0.1903,0.0892
-401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,4.5,draftkings,516.0,6.16,0.2976,3.36,0.1517,0.1517,0.1459,,0.8332,0.1861,0.1467,0.0071,False,False,False,Damian Lillard,0.3615,0.2361
-401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,49.5,draftkings,2500.0,26.0,0.069,14.49,0.0359,0.0359,0.0331,,0.7944,0.0437,0.1375,0.0014,False,True,False,Damian Lillard,0.108,0.0439
-401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,39.5,draftkings,1120.0,12.2,0.1455,6.87,0.0766,0.0766,0.0689,,0.7756,0.0929,0.1331,0.003,False,True,False,Damian Lillard,0.2071,0.1012
-401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,11.5,draftkings,1500.0,16.0,0.109,9.17,0.0584,0.0584,0.0506,,0.7441,0.0704,0.1256,0.0021,False,True,False,Damian Lillard,0.1321,0.0816
+401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,49.5,draftkings,1480.0,15.8,0.1218,8.21,0.0592,0.0592,0.0626,,0.9242,0.0739,0.1681,0.0028,False,True,False,,,
+401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,5.5,draftkings,1020.0,11.2,0.1715,5.83,0.0834,0.0834,0.0881,,0.921,0.1042,0.1674,0.0041,False,True,False,Damian Lillard,0.2159,0.1241
+401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1320.0,14.2,0.132,7.58,0.0658,0.0658,0.0662,,0.8745,0.0814,0.1564,0.003,False,True,False,Damian Lillard,0.1903,0.0892
+401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,6.5,draftkings,1940.0,20.4,0.0912,10.96,0.0458,0.0458,0.0454,,0.8609,0.0565,0.1532,0.002,False,False,False,Damian Lillard,0.1214,0.0629
+401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,39.5,draftkings,1140.0,12.4,0.1455,6.87,0.0754,0.0754,0.0702,,0.8047,0.0919,0.1399,0.0031,False,True,False,Damian Lillard,0.2071,0.1012
+401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,11.5,draftkings,1520.0,16.2,0.109,9.17,0.0577,0.0577,0.0513,,0.7659,0.0698,0.1308,0.0022,False,True,False,Damian Lillard,0.1321,0.0816
+401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,4.5,draftkings,488.0,5.88,0.2976,3.36,0.1589,0.1589,0.1387,,0.7499,0.1917,0.127,0.0065,False,False,False,Damian Lillard,0.3615,0.2361
+401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,49.5,draftkings,2400.0,25.0,0.069,14.49,0.0374,0.0374,0.0316,,0.7254,0.0448,0.1212,0.0013,False,True,False,Damian Lillard,0.108,0.0439
 401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,44.5,draftkings,2200.0,23.0,0.0749,13.35,0.0406,0.0406,0.0343,,0.723,0.0487,0.1207,0.0014,False,True,False,Damian Lillard,0.1147,0.0469
+401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,10.5,draftkings,920.0,10.2,0.1677,5.96,0.0916,0.0916,0.076,,0.71,0.1096,0.1176,0.0032,False,False,False,Damian Lillard,0.1989,0.1308
 401910115,SAS @ CLE,prop_pa,over,Stephon Castle,1642264.0,39.5,draftkings,1340.0,14.4,0.1182,8.46,0.0649,0.0649,0.0533,,0.7015,0.0775,0.1156,0.0022,False,True,False,Dylan Harper,0.1534,0.0868
 401910115,SAS @ CLE,prop_pts,over,Stephon Castle,1642264.0,34.5,draftkings,2500.0,26.0,0.065,15.38,0.0359,0.0359,0.0291,,0.6906,0.0428,0.113,0.0011,False,True,False,,,
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,12.5,draftkings,2300.0,24.0,0.0698,14.32,0.0389,0.0389,0.0309,,0.6764,0.0462,0.1096,0.0012,False,False,False,,,
 401910115,SAS @ CLE,prop_pra,over,Stephon Castle,1642264.0,49.5,draftkings,1980.0,20.8,0.0802,12.46,0.0449,0.0449,0.0353,,0.669,0.0533,0.1079,0.0014,False,True,False,Dylan Harper,0.1036,0.0557
-401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,10.5,draftkings,890.0,9.9,0.1677,5.96,0.0944,0.0944,0.0732,,0.6597,0.1117,0.1057,0.003,False,False,False,Damian Lillard,0.1989,0.1308
 401910115,SAS @ CLE,prop_pts,over,Stephon Castle,1642264.0,29.5,draftkings,1080.0,11.8,0.1395,7.17,0.0792,0.0792,0.0603,,0.6467,0.0934,0.1026,0.0024,False,True,False,Dylan Harper,0.1753,0.1082
+401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,39.5,draftkings,569.0,6.69,0.2358,4.24,0.1397,0.1397,0.0961,,0.5777,0.1624,0.0864,0.0038,False,True,False,Damian Lillard,0.315,0.181
 401910115,SAS @ CLE,prop_pra,over,Stephon Castle,1642264.0,44.5,draftkings,960.0,10.6,0.1484,6.74,0.0882,0.0882,0.0602,,0.573,0.1024,0.0852,0.0022,False,True,False,Dylan Harper,0.1905,0.1118
-401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,3.5,draftkings,690.0,7.9,0.1982,5.05,0.1183,0.1183,0.0799,,0.5656,0.1372,0.0835,0.003,False,True,False,Toumani Camara,0.0,0.2044
-401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,4.5,draftkings,1660.0,17.6,0.0887,11.27,0.0531,0.0531,0.0356,,0.5616,0.0615,0.0826,0.0012,False,False,False,Toumani Camara,0.0,0.0922
+401910116,DEN @ POR,prop_pts,over,Ja Morant,1629630.0,34.5,draftkings,1740.0,18.4,0.085,11.77,0.0508,0.0508,0.0342,,0.5638,0.0589,0.0831,0.0012,False,True,False,Damian Lillard,0.1288,0.0578
 401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,6.5,draftkings,1060.0,11.6,0.1336,7.49,0.0806,0.0806,0.053,,0.5493,0.0931,0.0797,0.0019,False,False,False,Dylan Harper,0.1695,0.1048
-401910116,DEN @ POR,prop_pts,over,Ja Morant,1629630.0,34.5,draftkings,1720.0,18.2,0.085,11.77,0.0514,0.0514,0.0336,,0.5468,0.0593,0.0791,0.0011,False,True,False,Damian Lillard,0.1288,0.0578
-401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,39.5,draftkings,553.0,6.53,0.2358,4.24,0.1431,0.1431,0.0927,,0.54,0.165,0.0775,0.0035,False,True,False,Damian Lillard,0.315,0.181
-401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,3.5,draftkings,225.0,3.25,0.4692,2.13,0.2876,0.2876,0.1817,,0.5249,0.3304,0.0739,0.0082,True,True,False,Damian Lillard,0.5432,0.3994
+401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,9.5,draftkings,530.0,6.3,0.2457,4.07,0.1483,0.1483,0.0974,,0.5481,0.1713,0.0794,0.0037,False,True,False,Damian Lillard,0.2843,0.1996
+401910116,DEN @ POR,prop_pr,over,Ja Morant,1629630.0,39.5,draftkings,1860.0,19.6,0.0777,12.87,0.0477,0.0477,0.03,,0.5232,0.0548,0.0735,0.001,False,True,False,Damian Lillard,0.1177,0.053
 401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,44.5,draftkings,680.0,7.8,0.195,5.13,0.1198,0.1198,0.0752,,0.5213,0.1376,0.073,0.0027,False,True,False,Dylan Harper,0.2234,0.1762
-401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,9.5,draftkings,519.0,6.19,0.2457,4.07,0.151,0.151,0.0947,,0.521,0.1733,0.073,0.0035,False,True,False,Damian Lillard,0.2843,0.1996
+401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,4.5,draftkings,1600.0,17.0,0.0887,11.27,0.055,0.055,0.0338,,0.5084,0.0629,0.07,0.0011,False,False,False,Toumani Camara,0.0,0.0922
+401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,3.5,draftkings,660.0,7.6,0.1982,5.05,0.123,0.123,0.0752,,0.5062,0.1407,0.0695,0.0026,False,True,False,Toumani Camara,0.0,0.2044
+401910116,DEN @ POR,prop_pr,over,Ja Morant,1629630.0,34.5,draftkings,870.0,9.7,0.1547,6.47,0.0963,0.0963,0.0583,,0.5002,0.1101,0.0681,0.002,False,True,False,Damian Lillard,0.2173,0.115
 401910115,SAS @ CLE,prop_pr,over,Stephon Castle,1642264.0,39.5,draftkings,1620.0,17.2,0.0868,11.52,0.0543,0.0543,0.0325,,0.4932,0.062,0.0664,0.001,False,True,False,Dylan Harper,0.1109,0.0644
-401910116,DEN @ POR,prop_pr,over,Ja Morant,1629630.0,39.5,draftkings,1820.0,19.2,0.0777,12.87,0.0487,0.0487,0.029,,0.4922,0.0555,0.0662,0.0009,False,True,False,Damian Lillard,0.1177,0.053
-401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,7.5,draftkings,2000.0,21.0,0.0708,14.12,0.0445,0.0445,0.0263,,0.4873,0.0507,0.065,0.0008,False,True,False,,,
 401910115,SAS @ CLE,prop_pr,over,Stephon Castle,1642264.0,34.5,draftkings,740.0,8.4,0.1762,5.68,0.1113,0.1113,0.0649,,0.4801,0.1266,0.0633,0.0021,False,True,False,Dylan Harper,0.2203,0.1388
-401910116,DEN @ POR,prop_pr,over,Ja Morant,1629630.0,34.5,draftkings,850.0,9.5,0.1547,6.47,0.0984,0.0984,0.0563,,0.4692,0.1117,0.0608,0.0018,False,True,False,Damian Lillard,0.2173,0.115
+401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,3.5,draftkings,214.0,3.14,0.4692,2.13,0.2976,0.2976,0.1716,,0.4733,0.3381,0.0617,0.0072,True,True,False,Damian Lillard,0.5432,0.3994
 401910115,SAS @ CLE,prop_pa,over,Stephon Castle,1642264.0,34.5,draftkings,553.0,6.53,0.2248,4.45,0.1431,0.1431,0.0817,,0.4682,0.1624,0.0605,0.0027,False,True,False,Dylan Harper,0.2815,0.179
-401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,5.5,draftkings,525.0,6.25,0.2318,4.31,0.1495,0.1495,0.0823,,0.4487,0.1689,0.0559,0.0027,False,True,False,Dylan Harper,0.2772,0.1965
-401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,5.5,draftkings,1040.0,11.4,0.1247,8.02,0.082,0.082,0.0427,,0.4218,0.0921,0.0496,0.0012,False,True,False,,,
+401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,5.5,draftkings,522.0,6.22,0.2318,4.31,0.1503,0.1503,0.0815,,0.4417,0.1695,0.0543,0.0026,False,True,False,Dylan Harper,0.2772,0.1965
+401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,34.5,draftkings,445.0,5.45,0.264,3.79,0.1715,0.1715,0.0925,,0.4389,0.1933,0.0536,0.003,False,True,False,Damian Lillard,0.3452,0.2032
 401910115,SAS @ CLE,prop_pts,over,Stephon Castle,1642264.0,24.5,draftkings,405.0,5.05,0.2814,3.55,0.1851,0.1851,0.0964,,0.4212,0.2078,0.0494,0.0031,False,True,False,Dylan Harper,0.3345,0.2347
-401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,34.5,draftkings,437.0,5.37,0.264,3.79,0.174,0.174,0.09,,0.4178,0.1953,0.0486,0.0028,False,True,False,Damian Lillard,0.3452,0.2032
+401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,7.5,draftkings,1900.0,20.0,0.0708,14.12,0.0467,0.0467,0.0241,,0.4165,0.0524,0.0483,0.0006,False,True,False,,,
+401910116,DEN @ POR,prop_pts,over,Ja Morant,1629630.0,29.5,draftkings,690.0,7.9,0.174,5.75,0.1183,0.1183,0.0557,,0.3748,0.1315,0.0385,0.0014,False,True,False,Damian Lillard,0.238,0.132
 401910115,SAS @ CLE,prop_pra,over,Stephon Castle,1642264.0,39.5,draftkings,414.0,5.14,0.2669,3.75,0.1818,0.1818,0.0851,,0.3719,0.2019,0.0378,0.0023,False,True,False,Dylan Harper,0.3289,0.2176
-401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,8.5,draftkings,299.0,3.99,0.3434,2.91,0.2342,0.2342,0.1092,,0.3702,0.26,0.0374,0.0031,False,False,False,Damian Lillard,0.3904,0.2927
+401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,5.5,draftkings,1000.0,11.0,0.1247,8.02,0.085,0.085,0.0398,,0.3719,0.0943,0.0378,0.0009,False,True,False,,,
+401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,8.5,draftkings,298.0,3.98,0.3434,2.91,0.2348,0.2348,0.1086,,0.3668,0.2604,0.0366,0.0031,False,False,False,Damian Lillard,0.3904,0.2927
+401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,6.5,draftkings,870.0,9.7,0.1409,7.1,0.0963,0.0963,0.0445,,0.3667,0.1069,0.0366,0.0011,False,False,False,Damian Lillard,0.1758,0.1181
 401910116,DEN @ POR,prop_ra,over,Scoot Henderson,1630703.0,5.5,draftkings,113.0,2.13,0.6386,1.57,0.4396,0.4396,0.199,6.79,0.3602,0.4866,0.0365,0.0081,True,True,True,Damian Lillard,0.7175,0.585
-401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,4.5,draftkings,483.0,5.83,0.2315,4.32,0.1603,0.1603,0.0712,,0.3495,0.1771,0.0325,0.0017,False,False,False,Damian Lillard,0.2733,0.217
-401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,2.5,draftkings,249.0,3.49,0.3841,2.6,0.2678,0.2678,0.1163,,0.3405,0.2952,0.0304,0.003,False,False,False,Toumani Camara,0.0,0.3972
-401910116,DEN @ POR,prop_pts,over,Ja Morant,1629630.0,29.5,draftkings,670.0,7.7,0.174,5.75,0.1214,0.1214,0.0527,,0.34,0.1338,0.0303,0.0011,False,True,False,Damian Lillard,0.238,0.132
-401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,6.5,draftkings,850.0,9.5,0.1409,7.1,0.0984,0.0984,0.0425,,0.3385,0.1084,0.0299,0.0009,False,False,False,Damian Lillard,0.1758,0.1181
-401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,4.5,draftkings,250.0,3.5,0.3775,2.65,0.267,0.267,0.1105,,0.3214,0.2931,0.0259,0.0026,False,False,False,Dylan Harper,0.4359,0.3295
+401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,4.5,draftkings,489.0,5.89,0.2315,4.32,0.1587,0.1587,0.0728,,0.3634,0.1759,0.0358,0.0018,False,False,False,Damian Lillard,0.2733,0.217
+401910116,DEN @ POR,prop_ast,over,Sidy Cissoko,1631321.0,4.5,draftkings,930.0,10.3,0.1317,7.59,0.0907,0.0907,0.0409,,0.3563,0.1004,0.0341,0.0009,False,False,False,Damian Lillard,0.1512,0.0924
+401910116,DEN @ POR,prop_ast,over,Toumani Camara,1641739.0,2.5,draftkings,248.0,3.48,0.3841,2.6,0.2686,0.2686,0.1155,,0.3366,0.2958,0.0295,0.003,False,False,False,Toumani Camara,0.0,0.3972
 401910115,SAS @ CLE,prop_pr,over,Stephon Castle,1642264.0,29.5,draftkings,301.0,4.01,0.3296,3.03,0.2331,0.2331,0.0965,,0.3217,0.2558,0.0259,0.0022,False,True,False,Dylan Harper,0.3853,0.2797
+401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,5.5,draftkings,461.0,5.61,0.2355,4.25,0.1666,0.1666,0.0689,,0.321,0.1828,0.0258,0.0014,False,True,False,Damian Lillard,0.2901,0.2111
+401910115,SAS @ CLE,prop_ast,over,Victor Wembanyama,1641705.0,4.5,draftkings,249.0,3.49,0.3775,2.65,0.2678,0.2678,0.1097,,0.3176,0.2937,0.025,0.0025,False,False,False,Dylan Harper,0.4359,0.3295
+401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,7.5,draftkings,1580.0,16.8,0.0783,12.78,0.0556,0.0556,0.0226,,0.3149,0.061,0.0243,0.0004,False,True,False,,,
 401910116,DEN @ POR,prop_fg3m,under,Julian Strawther,1631124.0,1.5,draftkings,-144.0,1.69,0.77,1.3,0.5516,0.5516,0.2185,,0.3048,0.6031,0.0219,0.0079,True,True,True,,,
-401910116,DEN @ POR,prop_ast,over,Sidy Cissoko,1631321.0,4.5,draftkings,890.0,9.9,0.1317,7.59,0.0944,0.0944,0.0373,,0.3037,0.1032,0.0217,0.0006,False,False,False,Damian Lillard,0.1512,0.0924
 401910115,SAS @ CLE,prop_pr,over,Victor Wembanyama,1641705.0,59.5,draftkings,640.0,7.4,0.1749,5.72,0.1263,0.1263,0.0486,,0.2944,0.1378,0.0195,0.0008,False,True,False,,,
-401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,7.5,draftkings,1540.0,16.4,0.0783,12.78,0.057,0.057,0.0213,,0.2836,0.062,0.017,0.0003,False,True,False,,,
-401910116,DEN @ POR,prop_pra,over,Scoot Henderson,1630703.0,29.5,draftkings,546.0,6.46,0.1977,5.06,0.1447,0.1447,0.053,,0.277,0.1572,0.0154,0.0007,False,True,False,Damian Lillard,0.2753,0.1501
-401910116,DEN @ POR,prop_reb,under,Julian Strawther,1631124.0,2.5,draftkings,109.0,2.09,0.6095,1.64,0.4472,0.4472,0.1624,,0.2739,0.4855,0.0147,0.0034,True,False,True,,,
-401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,5.5,draftkings,441.0,5.41,0.2355,4.25,0.1728,0.1728,0.0627,,0.2739,0.1876,0.0147,0.0008,False,True,False,Damian Lillard,0.2901,0.2111
-401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,2.5,draftkings,-110.0,1.91,0.6629,1.51,0.4895,0.4906,0.1723,,0.2655,0.5313,0.0142,0.0039,True,True,True,Damian Lillard,0.7297,0.603
-401910116,DEN @ POR,prop_stl,over,Nikola Jokic,203999.0,3.5,draftkings,1020.0,11.2,0.1132,8.83,0.0834,0.0834,0.0298,,0.2682,0.0905,0.0133,0.0003,False,True,False,,,
-401910116,DEN @ POR,prop_pr,under,Julian Strawther,1631124.0,11.5,draftkings,-113.0,1.88,0.6725,1.49,0.4958,0.4958,0.1767,,0.2677,0.5375,0.0132,0.0037,True,False,True,,,
-401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,3.5,draftkings,219.0,3.19,0.3958,2.53,0.293,0.293,0.1028,,0.2624,0.3172,0.012,0.0014,False,True,False,Toumani Camara,0.4464,0.3813
-401910116,DEN @ POR,prop_pra,over,Scoot Henderson,1630703.0,34.5,draftkings,1240.0,13.4,0.0942,10.61,0.0697,0.0697,0.0245,,0.2624,0.0755,0.0119,0.0002,False,True,False,Damian Lillard,0.1408,0.0634
+401910116,DEN @ POR,prop_stl,over,Nikola Jokic,203999.0,3.5,draftkings,1040.0,11.4,0.1132,8.83,0.082,0.082,0.0313,,0.2908,0.0894,0.0187,0.0004,False,True,False,,,
+401910116,DEN @ POR,prop_stl,over,Nikola Jokic,203999.0,2.5,draftkings,394.0,4.94,0.2605,3.84,0.1892,0.1892,0.0714,,0.2871,0.206,0.0178,0.0011,False,True,False,,,
+401910116,DEN @ POR,prop_ast,over,Sidy Cissoko,1631321.0,3.5,draftkings,400.0,5.0,0.2565,3.9,0.1869,0.1869,0.0696,,0.2827,0.2033,0.0167,0.001,False,True,False,Damian Lillard,0.2882,0.2031
+401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,3.5,draftkings,222.0,3.22,0.3958,2.53,0.2902,0.2902,0.1055,,0.2743,0.3151,0.0148,0.0017,False,True,False,Toumani Camara,0.4464,0.3813
+401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,2.5,draftkings,-111.0,1.9,0.6629,1.51,0.4917,0.4937,0.1692,,0.2601,0.5337,0.0144,0.004,True,True,True,Damian Lillard,0.7297,0.603
 401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,34.5,draftkings,225.0,3.25,0.387,2.58,0.2876,0.2876,0.0994,,0.2577,0.311,0.0108,0.0012,False,True,False,Damian Lillard,0.4833,0.321
-401910116,DEN @ POR,prop_ast,over,Donovan Clingan,1642270.0,4.5,draftkings,640.0,7.4,0.1698,5.89,0.1263,0.1263,0.0435,,0.2567,0.1366,0.0106,0.0004,False,False,False,Damian Lillard,0.1899,0.1338
-401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,2.5,draftkings,-111.0,1.9,0.6629,1.51,0.4917,0.4906,0.1723,,0.2601,0.5313,0.0099,0.0027,True,True,True,Damian Lillard,0.7297,0.603
-401910116,DEN @ POR,prop_pra,over,Aaron Gordon,203932.0,24.5,draftkings,569.0,6.69,0.1868,5.35,0.1397,0.1397,0.0471,,0.2498,0.1508,0.009,0.0004,False,True,False,,,
-401910116,DEN @ POR,prop_stl,over,Nikola Jokic,203999.0,2.5,draftkings,379.0,4.79,0.2605,3.84,0.1951,0.1951,0.0654,,0.248,0.2106,0.0085,0.0006,False,True,False,,,
+401910116,DEN @ POR,prop_pr,under,Julian Strawther,1631124.0,11.5,draftkings,-116.0,1.86,0.6725,1.49,0.5019,0.5019,0.1706,,0.2523,0.5422,0.0096,0.0028,True,False,True,,,
 401910115,SAS @ CLE,prop_pts,under,Meleek Thomas,905041951.0,9.5,draftkings,-119.0,1.84,0.6779,1.48,0.5078,0.5078,0.1701,,0.2475,0.548,0.0084,0.0025,True,True,True,,,
-401910116,DEN @ POR,prop_ast,over,Sidy Cissoko,1631321.0,3.5,draftkings,386.0,4.86,0.2565,3.9,0.1923,0.1923,0.0642,,0.2467,0.2075,0.0082,0.0005,False,True,False,Damian Lillard,0.2882,0.2031
+401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,4.5,draftkings,234.0,3.34,0.373,2.68,0.2798,0.2798,0.0932,,0.2459,0.3018,0.0081,0.0009,False,False,False,Damian Lillard,0.4411,0.3481
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,7.5,draftkings,169.0,2.69,0.4627,2.16,0.3474,0.3474,0.1153,,0.2447,0.3746,0.0078,0.0011,False,True,False,Damian Lillard,0.505,0.4057
-401910116,DEN @ POR,prop_pts,under,Julian Strawther,1631124.0,8.5,draftkings,-111.0,1.9,0.6509,1.54,0.4917,0.4917,0.1592,,0.2372,0.5292,0.006,0.0017,True,False,True,,,
+401910116,DEN @ POR,prop_pra,over,Aaron Gordon,203932.0,24.5,draftkings,566.0,6.66,0.1868,5.35,0.1403,0.1403,0.0465,,0.2442,0.1513,0.0077,0.0003,False,True,False,,,
+401910116,DEN @ POR,prop_pts,under,Julian Strawther,1631124.0,8.5,draftkings,-110.0,1.91,0.6509,1.54,0.4895,0.4895,0.1613,,0.2425,0.5276,0.0073,0.002,True,False,True,,,
+401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,2.5,draftkings,-113.0,1.88,0.6629,1.51,0.4958,0.4937,0.1692,,0.2495,0.5337,0.0059,0.0017,True,True,True,Damian Lillard,0.7297,0.603
 401910116,DEN @ POR,prop_reb,over,Ja Morant,1629630.0,5.5,draftkings,600.0,7.0,0.1766,5.66,0.1335,0.1335,0.0431,,0.2361,0.1437,0.0057,0.0002,False,True,False,,,
 401910115,SAS @ CLE,prop_pa,over,Stephon Castle,1642264.0,29.5,draftkings,213.0,3.13,0.3935,2.54,0.2986,0.2986,0.0949,,0.2316,0.321,0.0047,0.0005,False,True,False,Dylan Harper,0.4621,0.3352
-401910116,DEN @ POR,prop_pr,over,Ja Morant,1629630.0,29.5,draftkings,327.0,4.27,0.2868,3.49,0.2189,0.2189,0.068,,0.2248,0.2349,0.0031,0.0002,False,True,False,Damian Lillard,0.3704,0.236
-401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,39.5,draftkings,303.0,4.03,0.3035,3.29,0.2319,0.2319,0.0716,,0.2232,0.2488,0.0027,0.0002,False,True,False,Dylan Harper,0.3319,0.2815
-401910116,DEN @ POR,prop_reb,over,Donovan Clingan,1642270.0,19.5,draftkings,1420.0,15.2,0.0801,12.48,0.0615,0.0615,0.0186,,0.2179,0.0659,0.0014,0.0,False,True,False,,,
-401910116,DEN @ POR,prop_reb,over,Sidy Cissoko,1631321.0,4.5,draftkings,225.0,3.25,0.373,2.68,0.2876,0.2876,0.0855,,0.2123,0.3077,0.0001,0.0,False,False,False,Damian Lillard,0.4411,0.3481
+401910116,DEN @ POR,prop_pr,over,Ja Morant,1629630.0,29.5,draftkings,328.0,4.28,0.2868,3.49,0.2184,0.2184,0.0685,,0.2277,0.2345,0.0038,0.0003,False,True,False,Damian Lillard,0.3704,0.236
+401910116,DEN @ POR,prop_ast,over,Sidy Cissoko,1631321.0,5.5,draftkings,1960.0,20.6,0.0596,16.78,0.0454,0.0454,0.0142,,0.2275,0.0487,0.0037,0.0,False,True,False,,,
+401910116,DEN @ POR,prop_reb,over,Scoot Henderson,1630703.0,6.5,draftkings,1920.0,20.2,0.0607,16.47,0.0463,0.0463,0.0144,,0.2264,0.0497,0.0035,0.0,False,False,False,,,
+401910116,DEN @ POR,prop_ast,over,Donovan Clingan,1642270.0,4.5,draftkings,620.0,7.2,0.1698,5.89,0.1298,0.1298,0.04,,0.2227,0.1392,0.0026,0.0001,False,False,False,Damian Lillard,0.1899,0.1338
+401910116,DEN @ POR,prop_reb,over,Aaron Gordon,203932.0,8.5,draftkings,1060.0,11.6,0.1051,9.51,0.0806,0.0806,0.0245,,0.2192,0.0864,0.0017,0.0,False,False,False,,,
+401910115,SAS @ CLE,prop_pts,over,Victor Wembanyama,1641705.0,39.5,draftkings,301.0,4.01,0.3035,3.29,0.2331,0.2331,0.0705,,0.2171,0.2497,0.0013,0.0001,False,True,False,Dylan Harper,0.3319,0.2815
