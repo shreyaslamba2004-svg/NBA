@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ BOS,Sam Hauser 11+ pts + Baylor Scheierman 10+ pr,2,0.5278,0.4066,2.46,2.58,2.5,0.0154,1.005,2.10-2.50
-WAS @ BOS,Sam Hauser 11+ pts + Alex Sarr 5+ pa,2,0.5446,0.4337,2.31,2.42,2.31,0.0016,1.003,2.10-2.50
-WAS @ BOS,Baylor Scheierman 9+ pts + Sam Hauser 10+ pr,2,0.5957,0.4526,2.21,2.32,2.21,0.0012,1.008,2.10-2.50
-WAS @ BOS,Baylor Scheierman 9+ pts + Alex Sarr 5+ pa,2,0.6196,0.4791,2.09,2.19,2.07,-0.0104,1.002,1.85-2.10
-WAS @ BOS,Baylor Scheierman 9+ pts + Trae Young 10+ pr,2,0.615,0.4848,2.06,2.17,2.02,-0.0196,1.0,1.85-2.10
-WAS @ BOS,Baylor Scheierman 9+ pts + Trae Young 15+ pa,2,0.6086,0.4844,2.06,2.17,2.02,-0.0204,1.002,1.85-2.10
-WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Alex Sarr 10+ pra,3,0.7408,0.5323,1.88,1.97,1.72,-0.0834,1.006,1.65-1.85
-WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Alex Sarr 5+ pa,3,0.7705,0.553,1.81,1.9,1.66,-0.0842,1.005,1.65-1.85
-WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Trae Young 10+ pts,3,0.6996,0.5042,1.98,2.08,1.81,-0.0873,1.003,1.65-1.85
-WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Trae Young 10+ pr,3,0.7658,0.5603,1.78,1.87,1.62,-0.0915,1.003,1.50-1.65
-WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Trae Young 15+ pa,3,0.7558,0.5582,1.79,1.88,1.62,-0.0948,1.003,1.50-1.65
-WAS @ BOS,Baylor Scheierman 10+ pr + Alex Sarr 5+ pa + Anthony Davis 25+ pra,3,0.7552,0.5614,1.78,1.87,1.61,-0.0954,1.005,1.50-1.65
+WAS @ BOS,Sam Hauser 11+ pts + Baylor Scheierman 10+ pr,2,0.4996,0.4008,2.5,2.62,2.5,0.0009,1.005,2.10-2.50
+WAS @ BOS,Bilal Coulibaly 6+ pts + Baylor Scheierman 10+ pr,2,0.5373,0.4307,2.32,2.44,2.32,-0.0025,1.003,2.10-2.50
+WAS @ BOS,Baylor Scheierman 9+ pts + Sam Hauser 10+ pr,2,0.5936,0.4481,2.23,2.34,2.22,-0.0051,1.005,2.10-2.50
+WAS @ BOS,Baylor Scheierman 9+ pts + Alex Sarr 5+ pa,2,0.6291,0.4815,2.08,2.18,2.05,-0.0134,1.001,1.85-2.10
+WAS @ BOS,Baylor Scheierman 9+ pts + Bilal Coulibaly 5+ pr,2,0.6176,0.4777,2.09,2.2,2.06,-0.0148,1.003,1.85-2.10
+WAS @ BOS,Baylor Scheierman 9+ pts + Kyshawn George 15+ pra,2,0.6315,0.4888,2.05,2.15,2.01,-0.0161,1.002,1.85-2.10
+WAS @ BOS,Baylor Scheierman 2+ ast + Sam Hauser 10+ pr,2,0.6641,0.5196,1.92,2.02,1.84,-0.0465,1.003,1.65-1.85
+WAS @ BOS,Baylor Scheierman 2+ ast + Alex Sarr 5+ pa,2,0.7058,0.5598,1.79,1.88,1.69,-0.0518,1.002,1.65-1.85
+WAS @ BOS,Baylor Scheierman 2+ ast + Trae Young 10+ pts,2,0.6519,0.5157,1.94,2.04,1.84,-0.0526,1.0,1.65-1.85
+WAS @ BOS,Baylor Scheierman 2+ ast + Kyshawn George 10+ pr,2,0.7347,0.5892,1.7,1.78,1.6,-0.0564,1.001,1.50-1.65
+WAS @ BOS,Tre Johnson 3pm under 1.5 + Kyshawn George 10+ pr,2,0.7229,0.5764,1.74,1.82,1.63,-0.0581,0.999,1.50-1.65
+WAS @ BOS,Baylor Scheierman 10+ pr + Sam Hauser 10+ pr + Kyshawn George 15+ pra,3,0.7405,0.5569,1.8,1.89,1.62,-0.0978,1.006,1.50-1.65
 MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5205,0.4197,2.38,2.5,2.39,0.0015,0.999,2.10-2.50
 MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pr,2,0.5451,0.4401,2.27,2.39,2.28,0.0014,0.999,2.10-2.50
 MIA @ CHI,Pelle Larsson pts under 10.5 + Norman Powell 10+ pts,2,0.5381,0.4394,2.28,2.39,2.27,-0.0023,0.999,2.10-2.50
@@ -35,18 +35,18 @@ MIL @ DAL,Morez Johnson Jr. reb under 4.5 + P.J. Washington 15+ pra,2,0.622,0.50
 MIL @ DAL,P.J. Washington 4+ reb + Tyler Herro 2+ 3pm + Cooper Flagg 4+ reb,3,0.681,0.5751,1.74,1.83,1.5,-0.1354,1.003,1.50-1.65
 MIL @ DAL,Daniel Gafford 10+ pa + Cooper Flagg 4+ reb + Brayden Burries 4+ reb,3,0.626,0.5354,1.87,1.96,1.61,-0.1369,1.006,1.50-1.65
 MIL @ DAL,Daniel Gafford 10+ pa + P.J. Washington 15+ pra + Brayden Burries 4+ reb,3,0.6386,0.5479,1.83,1.92,1.57,-0.1374,1.006,1.50-1.65
-GSW @ MEM,Cam Spencer pts under 16.5 + Brandin Podziemski 10+ pr,2,0.6179,0.4857,2.06,2.16,2.02,-0.0178,0.999,1.85-2.10
-GSW @ MEM,Cam Spencer pts under 16.5 + Yaxel Lendeborg 1+ 3pm,2,0.5152,0.4069,2.46,2.58,2.41,-0.0186,1.0,2.10-2.50
-GSW @ MEM,Stephen Curry pts under 24.5 + Taylor Hendricks 5+ pa,2,0.537,0.4448,2.25,2.36,2.2,-0.0209,1.003,2.10-2.50
-GSW @ MEM,Cam Spencer pts under 16.5 + Taylor Hendricks 5+ pa,2,0.5661,0.4387,2.28,2.39,2.23,-0.0211,0.991,2.10-2.50
-GSW @ MEM,Cam Spencer pts under 16.5 + Taylor Hendricks 5+ pra,2,0.6141,0.4878,2.05,2.15,2.0,-0.026,0.994,1.85-2.10
-GSW @ MEM,Cam Spencer pts under 16.5 + Kris Murray 5+ pra,2,0.5987,0.4851,2.06,2.16,2.01,-0.0274,0.999,1.85-2.10
-GSW @ MEM,Cam Spencer ra under 11.5 + Taylor Hendricks 5+ pra,2,0.6355,0.5121,1.95,2.05,1.83,-0.0606,0.998,1.65-1.85
-GSW @ MEM,Cam Spencer ra under 11.5 + Kris Murray 5+ pra,2,0.6174,0.5075,1.97,2.07,1.84,-0.0651,1.0,1.65-1.85
-GSW @ MEM,Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.649,0.5876,1.7,1.79,1.54,-0.0967,1.002,1.50-1.65
-GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,3,0.577,0.4905,2.04,2.14,1.76,-0.1382,1.002,1.65-1.85
-GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Kris Murray 5+ pr,3,0.6395,0.5542,1.8,1.89,1.55,-0.1402,1.006,1.50-1.65
-GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Yaxel Lendeborg 4+ reb,3,0.6531,0.5693,1.76,1.84,1.5,-0.1443,1.003,1.50-1.65
+GSW @ MEM,Draymond Green 5+ pts + Gui Santos 10+ pra,2,0.4944,0.4153,2.41,2.53,2.44,0.0137,1.015,2.10-2.50
+GSW @ MEM,Draymond Green 5+ pts + Gui Santos 5+ pr,2,0.5632,0.4782,2.09,2.2,2.09,-0.0018,1.003,1.85-2.10
+GSW @ MEM,Draymond Green 5+ pts + Yaxel Lendeborg 1+ 3pm,2,0.4649,0.4,2.5,2.63,2.5,-0.0019,1.007,2.10-2.50
+GSW @ MEM,Draymond Green 5+ pts + Kris Murray 5+ pr,2,0.5327,0.4526,2.21,2.32,2.2,-0.0026,1.002,2.10-2.50
+GSW @ MEM,Draymond Green 5+ pts + Brandin Podziemski 10+ pr,2,0.5591,0.4758,2.1,2.21,2.09,-0.0045,1.001,1.85-2.10
+GSW @ MEM,Draymond Green 5+ pts + Taylor Hendricks 5+ pra,2,0.5619,0.4799,2.08,2.19,2.07,-0.0086,0.998,1.85-2.10
+GSW @ MEM,Draymond Green ast under 6.5 + Kris Murray 5+ pr,2,0.6903,0.5307,1.88,1.98,1.8,-0.0427,0.999,1.65-1.85
+GSW @ MEM,Draymond Green ast under 6.5 + Gui Santos 5+ pr,2,0.729,0.5601,1.79,1.87,1.71,-0.0429,0.999,1.65-1.85
+GSW @ MEM,Draymond Green ast under 6.5 + Brandin Podziemski 10+ pr,2,0.7254,0.5587,1.79,1.88,1.71,-0.0432,0.999,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Gui Santos 10+ pra + Draymond Green 5+ pr,3,0.6699,0.5677,1.76,1.85,1.52,-0.1345,1.006,1.50-1.65
+GSW @ MEM,Gui Santos 10+ pra + Draymond Green 5+ pr + Jaylen Wells 10+ pra,3,0.6227,0.5383,1.86,1.95,1.6,-0.1372,1.009,1.50-1.65
+GSW @ MEM,Taylor Hendricks 5+ pa + Draymond Green 5+ pr + Jaylen Wells 10+ pra,3,0.6585,0.5677,1.76,1.85,1.52,-0.1378,1.007,1.50-1.65
 NYK @ HOU,Reed Sheppard 16+ pra + Jabari Smith Jr. 4+ reb,2,0.5805,0.4293,2.33,2.45,2.28,-0.0214,1.009,2.10-2.50
 NYK @ HOU,Reed Sheppard 14+ pa + Jabari Smith Jr. 4+ reb,2,0.568,0.4202,2.38,2.5,2.33,-0.0214,1.009,2.10-2.50
 NYK @ HOU,Reed Sheppard 11+ pts + Jabari Smith Jr. 4+ reb,2,0.5522,0.4166,2.4,2.52,2.34,-0.0253,1.008,2.10-2.50

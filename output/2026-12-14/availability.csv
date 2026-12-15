@@ -3,37 +3,37 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910107,BOS,905142621,Chris Cenac Jr.,,,1.0,,,
 401910107,BOS,201144,Mike Conley,,,1.0,,,
 401910107,BOS,1630568,Luka Garza,,,1.0,,,
-401910107,BOS,202331,Paul George,Starting,,1.0,,,1.0
+401910107,BOS,202331,Paul George,,,1.0,,,
 401910107,BOS,1642864,Hugo Gonzalez,,,1.0,,,
 401910107,BOS,1631199,Ron Harper Jr.,,,1.0,,,
-401910107,BOS,1630573,Sam Hauser,Starting,,1.0,,,1.0
+401910107,BOS,1630573,Sam Hauser,,,1.0,,,
 401910107,BOS,905106283,Dillon Mitchell,,,1.0,,,
 401910107,BOS,1630202,Payton Pritchard,Out,PersonalReasons,0.0,"Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",,
-401910107,BOS,1629674,Neemias Queta,Starting,,1.0,,,1.0
+401910107,BOS,1629674,Neemias Queta,,,1.0,,,
 401910107,BOS,1629011,Mitchell Robinson,Out,Rest,0.0,"Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",,
 401910107,BOS,1631248,Baylor Scheierman,,,1.0,,,
 401910107,BOS,1628369,Jayson Tatum,Out,Rest,0.0,"Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",,
-401910107,BOS,1641775,Jordan Walsh,Starting,,1.0,,,1.0
-401910107,BOS,1628401,Derrick White,Starting,,1.0,,,1.0
+401910107,BOS,1641775,Jordan Walsh,,,1.0,,,
+401910107,BOS,1628401,Derrick White,,,1.0,,,
 401910107,BOS,1642873,Amari Williams,,,1.0,,,
 401910107,WAS,1629028,Deandre Ayton,,,1.0,,,
 401910107,WAS,1642267,Bub Carrington,,,1.0,,,
 401910107,WAS,1630551,Justin Champagnie,Out,Injury/Illness-RightFootSurgery,0.0,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,
 401910107,WAS,1641731,Bilal Coulibaly,,,1.0,,,
-401910107,WAS,203076,Anthony Davis,Starting,,1.0,,,1.0
-401910107,WAS,905142718,AJ Dybantsa,Starting,,1.0,,,1.0
-401910107,WAS,1642273,Kyshawn George,Starting,Injury/Illness-LeftWristContusion,1.0,,,1.0
+401910107,WAS,203076,Anthony Davis,,,1.0,,,
+401910107,WAS,905142718,AJ Dybantsa,,,1.0,,,
+401910107,WAS,1642273,Kyshawn George,Available,Injury/Illness-LeftWristContusion,1.0,,,
 401910107,WAS,1630264,Anthony Gill,,,1.0,,,
 401910107,WAS,905238230,Tre Johnson,,,1.0,,,
 401910107,WAS,1630544,Tre Mann,,,1.0,,,
 401910107,WAS,203114,Khris Middleton,,,1.0,,,
 401910107,WAS,905105841,Felix Okpara,,,1.0,,,
 401910107,WAS,1642860,Will Riley,,,1.0,,,
-401910107,WAS,1642259,Alex Sarr,Starting,,1.0,,,1.0
+401910107,WAS,1642259,Alex Sarr,,,1.0,,,
 401910107,WAS,905106708,John Ukomadu,,,1.0,,,
 401910107,WAS,1641774,Tristan Vukcevic,Out,Injury/Illness-LeftHipImpingement,0.0,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,
 401910107,WAS,1642364,Jamir Watkins,Out,,0.0,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,
-401910107,WAS,1629027,Trae Young,Starting,,1.0,,,1.0
+401910107,WAS,1629027,Trae Young,,,1.0,,,
 401910108,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
 401910108,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
 401910108,CHI,1629651,Nic Claxton,,,1.0,,,
@@ -107,8 +107,8 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910109,MIL,1626167,Myles Turner,Out,Injury/Illness-RightMCLSprain,0.0,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,
 401910109,MIL,905105623,Kel'el Ware,,,1.0,,,
 401910110,MEM,905041935,Cameron Boozer,Out,,0.0,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,
-401910110,MEM,1642907,Cedric Coward,,,1.0,,,
-401910110,MEM,1641744,Zach Edey,,,1.0,,,
+401910110,MEM,1642907,Cedric Coward,Starting,,1.0,,,1.0
+401910110,MEM,1641744,Zach Edey,Starting,,1.0,,,1.0
 401910110,MEM,203924,Jerami Grant,,,1.0,,,
 401910110,MEM,1641707,Taylor Hendricks,,,1.0,,,
 401910110,MEM,1641713,GG Jackson,Out,,0.0,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,
@@ -116,32 +116,32 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910110,MEM,905231919,Karim Lopez,Out,Injury/Illness-RightHamstringStrain,0.0,Lopez (hamstring) has been ruled out for Monday's game against the Warriors.,,
 401910110,MEM,1643133,Lawson Lovering,,,1.0,,,
 401910110,MEM,1642942,Jahmai Mashack,,,1.0,,,
-401910110,MEM,1631200,Kris Murray,,,1.0,,,
+401910110,MEM,1631200,Kris Murray,Starting,,1.0,,,1.0
 401910110,MEM,1630590,Scotty Pippen Jr.,,,1.0,,,
 401910110,MEM,904593016,Quinten Post,,,1.0,,,
 401910110,MEM,1641765,Olivier-Maxence Prosper,,,1.0,,,
 401910110,MEM,905105462,Richie Saunders,Out,Injury/Illness-RightKneeSurgery,0.0,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,
 401910110,MEM,1642914,Javon Small,,,1.0,,,
-401910110,MEM,1642285,Cam Spencer,,,1.0,,,
+401910110,MEM,1642285,Cam Spencer,Starting,,1.0,,,1.0
 401910110,MEM,1630191,Isaiah Stewart,,,1.0,,,
-401910110,MEM,1642377,Jaylen Wells,,,1.0,,,
+401910110,MEM,1642377,Jaylen Wells,Starting,,1.0,,,1.0
 401910110,GSW,1629646,Charles Bassey,,,1.0,,,
 401910110,GSW,202710,Jimmy Butler III,Out,,0.0,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,
 401910110,GSW,1643018,LJ Cryer,,,1.0,,,
-401910110,GSW,201939,Stephen Curry,,,1.0,,,
-401910110,GSW,203110,Draymond Green,Available,,1.0,,,
+401910110,GSW,201939,Stephen Curry,Starting,,1.0,,,1.0
+401910110,GSW,203110,Draymond Green,Starting,,1.0,,,1.0
 401910110,GSW,201143,Al Horford,,,1.0,,,
 401910110,GSW,904703396,Graham Ike,,,1.0,,,
-401910110,GSW,905175737,Yaxel Lendeborg,,,1.0,,,
+401910110,GSW,905175737,Yaxel Lendeborg,Starting,,1.0,,,1.0
 401910110,GSW,1642502,Malevy Leons,,,1.0,,,
 401910110,GSW,1629001,De'Anthony Melton,,,1.0,,,
 401910110,GSW,1630541,Moses Moody,Out,,0.0,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,
 401910110,GSW,1627777,Georges Niang,,,1.0,,,
 401910110,GSW,1627780,Gary Payton II,Available,Injury/Illness-LeftKneeEffusion/,1.0,,,
-401910110,GSW,1641764,Brandin Podziemski,,,1.0,,,
+401910110,GSW,1641764,Brandin Podziemski,Starting,,1.0,,,1.0
 401910110,GSW,204001,Kristaps Porzingis,Out,NotWithTeam,0.0,Porzingis announced on his social media that he's stepping away from basketball.,,
 401910110,GSW,1642954,Will Richard,,,1.0,,,
-401910110,GSW,1630611,Gui Santos,,,1.0,,,
+401910110,GSW,1630611,Gui Santos,Starting,,1.0,,,1.0
 401910110,GSW,1630314,Brandon Williams,,,1.0,,,
 401910111,HOU,203500,Steven Adams,,,1.0,,,
 401910111,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
