@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pr,2,0.5451,0.4363,2.29,2.41,2.28,-0.004,0.999,2.10-2.50
-MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5205,0.4164,2.4,2.52,2.39,-0.0041,0.999,2.10-2.50
-MIA @ CHI,Pelle Larsson pts under 10.5 + Norman Powell 10+ pts,2,0.5381,0.4367,2.29,2.4,2.27,-0.0086,0.999,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5205,0.4171,2.4,2.52,2.39,-0.0047,0.999,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Norman Powell 10+ pr,2,0.5683,0.4623,2.16,2.27,2.14,-0.0092,0.999,2.10-2.50
+MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Andrew Wiggins 5+ pra,2,0.5574,0.4702,2.13,2.23,2.09,-0.0169,1.0,1.85-2.10
 MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Norman Powell 10+ pr,2,0.5609,0.4699,2.13,2.23,2.09,-0.0175,0.997,1.85-2.10
 MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Isaac Okoro 5+ pr,2,0.5508,0.4684,2.13,2.24,2.1,-0.0186,1.001,1.85-2.10
-MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Norman Powell 10+ pa,2,0.5564,0.468,2.14,2.24,2.1,-0.0193,0.997,1.85-2.10
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Norman Powell 10+ pa,2,0.7517,0.5533,1.81,1.9,1.77,-0.0233,1.001,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7487,0.5492,1.82,1.91,1.78,-0.0243,0.998,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Isaac Okoro 5+ pr,2,0.7403,0.551,1.81,1.91,1.77,-0.0274,1.0,1.65-1.85
-MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6304,0.5389,1.86,1.95,1.6,-0.1388,1.003,1.50-1.65
-MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Isaac Okoro 5+ pr,3,0.658,0.561,1.78,1.87,1.53,-0.1389,1.002,1.50-1.65
-MIA @ CHI,Andrew Wiggins 5+ pr + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6593,0.5638,1.77,1.86,1.53,-0.1399,1.002,1.50-1.65
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Norman Powell 10+ pa,2,0.7517,0.555,1.8,1.89,1.76,-0.0243,1.001,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7487,0.5527,1.81,1.9,1.76,-0.0264,0.998,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.7086,0.5275,1.9,1.99,1.84,-0.0274,1.0,1.65-1.85
+MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6304,0.5385,1.86,1.95,1.6,-0.1387,1.003,1.50-1.65
+MIA @ CHI,Andrew Wiggins 5+ pr + Norman Powell 15+ pr + Bam Adebayo 6+ reb,3,0.6593,0.5625,1.78,1.87,1.53,-0.1392,1.002,1.50-1.65
+MIA @ CHI,Andrew Wiggins 5+ pa + Norman Powell 15+ pr + Isaac Okoro 5+ pr,3,0.658,0.562,1.78,1.87,1.53,-0.1395,1.002,1.50-1.65
 MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 15+ pr,2,0.498,0.4042,2.47,2.6,2.48,0.0037,0.996,2.10-2.50
 MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 1+ blk,2,0.4935,0.4129,2.42,2.54,2.42,-0.0004,1.002,2.10-2.50
 MIL @ DAL,Kel'el Ware pts under 14.5 + P.J. Washington 4+ reb,2,0.5412,0.4471,2.24,2.35,2.24,-0.0007,0.997,2.10-2.50
@@ -59,18 +59,18 @@ ATL @ PHX,Collin Gillespie 3pm under 2.5 + Jordan Goodwin 5+ pa,2,0.6558,0.5327,
 ATL @ PHX,Collin Gillespie 3pm under 2.5 + Dillon Brooks 10+ pa,2,0.6936,0.5793,1.73,1.81,1.6,-0.0743,0.998,1.50-1.65
 ATL @ PHX,Miles Bridges 1+ 3pm + Onyeka Okongwu 10+ pts,2,0.6871,0.5993,1.67,1.75,1.52,-0.0862,1.001,1.50-1.65
 ATL @ PHX,Miles Bridges 1+ 3pm + Jordan Goodwin 10+ pra,2,0.6529,0.5771,1.73,1.82,1.58,-0.0871,1.004,1.50-1.65
-MIN @ UTA,Jusuf Nurkic ast under 5.5 + Bones Hyland 10+ pts,2,0.5517,0.4043,2.47,2.6,2.42,-0.0216,1.006,2.10-2.50
-MIN @ UTA,Jusuf Nurkic ast under 5.5 + Bones Hyland 2+ 3pm,2,0.5167,0.3898,2.57,2.69,2.48,-0.0326,1.005,2.10-2.50
-MIN @ UTA,Jusuf Nurkic 15+ pr + Bones Hyland 10+ pts,2,0.5647,0.4292,2.33,2.45,2.25,-0.0329,1.003,2.10-2.50
-MIN @ UTA,MIN win + Bones Hyland 10+ pts,2,0.5757,0.5101,1.96,2.06,1.89,-0.0377,1.021,1.85-2.10
-MIN @ UTA,Bones Hyland 18+ pr + Brice Sensabaugh 5+ pa,2,0.6211,0.4726,2.12,2.22,2.03,-0.04,1.0,1.85-2.10
-MIN @ UTA,Bones Hyland 18+ pr + Brice Sensabaugh 5+ pr,2,0.6308,0.4824,2.07,2.18,1.99,-0.0412,1.0,1.85-2.10
-MIN @ UTA,MIN win + LaMelo Ball 10+ pts,2,0.5823,0.5463,1.83,1.92,1.72,-0.0615,1.015,1.65-1.85
-MIN @ UTA,MIN win + Ayo Dosunmu 15+ pra,2,0.6152,0.5709,1.75,1.84,1.64,-0.0638,1.009,1.50-1.65
-MIN @ UTA,MIN win + Brice Sensabaugh 5+ pr,2,0.6265,0.5794,1.73,1.81,1.6,-0.0737,0.997,1.50-1.65
-MIN @ UTA,MIN win + Jusuf Nurkic 10+ pr,2,0.5654,0.5163,1.94,2.03,1.79,-0.0742,0.992,1.65-1.85
-MIN @ UTA,MIN win + Brice Sensabaugh 5+ pa,2,0.6152,0.5662,1.77,1.85,1.63,-0.075,0.994,1.50-1.65
-MIN @ UTA,MIN win + Ace Bailey 10+ pra,2,0.5785,0.5325,1.88,1.97,1.73,-0.0813,0.988,1.65-1.85
+MIN @ UTA,Jusuf Nurkic ast under 5.5 + Bones Hyland 10+ pts,2,0.5517,0.4003,2.5,2.62,2.45,-0.0181,1.006,2.10-2.50
+MIN @ UTA,Bones Hyland 18+ pr + Ace Bailey 10+ pr,2,0.5588,0.4194,2.38,2.5,2.34,-0.0205,1.004,2.10-2.50
+MIN @ UTA,Bones Hyland 18+ pr + Jusuf Nurkic 10+ pr,2,0.5736,0.4297,2.33,2.44,2.28,-0.0206,1.003,2.10-2.50
+MIN @ UTA,Bones Hyland 18+ pr + Brice Sensabaugh 5+ pa,2,0.6211,0.4686,2.13,2.24,2.08,-0.0261,1.0,1.85-2.10
+MIN @ UTA,Bones Hyland 18+ pr + Ayo Dosunmu 15+ pra,2,0.6128,0.4655,2.15,2.26,2.09,-0.0268,1.001,1.85-2.10
+MIN @ UTA,Bones Hyland 18+ pr + Brice Sensabaugh 5+ pr,2,0.6308,0.4787,2.09,2.19,2.03,-0.0275,1.0,1.85-2.10
+MIN @ UTA,Bones Hyland 2+ 3pm + Jusuf Nurkic 10+ pr,2,0.7343,0.617,1.62,1.7,1.5,-0.0731,1.002,1.50-1.65
+MIN @ UTA,Bones Hyland 2+ 3pm + Ace Bailey 10+ pr,2,0.7135,0.6006,1.66,1.75,1.54,-0.0755,1.0,1.50-1.65
+MIN @ UTA,Bones Hyland 2+ 3pm + LaMelo Ball 15+ pr,2,0.693,0.5966,1.68,1.76,1.54,-0.0812,1.002,1.50-1.65
+MIN @ UTA,Bones Hyland 10+ pts + Jusuf Nurkic 10+ pr + Ace Bailey 10+ pr,3,0.677,0.5097,1.96,2.06,1.76,-0.1017,1.002,1.65-1.85
+MIN @ UTA,Bones Hyland 10+ pts + Jusuf Nurkic 10+ pr + LaMelo Ball 15+ pr,3,0.661,0.5089,1.97,2.06,1.76,-0.1026,1.009,1.65-1.85
+MIN @ UTA,Bones Hyland 10+ pts + Ace Bailey 10+ pr + LaMelo Ball 15+ pr,3,0.6423,0.4954,2.02,2.12,1.81,-0.1049,1.007,1.65-1.85
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 10+ pra,2,0.5455,0.4126,2.42,2.54,2.33,-0.0377,1.002,2.10-2.50
 NOP @ LAL,Matisse Thybulle 10+ pr + Saddiq Bey 10+ pr,2,0.5221,0.3987,2.51,2.63,2.41,-0.0388,1.002,2.10-2.50
 NOP @ LAL,Saddiq Bey 4+ reb + Matisse Thybulle 5+ pr,2,0.5341,0.4084,2.45,2.57,2.35,-0.0401,1.003,2.10-2.50
