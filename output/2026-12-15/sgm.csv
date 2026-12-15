@@ -11,14 +11,15 @@ SAS @ CLE,Victor Wembanyama 2+ 3pm + Devin Vassell 15+ pra,2,0.6245,0.5117,1.95,
 SAS @ CLE,Victor Wembanyama 2+ 3pm + Stephon Castle 10+ pts,2,0.6819,0.5685,1.76,1.85,1.64,-0.0695,1.003,1.50-1.65
 SAS @ CLE,Victor Wembanyama 2+ 3pm + Stephon Castle 15+ pr,2,0.6759,0.5653,1.77,1.86,1.64,-0.0706,1.003,1.50-1.65
 SAS @ CLE,Victor Wembanyama 2+ 3pm + Julian Champagnie 5+ pa,2,0.7061,0.5992,1.67,1.75,1.54,-0.0787,0.999,1.50-1.65
-DEN @ POR,Aaron Gordon 15+ pr + Cameron Johnson 10+ pr,2,0.4808,0.4078,2.45,2.58,2.29,-0.0674,1.011,2.10-2.50
-DEN @ POR,Aaron Gordon 17+ pra + Cameron Johnson 10+ pr,2,0.494,0.4242,2.36,2.48,2.2,-0.0682,1.011,2.10-2.50
-DEN @ POR,Jamal Murray ra under 9.5 + Aaron Gordon 10+ pr,2,0.4826,0.3916,2.55,2.68,2.38,-0.069,0.994,2.10-2.50
-DEN @ POR,Aaron Gordon 15+ pr + Christian Braun 10+ pr,2,0.5075,0.4418,2.26,2.38,2.09,-0.0755,1.011,1.85-2.10
-DEN @ POR,Aaron Gordon 15+ pr + Christian Braun 10+ pra,2,0.5431,0.4679,2.14,2.24,1.97,-0.0759,1.007,1.85-2.10
-DEN @ POR,Aaron Gordon 17+ pra + Christian Braun 10+ pr,2,0.521,0.4592,2.18,2.29,2.01,-0.0772,1.01,1.85-2.10
-DEN @ POR,Christian Braun pra under 19.5 + Nikola Jokic 6+ reb,2,0.5651,0.4935,2.03,2.13,1.85,-0.0895,0.997,1.65-1.85
-DEN @ POR,Christian Braun ra under 7.5 + Donovan Clingan 8+ reb,2,0.5585,0.4962,2.02,2.12,1.83,-0.091,0.999,1.65-1.85
-DEN @ POR,Christian Braun ra under 7.5 + Nikola Jokic 6+ reb,2,0.5942,0.5269,1.9,1.99,1.73,-0.0911,0.999,1.65-1.85
-DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Donovan Clingan 8+ reb,3,0.638,0.5497,1.82,1.91,1.57,-0.1377,1.007,1.50-1.65
-DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Christian Braun 10+ pr,3,0.6354,0.5492,1.82,1.91,1.57,-0.1384,1.007,1.50-1.65
+DEN @ POR,Aaron Gordon 15+ pr + Cameron Johnson 10+ pr,2,0.4808,0.404,2.48,2.6,2.33,-0.058,1.011,2.10-2.50
+DEN @ POR,Aaron Gordon 15+ pr + Christian Braun 10+ pr,2,0.5075,0.4385,2.28,2.39,2.13,-0.0669,1.011,2.10-2.50
+DEN @ POR,Aaron Gordon 5+ reb + Cameron Johnson 10+ pr,2,0.4677,0.3981,2.51,2.64,2.34,-0.0675,1.008,2.10-2.50
+DEN @ POR,Aaron Gordon 15+ pr + Christian Braun 10+ pra,2,0.5431,0.4656,2.15,2.25,2.0,-0.0681,1.007,1.85-2.10
+DEN @ POR,Aaron Gordon 15+ pr + Nikola Jokic 6+ reb,2,0.5388,0.4639,2.16,2.26,2.0,-0.0726,1.004,1.85-2.10
+DEN @ POR,Aaron Gordon 5+ reb + Christian Braun 10+ pra,2,0.5284,0.4589,2.18,2.29,2.01,-0.0775,1.004,1.85-2.10
+DEN @ POR,Christian Braun pra under 19.5 + Aaron Gordon 5+ pa,2,0.5853,0.4979,2.01,2.11,1.84,-0.0823,0.996,1.65-1.85
+DEN @ POR,Aaron Gordon 12+ pa + Christian Braun 10+ pra,2,0.5649,0.5016,1.99,2.09,1.82,-0.085,1.006,1.65-1.85
+DEN @ POR,Christian Braun pra under 19.5 + Nikola Jokic 6+ reb,2,0.5651,0.493,2.03,2.13,1.85,-0.0894,0.997,1.65-1.85
+DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Donovan Clingan 20+ pra,3,0.6185,0.5292,1.89,1.98,1.64,-0.1344,1.008,1.50-1.65
+DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Christian Braun 10+ pr,3,0.6354,0.543,1.84,1.93,1.59,-0.1352,1.007,1.50-1.65
+DEN @ POR,Aaron Gordon 10+ pr + Cameron Johnson 10+ pr + Donovan Clingan 8+ reb,3,0.638,0.5469,1.83,1.92,1.58,-0.1362,1.007,1.50-1.65
