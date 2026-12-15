@@ -5,18 +5,18 @@ SAS @ CLE,Victor Wembanyama 4+ ast + Stephon Castle 15+ pr,2,0.5157,0.4104,2.44,
 SAS @ CLE,Devin Vassell 21+ pra + Stephon Castle 25+ pra,2,0.4578,0.3852,2.6,2.73,2.47,-0.0485,1.029,2.10-2.50
 SAS @ CLE,Sam Merrill 3pm under 1.5 + Stephon Castle 15+ pr,2,0.6119,0.4756,2.1,2.21,2.0,-0.0488,0.999,1.85-2.10
 SAS @ CLE,Sam Merrill 3pm under 1.5 + Stephon Castle 1+ 3pm,2,0.5936,0.4698,2.13,2.23,2.02,-0.0533,1.001,1.85-2.10
-SAS @ CLE,Meleek Thomas 3pm under 1.5 + Devin Vassell 10+ pr,2,0.6489,0.5402,1.85,1.94,1.72,-0.0728,0.999,1.65-1.85
+SAS @ CLE,Meleek Thomas 3pm under 1.5 + Devin Vassell 10+ pr,2,0.6489,0.5392,1.85,1.95,1.72,-0.0722,0.999,1.65-1.85
 SAS @ CLE,Meleek Thomas 3pm under 1.5 + Julian Champagnie 10+ pr,2,0.6147,0.5141,1.95,2.04,1.8,-0.0732,1.0,1.65-1.85
 SAS @ CLE,Meleek Thomas 3pm under 1.5 + Stephon Castle 1+ 3pm,2,0.6221,0.5192,1.93,2.02,1.78,-0.0737,0.999,1.65-1.85
-DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 10+ pr,2,0.5791,0.4258,2.35,2.47,2.3,-0.0218,1.005,2.10-2.50
-DEN @ POR,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pa,2,0.6251,0.4585,2.18,2.29,2.13,-0.0251,1.001,2.10-2.50
-DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 10+ pra,2,0.6194,0.4667,2.14,2.25,2.07,-0.0323,1.003,1.85-2.10
-DEN @ POR,Sidy Cissoko 11+ pr + Scoot Henderson 15+ pra,2,0.5523,0.4294,2.33,2.45,2.25,-0.035,1.013,2.10-2.50
-DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.6444,0.4899,2.04,2.14,1.97,-0.0364,1.002,1.85-2.10
-DEN @ POR,Scoot Henderson 3+ ast + DeMar DeRozan 5+ pa,2,0.6224,0.4854,2.06,2.16,1.97,-0.0452,1.001,1.85-2.10
-DEN @ POR,Aaron Gordon 12+ pa + DeMar DeRozan 5+ pa,2,0.5613,0.4977,2.01,2.11,1.84,-0.0834,1.002,1.65-1.85
-DEN @ POR,Scoot Henderson 15+ pra + Aaron Gordon 10+ pr + Cameron Johnson 10+ pr,3,0.6137,0.4899,2.04,2.14,1.8,-0.1165,1.006,1.65-1.85
-DEN @ POR,Sidy Cissoko 5+ pa + Aaron Gordon 10+ pr + Scoot Henderson 10+ pts,3,0.6741,0.5377,1.86,1.95,1.64,-0.1179,1.004,1.50-1.65
-DEN @ POR,Sidy Cissoko 5+ pa + Aaron Gordon 10+ pr + Cameron Johnson 10+ pr,3,0.6818,0.546,1.83,1.92,1.61,-0.1184,1.005,1.50-1.65
-DEN @ POR,Sidy Cissoko 5+ pa + Aaron Gordon 10+ pr + Donovan Clingan 10+ pa,3,0.6959,0.5695,1.76,1.84,1.54,-0.1247,1.005,1.50-1.65
-DEN @ POR,Aaron Gordon 10+ pr + Scoot Henderson 10+ pts + Cameron Johnson 10+ pr,3,0.5955,0.4925,2.03,2.13,1.77,-0.1259,1.007,1.65-1.85
+DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 10+ pr,2,0.5791,0.4188,2.39,2.51,2.35,-0.0145,1.005,2.10-2.50
+DEN @ POR,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pa,2,0.6251,0.4488,2.23,2.34,2.19,-0.0162,1.001,2.10-2.50
+DEN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 20+ pra,2,0.5385,0.4095,2.44,2.56,2.38,-0.0252,1.017,2.10-2.50
+DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.6444,0.4807,2.08,2.18,2.02,-0.0285,1.002,1.85-2.10
+DEN @ POR,Scoot Henderson 20+ pra + Sidy Cissoko 5+ pa,2,0.5882,0.4707,2.12,2.23,2.01,-0.0532,1.006,1.85-2.10
+DEN @ POR,Scoot Henderson 3+ reb + Aaron Gordon 10+ pra,2,0.5664,0.4547,2.2,2.31,2.07,-0.0568,1.002,1.85-2.10
+DEN @ POR,Sidy Cissoko 10+ pra + Aaron Gordon 10+ pr,2,0.7409,0.5929,1.69,1.77,1.59,-0.0593,1.0,1.50-1.65
+DEN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 10+ pts,2,0.7046,0.5799,1.72,1.81,1.62,-0.0618,1.007,1.50-1.65
+DEN @ POR,Sidy Cissoko 10+ pra + Cameron Johnson 10+ pr,2,0.7104,0.5865,1.7,1.79,1.59,-0.0647,1.004,1.50-1.65
+DEN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 15+ pra + Aaron Gordon 10+ pra,3,0.6774,0.5063,1.98,2.07,1.79,-0.0948,1.007,1.65-1.85
+DEN @ POR,Sidy Cissoko 10+ pra + Scoot Henderson 15+ pra + Donovan Clingan 8+ reb,3,0.6425,0.4935,2.03,2.13,1.83,-0.0987,1.011,1.65-1.85
+DEN @ POR,Sidy Cissoko 10+ pra + Aaron Gordon 10+ pra + Scoot Henderson 10+ pts,3,0.6559,0.5098,1.96,2.06,1.75,-0.1076,1.006,1.65-1.85
