@@ -1,37 +1,37 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5205,0.4171,2.4,2.52,2.39,-0.0047,0.999,2.10-2.50
-MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pr,2,0.5451,0.4415,2.27,2.38,2.25,-0.008,0.999,2.10-2.50
-MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Andrew Wiggins 5+ pa,2,0.5154,0.4253,2.35,2.47,2.33,-0.0099,1.0,2.10-2.50
-MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Andrew Wiggins 5+ pra,2,0.5574,0.4702,2.13,2.23,2.09,-0.0169,1.0,1.85-2.10
-MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Isaac Okoro 5+ pr,2,0.5508,0.4684,2.13,2.24,2.1,-0.0186,1.001,1.85-2.10
-MIA @ CHI,Giannis Antetokounmpo pts under 29.5 + Norman Powell 10+ pa,2,0.5564,0.4694,2.13,2.24,2.09,-0.0203,0.997,1.85-2.10
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pr,2,0.724,0.5284,1.89,1.99,1.85,-0.0241,0.997,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Norman Powell 10+ pa,2,0.7517,0.555,1.8,1.89,1.76,-0.0243,1.001,1.65-1.85
-MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7487,0.5527,1.81,1.9,1.76,-0.0264,0.998,1.65-1.85
-MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 15+ pr,2,0.498,0.4053,2.47,2.59,2.47,0.0027,0.996,2.10-2.50
-MIL @ DAL,Kel'el Ware pts under 14.5 + P.J. Washington 4+ reb,2,0.5412,0.4458,2.24,2.36,2.24,0.0003,0.997,2.10-2.50
-MIL @ DAL,Kel'el Ware pts under 14.5 + Daniel Gafford 1+ blk,2,0.4935,0.4137,2.42,2.54,2.41,-0.001,1.002,2.10-2.50
-MIL @ DAL,Naji Marshall pts under 12.5 + Cooper Flagg 4+ reb,2,0.6011,0.4689,2.13,2.24,2.08,-0.0229,1.001,1.85-2.10
-MIL @ DAL,Naji Marshall pts under 12.5 + Daniel Gafford 4+ reb,2,0.6182,0.4804,2.08,2.19,2.03,-0.0268,0.995,1.85-2.10
-MIL @ DAL,Naji Marshall pts under 12.5 + P.J. Washington 15+ pra,2,0.6079,0.4757,2.1,2.21,2.04,-0.0282,0.996,1.85-2.10
-MIL @ DAL,Naji Marshall ast under 3.5 + P.J. Washington 4+ reb,2,0.6422,0.5129,1.95,2.05,1.84,-0.0556,1.002,1.65-1.85
-MIL @ DAL,Caleb Martin 3pm under 1.5 + Daniel Gafford 15+ pr,2,0.6363,0.5114,1.96,2.05,1.84,-0.0604,1.0,1.65-1.85
-MIL @ DAL,Naji Marshall ast under 3.5 + Cooper Flagg 4+ reb,2,0.6417,0.5209,1.92,2.02,1.8,-0.063,0.999,1.65-1.85
-MIL @ DAL,Caleb Martin 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.7135,0.5875,1.7,1.79,1.58,-0.0699,0.998,1.50-1.65
-MIL @ DAL,Caleb Martin 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6892,0.5697,1.76,1.84,1.63,-0.0723,0.996,1.50-1.65
-MIL @ DAL,Caleb Martin 3pm under 1.5 + P.J. Washington 15+ pra,2,0.7003,0.5807,1.72,1.81,1.6,-0.073,0.997,1.50-1.65
-GSW @ MEM,Draymond Green 5+ pts + Gui Santos 10+ pra,2,0.4944,0.419,2.39,2.51,2.41,0.0109,1.015,2.10-2.50
-GSW @ MEM,Draymond Green 5+ pts + Gui Santos 5+ pr,2,0.5632,0.4782,2.09,2.2,2.09,-0.0018,1.003,1.85-2.10
-GSW @ MEM,Draymond Green 5+ pts + Yaxel Lendeborg 1+ 3pm,2,0.4649,0.4,2.5,2.63,2.5,-0.0019,1.007,2.10-2.50
-GSW @ MEM,Draymond Green 5+ pts + Kris Murray 5+ pr,2,0.5327,0.4526,2.21,2.32,2.2,-0.0026,1.002,2.10-2.50
-GSW @ MEM,Draymond Green 5+ pts + Brandin Podziemski 10+ pr,2,0.5591,0.4762,2.1,2.2,2.09,-0.0048,1.001,1.85-2.10
-GSW @ MEM,Stephen Curry pts under 24.5 + Gui Santos 5+ pr,2,0.6026,0.4924,2.03,2.13,1.99,-0.0201,0.999,1.85-2.10
-GSW @ MEM,Taylor Hendricks 5+ pa + Draymond Green 5+ pr + Gui Santos 10+ pra,3,0.6699,0.5718,1.75,1.84,1.51,-0.1365,1.006,1.50-1.65
-GSW @ MEM,Taylor Hendricks 5+ pa + Draymond Green 5+ pr + Jaylen Wells 10+ pra,3,0.6585,0.5669,1.76,1.85,1.52,-0.1374,1.007,1.50-1.65
-GSW @ MEM,Taylor Hendricks 5+ pa + Gui Santos 10+ pra + Jaylen Wells 10+ pra,3,0.6041,0.5225,1.91,2.01,1.65,-0.1383,1.008,1.50-1.65
-GSW @ MEM,Taylor Hendricks 5+ pa + Jaylen Wells 10+ pra + Yaxel Lendeborg 1+ 3pm,3,0.5717,0.5021,1.99,2.09,1.71,-0.1436,1.007,1.65-1.85
-GSW @ MEM,Taylor Hendricks 5+ pa + Gui Santos 10+ pra + Brandin Podziemski 10+ pts,3,0.5916,0.518,1.93,2.03,1.65,-0.1442,1.005,1.65-1.85
-GSW @ MEM,Taylor Hendricks 5+ pa + Jaylen Wells 10+ pra + Brandin Podziemski 10+ pts,3,0.5815,0.5135,1.95,2.04,1.66,-0.1451,1.007,1.65-1.85
+MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pa,2,0.5184,0.4166,2.4,2.52,2.39,-0.006,0.998,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Andrew Wiggins 5+ pr,2,0.5445,0.4406,2.27,2.38,2.25,-0.01,0.997,2.10-2.50
+MIA @ CHI,Pelle Larsson pts under 10.5 + Matas Buzelis 1+ 3pm,2,0.5316,0.4367,2.29,2.4,2.26,-0.0115,1.0,2.10-2.50
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pa,2,0.6961,0.5006,2.0,2.1,1.96,-0.0183,0.997,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pr,2,0.7328,0.5306,1.88,1.98,1.85,-0.0201,0.997,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Norman Powell 10+ pts,2,0.723,0.5286,1.89,1.99,1.85,-0.022,0.999,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Matas Buzelis 1+ 3pm,2,0.7151,0.5256,1.9,2.0,1.86,-0.0221,1.0,1.85-2.10
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Andrew Wiggins 5+ pra,2,0.7589,0.555,1.8,1.89,1.76,-0.0223,0.998,1.65-1.85
+MIA @ CHI,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.7217,0.5297,1.89,1.98,1.84,-0.0233,0.998,1.65-1.85
+MIL @ DAL,Santi Aldama pts under 9.5 + P.J. Washington 4+ reb,2,0.5851,0.4425,2.26,2.37,2.3,0.0178,1.002,2.10-2.50
+MIL @ DAL,Santi Aldama pts under 9.5 + Cooper Flagg 4+ reb,2,0.5863,0.4497,2.22,2.33,2.25,0.0106,1.0,2.10-2.50
+MIL @ DAL,Santi Aldama pts under 9.5 + P.J. Washington 15+ pra,2,0.5972,0.4582,2.18,2.29,2.2,0.0094,0.999,2.10-2.50
+MIL @ DAL,Kel'el Ware pts under 14.5 + Tyler Herro 1+ 3pm,2,0.5754,0.4821,2.07,2.18,2.07,-0.0026,1.0,1.85-2.10
+MIL @ DAL,Santi Aldama 3pm under 1.5 + P.J. Washington 4+ reb,2,0.6786,0.4768,2.1,2.2,2.09,-0.0039,0.999,1.85-2.10
+MIL @ DAL,Santi Aldama 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6826,0.4864,2.06,2.16,2.04,-0.0071,1.001,1.85-2.10
+MIL @ DAL,Naji Marshall ast under 3.5 + P.J. Washington 4+ reb,2,0.629,0.5084,1.97,2.07,1.84,-0.064,0.998,1.65-1.85
+MIL @ DAL,Naji Marshall ast under 3.5 + Daniel Gafford 4+ reb,2,0.6474,0.5329,1.88,1.97,1.75,-0.0679,1.0,1.65-1.85
+MIL @ DAL,Naji Marshall ast under 3.5 + Cooper Flagg 4+ reb,2,0.632,0.518,1.93,2.03,1.8,-0.0682,0.998,1.65-1.85
+MIL @ DAL,Daniel Gafford 15+ pr + Tyler Herro 2+ 3pm,2,0.6874,0.601,1.66,1.75,1.52,-0.0872,1.001,1.50-1.65
+MIL @ DAL,Daniel Gafford 15+ pr + Brayden Burries 4+ reb,2,0.6786,0.6006,1.67,1.75,1.52,-0.0886,1.003,1.50-1.65
+MIL @ DAL,Tyler Herro 2+ 3pm + Brayden Burries 4+ reb,2,0.6673,0.6007,1.66,1.75,1.51,-0.0953,1.002,1.50-1.65
+GSW @ MEM,Stephen Curry pts under 24.5 + Taylor Hendricks 5+ pa,2,0.537,0.4436,2.25,2.37,2.21,-0.02,1.003,2.10-2.50
+GSW @ MEM,Cam Spencer 3pm under 2.5 + Taylor Hendricks 5+ pa,2,0.6075,0.4445,2.25,2.36,2.19,-0.0267,0.997,2.10-2.50
+GSW @ MEM,Cam Spencer pts under 16.5 + Yaxel Lendeborg 1+ 3pm,2,0.5152,0.4022,2.49,2.61,2.42,-0.0273,1.0,2.10-2.50
+GSW @ MEM,Cam Spencer pts under 16.5 + Brandin Podziemski 10+ pr,2,0.6179,0.4815,2.08,2.18,2.02,-0.0274,0.999,1.85-2.10
+GSW @ MEM,Cam Spencer 3pm under 2.5 + Brandin Podziemski 10+ pr,2,0.6599,0.4915,2.03,2.14,1.97,-0.0294,1.0,1.85-2.10
+GSW @ MEM,Cam Spencer 3pm under 2.5 + Brandin Podziemski 1+ 3pm,2,0.6225,0.4681,2.14,2.24,2.07,-0.0305,1.002,1.85-2.10
+GSW @ MEM,Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,2,0.649,0.584,1.71,1.8,1.55,-0.0949,1.002,1.50-1.65
+GSW @ MEM,Brandin Podziemski 15+ pr + Jaylen Wells 10+ pra,2,0.6567,0.6001,1.67,1.75,1.51,-0.0962,1.005,1.50-1.65
+GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Jaylen Wells 10+ pra,3,0.585,0.5006,2.0,2.1,1.73,-0.1352,1.008,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Yaxel Lendeborg 1+ 3pm,3,0.577,0.4862,2.06,2.16,1.78,-0.1357,1.002,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 10+ pts + Yaxel Lendeborg 1+ 3pm,3,0.5959,0.5036,1.99,2.08,1.71,-0.1372,1.001,1.65-1.85
+GSW @ MEM,Taylor Hendricks 5+ pa + Brandin Podziemski 15+ pr + Kris Murray 5+ pr,3,0.6395,0.5504,1.82,1.91,1.57,-0.1382,1.006,1.50-1.65
 NYK @ HOU,HOU win + Jabari Smith Jr. 15+ pr,2,0.3698,0.4909,2.04,2.14,2.14,0.0528,1.025,2.10-2.50
 NYK @ HOU,HOU win + Jabari Smith Jr. 10+ pa,2,0.3848,0.5146,1.94,2.04,2.03,0.0464,1.021,1.85-2.10
 NYK @ HOU,HOU win + Reed Sheppard 1+ 3pm,2,0.3747,0.5045,1.98,2.08,2.06,0.0395,1.017,1.85-2.10
