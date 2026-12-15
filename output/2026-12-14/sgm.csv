@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 10+ pra,2,0.5455,0.4108,2.43,2.56,2.35,-0.0361,1.002,2.10-2.50
-NOP @ LAL,Matisse Thybulle 10+ pr + Saddiq Bey 10+ pr,2,0.5221,0.397,2.52,2.64,2.42,-0.0372,1.002,2.10-2.50
-NOP @ LAL,Yves Missi blk under 1.5 + Saddiq Bey 10+ pr,2,0.6766,0.512,1.95,2.05,1.88,-0.0393,1.0,1.85-2.10
-NOP @ LAL,Saddiq Bey 15+ pr + Matisse Thybulle 5+ pa,2,0.5394,0.4149,2.41,2.53,2.31,-0.0404,1.003,2.10-2.50
+NOP @ LAL,Matisse Thybulle 10+ pr + Saddiq Bey 10+ pr,2,0.5221,0.3975,2.52,2.64,2.42,-0.0376,1.002,2.10-2.50
+NOP @ LAL,Saddiq Bey 4+ reb + Matisse Thybulle 5+ pa,2,0.5045,0.3849,2.6,2.73,2.5,-0.0394,1.001,2.10-2.50
+NOP @ LAL,Yves Missi blk under 1.5 + Saddiq Bey 10+ pr,2,0.6766,0.5126,1.95,2.05,1.87,-0.0397,1.0,1.85-2.10
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 5+ pa,2,0.6846,0.5282,1.89,1.99,1.81,-0.0464,1.0,1.65-1.85
 NOP @ LAL,Jalen Green pa under 17.5 + Matisse Thybulle 5+ pr,2,0.5985,0.4616,2.17,2.27,2.06,-0.0474,0.999,1.85-2.10
-NOP @ LAL,Matisse Thybulle 10+ pra + Saddiq Bey 10+ pr,2,0.6187,0.48,2.08,2.19,1.98,-0.0484,1.0,1.85-2.10
+NOP @ LAL,Matisse Thybulle 10+ pra + Saddiq Bey 10+ pr,2,0.6187,0.4805,2.08,2.19,1.98,-0.0488,1.0,1.85-2.10
 NOP @ LAL,Yves Missi blk under 1.5 + Matisse Thybulle 5+ pr,2,0.7232,0.5642,1.77,1.86,1.68,-0.05,1.0,1.65-1.85
-NOP @ LAL,Yves Missi blk under 1.5 + Derik Queen 4+ reb,2,0.6469,0.5114,1.96,2.05,1.85,-0.0543,1.0,1.65-1.85
+NOP @ LAL,Yves Missi blk under 1.5 + Walker Kessler 20+ pra,2,0.7004,0.5634,1.77,1.86,1.67,-0.0604,1.0,1.65-1.85
 NOP @ LAL,Yves Missi blk under 1.5 + Walker Kessler 8+ reb,2,0.7087,0.574,1.74,1.83,1.64,-0.0607,1.002,1.50-1.65
-NOP @ LAL,Matisse Thybulle 5+ pa + Derik Queen 4+ reb,2,0.7427,0.6168,1.62,1.7,1.5,-0.0727,0.999,1.50-1.65
-NOP @ LAL,Matisse Thybulle 5+ pr + Derik Queen 4+ reb + Walker Kessler 20+ pra,3,0.715,0.5636,1.77,1.86,1.57,-0.1157,1.002,1.50-1.65
+NOP @ LAL,Matisse Thybulle 5+ pa + Derik Queen 4+ reb,2,0.7427,0.6161,1.62,1.7,1.51,-0.0724,0.999,1.50-1.65
+NOP @ LAL,Matisse Thybulle 5+ pr + Derik Queen 4+ reb + Walker Kessler 20+ pra,3,0.715,0.563,1.78,1.86,1.57,-0.1154,1.002,1.50-1.65
