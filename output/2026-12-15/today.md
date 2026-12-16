@@ -1,6 +1,6 @@
 # NBA model · Tue 15 Dec 2026 (US date)
 
-Updated **Wed 16 Dec, 03:08 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-15/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 16 Dec, 03:13 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-15/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -56,7 +56,7 @@ Out: Jrue Holiday (POR), Vit Krejci (POR), Damian Lillard (POR), Shaedon Sharpe 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Aaron Gordon PTS over 8.5 (9+) | DEN @ POR | pointsbetau | 1.80 | 1.78 | 1.51 | 66.1% | 53.2% | 56.3% | +1.3% | +18.9% | 0.4% |
 | Toumani Camara PTS over 13.5 (14+) | DEN @ POR | pointsbetau | 2.00 | 1.98 | 1.75 | 57.2% | 48.5% | 50.6% | +1.2% | +14.5% | 0.3% |
-| Aaron Gordon PTS over 9.5 (10+) | DEN @ POR | betright | 2.00 | 1.98 | 1.72 | 58.1% | 48.1% | 50.5% | +0.9% | +16.3% | 0.2% |
+| Aaron Gordon PTS over 9.5 (10+) | DEN @ POR | sportsbet | 2.00 | 1.98 | 1.72 | 58.1% | 48.1% | 50.5% | +0.9% | +16.3% | 0.2% |
 | Ja Morant PTS over 19.5 (20+) | DEN @ POR | sportsbet | 1.96 | 1.95 | 1.88 | 53.2% | 50.5% | 51.2% | +0.4% | +4.3% | 0.1% |
 
 <details><summary>DEN players (confirmed only)</summary>
