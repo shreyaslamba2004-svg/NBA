@@ -23,18 +23,17 @@ LAC @ CHA,Brook Lopez reb under 4.5 + Grant Williams 5+ pr,2,0.5254,0.4341,2.3,2
 LAC @ CHA,Grant Williams 5+ pr + Grayson Allen 10+ pa + Brandon Miller 2+ 3pm,3,0.6217,0.5477,1.83,1.92,1.57,-0.1422,1.009,1.50-1.65
 LAC @ CHA,Grant Williams 5+ pr + Brandon Ingram 1+ 3pm + Grayson Allen 10+ pa,3,0.6179,0.5384,1.86,1.95,1.59,-0.1429,1.005,1.50-1.65
 LAC @ CHA,Naz Reid 15+ pr + Brandon Ingram 1+ 3pm + Grayson Allen 10+ pa,3,0.6464,0.5666,1.77,1.85,1.51,-0.1433,1.006,1.50-1.65
-PHX @ DET,Kevin Huerter 15+ pra + Daniss Jenkins 20+ pra,2,0.5694,0.4265,2.34,2.46,2.3,-0.0207,1.014,2.10-2.50
-PHX @ DET,Kevin Huerter 15+ pra + Ausar Thompson 20+ pra,2,0.5724,0.4272,2.34,2.46,2.29,-0.0208,1.012,2.10-2.50
-PHX @ DET,Kevin Huerter 12+ pa + Ausar Thompson 20+ pra,2,0.5631,0.4208,2.38,2.5,2.33,-0.0212,1.012,2.10-2.50
-PHX @ DET,Kevin Huerter 15+ pra + Daniss Jenkins 10+ pts,2,0.6206,0.4725,2.12,2.22,2.05,-0.0312,1.008,1.85-2.10
-PHX @ DET,Kevin Huerter 12+ pa + Daniss Jenkins 10+ pts,2,0.6103,0.4653,2.15,2.26,2.08,-0.0317,1.008,1.85-2.10
-PHX @ DET,Kevin Huerter 15+ pra + Oso Ighodaro 5+ pr,2,0.6402,0.4863,2.06,2.16,1.98,-0.037,1.002,1.85-2.10
-PHX @ DET,Devin Booker 5+ ast + Kevin Huerter 5+ pr,2,0.6412,0.5147,1.94,2.04,1.83,-0.0574,0.999,1.65-1.85
-PHX @ DET,Daniss Jenkins 20+ pra + Miles Bridges 10+ pts,2,0.6756,0.5857,1.71,1.79,1.57,-0.08,1.006,1.50-1.65
-PHX @ DET,Daniss Jenkins 20+ pra + Ausar Thompson 1+ stl,2,0.6919,0.598,1.67,1.76,1.54,-0.0815,1.003,1.50-1.65
-PHX @ DET,Daniss Jenkins 20+ pra + Miles Bridges 15+ pr,2,0.7016,0.6095,1.64,1.72,1.5,-0.0831,1.003,1.50-1.65
-PHX @ DET,Kevin Huerter 10+ pra + Ausar Thompson 20+ pra + Daniss Jenkins 10+ pts,3,0.6831,0.526,1.9,2.0,1.71,-0.1005,1.011,1.65-1.85
-PHX @ DET,Kevin Huerter 10+ pra + Ausar Thompson 20+ pra + Miles Bridges 15+ pr,3,0.6566,0.5044,1.98,2.08,1.78,-0.1007,1.01,1.65-1.85
+PHX @ DET,Kevin Huerter 15+ pra + Ausar Thompson 20+ pra,2,0.6362,0.4404,2.27,2.38,2.29,0.0094,1.012,2.10-2.50
+PHX @ DET,Kevin Huerter 12+ pa + Ausar Thompson 20+ pra,2,0.6245,0.4336,2.31,2.42,2.33,0.0085,1.013,2.10-2.50
+PHX @ DET,Kevin Huerter 12+ pa + Daniss Jenkins 20+ pra,2,0.6158,0.4313,2.32,2.43,2.33,0.005,1.012,2.10-2.50
+PHX @ DET,Kevin Huerter 15+ pra + Daniss Jenkins 15+ pa,2,0.6656,0.4769,2.1,2.2,2.08,-0.0079,1.007,1.85-2.10
+PHX @ DET,Kevin Huerter 15+ pra + Daniss Jenkins 10+ pts,2,0.6732,0.4822,2.07,2.18,2.05,-0.0113,1.003,1.85-2.10
+PHX @ DET,Kevin Huerter 12+ pa + Daniss Jenkins 10+ pts,2,0.6609,0.4748,2.11,2.21,2.08,-0.0119,1.004,1.85-2.10
+PHX @ DET,Devin Booker 5+ ast + Kevin Huerter 5+ pr,2,0.6517,0.5171,1.93,2.03,1.83,-0.053,1.0,1.65-1.85
+PHX @ DET,Oso Ighodaro 5+ pa + Miles Bridges 10+ pts,2,0.6675,0.5854,1.71,1.79,1.56,-0.0847,1.004,1.50-1.65
+PHX @ DET,Kevin Huerter 10+ pra + Ausar Thompson 20+ pra + Daniss Jenkins 10+ pts,3,0.7274,0.5349,1.87,1.96,1.71,-0.0853,1.012,1.65-1.85
+PHX @ DET,Kevin Huerter 10+ pra + Ausar Thompson 20+ pra + Daniss Jenkins 15+ pa,3,0.7165,0.5271,1.9,1.99,1.73,-0.0857,1.011,1.65-1.85
+PHX @ DET,Oso Ighodaro 5+ pa + Ausar Thompson 1+ stl,2,0.6794,0.5961,1.68,1.76,1.53,-0.0886,1.0,1.50-1.65
 GSW @ IND,Andrew Nembhard 6+ ast + Charles Bassey blk under 1.5,2,0.6083,0.4639,2.16,2.26,2.07,-0.0411,1.001,1.85-2.10
 GSW @ IND,GSW +1.5 + Brandin Podziemski 15+ pa,2,0.3556,0.4046,2.47,2.59,2.37,-0.0414,1.051,2.10-2.50
 GSW @ IND,Andrew Nembhard 7+ ast + Kelly Oubre Jr. 10+ pa,2,0.5372,0.4208,2.38,2.5,2.28,-0.0425,1.009,2.10-2.50
