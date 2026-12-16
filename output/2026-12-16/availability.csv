@@ -3,10 +3,10 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910117,BOS,905142621,Chris Cenac Jr.,,,1.0,,,
 401910117,BOS,201144,Mike Conley,,,1.0,,,
 401910117,BOS,1630568,Luka Garza,,,1.0,,,
-401910117,BOS,202331,Paul George,Starting,,1.0,,,1.0
+401910117,BOS,202331,Paul George,Out,,0.0,,,
 401910117,BOS,1642864,Hugo Gonzalez,,,1.0,,,
 401910117,BOS,1631199,Ron Harper Jr.,,,1.0,,,
-401910117,BOS,1630573,Sam Hauser,,,1.0,,,
+401910117,BOS,1630573,Sam Hauser,Starting,,1.0,,,1.0
 401910117,BOS,905106283,Dillon Mitchell,Out,GLeague-Two-Way,0.0,,,
 401910117,BOS,1630202,Payton Pritchard,Starting,PersonalReasons,1.0,,,1.0
 401910117,BOS,1629674,Neemias Queta,Starting,,1.0,,,1.0
@@ -107,7 +107,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910119,PHX,1631109,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery,0.0,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,
 401910120,IND,1641738,Kobe Brown,Out,GLeague-Two-Way,0.0,,,
 401910120,IND,1642277,Johnny Furphy,Out,,0.0,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.,,
-401910120,IND,1630169,Tyrese Haliburton,Starting,,1.0,"Head coach Rick Carlisle said he expects Haliburton (calf) to play in Wednesday's game against the Warriors, Tony East of Forbes.com reports.",,1.0
+401910120,IND,1630169,Tyrese Haliburton,Starting,,1.0,Haliburton (calf) is available for Wednesday's game against the Warriors.,,1.0
 401910120,IND,1630643,Jay Huff,,,1.0,,,
 401910120,IND,1631245,Quenton Jackson,Out,,0.0,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,
 401910120,IND,204456,T.J. McConnell,,,1.0,,,
