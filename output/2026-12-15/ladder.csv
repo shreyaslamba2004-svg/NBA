@@ -382,7 +382,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,6.5,False,0.7214,,model only,0.7214
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,7.5,False,0.6421,,model only,0.6421
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,8.5,False,0.5608,,model only,0.5608
-401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,9.5,False,0.4832,0.7083,book,0.6552
+401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,9.5,False,0.4832,0.6621,book,0.6199
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,10.5,False,0.4101,,model only,0.4101
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,11.5,False,0.3425,,model only,0.3425
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,12.5,False,0.2827,,model only,0.2827
@@ -643,12 +643,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pra,20.5,False,0.1928,,model only,0.1928
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,7.5,False,0.9025,0.8477,est,0.8606
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,8.5,False,0.853,0.7772,est,0.7951
-401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,9.5,False,0.7954,0.7002,est,0.7227
-401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,10.5,False,0.7244,0.4937,book,0.5481
+401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,9.5,False,0.7954,0.6721,book,0.7012
+401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,10.5,False,0.7244,0.6123,est,0.6387
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,11.5,True,0.6519,0.5294,book,0.5583
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,12.5,False,0.5751,0.4485,est,0.4784
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,13.5,False,0.4979,0.3734,est,0.4027
-401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,14.5,False,0.4224,0.3053,est,0.3329
+401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,14.5,False,0.4224,0.3423,book,0.3612
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pr,15.5,False,0.3575,0.2506,est,0.2758
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pa,6.5,False,0.8063,,model only,0.8063
 401910115,SAS @ CLE,SAS,1642868,Carter Bryant,pa,7.5,False,0.7255,,model only,0.7255
@@ -1111,15 +1111,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pra,53.5,False,0.3997,0.4202,est,0.4154
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pra,54.5,False,0.3743,0.3944,est,0.3897
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pra,55.5,False,0.3485,0.3681,est,0.3634
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,42.5,False,0.5855,0.6126,est,0.6062
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.5572,0.5848,est,0.5782
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.5288,0.5567,est,0.5501
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.5001,0.5283,est,0.5217
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,46.5,True,0.4708,0.4989,book,0.4923
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,47.5,False,0.4424,0.4704,est,0.4638
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,48.5,False,0.4152,0.4428,est,0.4363
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,49.5,False,0.3907,0.4179,est,0.4115
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,50.5,False,0.3657,0.3922,est,0.386
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,42.5,False,0.5855,0.6163,est,0.609
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.5572,0.5885,est,0.5811
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.5288,0.5606,est,0.5531
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.5001,0.5322,est,0.5246
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,46.5,True,0.4708,0.5028,book,0.4952
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,47.5,False,0.4424,0.4742,est,0.4667
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,48.5,False,0.4152,0.4467,est,0.4392
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,49.5,False,0.3907,0.4217,est,0.4144
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,50.5,False,0.3657,0.3959,est,0.3888
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pa,33.5,False,0.6164,0.623,est,0.6214
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pa,34.5,False,0.585,0.5918,est,0.5902
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pa,35.5,False,0.5532,0.56,est,0.5584
