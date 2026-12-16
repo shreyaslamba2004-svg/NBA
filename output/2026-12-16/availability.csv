@@ -3,7 +3,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910117,BOS,905142621,Chris Cenac Jr.,,,1.0,,,
 401910117,BOS,201144,Mike Conley,,,1.0,,,
 401910117,BOS,1630568,Luka Garza,,,1.0,,,
-401910117,BOS,202331,Paul George,Out,,0.0,,,
+401910117,BOS,202331,Paul George,Out,Injury/Illness-LeftKneeStiffness,0.0,"George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",,
 401910117,BOS,1642864,Hugo Gonzalez,,,1.0,,,
 401910117,BOS,1631199,Ron Harper Jr.,,,1.0,,,
 401910117,BOS,1630573,Sam Hauser,Starting,,1.0,,,1.0
@@ -35,33 +35,33 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910117,WAS,1642364,Jamir Watkins,Out,,0.0,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,
 401910117,WAS,1629027,Trae Young,Starting,,1.0,,,1.0
 401910118,CHA,905176517,Michael Ajayi,Out,GLeague-Two-Way,0.0,,,
-401910118,CHA,1628960,Grayson Allen,,,1.0,,,
+401910118,CHA,1628960,Grayson Allen,Starting,,1.0,,,1.0
 401910118,CHA,905060701,Christian Anderson,,,1.0,,,
 401910118,CHA,904684269,Kylan Boswell,Out,GLeague-Two-Way,0.0,,,
-401910118,CHA,1631217,Moussa Diabate,,,1.0,,,
+401910118,CHA,1631217,Moussa Diabate,Starting,,1.0,,,1.0
 401910118,CHA,1641790,PJ Hall,Out,GLeague-Two-Way,0.0,,,
 401910118,CHA,1642883,Sion James,,,1.0,,,
 401910118,CHA,1641750,Ryan Kalkbrenner,,,1.0,,,
 401910118,CHA,1642851,Kon Knueppel,Out,Injury/Illness-LeftHamstringStrain,0.0,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",,
 401910118,CHA,1642862,Liam McNeeley,Out,GLeague-OnAssignment,0.0,,,
-401910118,CHA,1641706,Brandon Miller,,,1.0,,,
+401910118,CHA,1641706,Brandon Miller,Starting,,1.0,,,1.0
 401910118,CHA,1626220,Royce O'Neale,,,1.0,,,
-401910118,CHA,1629675,Naz Reid,,,1.0,,,
+401910118,CHA,1629675,Naz Reid,Starting,,1.0,,,1.0
 401910118,CHA,1642275,Tidjane Salaun,,,1.0,,,
 401910118,CHA,203471,Dennis Schroder,,,1.0,,,
 401910118,CHA,905281370,Hannes Steinbach,Out,GLeague-OnAssignment,0.0,,,
-401910118,CHA,1629632,Coby White,,,1.0,,,
+401910118,CHA,1629632,Coby White,Starting,,1.0,,,1.0
 401910118,CHA,1629684,Grant Williams,,,1.0,,,
 401910118,LAC,203078,Bradley Beal,Out,,0.0,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,
 401910118,LAC,1642353,Cam Christie,Available,GLeague-Two-Way,1.0,,,
 401910118,LAC,1641711,Gradey Dick,,,1.0,,,
 401910118,LAC,1627739,Kris Dunn,,,1.0,,,
-401910118,LAC,1629636,Darius Garland,,,1.0,,,
-401910118,LAC,1629060,Rui Hachimura,,,1.0,,,
-401910118,LAC,1627742,Brandon Ingram,,,1.0,,,
+401910118,LAC,1629636,Darius Garland,Starting,,1.0,,,1.0
+401910118,LAC,1629060,Rui Hachimura,Starting,,1.0,,,1.0
+401910118,LAC,1627742,Brandon Ingram,Starting,,1.0,,,1.0
 401910118,LAC,1630543,Isaiah Jackson,,,1.0,,,
-401910118,LAC,1627884,Derrick Jones Jr.,,,1.0,,,
-401910118,LAC,201572,Brook Lopez,,,1.0,,,
+401910118,LAC,1627884,Derrick Jones Jr.,Starting,,1.0,,,1.0
+401910118,LAC,201572,Brook Lopez,Starting,,1.0,,,1.0
 401910118,LAC,905105832,Nick Martinelli,Available,GLeague-Two-Way,1.0,,,
 401910118,LAC,1641757,Baba Miller,,,1.0,,,
 401910118,LAC,905108024,Yanic Konan Niederhauser,Out,,0.0,The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.,,
@@ -126,12 +126,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910120,GSW,202710,Jimmy Butler III,Out,,0.0,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,
 401910120,GSW,1643018,LJ Cryer,,,1.0,,,
 401910120,GSW,201939,Stephen Curry,Out,,0.0,"Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",,
-401910120,GSW,203110,Draymond Green,Starting,,1.0,Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.,,1.0
+401910120,GSW,203110,Draymond Green,Starting,,1.0,,,1.0
 401910120,GSW,201143,Al Horford,,,1.0,,,
 401910120,GSW,904703396,Graham Ike,,,1.0,,,
 401910120,GSW,905175737,Yaxel Lendeborg,Starting,,1.0,,,1.0
 401910120,GSW,1642502,Malevy Leons,,,1.0,,,
-401910120,GSW,1629001,De'Anthony Melton,Out,Injury/Illness-LeftKneeSoreness,0.0,Melton (knee) has been downgraded to questionable for Wednesday's game against the Pacers.,,
+401910120,GSW,1629001,De'Anthony Melton,Out,Injury/Illness-LeftKneeSoreness,0.0,Melton (knee) has been ruled out for Wednesday's game at Indiana.,,
 401910120,GSW,1630541,Moses Moody,Out,,0.0,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,
 401910120,GSW,1627777,Georges Niang,,,1.0,,,
 401910120,GSW,1627780,Gary Payton II,,,1.0,,,
@@ -222,7 +222,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910123,TOR,202695,Kawhi Leonard,Out,,0.0,Leonard (knee) was recalled from the G League's Raptors 905 on Monday.,,
 401910123,TOR,1642918,Alijah Martin,,,1.0,,,
 401910123,TOR,1641755,Kevin McCullar Jr.,Out,GLeague-Two-Way,0.0,,,
-401910123,TOR,1642867,Collin Murray-Boyles,Out,Injury/Illness-LeftShin/Tibia,0.0,"Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",,
+401910123,TOR,1642867,Collin Murray-Boyles,Out,,0.0,"Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",,
 401910123,TOR,1627751,Jakob Poeltl,,,1.0,,,
 401910123,TOR,1630193,Immanuel Quickley,,,1.0,,,
 401910123,TOR,1642347,Jamal Shead,,,1.0,,,
@@ -427,7 +427,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910129,MIN,1642866,Joan Beringer,Out,Injury/Illness-LeftKneeSprain,0.0,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,
 401910129,MIN,1641780,Johni Broome,,,1.0,,,
 401910129,MIN,1641740,Jaylen Clark,Questionable,Injury/Illness-RightHamstringStrain,0.55,Clark (hamstring) is questionable to play Wednesday against the Lakers.,,
-401910129,MIN,1628978,Donte DiVincenzo,Out,,0.0,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,
+401910129,MIN,1628978,Donte DiVincenzo,Out,Injury/Illness-RightAchillesTendon,0.0,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,
 401910129,MIN,1630245,Ayo Dosunmu,,,1.0,,,
 401910129,MIN,1630162,Anthony Edwards,Out,,0.0,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,
 401910129,MIN,905061585,Isaiah Evans,,,1.0,,,
