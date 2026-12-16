@@ -1,6 +1,6 @@
 # NBA model · Tue 15 Dec 2026 (US date)
 
-Updated **Wed 16 Dec, 11:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-15/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 16 Dec, 11:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-15/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -32,7 +32,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| SAS @ CLE | Wed 16 Dec 12:00 | 116.5–110.7 | SAS 65% | 1.53 / 2.89 | CLE +5.5 | 226.5 | CLE +4.5 covers 46%; o222.5 60% |
+| SAS @ CLE | Wed 16 Dec 12:00 | 116.5–110.7 | SAS 65% | 1.53 / 2.89 | CLE +5.5 | 226.5 | CLE +3.5 covers 43%; o223.5 57% |
 | DEN @ POR | Wed 16 Dec 15:00 | 115.3–113.3 | DEN 56% | 1.80 / 2.25 | POR +2.5 | 228.5 | POR +2.5 covers 51%; o234.5 37% |
 
 ### SAS @ CLE
@@ -45,7 +45,6 @@ Out: Nae'Qwan Tomlin (CLE), De'Aaron Fox (SAS), Dylan Harper (SAS), Keldon Johns
 | Donovan Mitchell PTS under 25.5 | SAS @ CLE | betright | 1.90 | 1.87 | 1.61 | 62.1% | 50.9% | 53.6% | +1.8% | +18.1% | 0.5% |
 | Peyton Watson PTS under 10.5 | SAS @ CLE | pointsbetau | 2.00 | 1.98 | 1.78 | 56.3% | 48.9% | 50.6% | +1.2% | +12.6% | 0.3% |
 | Sam Merrill 3PM under 1.5 | SAS @ CLE | draftkings | 2.24 | 2.22 | 1.80 | 55.4% | 41.7% | 45.0% | +0.7% | +24.1% | 0.1% |
-| Carter Bryant PR over 12.5 (13+) | SAS @ CLE | draftkings | 2.01 | 2.01 | 1.74 | 57.5% | 47.5% | 49.9% | +0.2% | +15.6% | 0.1% |
 | Julian Champagnie PTS over 10.5 (11+) | SAS @ CLE | pointsbetau | 1.83 | 1.83 | 1.71 | 58.4% | 53.5% | 54.7% | +0.2% | +7.0% | 0.1% |
 
 <details><summary>SAS players (confirmed only)</summary>
