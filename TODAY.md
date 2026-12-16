@@ -1,6 +1,6 @@
 # NBA model · Wed 16 Dec 2026 (US date)
 
-Updated **Thu 17 Dec, 09:29 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-16/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 17 Dec, 09:34 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-16/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -66,7 +66,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 
 | Bet | Game | Book | Odds | Wait for news on | Model if he sits | Model if he plays | EV now (blended odds he plays) |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| GSW to win | GSW @ IND | draftkings | 2.78 | Tyrese Haliburton | 39.7% | 35.4% | +32.4% |
+| GSW to win | GSW @ IND | draftkings | 3.18 | Tyrese Haliburton | 39.7% | 35.4% | +51.5% |
 | SAS to win | SAS @ TOR | draftkings | 2.45 | Victor Wembanyama | 44.0% | 54.8% | +27.2% |
 | Andrew Nembhard AST over 7.5 (8+) | GSW @ IND | draftkings | 2.95 | Tyrese Haliburton | 65.5% | 50.4% | +11.1% |
 | Andrew Nembhard AST over 6.5 (7+) | GSW @ IND | draftkings | 2.12 | Tyrese Haliburton | 75.9% | 62.8% | +6.3% |
@@ -93,7 +93,7 @@ Game lines below assume every questionable player sits; each game's section show
 | WAS @ BOS | Thu 17 Dec 11:00 | 105.1–115.2 | WAS 24% | 4.25 / 1.31 | BOS -10.5 | 220.5 | BOS -11.5 covers 46%; o218.5 53% |
 | LAC @ CHA | Thu 17 Dec 11:00 | 107.6–111.0 | LAC 41% | 2.46 / 1.68 | CHA -3.5 | 218.5 | CHA -3.5 covers 50%; o210.5 66% |
 | PHX @ DET | Thu 17 Dec 11:00 | 107.0–109.2 | PHX 44% | 2.28 / 1.78 | DET -2.5 | 215.5 | DET -5.5 covers 41%; o214.5 53% |
-| GSW @ IND | Thu 17 Dec 11:00 | 113.3–116.8 | GSW 40% | 2.52 / 1.66 | IND -3.5 | 229.5 | IND -5.5 covers 45%; o226.5 58% |
+| GSW @ IND | Thu 17 Dec 11:00 | 113.3–116.8 | GSW 40% | 2.52 / 1.66 | IND -3.5 | 229.5 | IND -6.5 covers 42%; o227.5 55% |
 | CLE @ ORL | Thu 17 Dec 11:00 | 110.4–114.7 | CLE 38% | 2.62 / 1.62 | ORL -4.5 | 225.5 | ORL -2.5 covers 56%; o220.5 59% |
 | DAL @ BKN | Thu 17 Dec 11:30 | 115.7–110.9 | DAL 63% | 1.59 / 2.71 | BKN +4.5 | 226.5 | BKN +4.5 covers 49%; o224.5 54% |
 | SAS @ TOR | Thu 17 Dec 11:30 | 109.3–111.5 | SAS 44% | 2.27 / 1.79 | TOR -2.5 | 220.5 | TOR -4.5 covers 44%; o217.5 57% |
@@ -101,7 +101,7 @@ Game lines below assume every questionable player sits; each game's section show
 | MIA @ MEM | Thu 17 Dec 12:00 | 116.6–116.8 | MIA 49% | 2.04 / 1.96 | MEM +0.5 | 233.5 | MEM +1.5 covers 54%; o228.5 60% |
 | NYK @ NOP | Thu 17 Dec 12:00 | 116.6–108.1 | NYK 73% | 1.38 / 3.66 | NOP +8.5 | 224.5 | NOP +6.5 covers 44%; o224.5 51% |
 | SAC @ OKC | Thu 17 Dec 12:00 | 106.6–118.6 | SAC 20% | 5.02 / 1.25 | OKC -11.5 | 225.5 | OKC -14.5 covers 42%; o224.5 52% |
-| MIL @ HOU | Thu 17 Dec 12:30 | 106.7–119.0 | MIL 19% | 5.33 / 1.23 | HOU -12.5 | 225.5 | HOU -15.5 covers 41%; o229.5 42% |
+| MIL @ HOU | Thu 17 Dec 12:30 | 106.7–119.0 | MIL 19% | 5.33 / 1.23 | HOU -12.5 | 225.5 | HOU -15.5 covers 41%; o230.5 40% |
 | LAL @ MIN | Thu 17 Dec 13:30 | 109.9–111.5 | LAL 45% | 2.21 / 1.82 | MIN -2.5 | 221.5 | MIN -3.5 covers 45%; o223.5 45% |
 
 ### WAS @ BOS
@@ -299,10 +299,10 @@ Out: Johnny Furphy (IND), Quenton Jackson (IND), Ben Sheppard (IND), Jimmy Butle
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 113.3–116.8 | GSW 40% | 2.52 / 1.66 | IND -3.5 | 229.5 | IND -5.5 covers 45%; o226.5 58% |
-| Expected (weighted by chance each plays) | 113.4–117.4 | GSW 38% | 2.63 / 1.61 | IND -4.5 | 230.5 | IND -5.5 covers 46%; o226.5 59% |
-| if Tyrese Haliburton plays | 113.0–118.2 | GSW 35% | 2.83 / 1.55 | IND -5.5 | 231.5 | IND -5.5 covers 49%; o226.5 60% |
-| if Draymond Green plays | 113.7–116.1 | GSW 43% | 2.34 / 1.75 | IND -2.5 | 229.5 | IND -5.5 covers 42%; o226.5 57% |
+| Confirmed players only | 113.3–116.8 | GSW 40% | 2.52 / 1.66 | IND -3.5 | 229.5 | IND -6.5 covers 42%; o227.5 55% |
+| Expected (weighted by chance each plays) | 113.4–117.4 | GSW 38% | 2.63 / 1.61 | IND -4.5 | 230.5 | IND -6.5 covers 43%; o227.5 57% |
+| if Tyrese Haliburton plays | 113.0–118.2 | GSW 35% | 2.83 / 1.55 | IND -5.5 | 231.5 | IND -6.5 covers 46%; o227.5 58% |
+| if Draymond Green plays | 113.7–116.1 | GSW 43% | 2.34 / 1.75 | IND -2.5 | 229.5 | IND -6.5 covers 39%; o227.5 55% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -941,10 +941,10 @@ Out: Nate Ament (MIL), Kasparas Jakucionis (MIL), Jaime Jaquez Jr. (MIL), Kam Jo
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 106.7–119.0 | MIL 19% | 5.33 / 1.23 | HOU -12.5 | 225.5 | HOU -15.5 covers 41%; o229.5 42% |
-| Expected (weighted by chance each plays) | 105.9–120.2 | MIL 15% | 6.61 / 1.18 | HOU -14.5 | 226.5 | HOU -15.5 covers 47%; o229.5 43% |
-| if Alperen Sengun plays | 105.4–121.3 | MIL 13% | 7.77 / 1.15 | HOU -15.5 | 226.5 | HOU -15.5 covers 51%; o229.5 44% |
-| if Kyle Kuzma plays | 107.1–118.6 | MIL 20% | 4.90 / 1.26 | HOU -11.5 | 225.5 | HOU -15.5 covers 39%; o229.5 42% |
+| Confirmed players only | 106.7–119.0 | MIL 19% | 5.33 / 1.23 | HOU -12.5 | 225.5 | HOU -15.5 covers 41%; o230.5 40% |
+| Expected (weighted by chance each plays) | 105.9–120.2 | MIL 15% | 6.61 / 1.18 | HOU -14.5 | 226.5 | HOU -15.5 covers 47%; o230.5 41% |
+| if Alperen Sengun plays | 105.4–121.3 | MIL 13% | 7.77 / 1.15 | HOU -15.5 | 226.5 | HOU -15.5 covers 51%; o230.5 42% |
+| if Kyle Kuzma plays | 107.1–118.6 | MIL 20% | 4.90 / 1.26 | HOU -11.5 | 225.5 | HOU -15.5 covers 39%; o230.5 40% |
 
 **Questionable players: chance to play, and their projection if they do**
 
