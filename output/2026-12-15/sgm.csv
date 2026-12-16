@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ POR,POR +2.5 + Donovan Clingan 10+ pa,2,0.463,0.4279,2.34,2.45,2.25,-0.0361,1.024,2.10-2.50
-DEN @ POR,POR +2.5 + Donovan Clingan 20+ pra,2,0.4646,0.4253,2.35,2.47,2.25,-0.0421,1.015,2.10-2.50
-DEN @ POR,POR +2.5 + Scoot Henderson 1+ 3pm,2,0.4813,0.4363,2.29,2.41,2.19,-0.0435,1.01,2.10-2.50
-DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 10+ pra,2,0.6063,0.4834,2.07,2.17,1.96,-0.0529,1.003,1.85-2.10
-DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 10+ pra,2,0.6243,0.5006,2.0,2.1,1.89,-0.0551,1.003,1.85-2.10
-DEN @ POR,POR +2.5 + Aaron Gordon 5+ pa,2,0.5136,0.4597,2.18,2.28,2.05,-0.0563,0.992,1.85-2.10
-DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 5+ pa,2,0.6282,0.5096,1.96,2.06,1.84,-0.0609,1.0,1.65-1.85
-DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.647,0.5279,1.89,1.99,1.78,-0.0628,1.001,1.65-1.85
-DEN @ POR,Scoot Henderson 6+ ra + Jamal Murray 1+ 3pm,2,0.5987,0.5026,1.99,2.09,1.85,-0.0703,1.001,1.65-1.85
-DEN @ POR,Aaron Gordon 5+ pa + Nikola Jokic 1+ stl + Cameron Johnson 10+ pr,3,0.6507,0.555,1.8,1.89,1.55,-0.1402,1.001,1.50-1.65
-DEN @ POR,Nikola Jokic 1+ stl + Scoot Henderson 1+ 3pm + Donovan Clingan 8+ reb,3,0.6357,0.5512,1.81,1.9,1.55,-0.1453,1.001,1.50-1.65
-DEN @ POR,Nikola Jokic 1+ stl + Cameron Johnson 10+ pr + Donovan Clingan 15+ pra,3,0.6469,0.5616,1.78,1.87,1.52,-0.1455,1.001,1.50-1.65
+DEN @ POR,POR +2.5 + Sidy Cissoko 5+ pa,2,0.5088,0.4475,2.23,2.35,2.15,-0.0364,1.007,2.10-2.50
+DEN @ POR,POR +2.5 + Scoot Henderson 1+ 3pm,2,0.4813,0.4347,2.3,2.42,2.2,-0.0424,1.01,2.10-2.50
+DEN @ POR,POR +2.5 + Donovan Clingan 20+ pra,2,0.4646,0.4269,2.34,2.46,2.24,-0.0434,1.015,2.10-2.50
+DEN @ POR,Aaron Gordon 14+ pr + Sidy Cissoko 5+ pa,2,0.6094,0.4779,2.09,2.2,1.99,-0.0499,1.0,1.85-2.10
+DEN @ POR,Aaron Gordon 14+ pr + Cameron Johnson 10+ pra,2,0.5904,0.4778,2.09,2.2,1.98,-0.0543,1.006,1.85-2.10
+DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 10+ pra,2,0.6063,0.4858,2.06,2.16,1.95,-0.0545,1.003,1.85-2.10
+DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 5+ pa,2,0.6282,0.5118,1.95,2.05,1.83,-0.0622,1.0,1.65-1.85
+DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.647,0.5308,1.88,1.98,1.77,-0.0631,1.001,1.65-1.85
+DEN @ POR,Scoot Henderson 6+ ra + Nikola Jokic 6+ reb,2,0.6096,0.5127,1.95,2.05,1.81,-0.0696,1.002,1.65-1.85
+DEN @ POR,Sidy Cissoko 5+ pa + Aaron Gordon 10+ pra + Nikola Jokic 1+ stl,3,0.7129,0.5816,1.72,1.81,1.5,-0.1271,1.001,1.50-1.65
+DEN @ POR,Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl + Donovan Clingan 20+ pra,3,0.659,0.5588,1.79,1.88,1.55,-0.1331,1.007,1.50-1.65
+DEN @ POR,Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl + Donovan Clingan 8+ reb,3,0.6765,0.5691,1.76,1.84,1.52,-0.1332,1.004,1.50-1.65
