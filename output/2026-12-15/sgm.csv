@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ POR,Aaron Gordon 10+ pts + Cameron Johnson 10+ pr,2,0.4851,0.3943,2.54,2.66,2.41,-0.0515,1.007,2.10-2.50
-DEN @ POR,Aaron Gordon 17+ pra + Cameron Johnson 10+ pr,2,0.5007,0.4036,2.48,2.6,2.35,-0.0528,1.008,2.10-2.50
+DEN @ POR,POR +2.5 + Donovan Clingan 10+ pa,2,0.463,0.4279,2.34,2.45,2.25,-0.0361,1.024,2.10-2.50
+DEN @ POR,POR +2.5 + Donovan Clingan 20+ pra,2,0.4646,0.4253,2.35,2.47,2.25,-0.0421,1.015,2.10-2.50
+DEN @ POR,POR +2.5 + Scoot Henderson 1+ 3pm,2,0.4813,0.4363,2.29,2.41,2.19,-0.0435,1.01,2.10-2.50
 DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 10+ pra,2,0.6063,0.4834,2.07,2.17,1.96,-0.0529,1.003,1.85-2.10
-DEN @ POR,Aaron Gordon 10+ pts + Donovan Clingan 20+ pra,2,0.5001,0.4097,2.44,2.56,2.31,-0.0541,1.007,2.10-2.50
 DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 10+ pra,2,0.6243,0.5006,2.0,2.1,1.89,-0.0551,1.003,1.85-2.10
-DEN @ POR,Sidy Cissoko 14+ pra + Aaron Gordon 10+ pra,2,0.5745,0.4656,2.15,2.26,2.02,-0.0582,1.004,1.85-2.10
+DEN @ POR,POR +2.5 + Aaron Gordon 5+ pa,2,0.5136,0.4597,2.18,2.28,2.05,-0.0563,0.992,1.85-2.10
 DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 5+ pa,2,0.6282,0.5096,1.96,2.06,1.84,-0.0609,1.0,1.65-1.85
 DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.647,0.5279,1.89,1.99,1.78,-0.0628,1.001,1.65-1.85
 DEN @ POR,Scoot Henderson 6+ ra + Jamal Murray 1+ 3pm,2,0.5987,0.5026,1.99,2.09,1.85,-0.0703,1.001,1.65-1.85

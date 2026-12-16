@@ -38,6 +38,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910116,DEN @ POR,prop_pts,over,Aaron Gordon,203932.0,17.5,draftkings,940.0,10.4,0.1199,8.34,0.0899,0.0899,0.03,,0.2465,0.0969,0.0082,0.0002,False,False,False,,,
 401910116,DEN @ POR,prop_pra,under,Julian Strawther,1631124.0,12.5,draftkings,-114.0,1.88,0.662,1.51,0.4979,0.4979,0.1641,,0.2427,0.5366,0.0073,0.0021,True,False,True,,,
 401910116,DEN @ POR,prop_pa,under,Julian Strawther,1631124.0,9.5,draftkings,-106.0,1.94,0.6391,1.56,0.4809,0.4809,0.1582,,0.2421,0.5182,0.0071,0.0019,True,False,True,,,
+401910116,DEN @ POR,moneyline,POR,,,,draftkings,120.0,2.2,0.4716,2.12,0.4365,0.4577,0.0139,4.13,0.0374,0.4577,0.0069,0.0014,False,True,True,Damian Lillard,0.4435,0.5024
 401910116,DEN @ POR,prop_ast,over,Donovan Clingan,1642270.0,5.5,draftkings,1260.0,13.6,0.0911,10.98,0.0687,0.0687,0.0224,,0.239,0.074,0.0064,0.0001,False,True,False,,,
 401910116,DEN @ POR,prop_reb,over,Ja Morant,1629630.0,5.5,draftkings,565.0,6.65,0.1858,5.38,0.1405,0.1405,0.0452,,0.2355,0.1512,0.0056,0.0002,False,True,False,,,
 401910116,DEN @ POR,prop_reb,over,Donovan Clingan,1642270.0,15.5,draftkings,364.0,4.64,0.2658,3.76,0.2014,0.2014,0.0644,,0.2334,0.2166,0.0051,0.0004,False,True,False,,,
