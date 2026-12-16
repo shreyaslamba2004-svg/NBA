@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 DEN @ POR,Aaron Gordon 9+ pts + Sidy Cissoko 5+ pa,2,0.627,0.4881,2.05,2.15,2.0,-0.0238,1.001,1.85-2.10
-DEN @ POR,Aaron Gordon 9+ pts + Cameron Johnson 10+ pr,2,0.5548,0.4503,2.22,2.33,2.15,-0.0311,1.008,2.10-2.50
+DEN @ POR,Sidy Cissoko 8+ pts + Aaron Gordon 10+ pr,2,0.5189,0.4184,2.39,2.51,2.33,-0.0253,1.005,2.10-2.50
+DEN @ POR,Aaron Gordon 9+ pts + Cameron Johnson 10+ pr,2,0.5548,0.4491,2.23,2.34,2.16,-0.0302,1.008,2.10-2.50
 DEN @ POR,Sidy Cissoko 8+ pts + Nikola Jokic 1+ stl,2,0.4838,0.4069,2.46,2.58,2.38,-0.0331,1.011,2.10-2.50
-DEN @ POR,Sidy Cissoko 8+ pts + Aaron Gordon 10+ pra,2,0.5554,0.4569,2.19,2.3,2.12,-0.0336,1.003,2.10-2.50
+DEN @ POR,Aaron Gordon 9+ pts + Scoot Henderson 10+ pr,2,0.6125,0.4973,2.01,2.11,1.94,-0.036,1.003,1.85-2.10
 DEN @ POR,Aaron Gordon 9+ pts + Trevon Brazile 5+ pr,2,0.5748,0.4659,2.15,2.25,2.07,-0.0361,1.002,1.85-2.10
-DEN @ POR,Aaron Gordon 9+ pts + Donovan Clingan 20+ pra,2,0.5706,0.4688,2.13,2.24,2.05,-0.0374,1.005,1.85-2.10
+DEN @ POR,Aaron Gordon 9+ pts + Donovan Clingan 15+ pra,2,0.6377,0.5211,1.92,2.01,1.84,-0.0411,0.999,1.65-1.85
 DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.647,0.5351,1.87,1.96,1.75,-0.065,1.001,1.65-1.85
+DEN @ POR,Scoot Henderson 3+ ast + Donovan Clingan 15+ pra,2,0.6447,0.5425,1.84,1.94,1.72,-0.0682,1.003,1.65-1.85
 DEN @ POR,Sidy Cissoko 5+ pa + Aaron Gordon 10+ pra + Nikola Jokic 1+ stl,3,0.7129,0.5765,1.73,1.82,1.52,-0.1244,1.001,1.50-1.65
-DEN @ POR,Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl + Donovan Clingan 20+ pra,3,0.659,0.5537,1.81,1.9,1.57,-0.1303,1.007,1.50-1.65
 DEN @ POR,Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl + Trevon Brazile 5+ pr,3,0.663,0.5496,1.82,1.91,1.58,-0.1303,1.003,1.50-1.65
-DEN @ POR,Nikola Jokic 1+ stl + Trevon Brazile 5+ pr + Cameron Johnson 10+ pr,3,0.5825,0.5035,1.99,2.09,1.7,-0.1429,1.002,1.65-1.85
-DEN @ POR,Nikola Jokic 1+ stl + Scoot Henderson 1+ 3pm + Cameron Johnson 10+ pr,3,0.5984,0.5171,1.93,2.03,1.65,-0.145,1.0,1.65-1.85
+DEN @ POR,Sidy Cissoko 5+ pa + Cameron Johnson 10+ pr + Trevon Brazile 5+ pr,3,0.6838,0.5676,1.76,1.85,1.53,-0.1305,1.003,1.50-1.65
