@@ -566,7 +566,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,11.5,False,0.3939,,model only,0.3939
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,12.5,False,0.3322,,model only,0.3322
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,13.5,False,0.2751,,model only,0.2751
-401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,14.5,False,0.2249,0.4307,book,0.3821
+401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pr,14.5,False,0.2249,0.4287,book,0.3806
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pa,5.5,False,0.7923,,model only,0.7923
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pa,6.5,False,0.7194,,model only,0.7194
 401910115,SAS @ CLE,CLE,905041951,Meleek Thomas,pa,7.5,False,0.6433,,model only,0.6433
@@ -692,15 +692,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pra,20.5,False,0.3075,0.3283,est,0.3234
 401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pra,21.5,False,0.2611,0.2801,est,0.2756
 401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pra,22.5,False,0.2195,0.2364,est,0.2324
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,11.5,False,0.7207,0.7417,est,0.7367
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,12.5,False,0.6561,0.6798,est,0.6742
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,13.5,False,0.5913,0.6169,est,0.6109
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,14.5,False,0.5242,0.5508,est,0.5445
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,15.5,True,0.4594,0.486,book,0.4797
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,16.5,False,0.3982,0.4241,est,0.4179
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,17.5,False,0.3455,0.3701,est,0.3643
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,18.5,False,0.2954,0.3181,est,0.3128
-401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,19.5,False,0.2486,0.2691,est,0.2643
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,11.5,False,0.7207,0.7325,est,0.7297
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,12.5,False,0.6561,0.6694,est,0.6663
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,13.5,False,0.5913,0.6057,est,0.6023
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,14.5,False,0.5242,0.5391,est,0.5356
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,15.5,True,0.4594,0.4742,book,0.4707
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,16.5,False,0.3982,0.4126,est,0.4092
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,17.5,False,0.3455,0.3591,est,0.3559
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,18.5,False,0.2954,0.308,est,0.305
+401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pr,19.5,False,0.2486,0.2599,est,0.2572
 401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pa,8.5,False,0.7802,0.7845,est,0.7835
 401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pa,9.5,False,0.7154,0.7204,est,0.7193
 401910115,SAS @ CLE,CLE,1631212,Peyton Watson,pa,10.5,False,0.6458,0.6515,est,0.6501
@@ -1221,15 +1221,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pra,24.5,False,0.3956,0.3241,est,0.341
 401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pra,25.5,False,0.3472,0.2804,est,0.2962
 401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pra,26.5,False,0.3035,0.2421,est,0.2566
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,13.5,False,0.8104,0.7568,est,0.7694
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,14.5,False,0.7603,0.6979,est,0.7126
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,15.5,False,0.7022,0.6319,est,0.6485
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,16.5,False,0.6423,0.5667,est,0.5845
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,17.5,True,0.5854,0.5069,book,0.5254
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,18.5,False,0.5278,0.4487,est,0.4674
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,19.5,False,0.47,0.3924,est,0.4107
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,20.5,False,0.4127,0.3385,est,0.356
-401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,21.5,False,0.3624,0.2927,est,0.3091
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,13.5,False,0.8104,0.7553,est,0.7683
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,14.5,False,0.7603,0.6962,est,0.7113
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,15.5,False,0.7022,0.6301,est,0.6471
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,16.5,False,0.6423,0.5647,est,0.583
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,17.5,True,0.5854,0.5049,book,0.5239
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,18.5,False,0.5278,0.4468,est,0.4659
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,19.5,False,0.47,0.3905,est,0.4093
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,20.5,False,0.4127,0.3367,est,0.3547
+401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pr,21.5,False,0.3624,0.291,est,0.3079
 401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pa,12.5,False,0.8055,0.7659,est,0.7752
 401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pa,13.5,False,0.7535,0.7072,est,0.7181
 401910115,SAS @ CLE,SAS,1630170,Devin Vassell,pa,14.5,False,0.695,0.6429,est,0.6552
@@ -1291,15 +1291,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pra,53.5,False,0.4227,0.4175,est,0.4188
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pra,54.5,False,0.3984,0.3933,est,0.3945
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pra,55.5,False,0.3716,0.3666,est,0.3678
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,42.5,False,0.5984,0.6144,est,0.6106
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.5708,0.5872,est,0.5833
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.5427,0.5593,est,0.5554
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.515,0.5317,est,0.5278
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,46.5,True,0.4881,0.5049,book,0.5009
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,47.5,False,0.4614,0.4781,est,0.4742
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,48.5,False,0.435,0.4515,est,0.4476
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,49.5,False,0.4085,0.4248,est,0.421
-401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,50.5,False,0.3817,0.3977,est,0.3939
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,42.5,False,0.5984,0.6125,est,0.6092
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,43.5,False,0.5708,0.5852,est,0.5818
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,44.5,False,0.5427,0.5573,est,0.5539
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,45.5,False,0.515,0.5297,est,0.5262
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,46.5,True,0.4881,0.5029,book,0.4994
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,47.5,False,0.4614,0.4761,est,0.4726
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,48.5,False,0.435,0.4496,est,0.4461
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,49.5,False,0.4085,0.4228,est,0.4195
+401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pr,50.5,False,0.3817,0.3957,est,0.3924
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pa,33.5,False,0.6348,0.6077,est,0.6141
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pa,34.5,False,0.6056,0.5778,est,0.5844
 401910115,SAS @ CLE,SAS,1641705,Victor Wembanyama,pa,35.5,False,0.5775,0.5491,est,0.5558
