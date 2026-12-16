@@ -1,6 +1,6 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910115,CLE,1628386,Jarrett Allen,,,1.0,,,
-401910115,CLE,904702099,Zack Austin,,,1.0,,,
+401910115,CLE,904702099,Zack Austin,Out,GLeague-Two-Way,0.0,,,
 401910115,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910115,CLE,904997530,Khalifa Diop,Out,GLeague-OnAssignment,0.0,,,
 401910115,CLE,201935,James Harden,,,1.0,,,
@@ -43,7 +43,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910116,POR,201950,Jrue Holiday,Out,Injury/Illness-LeftShoulderStrain,0.0,Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.,,
 401910116,POR,1643257,Jayson Kent,,,1.0,,,
 401910116,POR,1630249,Vit Krejci,Out,Injury/Illness-LeftAnkleFracture,0.0,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,
-401910116,POR,203081,Damian Lillard,Doubtful,Injury/Illness-RightCalfInjury,0.2,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,
+401910116,POR,203081,Damian Lillard,Doubtful,,0.2,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,
 401910116,POR,1629630,Ja Morant,,,1.0,,,
 401910116,POR,1630695,Micah Potter,,,1.0,,,
 401910116,POR,1631101,Shaedon Sharpe,Out,,0.0,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,
