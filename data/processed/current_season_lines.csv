@@ -403,3 +403,5 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910112,2026-12-14,PHX,ATL,DraftKings,-1.5,222.5,-108.0,-112.0,-114,-104,-108.0,-112.0,-2.5,221.5,"Rodney Mott, Sean Corbin, Ben Taylor"
 401910113,2026-12-14,UTA,MIN,DraftKings,5.5,228.5,-112.0,-108.0,170,-204,-109.0,-110.0,6.5,222.5,"Mitchell Ervin, Scott Twardoski, Sha'Rae Mitchell"
 401910114,2026-12-14,LAL,NOP,DraftKings,-7.5,225.5,-115.0,-106.0,-301,245,-110.0,-110.0,-6.5,228.5,"Brett Nansel, Ray Acosta, John Butler"
+401910115,2026-12-15,CLE,SAS,DraftKings,3.5,223.5,-112.0,-108.0,139,-165,-108.0,-112.0,4.5,227.5,"Sean Wright, Jacyn Goble, Tyler Ricks"
+401910116,2026-12-15,POR,DEN,DraftKings,1.5,234.5,-112.0,-108.0,106,-125,-105.0,-116.0,1.5,230.5,"Zach Zarba, J.T. Orr, Karl Lane"
