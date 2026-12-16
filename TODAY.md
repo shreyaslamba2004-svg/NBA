@@ -1,6 +1,6 @@
 # NBA model · Wed 16 Dec 2026 (US date)
 
-Updated **Thu 17 Dec, 09:44 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-16/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 17 Dec, 09:49 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-16/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -68,7 +68,7 @@ These look good but hinge on a questionable player. The model's chance is shown 
 
 | Bet | Game | Book | Odds | Wait for news on | Model if he sits | Model if he plays | EV now (blended odds he plays) |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| GSW to win | GSW @ IND | draftkings | 3.18 | Tyrese Haliburton | 39.7% | 35.4% | +51.5% |
+| GSW to win | GSW @ IND | draftkings | 3.05 | Tyrese Haliburton | 39.7% | 35.4% | +45.3% |
 | SAS to win | SAS @ TOR | draftkings | 2.45 | Victor Wembanyama | 44.0% | 54.8% | +27.2% |
 | Andrew Nembhard AST over 7.5 (8+) | GSW @ IND | draftkings | 2.98 | Tyrese Haliburton | 65.5% | 50.4% | +11.5% |
 | Kevin Huerter PRA over 19.5 (20+) | PHX @ DET | draftkings | 3.40 | Isaiah Joe | 55.5% | 40.2% | +8.2% |
@@ -169,21 +169,33 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Max Strus RA under 6.5 | LAC @ CHA | draftkings | 1.97 | 1.97 | 1.62 | 61.7% | 47.5% | 50.8% | +0.2% | +21.7% | 0.1% |
+| Max Strus RA under 6.5 | LAC @ CHA | draftkings | 1.97 | 1.97 | 1.62 | 61.7% | 47.5% | 50.8% | +0.2% | +21.6% | 0.1% |
+
+| Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
+|---|--:|--:|--:|--:|--:|--:|
+| Confirmed players only | 107.6–111.0 | LAC 41% | 2.46 / 1.68 | CHA -3.5 | 218.5 | CHA -3.5 covers 50%; o210.5 66% |
+| Expected (weighted by chance each plays) | 107.6–111.1 | LAC 40% | 2.49 / 1.67 | CHA -3.5 | 218.5 | CHA -3.5 covers 50%; o210.5 66% |
+
+**Questionable players: chance to play, and their projection if they do**
+
+| Player | Status | Chance | Min | PTS | REB | AST | 3PM | STL | BLK | TOV | PRA | Effect on others |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Nick Martinelli (LAC) | Questionable | 55% | 6.2 | 2.3 | 1.4 | 0.4 | 0.1 | 0.1 | 0.1 | 0.4 | 4.0 | small |
+| Cam Christie (LAC) | Questionable | 55% | 5.8 | 2.2 | 0.8 | 0.4 | 0.1 | 0.2 | 0.0 | 0.3 | 3.5 | small |
 
 <details><summary>LAC players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Brandon Ingram | 98% | 33.7<br><sub>34,-,37,35,41</sub> | 19.7<br><sub>18,-,35,18,22</sub> | 20.5 · –<br><sub>o 48% · u 52%</sub> | 5.0<br><sub>6,-,4,4,6</sub> |  | 4.2<br><sub>9,-,4,8,6</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 1.6<br><sub>4,-,2,2,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.9 | 0.7 | 2.8 | 28.9 |
+| Brandon Ingram | 98% | 33.7<br><sub>34,-,37,35,41</sub> | 19.7<br><sub>18,-,35,18,22</sub> | 20.5 · –<br><sub>o 48% · u 52%</sub> | 5.0<br><sub>6,-,4,4,6</sub> |  | 4.2<br><sub>9,-,4,8,6</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 1.6<br><sub>4,-,2,2,1</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.9 | 0.7 | 2.8 | 28.9 |
 | Darius Garland | 99% | 31.9<br><sub>33,20,32,34,38</sub> | 18.5<br><sub>28,8,16,22,28</sub> | 19.5 · –<br><sub>o 46% · u 54%</sub> | 2.5<br><sub>2,3,2,1,4</sub> |  | 6.3<br><sub>7,8,7,7,7</sub> | 6.5<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>5,1,1,3,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.0 | 0.2 | 3.3 | 27.3 |
 | Rui Hachimura | 99% | 29.5<br><sub>32,-,24,30,33</sub> | 12.7<br><sub>17,-,7,16,14</sub> | 12.5 · –<br><sub>o 51% · u 49%</sub> | 4.9<br><sub>2,-,2,11,8</sub> |  | 1.4<br><sub>1,-,0,0,1</sub> |  | 1.7<br><sub>3,-,1,3,2</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.8 | 0.3 | 1.1 | 19.0 |
 | Derrick Jones Jr. | 99% | 27.4<br><sub>28,33,30,25,32</sub> | 10.1<br><sub>11,27,9,6,16</sub> | 8.5 · –<br><sub>o 51% · u 49%</sub> | 3.9<br><sub>3,7,5,6,3</sub> |  | 1.1<br><sub>0,0,1,3,0</sub> |  | 1.1<br><sub>0,4,0,0,4</sub> | 0.5<br><sub>o 66% · u 34%</sub> | 1.0 | 0.8 | 0.9 | 15.1 |
 | Brook Lopez | 99% | 24.0<br><sub>15,29,26,23,27</sub> | 10.4<br><sub>6,26,1,7,0</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 4.2<br><sub>4,11,7,2,2</sub> |  | 1.6<br><sub>2,2,1,1,2</sub> |  | 1.2<br><sub>2,4,0,0,0</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 0.6 | 1.0 | 0.9 | 16.2 |
-| Max Strus | 99% | 22.3<br><sub>30,28,24,21,24</sub> | 7.0<br><sub>3,3,10,5,3</sub> | 6.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>5,5,4,4,9</sub> |  | 2.2<br><sub>4,3,5,1,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.2<br><sub>1,1,1,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 0.6 | 0.1 | 0.9 | 12.9 |
+| Max Strus | 99% | 22.3<br><sub>30,28,24,21,24</sub> | 7.0<br><sub>3,3,10,5,3</sub> | 6.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>5,5,4,4,9</sub> |  | 2.2<br><sub>4,3,5,1,1</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2<br><sub>1,1,1,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 0.6 | 0.1 | 0.9 | 12.9 |
 | Kris Dunn | 99% | 18.5<br><sub>24,28,21,15,14</sub> | 4.9<br><sub>2,5,5,0,4</sub> |  | 2.6<br><sub>7,2,6,3,0</sub> |  | 2.4<br><sub>1,4,2,4,1</sub> |  | 0.4<br><sub>0,0,1,0,0</sub> |  | 1.3 | 0.2 | 0.9 | 9.9 |
-| Keaton Wagler | 99% | 17.6<br><sub>15,29,17,16,17</sub> | 8.7<br><sub>9,29,9,10,7</sub> | 7.5 · –<br><sub>o 51% · u 49%</sub> | 2.5<br><sub>2,3,1,8,2</sub> |  | 2.0<br><sub>1,4,1,1,3</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.8<br><sub>1,4,0,1,1</sub> | 0.5<br><sub>o 60% · u 40%</sub> | 0.6 | 0.1 | 1.4 | 13.2 |
-| Isaiah Jackson | 99% | 16.4<br><sub>17,14,22,11,25</sub> | 7.1<br><sub>10,11,10,7,6</sub> | 6.5 · –<br><sub>o 48% · u 52%</sub> | 4.3<br><sub>6,5,4,3,6</sub> |  | 1.2<br><sub>0,2,1,0,2</sub> |  | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.8 | 0.8 | 0.9 | 12.6 |
+| Keaton Wagler | 99% | 17.6<br><sub>15,29,17,16,17</sub> | 8.7<br><sub>9,29,9,10,7</sub> | 7.5 · –<br><sub>o 51% · u 49%</sub> | 2.5<br><sub>2,3,1,8,2</sub> |  | 2.0<br><sub>1,4,1,1,3</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.8<br><sub>1,4,0,1,1</sub> | 0.5<br><sub>o 59% · u 41%</sub> | 0.6 | 0.1 | 1.4 | 13.2 |
+| Isaiah Jackson | 99% | 16.4<br><sub>17,14,22,11,25</sub> | 7.1<br><sub>10,11,10,7,6</sub> | 6.5 · –<br><sub>o 49% · u 51%</sub> | 4.3<br><sub>6,5,4,3,6</sub> |  | 1.2<br><sub>0,2,1,0,2</sub> |  | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.8 | 0.8 | 0.9 | 12.6 |
 | Kobe Sanders | 91% | 14.3<br><sub>-,30,7,14,14</sub> | 4.9<br><sub>-,7,2,6,6</sub> |  | 1.7<br><sub>-,5,1,1,3</sub> |  | 1.1<br><sub>-,2,0,0,1</sub> |  | 0.6<br><sub>-,1,0,2,2</sub> |  | 0.6 | 0.1 | 0.6 | 7.8 |
 | Gradey Dick | 38% | 9.1<br><sub>-,11,-,-,-</sub> | 3.6<br><sub>-,2,-,-,-</sub> |  | 1.4<br><sub>-,2,-,-,-</sub> |  | 0.4<br><sub>-,1,-,-,-</sub> |  | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.4 | 0.1 | 0.4 | 5.4 |
 | Baba Miller | 58% | 8.7<br><sub>12,18,-,14,-</sub> | 3.9<br><sub>0,4,-,16,-</sub> |  | 1.3<br><sub>2,6,-,2,-</sub> |  | 0.9<br><sub>1,2,-,0,-</sub> |  | 0.1<br><sub>0,1,-,0,-</sub> |  | 0.4 | 0.2 | 0.5 | 6.1 |
@@ -197,7 +209,7 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Naz Reid | 99% | 33.5<br><sub>32,40,36,32,33</sub> | 17.8<br><sub>9,24,22,8,4</sub> | 15.5 · –<br><sub>o 53% · u 47%</sub> | 8.4<br><sub>3,14,8,14,9</sub> | 7.5<br><sub>o 56% · u 44%</sub> | 2.5<br><sub>1,1,2,1,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.2<br><sub>1,3,4,2,0</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.0 | 0.7 | 2.5 | 28.6 |
-| Brandon Miller | 99% | 33.2<br><sub>35,29,32,36,33</sub> | 20.7<br><sub>12,18,11,25,23</sub> | 19.5 · –<br><sub>o 49% · u 51%</sub> | 4.8<br><sub>3,4,5,9,4</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 3.2<br><sub>3,2,3,1,4</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 3.0<br><sub>2,2,3,4,2</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.0 | 0.7 | 2.5 | 28.8 |
+| Brandon Miller | 99% | 33.2<br><sub>35,29,32,36,33</sub> | 20.7<br><sub>12,18,11,25,23</sub> | 19.5 · –<br><sub>o 48% · u 52%</sub> | 4.8<br><sub>3,4,5,9,4</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 3.2<br><sub>3,2,3,1,4</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 3.0<br><sub>2,2,3,4,2</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.0 | 0.7 | 2.5 | 28.8 |
 | Moussa Diabate | 91% | 30.8<br><sub>31,31,36,30,26</sub> | 10.7<br><sub>10,19,15,11,10</sub> | 9.5 · –<br><sub>o 53% · u 47%</sub> | 10.4<br><sub>9,11,9,10,16</sub> | 10.5<br><sub>o 50% · u 50%</sub> | 2.6<br><sub>3,2,3,1,2</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 1.1 | 0.9 | 1.4 | 23.7 |
 | Coby White | 99% | 29.1<br><sub>30,31,33,33,30</sub> | 19.9<br><sub>25,20,21,16,21</sub> | 19.5 · –<br><sub>o 51% · u 49%</sub> | 3.3<br><sub>3,2,5,2,2</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 4.7<br><sub>4,3,9,8,6</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.5<br><sub>4,4,4,2,1</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 0.8 | 0.2 | 3.0 | 27.9 |
 | Grayson Allen | 99% | 28.5<br><sub>27,35,34,27,29</sub> | 13.8<br><sub>10,13,15,10,16</sub> | 12.5 · –<br><sub>o 51% · u 49%</sub> | 3.2<br><sub>9,4,2,5,0</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.9<br><sub>3,3,3,1,2</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 2.4<br><sub>2,2,2,2,4</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.0 | 0.3 | 1.6 | 19.9 |

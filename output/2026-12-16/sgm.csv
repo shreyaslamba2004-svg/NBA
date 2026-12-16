@@ -11,18 +11,18 @@ WAS @ BOS,Anthony Davis 8+ reb + Neemias Queta 15+ pra,2,0.7095,0.604,1.66,1.74,
 WAS @ BOS,BOS win + Baylor Scheierman 5+ pa + Neemias Queta 15+ pra,3,0.6163,0.5493,1.82,1.91,1.67,-0.0827,1.019,1.65-1.85
 WAS @ BOS,BOS win + Baylor Scheierman 5+ pa + AJ Dybantsa 4+ reb,3,0.6673,0.5939,1.68,1.77,1.53,-0.0924,1.008,1.50-1.65
 WAS @ BOS,BOS win + Baylor Scheierman 5+ pa + Alex Sarr 5+ pa,3,0.6755,0.5915,1.69,1.78,1.53,-0.0936,1.001,1.50-1.65
-LAC @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 15+ pr,2,0.674,0.5215,1.92,2.01,1.83,-0.0466,0.998,1.65-1.85
-LAC @ CHA,Max Strus ra under 6.5 + Grant Williams 5+ pr,2,0.5483,0.4254,2.35,2.47,2.24,-0.0468,0.999,2.10-2.50
-LAC @ CHA,Grant Williams 3pm under 1.5 + Max Strus 5+ pa,2,0.6243,0.485,2.06,2.17,1.96,-0.0471,0.999,1.85-2.10
-LAC @ CHA,Brandon Ingram ra under 10.5 + Grant Williams 5+ pr,2,0.5981,0.4677,2.14,2.24,2.03,-0.0494,0.999,1.85-2.10
-LAC @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 10+ pts,2,0.6763,0.5255,1.9,2.0,1.81,-0.0498,0.996,1.65-1.85
-LAC @ CHA,Grant Williams 3pm under 1.5 + Keaton Wagler 5+ pa,2,0.6332,0.4976,2.01,2.11,1.91,-0.05,1.0,1.85-2.10
-LAC @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.689,0.5404,1.85,1.94,1.76,-0.05,0.999,1.65-1.85
-LAC @ CHA,Max Strus ra under 6.5 + Naz Reid 15+ pr,2,0.5719,0.4476,2.23,2.35,2.12,-0.051,0.997,2.10-2.50
-LAC @ CHA,Max Strus ra under 6.5 + Darius Garland 1+ 3pm,2,0.5525,0.4401,2.27,2.39,2.15,-0.0524,1.001,2.10-2.50
-LAC @ CHA,Grant Williams 5+ pr + Brandon Ingram 1+ 3pm + Grayson Allen 10+ pa,3,0.6179,0.538,1.86,1.95,1.59,-0.1427,1.005,1.50-1.65
-LAC @ CHA,Grant Williams 5+ pr + Naz Reid 15+ pr + Brandon Ingram 1+ 3pm,3,0.661,0.5683,1.76,1.85,1.51,-0.1433,1.0,1.50-1.65
-LAC @ CHA,Naz Reid 15+ pr + Max Strus 5+ pa + Brandon Ingram 1+ 3pm,3,0.6414,0.5586,1.79,1.88,1.53,-0.1437,1.004,1.50-1.65
+LAC @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 15+ pr,2,0.6835,0.5247,1.91,2.0,1.83,-0.0409,1.001,1.65-1.85
+LAC @ CHA,Brandon Ingram ra under 10.5 + Grant Williams 5+ pr,2,0.6118,0.4716,2.12,2.23,2.03,-0.0416,1.002,1.85-2.10
+LAC @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 10+ pts,2,0.6832,0.5281,1.89,1.99,1.81,-0.0451,0.999,1.65-1.85
+LAC @ CHA,Brandon Ingram ra under 10.5 + Naz Reid 15+ pr,2,0.6392,0.4955,2.02,2.12,1.92,-0.0472,0.998,1.85-2.10
+LAC @ CHA,Brandon Ingram ra under 10.5 + Brandon Miller 10+ pts,2,0.6414,0.5007,2.0,2.1,1.9,-0.0477,1.0,1.85-2.10
+LAC @ CHA,Max Strus ra under 6.5 + Grant Williams 5+ pr,2,0.5472,0.4243,2.36,2.47,2.24,-0.0491,0.996,2.10-2.50
+LAC @ CHA,Max Strus ra under 6.5 + Naz Reid 15+ pr,2,0.575,0.4484,2.23,2.34,2.12,-0.0493,0.998,2.10-2.50
+LAC @ CHA,Grant Williams 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6891,0.5405,1.85,1.94,1.76,-0.0499,0.999,1.65-1.85
+LAC @ CHA,Max Strus ra under 6.5 + Brandon Ingram 1+ 3pm,2,0.4912,0.3906,2.56,2.69,2.43,-0.0511,1.002,2.10-2.50
+LAC @ CHA,Grant Williams 5+ pr + Naz Reid 15+ pr + Brandon Ingram 1+ 3pm,3,0.6629,0.5703,1.75,1.84,1.51,-0.1402,1.004,1.50-1.65
+LAC @ CHA,Naz Reid 15+ pr + Max Strus 5+ pa + Brandon Ingram 1+ 3pm,3,0.6383,0.5593,1.79,1.88,1.53,-0.1425,1.007,1.50-1.65
+LAC @ CHA,Naz Reid 15+ pr + Grayson Allen 10+ pa + Brandon Ingram 1+ 3pm,3,0.648,0.5685,1.76,1.85,1.51,-0.143,1.007,1.50-1.65
 PHX @ DET,Kevin Huerter 12+ pa + Daniss Jenkins 20+ pra,2,0.6158,0.4341,2.3,2.42,2.32,0.0063,1.012,2.10-2.50
 PHX @ DET,Kevin Huerter 15+ pra + Daniss Jenkins 20+ pra,2,0.626,0.4398,2.27,2.39,2.28,0.0047,1.009,2.10-2.50
 PHX @ DET,Kevin Huerter 12+ pa + Daniss Jenkins 15+ pr,2,0.6198,0.4386,2.28,2.39,2.29,0.0037,1.011,2.10-2.50
