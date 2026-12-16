@@ -1,8 +1,8 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,11.5,draftkings,1600.0,17.0,0.122,8.2,0.055,0.055,0.067,,1.0738,0.0708,0.2034,0.0032,False,True,False,Damian Lillard,0.1527,0.0908
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,12.5,draftkings,2400.0,25.0,0.0788,12.7,0.0374,0.0374,0.0414,,0.9691,0.0471,0.1787,0.0019,False,False,False,Damian Lillard,0.1033,0.0571
-401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1200.0,13.0,0.1452,6.89,0.0719,0.0719,0.0734,,0.8881,0.0892,0.1596,0.0033,False,True,False,Damian Lillard,0.1945,0.1028
 401910116,DEN @ POR,prop_ast,over,Ja Morant,1629630.0,10.5,draftkings,940.0,10.4,0.1816,5.51,0.0899,0.0899,0.0917,,0.8881,0.1115,0.1596,0.0042,False,False,False,Damian Lillard,0.221,0.1419
+401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1200.0,13.0,0.1452,6.89,0.0719,0.0719,0.0734,,0.8881,0.0892,0.1596,0.0033,False,True,False,Damian Lillard,0.1945,0.1028
 401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,44.5,draftkings,2100.0,22.0,0.0824,12.14,0.0425,0.0425,0.0399,,0.8128,0.0519,0.1418,0.0017,False,True,False,Damian Lillard,0.1166,0.0537
 401910116,DEN @ POR,prop_pra,over,Ja Morant,1629630.0,49.5,draftkings,2300.0,24.0,0.0752,13.29,0.0389,0.0389,0.0363,,0.8059,0.0475,0.1402,0.0015,False,True,False,Damian Lillard,0.1081,0.0498
 401910116,DEN @ POR,prop_pa,over,Ja Morant,1629630.0,39.5,draftkings,1020.0,11.2,0.1606,6.23,0.0834,0.0834,0.0772,,0.799,0.1017,0.1386,0.0034,False,True,False,Damian Lillard,0.2161,0.1135
