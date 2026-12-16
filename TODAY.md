@@ -1,6 +1,6 @@
 # NBA model · Tue 15 Dec 2026 (US date)
 
-Updated **Wed 16 Dec, 01:48 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-15/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 16 Dec, 01:58 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-15/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -32,7 +32,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| DEN @ POR | Wed 16 Dec 15:00 | 115.3–113.3 | DEN 56% | 1.80 / 2.25 | POR +2.5 | 228.5 | POR +2.5 covers 51%; o235.5 35% |
+| DEN @ POR | Wed 16 Dec 15:00 | 115.3–113.3 | DEN 56% | 1.80 / 2.25 | POR +2.5 | 228.5 | POR +2.5 covers 51%; o234.5 37% |
 
 ### DEN @ POR
 Out: Jrue Holiday (POR), Vit Krejci (POR), Shaedon Sharpe (POR), Bryce Hopkins (DEN), Spencer Jones (DEN), Cam Whitmore (DEN)
@@ -41,14 +41,14 @@ Out: Jrue Holiday (POR), Vit Krejci (POR), Shaedon Sharpe (POR), Bryce Hopkins (
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Aaron Gordon PR over 13.5 (14+) | DEN @ POR | draftkings | 1.85 | 1.85 | 1.55 | 64.4% | 51.0% | 54.1% | +0.4% | +19.4% | 0.1% |
+| Aaron Gordon PR over 13.5 (14+) | DEN @ POR | draftkings | 1.85 | 1.84 | 1.55 | 64.4% | 51.1% | 54.2% | +0.5% | +19.4% | 0.2% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 115.3–113.3 | DEN 56% | 1.80 / 2.25 | POR +2.5 | 228.5 | POR +2.5 covers 51%; o235.5 35% |
-| Expected (weighted by chance each plays) | 115.2–114.1 | DEN 53% | 1.89 / 2.12 | POR +1.5 | 229.5 | POR +2.5 covers 53%; o235.5 37% |
-| if Damian Lillard plays | 115.1–115.2 | DEN 50% | 2.01 / 1.99 | POR +0.5 | 230.5 | POR +2.5 covers 56%; o235.5 39% |
-| if Toumani Camara plays | 115.3–113.8 | DEN 54% | 1.85 / 2.18 | POR +1.5 | 229.5 | POR +2.5 covers 52%; o235.5 36% |
+| Confirmed players only | 115.3–113.3 | DEN 56% | 1.80 / 2.25 | POR +2.5 | 228.5 | POR +2.5 covers 51%; o234.5 37% |
+| Expected (weighted by chance each plays) | 115.2–114.1 | DEN 53% | 1.89 / 2.12 | POR +1.5 | 229.5 | POR +2.5 covers 53%; o234.5 39% |
+| if Damian Lillard plays | 115.1–115.2 | DEN 50% | 2.01 / 1.99 | POR +0.5 | 230.5 | POR +2.5 covers 56%; o234.5 41% |
+| if Toumani Camara plays | 115.3–113.8 | DEN 54% | 1.85 / 2.18 | POR +1.5 | 229.5 | POR +2.5 covers 52%; o234.5 39% |
 
 **Questionable players: chance to play, and their projection if they do**
 
