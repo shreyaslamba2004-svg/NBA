@@ -31,8 +31,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910116,DEN @ POR,prop_reb,over,Aaron Gordon,203932.0,7.5,draftkings,620.0,7.2,0.1766,5.66,0.1298,0.1298,0.0468,,0.2719,0.1409,0.0142,0.0006,False,True,False,,,
 401910115,SAS @ CLE,prop_fg3m,under,Sam Merrill,1630241.0,1.5,draftkings,103.0,2.03,0.6256,1.6,0.4604,0.4604,0.1653,,0.2701,0.4994,0.0138,0.0033,True,True,True,Evan Mobley,0.5747,0.665
 401910116,DEN @ POR,prop_pra,under,Julian Strawther,1631124.0,12.5,draftkings,-109.0,1.92,0.662,1.51,0.4874,0.4874,0.1746,,0.2693,0.5286,0.0136,0.0037,True,False,True,,,
-401910115,SAS @ CLE,prop_pts,under,Meleek Thomas,905041951.0,9.5,draftkings,-102.0,1.98,0.6399,1.56,0.4719,0.4719,0.168,,0.2672,0.5116,0.0131,0.0033,True,True,True,Evan Mobley,0.5892,0.6793
 401910116,DEN @ POR,prop_ast,over,Scoot Henderson,1630703.0,7.5,draftkings,2700.0,28.0,0.0453,22.1,0.0334,0.0334,0.0119,,0.2671,0.0362,0.0131,0.0001,False,True,False,,,
+401910115,SAS @ CLE,prop_pts,under,Meleek Thomas,905041951.0,9.5,draftkings,-102.0,1.98,0.6399,1.56,0.4719,0.4719,0.168,,0.2672,0.5116,0.0131,0.0033,True,True,True,Evan Mobley,0.5892,0.6793
 401910116,DEN @ POR,prop_pra,over,Aaron Gordon,203932.0,19.5,draftkings,204.0,3.04,0.4145,2.41,0.3074,0.3074,0.1071,,0.26,0.3327,0.0114,0.0014,False,True,False,,,
 401910116,DEN @ POR,prop_pa,under,Julian Strawther,1631124.0,9.5,draftkings,-103.0,1.97,0.6391,1.56,0.4742,0.4742,0.1649,,0.2596,0.5131,0.0113,0.0029,True,False,True,,,
 401910116,DEN @ POR,prop_ast,over,Nikola Jokic,203999.0,13.5,draftkings,930.0,10.3,0.1222,8.18,0.0907,0.0907,0.0315,,0.2587,0.0982,0.0111,0.0003,False,True,False,,,
