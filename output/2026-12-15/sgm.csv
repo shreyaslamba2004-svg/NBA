@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ POR,Aaron Gordon 9+ pts + Toumani Camara 15+ pra,2,0.5654,0.44,2.27,2.39,2.22,-0.0212,1.004,2.10-2.50
-DEN @ POR,Aaron Gordon 9+ pts + Toumani Camara 10+ pa,2,0.5878,0.4582,2.18,2.29,2.13,-0.0232,1.002,2.10-2.50
-DEN @ POR,Aaron Gordon 9+ pts + Sidy Cissoko 5+ pa,2,0.6136,0.4805,2.08,2.19,2.03,-0.0256,1.001,1.85-2.10
-DEN @ POR,Aaron Gordon 9+ pts + Sidy Cissoko 5+ pr,2,0.6379,0.5073,1.97,2.07,1.91,-0.0305,1.002,1.85-2.10
+DEN @ POR,Aaron Gordon 9+ pts + Toumani Camara 15+ pra,2,0.5654,0.4422,2.26,2.37,2.21,-0.0228,1.004,2.10-2.50
+DEN @ POR,Aaron Gordon 9+ pts + Sidy Cissoko 5+ pa,2,0.6136,0.4825,2.07,2.18,2.02,-0.027,1.001,1.85-2.10
+DEN @ POR,Aaron Gordon 9+ pts + Cameron Johnson 10+ pr,2,0.5588,0.4519,2.21,2.32,2.15,-0.0296,1.008,2.10-2.50
 DEN @ POR,Aaron Gordon 9+ pts + Nikola Jokic 1+ stl,2,0.5374,0.4318,2.32,2.43,2.24,-0.0314,1.004,2.10-2.50
 DEN @ POR,Aaron Gordon 9+ pts + Toumani Camara 10+ pr,2,0.6302,0.5022,1.99,2.09,1.93,-0.0315,1.001,1.85-2.10
-DEN @ POR,Toumani Camara 15+ pra + Nikola Jokic 1+ stl,2,0.6896,0.5965,1.68,1.76,1.54,-0.0813,1.003,1.50-1.65
-DEN @ POR,Aaron Gordon 10+ pr + Toumani Camara 10+ pa + Nikola Jokic 1+ stl,3,0.631,0.4953,2.02,2.12,1.79,-0.113,1.004,1.65-1.85
-DEN @ POR,Toumani Camara 15+ pra + Sidy Cissoko 5+ pa + Aaron Gordon 10+ pra,3,0.739,0.5799,1.72,1.81,1.53,-0.1134,1.004,1.50-1.65
-DEN @ POR,Toumani Camara 15+ pra + Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl,3,0.6387,0.5088,1.97,2.06,1.74,-0.1171,1.004,1.65-1.85
-DEN @ POR,Aaron Gordon 10+ pr + Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl,3,0.6565,0.5177,1.93,2.03,1.7,-0.1181,1.0,1.65-1.85
-DEN @ POR,Toumani Camara 10+ pa + Aaron Gordon 10+ pra + Nikola Jokic 1+ stl,3,0.6738,0.5432,1.84,1.93,1.62,-0.1195,1.006,1.50-1.65
+DEN @ POR,Aaron Gordon 9+ pts + Ja Morant 4+ ast,2,0.6007,0.4874,2.05,2.15,1.98,-0.035,1.004,1.85-2.10
+DEN @ POR,Toumani Camara 15+ pra + Nikola Jokic 1+ stl,2,0.6896,0.5994,1.67,1.75,1.53,-0.0828,1.003,1.50-1.65
+DEN @ POR,Aaron Gordon 10+ pr + Toumani Camara 15+ pra + Sidy Cissoko 5+ pa,3,0.6936,0.5346,1.87,1.96,1.67,-0.1077,1.004,1.65-1.85
+DEN @ POR,Aaron Gordon 10+ pr + Sidy Cissoko 5+ pa + Cameron Johnson 10+ pr,3,0.6842,0.5453,1.83,1.93,1.62,-0.1156,1.006,1.50-1.65
+DEN @ POR,Toumani Camara 15+ pra + Sidy Cissoko 5+ pa + Aaron Gordon 10+ pra,3,0.739,0.5866,1.7,1.79,1.51,-0.1168,1.004,1.50-1.65
+DEN @ POR,Aaron Gordon 10+ pr + Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl,3,0.6565,0.5198,1.92,2.02,1.69,-0.1193,1.0,1.65-1.85
+DEN @ POR,Toumani Camara 15+ pra + Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl,3,0.6387,0.5134,1.95,2.05,1.71,-0.1198,1.004,1.65-1.85
