@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 DEN @ POR,Aaron Gordon 10+ pts + Sidy Cissoko 5+ pa,2,0.5482,0.4262,2.35,2.46,2.24,-0.0435,1.0,2.10-2.50
 DEN @ POR,Aaron Gordon 14+ pr + Sidy Cissoko 5+ pa,2,0.6094,0.4728,2.12,2.22,2.02,-0.0441,1.0,1.85-2.10
+DEN @ POR,Scoot Henderson 6+ ra + Sidy Cissoko 5+ pa,2,0.6124,0.4734,2.11,2.22,2.01,-0.0465,0.999,1.85-2.10
 DEN @ POR,Aaron Gordon 17+ pra + Sidy Cissoko 5+ pa,2,0.5655,0.4375,2.29,2.4,2.18,-0.0465,1.0,2.10-2.50
+DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 10+ pra,2,0.6063,0.476,2.1,2.21,2.0,-0.048,1.003,1.85-2.10
 DEN @ POR,POR +2.5 + Sidy Cissoko 5+ pa,2,0.5088,0.4419,2.26,2.38,2.15,-0.0501,1.007,2.10-2.50
-DEN @ POR,Sidy Cissoko 14+ pra + Aaron Gordon 10+ pra,2,0.5745,0.4558,2.19,2.3,2.08,-0.0522,1.004,1.85-2.10
-DEN @ POR,Aaron Gordon 14+ pr + Trevon Brazile 5+ pr,2,0.5603,0.4526,2.21,2.32,2.09,-0.0535,1.004,1.85-2.10
 DEN @ POR,Scoot Henderson 3+ ast + Aaron Gordon 5+ pa,2,0.647,0.5351,1.87,1.96,1.75,-0.065,1.001,1.65-1.85
-DEN @ POR,Scoot Henderson 6+ ra + Aaron Gordon 5+ pa,2,0.6282,0.5156,1.94,2.04,1.81,-0.0666,1.0,1.65-1.85
-DEN @ POR,DEN win + Donovan Clingan 15+ pra,2,0.5063,0.499,2.0,2.1,1.84,-0.0814,0.994,1.65-1.85
+DEN @ POR,DEN win + Donovan Clingan 15+ pra,2,0.5063,0.4992,2.0,2.1,1.84,-0.0815,0.994,1.65-1.85
 DEN @ POR,Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl + Trevon Brazile 5+ pr,3,0.663,0.5496,1.82,1.91,1.58,-0.1303,1.003,1.50-1.65
 DEN @ POR,Sidy Cissoko 5+ pa + Nikola Jokic 1+ stl + Cameron Johnson 10+ pr,3,0.6362,0.5282,1.89,1.99,1.65,-0.1307,1.003,1.50-1.65
 DEN @ POR,Aaron Gordon 5+ pa + Nikola Jokic 1+ stl + Cameron Johnson 10+ pr,3,0.6507,0.5573,1.79,1.88,1.54,-0.1414,1.001,1.50-1.65
+DEN @ POR,Nikola Jokic 1+ stl + Trevon Brazile 5+ pr + Cameron Johnson 10+ pr,3,0.5825,0.5035,1.99,2.09,1.7,-0.1429,1.002,1.65-1.85
