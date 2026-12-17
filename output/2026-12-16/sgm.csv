@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4709,0.5048,1.98,2.08,2.18,0.0997,1.015,2.10-2.50
-LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4732,0.5121,1.95,2.05,2.15,0.0995,1.019,2.10-2.50
-LAL @ MIN,MIN win + LaMelo Ball 2+ 3pm,2,0.4525,0.488,2.05,2.15,2.25,0.0993,1.017,2.10-2.50
-LAL @ MIN,MIN win + Quentin Grimes 5+ pa,2,0.4792,0.5164,1.94,2.03,2.08,0.0725,0.992,1.85-2.10
-LAL @ MIN,Walker Kessler pts under 11.5 + Quentin Grimes 5+ pa,2,0.6171,0.4819,2.07,2.18,2.07,-0.0038,0.999,1.85-2.10
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.7336,0.5412,1.85,1.94,1.78,-0.0342,0.996,1.65-1.85
-LAL @ MIN,Ayo Dosunmu 4+ ast + Quentin Grimes 10+ pra,2,0.6259,0.4757,2.1,2.21,2.02,-0.0394,1.001,1.85-2.10
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 15+ pr,2,0.7748,0.596,1.68,1.76,1.6,-0.0446,1.0,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 10+ pts,2,0.7909,0.6112,1.64,1.72,1.56,-0.0453,1.0,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.8069,0.6238,1.6,1.68,1.53,-0.0465,0.999,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.7431,0.5751,1.74,1.83,1.66,-0.0467,0.999,1.65-1.85
-LAL @ MIN,Ayo Dosunmu 4+ ast + LaMelo Ball 15+ pr,2,0.6597,0.5229,1.91,2.01,1.81,-0.0516,1.003,1.65-1.85
+LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4692,0.5116,1.95,2.05,2.19,0.1202,1.02,2.10-2.50
+LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4637,0.5033,1.99,2.09,2.22,0.1182,1.017,2.10-2.50
+LAL @ MIN,MIN win + Jaden McDaniels 10+ pts,2,0.4561,0.5037,1.99,2.08,2.22,0.1157,1.02,2.10-2.50
+LAL @ MIN,Walker Kessler pts under 11.5 + Quentin Grimes 5+ pa,2,0.6129,0.4808,2.08,2.18,2.07,-0.0063,0.998,1.85-2.10
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.7334,0.5422,1.84,1.94,1.78,-0.0323,0.998,1.65-1.85
+LAL @ MIN,Ayo Dosunmu 4+ ast + Quentin Grimes 10+ pra,2,0.6143,0.4741,2.11,2.21,2.02,-0.0428,1.003,1.85-2.10
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pa,2,0.8078,0.6243,1.6,1.68,1.53,-0.0458,1.0,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.7351,0.5742,1.74,1.83,1.66,-0.0481,1.001,1.65-1.85
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jaden McDaniels 4+ reb,2,0.714,0.5527,1.81,1.9,1.72,-0.0483,0.998,1.65-1.85
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 10+ pts,2,0.783,0.6089,1.64,1.72,1.56,-0.0489,0.999,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 10+ pts,2,0.7694,0.6019,1.66,1.74,1.58,-0.049,1.001,1.50-1.65
+LAL @ MIN,Ayo Dosunmu 18+ pts + LaMelo Ball 10+ pts,2,0.5485,0.4596,2.18,2.28,2.06,-0.0509,1.008,1.85-2.10
