@@ -1,33 +1,34 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ IND,Scoot Henderson 6+ ra + Toumani Camara 10+ pr,2,0.5582,0.4388,2.28,2.39,2.18,-0.0437,1.005,2.10-2.50
-POR @ IND,Scoot Henderson 6+ ra + Donovan Clingan 15+ pr,2,0.5355,0.4225,2.37,2.49,2.26,-0.0441,1.005,2.10-2.50
-POR @ IND,Scoot Henderson 6+ ra + Donovan Clingan 8+ reb,2,0.5098,0.4035,2.48,2.6,2.37,-0.0441,1.006,2.10-2.50
-POR @ IND,Obi Toppin pra under 17.5 + Scoot Henderson 10+ pra,2,0.6324,0.506,1.98,2.08,1.86,-0.0579,0.999,1.85-2.10
-POR @ IND,Kelly Oubre Jr. pa under 14.5 + Scoot Henderson 10+ pra,2,0.5806,0.4671,2.14,2.25,2.02,-0.0587,1.001,1.85-2.10
-POR @ IND,Obi Toppin pra under 17.5 + Toumani Camara 10+ pr,2,0.6221,0.5021,1.99,2.09,1.87,-0.0597,1.0,1.85-2.10
-POR @ IND,Obi Toppin pra under 17.5 + Donovan Clingan 6+ reb,2,0.6267,0.5089,1.97,2.06,1.84,-0.0629,0.999,1.65-1.85
-POR @ IND,Andrew Nembhard pts under 15.5 + Donovan Clingan 6+ reb,2,0.6086,0.503,1.99,2.09,1.85,-0.0704,0.998,1.65-1.85
-POR @ IND,Pascal Siakam 4+ reb + Donovan Clingan 20+ pra,2,0.6327,0.5923,1.69,1.77,1.51,-0.1051,1.003,1.50-1.65
-POR @ IND,Scoot Henderson 10+ pra + Pascal Siakam 4+ reb + Donovan Clingan 20+ pra,3,0.6079,0.5417,1.85,1.94,1.57,-0.1473,1.007,1.50-1.65
-POR @ IND,Deni Avdija 4+ reb + Pascal Siakam 4+ reb + Donovan Clingan 20+ pra,3,0.5837,0.5246,1.91,2.0,1.62,-0.15,1.007,1.50-1.65
-DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Caleb Martin 3pm under 1.5,2,0.657,0.4268,2.34,2.46,2.4,0.0239,1.002,2.10-2.50
-DAL @ PHI,Morez Johnson Jr. pr under 16.5 + Kentavious Caldwell-Pope 5+ pra,2,0.7252,0.4851,2.06,2.16,2.09,0.0156,0.999,1.85-2.10
-DAL @ PHI,Morez Johnson Jr. pra under 17.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6795,0.4558,2.19,2.3,2.22,0.0134,0.998,2.10-2.50
-DAL @ PHI,Morez Johnson Jr. pr under 16.5 + Cooper Flagg 4+ reb,2,0.722,0.4948,2.02,2.12,2.03,0.0065,0.998,1.85-2.10
-DAL @ PHI,Morez Johnson Jr. pra under 17.5 + Cooper Flagg 4+ reb,2,0.6769,0.4652,2.15,2.26,2.16,0.0047,0.998,2.10-2.50
-DAL @ PHI,Morez Johnson Jr. pr under 16.5 + Daniel Gafford 4+ reb,2,0.743,0.5134,1.95,2.05,1.96,0.0043,0.998,1.85-2.10
-DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Daniel Gafford 4+ reb,2,0.7587,0.5502,1.82,1.91,1.78,-0.0185,0.998,1.65-1.85
-DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Joel Embiid 4+ reb,2,0.7725,0.5672,1.76,1.85,1.73,-0.0204,1.0,1.65-1.85
-DAL @ PHI,Caleb Martin ast under 3.5 + Cooper Flagg 4+ reb,2,0.684,0.5307,1.88,1.98,1.8,-0.0458,1.0,1.65-1.85
-DAL @ PHI,Caleb Martin 3pm under 1.5 + Kentavious Caldwell-Pope 5+ pra,2,0.7301,0.5834,1.71,1.8,1.61,-0.0586,1.0,1.50-1.65
-DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.704,0.5707,1.75,1.84,1.64,-0.0636,0.998,1.50-1.65
-DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.726,0.5934,1.69,1.77,1.58,-0.0638,1.001,1.50-1.65
-ATL @ DEN,Trevon Brazile reb under 6.5 + Aaron Wiggins 10+ pa,2,0.8084,0.5523,1.81,1.9,1.83,0.0114,1.0,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 1+ 3pm,2,0.7823,0.5365,1.86,1.96,1.88,0.0096,0.999,1.85-2.10
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 4+ reb,2,0.827,0.5727,1.75,1.83,1.76,0.0075,1.0,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Aaron Wiggins 15+ pra,2,0.7461,0.5154,1.94,2.04,1.95,0.0075,0.999,1.85-2.10
-ATL @ DEN,Trevon Brazile reb under 6.5 + Aaron Wiggins 1+ 3pm,2,0.8207,0.5684,1.76,1.85,1.77,0.0074,1.0,1.65-1.85
-ATL @ DEN,Christian Braun pra under 20.5 + Onyeka Okongwu 1+ 3pm,2,0.6453,0.4628,2.16,2.27,2.14,-0.0115,1.0,2.10-2.50
-ATL @ DEN,Christian Braun pra under 20.5 + Aaron Wiggins 10+ pa,2,0.6648,0.4749,2.11,2.21,2.08,-0.0127,0.997,1.85-2.10
-ATL @ DEN,Christian Braun pra under 20.5 + Aaron Wiggins 15+ pra,2,0.6154,0.4444,2.25,2.36,2.22,-0.0137,0.999,2.10-2.50
-ATL @ DEN,DeMar DeRozan pts under 11.5 + Onyeka Okongwu 1+ 3pm,2,0.5953,0.4443,2.25,2.36,2.19,-0.0285,1.0,2.10-2.50
+POR @ IND,Andrew Nembhard pa under 23.5 + Scoot Henderson 15+ pra,2,0.562,0.4208,2.38,2.5,2.29,-0.0367,0.997,2.10-2.50
+POR @ IND,Andrew Nembhard pts under 15.5 + Scoot Henderson 15+ pra,2,0.5491,0.4106,2.44,2.56,2.34,-0.0393,0.994,2.10-2.50
+POR @ IND,Andrew Nembhard pra under 25.5 + Scoot Henderson 15+ pra,2,0.5282,0.3983,2.51,2.64,2.41,-0.0418,0.994,2.10-2.50
+POR @ IND,Andrew Nembhard pr under 17.5 + Scoot Henderson 10+ pra,2,0.6082,0.4661,2.15,2.25,2.05,-0.0432,0.998,1.85-2.10
+POR @ IND,Andrew Nembhard pts under 15.5 + Toumani Camara 10+ pr,2,0.6404,0.4984,2.01,2.11,1.91,-0.0466,0.999,1.85-2.10
+POR @ IND,Andrew Nembhard pr under 17.5 + Donovan Clingan 15+ pra,2,0.5957,0.4632,2.16,2.27,2.06,-0.0474,0.998,1.85-2.10
+POR @ IND,Andrew Nembhard pa under 23.5 + Donovan Clingan 6+ reb,2,0.6581,0.5141,1.95,2.04,1.85,-0.0492,0.998,1.65-1.85
+POR @ IND,Ivica Zubac ra under 13.5 + Donovan Clingan 6+ reb,2,0.609,0.5088,1.97,2.06,1.82,-0.0716,0.998,1.65-1.85
+POR @ IND,Ivica Zubac ra under 13.5 + Donovan Clingan 15+ pra,2,0.6037,0.5026,1.99,2.09,1.85,-0.0721,0.997,1.65-1.85
+POR @ IND,Sidy Cissoko 3pm under 1.5 + Scoot Henderson 10+ pra,2,0.6861,0.5756,1.74,1.82,1.61,-0.0745,1.0,1.50-1.65
+POR @ IND,Sidy Cissoko 3pm under 1.5 + Donovan Clingan 6+ reb,2,0.6768,0.5782,1.73,1.82,1.59,-0.0797,1.0,1.50-1.65
+POR @ IND,Sidy Cissoko 3pm under 1.5 + Donovan Clingan 15+ pra,2,0.671,0.5712,1.75,1.84,1.61,-0.08,0.999,1.50-1.65
+DAL @ PHI,Naji Marshall ast under 3.5 + Kentavious Caldwell-Pope 3pm under 1.5,2,0.5302,0.3895,2.57,2.7,2.49,-0.029,1.0,2.10-2.50
+DAL @ PHI,Morez Johnson Jr. pr under 16.5 + Kentavious Caldwell-Pope 5+ pra,2,0.6261,0.4629,2.16,2.27,2.1,-0.0293,0.999,1.85-2.10
+DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Caleb Martin ast under 3.5,2,0.5356,0.3988,2.51,2.63,2.43,-0.0313,1.003,2.10-2.50
+DAL @ PHI,Morez Johnson Jr. pr under 16.5 + Daniel Gafford 4+ reb,2,0.6446,0.4923,2.03,2.13,1.95,-0.0394,0.999,1.85-2.10
+DAL @ PHI,Morez Johnson Jr. pr under 16.5 + Cooper Flagg 4+ reb,2,0.6174,0.4707,2.12,2.23,2.03,-0.0426,0.995,1.85-2.10
+DAL @ PHI,Morez Johnson Jr. pr under 16.5 + VJ Edgecombe 1+ 3pm,2,0.565,0.4358,2.29,2.41,2.2,-0.043,0.999,2.10-2.50
+DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Daniel Gafford 4+ reb,2,0.668,0.5317,1.88,1.97,1.78,-0.0537,1.001,1.65-1.85
+DAL @ PHI,Morez Johnson Jr. pts under 10.5 + Daniel Gafford 4+ reb,2,0.6343,0.5098,1.96,2.06,1.84,-0.0597,0.999,1.65-1.85
+DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Joel Embiid 4+ reb,2,0.674,0.5441,1.84,1.93,1.73,-0.0603,0.999,1.65-1.85
+DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.7206,0.5938,1.68,1.77,1.57,-0.0669,1.001,1.50-1.65
+DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.6902,0.5678,1.76,1.85,1.64,-0.07,0.997,1.50-1.65
+DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Joel Embiid 4+ reb,2,0.7276,0.6081,1.64,1.73,1.52,-0.0727,0.999,1.50-1.65
+ATL @ DEN,Trevon Brazile reb under 6.5 + Dyson Daniels 10+ pr,2,0.8453,0.5746,1.74,1.83,1.77,0.0152,1.0,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Aaron Wiggins 10+ pa,2,0.8061,0.5484,1.82,1.91,1.85,0.0136,0.999,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 1+ 3pm,2,0.7811,0.5309,1.88,1.98,1.91,0.0131,0.998,1.85-2.10
+ATL @ DEN,Trevon Brazile reb under 6.5 + Jamal Murray 1+ 3pm,2,0.8072,0.5547,1.8,1.89,1.82,0.0124,1.001,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Aaron Wiggins 15+ pra,2,0.7449,0.511,1.96,2.05,1.98,0.0103,0.998,1.85-2.10
+ATL @ DEN,Christian Braun pra under 20.5 + Aaron Wiggins 10+ pa,2,0.6511,0.4748,2.11,2.21,2.07,-0.0186,1.0,1.85-2.10
+ATL @ DEN,Christian Braun pra under 20.5 + Onyeka Okongwu 1+ 3pm,2,0.6295,0.4587,2.18,2.29,2.13,-0.0211,0.997,2.10-2.50
+ATL @ DEN,Christian Braun pra under 20.5 + Aaron Wiggins 15+ pra,2,0.5998,0.4411,2.27,2.38,2.21,-0.0247,0.996,2.10-2.50
+ATL @ DEN,DeMar DeRozan pts under 11.5 + Aaron Wiggins 10+ pa,2,0.6189,0.4591,2.18,2.29,2.12,-0.0285,0.997,2.10-2.50
