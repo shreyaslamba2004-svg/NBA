@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ HOU,Amen Thompson 26+ pra + HOU win,2,0.6165,0.4974,2.01,2.11,2.02,0.0046,1.017,1.85-2.10
-MIL @ HOU,Tari Eason 9+ pts + HOU win,2,0.5909,0.4972,2.01,2.11,2.01,-0.003,1.016,1.85-2.10
-MIL @ HOU,Jabari Smith Jr. 14+ pts + HOU win,2,0.5449,0.4781,2.09,2.2,2.08,-0.0042,1.022,1.85-2.10
-MIL @ HOU,Amen Thompson 16+ pts + HOU win,2,0.5612,0.468,2.14,2.24,2.13,-0.0045,1.022,2.10-2.50
-MIL @ HOU,Kevin Durant 22+ pts + HOU win,2,0.503,0.4611,2.17,2.28,2.16,-0.0063,1.025,2.10-2.50
-MIL @ HOU,Kel'el Ware 14+ pts + Tari Eason 10+ pr,2,0.4596,0.4106,2.44,2.56,2.42,-0.0076,1.003,2.10-2.50
-MIL @ HOU,Amen Thompson 3+ ast + HOU win,2,0.6783,0.5608,1.78,1.87,1.75,-0.0182,1.008,1.65-1.85
-MIL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.6259,0.5314,1.88,1.98,1.84,-0.0237,1.013,1.65-1.85
-MIL @ HOU,Amen Thompson 3+ ast + Ryan Rollins 10+ pr,2,0.7319,0.5695,1.76,1.84,1.68,-0.043,1.002,1.65-1.85
-MIL @ HOU,HOU win + Tari Eason 10+ pr + Jabari Smith Jr. 15+ pr,3,0.6898,0.5615,1.78,1.87,1.64,-0.0799,1.012,1.50-1.65
-MIL @ HOU,HOU win + Tari Eason 10+ pr + Jabari Smith Jr. 4+ reb,3,0.6878,0.5842,1.71,1.8,1.54,-0.1027,1.002,1.50-1.65
-MIL @ HOU,HOU win + Tari Eason 10+ pr + Ryan Rollins 1+ 3pm,3,0.6972,0.5956,1.68,1.76,1.5,-0.1046,1.002,1.50-1.65
 LAL @ MIN,MIN win + LaMelo Ball 2+ 3pm,2,0.4513,0.4809,2.08,2.18,2.24,0.078,1.019,2.10-2.50
 LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4645,0.5028,1.99,2.09,2.14,0.0762,1.022,2.10-2.50
 LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4725,0.5112,1.96,2.05,2.1,0.0757,1.022,2.10-2.50
