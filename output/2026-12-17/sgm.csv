@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 10+ pra,2,0.5347,0.4188,2.39,2.51,2.29,-0.0401,1.009,2.10-2.50
+POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 10+ pra,2,0.5347,0.4191,2.39,2.51,2.29,-0.0404,1.009,2.10-2.50
 POR @ IND,POR -1.5 + Scoot Henderson 15+ pra,2,0.3414,0.4003,2.5,2.62,2.39,-0.0423,1.036,2.10-2.50
 POR @ IND,POR win + Scoot Henderson 15+ pra,2,0.3666,0.4231,2.36,2.48,2.26,-0.0441,1.034,2.10-2.50
-POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 5+ pa,2,0.5818,0.4597,2.18,2.28,2.07,-0.0461,1.006,1.85-2.10
-POR @ IND,Andrew Nembhard 7+ ast + Obi Toppin 10+ pra,2,0.5805,0.4726,2.12,2.22,2.01,-0.0513,1.009,1.85-2.10
-POR @ IND,Andrew Nembhard 10+ ra + Sidy Cissoko 5+ pr,2,0.5834,0.4647,2.15,2.26,2.03,-0.0547,1.0,1.85-2.10
-POR @ IND,Andrew Nembhard 7+ ast + Obi Toppin 5+ pa,2,0.6316,0.5188,1.93,2.02,1.82,-0.0572,1.005,1.65-1.85
-POR @ IND,Andrew Nembhard 7+ ast + Sidy Cissoko 5+ pr,2,0.6338,0.5248,1.91,2.0,1.78,-0.0649,1.0,1.65-1.85
-POR @ IND,Pascal Siakam 3+ ast + Obi Toppin 5+ pa,2,0.6659,0.5558,1.8,1.89,1.68,-0.0652,1.005,1.65-1.85
-POR @ IND,Pascal Siakam 3+ ast + Sidy Cissoko 5+ pr,2,0.6707,0.5644,1.77,1.86,1.65,-0.0694,1.003,1.50-1.65
+POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 5+ pa,2,0.5818,0.4601,2.17,2.28,2.07,-0.0463,1.006,1.85-2.10
+POR @ IND,Andrew Nembhard 7+ ast + Obi Toppin 10+ pra,2,0.5805,0.473,2.11,2.22,2.01,-0.0515,1.009,1.85-2.10
+POR @ IND,Andrew Nembhard 10+ ra + Toumani Camara 10+ pr,2,0.5765,0.4654,2.15,2.26,2.03,-0.0569,1.002,1.85-2.10
+POR @ IND,Andrew Nembhard 7+ ast + Obi Toppin 5+ pa,2,0.6316,0.5192,1.93,2.02,1.82,-0.0574,1.005,1.65-1.85
+POR @ IND,Pascal Siakam 3+ ast + Obi Toppin 5+ pa,2,0.6659,0.5563,1.8,1.89,1.68,-0.0654,1.005,1.65-1.85
+POR @ IND,Andrew Nembhard 7+ ast + Toumani Camara 10+ pr,2,0.6258,0.5251,1.9,2.0,1.78,-0.0678,1.001,1.65-1.85
 POR @ IND,Pascal Siakam 3+ ast + Toumani Camara 10+ pr,2,0.6607,0.5633,1.78,1.86,1.64,-0.0745,1.002,1.50-1.65
-POR @ IND,Scoot Henderson 15+ pra + Kelly Oubre Jr. 10+ pa + Andrew Nembhard 4+ ast,3,0.6291,0.5264,1.9,1.99,1.65,-0.1316,1.004,1.50-1.65
+POR @ IND,Sidy Cissoko 3pm under 1.5 + Donovan Clingan 6+ reb,2,0.6722,0.569,1.76,1.85,1.62,-0.0778,0.999,1.50-1.65
+POR @ IND,Pascal Siakam 3+ ast + Donovan Clingan 6+ reb,2,0.6648,0.5718,1.75,1.84,1.61,-0.0791,1.0,1.50-1.65
 DAL @ PHI,Kentavious Caldwell-Pope 7+ pa + PHI win,2,0.3778,0.3978,2.51,2.64,2.5,-0.0061,1.035,2.10-2.50
 DAL @ PHI,Kentavious Caldwell-Pope 9+ pra + PHI win,2,0.384,0.4062,2.46,2.59,2.43,-0.0119,1.029,2.10-2.50
 DAL @ PHI,DAL +7.5 + Daniel Gafford 10+ pa,2,0.5312,0.3994,2.5,2.63,2.41,-0.0355,1.029,2.10-2.50
@@ -23,14 +23,15 @@ DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniel Gafford 10+ pa,2,0.642
 DAL @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.7203,0.6069,1.65,1.73,1.52,-0.0763,0.999,1.50-1.65
 DAL @ PHI,Santi Aldama 7+ pts + Cooper Flagg 20+ pr,2,0.6024,0.5128,1.95,2.05,1.8,-0.0765,1.002,1.65-1.85
 DAL @ PHI,Daniel Gafford 22+ pra + Cooper Flagg 20+ pr,2,0.5801,0.4998,2.0,2.1,1.84,-0.0788,1.004,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pts,2,0.6787,0.4748,2.11,2.21,2.09,-0.0098,0.997,1.85-2.10
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pa,2,0.7358,0.5318,1.88,1.97,1.84,-0.0192,0.999,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 15+ pr,2,0.7124,0.5132,1.95,2.05,1.91,-0.0197,0.997,1.85-2.10
-ATL @ DEN,Trevon Brazile reb under 6.5 + Cameron Johnson 10+ pr,2,0.6902,0.5068,1.97,2.07,1.92,-0.0255,0.998,1.85-2.10
+ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pts,2,0.6787,0.4765,2.1,2.2,2.08,-0.0111,0.997,1.85-2.10
+ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pa,2,0.7358,0.5328,1.88,1.97,1.84,-0.0198,0.999,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Cameron Johnson 10+ pr,2,0.6902,0.5055,1.98,2.08,1.93,-0.0245,0.998,1.85-2.10
 ATL @ DEN,Trevon Brazile reb under 6.5 + Cameron Johnson 10+ pra,2,0.7326,0.5402,1.85,1.94,1.8,-0.0261,0.999,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Christian Braun 10+ pr,2,0.7127,0.5306,1.88,1.98,1.83,-0.0269,1.001,1.65-1.85
-ATL @ DEN,Luguentz Dort pr under 14.5 + Onyeka Okongwu 10+ pts,2,0.5479,0.4045,2.47,2.6,2.38,-0.036,0.993,2.10-2.50
-ATL @ DEN,Luguentz Dort pr under 14.5 + Onyeka Okongwu 10+ pa,2,0.5956,0.4542,2.2,2.31,2.11,-0.0426,0.997,2.10-2.50
-ATL @ DEN,Luguentz Dort pr under 14.5 + Onyeka Okongwu 15+ pr,2,0.5763,0.438,2.28,2.4,2.18,-0.0439,0.995,2.10-2.50
+ATL @ DEN,Trevon Brazile reb under 6.5 + Christian Braun 10+ pr,2,0.7127,0.531,1.88,1.98,1.83,-0.0271,1.001,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Cameron Johnson 10+ pa,2,0.656,0.4874,2.05,2.15,1.99,-0.0301,0.997,1.85-2.10
+ATL @ DEN,Luguentz Dort pr under 14.5 + Onyeka Okongwu 10+ pts,2,0.5479,0.406,2.46,2.59,2.37,-0.0373,0.993,2.10-2.50
+ATL @ DEN,Luguentz Dort pr under 14.5 + Onyeka Okongwu 10+ pa,2,0.5956,0.4551,2.2,2.31,2.1,-0.0432,0.997,2.10-2.50
+ATL @ DEN,Luguentz Dort pr under 14.5 + Cameron Johnson 10+ pr,2,0.5592,0.432,2.31,2.43,2.21,-0.0471,0.997,2.10-2.50
 ATL @ DEN,DEN win + Cameron Johnson 10+ pra,2,0.5706,0.564,1.77,1.86,1.64,-0.0734,1.01,1.50-1.65
-ATL @ DEN,DEN win + Dyson Daniels 10+ pr,2,0.5683,0.5648,1.77,1.86,1.61,-0.0897,0.994,1.50-1.65
+ATL @ DEN,DEN win + Jamal Murray 1+ 3pm,2,0.5598,0.5607,1.78,1.87,1.63,-0.0837,1.003,1.50-1.65
+ATL @ DEN,DEN win + Dyson Daniels 10+ pr,2,0.5683,0.5664,1.77,1.85,1.61,-0.0906,0.994,1.50-1.65
