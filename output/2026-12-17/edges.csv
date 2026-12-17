@@ -23,13 +23,13 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910132,ATL @ DEN,prop_fg3m,under,Luguentz Dort,1629652.0,1.5,draftkings,143.0,2.43,0.5562,1.8,0.3846,0.3846,0.1716,,0.3516,0.4251,0.033,0.0058,True,True,True,,,
 401910130,POR @ IND,prop_reb,over,Robert Williams III,1629057.0,9.5,draftkings,499.0,5.99,0.2253,4.44,0.156,0.156,0.0693,,0.3495,0.1724,0.0325,0.0016,False,True,False,,,
 401910132,ATL @ DEN,prop_pra,under,Christian Braun,1631128.0,20.5,draftkings,-112.0,1.89,0.7127,1.4,0.4937,0.4937,0.2189,,0.349,0.5454,0.0324,0.0091,True,True,True,,,
-401910131,DAL @ PHI,prop_pra,over,Jaylen Brown,1627759.0,34.5,draftkings,640.0,7.4,0.1815,5.51,0.1263,0.1263,0.0553,,0.3434,0.1393,0.0311,0.0012,False,True,False,Jaylen Brown,0.0,0.1989
 401910130,POR @ IND,prop_pts,over,Ja Morant,1629630.0,34.5,draftkings,1640.0,17.4,0.077,12.99,0.0537,0.0537,0.0232,,0.339,0.0592,0.03,0.0005,False,True,False,,,
 401910131,DAL @ PHI,prop_ast,over,Joel Embiid,203954.0,7.5,draftkings,1000.0,11.0,0.1214,8.23,0.085,0.085,0.0365,,0.3359,0.0936,0.0293,0.0007,False,True,False,Jaylen Brown,0.1699,0.1229
 401910132,ATL @ DEN,prop_pra,under,Jamal Murray,1627750.0,34.5,draftkings,-105.0,1.95,0.6826,1.46,0.4787,0.4787,0.2039,,0.3327,0.5268,0.0285,0.0075,True,True,True,,,
 401910132,ATL @ DEN,prop_pts,under,DeMar DeRozan,201942.0,11.5,draftkings,-104.0,1.96,0.679,1.47,0.4765,0.4765,0.2025,,0.3319,0.5242,0.0283,0.0074,True,True,True,,,
 401910132,ATL @ DEN,prop_pts,over,Onyeka Okongwu,1630168.0,24.5,draftkings,750.0,8.5,0.1566,6.39,0.11,0.11,0.0467,,0.3311,0.121,0.0282,0.0009,False,True,False,,,
 401910131,DAL @ PHI,prop_pa,over,Joel Embiid,203954.0,34.5,draftkings,750.0,8.5,0.1561,6.41,0.11,0.11,0.0461,,0.3266,0.1208,0.0271,0.0009,False,True,False,Jaylen Brown,0.2155,0.1482
+401910131,DAL @ PHI,prop_pra,over,Jaylen Brown,1627759.0,34.5,draftkings,630.0,7.3,0.1815,5.51,0.128,0.128,0.0535,,0.3253,0.1407,0.0268,0.0011,False,True,False,Jaylen Brown,0.0,0.1989
 401910132,ATL @ DEN,prop_pts,over,Onyeka Okongwu,1630168.0,29.5,draftkings,1920.0,20.2,0.0656,15.25,0.0463,0.0463,0.0193,,0.3242,0.0508,0.0265,0.0003,False,True,False,,,
 401910130,POR @ IND,prop_pra,over,Ja Morant,1629630.0,44.5,draftkings,1160.0,12.6,0.105,9.52,0.0742,0.0742,0.0308,,0.3229,0.0814,0.0262,0.0006,False,True,False,Jrue Holiday,0.1188,0.0743
 401910132,ATL @ DEN,prop_pra,under,Kingston Flemings,905149077.0,24.5,draftkings,-123.0,1.81,0.7292,1.37,0.5155,0.5155,0.2137,,0.322,0.5659,0.026,0.008,True,True,True,,,
@@ -44,6 +44,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910132,ATL @ DEN,prop_pa,under,Kingston Flemings,905149077.0,20.5,draftkings,-128.0,1.78,0.7267,1.38,0.5247,0.5247,0.2021,,0.2945,0.5724,0.0195,0.0062,True,True,True,,,
 401910132,ATL @ DEN,prop_pa,over,Onyeka Okongwu,1630168.0,24.5,draftkings,364.0,4.64,0.2785,3.59,0.2014,0.2014,0.077,,0.292,0.2196,0.0189,0.0013,False,True,False,,,
 401910132,ATL @ DEN,prop_pr,under,Nikola Jokic,203999.0,37.5,draftkings,-116.0,1.86,0.6898,1.45,0.5019,0.5019,0.1879,,0.2845,0.5463,0.0172,0.005,True,True,True,,,
+401910131,DAL @ PHI,prop_pra,under,Morez Johnson Jr.,1642358.0,18.5,draftkings,-111.0,1.9,0.6727,1.49,0.4917,0.4917,0.181,,0.2787,0.5344,0.0158,0.0044,True,True,True,Kyrie Irving,0.5311,0.7376
 401910132,ATL @ DEN,prop_pts,under,Jamal Murray,1627750.0,24.5,draftkings,-107.0,1.93,0.6607,1.51,0.4831,0.4831,0.1776,,0.2783,0.525,0.0157,0.0042,True,True,True,,,
 401910132,ATL @ DEN,prop_ast,over,Nikola Jokic,203999.0,14.5,draftkings,1160.0,12.6,0.1012,9.88,0.0742,0.0742,0.027,,0.275,0.0805,0.0149,0.0003,False,False,False,,,
 401910132,ATL @ DEN,prop_ra,under,Jamal Murray,1627750.0,9.5,draftkings,108.0,2.08,0.6084,1.64,0.4503,0.4503,0.1581,6.75,0.2655,0.4877,0.0143,0.0033,True,True,True,,,
@@ -53,7 +54,6 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910130,POR @ IND,prop_reb,over,Robert Williams III,1629057.0,8.5,draftkings,322.0,4.22,0.2986,3.35,0.2215,0.2215,0.0771,,0.2601,0.2397,0.0114,0.0009,False,False,False,,,
 401910132,ATL @ DEN,prop_pts,under,Luguentz Dort,1629652.0,11.5,draftkings,-112.0,1.89,0.6656,1.5,0.4937,0.4937,0.1719,,0.26,0.5343,0.0114,0.0032,True,True,True,,,
 401910132,ATL @ DEN,prop_fg3m,under,Kingston Flemings,905149077.0,0.5,draftkings,118.0,2.18,0.5776,1.73,0.4287,0.4287,0.1489,,0.2591,0.4638,0.0112,0.0024,False,False,True,,,
-401910131,DAL @ PHI,prop_pra,under,Morez Johnson Jr.,1642358.0,18.5,draftkings,-115.0,1.87,0.6727,1.49,0.4999,0.4999,0.1728,,0.2577,0.5407,0.0108,0.0031,True,True,True,Kyrie Irving,0.5311,0.7376
 401910132,ATL @ DEN,prop_reb,under,Nikola Jokic,203999.0,12.5,draftkings,-130.0,1.77,0.7085,1.41,0.5282,0.5282,0.1802,,0.2534,0.5708,0.0098,0.0032,True,True,True,,,
 401910132,ATL @ DEN,prop_pa,under,Christian Braun,1631128.0,15.5,draftkings,-117.0,1.85,0.6727,1.49,0.5039,0.5039,0.1688,,0.2477,0.5437,0.0085,0.0025,True,True,True,,,
 401910130,POR @ IND,prop_pr,over,Robert Williams III,1629057.0,19.5,draftkings,920.0,10.2,0.1219,8.2,0.0916,0.0916,0.0303,,0.2434,0.0988,0.0075,0.0002,False,True,False,,,
@@ -61,15 +61,16 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910132,ATL @ DEN,prop_pr,under,Luguentz Dort,1629652.0,15.5,draftkings,-126.0,1.79,0.6918,1.45,0.521,0.521,0.1707,,0.2408,0.5613,0.0068,0.0022,True,True,True,,,
 401910131,DAL @ PHI,prop_pts,over,Joel Embiid,203954.0,29.5,draftkings,730.0,8.3,0.1485,6.73,0.1126,0.1126,0.0359,,0.2329,0.1211,0.005,0.0002,False,True,False,Jaylen Brown,0.1983,0.1419
 401910132,ATL @ DEN,prop_pts,under,Christian Braun,1631128.0,12.5,draftkings,-106.0,1.94,0.634,1.58,0.4809,0.4809,0.1531,,0.232,0.517,0.0048,0.0013,True,True,True,,,
-401910130,POR @ IND,prop_pra,over,Scoot Henderson,1630703.0,34.5,draftkings,1700.0,18.0,0.0684,14.62,0.0519,0.0519,0.0165,,0.231,0.0558,0.0045,0.0001,False,True,False,,,
 401910130,POR @ IND,prop_ra,over,Scoot Henderson,1630703.0,5.5,draftkings,108.0,2.08,0.5885,1.7,0.4503,0.4503,0.1382,6.75,0.2241,0.483,0.0045,0.0011,False,True,True,Jrue Holiday,0.6062,0.5165
+401910130,POR @ IND,prop_pra,over,Scoot Henderson,1630703.0,34.5,draftkings,1700.0,18.0,0.0684,14.62,0.0519,0.0519,0.0165,,0.231,0.0558,0.0045,0.0001,False,True,False,,,
 401910130,POR @ IND,prop_pra,over,Ja Morant,1629630.0,49.5,draftkings,2200.0,23.0,0.0535,18.7,0.0406,0.0406,0.0128,,0.2301,0.0437,0.0043,0.0,False,True,False,,,
-401910131,DAL @ PHI,prop_pa,over,Jaylen Brown,1627759.0,24.5,draftkings,295.0,3.95,0.3113,3.21,0.2366,0.2366,0.0747,,0.2295,0.2542,0.0042,0.0004,False,True,False,Jaylen Brown,0.0,0.3279
 401910131,DAL @ PHI,moneyline,DAL,,,,sportsbet,260.0,3.6,0.4116,2.43,0.2667,0.2788,0.1328,4.14,0.4819,0.2788,0.0038,0.0004,False,True,True,Jaylen Brown,0.448,0.3869
 401910132,ATL @ DEN,prop_ast,over,Nikola Jokic,203999.0,15.5,draftkings,1760.0,18.6,0.0659,15.17,0.0502,0.0502,0.0157,,0.2259,0.0539,0.0033,0.0,False,True,False,,,
 401910132,ATL @ DEN,prop_pts,under,Nikola Jokic,203999.0,24.5,draftkings,-104.0,1.96,0.624,1.6,0.4765,0.4765,0.1476,,0.224,0.5113,0.0029,0.0008,False,True,True,,,
 401910130,POR @ IND,prop_pts,under,Andrew Nembhard,1629614.0,15.5,draftkings,-127.0,1.79,0.6839,1.46,0.5229,0.5229,0.1611,,0.2225,0.5609,0.0025,0.0008,True,True,True,Tyrese Haliburton,0.6181,0.715
 401910131,DAL @ PHI,prop_ast,over,Tyrese Maxey,1630178.0,8.5,draftkings,920.0,10.2,0.1198,8.34,0.0916,0.0916,0.0282,,0.2224,0.0983,0.0025,0.0001,False,False,False,Jaylen Brown,0.159,0.1116
+401910131,DAL @ PHI,prop_pra,over,Jaylen Brown,1627759.0,44.5,draftkings,2600.0,27.0,0.0451,22.18,0.0346,0.0346,0.0105,,0.2175,0.0371,0.0013,0.0,False,True,False,Jaylen Brown,0.0,0.048
+401910131,DAL @ PHI,prop_pa,over,Jaylen Brown,1627759.0,24.5,draftkings,291.0,3.91,0.3113,3.21,0.239,0.239,0.0722,,0.2171,0.2561,0.0012,0.0001,False,True,False,Jaylen Brown,0.0,0.3279
 401910130,POR @ IND,prop_pa,under,Andrew Nembhard,1629614.0,22.5,draftkings,-116.0,1.86,0.6531,1.53,0.5019,0.5019,0.1512,,0.216,0.5376,0.001,0.0003,True,True,True,Tyrese Haliburton,0.5565,0.6949
 401910132,ATL @ DEN,prop_reb,under,Jamal Murray,1627750.0,4.5,draftkings,-124.0,1.81,0.673,1.49,0.5174,0.5174,0.1557,,0.2158,0.5541,0.0009,0.0003,True,True,True,,,
 401910131,DAL @ PHI,prop_ast,over,VJ Edgecombe,1642845.0,8.5,draftkings,1660.0,17.6,0.069,14.49,0.0531,0.0531,0.0159,,0.2149,0.0569,0.0007,0.0,False,False,False,,,
