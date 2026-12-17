@@ -59,7 +59,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910131,DAL,1642843,Cooper Flagg,,,1.0,,,
 401910131,DAL,1629655,Daniel Gafford,,,1.0,,,
 401910131,DAL,1641724,Jett Howard,Out,Howard (calf) is available for Saturday's game against the Spurs.,0.0,Howard (calf) is available for Saturday's game against the Spurs.,,
-401910131,DAL,202681,Kyrie Irving,Day-To-Day,,0.7,,,
+401910131,DAL,202681,Kyrie Irving,Day-To-Day,"Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",0.7,"Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",,
 401910131,DAL,1642358,Morez Johnson Jr.,,,1.0,,,
 401910131,DAL,905106040,Tobi Lawal,Out,Lawal (ankle) has been ruled out for Wednesday's game against the Nets.,0.0,Lawal (ankle) has been ruled out for Wednesday's game against the Nets.,,
 401910131,DAL,1641726,Dereck Lively II,Out,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,0.0,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,
