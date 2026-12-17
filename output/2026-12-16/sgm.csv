@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ HOU,Brayden Burries pts under 13.5 + HOU win,2,0.5012,0.4509,2.22,2.33,2.19,-0.0147,1.025,2.10-2.50
-MIL @ HOU,Fred VanVleet 11+ pts + HOU win,2,0.51,0.4692,2.13,2.24,2.09,-0.0188,1.02,1.85-2.10
-MIL @ HOU,Amen Thompson 19+ pa + HOU win,2,0.5488,0.4785,2.09,2.19,2.03,-0.0264,1.019,1.85-2.10
-MIL @ HOU,Jabari Smith Jr. 2+ ast + HOU win,2,0.5022,0.4267,2.34,2.46,2.27,-0.0303,1.009,2.10-2.50
-MIL @ HOU,Amen Thompson 3+ ast + HOU win,2,0.656,0.553,1.81,1.9,1.75,-0.032,1.009,1.65-1.85
-MIL @ HOU,Amen Thompson 26+ pra + HOU win,2,0.545,0.4784,2.09,2.19,2.02,-0.0337,1.016,1.85-2.10
-MIL @ HOU,Amen Thompson 11+ ra + HOU win,2,0.487,0.4183,2.39,2.51,2.31,-0.0355,1.008,2.10-2.50
-MIL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.6108,0.5318,1.88,1.97,1.81,-0.0373,1.01,1.65-1.85
-MIL @ HOU,Amen Thompson 3+ ast + Ryan Rollins 10+ pa,2,0.7166,0.5693,1.76,1.84,1.65,-0.0587,1.001,1.65-1.85
-MIL @ HOU,Tari Eason 10+ pr + Fred VanVleet 15+ pra,2,0.6906,0.5998,1.67,1.75,1.53,-0.0817,1.004,1.50-1.65
-MIL @ HOU,HOU win + Fred VanVleet 15+ pra + Ryan Rollins 1+ 3pm,3,0.6427,0.5669,1.76,1.85,1.57,-0.1084,1.009,1.50-1.65
-MIL @ HOU,HOU win + Fred VanVleet 15+ pra + Kel'el Ware 6+ reb,3,0.6392,0.57,1.75,1.84,1.56,-0.1095,1.011,1.50-1.65
-LAL @ MIN,MIN win + LaMelo Ball 2+ 3pm,2,0.4513,0.4817,2.08,2.18,2.24,0.0774,1.019,2.10-2.50
-LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4725,0.5101,1.96,2.06,2.11,0.0765,1.022,2.10-2.50
-LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4645,0.5043,1.98,2.08,2.13,0.0752,1.022,2.10-2.50
-LAL @ MIN,MIN win + LaMelo Ball 10+ pts,2,0.4788,0.5163,1.94,2.03,2.08,0.0746,1.019,1.85-2.10
-LAL @ MIN,MIN win + Quentin Grimes 5+ pa,2,0.4887,0.514,1.95,2.04,2.05,0.0558,0.993,1.85-2.10
-LAL @ MIN,Quentin Grimes 14+ pra + LaMelo Ball 2+ 3pm,2,0.5862,0.4581,2.18,2.29,2.08,-0.0465,1.003,1.85-2.10
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.7288,0.5721,1.75,1.84,1.66,-0.0509,1.0,1.65-1.85
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 10+ pts,2,0.7736,0.6137,1.63,1.71,1.54,-0.0528,1.001,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 10+ pts,2,0.7617,0.6048,1.65,1.74,1.57,-0.0534,1.001,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.7427,0.587,1.7,1.79,1.61,-0.0538,0.999,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jonathan Kuminga 4+ reb,2,0.6558,0.5303,1.89,1.98,1.77,-0.0627,0.997,1.65-1.85
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm + Ayo Dosunmu 10+ pts,3,0.6682,0.4995,2.0,2.1,1.81,-0.0959,1.004,1.65-1.85
+MIL @ HOU,Amen Thompson 26+ pra + HOU win,2,0.6165,0.4974,2.01,2.11,2.02,0.0046,1.017,1.85-2.10
+MIL @ HOU,Tari Eason 9+ pts + HOU win,2,0.5909,0.4972,2.01,2.11,2.01,-0.003,1.016,1.85-2.10
+MIL @ HOU,Jabari Smith Jr. 14+ pts + HOU win,2,0.5449,0.4781,2.09,2.2,2.08,-0.0042,1.022,1.85-2.10
+MIL @ HOU,Amen Thompson 16+ pts + HOU win,2,0.5612,0.468,2.14,2.24,2.13,-0.0045,1.022,2.10-2.50
+MIL @ HOU,Kevin Durant 22+ pts + HOU win,2,0.503,0.4611,2.17,2.28,2.16,-0.0063,1.025,2.10-2.50
+MIL @ HOU,Kel'el Ware 14+ pts + Tari Eason 10+ pr,2,0.4596,0.4106,2.44,2.56,2.42,-0.0076,1.003,2.10-2.50
+MIL @ HOU,Amen Thompson 3+ ast + HOU win,2,0.6783,0.5608,1.78,1.87,1.75,-0.0182,1.008,1.65-1.85
+MIL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.6259,0.5314,1.88,1.98,1.84,-0.0237,1.013,1.65-1.85
+MIL @ HOU,Amen Thompson 3+ ast + Ryan Rollins 10+ pr,2,0.7319,0.5695,1.76,1.84,1.68,-0.043,1.002,1.65-1.85
+MIL @ HOU,HOU win + Tari Eason 10+ pr + Jabari Smith Jr. 15+ pr,3,0.6898,0.5615,1.78,1.87,1.64,-0.0799,1.012,1.50-1.65
+MIL @ HOU,HOU win + Tari Eason 10+ pr + Jabari Smith Jr. 4+ reb,3,0.6878,0.5842,1.71,1.8,1.54,-0.1027,1.002,1.50-1.65
+MIL @ HOU,HOU win + Tari Eason 10+ pr + Ryan Rollins 1+ 3pm,3,0.6972,0.5956,1.68,1.76,1.5,-0.1046,1.002,1.50-1.65
+LAL @ MIN,MIN win + LaMelo Ball 2+ 3pm,2,0.4513,0.4809,2.08,2.18,2.24,0.078,1.019,2.10-2.50
+LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4645,0.5028,1.99,2.09,2.14,0.0762,1.022,2.10-2.50
+LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4725,0.5112,1.96,2.05,2.1,0.0757,1.022,2.10-2.50
+LAL @ MIN,MIN win + LaMelo Ball 10+ pts,2,0.4788,0.5159,1.94,2.04,2.08,0.0748,1.019,1.85-2.10
+LAL @ MIN,MIN win + Quentin Grimes 5+ pa,2,0.4887,0.5175,1.93,2.03,2.04,0.0534,0.993,1.85-2.10
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.7355,0.5457,1.83,1.92,1.77,-0.0337,0.999,1.65-1.85
+LAL @ MIN,Walker Kessler pts under 11.5 + Quentin Grimes 5+ pa,2,0.6079,0.4685,2.13,2.24,2.04,-0.0464,0.998,1.85-2.10
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.7288,0.5712,1.75,1.84,1.66,-0.0504,1.0,1.65-1.85
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 10+ pts,2,0.7736,0.6131,1.63,1.71,1.55,-0.0526,1.001,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 10+ pts,2,0.7617,0.6061,1.65,1.73,1.56,-0.0541,1.001,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.7427,0.5876,1.7,1.79,1.61,-0.0541,0.999,1.50-1.65
+LAL @ MIN,Ayo Dosunmu 4+ ast + Quentin Grimes 5+ pa,2,0.6073,0.508,1.97,2.07,1.83,-0.0696,0.998,1.65-1.85
