@@ -35,36 +35,36 @@ NYK @ NOP,Saddiq Bey 10+ pra + Landry Shamet 10+ pra + Herbert Jones 5+ pra,3,0.
 SAC @ OKC,Darius Acuff Jr. pa under 29.5 + OKC win,2,0.5668,0.4686,2.13,2.24,2.21,0.0357,1.036,2.10-2.50
 SAC @ OKC,Keegan Murray pts under 11.5 + OKC win,2,0.521,0.454,2.2,2.31,2.27,0.0323,1.031,2.10-2.50
 SAC @ OKC,Darius Acuff Jr. pra under 33.5 + OKC win,2,0.575,0.4791,2.09,2.19,2.15,0.0316,1.035,2.10-2.50
-SAC @ OKC,Darius Acuff Jr. pts under 23.5 + OKC win,2,0.5695,0.4902,2.04,2.14,2.09,0.0267,1.031,1.85-2.10
-SAC @ OKC,Keegan Murray pra under 19.5 + OKC win,2,0.5676,0.4912,2.04,2.14,2.05,0.0064,1.026,1.85-2.10
-SAC @ OKC,Keegan Murray pr under 17.5 + OKC win,2,0.5478,0.4782,2.09,2.2,2.09,0.0015,1.025,1.85-2.10
-SAC @ OKC,Shai Gilgeous-Alexander 4+ ast + Alex Caruso 1+ 3pm,2,0.699,0.6077,1.65,1.73,1.51,-0.082,1.004,1.50-1.65
-SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Alex Caruso 10+ pr,3,0.5722,0.5311,1.88,1.98,1.71,-0.0914,1.021,1.65-1.85
-SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Alex Caruso 1+ 3pm,3,0.5682,0.5263,1.9,2.0,1.73,-0.0919,1.02,1.65-1.85
-SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Jared McCain 1+ 3pm,3,0.6362,0.5919,1.69,1.77,1.52,-0.0999,1.012,1.50-1.65
-SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Aday Mara 1+ blk,3,0.5819,0.5416,1.85,1.94,1.65,-0.1058,1.005,1.65-1.85
-SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Zach LaVine 1+ 3pm,3,0.6003,0.5707,1.75,1.84,1.55,-0.1136,1.003,1.50-1.65
-MIL @ HOU,Amen Thompson 19+ pa + HOU win,2,0.6046,0.4662,2.15,2.25,2.19,0.0188,1.019,2.10-2.50
-MIL @ HOU,Amen Thompson 25+ pra + HOU win,2,0.6505,0.4992,2.0,2.1,2.03,0.0158,1.014,1.85-2.10
-MIL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.6259,0.488,2.05,2.15,2.07,0.0123,1.013,1.85-2.10
-MIL @ HOU,Amen Thompson 22+ pr + HOU win,2,0.613,0.4757,2.1,2.21,2.13,0.0118,1.012,2.10-2.50
-MIL @ HOU,Kevin Durant 4+ ast + Amen Thompson 20+ pra,2,0.6421,0.4378,2.28,2.4,2.31,0.0102,1.005,2.10-2.50
-MIL @ HOU,Amen Thompson 15+ pts + HOU win,2,0.6085,0.4856,2.06,2.16,2.07,0.0034,1.018,1.85-2.10
-MIL @ HOU,Amen Thompson 20+ pra + HOU win + Ryan Rollins 10+ pts,3,0.6576,0.5252,1.9,2.0,1.74,-0.0846,1.0,1.65-1.85
-MIL @ HOU,HOU win + Amen Thompson 10+ pts + Ryan Rollins 10+ pts,3,0.6613,0.5479,1.83,1.92,1.64,-0.099,0.998,1.50-1.65
-MIL @ HOU,Amen Thompson 20+ pra + Ryan Rollins 10+ pts + Kevin Durant 15+ pts,3,0.6467,0.4985,2.01,2.11,1.79,-0.1054,1.005,1.65-1.85
-MIL @ HOU,Amen Thompson 20+ pra + Ryan Rollins 10+ pts + Kel'el Ware 6+ reb,3,0.6628,0.5103,1.96,2.06,1.75,-0.1055,1.005,1.65-1.85
-MIL @ HOU,HOU win + Ryan Rollins 10+ pts + Kevin Durant 15+ pts,3,0.6251,0.5511,1.81,1.91,1.61,-0.111,1.005,1.50-1.65
-MIL @ HOU,HOU win + Ryan Rollins 10+ pts + Amen Thompson 4+ reb,3,0.6686,0.5716,1.75,1.84,1.54,-0.1172,0.988,1.50-1.65
-LAL @ MIN,MIN win + LaMelo Ball 2+ 3pm,2,0.4513,0.4839,2.07,2.17,2.18,0.0571,1.019,2.10-2.50
-LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4725,0.5123,1.95,2.05,2.06,0.0563,1.022,1.85-2.10
-LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4645,0.5057,1.98,2.08,2.09,0.0555,1.022,1.85-2.10
-LAL @ MIN,MIN win + Luka Doncic 1+ stl,2,0.4149,0.4274,2.34,2.46,2.47,0.0542,1.002,2.10-2.50
-LAL @ MIN,MIN win + LaMelo Ball 10+ pts,2,0.4788,0.5196,1.92,2.02,2.03,0.0536,1.019,1.85-2.10
-LAL @ MIN,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4558,0.4907,2.04,2.14,2.13,0.0452,1.009,2.10-2.50
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.7288,0.5702,1.75,1.84,1.67,-0.0495,1.0,1.65-1.85
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7611,0.5979,1.67,1.76,1.59,-0.051,1.0,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.7427,0.5836,1.71,1.8,1.63,-0.0516,0.999,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 10+ pts,2,0.7617,0.6026,1.66,1.74,1.57,-0.0518,1.001,1.50-1.65
-LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jonathan Kuminga 4+ reb,2,0.6558,0.5259,1.9,2.0,1.79,-0.0598,0.997,1.65-1.85
-LAL @ MIN,Austin Reaves ast under 5.5 + Ayo Dosunmu 1+ 3pm,2,0.5962,0.503,1.99,2.09,1.84,-0.0751,1.001,1.65-1.85
+SAC @ OKC,Darius Acuff Jr. pts under 23.5 + OKC win,2,0.5695,0.4899,2.04,2.14,2.09,0.0262,1.031,1.85-2.10
+SAC @ OKC,De'Andre Hunter pts under 14.5 + OKC win,2,0.5268,0.477,2.1,2.2,2.09,-0.001,1.033,1.85-2.10
+SAC @ OKC,Keegan Murray pr under 17.5 + OKC win,2,0.5478,0.4844,2.06,2.17,2.06,-0.0038,1.025,1.85-2.10
+SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Alex Caruso 1+ 3pm,3,0.5682,0.5276,1.9,1.99,1.72,-0.0927,1.02,1.65-1.85
+SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Alex Caruso 10+ pr,3,0.5722,0.5354,1.87,1.96,1.69,-0.094,1.021,1.65-1.85
+SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Jared McCain 1+ 3pm,3,0.6362,0.5934,1.69,1.77,1.52,-0.1008,1.012,1.50-1.65
+SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Aday Mara 1+ blk,3,0.5819,0.5429,1.84,1.93,1.65,-0.1067,1.005,1.50-1.65
+SAC @ OKC,OKC win + Shai Gilgeous-Alexander 4+ ast + Zach LaVine 1+ 3pm,3,0.6003,0.5721,1.75,1.84,1.55,-0.1145,1.003,1.50-1.65
+SAC @ OKC,Shai Gilgeous-Alexander 4+ ast + Alex Caruso 1+ 3pm + Aday Mara 1+ blk,3,0.5983,0.4988,2.0,2.11,1.74,-0.1319,1.003,1.65-1.85
+MIL @ HOU,Jabari Smith Jr. 14+ pts + HOU win,2,0.5449,0.4781,2.09,2.2,2.21,0.0549,1.022,2.10-2.50
+MIL @ HOU,Amen Thompson 16+ pts + HOU win,2,0.5612,0.4673,2.14,2.25,2.23,0.0412,1.022,2.10-2.50
+MIL @ HOU,Jabari Smith Jr. 14+ pts + Tari Eason 10+ pr,2,0.5515,0.4318,2.32,2.43,2.41,0.0386,1.007,2.10-2.50
+MIL @ HOU,Amen Thompson 26+ pra + HOU win,2,0.6165,0.4815,2.08,2.18,2.1,0.0111,1.017,1.85-2.10
+MIL @ HOU,Jabari Smith Jr. 20+ pr + HOU win,2,0.5725,0.4746,2.11,2.21,2.08,-0.0114,1.017,1.85-2.10
+MIL @ HOU,Amen Thompson 3+ ast + HOU win,2,0.6783,0.56,1.79,1.88,1.75,-0.0197,1.008,1.65-1.85
+MIL @ HOU,Amen Thompson 10+ ra + HOU win,2,0.6279,0.5189,1.93,2.02,1.89,-0.0205,1.007,1.85-2.10
+MIL @ HOU,Amen Thompson 3+ ast + Tyler Herro 20+ pra,2,0.7025,0.5436,1.84,1.93,1.76,-0.0429,1.002,1.65-1.85
+MIL @ HOU,Amen Thompson 3+ ast + Ryan Rollins 1+ 3pm,2,0.6909,0.5395,1.85,1.95,1.77,-0.0462,1.002,1.65-1.85
+MIL @ HOU,HOU win + Tari Eason 10+ pr + Tyler Herro 20+ pra,3,0.7074,0.5931,1.69,1.77,1.52,-0.1007,1.0,1.50-1.65
+MIL @ HOU,HOU win + Jabari Smith Jr. 15+ pr + Tyler Herro 20+ pra,3,0.6913,0.5821,1.72,1.8,1.54,-0.1017,1.0,1.50-1.65
+MIL @ HOU,HOU win + Tari Eason 10+ pr + Ryan Rollins 1+ 3pm,3,0.6972,0.59,1.69,1.78,1.52,-0.1018,1.002,1.50-1.65
+LAL @ MIN,MIN win + LaMelo Ball 2+ 3pm,2,0.4513,0.4831,2.07,2.17,2.19,0.0576,1.019,2.10-2.50
+LAL @ MIN,MIN win + LaMelo Ball 15+ pr,2,0.4645,0.5032,1.99,2.09,2.1,0.0573,1.022,2.10-2.50
+LAL @ MIN,MIN win + Ayo Dosunmu 10+ pts,2,0.4725,0.5112,1.96,2.05,2.07,0.057,1.022,1.85-2.10
+LAL @ MIN,MIN win + LaMelo Ball 10+ pts,2,0.4788,0.5171,1.93,2.03,2.04,0.0553,1.019,1.85-2.10
+LAL @ MIN,MIN win + Jonathan Kuminga 15+ pra,2,0.4607,0.5069,1.97,2.07,2.08,0.0529,1.023,1.85-2.10
+LAL @ MIN,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4558,0.4897,2.04,2.14,2.14,0.0459,1.009,2.10-2.50
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.7288,0.5738,1.74,1.83,1.65,-0.0519,1.0,1.65-1.85
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 10+ pts,2,0.7736,0.6146,1.63,1.71,1.54,-0.0533,1.001,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 1+ 3pm,2,0.7427,0.587,1.7,1.79,1.61,-0.0538,0.999,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Ayo Dosunmu 10+ pts,2,0.7617,0.6061,1.65,1.73,1.56,-0.0541,1.001,1.50-1.65
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jonathan Kuminga 4+ reb,2,0.6558,0.5297,1.89,1.98,1.77,-0.0624,0.997,1.65-1.85
+LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm + Ayo Dosunmu 10+ pts,3,0.6682,0.5022,1.99,2.09,1.8,-0.0976,1.004,1.65-1.85
