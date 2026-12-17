@@ -1,6 +1,6 @@
 # NBA model · Thu 17 Dec 2026 (US date)
 
-Updated **Fri 18 Dec, 10:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-17/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 18 Dec, 10:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-17/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -45,7 +45,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | POR @ IND | Fri 18 Dec 11:00 | 112.7–115.5 | POR 42% | 2.39 / 1.72 | IND -3.5 | 227.5 | IND +1.5 covers 61%; o227.5 51% |
-| DAL @ PHI | Fri 18 Dec 11:00 | 110.2–114.8 | DAL 37% | 2.72 / 1.58 | PHI -4.5 | 224.5 | PHI -8.5 covers 39%; o225.5 49% |
+| DAL @ PHI | Fri 18 Dec 11:00 | 110.2–114.8 | DAL 37% | 2.72 / 1.58 | PHI -4.5 | 224.5 | PHI -7.5 covers 42%; o226.5 46% |
 | ATL @ DEN | Fri 18 Dec 13:00 | 115.9–119.3 | ATL 41% | 2.45 / 1.69 | DEN -3.5 | 235.5 | DEN -4.5 covers 48%; o234.5 51% |
 
 ### POR @ IND
