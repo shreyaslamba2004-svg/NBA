@@ -1,16 +1,15 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ IND,Obi Toppin pra under 17.5 + Scoot Henderson 10+ pra,2,0.6324,0.4821,2.07,2.18,1.99,-0.0396,0.999,1.85-2.10
-POR @ IND,Obi Toppin pra under 17.5 + Toumani Camara 10+ pr,2,0.6221,0.4764,2.1,2.2,2.02,-0.0401,1.0,1.85-2.10
-POR @ IND,Scoot Henderson 3+ ast + Donovan Clingan 15+ pr,2,0.5447,0.4283,2.33,2.45,2.24,-0.0408,1.005,2.10-2.50
-POR @ IND,Scoot Henderson 3+ ast + Donovan Clingan 8+ reb,2,0.5193,0.4115,2.43,2.55,2.33,-0.0409,1.008,2.10-2.50
-POR @ IND,Obi Toppin pra under 17.5 + Donovan Clingan 15+ pra,2,0.6229,0.4801,2.08,2.19,2.0,-0.0419,1.001,1.85-2.10
-POR @ IND,Scoot Henderson 6+ ra + Toumani Camara 10+ pr,2,0.5582,0.4364,2.29,2.41,2.2,-0.0419,1.005,2.10-2.50
-POR @ IND,Kelly Oubre Jr. pts under 13.5 + Donovan Clingan 6+ reb,2,0.5941,0.5003,2.0,2.1,1.85,-0.0754,1.0,1.65-1.85
-POR @ IND,Obi Toppin 3pm under 1.5 + Donovan Clingan 15+ pra,2,0.6366,0.5432,1.84,1.93,1.7,-0.0771,1.003,1.65-1.85
-POR @ IND,Obi Toppin 3pm under 1.5 + Donovan Clingan 15+ pr,2,0.6095,0.5197,1.92,2.02,1.78,-0.0772,1.002,1.65-1.85
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Scoot Henderson 10+ pra,2,0.6783,0.574,1.74,1.83,1.6,-0.0791,0.998,1.50-1.65
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Toumani Camara 10+ pr,2,0.6657,0.5658,1.77,1.86,1.62,-0.0816,0.997,1.50-1.65
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Donovan Clingan 15+ pra,2,0.6673,0.5708,1.75,1.84,1.61,-0.0824,0.998,1.50-1.65
+POR @ IND,Scoot Henderson 6+ ra + Toumani Camara 10+ pr,2,0.5582,0.4367,2.29,2.4,2.19,-0.0422,1.005,2.10-2.50
+POR @ IND,Scoot Henderson 6+ ra + Donovan Clingan 15+ pr,2,0.5355,0.4221,2.37,2.49,2.27,-0.0437,1.005,2.10-2.50
+POR @ IND,Scoot Henderson 6+ ra + Donovan Clingan 8+ reb,2,0.5098,0.404,2.48,2.6,2.36,-0.0445,1.006,2.10-2.50
+POR @ IND,Obi Toppin pra under 17.5 + Scoot Henderson 10+ pra,2,0.6324,0.4955,2.02,2.12,1.92,-0.0502,0.999,1.85-2.10
+POR @ IND,Obi Toppin pra under 17.5 + Toumani Camara 10+ pr,2,0.6221,0.4893,2.04,2.15,1.94,-0.0505,1.0,1.85-2.10
+POR @ IND,Obi Toppin pra under 17.5 + Donovan Clingan 15+ pra,2,0.6229,0.4941,2.02,2.13,1.92,-0.0528,1.001,1.85-2.10
+POR @ IND,Kelly Oubre Jr. pts under 13.5 + Donovan Clingan 6+ reb,2,0.5941,0.501,2.0,2.1,1.84,-0.0758,1.0,1.65-1.85
+POR @ IND,Obi Toppin 3pm under 1.5 + Scoot Henderson 10+ pra,2,0.6447,0.5439,1.84,1.93,1.7,-0.0771,0.999,1.65-1.85
+POR @ IND,Obi Toppin 3pm under 1.5 + Donovan Clingan 15+ pra,2,0.6366,0.5438,1.84,1.93,1.7,-0.0773,1.003,1.65-1.85
+POR @ IND,Pascal Siakam 4+ reb + Donovan Clingan 20+ pra,2,0.6327,0.5953,1.68,1.76,1.5,-0.1066,1.003,1.50-1.65
+POR @ IND,Scoot Henderson 10+ pra + Pascal Siakam 4+ reb + Donovan Clingan 20+ pra,3,0.6079,0.5446,1.84,1.93,1.56,-0.1488,1.007,1.50-1.65
 DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Caleb Martin 3pm under 1.5,2,0.6884,0.4337,2.31,2.42,2.4,0.0405,1.005,2.10-2.50
 DAL @ PHI,Naji Marshall ast under 3.5 + Caleb Martin 3pm under 1.5,2,0.6171,0.411,2.43,2.55,2.47,0.0155,1.006,2.10-2.50
 DAL @ PHI,Morez Johnson Jr. reb under 6.5 + Kentavious Caldwell-Pope 5+ pra,2,0.7612,0.5269,1.9,1.99,1.9,-0.0012,0.998,1.85-2.10
