@@ -1,6 +1,6 @@
 # NBA model · Thu 17 Dec 2026 (US date)
 
-Updated **Fri 18 Dec, 08:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-17/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 18 Dec, 09:03 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-17/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -43,7 +43,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | POR @ IND | Fri 18 Dec 11:00 | 112.3–114.3 | POR 44% | 2.26 / 1.79 | IND -2.5 | 226.5 | IND +1.5 covers 59%; o227.5 48% |
-| DAL @ PHI | Fri 18 Dec 11:00 | 111.2–112.7 | DAL 45% | 2.22 / 1.82 | PHI -2.5 | 223.5 | PHI -8.5 covers 31%; o224.5 48% |
+| DAL @ PHI | Fri 18 Dec 11:00 | 111.2–112.7 | DAL 45% | 2.22 / 1.82 | PHI -2.5 | 223.5 | PHI -8.5 covers 31%; o223.5 50% |
 | ATL @ DEN | Fri 18 Dec 13:00 | 115.9–119.3 | ATL 41% | 2.45 / 1.69 | DEN -3.5 | 235.5 | DEN -4.5 covers 48%; o234.5 51% |
 
 ### POR @ IND
@@ -145,10 +145,10 @@ Out: Ariel Hukporti (PHI), Sergio de Larrea (DAL), Kyrie Irving (DAL), Dereck Li
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 111.2–112.7 | DAL 45% | 2.22 / 1.82 | PHI -2.5 | 223.5 | PHI -8.5 covers 31%; o224.5 48% |
-| Expected (weighted by chance each plays) | 110.8–113.9 | DAL 41% | 2.42 / 1.71 | PHI -3.5 | 224.5 | PHI -8.5 covers 36%; o224.5 50% |
-| if Dean Wade plays | 111.0–113.4 | DAL 43% | 2.34 / 1.75 | PHI -2.5 | 224.5 | PHI -8.5 covers 33%; o224.5 50% |
-| if Jaylen Brown plays | 110.1–114.1 | DAL 38% | 2.60 / 1.62 | PHI -4.5 | 224.5 | PHI -8.5 covers 38%; o224.5 49% |
+| Confirmed players only | 111.2–112.7 | DAL 45% | 2.22 / 1.82 | PHI -2.5 | 223.5 | PHI -8.5 covers 31%; o223.5 50% |
+| Expected (weighted by chance each plays) | 110.8–113.9 | DAL 41% | 2.42 / 1.71 | PHI -3.5 | 224.5 | PHI -8.5 covers 36%; o223.5 52% |
+| if Dean Wade plays | 111.0–113.4 | DAL 43% | 2.34 / 1.75 | PHI -2.5 | 224.5 | PHI -8.5 covers 33%; o223.5 51% |
+| if Jaylen Brown plays | 110.1–114.1 | DAL 38% | 2.60 / 1.62 | PHI -4.5 | 224.5 | PHI -8.5 covers 38%; o223.5 51% |
 
 **Questionable players: chance to play, and their projection if they do**
 
