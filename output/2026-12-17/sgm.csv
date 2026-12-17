@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ IND,game over 226.5 + Scoot Henderson 15+ pra,2,0.4457,0.3964,2.52,2.65,2.45,-0.0296,1.052,2.10-2.50
 POR @ IND,POR win + Scoot Henderson 15+ pra,2,0.3666,0.4217,2.37,2.49,2.27,-0.0421,1.034,2.10-2.50
 POR @ IND,POR -1.5 + Scoot Henderson 15+ pra,2,0.3414,0.3981,2.51,2.64,2.41,-0.0421,1.036,2.10-2.50
-POR @ IND,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pr,2,0.5738,0.4696,2.13,2.24,2.0,-0.0623,1.004,1.85-2.10
-POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 10+ pra,2,0.5347,0.4509,2.22,2.33,2.07,-0.0648,1.009,1.85-2.10
-POR @ IND,game over 226.5 + Andrew Nembhard 15+ pra,2,0.4979,0.457,2.19,2.3,2.05,-0.0648,1.025,1.85-2.10
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Obi Toppin 5+ pa,2,0.6687,0.5611,1.78,1.87,1.64,-0.0771,0.997,1.50-1.65
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Andrew Nembhard 4+ ast,2,0.6658,0.5621,1.78,1.87,1.64,-0.0771,0.999,1.50-1.65
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Andrew Nembhard 15+ pra,2,0.6636,0.5594,1.79,1.88,1.65,-0.0773,0.998,1.50-1.65
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Obi Toppin 10+ pra,2,0.6117,0.5134,1.95,2.05,1.8,-0.0785,0.995,1.65-1.85
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Obi Toppin 5+ pa + Andrew Nembhard 4+ ast,3,0.626,0.5033,1.99,2.09,1.74,-0.1246,0.998,1.65-1.85
-POR @ IND,Sidy Cissoko 3pm under 1.5 + Obi Toppin 5+ pa + Andrew Nembhard 15+ pra,3,0.623,0.5001,2.0,2.1,1.75,-0.126,0.996,1.65-1.85
+POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 10+ pra,2,0.5347,0.4271,2.34,2.46,2.23,-0.0461,1.009,2.10-2.50
+POR @ IND,Andrew Nembhard 10+ ra + Obi Toppin 5+ pa,2,0.5818,0.4673,2.14,2.25,2.03,-0.0509,1.006,1.85-2.10
+POR @ IND,Andrew Nembhard 10+ ra + Sidy Cissoko 5+ pr,2,0.5834,0.4694,2.13,2.24,2.01,-0.0575,1.0,1.85-2.10
+POR @ IND,Scoot Henderson 6+ ra + Sidy Cissoko 5+ pr,2,0.5602,0.4525,2.21,2.32,2.08,-0.0581,1.002,1.85-2.10
+POR @ IND,Pascal Siakam 3+ ast + Obi Toppin 10+ pra,2,0.6132,0.5109,1.96,2.06,1.84,-0.0607,1.01,1.65-1.85
+POR @ IND,Andrew Nembhard 7+ ast + Obi Toppin 5+ pa,2,0.6316,0.5245,1.91,2.0,1.78,-0.066,1.005,1.65-1.85
+POR @ IND,Pascal Siakam 3+ ast + Obi Toppin 5+ pa,2,0.6659,0.5578,1.79,1.88,1.67,-0.0672,1.005,1.65-1.85
+POR @ IND,Pascal Siakam 3+ ast + Toumani Camara 10+ pr,2,0.6607,0.5638,1.77,1.86,1.64,-0.0757,1.002,1.50-1.65
+POR @ IND,Sidy Cissoko 5+ pr + Kelly Oubre Jr. 1+ 3pm + Donovan Clingan 1+ blk,3,0.6431,0.5626,1.78,1.87,1.52,-0.1446,1.004,1.50-1.65
+POR @ IND,Obi Toppin 5+ pa + Kelly Oubre Jr. 1+ 3pm + Donovan Clingan 1+ blk,3,0.6365,0.5558,1.8,1.89,1.54,-0.1451,1.003,1.50-1.65
 DAL @ PHI,Kentavious Caldwell-Pope 7+ pa + PHI win,2,0.3778,0.4001,2.5,2.62,2.48,-0.0082,1.035,2.10-2.50
 DAL @ PHI,Kentavious Caldwell-Pope 9+ pra + PHI win,2,0.384,0.4088,2.45,2.57,2.41,-0.0162,1.029,2.10-2.50
 DAL @ PHI,DAL +7.5 + Daniel Gafford 10+ pa,2,0.5312,0.3981,2.51,2.64,2.43,-0.0345,1.029,2.10-2.50
