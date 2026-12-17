@@ -1,37 +1,37 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910129,MIN,1630163,LaMelo Ball,Starting,,1.0,,,1.0
+401910129,MIN,1630163,LaMelo Ball,,,1.0,,,
 401910129,MIN,1642866,Joan Beringer,Out,Injury/Illness-LeftKneeSprain,0.0,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,
 401910129,MIN,1641780,Johni Broome,,,1.0,,,
 401910129,MIN,1641740,Jaylen Clark,Available,Injury/Illness-RightHamstringStrain,1.0,,,
 401910129,MIN,1628978,Donte DiVincenzo,Out,,0.0,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,
-401910129,MIN,1630245,Ayo Dosunmu,Starting,,1.0,,,1.0
+401910129,MIN,1630245,Ayo Dosunmu,,,1.0,,,
 401910129,MIN,1630162,Anthony Edwards,Out,,0.0,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,
 401910129,MIN,905061585,Isaiah Evans,,,1.0,,,
-401910129,MIN,203497,Rudy Gobert,Starting,,1.0,,,1.0
+401910129,MIN,203497,Rudy Gobert,,,1.0,,,
 401910129,MIN,1630538,Bones Hyland,Out,,0.0,"Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",,
-401910129,MIN,1630228,Jonathan Kuminga,Starting,,1.0,,,1.0
+401910129,MIN,1630228,Jonathan Kuminga,,,1.0,,,
 401910129,MIN,1626168,Trey Lyles,,,1.0,,,
-401910129,MIN,1630183,Jaden McDaniels,Starting,,1.0,,,1.0
+401910129,MIN,1630183,Jaden McDaniels,,,1.0,,,
 401910129,MIN,1642389,Zyon Pullin,,,1.0,,,
 401910129,MIN,1630545,Terrence Shannon Jr.,Out,Injury/Illness-LeftWristContusion,0.0,Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.,,
 401910129,MIN,904895758,Cody Williams,,,1.0,,,
 401910129,MIN,1642911,Rocco Zikarsky,Available,GLeague-Two-Way,1.0,,,
 401910129,LAL,905113969,Cameron Carr,Out,Injury/Illness-Illness,0.0,Carr (illness) won't play in Wednesday's game against the Timberwolves.,,
 401910129,LAL,905105817,Carson Cooper,,,1.0,,,
-401910129,LAL,1629029,Luka Doncic,Starting,Injury/Illness-RightCalfContusion,1.0,,,1.0
+401910129,LAL,1629029,Luka Doncic,Available,Injury/Illness-RightCalfContusion,1.0,,,
 401910129,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
 401910129,LAL,1630702,Jaden Hardy,,,1.0,,,
 401910129,LAL,904683774,Bronny James,Out,Injury/Illness-Illness,0.0,James (illness) is out for Wednesday's game in Minnesota.,,
 401910129,LAL,904433599,Arthur Kaluma,,,1.0,,,
-401910129,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
-401910129,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
+401910129,LAL,1631117,Walker Kessler,,,1.0,,,
+401910129,LAL,1631222,Jake LaRavia,,,1.0,,,
 401910129,LAL,1626172,Kevon Looney,,,1.0,,,
 401910129,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401910129,LAL,1643024,Chris Manon,,,1.0,,,
 401910129,LAL,905114350,AK Okereke,,,1.0,,,
-401910129,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
+401910129,LAL,1630559,Austin Reaves,,,1.0,,,
 401910129,LAL,1629012,Collin Sexton,,,1.0,,,
 401910129,LAL,1642876,Adou Thiero,,,1.0,,,
-401910129,LAL,1629680,Matisse Thybulle,Starting,,1.0,,,1.0
+401910129,LAL,1629680,Matisse Thybulle,,,1.0,,,
 401910129,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
 401910129,LAL,1630533,Ziaire Williams,,,1.0,,,
