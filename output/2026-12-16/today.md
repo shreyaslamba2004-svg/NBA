@@ -1,6 +1,6 @@
 # NBA model · Wed 16 Dec 2026 (US date)
 
-Updated **Thu 17 Dec, 11:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-16/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 17 Dec, 11:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-16/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -16,7 +16,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| MIN to win | LAL @ MIN | draftkings | 1.90 | 1.74 | 1.98 | 50.6% | 57.4% | 57.4% | +9.1% | -3.8% | 2.0% |
+| MIN to win | LAL @ MIN | draftkings | 1.93 | 1.74 | 1.98 | 50.6% | 57.4% | 57.4% | +11.0% | -2.1% | 2.0% |
 | Jabari Smith Jr. PTS over 13.5 (14+) | MIL @ HOU | draftkings | 1.98 | 1.86 | 1.63 | 61.2% | 51.3% | 53.6% | +6.2% | +21.2% | 1.6% |
 | Saddiq Bey PRA over 19.5 (20+) | NYK @ NOP | draftkings | 3.95 | 3.72 | 2.69 | 37.2% | 23.7% | 26.9% | +6.0% | +46.8% | 0.5% |
 | Kevin Durant AST over 5.5 (6+) | MIL @ HOU | draftkings | 3.77 | 3.57 | 2.59 | 38.5% | 24.8% | 28.0% | +5.7% | +45.3% | 0.5% |
@@ -36,8 +36,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant AST over 7.5 (8+) | MIL @ HOU | draftkings | 11.60 | 10.25 | 6.56 | 15.3% | 8.1% | 9.8% | +13.2% | +77.0% | 0.3% |
 | Marcus Smart STL over 2.5 (3+) | MIL @ HOU | draftkings | 13.00 | 11.72 | 7.78 | 12.8% | 7.2% | 8.5% | +10.8% | +67.1% | 0.2% |
 | Brayden Burries AST over 5.5 (6+) | MIL @ HOU | draftkings | 10.90 | 10.02 | 6.88 | 14.5% | 8.6% | 10.0% | +8.8% | +58.3% | 0.2% |
+| Jalen Brunson PR over 49.5 (50+) | NYK @ NOP | draftkings | 23.00 | 21.19 | 14.58 | 6.9% | 4.1% | 4.7% | +8.6% | +57.8% | 0.1% |
 | Jabari Smith Jr. PR over 34.5 (35+) | MIL @ HOU | draftkings | 18.60 | 17.15 | 11.85 | 8.4% | 5.0% | 5.8% | +8.5% | +57.0% | 0.1% |
 | Jabari Smith Jr. PR over 29.5 (30+) | MIL @ HOU | draftkings | 8.20 | 7.56 | 5.23 | 19.1% | 11.4% | 13.2% | +8.4% | +56.6% | 0.3% |
+| Jalen Brunson PR over 44.5 (45+) | NYK @ NOP | draftkings | 12.20 | 11.26 | 7.79 | 12.8% | 7.7% | 8.9% | +8.4% | +56.6% | 0.2% |
 | Tyler Herro AST over 7.5 (8+) | MIL @ HOU | draftkings | 8.30 | 7.66 | 5.30 | 18.9% | 11.3% | 13.1% | +8.3% | +56.5% | 0.3% |
 | Tari Eason PR over 24.5 (25+) | MIL @ HOU | draftkings | 9.60 | 8.88 | 6.17 | 16.2% | 9.7% | 11.3% | +8.1% | +55.5% | 0.2% |
 | Saddiq Bey REB over 5.5 (6+) | NYK @ NOP | draftkings | 6.48 | 6.00 | 4.18 | 23.9% | 14.4% | 16.7% | +8.0% | +55.0% | 0.4% |
@@ -51,8 +53,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant PTS over 29.5 (30+) | MIL @ HOU | draftkings | 5.71 | 5.37 | 3.86 | 25.9% | 16.4% | 18.6% | +6.3% | +48.0% | 0.3% |
 | Marcus Smart STL over 1.5 (2+) | MIL @ HOU | draftkings | 4.45 | 4.19 | 3.03 | 33.1% | 21.0% | 23.8% | +6.1% | +47.1% | 0.4% |
 | Amen Thompson STL over 2.5 (3+) | MIL @ HOU | draftkings | 7.40 | 6.99 | 5.06 | 19.8% | 12.6% | 14.3% | +5.9% | +46.1% | 0.2% |
-| Shai Gilgeous-Alexander AST over 9.5 (10+) | SAC @ OKC | draftkings | 10.70 | 10.14 | 7.40 | 13.5% | 8.7% | 9.9% | +5.5% | +44.6% | 0.1% |
-| Saddiq Bey REB over 7.5 (8+) | NYK @ NOP | draftkings | 19.20 | 18.25 | 13.42 | 7.4% | 4.9% | 5.5% | +5.2% | +43.0% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -85,7 +85,7 @@ Game lines below assume every questionable player sits; each game's section show
 | NYK @ NOP | Thu 17 Dec 12:00 | 116.6–108.1 | NYK 73% | 1.38 / 3.66 | NOP +8.5 | 224.5 | NOP +6.5 covers 44%; o226.5 46% |
 | SAC @ OKC | Thu 17 Dec 12:00 | 106.6–118.6 | SAC 20% | 5.02 / 1.25 | OKC -11.5 | 225.5 | OKC -15.5 covers 40%; o224.5 52% |
 | MIL @ HOU | Thu 17 Dec 12:30 | 105.4–121.3 | MIL 13% | 7.77 / 1.15 | HOU -15.5 | 226.5 | HOU -16.5 covers 49%; o231.5 40% |
-| LAL @ MIN | Thu 17 Dec 13:30 | 112.4–112.3 | LAL 50% | 1.99 / 2.01 | MIN +0.5 | 224.5 | MIN -1.5 covers 46%; o225.5 48% |
+| LAL @ MIN | Thu 17 Dec 13:30 | 112.4–112.3 | LAL 50% | 1.99 / 2.01 | MIN +0.5 | 224.5 | MIN +1.5 covers 53%; o224.5 50% |
 
 ### UTA @ CHI
 Out: Tobe Awaka (CHI), Jaylin Sellers (CHI), Caleb Wilson (CHI), Josh Green (UTA), Darryn Peterson (UTA)
@@ -94,8 +94,8 @@ Out: Tobe Awaka (CHI), Jaylin Sellers (CHI), Caleb Wilson (CHI), Josh Green (UTA
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Tre Jones PTS under 12.5 | UTA @ CHI | draftkings | 1.92 | 1.86 | 1.63 | 61.5% | 51.5% | 53.8% | +3.2% | +17.9% | 0.9% |
-| Jusuf Nurkic PTS over 7.5 (8+) | UTA @ CHI | pointsbetau | 2.00 | 1.98 | 1.62 | 61.6% | 47.1% | 50.5% | +1.1% | +23.3% | 0.3% |
+| Jusuf Nurkic PTS over 7.5 (8+) | UTA @ CHI | draftkings | 2.00 | 1.98 | 1.62 | 61.6% | 47.1% | 50.5% | +1.1% | +23.3% | 0.3% |
+| Tre Jones PTS under 12.5 | UTA @ CHI | draftkings | 1.88 | 1.86 | 1.63 | 61.5% | 51.5% | 53.8% | +1.0% | +15.4% | 0.3% |
 | Jusuf Nurkic PR over 16.5 (17+) | UTA @ CHI | draftkings | 1.96 | 1.95 | 1.60 | 62.5% | 47.8% | 51.2% | +0.5% | +22.5% | 0.1% |
 | Lauri Markkanen PTS under 19.5 | UTA @ CHI | sportsbet | 1.96 | 1.96 | 1.83 | 54.7% | 49.9% | 51.0% | +0.1% | +7.2% | 0.0% |
 
@@ -104,10 +104,10 @@ Out: Tobe Awaka (CHI), Jaylin Sellers (CHI), Caleb Wilson (CHI), Josh Green (UTA
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Keyonte George | 100% | 35.1<br><sub>40,36,36,32,38</sub> | 20.4<br><sub>19,22,26,12,25</sub> | 19.5 · 19.5<br><sub>o 50% · u 50%</sub> | 3.9<br><sub>3,5,4,2,2</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 6.8<br><sub>3,7,13,8,8</sub> | 7.5<br><sub>o 42% · u 58%</sub> | 2.3<br><sub>1,1,4,0,3</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.1 | 0.2 | 2.9 | 31.1 |
-| Lauri Markkanen | 100% | 31.7<br><sub>-,-,29,23,35</sub> | 19.7<br><sub>-,-,24,9,19</sub> | 19.5 · 19.5<br><sub>o 49% · u 51%</sub> | 6.4<br><sub>-,-,5,4,5</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 1.8<br><sub>-,-,0,2,0</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 2.5<br><sub>-,-,3,0,4</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.5 | 1.6 | 27.9 |
-| Ace Bailey | 100% | 30.6<br><sub>38,32,36,18,33</sub> | 13.6<br><sub>13,23,14,8,17</sub> | 13.5 · 13.5<br><sub>o 47% · u 53%</sub> | 5.0<br><sub>8,5,2,3,3</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>4,2,1,0,2</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>1,2,2,0,3</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.2 | 0.8 | 1.4 | 20.5 |
+| Lauri Markkanen | 100% | 31.7<br><sub>-,-,29,23,35</sub> | 19.7<br><sub>-,-,24,9,19</sub> | 19.5 · 19.5<br><sub>o 49% · u 51%</sub> | 6.4<br><sub>-,-,5,4,5</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 1.8<br><sub>-,-,0,2,0</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 2.5<br><sub>-,-,3,0,4</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.5 | 1.6 | 27.9 |
+| Ace Bailey | 100% | 30.6<br><sub>38,32,36,18,33</sub> | 13.6<br><sub>13,23,14,8,17</sub> | 13.5 · 13.5<br><sub>o 49% · u 51%</sub> | 5.0<br><sub>8,5,2,3,3</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>4,2,1,0,2</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>1,2,2,0,3</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.2 | 0.8 | 1.4 | 20.5 |
 | Svi Mykhailiuk | 100% | 25.8<br><sub>-,-,-,18,25</sub> | 9.2<br><sub>-,-,-,9,6</sub> | 8.5 · –<br><sub>o 48% · u 52%</sub> | 2.9<br><sub>-,-,-,0,1</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 2.1<br><sub>-,-,-,1,2</sub> |  | 1.6<br><sub>-,-,-,3,0</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.1 | 1.1 | 14.2 |
-| Jusuf Nurkic | 100% | 23.9<br><sub>22,19,22,25,21</sub> | 9.5<br><sub>5,6,8,15,2</sub> | 7.5 · 7.5<br><sub>o 51% · u 49%</sub> | 9.9<br><sub>4,8,11,11,9</sub> | 8.5<br><sub>o 54% · u 46%</sub> | 5.3<br><sub>2,7,6,6,6</sub> | 5.5<br><sub>o 50% · u 50%</sub> | 0.5<br><sub>0,0,0,1,0</sub> |  | 1.1 | 0.6 | 2.3 | 24.8 |
+| Jusuf Nurkic | 100% | 23.9<br><sub>22,19,22,25,21</sub> | 9.5<br><sub>5,6,8,15,2</sub> | 7.5 · 7.5<br><sub>o 51% · u 49%</sub> | 9.9<br><sub>4,8,11,11,9</sub> | 8.5<br><sub>o 53% · u 47%</sub> | 5.3<br><sub>2,7,6,6,6</sub> | 5.5<br><sub>o 50% · u 50%</sub> | 0.5<br><sub>0,0,0,1,0</sub> |  | 1.1 | 0.6 | 2.3 | 24.8 |
 | Brice Sensabaugh | 99% | 22.5<br><sub>28,34,24,30,22</sub> | 12.1<br><sub>12,19,13,35,6</sub> | 10.5 · 10.5<br><sub>o 51% · u 49%</sub> | 3.4<br><sub>0,4,3,9,6</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 1.8<br><sub>3,0,3,0,0</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.9<br><sub>2,3,3,6,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 0.8 | 0.2 | 1.5 | 17.3 |
 | Jaren Jackson Jr. | 98% | 20.8<br><sub>-,-,-,-,17</sub> | 12.9<br><sub>-,-,-,-,13</sub> | 12.5 · 12.5<br><sub>o 52% · u 48%</sub> | 4.2<br><sub>-,-,-,-,4</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 1.5<br><sub>-,-,-,-,2</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.1<br><sub>-,-,-,-,1</sub> | 0.5<br><sub>o 61% · u 39%</sub> | 0.9 | 0.9 | 1.8 | 18.6 |
 | Jaxson Hayes | 96% | 20.4<br><sub>25,26,26,19,21</sub> | 7.9<br><sub>16,18,19,5,16</sub> | 8.5 · 9.5<br><sub>o 48% · u 52%</sub> | 5.5<br><sub>10,9,2,9,3</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 1.4<br><sub>3,2,4,1,2</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 0.9 | 1.0 | 14.8 |
@@ -215,8 +215,8 @@ Out: Bennedict Mathurin (NOP), Karlo Matkovic (NOP), Jaron Pierre Jr. (NOP), Jor
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Yves Missi PTS over 4.5 (5+) | NYK @ NOP | draftkings | 2.19 | 2.13 | 2.07 | 48.2% | 46.5% | 46.9% | +2.6% | +5.7% | 0.6% |
+| Saddiq Bey PA over 11.5 (12+) | NYK @ NOP | draftkings | 1.99 | 1.97 | 1.62 | 61.6% | 47.5% | 50.8% | +1.2% | +22.5% | 0.3% |
 | Saddiq Bey PTS over 9.5 (10+) | NYK @ NOP | draftkings | 1.98 | 1.97 | 1.61 | 61.9% | 47.2% | 50.7% | +0.4% | +22.7% | 0.1% |
-| Saddiq Bey PA over 11.5 (12+) | NYK @ NOP | draftkings | 1.99 | 1.98 | 1.62 | 61.6% | 47.0% | 50.4% | +0.3% | +22.5% | 0.1% |
 
 <details><summary>NYK players (confirmed only)</summary>
 
@@ -380,9 +380,9 @@ Out: Joan Beringer (MIN), Donte DiVincenzo (MIN), Anthony Edwards (MIN), Terrenc
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 112.4–112.3 | LAL 50% | 1.99 / 2.01 | MIN +0.5 | 224.5 | MIN -1.5 covers 46%; o225.5 48% |
-| Expected (weighted by chance each plays) | 112.5–112.7 | LAL 49% | 2.03 / 1.98 | MIN +0.5 | 225.5 | MIN -1.5 covers 47%; o225.5 49% |
-| if Bones Hyland plays | 112.5–113.2 | LAL 48% | 2.10 / 1.91 | MIN -1.5 | 225.5 | MIN -1.5 covers 49%; o225.5 50% |
+| Confirmed players only | 112.4–112.3 | LAL 50% | 1.99 / 2.01 | MIN +0.5 | 224.5 | MIN +1.5 covers 53%; o224.5 50% |
+| Expected (weighted by chance each plays) | 112.5–112.7 | LAL 49% | 2.03 / 1.98 | MIN +0.5 | 225.5 | MIN +1.5 covers 54%; o224.5 51% |
+| if Bones Hyland plays | 112.5–113.2 | LAL 48% | 2.10 / 1.91 | MIN -1.5 | 225.5 | MIN +1.5 covers 55%; o224.5 52% |
 
 **Questionable players: chance to play, and their projection if they do**
 
