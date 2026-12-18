@@ -1,6 +1,6 @@
 # NBA model · Fri 18 Dec 2026 (US date)
 
-Updated **Sat 19 Dec, 08:33 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-18/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 19 Dec, 08:38 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-18/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -21,18 +21,17 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Shai Gilgeous-Alexander PRA over 59.5 (60+) | OKC @ CHA | draftkings | 21.00 | 17.04 | 9.57 | 10.4% | 4.5% | 5.9% | +23.2% | +119.5% | 0.3% |
-| Shai Gilgeous-Alexander PA over 54.5 (55+) | OKC @ CHA | draftkings | 20.40 | 16.67 | 9.43 | 10.6% | 4.6% | 6.0% | +22.5% | +116.3% | 0.3% |
 | Bam Adebayo PTS over 34.5 (35+) | LAC @ MIA | draftkings | 19.60 | 16.31 | 9.50 | 10.5% | 4.8% | 6.1% | +20.1% | +106.2% | 0.3% |
 | Giannis Antetokounmpo PA over 54.5 (55+) | LAC @ MIA | draftkings | 23.00 | 19.49 | 11.67 | 8.6% | 4.1% | 5.1% | +17.9% | +97.1% | 0.2% |
+| Shai Gilgeous-Alexander PR over 54.5 (55+) | OKC @ CHA | draftkings | 23.00 | 19.57 | 11.78 | 8.5% | 4.1% | 5.1% | +17.5% | +95.3% | 0.2% |
 | Shai Gilgeous-Alexander PRA over 54.5 (55+) | OKC @ CHA | draftkings | 11.40 | 9.75 | 5.90 | 17.0% | 8.2% | 10.3% | +17.0% | +93.2% | 0.4% |
 | Isaiah Jackson REB over 9.5 (10+) | LAC @ MIA | draftkings | 9.40 | 8.12 | 5.01 | 20.0% | 9.9% | 12.3% | +15.7% | +87.7% | 0.5% |
+| Shai Gilgeous-Alexander PR over 49.5 (50+) | OKC @ CHA | draftkings | 13.00 | 11.26 | 6.97 | 14.4% | 7.2% | 8.9% | +15.4% | +86.6% | 0.3% |
 | Kevin Durant PRA over 44.5 (45+) | HOU @ MEM | draftkings | 14.00 | 12.14 | 7.51 | 13.3% | 6.7% | 8.2% | +15.4% | +86.4% | 0.3% |
 | Bam Adebayo PR over 49.5 (50+) | LAC @ MIA | draftkings | 27.00 | 23.47 | 14.62 | 6.8% | 3.5% | 4.3% | +15.0% | +84.6% | 0.1% |
 | Victor Wembanyama PTS over 49.5 (50+) | CHI @ SAS | draftkings | 21.00 | 18.28 | 11.38 | 8.8% | 4.5% | 5.5% | +15.0% | +84.6% | 0.2% |
 | Jalen Brunson PR over 49.5 (50+) | NYK @ WAS | draftkings | 23.00 | 20.12 | 12.62 | 7.9% | 4.1% | 5.0% | +14.4% | +82.2% | 0.2% |
 | Jalen Brunson PR over 44.5 (45+) | NYK @ WAS | draftkings | 12.40 | 10.88 | 6.87 | 14.6% | 7.5% | 9.2% | +14.0% | +80.5% | 0.3% |
-| Shai Gilgeous-Alexander PA over 49.5 (50+) | OKC @ CHA | draftkings | 10.20 | 8.98 | 5.70 | 17.5% | 9.2% | 11.1% | +13.7% | +79.0% | 0.4% |
-| Shai Gilgeous-Alexander PR over 54.5 (55+) | OKC @ CHA | draftkings | 21.00 | 18.52 | 11.78 | 8.5% | 4.5% | 5.4% | +13.5% | +78.3% | 0.2% |
 | Isaiah Jackson REB over 11.5 (12+) | LAC @ MIA | draftkings | 20.00 | 17.67 | 11.30 | 8.8% | 4.7% | 5.7% | +13.2% | +76.9% | 0.2% |
 | Victor Wembanyama PA over 54.5 (55+) | CHI @ SAS | draftkings | 22.00 | 19.46 | 12.47 | 8.0% | 4.2% | 5.1% | +13.1% | +76.5% | 0.2% |
 | Giannis Antetokounmpo REB over 19.5 (20+) | LAC @ MIA | draftkings | 15.00 | 13.28 | 8.51 | 11.8% | 6.2% | 7.5% | +13.0% | +76.2% | 0.2% |
@@ -43,8 +42,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Trae Young AST over 13.5 (14+) | NYK @ WAS | draftkings | 12.20 | 10.98 | 7.25 | 13.8% | 7.7% | 9.1% | +11.1% | +68.2% | 0.2% |
 | Trae Young AST over 15.5 (16+) | NYK @ WAS | draftkings | 26.00 | 23.42 | 15.47 | 6.5% | 3.6% | 4.3% | +11.1% | +68.0% | 0.1% |
 | Giannis Antetokounmpo REB over 17.5 (18+) | LAC @ MIA | draftkings | 7.80 | 7.07 | 4.73 | 21.1% | 12.0% | 14.1% | +10.3% | +64.9% | 0.4% |
-| Shai Gilgeous-Alexander PR over 49.5 (50+) | OKC @ CHA | draftkings | 11.20 | 10.25 | 6.97 | 14.4% | 8.3% | 9.8% | +9.3% | +60.8% | 0.2% |
-| Victor Wembanyama PA over 49.5 (50+) | CHI @ SAS | draftkings | 12.20 | 11.16 | 7.59 | 13.2% | 7.7% | 9.0% | +9.3% | +60.7% | 0.2% |
+| Victor Wembanyama PA over 49.5 (50+) | CHI @ SAS | draftkings | 12.40 | 11.27 | 7.59 | 13.2% | 7.5% | 8.9% | +10.0% | +63.3% | 0.2% |
+| Brandon Miller PRA over 49.5 (50+) | OKC @ CHA | draftkings | 20.20 | 18.48 | 12.58 | 8.0% | 4.6% | 5.4% | +9.3% | +60.6% | 0.1% |
+| Bam Adebayo REB over 13.5 (14+) | LAC @ MIA | draftkings | 8.80 | 8.10 | 5.57 | 18.0% | 10.6% | 12.3% | +8.7% | +58.0% | 0.3% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -104,6 +104,7 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Moussa Diabate PR over 19.5 (20+) | OKC @ CHA | draftkings | 2.01 | 2.01 | 1.69 | 59.3% | 47.0% | 49.9% | +0.2% | +19.2% | 0.1% |
 | Moussa Diabate PTS over 8.5 (9+) | OKC @ CHA | draftkings | 1.89 | 1.89 | 1.58 | 63.5% | 49.7% | 52.9% | +0.2% | +20.1% | 0.1% |
 
 <details><summary>OKC players (confirmed only)</summary>
@@ -1145,9 +1146,9 @@ Out: Bennedict Mathurin (NOP), Karlo Matkovic (NOP), Bryce McGowens (NOP), Jaron
 | Michael Porter Jr. | 98% | 35.0<br><sub>-,42,34,33,31</sub> | 20.0<br><sub>-,21,28,13,15</sub> | 19.5 · –<br><sub>o 49% · u 51%</sub> | 6.5<br><sub>-,13,7,2,5</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>-,2,1,1,1</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 3.1<br><sub>-,3,3,3,3</sub> | 2.5<br><sub>o 60% · u 40%</sub> | 1.1 | 0.5 | 1.8 | 28.7 |
 | Zion Williamson | 96% | 34.8<br><sub>32,39,35,34,36</sub> | 24.3<br><sub>29,31,23,24,28</sub> | 23.5 · –<br><sub>o 51% · u 49%</sub> | 6.1<br><sub>9,5,3,5,5</sub> | 5.5<br><sub>o 53% · u 47%</sub> | 3.8<br><sub>3,6,3,3,2</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 0.5<br><sub>2,1,0,2,0</sub> |  | 1.4 | 1.1 | 2.5 | 34.3 |
 | Jeremiah Fears | 99% | 30.5<br><sub>25,24,23,30,29</sub> | 16.4<br><sub>14,4,12,14,12</sub> | 14.5 · –<br><sub>o 50% · u 50%</sub> | 4.3<br><sub>4,2,5,1,5</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 5.3<br><sub>3,2,4,5,5</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 1.3<br><sub>2,0,2,2,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.3 | 0.6 | 2.4 | 26.0 |
-| Jalen Green | 99% | 29.3<br><sub>28,31,26,30,29</sub> | 15.7<br><sub>19,12,4,21,18</sub> | 15.5 · –<br><sub>o 48% · u 52%</sub> | 3.9<br><sub>2,4,3,6,2</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 3.4<br><sub>1,4,2,4,6</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>3,2,0,0,3</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.4 | 1.9 | 22.9 |
-| Saddiq Bey | 99% | 28.0<br><sub>27,32,16,23,24</sub> | 13.8<br><sub>7,11,7,5,15</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.4<br><sub>3,5,3,3,5</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>4,2,2,1,1</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 1.9<br><sub>2,3,1,1,2</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.9 | 0.2 | 0.8 | 20.5 |
-| Herbert Jones | 99% | 25.4<br><sub>15,29,24,18,29</sub> | 7.2<br><sub>3,3,8,0,9</sub> | 6.5 · –<br><sub>o 51% · u 49%</sub> | 3.1<br><sub>3,3,3,1,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 2.0<br><sub>1,1,1,1,0</sub> |  | 0.9<br><sub>1,1,1,0,1</sub> | 1.5<br><sub>o 32% · u 68%</sub> | 1.5 | 0.4 | 1.0 | 12.3 |
+| Jalen Green | 99% | 29.3<br><sub>28,31,26,30,29</sub> | 15.7<br><sub>19,12,4,21,18</sub> | 15.5 · –<br><sub>o 47% · u 53%</sub> | 3.9<br><sub>2,4,3,6,2</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 3.4<br><sub>1,4,2,4,6</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>3,2,0,0,3</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.4 | 1.9 | 22.9 |
+| Saddiq Bey | 99% | 28.0<br><sub>27,32,16,23,24</sub> | 13.8<br><sub>7,11,7,5,15</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 4.4<br><sub>3,5,3,3,5</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>4,2,2,1,1</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 1.9<br><sub>2,3,1,1,2</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.9 | 0.2 | 0.8 | 20.5 |
+| Herbert Jones | 99% | 25.4<br><sub>15,29,24,18,29</sub> | 7.2<br><sub>3,3,8,0,9</sub> | 6.5 · –<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>3,3,3,1,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 2.0<br><sub>1,1,1,1,0</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.9<br><sub>1,1,1,0,1</sub> | 1.5<br><sub>o 32% · u 68%</sub> | 1.5 | 0.4 | 1.0 | 12.3 |
 | Derik Queen | 99% | 22.7<br><sub>15,24,28,24,18</sub> | 11.3<br><sub>7,14,14,14,6</sub> | 11.5 · –<br><sub>o 48% · u 52%</sub> | 7.0<br><sub>4,5,10,7,5</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 2.5<br><sub>2,1,5,3,1</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 0.4<br><sub>0,0,0,0,0</sub> |  | 1.0 | 1.3 | 2.0 | 20.8 |
 | Yves Missi | 99% | 19.6<br><sub>13,20,19,17,20</sub> | 5.9<br><sub>2,7,8,6,4</sub> | 5.5 · –<br><sub>o 50% · u 50%</sub> | 6.8<br><sub>5,5,10,8,1</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 1.1<br><sub>0,0,2,1,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.4 | 1.4 | 0.7 | 13.8 |
 | Trendon Watford | 96% | 15.8<br><sub>18,14,11,16,15</sub> | 5.2<br><sub>3,4,5,4,6</sub> |  | 3.1<br><sub>5,0,3,4,3</sub> |  | 1.5<br><sub>2,0,1,2,1</sub> |  | 0.2<br><sub>0,0,1,0,2</sub> |  | 0.6 | 0.4 | 0.8 | 9.8 |
