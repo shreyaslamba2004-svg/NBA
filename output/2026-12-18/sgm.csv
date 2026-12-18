@@ -24,17 +24,17 @@ LAC @ MIA,MIA win + Brook Lopez 10+ pr,2,0.6539,0.6089,1.64,1.72,1.54,-0.06,0.99
 LAC @ MIA,MIA win + Bam Adebayo 15+ pts + Klay Thompson 10+ pr,3,0.5727,0.5316,1.88,1.98,1.72,-0.0839,1.036,1.65-1.85
 LAC @ MIA,MIA win + Bobby Portis 5+ pa + Bam Adebayo 15+ pts,3,0.5804,0.5347,1.87,1.96,1.71,-0.0874,1.029,1.65-1.85
 NYK @ WAS,Alex Sarr pts under 11.5 + Karl-Anthony Towns 30+ pra,2,0.479,0.4175,2.4,2.52,2.4,0.0009,0.998,2.10-2.50
-NYK @ WAS,Alex Sarr pts under 11.5 + Karl-Anthony Towns 25+ pr,2,0.4943,0.4365,2.29,2.41,2.29,-0.0004,1.001,2.10-2.50
-NYK @ WAS,Alex Sarr pts under 11.5 + Kyshawn George 1+ 3pm,2,0.5077,0.4483,2.23,2.34,2.22,-0.0038,0.998,2.10-2.50
-NYK @ WAS,Will Riley 9+ pts + Kyshawn George 1+ 3pm,2,0.6288,0.472,2.12,2.22,2.05,-0.0312,1.001,1.85-2.10
-NYK @ WAS,Will Riley 9+ pts + Trae Young 10+ pts,2,0.6313,0.4784,2.09,2.19,2.02,-0.0327,1.003,1.85-2.10
-NYK @ WAS,Mikal Bridges 7+ ra + Trae Young 10+ pts,2,0.6156,0.4729,2.11,2.22,2.04,-0.0363,1.005,1.85-2.10
-NYK @ WAS,Karl-Anthony Towns 10+ reb + Trae Young 6+ ast,2,0.7146,0.6008,1.66,1.75,1.54,-0.0729,1.003,1.50-1.65
-NYK @ WAS,OG Anunoby 4+ reb + Karl-Anthony Towns 10+ reb,2,0.687,0.5733,1.74,1.83,1.62,-0.0733,1.0,1.50-1.65
-NYK @ WAS,OG Anunoby 4+ reb + Trae Young 6+ ast,2,0.716,0.5998,1.67,1.75,1.54,-0.0738,1.001,1.50-1.65
-NYK @ WAS,Karl-Anthony Towns 30+ pra + Trae Young 6+ ast + Josh Hart 10+ pa,3,0.659,0.518,1.93,2.03,1.72,-0.1087,1.009,1.65-1.85
-NYK @ WAS,OG Anunoby 4+ reb + Karl-Anthony Towns 30+ pra + Josh Hart 10+ pa,3,0.6335,0.4943,2.02,2.12,1.8,-0.1091,1.006,1.65-1.85
-NYK @ WAS,Karl-Anthony Towns 10+ reb + Trae Young 6+ ast + Josh Hart 10+ pa,3,0.623,0.4882,2.05,2.15,1.82,-0.1095,1.007,1.65-1.85
+NYK @ WAS,Alex Sarr pts under 11.5 + Karl-Anthony Towns 25+ pr,2,0.4943,0.4371,2.29,2.4,2.29,-0.0009,1.001,2.10-2.50
+NYK @ WAS,Alex Sarr pts under 11.5 + Karl-Anthony Towns 8+ reb,2,0.5102,0.4541,2.2,2.31,2.19,-0.0045,1.0,2.10-2.50
+NYK @ WAS,Will Riley 9+ pts + Kyshawn George 1+ 3pm,2,0.6288,0.4745,2.11,2.21,2.04,-0.033,1.001,1.85-2.10
+NYK @ WAS,Mikal Bridges 7+ ra + Kyshawn George 1+ 3pm,2,0.6114,0.4677,2.14,2.25,2.05,-0.0394,1.0,1.85-2.10
+NYK @ WAS,Jalen Brunson 27+ pts + Kyshawn George 1+ 3pm,2,0.542,0.4575,2.19,2.3,2.1,-0.0408,1.003,1.85-2.10
+NYK @ WAS,Karl-Anthony Towns 10+ reb + OG Anunoby 4+ reb,2,0.687,0.5698,1.76,1.84,1.63,-0.0713,1.0,1.50-1.65
+NYK @ WAS,OG Anunoby 4+ reb + Karl-Anthony Towns 30+ pra,2,0.7269,0.6079,1.64,1.73,1.53,-0.0721,1.002,1.50-1.65
+NYK @ WAS,OG Anunoby 4+ reb + Trae Young 6+ ast,2,0.716,0.602,1.66,1.74,1.54,-0.0751,1.001,1.50-1.65
+NYK @ WAS,OG Anunoby 4+ reb + Karl-Anthony Towns 30+ pra + Trae Young 6+ ast,3,0.6276,0.4844,2.06,2.17,1.84,-0.108,1.004,1.65-1.85
+NYK @ WAS,OG Anunoby 4+ reb + Karl-Anthony Towns 30+ pra + Josh Hart 10+ pa,3,0.6335,0.4945,2.02,2.12,1.8,-0.1093,1.006,1.65-1.85
+NYK @ WAS,Karl-Anthony Towns 10+ reb + Trae Young 6+ ast + Josh Hart 10+ pa,3,0.623,0.4884,2.05,2.15,1.82,-0.1097,1.007,1.65-1.85
 UTA @ BOS,Lauri Markkanen pts under 17.5 + BOS win,2,0.4736,0.4343,2.3,2.42,2.44,0.0596,1.043,2.10-2.50
 UTA @ BOS,Sam Hauser 7+ pts + BOS win,2,0.6051,0.464,2.16,2.26,2.26,0.0497,1.018,2.10-2.50
 UTA @ BOS,Sam Hauser 12+ pra + BOS win,2,0.582,0.4458,2.24,2.36,2.31,0.0311,1.016,2.10-2.50
