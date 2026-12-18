@@ -1,10 +1,10 @@
 # Model health
 
-Rebuilt 2026-12-17 by the nightly grading run. Back to [TODAY.md](TODAY.md).
+Rebuilt 2026-12-18 by the nightly grading run. Back to [TODAY.md](TODAY.md).
 
 ## Verdict: **SAME**
 
-Last 7 days 4.6% better than baseline, 30 days 4.3%: steady.
+Last 7 days 4.7% better than baseline, 30 days 4.1%: steady.
 
 How to read this: the model is judged against a simple rule anyone could use, each player's average over his last 10 games. "% better" is how much smaller the model's average miss is. Watch the trend, not single days: one game day is mostly noise.
 
@@ -12,9 +12,9 @@ How to read this: the model is judged against a simple rule anyone could use, ea
 
 | window                      |   game days |   players |   minutes miss |   minutes % better than last-10 |   minutes lean (+ = too high) |   points miss |   points % better than last-10 |   points lean (+ = too high) |
 |:----------------------------|------------:|----------:|---------------:|--------------------------------:|------------------------------:|--------------:|-------------------------------:|-----------------------------:|
-| Last 7 days                 |           6 |       698 |           4.76 |                            12.3 |                          1.5  |          4.93 |                            4.6 |                         0.67 |
-| Last 30 days                |          27 |      3262 |           4.71 |                            13.1 |                          1.28 |          4.88 |                            4.3 |                         0.7  |
-| Season                      |          45 |      5609 |           4.89 |                            12.8 |                          1.48 |          5    |                            3.5 |                         0.76 |
+| Last 7 days                 |           6 |       736 |           4.86 |                            12.6 |                          1.61 |          4.97 |                            4.7 |                         0.65 |
+| Last 30 days                |          27 |      3107 |           4.7  |                            13.5 |                          1.24 |          4.89 |                            4.1 |                         0.69 |
+| Season                      |          46 |      5664 |           4.91 |                            12.8 |                          1.49 |          5    |                            3.5 |                         0.76 |
 | Backtest (held-out 2025-26) |             |           |                |                            15.4 |                               |               |                            5.4 |                              |
 
 Live should sit near the backtest line. Well below it for weeks means the model is doing worse on new games than it did in testing (overfitting or something broke).
@@ -27,8 +27,8 @@ Each table shows two ways of counting: units at a flat 1-unit stake on every bet
 
 | period       |   bets |   won |   profit (units) |   ROI % (flat) |   staked (% bankroll) |   profit at sheet stakes (% bankroll) |   ROI % (sheet stakes) |
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|
-| Last 7 days  |     20 |    10 |             8.88 |           44.4 |                  21.5 |                                  2.6  |                   12.1 |
-| Last 30 days |     60 |    32 |            15.64 |           26.1 |                  84.8 |                                 12.27 |                   14.5 |
+| Last 7 days  |     15 |     9 |            11.88 |           79.2 |                  15.7 |                                  5.5  |                   35.1 |
+| Last 30 days |     58 |    32 |            17.64 |           30.4 |                  80.9 |                                 16.25 |                   20.1 |
 | Whole season |    101 |    50 |            17.56 |           17.4 |                 138.5 |                                 17.88 |                   12.9 |
 
 <details><summary>Every final-list bet (101)</summary>
@@ -144,114 +144,114 @@ TODAY.md's long-shot table, graded the same way: the final pre-tip list at the p
 
 | period       |   bets |   won |   profit (units) |   ROI % (flat) |   staked (% bankroll) |   profit at sheet stakes (% bankroll) |   ROI % (sheet stakes) |
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|
-| Last 7 days  |    142 |     5 |           -69.2  |          -48.7 |                  43.7 |                                -25.19 |                  -57.6 |
-| Last 30 days |    600 |    45 |            -1.47 |           -0.2 |                 159.3 |                                -17.84 |                  -11.2 |
-| Whole season |    885 |    60 |           -87.47 |           -9.9 |                 239   |                                -31.24 |                  -13.1 |
+| Last 7 days  |    142 |     3 |           -97.4  |          -68.6 |                  41.6 |                                -31.39 |                  -75.4 |
+| Last 30 days |    603 |    45 |            -4.47 |           -0.7 |                 159.9 |                                -18.41 |                  -11.5 |
+| Whole season |    902 |    60 |          -104.47 |          -11.6 |                 241.8 |                                -34.04 |                  -14.1 |
 
-<details><summary>Every long shot (885)</summary>
+<details><summary>Every long shot (902)</summary>
 
 | date (US)   | bet                                         | game      | book       |   odds | EV     | sheet stake   | result   |   units (1 flat) |   profit at stake (% bankroll) |
 |:------------|:--------------------------------------------|:----------|:-----------|-------:|:-------|:--------------|:---------|-----------------:|-------------------------------:|
-| 2026-12-16  | Andrew Nembhard AST over 11.5 (12+)         | GSW @ IND | draftkings |  19    | +60.6% | 0.8%          | lost     |             -1   |                          -0.84 |
-| 2026-12-16  | Amen Thompson PRA over 39.5 (40+)           | MIL @ HOU | draftkings |  16.8  | +39.5% | 0.6%          | lost     |             -1   |                          -0.62 |
-| 2026-12-16  | Draymond Green PA over 19.5 (20+)           | GSW @ IND | draftkings |  16.4  | +32.7% | 0.5%          | lost     |             -1   |                          -0.53 |
-| 2026-12-16  | Draymond Green PRA over 24.5 (25+)          | GSW @ IND | draftkings |  11.4  | +32.5% | 0.8%          | lost     |             -1   |                          -0.78 |
-| 2026-12-16  | Amen Thompson PTS over 29.5 (30+)           | MIL @ HOU | draftkings |  28    | +32.1% | 0.3%          | lost     |             -1   |                          -0.3  |
-| 2026-12-16  | RJ Barrett REB over 9.5 (10+)               | SAS @ TOR | draftkings |  17.8  | +29.7% | 0.4%          | lost     |             -1   |                          -0.44 |
-| 2026-12-16  | Draymond Green AST over 9.5 (10+)           | GSW @ IND | draftkings |  15.8  | +27.6% | 0.5%          | lost     |             -1   |                          -0.47 |
-| 2026-12-16  | Amen Thompson PTS over 24.5 (25+)           | MIL @ HOU | draftkings |  11.2  | +27.0% | 0.7%          | lost     |             -1   |                          -0.66 |
-| 2026-12-16  | Victor Wembanyama PRA over 69.5 (70+)       | SAS @ TOR | draftkings |  24    | +24.0% | 0.3%          | lost     |             -1   |                          -0.26 |
-| 2026-12-16  | Kel'el Ware AST over 3.5 (4+)               | MIL @ HOU | draftkings |  14    | +23.7% | 0.5%          | lost     |             -1   |                          -0.46 |
-| 2026-12-16  | Scottie Barnes AST over 11.5 (12+)          | SAS @ TOR | draftkings |  26    | +23.5% | 0.2%          | lost     |             -1   |                          -0.24 |
-| 2026-12-16  | Mitchell Robinson REB over 13.5 (14+)       | WAS @ BOS | draftkings |  13.8  | +22.8% | 0.4%          | lost     |             -1   |                          -0.44 |
-| 2026-12-16  | Scottie Barnes AST over 9.5 (10+)           | SAS @ TOR | draftkings |  10.5  | +22.5% | 0.6%          | lost     |             -1   |                          -0.59 |
-| 2026-12-16  | Neemias Queta REB over 13.5 (14+)           | WAS @ BOS | draftkings |  17.6  | +22.4% | 0.3%          | lost     |             -1   |                          -0.34 |
-| 2026-12-16  | Pascal Siakam AST over 7.5 (8+)             | GSW @ IND | draftkings |  25    | +22.4% | 0.2%          | lost     |             -1   |                          -0.23 |
-| 2026-12-16  | Victor Wembanyama PRA over 64.5 (65+)       | SAS @ TOR | draftkings |  14.6  | +22.2% | 0.4%          | lost     |             -1   |                          -0.41 |
-| 2026-12-16  | Kevin Huerter PRA over 24.5 (25+)           | PHX @ DET | draftkings |   9.6  | +22.1% | 0.6%          | lost     |             -1   |                          -0.64 |
-| 2026-12-16  | Draymond Green PRA over 29.5 (30+)          | GSW @ IND | draftkings |  26    | +21.7% | 0.2%          | lost     |             -1   |                          -0.22 |
-| 2026-12-16  | Amen Thompson AST over 7.5 (8+)             | MIL @ HOU | draftkings |  25    | +21.6% | 0.2%          | lost     |             -1   |                          -0.23 |
-| 2026-12-16  | Pascal Siakam AST over 5.5 (6+)             | GSW @ IND | draftkings |   7.9  | +21.3% | 0.8%          | lost     |             -1   |                          -0.77 |
-| 2026-12-16  | RJ Barrett PRA over 39.5 (40+)              | SAS @ TOR | draftkings |  13.6  | +20.6% | 0.4%          | lost     |             -1   |                          -0.41 |
-| 2026-12-16  | Amen Thompson AST over 5.5 (6+)             | MIL @ HOU | draftkings |   7.7  | +19.8% | 0.7%          | lost     |             -1   |                          -0.74 |
-| 2026-12-16  | Kevin Durant PTS over 39.5 (40+)            | MIL @ HOU | draftkings |  29    | +19.7% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-16  | RJ Barrett PTS over 34.5 (35+)              | SAS @ TOR | draftkings |  28    | +19.1% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-16  | Kevin Huerter PRA over 29.5 (30+)           | PHX @ DET | draftkings |  22    | +18.0% | 0.2%          | lost     |             -1   |                          -0.21 |
-| 2026-12-15  | Victor Wembanyama PTS over 54.5 (55+)       | SAS @ CLE | draftkings |  29    | +33.0% | 0.3%          | lost     |             -1   |                          -0.29 |
-| 2026-12-15  | Victor Wembanyama PTS over 49.5 (50+)       | SAS @ CLE | draftkings |  15.6  | +25.4% | 0.4%          | lost     |             -1   |                          -0.44 |
-| 2026-12-15  | Victor Wembanyama PA over 59.5 (60+)        | SAS @ CLE | draftkings |  26    | +16.2% | 0.2%          | lost     |             -1   |                          -0.16 |
-| 2026-12-15  | Victor Wembanyama PRA over 69.5 (70+)       | SAS @ CLE | draftkings |  14.4  | +15.9% | 0.3%          | lost     |             -1   |                          -0.3  |
-| 2026-12-15  | Ja Morant AST over 11.5 (12+)               | DEN @ POR | draftkings |  16.6  | +14.5% | 0.2%          | lost     |             -1   |                          -0.23 |
-| 2026-12-15  | Ja Morant PRA over 44.5 (45+)               | DEN @ POR | draftkings |  14.6  | +13.7% | 0.2%          | lost     |             -1   |                          -0.25 |
-| 2026-12-15  | Ja Morant PA over 39.5 (40+)                | DEN @ POR | draftkings |  13    | +13.3% | 0.3%          | lost     |             -1   |                          -0.28 |
-| 2026-12-15  | Victor Wembanyama PTS over 44.5 (45+)       | SAS @ CLE | draftkings |   7.7  | +12.7% | 0.5%          | lost     |             -1   |                          -0.47 |
-| 2026-12-15  | Ja Morant PA over 44.5 (45+)                | DEN @ POR | draftkings |  25    | +10.1% | 0.1%          | lost     |             -1   |                          -0.1  |
-| 2026-12-15  | Victor Wembanyama PRA over 64.5 (65+)       | SAS @ CLE | draftkings |   8.1  | +9.2%  | 0.3%          | lost     |             -1   |                          -0.32 |
-| 2026-12-15  | Ja Morant AST over 9.5 (10+)                | DEN @ POR | draftkings |   6.45 | +9.0%  | 0.4%          | lost     |             -1   |                          -0.41 |
-| 2026-12-15  | Ja Morant PRA over 49.5 (50+)               | DEN @ POR | draftkings |  26    | +8.8%  | 0.1%          | lost     |             -1   |                          -0.09 |
-| 2026-12-15  | Scoot Henderson AST over 5.5 (6+)           | DEN @ POR | draftkings |   9.1  | +8.2%  | 0.2%          | lost     |             -1   |                          -0.25 |
-| 2026-12-15  | Ja Morant PRA over 39.5 (40+)               | DEN @ POR | draftkings |   6.77 | +7.7%  | 0.3%          | lost     |             -1   |                          -0.33 |
-| 2026-12-15  | Ja Morant PTS over 34.5 (35+)               | DEN @ POR | draftkings |  20    | +7.7%  | 0.1%          | lost     |             -1   |                          -0.1  |
-| 2026-12-15  | Stephon Castle PA over 44.5 (45+)           | SAS @ CLE | draftkings |  26    | +6.9%  | 0.1%          | lost     |             -1   |                          -0.07 |
-| 2026-12-15  | Robert Williams III REB over 11.5 (12+)     | DEN @ POR | draftkings |  12.8  | +6.5%  | 0.1%          | lost     |             -1   |                          -0.14 |
-| 2026-12-15  | Donovan Clingan REB over 19.5 (20+)         | DEN @ POR | draftkings |  16.4  | +5.8%  | 0.1%          | lost     |             -1   |                          -0.09 |
-| 2026-12-15  | Deni Avdija PTS over 44.5 (45+)             | DEN @ POR | draftkings |  26    | +5.6%  | 0.1%          | lost     |             -1   |                          -0.06 |
-| 2026-12-15  | Victor Wembanyama PR over 59.5 (60+)        | SAS @ CLE | draftkings |   7.2  | +5.5%  | 0.2%          | lost     |             -1   |                          -0.22 |
-| 2026-12-15  | Donovan Clingan REB over 17.5 (18+)         | DEN @ POR | draftkings |   9    | +5.2%  | 0.2%          | lost     |             -1   |                          -0.16 |
-| 2026-12-15  | Stephon Castle PTS over 34.5 (35+)          | SAS @ CLE | draftkings |  17.8  | +5.0%  | 0.1%          | lost     |             -1   |                          -0.07 |
-| 2026-12-14  | Kevin Durant AST over 9.5 (10+)             | NYK @ HOU | draftkings |  20.4  | +26.6% | 0.3%          | lost     |             -1   |                          -0.34 |
-| 2026-12-14  | Egor Demin AST over 5.5 (6+)                | BKN @ DET | draftkings |  16.6  | +20.5% | 0.3%          | lost     |             -1   |                          -0.33 |
-| 2026-12-14  | Anthony Davis PA over 34.5 (35+)            | WAS @ BOS | draftkings |  12.6  | +18.8% | 0.4%          | lost     |             -1   |                          -0.41 |
-| 2026-12-14  | Anthony Davis PA over 39.5 (40+)            | WAS @ BOS | draftkings |  25    | +18.1% | 0.2%          | lost     |             -1   |                          -0.19 |
-| 2026-12-14  | Kevin Durant AST over 7.5 (8+)              | NYK @ HOU | draftkings |   7    | +18.0% | 0.8%          | lost     |             -1   |                          -0.75 |
-| 2026-12-14  | Tyler Herro PRA over 49.5 (50+)             | MIL @ DAL | draftkings |  18.6  | +15.9% | 0.2%          | lost     |             -1   |                          -0.23 |
-| 2026-12-14  | Jaren Jackson Jr. PRA over 29.5 (30+)       | MIN @ UTA | draftkings |  13.4  | +15.3% | 0.3%          | lost     |             -1   |                          -0.31 |
-| 2026-12-14  | Devin Booker PA over 49.5 (50+)             | ATL @ PHX | draftkings |  26    | +15.1% | 0.1%          | lost     |             -1   |                          -0.15 |
-| 2026-12-14  | Joel Embiid PA over 39.5 (40+)              | PHI @ ORL | draftkings |  16.2  | +14.6% | 0.2%          | lost     |             -1   |                          -0.24 |
-| 2026-12-14  | Anthony Davis AST over 5.5 (6+)             | WAS @ BOS | draftkings |  15.6  | +14.3% | 0.2%          | lost     |             -1   |                          -0.25 |
-| 2026-12-14  | Jaren Jackson Jr. PA over 24.5 (25+)        | MIN @ UTA | draftkings |  14.4  | +13.8% | 0.3%          | lost     |             -1   |                          -0.26 |
-| 2026-12-14  | Bones Hyland PTS over 29.5 (30+)            | MIN @ UTA | draftkings |  18.2  | +13.8% | 0.2%          | lost     |             -1   |                          -0.2  |
-| 2026-12-14  | Jaren Jackson Jr. PR over 24.5 (25+)        | MIN @ UTA | draftkings |   8.4  | +13.7% | 0.5%          | lost     |             -1   |                          -0.46 |
-| 2026-12-14  | Jaren Jackson Jr. PTS over 24.5 (25+)       | MIN @ UTA | draftkings |  21    | +13.4% | 0.2%          | lost     |             -1   |                          -0.17 |
-| 2026-12-14  | Scottie Barnes PTS over 44.5 (45+)          | TOR @ CHA | draftkings |  21    | +13.1% | 0.2%          | lost     |             -1   |                          -0.16 |
-| 2026-12-14  | Jaren Jackson Jr. PRA over 24.5 (25+)       | MIN @ UTA | draftkings |   6.36 | +13.1% | 0.6%          | lost     |             -1   |                          -0.61 |
-| 2026-12-14  | Julius Randle AST over 7.5 (8+)             | BKN @ DET | draftkings |  13    | +12.9% | 0.3%          | lost     |             -1   |                          -0.27 |
-| 2026-12-14  | Anthony Davis PTS over 34.5 (35+)           | WAS @ BOS | draftkings |  18.2  | +12.8% | 0.2%          | lost     |             -1   |                          -0.19 |
-| 2026-12-14  | Devin Booker PA over 44.5 (45+)             | ATL @ PHX | draftkings |  13.4  | +12.7% | 0.3%          | lost     |             -1   |                          -0.26 |
-| 2026-12-14  | Scottie Barnes PA over 49.5 (50+)           | TOR @ CHA | draftkings |  18.4  | +12.5% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-14  | Anthony Davis PR over 44.5 (45+)            | WAS @ BOS | draftkings |  11.4  | +12.3% | 0.3%          | lost     |             -1   |                          -0.3  |
-| 2026-12-14  | Jaren Jackson Jr. PTS over 19.5 (20+)       | MIN @ UTA | draftkings |   8.6  | +12.0% | 0.4%          | lost     |             -1   |                          -0.4  |
-| 2026-12-14  | Anthony Davis PRA over 49.5 (50+)           | WAS @ BOS | draftkings |  13.6  | +12.0% | 0.2%          | lost     |             -1   |                          -0.24 |
-| 2026-12-14  | Jaren Jackson Jr. PR over 29.5 (30+)        | MIN @ UTA | draftkings |  17.4  | +11.8% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-14  | Jaren Jackson Jr. PA over 19.5 (20+)        | MIN @ UTA | draftkings |   6.22 | +11.7% | 0.6%          | lost     |             -1   |                          -0.56 |
-| 2026-12-13  | LAC to win                                  | LAC @ SAS | draftkings |   4.3  | +27.6% | 2.0%          | lost     |             -1   |                          -2    |
-| 2026-12-13  | Jayson Tatum PA over 49.5 (50+)             | BOS @ BKN | draftkings |  16.6  | +26.3% | 0.4%          | lost     |             -1   |                          -0.42 |
-| 2026-12-13  | Tobias Harris REB over 7.5 (8+)             | LAC @ SAS | draftkings |  15.6  | +23.0% | 0.4%          | lost     |             -1   |                          -0.39 |
-| 2026-12-13  | Jayson Tatum PR over 54.5 (55+)             | BOS @ BKN | draftkings |  21    | +22.3% | 0.3%          | lost     |             -1   |                          -0.28 |
-| 2026-12-13  | Shai Gilgeous-Alexander AST over 9.5 (10+)  | TOR @ OKC | draftkings |  12.6  | +21.6% | 0.5%          | lost     |             -1   |                          -0.47 |
-| 2026-12-13  | Jayson Tatum PR over 49.5 (50+)             | BOS @ BKN | draftkings |  12.2  | +20.8% | 0.5%          | lost     |             -1   |                          -0.46 |
-| 2026-12-13  | Day'Ron Sharpe AST over 7.5 (8+)            | BOS @ BKN | draftkings |  20.6  | +18.5% | 0.2%          | lost     |             -1   |                          -0.24 |
-| 2026-12-13  | Jayson Tatum PA over 54.5 (55+)             | BOS @ BKN | draftkings |  25    | +17.7% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-13  | Shai Gilgeous-Alexander AST over 11.5 (12+) | TOR @ OKC | draftkings |  29    | +17.3% | 0.1%          | lost     |             -1   |                          -0.15 |
-| 2026-12-13  | Andrew Nembhard AST over 11.5 (12+)         | DET @ IND | draftkings |  14.6  | +15.3% | 0.3%          | lost     |             -1   |                          -0.28 |
-| 2026-12-13  | Kevin Durant PA over 39.5 (40+)             | HOU @ CHI | draftkings |  17.6  | +14.6% | 0.2%          | lost     |             -1   |                          -0.22 |
-| 2026-12-13  | RJ Barrett REB over 9.5 (10+)               | TOR @ OKC | draftkings |  16    | +13.6% | 0.2%          | lost     |             -1   |                          -0.23 |
-| 2026-12-13  | Pascal Siakam PTS over 34.5 (35+)           | DET @ IND | draftkings |  19.2  | +13.1% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-13  | Kevin Huerter PRA over 29.5 (30+)           | DET @ IND | draftkings |  14.2  | +12.7% | 0.2%          | lost     |             -1   |                          -0.24 |
-| 2026-12-13  | Victor Wembanyama AST over 5.5 (6+)         | LAC @ SAS | draftkings |   7.4  | +12.4% | 0.5%          | won      |              6.4 |                           3.07 |
-| 2026-12-13  | Jared McCain PTS over 24.5 (25+)            | TOR @ OKC | draftkings |  11.8  | +12.2% | 0.3%          | lost     |             -1   |                          -0.28 |
-| 2026-12-13  | Kevin Huerter PA over 24.5 (25+)            | DET @ IND | draftkings |  14.4  | +12.1% | 0.2%          | lost     |             -1   |                          -0.23 |
-| 2026-12-13  | Victor Wembanyama AST over 7.5 (8+)         | LAC @ SAS | draftkings |  24    | +12.1% | 0.1%          | won      |             23   |                           2.99 |
-| 2026-12-13  | Jared McCain PA over 29.5 (30+)             | TOR @ OKC | draftkings |  19    | +11.8% | 0.2%          | lost     |             -1   |                          -0.16 |
-| 2026-12-13  | Kevin Durant PTS over 34.5 (35+)            | HOU @ CHI | draftkings |  17    | +11.6% | 0.2%          | lost     |             -1   |                          -0.18 |
-| 2026-12-13  | RJ Barrett AST over 7.5 (8+)                | TOR @ OKC | draftkings |  22    | +11.5% | 0.1%          | lost     |             -1   |                          -0.14 |
-| 2026-12-13  | Day'Ron Sharpe AST over 5.5 (6+)            | BOS @ BKN | draftkings |   6.16 | +11.5% | 0.6%          | lost     |             -1   |                          -0.56 |
-| 2026-12-13  | Pascal Siakam PRA over 44.5 (45+)           | DET @ IND | draftkings |  15.2  | +11.3% | 0.2%          | lost     |             -1   |                          -0.2  |
-| 2026-12-13  | RJ Barrett REB over 7.5 (8+)                | TOR @ OKC | draftkings |   6.08 | +11.0% | 0.5%          | lost     |             -1   |                          -0.54 |
-| 2026-12-13  | Kevin Durant PRA over 44.5 (45+)            | HOU @ CHI | draftkings |  12.4  | +10.9% | 0.2%          | lost     |             -1   |                          -0.24 |
-| 2026-12-12  | Trae Young AST over 15.5 (16+)              | CHA @ WAS | draftkings |  26    | +22.4% | 0.2%          | lost     |             -1   |                          -0.22 |
-| 2026-12-12  | Rudy Gobert PTS over 19.5 (20+)             | MIN @ PHX | draftkings |  18.8  | +21.3% | 0.3%          | lost     |             -1   |                          -0.3  |
-| 2026-12-12  | Trae Young AST over 13.5 (14+)              | CHA @ WAS | draftkings |  11.4  | +17.7% | 0.4%          | lost     |             -1   |                          -0.43 |
+| 2026-12-17  | Andrew Nembhard AST over 11.5 (12+)         | POR @ IND | draftkings |  14.6  | +16.8% | 0.3%          | lost     |               -1 |                          -0.31 |
+| 2026-12-17  | Nikola Jokic AST over 15.5 (16+)            | ATL @ DEN | draftkings |  23    | +15.1% | 0.2%          | lost     |               -1 |                          -0.17 |
+| 2026-12-17  | Andrew Nembhard AST over 9.5 (10+)          | POR @ IND | draftkings |   6.01 | +11.3% | 0.6%          | lost     |               -1 |                          -0.56 |
+| 2026-12-17  | Nikola Jokic AST over 13.5 (14+)            | ATL @ DEN | draftkings |  10.1  | +10.5% | 0.3%          | lost     |               -1 |                          -0.29 |
+| 2026-12-17  | Cooper Flagg PRA over 64.5 (65+)            | DAL @ PHI | draftkings |  24    | +8.6%  | 0.1%          | lost     |               -1 |                          -0.09 |
+| 2026-12-17  | Ja Morant PRA over 44.5 (45+)               | POR @ IND | draftkings |  13.2  | +8.4%  | 0.2%          | lost     |               -1 |                          -0.17 |
+| 2026-12-17  | Onyeka Okongwu PTS over 29.5 (30+)          | ATL @ DEN | draftkings |  22    | +7.9%  | 0.1%          | lost     |               -1 |                          -0.09 |
+| 2026-12-17  | Daniel Gafford REB over 13.5 (14+)          | DAL @ PHI | draftkings |  16.2  | +7.0%  | 0.1%          | lost     |               -1 |                          -0.11 |
+| 2026-12-17  | Jamal Murray PTS over 39.5 (40+)            | ATL @ DEN | draftkings |  19.2  | +6.9%  | 0.1%          | lost     |               -1 |                          -0.1  |
+| 2026-12-17  | Onyeka Okongwu PTS over 24.5 (25+)          | ATL @ DEN | draftkings |   9    | +6.9%  | 0.2%          | lost     |               -1 |                          -0.22 |
+| 2026-12-17  | Deni Avdija PTS over 39.5 (40+)             | POR @ IND | draftkings |  14.6  | +6.7%  | 0.1%          | lost     |               -1 |                          -0.12 |
+| 2026-12-17  | Jamal Murray PA over 44.5 (45+)             | ATL @ DEN | draftkings |  15    | +6.3%  | 0.1%          | lost     |               -1 |                          -0.11 |
+| 2026-12-17  | Daniel Gafford REB over 11.5 (12+)          | DAL @ PHI | draftkings |   7.4  | +6.2%  | 0.2%          | lost     |               -1 |                          -0.24 |
+| 2026-12-17  | T.J. McConnell AST over 9.5 (10+)           | POR @ IND | draftkings |  17.8  | +5.9%  | 0.1%          | lost     |               -1 |                          -0.09 |
+| 2026-12-17  | Deni Avdija PTS over 44.5 (45+)             | POR @ IND | draftkings |  28    | +5.8%  | 0.1%          | lost     |               -1 |                          -0.05 |
+| 2026-12-17  | Ja Morant PTS over 34.5 (35+)               | POR @ IND | draftkings |  16.4  | +5.5%  | 0.1%          | lost     |               -1 |                          -0.09 |
+| 2026-12-17  | Cooper Flagg PR over 49.5 (50+)             | DAL @ PHI | draftkings |  11.8  | +5.1%  | 0.1%          | lost     |               -1 |                          -0.12 |
+| 2026-12-16  | Andrew Nembhard AST over 11.5 (12+)         | GSW @ IND | draftkings |  19    | +60.6% | 0.8%          | lost     |               -1 |                          -0.84 |
+| 2026-12-16  | Amen Thompson PRA over 39.5 (40+)           | MIL @ HOU | draftkings |  16.8  | +39.5% | 0.6%          | lost     |               -1 |                          -0.62 |
+| 2026-12-16  | Draymond Green PA over 19.5 (20+)           | GSW @ IND | draftkings |  16.4  | +32.7% | 0.5%          | lost     |               -1 |                          -0.53 |
+| 2026-12-16  | Draymond Green PRA over 24.5 (25+)          | GSW @ IND | draftkings |  11.4  | +32.5% | 0.8%          | lost     |               -1 |                          -0.78 |
+| 2026-12-16  | Amen Thompson PTS over 29.5 (30+)           | MIL @ HOU | draftkings |  28    | +32.1% | 0.3%          | lost     |               -1 |                          -0.3  |
+| 2026-12-16  | RJ Barrett REB over 9.5 (10+)               | SAS @ TOR | draftkings |  17.8  | +29.7% | 0.4%          | lost     |               -1 |                          -0.44 |
+| 2026-12-16  | Draymond Green AST over 9.5 (10+)           | GSW @ IND | draftkings |  15.8  | +27.6% | 0.5%          | lost     |               -1 |                          -0.47 |
+| 2026-12-16  | Amen Thompson PTS over 24.5 (25+)           | MIL @ HOU | draftkings |  11.2  | +27.0% | 0.7%          | lost     |               -1 |                          -0.66 |
+| 2026-12-16  | Victor Wembanyama PRA over 69.5 (70+)       | SAS @ TOR | draftkings |  24    | +24.0% | 0.3%          | lost     |               -1 |                          -0.26 |
+| 2026-12-16  | Kel'el Ware AST over 3.5 (4+)               | MIL @ HOU | draftkings |  14    | +23.7% | 0.5%          | lost     |               -1 |                          -0.46 |
+| 2026-12-16  | Scottie Barnes AST over 11.5 (12+)          | SAS @ TOR | draftkings |  26    | +23.5% | 0.2%          | lost     |               -1 |                          -0.24 |
+| 2026-12-16  | Mitchell Robinson REB over 13.5 (14+)       | WAS @ BOS | draftkings |  13.8  | +22.8% | 0.4%          | lost     |               -1 |                          -0.44 |
+| 2026-12-16  | Scottie Barnes AST over 9.5 (10+)           | SAS @ TOR | draftkings |  10.5  | +22.5% | 0.6%          | lost     |               -1 |                          -0.59 |
+| 2026-12-16  | Pascal Siakam AST over 7.5 (8+)             | GSW @ IND | draftkings |  25    | +22.4% | 0.2%          | lost     |               -1 |                          -0.23 |
+| 2026-12-16  | Neemias Queta REB over 13.5 (14+)           | WAS @ BOS | draftkings |  17.6  | +22.4% | 0.3%          | lost     |               -1 |                          -0.34 |
+| 2026-12-16  | Victor Wembanyama PRA over 64.5 (65+)       | SAS @ TOR | draftkings |  14.6  | +22.2% | 0.4%          | lost     |               -1 |                          -0.41 |
+| 2026-12-16  | Kevin Huerter PRA over 24.5 (25+)           | PHX @ DET | draftkings |   9.6  | +22.1% | 0.6%          | lost     |               -1 |                          -0.64 |
+| 2026-12-16  | Draymond Green PRA over 29.5 (30+)          | GSW @ IND | draftkings |  26    | +21.7% | 0.2%          | lost     |               -1 |                          -0.22 |
+| 2026-12-16  | Amen Thompson AST over 7.5 (8+)             | MIL @ HOU | draftkings |  25    | +21.6% | 0.2%          | lost     |               -1 |                          -0.23 |
+| 2026-12-16  | Pascal Siakam AST over 5.5 (6+)             | GSW @ IND | draftkings |   7.9  | +21.3% | 0.8%          | lost     |               -1 |                          -0.77 |
+| 2026-12-16  | RJ Barrett PRA over 39.5 (40+)              | SAS @ TOR | draftkings |  13.6  | +20.6% | 0.4%          | lost     |               -1 |                          -0.41 |
+| 2026-12-16  | Amen Thompson AST over 5.5 (6+)             | MIL @ HOU | draftkings |   7.7  | +19.8% | 0.7%          | lost     |               -1 |                          -0.74 |
+| 2026-12-16  | Kevin Durant PTS over 39.5 (40+)            | MIL @ HOU | draftkings |  29    | +19.7% | 0.2%          | lost     |               -1 |                          -0.18 |
+| 2026-12-16  | RJ Barrett PTS over 34.5 (35+)              | SAS @ TOR | draftkings |  28    | +19.1% | 0.2%          | lost     |               -1 |                          -0.18 |
+| 2026-12-16  | Kevin Huerter PRA over 29.5 (30+)           | PHX @ DET | draftkings |  22    | +18.0% | 0.2%          | lost     |               -1 |                          -0.21 |
+| 2026-12-15  | Victor Wembanyama PTS over 54.5 (55+)       | SAS @ CLE | draftkings |  29    | +33.0% | 0.3%          | lost     |               -1 |                          -0.29 |
+| 2026-12-15  | Victor Wembanyama PTS over 49.5 (50+)       | SAS @ CLE | draftkings |  15.6  | +25.4% | 0.4%          | lost     |               -1 |                          -0.44 |
+| 2026-12-15  | Victor Wembanyama PA over 59.5 (60+)        | SAS @ CLE | draftkings |  26    | +16.2% | 0.2%          | lost     |               -1 |                          -0.16 |
+| 2026-12-15  | Victor Wembanyama PRA over 69.5 (70+)       | SAS @ CLE | draftkings |  14.4  | +15.9% | 0.3%          | lost     |               -1 |                          -0.3  |
+| 2026-12-15  | Ja Morant AST over 11.5 (12+)               | DEN @ POR | draftkings |  16.6  | +14.5% | 0.2%          | lost     |               -1 |                          -0.23 |
+| 2026-12-15  | Ja Morant PRA over 44.5 (45+)               | DEN @ POR | draftkings |  14.6  | +13.7% | 0.2%          | lost     |               -1 |                          -0.25 |
+| 2026-12-15  | Ja Morant PA over 39.5 (40+)                | DEN @ POR | draftkings |  13    | +13.3% | 0.3%          | lost     |               -1 |                          -0.28 |
+| 2026-12-15  | Victor Wembanyama PTS over 44.5 (45+)       | SAS @ CLE | draftkings |   7.7  | +12.7% | 0.5%          | lost     |               -1 |                          -0.47 |
+| 2026-12-15  | Ja Morant PA over 44.5 (45+)                | DEN @ POR | draftkings |  25    | +10.1% | 0.1%          | lost     |               -1 |                          -0.1  |
+| 2026-12-15  | Victor Wembanyama PRA over 64.5 (65+)       | SAS @ CLE | draftkings |   8.1  | +9.2%  | 0.3%          | lost     |               -1 |                          -0.32 |
+| 2026-12-15  | Ja Morant AST over 9.5 (10+)                | DEN @ POR | draftkings |   6.45 | +9.0%  | 0.4%          | lost     |               -1 |                          -0.41 |
+| 2026-12-15  | Ja Morant PRA over 49.5 (50+)               | DEN @ POR | draftkings |  26    | +8.8%  | 0.1%          | lost     |               -1 |                          -0.09 |
+| 2026-12-15  | Scoot Henderson AST over 5.5 (6+)           | DEN @ POR | draftkings |   9.1  | +8.2%  | 0.2%          | lost     |               -1 |                          -0.25 |
+| 2026-12-15  | Ja Morant PRA over 39.5 (40+)               | DEN @ POR | draftkings |   6.77 | +7.7%  | 0.3%          | lost     |               -1 |                          -0.33 |
+| 2026-12-15  | Ja Morant PTS over 34.5 (35+)               | DEN @ POR | draftkings |  20    | +7.7%  | 0.1%          | lost     |               -1 |                          -0.1  |
+| 2026-12-15  | Stephon Castle PA over 44.5 (45+)           | SAS @ CLE | draftkings |  26    | +6.9%  | 0.1%          | lost     |               -1 |                          -0.07 |
+| 2026-12-15  | Robert Williams III REB over 11.5 (12+)     | DEN @ POR | draftkings |  12.8  | +6.5%  | 0.1%          | lost     |               -1 |                          -0.14 |
+| 2026-12-15  | Donovan Clingan REB over 19.5 (20+)         | DEN @ POR | draftkings |  16.4  | +5.8%  | 0.1%          | lost     |               -1 |                          -0.09 |
+| 2026-12-15  | Deni Avdija PTS over 44.5 (45+)             | DEN @ POR | draftkings |  26    | +5.6%  | 0.1%          | lost     |               -1 |                          -0.06 |
+| 2026-12-15  | Victor Wembanyama PR over 59.5 (60+)        | SAS @ CLE | draftkings |   7.2  | +5.5%  | 0.2%          | lost     |               -1 |                          -0.22 |
+| 2026-12-15  | Donovan Clingan REB over 17.5 (18+)         | DEN @ POR | draftkings |   9    | +5.2%  | 0.2%          | lost     |               -1 |                          -0.16 |
+| 2026-12-15  | Stephon Castle PTS over 34.5 (35+)          | SAS @ CLE | draftkings |  17.8  | +5.0%  | 0.1%          | lost     |               -1 |                          -0.07 |
+| 2026-12-14  | Kevin Durant AST over 9.5 (10+)             | NYK @ HOU | draftkings |  20.4  | +26.6% | 0.3%          | lost     |               -1 |                          -0.34 |
+| 2026-12-14  | Egor Demin AST over 5.5 (6+)                | BKN @ DET | draftkings |  16.6  | +20.5% | 0.3%          | lost     |               -1 |                          -0.33 |
+| 2026-12-14  | Anthony Davis PA over 34.5 (35+)            | WAS @ BOS | draftkings |  12.6  | +18.8% | 0.4%          | lost     |               -1 |                          -0.41 |
+| 2026-12-14  | Anthony Davis PA over 39.5 (40+)            | WAS @ BOS | draftkings |  25    | +18.1% | 0.2%          | lost     |               -1 |                          -0.19 |
+| 2026-12-14  | Kevin Durant AST over 7.5 (8+)              | NYK @ HOU | draftkings |   7    | +18.0% | 0.8%          | lost     |               -1 |                          -0.75 |
+| 2026-12-14  | Tyler Herro PRA over 49.5 (50+)             | MIL @ DAL | draftkings |  18.6  | +15.9% | 0.2%          | lost     |               -1 |                          -0.23 |
+| 2026-12-14  | Jaren Jackson Jr. PRA over 29.5 (30+)       | MIN @ UTA | draftkings |  13.4  | +15.3% | 0.3%          | lost     |               -1 |                          -0.31 |
+| 2026-12-14  | Devin Booker PA over 49.5 (50+)             | ATL @ PHX | draftkings |  26    | +15.1% | 0.1%          | lost     |               -1 |                          -0.15 |
+| 2026-12-14  | Joel Embiid PA over 39.5 (40+)              | PHI @ ORL | draftkings |  16.2  | +14.6% | 0.2%          | lost     |               -1 |                          -0.24 |
+| 2026-12-14  | Anthony Davis AST over 5.5 (6+)             | WAS @ BOS | draftkings |  15.6  | +14.3% | 0.2%          | lost     |               -1 |                          -0.25 |
+| 2026-12-14  | Jaren Jackson Jr. PA over 24.5 (25+)        | MIN @ UTA | draftkings |  14.4  | +13.8% | 0.3%          | lost     |               -1 |                          -0.26 |
+| 2026-12-14  | Bones Hyland PTS over 29.5 (30+)            | MIN @ UTA | draftkings |  18.2  | +13.8% | 0.2%          | lost     |               -1 |                          -0.2  |
+| 2026-12-14  | Jaren Jackson Jr. PR over 24.5 (25+)        | MIN @ UTA | draftkings |   8.4  | +13.7% | 0.5%          | lost     |               -1 |                          -0.46 |
+| 2026-12-14  | Jaren Jackson Jr. PTS over 24.5 (25+)       | MIN @ UTA | draftkings |  21    | +13.4% | 0.2%          | lost     |               -1 |                          -0.17 |
+| 2026-12-14  | Scottie Barnes PTS over 44.5 (45+)          | TOR @ CHA | draftkings |  21    | +13.1% | 0.2%          | lost     |               -1 |                          -0.16 |
+| 2026-12-14  | Jaren Jackson Jr. PRA over 24.5 (25+)       | MIN @ UTA | draftkings |   6.36 | +13.1% | 0.6%          | lost     |               -1 |                          -0.61 |
+| 2026-12-14  | Julius Randle AST over 7.5 (8+)             | BKN @ DET | draftkings |  13    | +12.9% | 0.3%          | lost     |               -1 |                          -0.27 |
+| 2026-12-14  | Anthony Davis PTS over 34.5 (35+)           | WAS @ BOS | draftkings |  18.2  | +12.8% | 0.2%          | lost     |               -1 |                          -0.19 |
+| 2026-12-14  | Devin Booker PA over 44.5 (45+)             | ATL @ PHX | draftkings |  13.4  | +12.7% | 0.3%          | lost     |               -1 |                          -0.26 |
+| 2026-12-14  | Scottie Barnes PA over 49.5 (50+)           | TOR @ CHA | draftkings |  18.4  | +12.5% | 0.2%          | lost     |               -1 |                          -0.18 |
+| 2026-12-14  | Anthony Davis PR over 44.5 (45+)            | WAS @ BOS | draftkings |  11.4  | +12.3% | 0.3%          | lost     |               -1 |                          -0.3  |
+| 2026-12-14  | Jaren Jackson Jr. PTS over 19.5 (20+)       | MIN @ UTA | draftkings |   8.6  | +12.0% | 0.4%          | lost     |               -1 |                          -0.4  |
+| 2026-12-14  | Anthony Davis PRA over 49.5 (50+)           | WAS @ BOS | draftkings |  13.6  | +12.0% | 0.2%          | lost     |               -1 |                          -0.24 |
+| 2026-12-14  | Jaren Jackson Jr. PR over 29.5 (30+)        | MIN @ UTA | draftkings |  17.4  | +11.8% | 0.2%          | lost     |               -1 |                          -0.18 |
+| 2026-12-14  | Jaren Jackson Jr. PA over 19.5 (20+)        | MIN @ UTA | draftkings |   6.22 | +11.7% | 0.6%          | lost     |               -1 |                          -0.56 |
+| 2026-12-13  | LAC to win                                  | LAC @ SAS | draftkings |   4.3  | +27.6% | 2.0%          | lost     |               -1 |                          -2    |
+| 2026-12-13  | Jayson Tatum PA over 49.5 (50+)             | BOS @ BKN | draftkings |  16.6  | +26.3% | 0.4%          | lost     |               -1 |                          -0.42 |
+| 2026-12-13  | Tobias Harris REB over 7.5 (8+)             | LAC @ SAS | draftkings |  15.6  | +23.0% | 0.4%          | lost     |               -1 |                          -0.39 |
+| 2026-12-13  | Jayson Tatum PR over 54.5 (55+)             | BOS @ BKN | draftkings |  21    | +22.3% | 0.3%          | lost     |               -1 |                          -0.28 |
+| 2026-12-13  | Shai Gilgeous-Alexander AST over 9.5 (10+)  | TOR @ OKC | draftkings |  12.6  | +21.6% | 0.5%          | lost     |               -1 |                          -0.47 |
+| 2026-12-13  | Jayson Tatum PR over 49.5 (50+)             | BOS @ BKN | draftkings |  12.2  | +20.8% | 0.5%          | lost     |               -1 |                          -0.46 |
+| 2026-12-13  | Day'Ron Sharpe AST over 7.5 (8+)            | BOS @ BKN | draftkings |  20.6  | +18.5% | 0.2%          | lost     |               -1 |                          -0.24 |
+| 2026-12-13  | Jayson Tatum PA over 54.5 (55+)             | BOS @ BKN | draftkings |  25    | +17.7% | 0.2%          | lost     |               -1 |                          -0.18 |
+| 2026-12-13  | Shai Gilgeous-Alexander AST over 11.5 (12+) | TOR @ OKC | draftkings |  29    | +17.3% | 0.1%          | lost     |               -1 |                          -0.15 |
+| 2026-12-13  | Andrew Nembhard AST over 11.5 (12+)         | DET @ IND | draftkings |  14.6  | +15.3% | 0.3%          | lost     |               -1 |                          -0.28 |
+| 2026-12-13  | Kevin Durant PA over 39.5 (40+)             | HOU @ CHI | draftkings |  17.6  | +14.6% | 0.2%          | lost     |               -1 |                          -0.22 |
 
 </details>
 
@@ -261,7 +261,7 @@ TODAY.md's "check news first" table: bets that clear the bar but where the model
 
 | period       |   bets |   won |   profit (units) |   ROI % (flat) |   staked (% bankroll) |   profit at sheet stakes (% bankroll) |   ROI % (sheet stakes) |
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|
-| Last 7 days  |     43 |    15 |            -4.03 |           -9.4 |                  54.3 |                                 -7.74 |                  -14.3 |
+| Last 7 days  |     39 |    14 |            -2.97 |           -7.6 |                  49.3 |                                 -4.73 |                   -9.6 |
 | Last 30 days |    148 |    71 |            23.97 |           16.2 |                 194.3 |                                 43.32 |                   22.3 |
 | Whole season |    234 |   111 |            21.75 |            9.3 |                 322.7 |                                 46.91 |                   14.5 |
 
@@ -307,7 +307,7 @@ TODAY.md's "check news first" table: bets that clear the bar but where the model
 | 2026-12-12  | Jamal Murray STL over 1.5 (2+)              | DEN @ UTA | draftkings   |   2.7  | +25.1% | 2.0%          | won      |             1.7  |                           3.4  |
 | 2026-12-12  | Meleek Thomas 3PM under 1.5                 | GSW @ CLE | draftkings   |   2.39 | +7.9%  | 1.4%          | won      |             1.39 |                           1.97 |
 | 2026-12-12  | Charles Bassey PTS under 10.5               | GSW @ CLE | pointsbetau  |   2    | +7.6%  | 1.9%          | lost     |            -1    |                          -1.91 |
-| 2026-12-12  | Meleek Thomas PTS under 10.5                | GSW @ CLE | draftkings   |   1.95 | +7.3%  | 1.9%          | won      |             0.95 |                           1.82 |
+| 2026-12-12  | Meleek Thomas PTS under 10.5                | GSW @ CLE | pointsbetau  |   1.95 | +7.3%  | 1.9%          | won      |             0.95 |                           1.82 |
 | 2026-12-10  | Andrew Nembhard AST over 7.5 (8+)           | IND @ WAS | draftkings   |   3.3  | +14.0% | 1.5%          | lost     |            -1    |                          -1.52 |
 | 2026-12-10  | Bones Hyland PTS over 19.5 (20+)            | MIN @ SAC | draftkings   |   3.54 | +7.7%  | 0.8%          | won      |             2.54 |                           1.93 |
 | 2026-12-10  | Scoot Henderson PTS over 19.5 (20+)         | POR @ DAL | draftkings   |   3.74 | +6.7%  | 0.6%          | lost     |            -1    |                          -0.61 |
@@ -378,14 +378,15 @@ TODAY.md's "not on Sportsbet" table: bets that meet the best-bets rules (EV ≥ 
 
 | period       |   bets |   won |   profit (units) |   ROI % (flat) |   staked (% bankroll) |   profit at sheet stakes (% bankroll) |   ROI % (sheet stakes) |
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|
-| Last 7 days  |      4 |     3 |             4.07 |          101.8 |                   4.3 |                                  2.99 |                   69.9 |
-| Last 30 days |     15 |     8 |             2.92 |           19.5 |                  19.2 |                                  2.83 |                   14.7 |
-| Whole season |     24 |    11 |             0.22 |            0.9 |                  31.5 |                                 -0.26 |                   -0.8 |
+| Last 7 days  |      4 |     4 |             7.94 |          198.5 |                   3.6 |                                  5.76 |                  160   |
+| Last 30 days |     16 |     9 |             5.79 |           36.2 |                  19.8 |                                  4.38 |                   22.1 |
+| Whole season |     25 |    12 |             3.09 |           12.4 |                  32   |                                  1.29 |                    4   |
 
-<details><summary>Every not-on-Sportsbet bet (24)</summary>
+<details><summary>Every not-on-Sportsbet bet (25)</summary>
 
 | date (US)   | bet                                 | game      | book        |   odds | EV     | sheet stake   | result   |   units (1 flat) |   profit at stake (% bankroll) |
 |:------------|:------------------------------------|:----------|:------------|-------:|:-------|:--------------|:---------|-----------------:|-------------------------------:|
+| 2026-12-17  | Andrew Nembhard AST over 8.5 (9+)   | POR @ IND | draftkings  |   3.87 | +6.2%  | 0.5%          | won      |             2.87 |                           1.55 |
 | 2026-12-13  | Andrew Nembhard AST over 8.5 (9+)   | DET @ IND | draftkings  |   3.92 | +5.9%  | 0.5%          | won      |             2.92 |                           1.46 |
 | 2026-12-13  | Allen Graves PTS under 7.5          | TOR @ OKC | pointsbetau |   2.05 | +5.5%  | 1.3%          | won      |             1.05 |                           1.38 |
 | 2026-12-12  | Dominick Barlow PTS under 7.5       | ORL @ PHI | pointsbetau |   2.1  | +5.5%  | 1.2%          | won      |             1.1  |                           1.38 |
@@ -419,8 +420,8 @@ TODAY.md's "not on Sportsbet" table: bets that meet the best-bets rules (EV ≥ 
 
 | period       |   bets |   won |   profit (units) |   ROI % (flat) |   staked (% bankroll) |   profit at sheet stakes (% bankroll) |   ROI % (sheet stakes) |   avg CLV % |   beat closing % |   bets with an Aussie close |   avg CLV vs Aussie close % |   beat Aussie close % |
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|------------:|-----------------:|----------------------------:|----------------------------:|----------------------:|
-| Last 7 days  |     45 |    17 |             4.19 |            9.3 |                  33.4 |                                 -5.21 |                  -15.6 |        -1.1 |             37.8 |                          15 |                         5.2 |                  66.7 |
-| Last 30 days |    126 |    54 |             1.29 |            1   |                 108.9 |                                 -0.36 |                   -0.3 |         1.4 |             50   |                          55 |                         5.1 |                  54.5 |
+| Last 7 days  |     36 |    16 |            11.19 |           31.1 |                  23.8 |                                  1.43 |                    6   |        -2   |             33.3 |                           9 |                         5.1 |                  66.7 |
+| Last 30 days |    122 |    53 |             3.01 |            2.5 |                 104.9 |                                  3.62 |                    3.5 |         1   |             48.4 |                          53 |                         4.6 |                  52.8 |
 | Whole season |    230 |    95 |             3.67 |            1.6 |                 184.3 |                                  1.7  |                    0.9 |         2.2 |             51.3 |                          96 |                         5.3 |                  54.2 |
 
 <details><summary>Every bet that showed at any time (odds = first price shown) (230)</summary>
@@ -498,7 +499,7 @@ TODAY.md's "not on Sportsbet" table: bets that meet the best-bets rules (EV ≥ 
 | 2026-12-02  | PHI to win                                | DEN @ PHI | draftkings  |   3.35 | -2.5%  | 0.0%          | won      |             2.35 |                           0    |
 | 2026-12-02  | DET to win                                | MEM @ DET | draftkings  |   1.65 | -4.7%  | 0.0%          | won      |             0.65 |                           0    |
 | 2026-12-01  | MIN to win                                | MIN @ POR | draftkings  |   2.45 | +11.1% | 1.8%          | won      |             1.45 |                           2.68 |
-| 2026-12-01  | Buddy Hield PTS under 13.5                | NYK @ CHI | tab         |   1.95 | +5.0%  | 1.3%          | won      |             0.95 |                           1.25 |
+| 2026-12-01  | Buddy Hield PTS under 13.5                | NYK @ CHI | unibet      |   1.95 | +5.0%  | 1.3%          | won      |             0.95 |                           1.25 |
 | 2026-12-01  | Tyrese Haliburton PTS over 13.5 (14+)     | IND @ CLE | pointsbetau |   2.1  | +3.3%  | 0.8%          | lost     |            -1    |                          -0.75 |
 | 2026-12-01  | Keyonte George AST over 7.5 (8+)          | UTA @ GSW | draftkings  |   3.9  | +1.7%  | 0.2%          | lost     |            -1    |                          -0.18 |
 | 2026-12-01  | Rudy Gobert PA over 10.5 (11+)            | MIN @ POR | draftkings  |   2    | -2.0%  | 0.0%          | won      |             1    |                           0    |
@@ -540,14 +541,28 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 
 | period       |   bets |   won |   profit (units) |   ROI % (flat) |   staked (% bankroll) |   profit at sheet stakes (% bankroll) |   ROI % (sheet stakes) |
 |:-------------|-------:|------:|-----------------:|---------------:|----------------------:|--------------------------------------:|-----------------------:|
-| Last 7 days  |    225 |   120 |            12.4  |            5.5 |                  92.9 |                                  8.19 |                    8.8 |
-| Last 30 days |    700 |   361 |            14.41 |            2.1 |                 284.8 |                                  8.47 |                    3   |
-| Whole season |   1118 |   559 |           -10.68 |           -1   |                 446   |                                  8.27 |                    1.9 |
+| Last 7 days  |    180 |   104 |            25.79 |           14.3 |                  68.2 |                                 15.82 |                   23.2 |
+| Last 30 days |    697 |   361 |            16.86 |            2.4 |                 279.4 |                                  9.51 |                    3.4 |
+| Whole season |   1130 |   566 |            -8.81 |           -0.8 |                 449   |                                  8.45 |                    1.9 |
 
-<details><summary>Every graded game prop (1118)</summary>
+<details><summary>Every graded game prop (1130)</summary>
 
 | date (US)   | bet                                       | game      | book        |   odds | EV    | sheet stake   | result   |   units (1 flat) |   profit at stake (% bankroll) |
 |:------------|:------------------------------------------|:----------|:------------|-------:|:------|:--------------|:---------|-----------------:|-------------------------------:|
+| 2026-12-17  | Corey Kispert PTS over 9.5 (10+)          | ATL @ DEN | pointsbetau |   1.95 | +3.3% | 0.9%          | won      |             0.95 |                           0.81 |
+| 2026-12-17  | Luguentz Dort PTS under 10.5              | ATL @ DEN | draftkings  |   2.01 | +2.6% | 0.6%          | lost     |            -1    |                          -0.64 |
+| 2026-12-17  | Tyrese Maxey PTS under 23.5               | DAL @ PHI | unibet      |   1.88 | +2.1% | 0.6%          | lost     |            -1    |                          -0.6  |
+| 2026-12-17  | DeMar DeRozan PTS under 11.5              | ATL @ DEN | draftkings  |   1.97 | +1.2% | 0.3%          | lost     |            -1    |                          -0.32 |
+| 2026-12-17  | Sidy Cissoko PTS over 7.5 (8+)            | POR @ IND | pointsbetau |   2.1  | +1.0% | 0.2%          | won      |             1.1  |                           0.26 |
+| 2026-12-17  | Naji Marshall PTS over 12.5 (13+)         | DAL @ PHI | unibet      |   2.04 | +1.0% | 0.2%          | won      |             1.04 |                           0.25 |
+| 2026-12-17  | Luguentz Dort PTS under 11.5              | ATL @ DEN | betright    |   1.8  | +1.0% | 0.3%          | won      |             0.8  |                           0.24 |
+| 2026-12-17  | Daniel Gafford 3PM over 0.5 (1+)          | DAL @ PHI | draftkings  |   3.97 | +0.7% | 0.1%          | lost     |            -1    |                          -0.06 |
+| 2026-12-17  | Onyeka Okongwu PTS over 14.5 (15+)        | ATL @ DEN | betright    |   1.86 | +0.4% | 0.1%          | won      |             0.86 |                           0.09 |
+| 2026-12-17  | Nikola Jokic PTS under 26.5               | ATL @ DEN | unibet      |   1.87 | +0.3% | 0.1%          | lost     |            -1    |                          -0.08 |
+| 2026-12-17  | Luguentz Dort 3PM under 1.5               | ATL @ DEN | draftkings  |   2.24 | +0.2% | 0.1%          | won      |             1.24 |                           0.06 |
+| 2026-12-17  | Andrew Nembhard AST over 6.5 (7+)         | POR @ IND | draftkings  |   1.93 | +0.2% | 0.1%          | won      |             0.93 |                           0.06 |
+| 2026-12-17  | Santi Aldama PTS over 6.5 (7+)            | DAL @ PHI | neds        |   1.88 | +0.1% | 0.0%          | won      |             0.88 |                           0.04 |
+| 2026-12-17  | Dyson Daniels RA under 15.5               | ATL @ DEN | draftkings  |   1.94 | +0.0% | 0.0%          | lost     |            -1    |                          -0    |
 | 2026-12-16  | Kevin Huerter PTS over 9.5 (10+)          | PHX @ DET | pointsbetau |   2    | +6.9% | 1.7%          | won      |             1    |                           1.72 |
 | 2026-12-16  | Walker Kessler PTS under 11.5             | LAL @ MIN | sportsbet   |   1.96 | +4.1% | 1.1%          | won      |             0.96 |                           1.04 |
 | 2026-12-16  | Jalen Duren PTS under 12.5                | PHX @ DET | sportsbet   |   1.96 | +3.3% | 0.9%          | won      |             0.96 |                           0.84 |
@@ -605,12 +620,11 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 | 2026-12-15  | Toumani Camara PTS over 13.5 (14+)        | DEN @ POR | pointsbetau |   2    | +1.2% | 0.3%          | lost     |            -1    |                          -0.29 |
 | 2026-12-15  | Peyton Watson PTS under 10.5              | SAS @ CLE | pointsbetau |   2    | +0.9% | 0.2%          | won      |             1    |                           0.23 |
 | 2026-12-15  | Donovan Mitchell PTS under 25.5           | SAS @ CLE | betright    |   1.9  | +0.9% | 0.3%          | won      |             0.9  |                           0.23 |
-| 2026-12-15  | Aaron Gordon PTS over 9.5 (10+)           | DEN @ POR | betright    |   2    | +0.9% | 0.2%          | lost     |            -1    |                          -0.23 |
+| 2026-12-15  | Aaron Gordon PTS over 9.5 (10+)           | DEN @ POR | sportsbet   |   2    | +0.9% | 0.2%          | lost     |            -1    |                          -0.23 |
 | 2026-12-15  | Ja Morant PTS over 19.5 (20+)             | DEN @ POR | sportsbet   |   1.96 | +0.4% | 0.1%          | won      |             0.96 |                           0.1  |
 | 2026-12-15  | Devin Vassell PTS over 13.5 (14+)         | SAS @ CLE | pointsbetau |   2    | +0.3% | 0.1%          | won      |             1    |                           0.08 |
 | 2026-12-15  | Julian Champagnie 3PM under 2.5           | SAS @ CLE | draftkings  |   2.13 | +0.2% | 0.1%          | won      |             1.13 |                           0.06 |
 | 2026-12-15  | Evan Mobley PTS over 14.5 (15+)           | SAS @ CLE | sportsbet   |   1.96 | +0.1% | 0.0%          | lost     |            -1    |                          -0.04 |
-| 2026-12-15  | Stephon Castle PRA over 31.5 (32+)        | SAS @ CLE | draftkings  |   1.91 | +0.1% | 0.0%          | won      |             0.91 |                           0.02 |
 | 2026-12-14  | Jalen Green PTS under 13.5                | NOP @ LAL | pointsbetau |   2.1  | +8.0% | 1.8%          | lost     |            -1    |                          -1.81 |
 | 2026-12-14  | Kel'el Ware PTS under 14.5                | MIL @ DAL | pointsbetau |   2    | +5.2% | 1.3%          | won      |             1    |                           1.3  |
 | 2026-12-14  | Pelle Larsson PTS under 10.5              | MIA @ CHI | pointsbetau |   2.05 | +4.5% | 1.1%          | won      |             1.05 |                           1.13 |
@@ -635,19 +649,6 @@ The "Best player props" box in each game's section of TODAY.md: every main-line 
 | 2026-12-14  | Hugo Gonzalez PTS over 5.5 (6+)           | WAS @ BOS | pointsbetau |   1.9  | +1.7% | 0.5%          | won      |             0.9  |                           0.41 |
 | 2026-12-14  | Desmond Bane PTS over 19.5 (20+)          | PHI @ ORL | draftkings  |   1.97 | +1.6% | 0.4%          | lost     |            -1    |                          -0.42 |
 | 2026-12-14  | Marcus Smart PTS over 10.5 (11+)          | NYK @ HOU | draftkings  |   2.02 | +1.4% | 0.3%          | lost     |            -1    |                          -0.33 |
-| 2026-12-14  | Zach Edey PTS under 10.5                  | GSW @ MEM | draftkings  |   1.85 | +1.2% | 0.4%          | won      |             0.85 |                           0.31 |
-| 2026-12-14  | Wendell Carter Jr. PTS over 11.5 (12+)    | PHI @ ORL | sportsbet   |   1.96 | +1.2% | 0.3%          | lost     |            -1    |                          -0.32 |
-| 2026-12-14  | Cedric Coward PTS under 18.5              | GSW @ MEM | sportsbet   |   1.96 | +1.2% | 0.3%          | lost     |            -1    |                          -0.31 |
-| 2026-12-14  | Marcus Smart PTS under 10.5               | NYK @ HOU | sportsbet   |   1.96 | +1.2% | 0.3%          | won      |             0.96 |                           0.29 |
-| 2026-12-14  | Saddiq Bey PTS over 10.5 (11+)            | NOP @ LAL | sportsbet   |   1.9  | +1.1% | 0.3%          | lost     |            -1    |                          -0.31 |
-| 2026-12-14  | Daniel Gafford PTS over 11.5 (12+)        | MIL @ DAL | betright    |   1.88 | +1.0% | 0.3%          | won      |             0.88 |                           0.26 |
-| 2026-12-14  | Zion Williamson PTS under 21.5            | NOP @ LAL | sportsbet   |   1.96 | +1.0% | 0.3%          | lost     |            -1    |                          -0.26 |
-| 2026-12-14  | Anthony Black PTS over 13.5 (14+)         | PHI @ ORL | pointsbetau |   2    | +0.9% | 0.2%          | won      |             1    |                           0.23 |
-| 2026-12-14  | Brandon Miller PTS over 18.5 (19+)        | TOR @ CHA | pointsbetau |   2    | +0.9% | 0.2%          | won      |             1    |                           0.22 |
-| 2026-12-14  | Grant Williams PTS over 5.5 (6+)          | TOR @ CHA | pointsbetau |   1.9  | +0.8% | 0.2%          | won      |             0.9  |                           0.21 |
-| 2026-12-14  | Keyonte George PTS under 18.5             | MIN @ UTA | betright    |   2    | +0.8% | 0.2%          | lost     |            -1    |                          -0.2  |
-| 2026-12-14  | Kingston Flemings PTS under 10.5          | ATL @ PHX | draftkings  |   1.95 | +0.7% | 0.2%          | lost     |            -1    |                          -0.18 |
-| 2026-12-14  | Norman Powell PTS over 17.5 (18+)         | MIA @ CHI | sportsbet   |   2    | +0.6% | 0.1%          | won      |             1    |                           0.15 |
 
 </details>
 
@@ -657,6 +658,7 @@ Sanity flags are the automatic checks on the day's last projections (see TODAY.m
 
 | date       |   games |   players | minutes miss (model / last-10)   | points miss (model / last-10)   |   points lean | sanity flags         |
 |:-----------|--------:|----------:|:---------------------------------|:--------------------------------|--------------:|:---------------------|
+| 2026-12-17 |       3 |        55 | 6.31 / 7.33                      | 5.35 / 5.85                     |          0.82 | 0 (none)             |
 | 2026-12-16 |      13 |       226 | 5.09 / 5.53                      | 4.76 / 4.97                     |          0.97 | 0 (none)             |
 | 2026-12-15 |       2 |        29 | 2.56 / 4.46                      | 3.00 / 3.28                     |         -0.18 | 0 (none)             |
 | 2026-12-14 |      11 |       191 | 4.87 / 5.53                      | 5.37 / 5.60                     |          0.46 | 0 (none)             |
@@ -686,4 +688,3 @@ Sanity flags are the automatic checks on the day's last projections (see TODAY.m
 | 2026-11-18 |      12 |       210 | 5.29 / 5.80                      | 4.77 / 5.19                     |          0.88 | 0 (none)             |
 | 2026-11-17 |       5 |        90 | 4.59 / 6.02                      | 5.03 / 5.37                     |          0.25 | 0 (none)             |
 | 2026-11-16 |       8 |       138 | 4.73 / 5.04                      | 4.83 / 5.00                     |          0.62 | 0 (none)             |
-| 2026-11-15 |       9 |       161 | 6.14 / 6.37                      | 5.48 / 5.79                     |          0.95 | 0 (none)             |

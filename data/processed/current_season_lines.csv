@@ -418,3 +418,6 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910127,2026-12-16,OKC,SAC,DraftKings,-15.5,224.5,-112.0,-108.0,-790,553,-108.0,-112.0,-14.5,225.5,"Sean Corbin, Tre Maddox, Scott Twardoski"
 401910128,2026-12-16,HOU,MIL,DraftKings,-16.5,231.5,-112.0,-108.0,-1020,660,-108.0,-111.0,-15.5,229.5,"Bill Kennedy, James Williams, Brent Haskill"
 401910129,2026-12-16,MIN,LAL,DraftKings,1.5,222.5,-113.0,-107.0,101,-119,-112.0,-108.0,-2.5,223.5,"Rodney Mott, Ben Taylor, Mousa Dagher"
+401910130,2026-12-17,IND,POR,DraftKings,1.5,227.5,-108.0,-112.0,108,-127,-106.0,-114.0,1.5,225.5,"Brian Forte, Brett Nansel, Andy Nagy"
+401910131,2026-12-17,PHI,DAL,DraftKings,-7.5,226.5,-107.0,-113.0,-308,250,-115.0,-105.0,-5.5,224.5,"Eric Lewis, Sean Wright, Tyler Ricks"
+401910132,2026-12-17,DEN,ATL,DraftKings,-3.5,234.5,-105.0,-115.0,-172,145,-116.0,-104.0,-7.5,232.5,"Brent Barnaky, Marc Davis, Brent Haskill"
