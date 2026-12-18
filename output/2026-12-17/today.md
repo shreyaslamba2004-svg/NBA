@@ -1,6 +1,6 @@
 # NBA model · Thu 17 Dec 2026 (US date)
 
-Updated **Fri 18 Dec, 10:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-17/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 18 Dec, 11:03 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-17/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,14 +18,14 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Nikola Jokic AST over 15.5 (16+) | ATL @ DEN | draftkings | 22.00 | 19.27 | 12.12 | 8.2% | 4.2% | 5.2% | +14.2% | +81.6% | 0.2% |
 | Andrew Nembhard AST over 11.5 (12+) | POR @ IND | draftkings | 14.60 | 12.89 | 8.22 | 12.2% | 6.4% | 7.8% | +13.3% | +77.5% | 0.2% |
-| Nikola Jokic AST over 13.5 (14+) | ATL @ DEN | draftkings | 10.00 | 9.07 | 6.08 | 16.4% | 9.3% | 11.0% | +10.2% | +64.5% | 0.3% |
+| Nikola Jokic AST over 15.5 (16+) | ATL @ DEN | draftkings | 22.00 | 19.46 | 12.43 | 8.0% | 4.2% | 5.1% | +13.2% | +77.0% | 0.2% |
+| Nikola Jokic AST over 13.5 (14+) | ATL @ DEN | draftkings | 10.00 | 9.08 | 6.10 | 16.4% | 9.3% | 11.0% | +10.1% | +63.9% | 0.3% |
 | Andrew Nembhard AST over 9.5 (10+) | POR @ IND | draftkings | 6.01 | 5.54 | 3.83 | 26.1% | 15.6% | 18.0% | +8.4% | +56.8% | 0.4% |
 | Daniel Gafford REB over 13.5 (14+) | DAL @ PHI | draftkings | 16.60 | 15.58 | 11.14 | 9.0% | 5.6% | 6.4% | +6.6% | +49.1% | 0.1% |
-| Onyeka Okongwu PTS over 29.5 (30+) | ATL @ DEN | draftkings | 21.00 | 19.80 | 14.28 | 7.0% | 4.5% | 5.1% | +6.1% | +47.0% | 0.1% |
-| Onyeka Okongwu PTS over 24.5 (25+) | ATL @ DEN | draftkings | 8.90 | 8.39 | 6.05 | 16.5% | 10.5% | 11.9% | +6.1% | +47.0% | 0.2% |
-| Onyeka Okongwu PA over 29.5 (30+) | ATL @ DEN | draftkings | 11.00 | 10.37 | 7.50 | 13.3% | 8.5% | 9.6% | +6.0% | +46.7% | 0.1% |
+| Onyeka Okongwu PTS over 24.5 (25+) | ATL @ DEN | draftkings | 8.90 | 8.35 | 5.98 | 16.7% | 10.5% | 12.0% | +6.5% | +48.9% | 0.2% |
+| Onyeka Okongwu PA over 29.5 (30+) | ATL @ DEN | draftkings | 11.00 | 10.33 | 7.40 | 13.5% | 8.5% | 9.7% | +6.5% | +48.7% | 0.2% |
+| Onyeka Okongwu PTS over 29.5 (30+) | ATL @ DEN | draftkings | 21.00 | 19.76 | 14.22 | 7.0% | 4.5% | 5.1% | +6.2% | +47.6% | 0.1% |
 | Daniel Gafford REB over 11.5 (12+) | DAL @ PHI | draftkings | 7.60 | 7.17 | 5.19 | 19.3% | 12.3% | 13.9% | +6.0% | +46.5% | 0.2% |
 | Jaylen Brown PA over 34.5 (35+) | DAL @ PHI | draftkings | 18.40 | 17.42 | 12.70 | 7.9% | 5.1% | 5.7% | +5.6% | +44.9% | 0.1% |
 | Morez Johnson Jr. AST over 5.5 (6+) | DAL @ PHI | draftkings | 21.00 | 19.96 | 14.70 | 6.8% | 4.5% | 5.0% | +5.1% | +42.9% | 0.1% |
@@ -156,20 +156,9 @@ Out: Kris Dunn (DEN), Rui Hachimura (DEN), Spencer Jones (DEN), Derrick Jones Jr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Trevon Brazile 3PM under 0.5 | ATL @ DEN | draftkings | 2.36 | 2.32 | 1.85 | 54.1% | 39.6% | 43.0% | +1.5% | +27.6% | 0.3% |
-| Luguentz Dort 3PM under 1.5 | ATL @ DEN | draftkings | 2.24 | 2.23 | 1.83 | 54.7% | 41.7% | 44.8% | +0.3% | +22.6% | 0.1% |
-| Dyson Daniels RA under 15.5 | ATL @ DEN | draftkings | 1.97 | 1.97 | 1.61 | 62.0% | 47.5% | 50.9% | +0.3% | +22.1% | 0.1% |
-
-| Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
-|---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 115.9–119.3 | ATL 41% | 2.45 / 1.69 | DEN -3.5 | 235.5 | DEN -4.5 covers 48%; o234.5 51% |
-| Expected (weighted by chance each plays) | 115.8–119.3 | ATL 40% | 2.48 / 1.68 | DEN -3.5 | 235.5 | DEN -4.5 covers 48%; o234.5 51% |
-
-**Questionable players: chance to play, and their projection if they do**
-
-| Player | Status | Chance | Min | PTS | REB | AST | 3PM | STL | BLK | TOV | PRA | Effect on others |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Rafael Castro (ATL) | Doubtful | 20% | 8.6 | 3.6 | 1.6 | 0.8 | 0.2 | 0.3 | 0.2 | 0.4 | 6.0 | small |
+| Trevon Brazile 3PM under 0.5 | ATL @ DEN | draftkings | 2.36 | 2.32 | 1.85 | 54.2% | 39.6% | 43.0% | +1.6% | +27.8% | 0.3% |
+| Dyson Daniels RA under 15.5 | ATL @ DEN | draftkings | 1.97 | 1.96 | 1.61 | 62.1% | 47.5% | 50.9% | +0.4% | +22.4% | 0.1% |
+| Luguentz Dort 3PM under 1.5 | ATL @ DEN | draftkings | 2.24 | 2.23 | 1.83 | 54.5% | 41.7% | 44.8% | +0.2% | +22.2% | 0.1% |
 
 <details><summary>ATL players (confirmed only)</summary>
 

@@ -7,7 +7,7 @@ POR @ IND,Toumani Camara 3pm under 2.5 + Scoot Henderson 10+ pra,2,0.5888,0.4575
 POR @ IND,Donovan Clingan pts under 11.5 + Obi Toppin 5+ pa,2,0.5228,0.4517,2.21,2.32,2.1,-0.0533,1.0,1.85-2.10
 POR @ IND,Sidy Cissoko 3pm under 1.5 + Andrew Nembhard 4+ ast,2,0.6688,0.5415,1.85,1.94,1.73,-0.0623,1.0,1.65-1.85
 POR @ IND,Aaron Nesmith 3pm under 2.5 + Andrew Nembhard 4+ ast,2,0.6745,0.5474,1.83,1.92,1.71,-0.0652,0.998,1.65-1.85
-POR @ IND,Aaron Nesmith 3pm under 2.5 + Sidy Cissoko 5+ pr,2,0.7005,0.5737,1.74,1.83,1.63,-0.0656,1.0,1.50-1.65
+POR @ IND,Aaron Nesmith 3pm under 2.5 + Sidy Cissoko 5+ pr,2,0.7005,0.5732,1.74,1.83,1.63,-0.0653,1.0,1.50-1.65
 POR @ IND,Sidy Cissoko 3pm under 1.5 + Obi Toppin 5+ pa,2,0.6753,0.554,1.8,1.9,1.68,-0.0673,0.999,1.65-1.85
 POR @ IND,Sidy Cissoko 3pm under 1.5 + Scoot Henderson 10+ pra,2,0.6978,0.5751,1.74,1.83,1.62,-0.0681,1.0,1.50-1.65
 POR @ IND,Aaron Nesmith 3pm under 2.5 + Scoot Henderson 10+ pra,2,0.7046,0.5821,1.72,1.8,1.6,-0.0699,0.999,1.50-1.65
@@ -23,14 +23,15 @@ DAL @ PHI,Caleb Martin 3pm under 1.5 + Daniel Gafford 4+ reb,2,0.6702,0.5465,1.8
 DAL @ PHI,Caleb Martin 3pm under 1.5 + Jaylen Brown 10+ pa,2,0.673,0.5565,1.8,1.89,1.68,-0.0678,1.001,1.65-1.85
 DAL @ PHI,PHI win + Caleb Martin 10+ pra,2,0.537,0.5764,1.74,1.82,1.61,-0.0725,0.986,1.50-1.65
 DAL @ PHI,PHI win + Anfernee Simons 5+ pr + Jaylen Brown 10+ pa,3,0.5255,0.5532,1.81,1.9,1.64,-0.0941,1.025,1.50-1.65
-ATL @ DEN,Trevon Brazile ra under 6.5 + Onyeka Okongwu 10+ pts,2,0.6009,0.417,2.4,2.52,2.39,-0.005,0.997,2.10-2.50
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pts,2,0.6787,0.476,2.1,2.21,2.08,-0.0108,0.997,1.85-2.10
-ATL @ DEN,Trevon Brazile ra under 6.5 + Onyeka Okongwu 15+ pr,2,0.631,0.4483,2.23,2.34,2.2,-0.0125,0.997,2.10-2.50
-ATL @ DEN,Trevon Brazile ra under 6.5 + Onyeka Okongwu 10+ pa,2,0.6511,0.4664,2.14,2.25,2.11,-0.0147,0.998,2.10-2.50
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 15+ pr,2,0.7124,0.5116,1.95,2.05,1.92,-0.0186,0.997,1.85-2.10
-ATL @ DEN,Trevon Brazile ra under 6.5 + Christian Braun 10+ pra,2,0.661,0.4848,2.06,2.17,2.02,-0.0196,1.0,1.85-2.10
-ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pa,2,0.7358,0.5328,1.88,1.97,1.84,-0.0198,0.999,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Christian Braun 10+ pr,2,0.7127,0.5294,1.89,1.98,1.84,-0.0261,1.001,1.65-1.85
-ATL @ DEN,Trevon Brazile reb under 6.5 + Christian Braun 10+ pra,2,0.7458,0.5529,1.81,1.9,1.76,-0.0262,1.0,1.65-1.85
-ATL @ DEN,DEN win + Christian Braun 10+ pra,2,0.5776,0.5708,1.75,1.84,1.62,-0.0781,1.006,1.50-1.65
-ATL @ DEN,DEN win + Nikola Jokic 6+ reb,2,0.5699,0.5633,1.78,1.86,1.63,-0.0844,0.999,1.50-1.65
+ATL @ DEN,Trevon Brazile ra under 6.5 + Onyeka Okongwu 10+ pts,2,0.6027,0.4177,2.39,2.51,2.39,-0.0032,0.998,2.10-2.50
+ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pts,2,0.6797,0.4764,2.1,2.2,2.08,-0.01,0.998,1.85-2.10
+ATL @ DEN,Trevon Brazile ra under 6.5 + Onyeka Okongwu 15+ pr,2,0.6326,0.4491,2.23,2.34,2.2,-0.0107,0.998,2.10-2.50
+ATL @ DEN,Trevon Brazile ra under 6.5 + Onyeka Okongwu 10+ pa,2,0.6538,0.4677,2.14,2.24,2.11,-0.0119,1.0,2.10-2.50
+ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 15+ pr,2,0.7128,0.5117,1.95,2.05,1.92,-0.0183,0.997,1.85-2.10
+ATL @ DEN,Trevon Brazile ra under 6.5 + Zuby Ejiofor 5+ pr,2,0.6488,0.4742,2.11,2.21,2.07,-0.0183,1.0,1.85-2.10
+ATL @ DEN,Trevon Brazile reb under 6.5 + Onyeka Okongwu 10+ pa,2,0.7373,0.5334,1.87,1.97,1.84,-0.0187,1.0,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Cameron Johnson 10+ pra,2,0.7333,0.5411,1.85,1.94,1.8,-0.0263,0.998,1.65-1.85
+ATL @ DEN,Trevon Brazile reb under 6.5 + Zuby Ejiofor 5+ pr,2,0.7306,0.54,1.85,1.94,1.8,-0.0264,0.999,1.65-1.85
+ATL @ DEN,DEN win + Christian Braun 10+ pra,2,0.5745,0.5715,1.75,1.84,1.62,-0.077,1.007,1.50-1.65
+ATL @ DEN,DEN win + Nikola Jokic 6+ reb,2,0.5649,0.5631,1.78,1.86,1.63,-0.0849,0.999,1.50-1.65
+ATL @ DEN,DEN win + Nickeil Alexander-Walker 15+ pra,2,0.5622,0.5607,1.78,1.87,1.62,-0.0917,0.992,1.50-1.65
