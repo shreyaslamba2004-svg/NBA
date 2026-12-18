@@ -11,18 +11,18 @@ OKC @ CHA,OKC -3.5 + Kenrich Williams 5+ pa,2,0.5143,0.452,2.21,2.32,2.06,-0.067
 OKC @ CHA,OKC win + Grayson Allen 10+ pra,2,0.6239,0.559,1.79,1.88,1.65,-0.0779,0.994,1.50-1.65
 OKC @ CHA,Shai Gilgeous-Alexander 4+ ast + Grayson Allen 15+ pra,2,0.6823,0.5909,1.69,1.78,1.55,-0.083,1.002,1.50-1.65
 OKC @ CHA,Grayson Allen 15+ pra + Naz Reid 6+ reb,2,0.6965,0.6095,1.64,1.72,1.5,-0.0858,1.002,1.50-1.65
-LAC @ MIA,Bam Adebayo 33+ pra + MIA win,2,0.5007,0.4401,2.27,2.39,2.3,0.0106,1.036,2.10-2.50
-LAC @ MIA,Isaiah Jackson 13+ pr + Brook Lopez 10+ pr,2,0.6174,0.4192,2.39,2.5,2.41,0.0092,1.005,2.10-2.50
-LAC @ MIA,Bam Adebayo 24+ pa + MIA win,2,0.4812,0.4355,2.3,2.41,2.31,0.0041,1.043,2.10-2.50
-LAC @ MIA,Isaiah Jackson 13+ pr + Darius Garland 10+ pts,2,0.6522,0.4746,2.11,2.21,2.07,-0.0162,1.004,1.85-2.10
-LAC @ MIA,Isaiah Jackson 13+ pr + Klay Thompson 10+ pra,2,0.6521,0.4822,2.07,2.18,2.03,-0.0225,1.002,1.85-2.10
-LAC @ MIA,Isaiah Jackson 7+ pts + Darius Garland 1+ 3pm,2,0.6473,0.4892,2.04,2.15,1.97,-0.0347,1.002,1.85-2.10
-LAC @ MIA,MIA win + Bam Adebayo 15+ pts,2,0.626,0.6194,1.61,1.7,1.54,-0.0479,1.021,1.50-1.65
-LAC @ MIA,MIA win + Brook Lopez 10+ pr,2,0.6596,0.6183,1.62,1.7,1.53,-0.0561,0.994,1.50-1.65
-LAC @ MIA,Bam Adebayo 13+ ra + Klay Thompson 10+ pra,2,0.6191,0.5139,1.95,2.04,1.82,-0.0651,1.004,1.65-1.85
-LAC @ MIA,MIA win + Pelle Larsson 10+ pr + Bam Adebayo 15+ pts,3,0.5453,0.501,2.0,2.1,1.85,-0.0734,1.038,1.65-1.85
-LAC @ MIA,MIA win + Bam Adebayo 15+ pts + Pelle Larsson 10+ pa,3,0.5518,0.5134,1.95,2.05,1.8,-0.0746,1.041,1.65-1.85
-LAC @ MIA,MIA win + Bam Adebayo 15+ pts + Klay Thompson 10+ pra,3,0.596,0.5685,1.76,1.85,1.6,-0.0925,1.03,1.50-1.65
+LAC @ MIA,Isaiah Jackson 12+ pr + Brook Lopez 10+ pr,2,0.667,0.4563,2.19,2.3,2.2,0.0055,1.004,2.10-2.50
+LAC @ MIA,Bam Adebayo 34+ pra + MIA win,2,0.474,0.4247,2.35,2.47,2.36,0.0039,1.039,2.10-2.50
+LAC @ MIA,Bam Adebayo 30+ pr + MIA win,2,0.4627,0.4205,2.38,2.5,2.37,-0.0016,1.032,2.10-2.50
+LAC @ MIA,Isaiah Jackson 12+ pr + Bam Adebayo 6+ reb,2,0.6766,0.4904,2.04,2.14,2.01,-0.0158,1.003,1.85-2.10
+LAC @ MIA,Isaiah Jackson 12+ pr + Darius Garland 1+ 3pm,2,0.6939,0.4996,2.0,2.1,1.97,-0.0158,1.001,1.85-2.10
+LAC @ MIA,Isaiah Jackson 12+ pr + Darius Garland 15+ pr,2,0.6439,0.4707,2.12,2.23,2.09,-0.0183,1.003,1.85-2.10
+LAC @ MIA,Isaiah Jackson 5+ reb + Darius Garland 10+ pts,2,0.6976,0.5292,1.89,1.98,1.83,-0.0336,1.002,1.65-1.85
+LAC @ MIA,MIA win + Brook Lopez 10+ pr,2,0.6596,0.6216,1.61,1.69,1.52,-0.0579,0.994,1.50-1.65
+LAC @ MIA,Brook Lopez 6+ ra + Darius Garland 1+ 3pm,2,0.6352,0.5138,1.95,2.04,1.83,-0.0604,1.0,1.65-1.85
+LAC @ MIA,Brook Lopez 6+ ra + Bam Adebayo 20+ pr,2,0.6304,0.5174,1.93,2.03,1.81,-0.0633,1.002,1.65-1.85
+LAC @ MIA,MIA win + Pelle Larsson 10+ pr + Bam Adebayo 20+ pr,3,0.6023,0.572,1.75,1.84,1.58,-0.0968,1.024,1.50-1.65
+LAC @ MIA,MIA win + Pelle Larsson 10+ pa + Bam Adebayo 20+ pr,3,0.6084,0.5809,1.72,1.81,1.55,-0.0972,1.025,1.50-1.65
 NYK @ WAS,Anthony Davis 3+ ast + Trae Young 10+ pts,2,0.5588,0.4185,2.39,2.51,2.34,-0.0218,1.008,2.10-2.50
 NYK @ WAS,game over 219.5 + Kyshawn George 15+ pr,2,0.4896,0.3929,2.55,2.67,2.48,-0.0272,1.047,2.10-2.50
 NYK @ WAS,Anthony Davis 3+ ast + Kyshawn George 10+ pts,2,0.5228,0.3993,2.5,2.63,2.43,-0.0294,1.007,2.10-2.50
