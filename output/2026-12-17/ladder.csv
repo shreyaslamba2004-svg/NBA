@@ -110,7 +110,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,16.5,False,0.5319,0.5987,est,0.5829
 401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,17.5,False,0.4694,0.5374,est,0.5214
 401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,18.5,True,0.4116,0.4787,book,0.4629
-401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,19.5,False,0.3541,0.4267,book,0.4096
+401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,19.5,False,0.3541,0.4185,est,0.4033
 401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,20.5,False,0.301,0.3612,est,0.347
 401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,21.5,False,0.2545,0.3096,est,0.2966
 401910132,ATL @ DEN,DEN,1631128,Christian Braun,pr,22.5,False,0.2108,0.2596,est,0.2481
@@ -705,15 +705,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pra,30.5,False,0.2381,0.3453,est,0.32
 401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pra,31.5,False,0.2024,0.2999,est,0.2769
 401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pra,32.5,False,0.1706,0.2577,est,0.2371
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,16.5,False,0.6384,0.7174,est,0.6988
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,17.5,False,0.5717,0.6575,est,0.6373
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,18.5,False,0.5042,0.5939,est,0.5727
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,19.5,False,0.443,0.5335,est,0.5122
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,20.5,True,0.3855,0.4742,book,0.4533
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,21.5,False,0.3283,0.4128,est,0.3929
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,22.5,False,0.2759,0.354,est,0.3356
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,23.5,False,0.2307,0.3013,est,0.2846
-401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,24.5,False,0.1905,0.2528,est,0.2381
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,16.5,False,0.6384,0.7183,est,0.6995
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,17.5,False,0.5717,0.6585,est,0.638
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,18.5,False,0.5042,0.5949,est,0.5735
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,19.5,False,0.443,0.5346,est,0.513
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,20.5,True,0.3855,0.4753,book,0.4541
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,21.5,False,0.3283,0.4139,est,0.3937
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,22.5,False,0.2759,0.355,est,0.3364
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,23.5,False,0.2307,0.3022,est,0.2853
+401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pr,24.5,False,0.1905,0.2537,est,0.2388
 401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pa,14.5,False,0.6632,0.75,est,0.7295
 401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pa,15.5,False,0.5963,0.6923,est,0.6697
 401910132,ATL @ DEN,ATL,1630700,Dyson Daniels,pa,16.5,False,0.5284,0.6306,est,0.6065
@@ -843,7 +843,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pr,11.5,True,0.5107,0.4874,book,0.4929
 401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pr,12.5,False,0.4371,0.4143,est,0.4197
 401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pr,13.5,False,0.3692,0.3478,est,0.3528
-401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pr,14.5,False,0.3082,0.3095,book,0.3092
+401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pr,14.5,False,0.3082,0.3084,book,0.3084
 401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pr,15.5,False,0.2553,0.238,est,0.2421
 401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pa,5.5,False,0.774,,model only,0.774
 401910132,ATL @ DEN,ATL,905106262,Zuby Ejiofor,pa,6.5,False,0.6867,,model only,0.6867
