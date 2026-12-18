@@ -1,19 +1,19 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910133,CHA,905176517,Michael Ajayi,Out,GLeague-Two-Way,0.0,,,
-401910133,CHA,1628960,Grayson Allen,,,1.0,,,
+401910133,CHA,1628960,Grayson Allen,Starting,,1.0,,,1.0
 401910133,CHA,905060701,Christian Anderson,,,1.0,,,
 401910133,CHA,904684269,Kylan Boswell,Out,GLeague-Two-Way,0.0,,,
-401910133,CHA,1631217,Moussa Diabate,,,1.0,,,
+401910133,CHA,1631217,Moussa Diabate,Starting,,1.0,,,1.0
 401910133,CHA,1641790,PJ Hall,Out,GLeague-Two-Way,0.0,,,
 401910133,CHA,1642883,Sion James,,,1.0,,,
 401910133,CHA,1641750,Ryan Kalkbrenner,,,1.0,,,
 401910133,CHA,1642851,Kon Knueppel,Out,Injury/Illness-LeftHamstringStrain,0.0,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",,
 401910133,CHA,1642862,Liam McNeeley,Out,GLeague-OnAssignment,0.0,,,
-401910133,CHA,1641706,Brandon Miller,,,1.0,,,
+401910133,CHA,1641706,Brandon Miller,Starting,,1.0,,,1.0
 401910133,CHA,1626220,Royce O'Neale,,,1.0,,,
-401910133,CHA,1629675,Naz Reid,,,1.0,,,
+401910133,CHA,1629675,Naz Reid,Starting,,1.0,,,1.0
 401910133,CHA,1642275,Tidjane Salaun,,,1.0,,,
-401910133,CHA,203471,Dennis Schroder,,,1.0,,,
+401910133,CHA,203471,Dennis Schroder,Starting,,1.0,,,1.0
 401910133,CHA,905281370,Hannes Steinbach,Out,GLeague-OnAssignment,0.0,,,
 401910133,CHA,1629632,Coby White,Out,,0.0,"Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",,
 401910133,CHA,1629684,Grant Williams,,,1.0,,,
@@ -21,12 +21,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910133,OKC,1627936,Alex Caruso,Out,Injury/Illness-LeftAnkleSprain,0.0,Caruso (ankle) won't play in Friday's game against the Hornets.,,
 401910133,OKC,1642363,Nique Clifford,,,1.0,,,
 401910133,OKC,905105800,Josh Dix,,,1.0,,,
-401910133,OKC,1628983,Shai Gilgeous-Alexander,,,1.0,,,
-401910133,OKC,1628392,Isaiah Hartenstein,,,1.0,,,
+401910133,OKC,1628983,Shai Gilgeous-Alexander,Starting,,1.0,,,1.0
+401910133,OKC,1628392,Isaiah Hartenstein,Starting,,1.0,,,1.0
 401910133,OKC,1631096,Chet Holmgren,Out,,0.0,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,
 401910133,OKC,905174983,Aday Mara,,,1.0,,,
-401910133,OKC,1642272,Jared McCain,,,1.0,,,
-401910133,OKC,1642349,Ajay Mitchell,,,1.0,,,
+401910133,OKC,1642272,Jared McCain,Starting,,1.0,,,1.0
+401910133,OKC,1642349,Ajay Mitchell,Starting,,1.0,,,1.0
 401910133,OKC,904432185,Micah Peavy,,,1.0,,,
 401910133,OKC,905061603,Thomas Sorber,Out,Injury/Illness-RightKneeSurgery,0.0,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,
 401910133,OKC,905241364,Bennett Stirtz,,,1.0,,,
@@ -34,7 +34,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910133,OKC,1641717,Cason Wallace,Out,Injury/Illness-LeftShoulderSurgery,0.0,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,
 401910133,OKC,1631114,Jalen Williams,Out,Injury/Illness-LeftAnkleSurgery,0.0,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,
 401910133,OKC,1631119,Jaylin Williams,,,1.0,,,
-401910133,OKC,1629026,Kenrich Williams,,,1.0,,,
+401910133,OKC,1629026,Kenrich Williams,Starting,,1.0,,,1.0
 401910135,WAS,1629028,Deandre Ayton,,,1.0,,,
 401910135,WAS,1642267,Bub Carrington,,,1.0,,,
 401910135,WAS,1630551,Justin Champagnie,Out,Injury/Illness-RightFootSurgery,0.0,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,
@@ -90,7 +90,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910139,GSW,1629646,Charles Bassey,Starting,,1.0,,,1.0
 401910139,GSW,202710,Jimmy Butler III,Out,,0.0,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,
 401910139,GSW,1643018,LJ Cryer,,,1.0,,,
-401910139,GSW,201939,Stephen Curry,Starting,,1.0,Curry (right elbow soreness) is questionable for Friday's game against the Raptors.,,1.0
+401910139,GSW,201939,Stephen Curry,Starting,,1.0,,,1.0
 401910139,GSW,203110,Draymond Green,Out,,0.0,Green (abdomen) has been ruled out for Friday's game against the Raptors.,,
 401910139,GSW,201143,Al Horford,,,1.0,,,
 401910139,GSW,904703396,Graham Ike,,,1.0,,,
@@ -114,10 +114,10 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910136,BOS,1631199,Ron Harper Jr.,,,1.0,,,
 401910136,BOS,1630573,Sam Hauser,,,1.0,,,
 401910136,BOS,905106283,Dillon Mitchell,Out,GLeague-Two-Way,0.0,,,
-401910136,BOS,1630202,Payton Pritchard,Available,PersonalReasons,1.0,Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.,,
+401910136,BOS,1630202,Payton Pritchard,Available,PersonalReasons,1.0,,,
 401910136,BOS,1629674,Neemias Queta,,,1.0,,,
 401910136,BOS,1629011,Mitchell Robinson,,,1.0,,,
-401910136,BOS,1631248,Baylor Scheierman,Out,Rest,0.0,Scheierman (rest) is listed as questionable for Friday's game against the Jazz.,,
+401910136,BOS,1631248,Baylor Scheierman,Out,Rest,0.0,"Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",,
 401910136,BOS,1628369,Jayson Tatum,,,1.0,,,
 401910136,BOS,1641775,Jordan Walsh,,,1.0,,,
 401910136,BOS,1628401,Derrick White,,,1.0,,,
@@ -264,7 +264,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910140,MEM,1642285,Cam Spencer,,,1.0,,,
 401910140,MEM,1630191,Isaiah Stewart,,,1.0,,,
 401910140,MEM,1642377,Jaylen Wells,,,1.0,,,
-401910140,HOU,203500,Steven Adams,Questionable,Injury/Illness-LowBackSpasms,0.55,Adams (back) is questionable for Friday's game against Memphis.,,
+401910140,HOU,203500,Steven Adams,Out,Injury/Illness-LowBackSpasms,0.0,Adams (back) is questionable for Friday's game against Memphis.,,
 401910140,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
 401910140,HOU,203991,Clint Capela,,,1.0,,,
 401910140,HOU,904683860,Quadir Copeland,Out,GLeague-Two-Way,0.0,,,
@@ -308,13 +308,13 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910141,PHX,1631221,Collin Gillespie,Out,Injury/Illness-RightAnkleSprain,0.0,Gillespie (ankle) has been ruled out for Friday's game against the Bucks.,,
 401910141,PHX,1630692,Jordan Goodwin,,,1.0,,,
 401910141,PHX,1642345,Oso Ighodaro,,,1.0,,,
-401910141,PHX,1628379,Luke Kennard,Questionable,,0.55,Kennard (back) won't play in Friday's game against the Bucks.,,
+401910141,PHX,1628379,Luke Kennard,Out,,0.0,"Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",,
 401910141,PHX,1642863,Khaman Maluach,,,1.0,,,
 401910141,PHX,1627749,Dejounte Murray,,,1.0,,,
 401910141,PHX,905041953,Koa Peat,Out,,0.0,Peat (ankle) has been ruled out for Friday's game against the Bucks.,,
 401910141,PHX,1641871,Duop Reath,,,1.0,,,
 401910141,PHX,1630311,Pat Spencer,,,1.0,,,
-401910141,PHX,1631166,Drew Timme,,,1.0,,,
+401910141,PHX,1631166,Drew Timme,Out,GLeague-Two-Way,0.0,,,
 401910141,PHX,1631109,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery,0.0,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,
 401910142,MIN,1630163,LaMelo Ball,,,1.0,,,
 401910142,MIN,1642866,Joan Beringer,Out,Injury/Illness-LeftKneeSprain,0.0,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,
@@ -408,7 +408,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910144,CHI,1641824,Matas Buzelis,,,1.0,,,
 401910144,CHI,1629651,Nic Claxton,,,1.0,,,
 401910144,CHI,1628380,Zach Collins,,,1.0,,,
-401910144,CHI,1642855,Noa Essengue,Questionable,,0.55,Essengue (neck) is questionable to play Friday against the Spurs.,,
+401910144,CHI,1642855,Noa Essengue,Out,,0.0,Essengue (neck) is questionable to play Friday against the Spurs.,,
 401910144,CHI,1630581,Josh Giddey,,,1.0,,,
 401910144,CHI,1641722,Jordan Hawkins,,,1.0,,,
 401910144,CHI,1627741,Buddy Hield,,,1.0,,,
