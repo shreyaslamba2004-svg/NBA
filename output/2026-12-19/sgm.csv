@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pr,2,0.5615,0.4209,2.38,2.49,2.3,-0.0335,1.001,2.10-2.50
-POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pra,2,0.611,0.4649,2.15,2.26,2.07,-0.0382,1.001,1.85-2.10
-POR @ CHA,Toumani Camara 3pm under 2.5 + Scoot Henderson 10+ pr,2,0.5331,0.3978,2.51,2.64,2.41,-0.0409,0.991,2.10-2.50
-POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pa,2,0.561,0.4289,2.33,2.45,2.23,-0.0415,0.999,2.10-2.50
+POR @ CHA,POR -4.5 + Scoot Henderson 10+ pa,2,0.2899,0.4173,2.4,2.52,2.32,-0.0321,1.045,2.10-2.50
+POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pr,2,0.5615,0.4201,2.38,2.5,2.3,-0.0329,1.001,2.10-2.50
+POR @ CHA,POR -4.5 + Scoot Henderson 10+ pr,2,0.2866,0.4046,2.47,2.6,2.38,-0.0359,1.034,2.10-2.50
 POR @ CHA,Toumani Camara 3pm under 2.5 + Sidy Cissoko 5+ pra,2,0.6141,0.4743,2.11,2.21,2.01,-0.0453,0.998,1.85-2.10
 POR @ CHA,Grant Williams 3pm under 1.5 + Sidy Cissoko 5+ pra,2,0.6409,0.4972,2.01,2.11,1.92,-0.0467,0.999,1.85-2.10
-POR @ CHA,Grant Williams reb under 4.5 + Scoot Henderson 10+ pra,2,0.6589,0.5212,1.92,2.01,1.81,-0.0575,0.996,1.65-1.85
+POR @ CHA,Toumani Camara 3pm under 2.5 + Moussa Diabate 5+ pa,2,0.5987,0.4717,2.12,2.23,2.02,-0.0477,1.002,1.85-2.10
 POR @ CHA,Grant Williams reb under 4.5 + Sidy Cissoko 5+ pra,2,0.6949,0.5604,1.78,1.87,1.68,-0.0608,0.999,1.65-1.85
-POR @ CHA,Grant Williams reb under 4.5 + Toumani Camara 10+ pra,2,0.6835,0.5552,1.8,1.89,1.69,-0.0622,1.0,1.65-1.85
-POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Deni Avdija 4+ ast,3,0.6377,0.5432,1.84,1.93,1.6,-0.1305,1.011,1.50-1.65
-POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Naz Reid 1+ 3pm,3,0.6731,0.5674,1.76,1.85,1.53,-0.1319,1.006,1.50-1.65
-POR @ CHA,Sidy Cissoko 5+ pa + Scoot Henderson 10+ pa + Deni Avdija 4+ ast,3,0.6399,0.5559,1.8,1.89,1.56,-0.134,1.014,1.50-1.65
+POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 1+ 3pm,2,0.6365,0.5172,1.93,2.03,1.81,-0.0619,1.001,1.65-1.85
+POR @ CHA,Grant Williams reb under 4.5 + Toumani Camara 10+ pra,2,0.6835,0.557,1.8,1.89,1.68,-0.0632,1.0,1.65-1.85
+POR @ CHA,Sidy Cissoko 3pm under 1.5 + Moussa Diabate 5+ pa,2,0.6761,0.587,1.7,1.79,1.56,-0.0838,1.001,1.50-1.65
+POR @ CHA,Sidy Cissoko 3pm under 1.5 + Toumani Camara 10+ pra,2,0.6811,0.5858,1.71,1.79,1.56,-0.0852,0.996,1.50-1.65
+POR @ CHA,Sidy Cissoko 3pm under 1.5 + Naz Reid 10+ pa,2,0.6652,0.578,1.73,1.82,1.58,-0.0855,1.0,1.50-1.65
 ORL @ ATL,Onyeka Okongwu 20+ pr + ATL win,2,0.4176,0.4184,2.39,2.51,2.36,-0.0138,1.036,2.10-2.50
 ORL @ ATL,Corey Kispert 16+ pr + Onyeka Okongwu 20+ pra,2,0.5423,0.418,2.39,2.51,2.31,-0.0338,1.013,2.10-2.50
 ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4721,0.4905,2.04,2.14,1.97,-0.0345,1.027,1.85-2.10
@@ -32,7 +32,7 @@ CHI @ DAL,Josh Giddey pra under 27.5 + Caleb Martin 5+ pr,2,0.5951,0.467,2.14,2.
 CHI @ DAL,Josh Giddey pra under 27.5 + Caleb Martin 5+ pa,2,0.5805,0.4559,2.19,2.3,2.08,-0.0522,0.999,1.85-2.10
 CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.4952,0.5907,1.69,1.78,1.6,-0.0564,1.009,1.50-1.65
 CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.4809,0.5838,1.71,1.8,1.61,-0.058,1.013,1.50-1.65
-CHI @ DAL,DAL win + Santi Aldama 10+ pra,2,0.5026,0.6045,1.65,1.74,1.56,-0.0584,1.009,1.50-1.65
+CHI @ DAL,DAL win + Santi Aldama 10+ pra,2,0.5026,0.6057,1.65,1.73,1.55,-0.059,1.009,1.50-1.65
 CHI @ DAL,DAL win + Cooper Flagg 1+ stl,2,0.4376,0.5233,1.91,2.01,1.8,-0.0603,1.005,1.65-1.85
 CHI @ DAL,DAL win + Daniel Gafford 6+ reb,2,0.4195,0.508,1.97,2.07,1.83,-0.0712,0.998,1.65-1.85
 LAL @ DEN,Austin Reaves pa under 32.5 + Cameron Johnson 10+ pr,2,0.6112,0.4501,2.22,2.33,2.16,-0.0267,0.998,2.10-2.50
@@ -46,4 +46,4 @@ LAL @ DEN,Austin Reaves ast under 6.5 + Christian Braun 10+ pra,2,0.6484,0.5327,
 LAL @ DEN,Walker Kessler blk under 2.5 + Luka Doncic 4+ ast,2,0.6899,0.5693,1.76,1.84,1.63,-0.0708,0.998,1.50-1.65
 LAL @ DEN,Austin Reaves ast under 6.5 + Nikola Jokic 6+ ast,2,0.599,0.5036,1.99,2.09,1.84,-0.0714,1.003,1.65-1.85
 LAL @ DEN,Walker Kessler blk under 2.5 + Christian Braun 10+ pra,2,0.7033,0.5861,1.71,1.79,1.58,-0.0723,1.0,1.50-1.65
-LAL @ DEN,Walker Kessler blk under 2.5 + Nikola Jokic 6+ reb,2,0.6905,0.5862,1.71,1.79,1.57,-0.0789,0.998,1.50-1.65
+LAL @ DEN,Walker Kessler blk under 2.5 + Nikola Jokic 6+ reb,2,0.6905,0.5869,1.7,1.79,1.57,-0.0793,0.998,1.50-1.65
