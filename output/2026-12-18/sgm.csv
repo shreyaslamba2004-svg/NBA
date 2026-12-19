@@ -1,49 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 LAC @ MIA,Isaiah Jackson 8+ pts + Bobby Portis 10+ pra,2,0.6518,0.4577,2.18,2.29,2.3,0.0521,1.003,2.10-2.50
 LAC @ MIA,Isaiah Jackson 8+ pts + Giannis Antetokounmpo 10+ reb,2,0.6286,0.4398,2.27,2.39,2.39,0.0508,1.001,2.10-2.50
-LAC @ MIA,Isaiah Jackson 8+ pts + Darius Garland 15+ pr,2,0.6438,0.4606,2.17,2.28,2.28,0.0486,1.006,2.10-2.50
+LAC @ MIA,Isaiah Jackson 8+ pts + MIA win,2,0.5492,0.4378,2.28,2.4,2.4,0.05,0.983,2.10-2.50
 LAC @ MIA,Isaiah Jackson 8+ pts + Darius Garland 1+ 3pm,2,0.705,0.5037,1.99,2.08,2.07,0.0446,1.002,1.85-2.10
 LAC @ MIA,Isaiah Jackson 16+ pra + Darius Garland 1+ 3pm,2,0.7524,0.5015,1.99,2.09,2.04,0.0228,1.002,1.85-2.10
 LAC @ MIA,Isaiah Jackson 16+ pra + Bam Adebayo 6+ reb,2,0.7318,0.49,2.04,2.14,2.08,0.0215,1.003,1.85-2.10
-LAC @ MIA,MIA win + Bam Adebayo 15+ pts,2,0.6132,0.6028,1.66,1.74,1.57,-0.053,1.019,1.50-1.65
-LAC @ MIA,MIA win + Bobby Portis 10+ pra,2,0.6411,0.6207,1.61,1.69,1.52,-0.0567,1.01,1.50-1.65
-LAC @ MIA,MIA win + Giannis Antetokounmpo 10+ reb,2,0.6113,0.5897,1.7,1.78,1.58,-0.0684,0.996,1.50-1.65
-LAC @ MIA,Isaiah Jackson 4+ reb + MIA win + Bobby Portis 10+ pra,3,0.5975,0.5025,1.99,2.09,1.84,-0.0739,1.012,1.65-1.85
-LAC @ MIA,Isaiah Jackson 4+ reb + MIA win + Bobby Portis 5+ pa,3,0.6271,0.5342,1.87,1.97,1.72,-0.08,1.01,1.65-1.85
-LAC @ MIA,MIA win + Isaiah Jackson 5+ pa + Bam Adebayo 15+ pts,3,0.5943,0.5231,1.91,2.01,1.75,-0.0848,1.016,1.65-1.85
-UTA @ BOS,Lauri Markkanen pts under 17.5 + BOS win,2,0.4736,0.4338,2.31,2.42,2.44,0.0584,1.043,2.10-2.50
-UTA @ BOS,Sam Hauser 7+ pts + BOS win,2,0.6051,0.4584,2.18,2.29,2.27,0.0416,1.018,2.10-2.50
-UTA @ BOS,Sam Hauser 9+ pa + BOS win,2,0.5652,0.4363,2.29,2.41,2.37,0.0333,1.022,2.10-2.50
-UTA @ BOS,Jusuf Nurkic 6+ pts + Sam Hauser 5+ pr,2,0.7147,0.4903,2.04,2.14,2.05,0.0032,1.001,1.85-2.10
-UTA @ BOS,Sam Hauser 7+ pts + Derrick White 1+ 3pm,2,0.695,0.487,2.05,2.16,2.06,0.0024,1.002,1.85-2.10
-UTA @ BOS,Sam Hauser 7+ pts + Neemias Queta 4+ reb,2,0.6968,0.489,2.04,2.15,2.05,0.0022,1.002,1.85-2.10
-UTA @ BOS,Sam Hauser 5+ pa + Jayson Tatum 6+ reb,2,0.7748,0.5987,1.67,1.75,1.59,-0.0452,1.001,1.50-1.65
-UTA @ BOS,Sam Hauser 5+ pa + BOS win + Neemias Queta 15+ pra,3,0.6559,0.5173,1.93,2.03,1.82,-0.056,1.016,1.65-1.85
-UTA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.6626,0.6235,1.6,1.68,1.5,-0.0638,1.001,1.50-1.65
-UTA @ BOS,Sam Hauser 5+ pa + BOS win + Mitchell Robinson 4+ reb,3,0.6721,0.5311,1.88,1.98,1.76,-0.0643,1.008,1.65-1.85
-UTA @ BOS,Sam Hauser 5+ pa + BOS win + Derrick White 1+ 3pm,3,0.7069,0.5732,1.74,1.83,1.62,-0.0705,1.01,1.50-1.65
-UTA @ BOS,Sam Hauser 5+ pa + BOS win + Jusuf Nurkic 4+ reb,3,0.6883,0.5549,1.8,1.89,1.67,-0.0726,1.005,1.65-1.85
-ORL @ BKN,ORL win + Anthony Black 4+ ast,2,0.4953,0.4038,2.48,2.6,2.5,0.009,1.028,2.10-2.50
-ORL @ BKN,Tristan da Silva 15+ pts + Desmond Bane 15+ pr,2,0.4892,0.4467,2.24,2.35,2.24,-0.0005,1.011,2.10-2.50
-ORL @ BKN,Tristan da Silva 15+ pts + Desmond Bane 2+ 3pm,2,0.4709,0.4276,2.34,2.46,2.33,-0.0016,1.008,2.10-2.50
-ORL @ BKN,ORL win + Tristan da Silva 15+ pra,2,0.5372,0.4744,2.11,2.21,2.06,-0.0223,1.025,1.85-2.10
-ORL @ BKN,ORL win + Anthony Black 10+ pts,2,0.5308,0.4737,2.11,2.22,2.06,-0.0261,1.024,1.85-2.10
-ORL @ BKN,ORL win + Tristan da Silva 10+ pa,2,0.574,0.5038,1.98,2.08,1.93,-0.0263,1.018,1.85-2.10
-ORL @ BKN,ORL win + Desmond Bane 15+ pr,2,0.5821,0.5249,1.91,2.0,1.83,-0.0393,1.014,1.65-1.85
-ORL @ BKN,ORL win + Anthony Black 10+ pa,2,0.6083,0.5454,1.83,1.93,1.76,-0.0428,1.009,1.65-1.85
-ORL @ BKN,ORL win + Jalen Suggs 10+ pr,2,0.5933,0.5325,1.88,1.97,1.8,-0.0429,1.009,1.65-1.85
-ORL @ BKN,Tristan da Silva 10+ pts + Anthony Black 10+ pts,2,0.6946,0.5958,1.68,1.76,1.55,-0.0759,1.006,1.50-1.65
-ORL @ BKN,Tristan da Silva 10+ pts + Jalen Suggs 1+ stl,2,0.6635,0.5715,1.75,1.84,1.61,-0.0804,1.003,1.50-1.65
-ORL @ BKN,Tristan da Silva 10+ pts + Goga Bitadze 1+ blk,2,0.6801,0.5814,1.72,1.81,1.58,-0.0807,1.0,1.50-1.65
-CLE @ DET,Evan Mobley pts under 16.5 + Kevin Huerter 10+ pra,2,0.5233,0.416,2.4,2.52,2.34,-0.0263,0.994,2.10-2.50
-CLE @ DET,John Collins 13+ pts + Duncan Robinson 10+ pr,2,0.488,0.4235,2.36,2.48,2.29,-0.0289,1.009,2.10-2.50
-CLE @ DET,Daniss Jenkins pts under 16.5 + Kevin Huerter 10+ pra,2,0.4901,0.4072,2.46,2.58,2.38,-0.0309,0.993,2.10-2.50
-CLE @ DET,Evan Mobley pts under 16.5 + John Collins 10+ pr,2,0.5759,0.4736,2.11,2.22,2.04,-0.034,0.998,1.85-2.10
-CLE @ DET,Evan Mobley pts under 16.5 + Ausar Thompson 10+ pr,2,0.5918,0.4904,2.04,2.14,1.96,-0.0363,0.998,1.85-2.10
-CLE @ DET,Evan Mobley pts under 16.5 + Isaiah Joe 10+ pra,2,0.5844,0.489,2.04,2.15,1.97,-0.0381,0.999,1.85-2.10
-CLE @ DET,Kevin Huerter 10+ pra + John Collins 10+ pr + Duncan Robinson 10+ pr,3,0.7018,0.5688,1.76,1.85,1.55,-0.1181,1.009,1.50-1.65
-CLE @ DET,Kevin Huerter 10+ pra + John Collins 10+ pr + Duncan Robinson 10+ pa,3,0.7014,0.5738,1.74,1.83,1.53,-0.122,1.008,1.50-1.65
-CLE @ DET,Kevin Huerter 10+ pra + Duncan Robinson 10+ pr + Ausar Thompson 15+ pra,3,0.6985,0.5756,1.74,1.82,1.52,-0.1244,1.008,1.50-1.65
+LAC @ MIA,MIA win + Bam Adebayo 15+ pts,2,0.6132,0.6028,1.66,1.74,1.58,-0.0492,1.019,1.50-1.65
+LAC @ MIA,MIA win + Bobby Portis 10+ pra,2,0.6411,0.6207,1.61,1.69,1.53,-0.0529,1.01,1.50-1.65
+LAC @ MIA,MIA win + Giannis Antetokounmpo 10+ reb,2,0.6113,0.5897,1.7,1.78,1.59,-0.0647,0.996,1.50-1.65
+LAC @ MIA,Isaiah Jackson 4+ reb + MIA win + Bobby Portis 5+ pa,3,0.6271,0.5342,1.87,1.97,1.73,-0.0763,1.01,1.65-1.85
+LAC @ MIA,MIA win + Isaiah Jackson 5+ pa + Bam Adebayo 15+ pts,3,0.5943,0.5231,1.91,2.01,1.76,-0.0812,1.016,1.65-1.85
+LAC @ MIA,MIA win + Bobby Portis 5+ pa + Bam Adebayo 15+ pts,3,0.5596,0.5148,1.94,2.04,1.78,-0.0827,1.03,1.65-1.85
 HOU @ MEM,Jaylen Wells 9+ pts + Reed Sheppard 5+ pr,2,0.5298,0.4214,2.37,2.49,2.31,-0.0252,1.0,2.10-2.50
 HOU @ MEM,Jaylen Wells 9+ pts + Reed Sheppard 5+ pa,2,0.5352,0.4335,2.31,2.42,2.24,-0.0292,1.002,2.10-2.50
 HOU @ MEM,Jaylen Wells 9+ pts + Tari Eason 10+ pra,2,0.5262,0.4316,2.32,2.43,2.25,-0.0297,1.006,2.10-2.50
@@ -79,18 +46,18 @@ LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Rudy Gobert 6+ reb,2,0.7527,0.5986,1.
 LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7703,0.6158,1.62,1.71,1.53,-0.058,0.999,1.50-1.65
 LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jonathan Kuminga 1+ 3pm,2,0.6611,0.5314,1.88,1.98,1.77,-0.0606,0.998,1.65-1.85
 LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Rudy Gobert 6+ reb + Ayo Dosunmu 1+ 3pm,3,0.6645,0.5046,1.98,2.08,1.78,-0.1037,1.0,1.65-1.85
-SAC @ NOP,Saddiq Bey 12+ pts + Jeremiah Fears 10+ pts,2,0.4866,0.4064,2.46,2.58,2.44,-0.0065,1.014,2.10-2.50
-SAC @ NOP,Saddiq Bey 12+ pts + Herbert Jones 5+ pr,2,0.5279,0.4335,2.31,2.42,2.29,-0.0091,1.006,2.10-2.50
-SAC @ NOP,Saddiq Bey 12+ pts + Precious Achiuwa 10+ pr,2,0.512,0.4159,2.4,2.52,2.37,-0.013,0.998,2.10-2.50
-SAC @ NOP,Saddiq Bey 12+ pts + De'Andre Hunter 10+ pr,2,0.5537,0.4685,2.13,2.24,2.09,-0.0222,1.003,1.85-2.10
+SAC @ NOP,Saddiq Bey 12+ pts + Jeremiah Fears 10+ pts,2,0.4866,0.406,2.46,2.59,2.46,-0.0021,1.014,2.10-2.50
+SAC @ NOP,Saddiq Bey 12+ pts + Herbert Jones 5+ pr,2,0.5279,0.4349,2.3,2.41,2.29,-0.006,1.006,2.10-2.50
+SAC @ NOP,Saddiq Bey 12+ pts + Precious Achiuwa 10+ pr,2,0.512,0.4172,2.4,2.52,2.37,-0.0099,0.998,2.10-2.50
+SAC @ NOP,Saddiq Bey 12+ pts + De'Andre Hunter 10+ pr,2,0.5537,0.47,2.13,2.23,2.09,-0.0192,1.003,1.85-2.10
 SAC @ NOP,Derik Queen pts under 11.5 + De'Andre Hunter 10+ pr,2,0.5661,0.4692,2.13,2.24,2.05,-0.0397,0.999,1.85-2.10
-SAC @ NOP,Darius Acuff Jr. pts under 25.5 + Herbert Jones 5+ pra,2,0.5353,0.4652,2.15,2.26,2.06,-0.0405,1.0,1.85-2.10
-SAC @ NOP,Precious Achiuwa 7+ ra + Herbert Jones 5+ pra,2,0.6416,0.5156,1.94,2.04,1.83,-0.0563,1.0,1.65-1.85
+SAC @ NOP,Darius Acuff Jr. pts under 25.5 + Herbert Jones 5+ pra,2,0.5353,0.465,2.15,2.26,2.06,-0.0405,1.0,1.85-2.10
+SAC @ NOP,Precious Achiuwa 7+ ra + Herbert Jones 5+ pra,2,0.6416,0.5153,1.94,2.04,1.83,-0.0562,1.0,1.65-1.85
 SAC @ NOP,Precious Achiuwa 7+ ra + De'Andre Hunter 10+ pr,2,0.643,0.5193,1.93,2.02,1.82,-0.0568,1.002,1.65-1.85
-SAC @ NOP,Precious Achiuwa 7+ ra + Jeremiah Fears 10+ pr,2,0.6352,0.5137,1.95,2.04,1.83,-0.0578,1.001,1.65-1.85
+SAC @ NOP,Precious Achiuwa 10+ pr + Herbert Jones 5+ pr + Jeremiah Fears 10+ pts,3,0.671,0.5303,1.89,1.98,1.67,-0.1164,1.003,1.65-1.85
 SAC @ NOP,Precious Achiuwa 10+ pr + Herbert Jones 5+ pr + Maxime Raynaud 10+ pr,3,0.6819,0.5402,1.85,1.94,1.64,-0.1167,1.003,1.50-1.65
-SAC @ NOP,Precious Achiuwa 10+ pr + Herbert Jones 5+ pr + Yves Missi 4+ reb,3,0.6887,0.5491,1.82,1.91,1.61,-0.1175,1.004,1.50-1.65
-SAC @ NOP,Herbert Jones 5+ pr + Maxime Raynaud 10+ pr + Yves Missi 4+ reb,3,0.6557,0.5366,1.86,1.96,1.63,-0.1236,1.006,1.50-1.65
+SAC @ NOP,Precious Achiuwa 10+ pr + Herbert Jones 5+ pr + Yves Missi 4+ reb,3,0.6887,0.5478,1.83,1.92,1.61,-0.1168,1.004,1.50-1.65
+SAC @ NOP,Herbert Jones 5+ pr + Maxime Raynaud 10+ pr + Yves Missi 4+ reb,3,0.6557,0.5353,1.87,1.96,1.64,-0.1229,1.006,1.50-1.65
 CHI @ SAS,Josh Giddey pts under 11.5 + SAS win,2,0.4222,0.4563,2.19,2.3,2.26,0.0323,1.043,2.10-2.50
 CHI @ SAS,Norman Powell pts under 19.5 + SAS win,2,0.4252,0.4425,2.26,2.37,2.29,0.014,1.044,2.10-2.50
 CHI @ SAS,Stephon Castle 18+ pts + SAS win,2,0.3624,0.4273,2.34,2.46,2.37,0.012,1.048,2.10-2.50
