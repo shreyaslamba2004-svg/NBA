@@ -11,18 +11,18 @@ ORL @ ATL,ATL win + Wendell Carter Jr. 4+ reb,2,0.4972,0.5343,1.87,1.97,1.75,-0.
 ORL @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 15+ pr,2,0.709,0.6115,1.64,1.72,1.51,-0.0772,1.007,1.50-1.65
 ORL @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 15+ pr + Wendell Carter Jr. 10+ pra,3,0.6921,0.5645,1.77,1.86,1.56,-0.1215,1.007,1.50-1.65
 ORL @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 15+ pr + Wendell Carter Jr. 4+ reb,3,0.6624,0.5391,1.85,1.95,1.63,-0.1219,1.006,1.50-1.65
-CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 4+ reb,2,0.6334,0.424,2.36,2.48,2.38,0.01,0.998,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 10+ pra,2,0.6745,0.4517,2.21,2.32,2.23,0.0082,0.997,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Daniel Gafford 6+ reb,2,0.6204,0.4274,2.34,2.46,2.34,0.0001,0.999,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Caleb Martin 5+ pa,2,0.7232,0.4991,2.0,2.1,2.0,-0.0004,0.999,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 5+ pa,2,0.7374,0.5123,1.95,2.05,1.95,-0.0035,0.998,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 5+ pr,2,0.7486,0.5248,1.91,2.0,1.9,-0.0048,1.0,1.85-2.10
-CHI @ DAL,DAL win + Santi Aldama 15+ pra,2,0.496,0.5369,1.86,1.96,1.81,-0.0264,1.018,1.65-1.85
-CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5574,0.5965,1.68,1.76,1.63,-0.0303,1.01,1.50-1.65
-CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5418,0.5979,1.67,1.76,1.61,-0.0387,1.012,1.50-1.65
-CHI @ DAL,DAL win + Zaccharie Risacher 5+ pa,2,0.5558,0.6138,1.63,1.71,1.56,-0.0452,1.005,1.50-1.65
-CHI @ DAL,DAL win + Isaac Okoro 10+ pra,2,0.5052,0.5248,1.91,2.0,1.81,-0.0495,0.98,1.65-1.85
-CHI @ DAL,Isaac Okoro 10+ pa + Caleb Martin 5+ pa,2,0.6886,0.55,1.82,1.91,1.71,-0.0577,1.0,1.65-1.85
+CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 10+ pra,2,0.6745,0.4475,2.23,2.35,2.26,0.0121,0.997,2.10-2.50
+CHI @ DAL,Nic Claxton reb under 6.5 + Caleb Martin 5+ pa,2,0.6571,0.446,2.24,2.35,2.26,0.0075,1.0,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 17.5 + Caleb Martin 5+ pa,2,0.7232,0.4932,2.03,2.13,2.04,0.0042,0.999,1.85-2.10
+CHI @ DAL,Nic Claxton pr under 17.5 + Daniel Gafford 6+ reb,2,0.6204,0.4242,2.36,2.47,2.36,0.0033,0.999,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 5+ pa,2,0.7374,0.5093,1.96,2.06,1.96,-0.001,0.998,1.85-2.10
+CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 5+ pr,2,0.7486,0.5216,1.92,2.01,1.91,-0.002,1.0,1.85-2.10
+CHI @ DAL,DAL win + Santi Aldama 15+ pra,2,0.496,0.5358,1.87,1.96,1.82,-0.0256,1.018,1.65-1.85
+CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5574,0.5927,1.69,1.77,1.64,-0.0282,1.01,1.50-1.65
+CHI @ DAL,DAL win + Zaccharie Risacher 10+ pr,2,0.5003,0.5544,1.8,1.89,1.74,-0.0346,1.017,1.65-1.85
+CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5418,0.5944,1.68,1.77,1.62,-0.0367,1.012,1.50-1.65
+CHI @ DAL,DAL win + Zaccharie Risacher 5+ pa,2,0.5558,0.6147,1.63,1.71,1.55,-0.0457,1.005,1.50-1.65
+CHI @ DAL,DAL win + Isaac Okoro 10+ pra,2,0.5052,0.5226,1.91,2.01,1.82,-0.0481,0.98,1.65-1.85
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6315,0.4768,2.1,2.2,2.02,-0.0362,0.998,1.85-2.10
 LAL @ DEN,Nikola Jokic pr under 36.5 + Derrick Jones Jr. 5+ pr,2,0.635,0.4795,2.09,2.19,2.01,-0.0374,0.997,1.85-2.10
 LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 15+ pr,2,0.6463,0.4944,2.02,2.12,1.94,-0.0402,0.999,1.85-2.10
