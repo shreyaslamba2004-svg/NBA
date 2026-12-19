@@ -33,8 +33,12 @@ CHI @ DAL,DAL win + Caleb Martin 10+ pra,2,0.5136,0.5364,1.86,1.96,1.79,-0.0397,
 CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5571,0.587,1.7,1.79,1.62,-0.0507,1.01,1.50-1.65
 CHI @ DAL,DAL win + Isaac Okoro 5+ pa,2,0.5584,0.595,1.68,1.76,1.57,-0.0687,0.995,1.50-1.65
 CHI @ DAL,Isaac Okoro 10+ pa + Caleb Martin 5+ pa,2,0.6988,0.5844,1.71,1.8,1.59,-0.0713,1.002,1.50-1.65
-LAL @ DEN,Nikola Jokic pra under 46.5 + Derrick Jones Jr. 5+ pr,2,0.6493,0.4794,2.09,2.19,2.03,-0.0276,0.997,1.85-2.10
-LAL @ DEN,Nikola Jokic pr under 37.5 + Derrick Jones Jr. 5+ pr,2,0.6638,0.4928,2.03,2.13,1.97,-0.0297,0.997,1.85-2.10
-LAL @ DEN,Nikola Jokic pts under 25.5 + Derrick Jones Jr. 5+ pr,2,0.62,0.4684,2.13,2.24,2.06,-0.0369,0.998,1.85-2.10
-LAL @ DEN,Christian Braun ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.5663,0.4493,2.23,2.34,2.11,-0.0536,0.999,2.10-2.50
-LAL @ DEN,Rui Hachimura ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.6632,0.5351,1.87,1.96,1.76,-0.0583,1.0,1.65-1.85
+LAL @ DEN,Nikola Jokic pr under 37.5 + Walker Kessler 15+ pr,2,0.6595,0.4947,2.02,2.12,1.95,-0.034,0.998,1.85-2.10
+LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 15+ pr,2,0.6463,0.4869,2.05,2.16,1.98,-0.0341,0.999,1.85-2.10
+LAL @ DEN,Nikola Jokic pr under 37.5 + Derrick Jones Jr. 5+ pr,2,0.6638,0.4993,2.0,2.1,1.93,-0.0351,0.997,1.85-2.10
+LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 10+ pa,2,0.5906,0.45,2.22,2.33,2.13,-0.0403,0.997,2.10-2.50
+LAL @ DEN,Nikola Jokic pa under 34.5 + Walker Kessler 10+ pa,2,0.5514,0.4331,2.31,2.42,2.19,-0.0525,0.997,2.10-2.50
+LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 10+ pa,2,0.564,0.444,2.25,2.36,2.13,-0.0529,0.997,2.10-2.50
+LAL @ DEN,Christian Braun reb under 4.5 + Walker Kessler 6+ reb,2,0.6477,0.5169,1.93,2.03,1.82,-0.0577,0.998,1.65-1.85
+LAL @ DEN,Rui Hachimura ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.6632,0.535,1.87,1.96,1.76,-0.0587,1.0,1.65-1.85
+LAL @ DEN,Rui Hachimura ra under 6.5 + Walker Kessler 15+ pr,2,0.6571,0.5286,1.89,1.99,1.78,-0.0602,0.997,1.65-1.85
