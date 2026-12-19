@@ -1,21 +1,21 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pa,2,0.613,0.4139,2.42,2.54,2.45,0.0149,1.001,2.10-2.50
-POR @ CHA,Grant Williams 3pm under 1.5 + Sidy Cissoko 5+ pa,2,0.6429,0.4424,2.26,2.37,2.27,0.005,0.997,2.10-2.50
-POR @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 1+ 3pm,2,0.6474,0.4486,2.23,2.34,2.24,0.0031,0.998,2.10-2.50
-POR @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 4+ reb,2,0.6784,0.4766,2.1,2.2,2.1,0.0008,1.0,1.85-2.10
-POR @ CHA,Grant Williams pr under 13.5 + Sidy Cissoko 5+ pa,2,0.672,0.4851,2.06,2.16,2.03,-0.0169,0.998,1.85-2.10
-POR @ CHA,Grant Williams pr under 13.5 + Naz Reid 1+ 3pm,2,0.676,0.4914,2.03,2.14,1.99,-0.0198,0.997,1.85-2.10
-POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 1+ 3pm,2,0.6756,0.5193,1.93,2.02,1.85,-0.0409,1.0,1.65-1.85
-POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 10+ pa,2,0.7115,0.5497,1.82,1.91,1.74,-0.0449,0.997,1.65-1.85
-POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 10+ pts,2,0.667,0.5159,1.94,2.04,1.85,-0.0472,0.995,1.65-1.85
-POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Naz Reid 10+ pts,3,0.667,0.5702,1.75,1.84,1.51,-0.1379,1.004,1.50-1.65
-POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Naz Reid 1+ 3pm,3,0.671,0.57,1.75,1.84,1.51,-0.1382,1.002,1.50-1.65
+POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pa,2,0.613,0.415,2.41,2.53,2.44,0.014,1.001,2.10-2.50
+POR @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 1+ 3pm,2,0.6474,0.4461,2.24,2.35,2.25,0.0048,0.998,2.10-2.50
+POR @ CHA,Grant Williams 3pm under 1.5 + Sidy Cissoko 5+ pa,2,0.6429,0.4431,2.26,2.37,2.27,0.0044,0.997,2.10-2.50
+POR @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 4+ reb,2,0.6784,0.4774,2.09,2.2,2.1,0.0002,1.0,1.85-2.10
+POR @ CHA,Grant Williams pr under 12.5 + Naz Reid 10+ pa,2,0.6593,0.4781,2.09,2.2,2.05,-0.0194,0.996,1.85-2.10
+POR @ CHA,Grant Williams pr under 12.5 + Naz Reid 4+ reb,2,0.6545,0.4812,2.08,2.18,2.03,-0.0214,0.999,1.85-2.10
+POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 10+ pa,2,0.7115,0.5424,1.84,1.94,1.77,-0.0398,0.997,1.65-1.85
+POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 4+ reb,2,0.7049,0.5447,1.84,1.93,1.76,-0.0437,0.998,1.65-1.85
+POR @ CHA,Coby White pra under 31.5 + Naz Reid 4+ reb,2,0.6332,0.5091,1.96,2.06,1.85,-0.0588,0.998,1.65-1.85
+POR @ CHA,Scoot Henderson 10+ pr + Naz Reid 1+ 3pm + Sidy Cissoko 5+ pa,3,0.671,0.5711,1.75,1.84,1.51,-0.1389,1.002,1.50-1.65
+POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Naz Reid 10+ pts,3,0.667,0.5726,1.75,1.83,1.5,-0.1393,1.004,1.50-1.65
 ORL @ ATL,Jalen Suggs pts under 15.5 + Onyeka Okongwu 20+ pra,2,0.5464,0.3978,2.51,2.64,2.45,-0.0269,0.996,2.10-2.50
 ORL @ ATL,Jalen Suggs pts under 15.5 + Onyeka Okongwu 10+ pts,2,0.5652,0.4121,2.43,2.55,2.36,-0.0279,0.996,2.10-2.50
-ORL @ ATL,Jalen Suggs pa under 21.5 + Onyeka Okongwu 10+ pts,2,0.5852,0.4298,2.33,2.44,2.26,-0.0303,0.996,2.10-2.50
+ORL @ ATL,Jalen Suggs pts under 15.5 + Onyeka Okongwu 15+ pr,2,0.5947,0.4379,2.28,2.4,2.21,-0.0305,0.996,2.10-2.50
 ORL @ ATL,Jalen Suggs pts under 15.5 + Onyeka Okongwu 10+ pa,2,0.6133,0.4599,2.17,2.28,2.1,-0.0346,0.998,1.85-2.10
-ORL @ ATL,Jalen Suggs pra under 26.5 + Onyeka Okongwu 15+ pr,2,0.6198,0.4624,2.16,2.27,2.08,-0.0365,0.996,1.85-2.10
-ORL @ ATL,Jalen Suggs pa under 21.5 + Onyeka Okongwu 10+ pa,2,0.6348,0.4796,2.09,2.19,2.01,-0.0373,0.999,1.85-2.10
+ORL @ ATL,Jalen Suggs pa under 21.5 + Onyeka Okongwu 10+ pa,2,0.6348,0.481,2.08,2.18,2.0,-0.0384,0.999,1.85-2.10
+ORL @ ATL,Jalen Suggs pra under 26.5 + Onyeka Okongwu 15+ pr,2,0.6198,0.4649,2.15,2.26,2.07,-0.0388,0.996,1.85-2.10
 ORL @ ATL,Corey Kispert 5+ ra + Onyeka Okongwu 10+ pa,2,0.6382,0.5179,1.93,2.03,1.81,-0.06,1.003,1.65-1.85
 ORL @ ATL,Dyson Daniels ast under 7.5 + Onyeka Okongwu 10+ pa,2,0.6464,0.5221,1.92,2.01,1.79,-0.0633,0.998,1.65-1.85
 ORL @ ATL,Corey Kispert 5+ ra + Desmond Bane 10+ pts,2,0.6306,0.5195,1.92,2.02,1.79,-0.0675,1.0,1.65-1.85
