@@ -1,40 +1,40 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 POR @ CHA,Ryan Kalkbrenner 9+ pr + Sidy Cissoko 5+ pa,2,0.6236,0.4377,2.28,2.4,2.27,-0.0078,1.001,2.10-2.50
 POR @ CHA,Ryan Kalkbrenner 10+ pra + Sidy Cissoko 5+ pa,2,0.616,0.436,2.29,2.41,2.27,-0.0115,1.001,2.10-2.50
+POR @ CHA,POR -4.5 + Sidy Cissoko 5+ pa,2,0.3195,0.3944,2.54,2.66,2.49,-0.0176,1.021,2.10-2.50
 POR @ CHA,Ryan Kalkbrenner 9+ pr + Grant Williams 5+ pr,2,0.6511,0.4734,2.11,2.22,2.07,-0.0182,1.003,1.85-2.10
+POR @ CHA,POR win + Sidy Cissoko 5+ pa,2,0.427,0.4863,2.06,2.16,2.01,-0.0216,1.021,1.85-2.10
 POR @ CHA,Ryan Kalkbrenner 10+ pra + Grant Williams 5+ pr,2,0.6432,0.4716,2.12,2.23,2.07,-0.0219,1.003,1.85-2.10
-POR @ CHA,Ryan Kalkbrenner 5+ pa + Sidy Cissoko 5+ pa,2,0.6672,0.4833,2.07,2.17,2.02,-0.0234,1.0,1.85-2.10
-POR @ CHA,Sidy Cissoko 6+ pts + Grant Williams 5+ pr,2,0.6141,0.4513,2.22,2.33,2.16,-0.0244,1.003,2.10-2.50
 POR @ CHA,Ryan Kalkbrenner 5+ pa + Grant Williams 5+ pr,2,0.6957,0.5221,1.92,2.01,1.85,-0.0349,1.001,1.65-1.85
 POR @ CHA,Ryan Kalkbrenner 9+ pr + Toumani Camara 10+ pra,2,0.6776,0.5194,1.93,2.02,1.85,-0.0393,0.999,1.65-1.85
 POR @ CHA,Ryan Kalkbrenner 10+ pra + Toumani Camara 10+ pra,2,0.67,0.5179,1.93,2.03,1.85,-0.042,1.0,1.65-1.85
 POR @ CHA,Ryan Kalkbrenner 5+ pa + Toumani Camara 10+ pra,2,0.7269,0.5751,1.74,1.83,1.65,-0.0518,1.001,1.50-1.65
-POR @ CHA,POR win + Toumani Camara 10+ pra,2,0.4606,0.573,1.75,1.83,1.63,-0.0676,1.012,1.50-1.65
-POR @ CHA,POR win + Moussa Diabate 5+ pa,2,0.443,0.5532,1.81,1.9,1.65,-0.0891,0.99,1.50-1.65
-ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 10+ pts,2,0.5159,0.3922,2.55,2.68,2.46,-0.0334,1.004,2.10-2.50
-ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pr,2,0.5433,0.4146,2.41,2.53,2.32,-0.0361,1.003,2.10-2.50
+POR @ CHA,POR win + Toumani Camara 10+ pra,2,0.4606,0.573,1.75,1.83,1.64,-0.0595,1.012,1.50-1.65
+POR @ CHA,Sidy Cissoko 5+ pa + Grant Williams 5+ pr + Ryan Kalkbrenner 5+ pra,3,0.7628,0.5681,1.76,1.85,1.59,-0.0994,1.0,1.50-1.65
+ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 10+ pts,2,0.5159,0.3929,2.55,2.67,2.46,-0.0317,1.004,2.10-2.50
+ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pr,2,0.5433,0.4154,2.41,2.53,2.32,-0.0344,1.003,2.10-2.50
 ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4796,0.4991,2.0,2.1,1.93,-0.0372,1.028,1.85-2.10
 ORL @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.4948,0.5135,1.95,2.04,1.87,-0.0378,1.027,1.85-2.10
+ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pra,2,0.565,0.4401,2.27,2.39,2.17,-0.0429,1.001,2.10-2.50
 ORL @ ATL,ATL win + Corey Kispert 10+ pa,2,0.475,0.5032,1.99,2.09,1.9,-0.0444,1.027,1.85-2.10
-ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pra,2,0.565,0.4394,2.28,2.39,2.17,-0.0446,1.001,2.10-2.50
 ORL @ ATL,ATL win + Onyeka Okongwu 15+ pr,2,0.5178,0.5395,1.85,1.95,1.77,-0.0465,1.019,1.65-1.85
-ORL @ ATL,ATL win + Onyeka Okongwu 1+ 3pm,2,0.4995,0.5402,1.85,1.94,1.73,-0.0636,1.013,1.65-1.85
+ORL @ ATL,ATL win + Onyeka Okongwu 1+ 3pm,2,0.4995,0.5409,1.85,1.94,1.73,-0.064,1.013,1.65-1.85
 ORL @ ATL,ATL win + Corey Kispert 1+ 3pm,2,0.4972,0.534,1.87,1.97,1.75,-0.0675,1.007,1.65-1.85
-ORL @ ATL,Onyeka Okongwu 20+ pra + Goga Bitadze 1+ blk,2,0.6705,0.5957,1.68,1.76,1.53,-0.0913,1.001,1.50-1.65
-ORL @ ATL,Dyson Daniels 15+ pr + Goga Bitadze 1+ blk,2,0.6655,0.5989,1.67,1.75,1.52,-0.092,1.005,1.50-1.65
-ORL @ ATL,Corey Kispert 10+ pa + Goga Bitadze 1+ blk,2,0.6662,0.6025,1.66,1.74,1.5,-0.0952,1.003,1.50-1.65
-CHI @ DAL,Nic Claxton pr under 18.5 + Santi Aldama 4+ reb,2,0.6369,0.4292,2.33,2.45,2.35,0.0073,0.998,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 18.5 + Caleb Martin 10+ pra,2,0.6667,0.4534,2.21,2.32,2.22,0.0042,0.998,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 18.5 + Caleb Martin 5+ pa,2,0.7315,0.5028,1.99,2.09,2.0,0.0034,1.001,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 18.5 + Daniel Gafford 6+ reb,2,0.6264,0.4324,2.31,2.43,2.31,-0.0024,0.996,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 18.5 + Isaac Okoro 5+ pa,2,0.7426,0.5227,1.91,2.01,1.9,-0.0071,0.998,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 18.5 + Daniel Gafford 15+ pra,2,0.7062,0.5015,1.99,2.09,1.98,-0.009,0.999,1.85-2.10
-CHI @ DAL,Nic Claxton reb under 7.5 + Daniel Gafford 15+ pra,2,0.7172,0.5292,1.89,1.98,1.84,-0.0269,0.998,1.65-1.85
-CHI @ DAL,DAL win + Caleb Martin 10+ pra,2,0.5136,0.5301,1.89,1.98,1.82,-0.0358,1.019,1.65-1.85
-CHI @ DAL,DAL win + Santi Aldama 15+ pra,2,0.4909,0.5245,1.91,2.0,1.82,-0.0472,1.019,1.65-1.85
-CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5571,0.5812,1.72,1.81,1.64,-0.0475,1.01,1.50-1.65
-CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5409,0.5828,1.72,1.8,1.62,-0.0541,1.014,1.50-1.65
-CHI @ DAL,Santi Aldama 4+ reb + Caleb Martin 10+ pra,2,0.7233,0.5974,1.67,1.76,1.56,-0.0691,1.001,1.50-1.65
+ORL @ ATL,Onyeka Okongwu 20+ pra + Goga Bitadze 1+ blk,2,0.6705,0.5959,1.68,1.76,1.52,-0.0913,1.001,1.50-1.65
+ORL @ ATL,Dyson Daniels 15+ pr + Goga Bitadze 1+ blk,2,0.6655,0.5991,1.67,1.75,1.52,-0.0921,1.005,1.50-1.65
+ORL @ ATL,Corey Kispert 10+ pa + Goga Bitadze 1+ blk,2,0.6662,0.6027,1.66,1.74,1.5,-0.0953,1.003,1.50-1.65
+CHI @ DAL,Nic Claxton pr under 18.5 + Santi Aldama 4+ reb,2,0.6356,0.4296,2.33,2.44,2.35,0.0082,1.0,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 18.5 + Caleb Martin 10+ pra,2,0.6642,0.4526,2.21,2.32,2.22,0.0025,0.997,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 18.5 + Caleb Martin 5+ pa,2,0.7257,0.5011,2.0,2.1,2.0,-0.0001,0.999,1.85-2.10
+CHI @ DAL,Nic Claxton pr under 18.5 + Daniel Gafford 6+ reb,2,0.6194,0.4313,2.32,2.43,2.31,-0.0049,0.997,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 18.5 + Isaac Okoro 5+ pa,2,0.7375,0.5215,1.92,2.01,1.9,-0.0094,0.998,1.85-2.10
+CHI @ DAL,Nic Claxton pr under 18.5 + Daniel Gafford 15+ pra,2,0.7015,0.5006,2.0,2.1,1.98,-0.0108,1.0,1.85-2.10
+CHI @ DAL,Nic Claxton reb under 7.5 + Daniel Gafford 15+ pra,2,0.7082,0.5276,1.9,1.99,1.84,-0.03,0.999,1.65-1.85
+CHI @ DAL,DAL win + Caleb Martin 10+ pra,2,0.528,0.5276,1.9,1.99,1.82,-0.0403,1.013,1.65-1.85
+CHI @ DAL,DAL win + Santi Aldama 15+ pra,2,0.5108,0.527,1.9,1.99,1.82,-0.0428,1.022,1.65-1.85
+CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.572,0.579,1.73,1.81,1.64,-0.0512,1.006,1.50-1.65
+CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5548,0.5804,1.72,1.81,1.62,-0.0581,1.01,1.50-1.65
+CHI @ DAL,Santi Aldama 4+ reb + Caleb Martin 10+ pra,2,0.7287,0.5989,1.67,1.75,1.56,-0.0668,1.001,1.50-1.65
 LAL @ DEN,Nikola Jokic pr under 37.5 + Ziaire Williams 5+ pa,2,0.6427,0.4624,2.16,2.27,2.13,-0.0166,1.0,2.10-2.50
 LAL @ DEN,Nikola Jokic pra under 46.5 + Ziaire Williams 5+ pa,2,0.6274,0.4542,2.2,2.31,2.15,-0.0216,0.998,2.10-2.50
 LAL @ DEN,Nikola Jokic pr under 37.5 + Walker Kessler 15+ pra,2,0.6844,0.5035,1.99,2.09,1.93,-0.026,0.998,1.85-2.10
