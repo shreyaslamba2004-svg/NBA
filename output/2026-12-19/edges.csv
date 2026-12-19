@@ -1,117 +1,133 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
-401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,6.5,draftkings,1060.0,11.6,0.158,6.33,0.0806,0.0806,0.0774,,0.8329,0.0988,0.1466,0.0035,False,False,False,,,
+401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,6.5,draftkings,1080.0,11.8,0.158,6.33,0.0792,0.0792,0.0788,,0.8645,0.0978,0.154,0.0036,False,False,False,,,
 401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,6.5,draftkings,1100.0,12.0,0.1491,6.71,0.0779,0.0779,0.0712,,0.7891,0.0947,0.1362,0.0031,False,False,False,Jrue Holiday,0.0,0.1499
-401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,7.5,draftkings,1980.0,20.8,0.0855,11.69,0.0449,0.0449,0.0406,,0.7793,0.0545,0.1339,0.0017,False,True,False,Jrue Holiday,0.0,0.084
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,11.5,draftkings,990.0,10.9,0.1583,6.32,0.0857,0.0857,0.0725,,0.7252,0.1029,0.1212,0.0031,False,True,False,,,
-401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,5.5,draftkings,544.0,6.44,0.2647,3.78,0.1451,0.1451,0.1196,,0.7048,0.1733,0.1164,0.0053,False,True,False,,,
-401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,7.5,draftkings,1840.0,19.4,0.0873,11.46,0.0482,0.0482,0.0391,,0.6932,0.0574,0.1136,0.0015,False,True,False,,,
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,12.5,draftkings,1500.0,16.0,0.104,9.62,0.0584,0.0584,0.0456,,0.664,0.0692,0.1067,0.0018,False,False,False,,,
+401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,7.5,draftkings,1920.0,20.2,0.0873,11.46,0.0463,0.0463,0.041,,0.7631,0.0559,0.1301,0.0017,False,True,False,,,
+401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,7.5,draftkings,1960.0,20.6,0.0855,11.69,0.0454,0.0454,0.0402,,0.7622,0.0548,0.1299,0.0017,False,True,False,Jrue Holiday,0.0,0.084
+401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,5.5,draftkings,555.0,6.55,0.2647,3.78,0.1427,0.1427,0.122,,0.7339,0.1715,0.1232,0.0056,False,True,False,,,
 401910145,POR @ CHA,prop_ast,over,Ja Morant,1629630.0,10.5,draftkings,1440.0,15.4,0.1074,9.31,0.0607,0.0607,0.0467,,0.6535,0.0717,0.1042,0.0018,False,False,False,Jrue Holiday,0.144,0.0749
+401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,11.5,draftkings,940.0,10.4,0.1583,6.32,0.0899,0.0899,0.0684,,0.6461,0.106,0.1025,0.0027,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,12.5,draftkings,1480.0,15.8,0.104,9.62,0.0592,0.0592,0.0448,,0.6432,0.0697,0.1018,0.0017,False,False,False,,,
 401910145,POR @ CHA,prop_ast,over,Ja Morant,1629630.0,9.5,draftkings,860.0,9.6,0.1705,5.86,0.0974,0.0974,0.0732,,0.637,0.1146,0.1004,0.0029,False,True,False,Jrue Holiday,0.2182,0.1238
 401910145,POR @ CHA,prop_ast,over,Ja Morant,1629630.0,11.5,draftkings,2300.0,24.0,0.0681,14.69,0.0389,0.0389,0.0291,,0.6337,0.0458,0.0996,0.0011,False,True,False,Jrue Holiday,0.0923,0.0455
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,10.5,draftkings,591.0,6.91,0.2327,4.3,0.1353,0.1353,0.0975,,0.6082,0.1583,0.0935,0.004,False,False,False,,,
-401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,5.5,draftkings,543.0,6.43,0.2481,4.03,0.1453,0.1453,0.1027,,0.5952,0.1696,0.0905,0.0042,False,True,False,Jrue Holiday,0.0,0.2512
+401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,13.5,draftkings,2300.0,24.0,0.0676,14.79,0.0389,0.0389,0.0287,,0.6226,0.0457,0.097,0.0011,False,True,False,,,
+401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,5.5,draftkings,542.0,6.42,0.2481,4.03,0.1456,0.1456,0.1025,,0.5927,0.1698,0.0899,0.0041,False,True,False,Jrue Holiday,0.0,0.2512
+401910147,CHI @ DAL,prop_pts,over,Cooper Flagg,1642843.0,49.5,draftkings,2700.0,28.0,0.0566,17.66,0.0334,0.0334,0.0232,,0.5855,0.0389,0.0882,0.0008,False,True,False,,,
 401910145,POR @ CHA,prop_reb,over,Scoot Henderson,1630703.0,4.5,draftkings,860.0,9.6,0.1627,6.15,0.0974,0.0974,0.0654,,0.5619,0.1128,0.0826,0.0024,False,False,False,,,
+401910147,CHI @ DAL,prop_pa,over,Cooper Flagg,1642843.0,54.5,draftkings,1420.0,15.2,0.1025,9.76,0.0615,0.0615,0.041,,0.5575,0.0712,0.0816,0.0014,False,True,False,,,
 401910145,POR @ CHA,prop_pts,over,Ryan Kalkbrenner,1641750.0,11.5,draftkings,1180.0,12.8,0.1216,8.22,0.073,0.073,0.0486,,0.5568,0.0845,0.0814,0.0017,False,False,False,,,
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,13.5,draftkings,2200.0,23.0,0.0676,14.79,0.0406,0.0406,0.027,,0.555,0.047,0.081,0.0009,False,True,False,,,
+401910147,CHI @ DAL,prop_pra,over,Cooper Flagg,1642843.0,64.5,draftkings,1640.0,17.4,0.0883,11.33,0.0537,0.0537,0.0345,,0.5356,0.0619,0.0764,0.0012,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,10.5,draftkings,554.0,6.54,0.2327,4.3,0.1429,0.1429,0.0898,,0.5221,0.1641,0.0732,0.0033,False,False,False,,,
+401910147,CHI @ DAL,prop_pts,over,Cooper Flagg,1642843.0,44.5,draftkings,1360.0,14.6,0.1042,9.6,0.064,0.064,0.0402,,0.5212,0.0735,0.073,0.0013,False,True,False,,,
 401910145,POR @ CHA,prop_pts,over,Ryan Kalkbrenner,1641750.0,9.5,draftkings,600.0,7.0,0.2169,4.61,0.1335,0.1335,0.0834,,0.5183,0.1532,0.0723,0.003,False,True,False,,,
-401910147,CHI @ DAL,prop_pts,over,Cooper Flagg,1642843.0,49.5,draftkings,2600.0,27.0,0.0556,17.98,0.0346,0.0346,0.021,,0.5017,0.0396,0.0684,0.0007,False,True,False,,,
+401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,4.5,draftkings,272.0,3.72,0.4073,2.46,0.2512,0.2512,0.1561,,0.5152,0.2881,0.0716,0.0066,True,False,False,,,
+401910147,CHI @ DAL,prop_reb,under,Nic Claxton,1629651.0,7.5,draftkings,-107.0,1.93,0.781,1.28,0.4831,0.4831,0.2979,,0.5109,0.5534,0.0706,0.0189,True,True,True,Jalen Smith,0.702,0.7733
 401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,6.5,draftkings,890.0,9.9,0.1509,6.63,0.0944,0.0944,0.0565,,0.4939,0.1077,0.0666,0.0019,False,False,False,,,
-401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,4.5,draftkings,266.0,3.66,0.4073,2.46,0.2553,0.2553,0.152,,0.4908,0.2912,0.0658,0.0062,True,False,False,,,
 401910145,POR @ CHA,prop_ast,over,Ja Morant,1629630.0,8.5,draftkings,480.0,5.8,0.2567,3.89,0.1611,0.1611,0.0956,,0.4891,0.1837,0.0654,0.0034,False,False,False,Jrue Holiday,0.3168,0.1945
 401910145,POR @ CHA,prop_pts,over,Ja Morant,1629630.0,34.5,draftkings,1800.0,19.0,0.0781,12.81,0.0492,0.0492,0.0289,,0.4835,0.056,0.0641,0.0009,False,True,False,,,
+401910146,ORL @ ATL,prop_pra,over,Onyeka Okongwu,1630168.0,39.5,draftkings,1220.0,13.2,0.1122,8.91,0.0708,0.0708,0.0414,,0.481,0.0806,0.0635,0.0013,False,True,False,,,
 401910145,POR @ CHA,prop_reb,over,Scoot Henderson,1630703.0,3.5,draftkings,383.0,4.83,0.3065,3.26,0.1935,0.1935,0.113,,0.4805,0.2202,0.0634,0.0041,False,True,False,Jrue Holiday,0.3372,0.2815
-401910147,CHI @ DAL,prop_pa,over,Cooper Flagg,1642843.0,54.5,draftkings,1380.0,14.8,0.0997,10.03,0.0631,0.0631,0.0365,,0.4755,0.0718,0.0622,0.0011,False,True,False,,,
 401910145,POR @ CHA,prop_pra,over,Ryan Kalkbrenner,1641750.0,19.5,draftkings,910.0,10.1,0.1457,6.86,0.0925,0.0925,0.0532,,0.4715,0.1051,0.0613,0.0017,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,5.5,draftkings,496.0,5.96,0.2467,4.05,0.1568,0.1568,0.0898,,0.4701,0.178,0.061,0.0031,False,True,False,Wendell Carter Jr.,0.2712,0.2267
-401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,7.5,draftkings,1560.0,16.6,0.0875,11.43,0.0563,0.0563,0.0312,,0.4517,0.0637,0.0566,0.0009,False,True,False,,,
+401910147,CHI @ DAL,prop_pr,under,Nic Claxton,1629651.0,19.5,draftkings,-123.0,1.81,0.8111,1.23,0.5155,0.5155,0.2956,,0.4705,0.5852,0.061,0.0188,True,True,True,Norman Powell,0.6876,0.8033
+401910147,CHI @ DAL,prop_pa,over,Cooper Flagg,1642843.0,59.5,draftkings,2500.0,26.0,0.0564,17.74,0.0359,0.0359,0.0204,,0.4656,0.0408,0.0599,0.0006,False,True,False,,,
+401910146,ORL @ ATL,prop_pr,over,Onyeka Okongwu,1630168.0,34.5,draftkings,940.0,10.4,0.1404,7.12,0.0899,0.0899,0.0505,,0.4603,0.1018,0.0586,0.0016,False,True,False,,,
+401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,5.5,draftkings,491.0,5.91,0.2467,4.05,0.1581,0.1581,0.0885,,0.4577,0.179,0.058,0.003,False,True,False,Wendell Carter Jr.,0.2712,0.2267
 401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,29.5,draftkings,2100.0,22.0,0.0658,15.19,0.0425,0.0425,0.0234,,0.4487,0.048,0.0559,0.0007,False,True,False,,,
 401910146,ORL @ ATL,prop_blk,over,Onyeka Okongwu,1630168.0,2.5,draftkings,870.0,9.7,0.149,6.71,0.0963,0.0963,0.0527,,0.4455,0.1088,0.0552,0.0016,False,True,False,,,
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,9.5,draftkings,342.0,4.42,0.3264,3.06,0.2114,0.2114,0.1149,,0.4426,0.2386,0.0545,0.004,False,True,False,,,
+401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,29.5,draftkings,1060.0,11.6,0.1244,8.04,0.0806,0.0806,0.0439,,0.4433,0.0909,0.0546,0.0013,False,True,False,,,
 401910145,POR @ CHA,prop_reb,over,Scoot Henderson,1630703.0,5.5,draftkings,1720.0,18.2,0.0791,12.64,0.0514,0.0514,0.0277,,0.4396,0.0579,0.0538,0.0008,False,True,False,,,
-401910145,POR @ CHA,prop_pa,over,Ryan Kalkbrenner,1641750.0,9.5,draftkings,368.0,4.68,0.3065,3.26,0.1997,0.1997,0.1068,,0.4344,0.2249,0.0525,0.0036,False,True,False,,,
-401910145,POR @ CHA,prop_pr,over,Ryan Kalkbrenner,1641750.0,19.5,draftkings,1300.0,14.0,0.1024,9.77,0.0668,0.0668,0.0356,,0.4331,0.0752,0.0522,0.001,False,True,False,,,
-401910146,ORL @ ATL,prop_pr,over,Onyeka Okongwu,1630168.0,34.5,draftkings,920.0,10.2,0.1404,7.12,0.0916,0.0916,0.0488,,0.4322,0.1031,0.052,0.0014,False,True,False,,,
+401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,7.5,draftkings,1540.0,16.4,0.0875,11.43,0.057,0.057,0.0305,,0.4342,0.0642,0.0525,0.0009,False,True,False,,,
+401910145,POR @ CHA,prop_pa,over,Ryan Kalkbrenner,1641750.0,9.5,draftkings,367.0,4.67,0.3065,3.26,0.2001,0.2001,0.1064,,0.4313,0.2252,0.0518,0.0035,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,9.5,draftkings,1000.0,11.0,0.13,7.69,0.085,0.085,0.045,,0.4301,0.0956,0.0515,0.0013,False,True,False,,,
 401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,8.5,draftkings,2900.0,30.0,0.0476,21.02,0.0312,0.0312,0.0164,,0.4271,0.035,0.0508,0.0004,False,False,False,,,
-401910147,CHI @ DAL,prop_pra,over,Cooper Flagg,1642843.0,64.5,draftkings,1520.0,16.2,0.0881,11.36,0.0577,0.0577,0.0304,,0.4265,0.0649,0.0507,0.0008,False,True,False,,,
 401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,24.5,draftkings,810.0,9.1,0.1564,6.4,0.1027,0.1027,0.0537,,0.4229,0.1154,0.0498,0.0015,False,True,False,,,
 401910145,POR @ CHA,prop_ast,over,Scoot Henderson,1630703.0,5.5,draftkings,1520.0,16.2,0.0878,11.39,0.0577,0.0577,0.0301,,0.4224,0.0648,0.0497,0.0008,False,True,False,Jrue Holiday,0.1166,0.0645
-401910146,ORL @ ATL,prop_pra,over,Onyeka Okongwu,1630168.0,39.5,draftkings,1160.0,12.6,0.1122,8.91,0.0742,0.0742,0.038,,0.4137,0.0831,0.0476,0.001,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,12.5,draftkings,850.0,9.5,0.1486,6.73,0.0984,0.0984,0.0502,,0.4118,0.1102,0.0472,0.0014,False,False,False,,,
-401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,4.5,draftkings,263.0,3.63,0.3888,2.57,0.2575,0.2575,0.1314,,0.4114,0.2885,0.0471,0.0045,False,False,False,Jrue Holiday,0.0,0.3892
-401910145,POR @ CHA,prop_pr,over,Ryan Kalkbrenner,1641750.0,14.5,draftkings,365.0,4.65,0.303,3.3,0.201,0.201,0.1021,,0.4092,0.2251,0.0466,0.0032,False,True,False,,,
-401910147,CHI @ DAL,prop_pa,over,Cooper Flagg,1642843.0,59.5,draftkings,2400.0,25.0,0.0563,17.75,0.0374,0.0374,0.0189,,0.4081,0.0419,0.0463,0.0005,False,True,False,,,
+401910145,POR @ CHA,prop_pr,over,Ryan Kalkbrenner,1641750.0,14.5,draftkings,369.0,4.69,0.303,3.3,0.1993,0.1993,0.1038,,0.4213,0.2238,0.0494,0.0033,False,True,False,,,
+401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,4.5,draftkings,265.0,3.65,0.3888,2.57,0.256,0.256,0.1328,,0.4192,0.2874,0.0489,0.0046,False,False,False,Jrue Holiday,0.0,0.3892
+401910147,CHI @ DAL,prop_pra,over,Josh Giddey,1630581.0,44.5,draftkings,1220.0,13.2,0.1072,9.33,0.0708,0.0708,0.0364,,0.4152,0.0794,0.048,0.001,False,True,False,Norman Powell,0.2044,0.1014
+401910145,POR @ CHA,prop_pr,over,Ryan Kalkbrenner,1641750.0,19.5,draftkings,1280.0,13.8,0.1024,9.77,0.0677,0.0677,0.0346,,0.4127,0.0759,0.0474,0.0009,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,12.5,draftkings,850.0,9.5,0.1482,6.75,0.0984,0.0984,0.0498,,0.4075,0.1101,0.0462,0.0014,False,False,False,,,
+401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,8.5,draftkings,600.0,7.0,0.2011,4.97,0.1335,0.1335,0.0676,,0.4077,0.1495,0.0462,0.0019,False,False,False,,,
+401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,9.5,draftkings,331.0,4.31,0.3264,3.06,0.2168,0.2168,0.1096,,0.4067,0.2427,0.046,0.0035,False,True,False,,,
 401910145,POR @ CHA,prop_ast,over,Scoot Henderson,1630703.0,4.5,draftkings,720.0,8.2,0.1714,5.83,0.114,0.114,0.0574,,0.4055,0.1275,0.0457,0.0016,False,False,False,Jrue Holiday,0.2158,0.1367
-401910147,CHI @ DAL,prop_pts,over,Cooper Flagg,1642843.0,44.5,draftkings,1280.0,13.8,0.1015,9.86,0.0677,0.0677,0.0337,,0.4003,0.0757,0.0445,0.0009,False,True,False,,,
 401910145,POR @ CHA,prop_pts,over,Ja Morant,1629630.0,29.5,draftkings,750.0,8.5,0.1642,6.09,0.11,0.11,0.0543,,0.3961,0.1228,0.0435,0.0014,False,True,False,Jrue Holiday,0.1961,0.1354
-401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,13.5,draftkings,1260.0,13.6,0.1026,9.74,0.0687,0.0687,0.0339,,0.3957,0.0767,0.0434,0.0009,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,8.5,draftkings,600.0,7.0,0.1987,5.03,0.1335,0.1335,0.0652,,0.3911,0.1489,0.0423,0.0018,False,False,False,,,
-401910145,POR @ CHA,prop_pts,over,Ryan Kalkbrenner,1641750.0,7.5,draftkings,280.0,3.8,0.3659,2.73,0.2459,0.2459,0.1199,,0.3904,0.2742,0.0421,0.0038,False,False,False,,,
+401910146,ORL @ ATL,prop_pa,over,Onyeka Okongwu,1630168.0,29.5,draftkings,1040.0,11.4,0.1223,8.17,0.082,0.082,0.0403,,0.3945,0.0915,0.0431,0.001,False,True,False,,,
+401910145,POR @ CHA,prop_pts,over,Ryan Kalkbrenner,1641750.0,7.5,draftkings,281.0,3.81,0.3659,2.73,0.2453,0.2453,0.1206,,0.394,0.2738,0.043,0.0038,False,False,False,,,
+401910147,CHI @ DAL,prop_pts,under,Nic Claxton,1629651.0,11.5,draftkings,-118.0,1.85,0.7521,1.33,0.5059,0.5059,0.2462,,0.3895,0.564,0.0419,0.0124,True,False,True,Norman Powell,0.6175,0.7444
+401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,13.5,draftkings,1280.0,13.8,0.1002,9.98,0.0677,0.0677,0.0325,,0.3826,0.0754,0.0403,0.0008,False,True,False,,,
+401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,24.5,draftkings,399.0,4.99,0.2761,3.62,0.1873,0.1873,0.0888,,0.3777,0.2082,0.0392,0.0025,False,True,False,,,
+401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,3.5,draftkings,129.0,2.29,0.5849,1.71,0.4081,0.4127,0.1723,,0.3395,0.4533,0.0381,0.0074,True,True,True,,,
 401910146,ORL @ ATL,prop_pts,over,Nickeil Alexander-Walker,1629638.0,39.5,draftkings,1840.0,19.4,0.0708,14.13,0.0482,0.0482,0.0226,,0.3727,0.0535,0.038,0.0005,False,True,False,,,
-401910146,ORL @ ATL,prop_pa,over,Onyeka Okongwu,1630168.0,29.5,draftkings,1020.0,11.2,0.1223,8.17,0.0834,0.0834,0.0389,,0.3701,0.0926,0.0374,0.0009,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,11.5,draftkings,549.0,6.49,0.2111,4.74,0.144,0.144,0.0671,,0.3698,0.1598,0.0373,0.0017,False,True,False,,,
-401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,29.5,draftkings,1000.0,11.0,0.1244,8.04,0.085,0.085,0.0395,,0.3687,0.0943,0.037,0.0009,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,9.5,draftkings,980.0,10.8,0.1256,7.96,0.0865,0.0865,0.039,,0.3562,0.0957,0.0341,0.0009,False,True,False,,,
-401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,24.5,draftkings,391.0,4.91,0.2761,3.62,0.1903,0.1903,0.0857,,0.3556,0.2106,0.0339,0.0022,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,11.5,draftkings,541.0,6.41,0.2126,4.7,0.1458,0.1458,0.0668,,0.363,0.1616,0.0357,0.0016,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,10.5,draftkings,1600.0,17.0,0.0799,12.52,0.055,0.055,0.0249,,0.3575,0.0608,0.0344,0.0005,False,False,False,,,
+401910147,CHI @ DAL,prop_pra,over,Cooper Flagg,1642843.0,59.5,draftkings,810.0,9.1,0.1489,6.72,0.1027,0.1027,0.0462,,0.3547,0.1136,0.0337,0.001,False,True,False,,,
+401910146,ORL @ ATL,prop_pra,over,Onyeka Okongwu,1630168.0,34.5,draftkings,492.0,5.92,0.2286,4.37,0.1579,0.1579,0.0707,,0.3533,0.1746,0.0334,0.0017,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,7.5,draftkings,347.0,4.47,0.3024,3.31,0.2091,0.2091,0.0933,,0.3516,0.2311,0.033,0.0024,False,True,False,,,
+401910145,POR @ CHA,prop_pa,over,Ryan Kalkbrenner,1641750.0,14.5,draftkings,1660.0,17.6,0.0767,13.03,0.0531,0.0531,0.0236,,0.3503,0.0587,0.0327,0.0005,False,True,False,,,
 401910146,ORL @ ATL,prop_blk,over,Onyeka Okongwu,1630168.0,1.5,draftkings,264.0,3.64,0.3706,2.7,0.2568,0.2568,0.1139,,0.3491,0.2836,0.0324,0.0031,False,True,False,,,
-401910146,ORL @ ATL,prop_pra,over,Onyeka Okongwu,1630168.0,34.5,draftkings,490.0,5.9,0.2286,4.37,0.1584,0.1584,0.0702,,0.3487,0.175,0.0323,0.0016,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,4.5,draftkings,256.0,3.56,0.3777,2.65,0.2625,0.2625,0.1151,,0.3445,0.2897,0.0313,0.0031,False,False,False,Wendell Carter Jr.,0.4095,0.3507
-401910145,POR @ CHA,prop_pa,over,Ryan Kalkbrenner,1641750.0,14.5,draftkings,1640.0,17.4,0.0767,13.03,0.0537,0.0537,0.023,,0.335,0.0591,0.0291,0.0004,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,7.5,draftkings,351.0,4.51,0.2957,3.38,0.2072,0.2072,0.0885,,0.3336,0.2281,0.0288,0.002,False,True,False,,,
+401910146,ORL @ ATL,prop_pr,over,Onyeka Okongwu,1630168.0,39.5,draftkings,2000.0,21.0,0.0641,15.61,0.0445,0.0445,0.0196,,0.3456,0.0491,0.0316,0.0004,False,True,False,,,
+401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,4.5,draftkings,255.0,3.55,0.3777,2.65,0.2633,0.2633,0.1144,,0.3407,0.2903,0.0304,0.003,False,False,False,Wendell Carter Jr.,0.4095,0.3507
+401910146,ORL @ ATL,prop_stl,over,Anthony Black,1641710.0,2.5,draftkings,438.0,5.38,0.2484,4.03,0.1737,0.1737,0.0747,,0.3366,0.1913,0.0294,0.0017,False,True,False,,,
 401910145,POR @ CHA,prop_ast,over,Scoot Henderson,1630703.0,3.5,draftkings,319.0,4.19,0.3173,3.15,0.223,0.223,0.0943,,0.3295,0.2453,0.0278,0.0022,False,True,False,Jrue Holiday,0.3792,0.269
 401910146,ORL @ ATL,prop_pr,over,Onyeka Okongwu,1630168.0,29.5,draftkings,363.0,4.63,0.2864,3.49,0.2019,0.2019,0.0846,,0.3262,0.2218,0.027,0.0019,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Goga Bitadze,1629048.0,4.5,draftkings,1420.0,15.2,0.0872,11.47,0.0615,0.0615,0.0257,,0.325,0.0675,0.0267,0.0005,False,False,False,Wendell Carter Jr.,0.1078,0.0625
+401910146,ORL @ ATL,prop_ast,over,Wendell Carter Jr.,1628976.0,3.5,draftkings,760.0,8.6,0.1539,6.5,0.1087,0.1087,0.0452,,0.3236,0.1193,0.0264,0.0009,False,True,False,Wendell Carter Jr.,0.0,0.1541
 401910146,ORL @ ATL,prop_pra,over,Wendell Carter Jr.,1628976.0,29.5,draftkings,710.0,8.1,0.1634,6.12,0.1154,0.1154,0.048,,0.3232,0.1267,0.0263,0.0009,False,True,False,Wendell Carter Jr.,0.0,0.1648
-401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,10.5,draftkings,1640.0,17.4,0.076,13.15,0.0537,0.0537,0.0223,,0.3231,0.059,0.0263,0.0004,False,False,False,,,
-401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,3.5,draftkings,125.0,2.25,0.5849,1.71,0.4154,0.4163,0.1686,,0.3161,0.4561,0.0262,0.0052,True,True,True,,,
-401910146,ORL @ ATL,prop_pr,over,Onyeka Okongwu,1630168.0,39.5,draftkings,1960.0,20.6,0.0641,15.61,0.0454,0.0454,0.0187,,0.32,0.0498,0.0255,0.0003,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,14.5,draftkings,1240.0,13.4,0.0985,10.15,0.0697,0.0697,0.0288,,0.3204,0.0765,0.0256,0.0005,False,False,False,,,
+401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,14.5,draftkings,1880.0,19.8,0.0666,15.01,0.0472,0.0472,0.0194,,0.3188,0.0518,0.0253,0.0003,False,False,False,,,
 401910145,POR @ CHA,prop_ast,over,Ja Morant,1629630.0,7.5,draftkings,268.0,3.68,0.358,2.79,0.254,0.254,0.104,,0.3175,0.2785,0.0249,0.0023,False,True,False,Jrue Holiday,0.4308,0.2861
+401910147,CHI @ DAL,prop_pra,over,Josh Giddey,1630581.0,39.5,draftkings,538.0,6.38,0.2064,4.84,0.1465,0.1465,0.0599,,0.317,0.1606,0.0248,0.0012,False,True,False,Norman Powell,0.3516,0.2096
 401910145,POR @ CHA,prop_fg3m,under,Toumani Camara,1641739.0,2.5,draftkings,108.0,2.08,0.6328,1.58,0.4493,0.4493,0.1835,,0.3162,0.4926,0.0247,0.0057,True,True,True,Jrue Holiday,0.6091,0.6551
-401910147,CHI @ DAL,prop_pr,over,Cooper Flagg,1642843.0,54.5,draftkings,1420.0,15.2,0.0865,11.56,0.0615,0.0615,0.025,,0.3146,0.0674,0.0243,0.0004,False,True,False,,,
-401910146,ORL @ ATL,prop_stl,over,Anthony Black,1641710.0,2.5,draftkings,428.0,5.28,0.2484,4.03,0.177,0.177,0.0714,,0.3117,0.1939,0.0236,0.0014,False,True,False,,,
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,8.5,draftkings,203.0,3.03,0.4326,2.31,0.3084,0.3084,0.1241,,0.3107,0.3377,0.0233,0.0029,False,False,False,,,
 401910145,POR @ CHA,prop_pra,over,Ryan Kalkbrenner,1641750.0,14.5,draftkings,252.0,3.52,0.3721,2.69,0.2655,0.2655,0.1066,,0.3099,0.2907,0.0231,0.0023,False,True,False,,,
 401910148,LAL @ DEN,prop_reb,over,Cameron Johnson,1629661.0,5.5,draftkings,650.0,7.5,0.1746,5.73,0.1246,0.1246,0.05,,0.3096,0.1364,0.0231,0.0009,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Wendell Carter Jr.,1628976.0,3.5,draftkings,750.0,8.5,0.1539,6.5,0.11,0.11,0.044,,0.3082,0.1203,0.0228,0.0008,False,True,False,Wendell Carter Jr.,0.0,0.1541
+401910146,ORL @ ATL,prop_ast,over,Goga Bitadze,1629048.0,4.5,draftkings,1400.0,15.0,0.0872,11.47,0.0623,0.0623,0.0249,,0.3076,0.0682,0.0226,0.0004,False,False,False,Wendell Carter Jr.,0.1078,0.0625
 401910146,ORL @ ATL,prop_stl,over,Anthony Black,1641710.0,3.5,draftkings,1120.0,12.2,0.1071,9.34,0.0766,0.0766,0.0305,,0.3064,0.0838,0.0223,0.0005,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,14.5,draftkings,1840.0,19.4,0.0672,14.88,0.0482,0.0482,0.019,,0.3038,0.0527,0.0217,0.0003,False,False,False,,,
-401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,3.5,draftkings,124.0,2.24,0.5849,1.71,0.4172,0.4163,0.1686,,0.3102,0.4561,0.0216,0.0044,True,True,True,,,
 401910148,LAL @ DEN,prop_pra,under,Austin Reaves,1630559.0,36.5,draftkings,-111.0,1.9,0.6849,1.46,0.4917,0.4917,0.1932,,0.3019,0.5373,0.0213,0.0059,True,True,True,,,
 401910145,POR @ CHA,prop_reb,over,Scoot Henderson,1630703.0,2.5,draftkings,157.0,2.57,0.5059,1.98,0.3636,0.3636,0.1422,,0.3001,0.3972,0.0208,0.0033,False,False,False,Jrue Holiday,0.5417,0.4775
-401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,10.5,draftkings,345.0,4.45,0.2912,3.43,0.21,0.21,0.0811,,0.2956,0.2292,0.0198,0.0014,False,False,False,,,
-401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,19.5,draftkings,275.0,3.75,0.3444,2.9,0.2492,0.2492,0.0952,,0.2915,0.2717,0.0188,0.0017,False,True,False,,,
+401910147,CHI @ DAL,prop_ast,over,Josh Giddey,1630581.0,13.5,draftkings,920.0,10.2,0.1273,7.85,0.0916,0.0916,0.0357,,0.2989,0.1001,0.0205,0.0006,False,True,False,,,
+401910147,CHI @ DAL,prop_pa,over,Cooper Flagg,1642843.0,49.5,draftkings,650.0,7.5,0.1723,5.8,0.1246,0.1246,0.0477,,0.2923,0.1359,0.019,0.0007,False,True,False,,,
 401910148,LAL @ DEN,prop_pts,under,Austin Reaves,1630559.0,25.5,draftkings,-107.0,1.93,0.6673,1.5,0.4831,0.4831,0.1842,,0.2909,0.5266,0.0187,0.005,True,True,True,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,15.5,draftkings,1900.0,20.0,0.0645,15.5,0.0467,0.0467,0.0178,,0.2906,0.0509,0.0186,0.0002,False,True,False,,,
+401910146,ORL @ ATL,prop_stl,over,Dyson Daniels,1630700.0,4.5,draftkings,660.0,7.6,0.1697,5.89,0.123,0.123,0.0467,,0.2897,0.134,0.0184,0.0007,False,True,False,,,
 401910145,POR @ CHA,prop_pts,over,Ryan Kalkbrenner,1641750.0,4.5,draftkings,-109.0,1.92,0.6714,1.49,0.4874,0.4874,0.184,,0.2873,0.5308,0.0178,0.0049,True,True,False,,,
-401910146,ORL @ ATL,prop_pa,over,Onyeka Okongwu,1630168.0,24.5,draftkings,382.0,4.82,0.2661,3.76,0.1939,0.1939,0.0722,,0.2825,0.2109,0.0167,0.0011,False,True,False,,,
+401910147,CHI @ DAL,prop_ast,over,Josh Giddey,1630581.0,14.5,draftkings,1400.0,15.0,0.0858,11.66,0.0623,0.0623,0.0235,,0.2867,0.0678,0.0177,0.0003,False,False,False,,,
+401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,8.5,draftkings,197.0,2.97,0.4326,2.31,0.3147,0.3147,0.1179,,0.2847,0.3425,0.0172,0.0022,False,False,False,,,
 401910148,LAL @ DEN,prop_pa,under,Austin Reaves,1630559.0,32.5,draftkings,-123.0,1.81,0.7068,1.41,0.5155,0.5155,0.1913,,0.2815,0.5606,0.0164,0.0051,True,True,True,,,
-401910148,LAL @ DEN,prop_pr,under,Austin Reaves,1630559.0,30.5,draftkings,-114.0,1.88,0.6801,1.47,0.4979,0.4979,0.1822,,0.2766,0.5409,0.0153,0.0044,True,True,True,,,
-401910146,ORL @ ATL,prop_stl,over,Dyson Daniels,1630700.0,4.5,draftkings,650.0,7.5,0.1697,5.89,0.1246,0.1246,0.0451,,0.2727,0.1352,0.0144,0.0006,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Goga Bitadze,1629048.0,3.5,draftkings,570.0,6.7,0.1891,5.29,0.1395,0.1395,0.0496,,0.2672,0.1512,0.0131,0.0006,False,True,False,Wendell Carter Jr.,0.23,0.1512
-401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,14.5,draftkings,1180.0,12.8,0.0985,10.15,0.073,0.073,0.0255,,0.2613,0.079,0.0117,0.0002,False,False,False,,,
-401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,3.5,draftkings,124.0,2.24,0.5628,1.78,0.4172,0.4172,0.1456,,0.2607,0.4516,0.0115,0.0023,False,True,True,Jrue Holiday,0.0,0.5608
-401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,3.5,draftkings,124.0,2.24,0.5628,1.78,0.4172,0.4172,0.1456,,0.2607,0.4516,0.0115,0.0023,False,True,True,Jrue Holiday,0.0,0.5608
+401910146,ORL @ ATL,prop_ast,over,Goga Bitadze,1629048.0,3.5,draftkings,577.0,6.77,0.1891,5.29,0.138,0.138,0.0511,,0.2804,0.1501,0.0162,0.0007,False,True,False,Wendell Carter Jr.,0.23,0.1512
+401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,19.5,draftkings,271.0,3.71,0.3444,2.9,0.2519,0.2519,0.0925,,0.2777,0.2737,0.0156,0.0014,False,True,False,,,
+401910146,ORL @ ATL,prop_reb,over,Corey Kispert,1630557.0,3.5,draftkings,124.0,2.24,0.5849,1.71,0.4172,0.4127,0.1723,,0.3102,0.4533,0.0154,0.0031,True,True,True,,,
+401910146,ORL @ ATL,prop_pa,over,Onyeka Okongwu,1630168.0,24.5,draftkings,377.0,4.77,0.2661,3.76,0.1959,0.1959,0.0702,,0.2692,0.2125,0.0136,0.0009,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,6.5,draftkings,200.0,3.0,0.422,2.37,0.3115,0.3115,0.1105,,0.266,0.3376,0.0128,0.0016,False,False,False,,,
+401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,10.5,draftkings,338.0,4.38,0.2888,3.46,0.2134,0.2134,0.0754,,0.265,0.2312,0.0126,0.0009,False,False,False,,,
 401910148,LAL @ DEN,prop_reb,over,Cameron Johnson,1629661.0,4.5,draftkings,321.0,4.21,0.2993,3.34,0.222,0.222,0.0774,,0.2603,0.2402,0.0114,0.0009,False,False,False,,,
-401910147,CHI @ DAL,prop_reb,over,Santi Aldama,1630583.0,6.5,draftkings,200.0,3.0,0.416,2.4,0.3115,0.3115,0.1045,,0.248,0.3362,0.0085,0.0011,False,False,False,,,
-401910147,CHI @ DAL,prop_pra,over,Cooper Flagg,1642843.0,69.5,draftkings,2400.0,25.0,0.0499,20.04,0.0374,0.0374,0.0125,,0.2475,0.0403,0.0084,0.0001,False,True,False,,,
-401910146,ORL @ ATL,prop_stl,over,Dyson Daniels,1630700.0,5.5,draftkings,1380.0,14.8,0.0838,11.94,0.0631,0.0631,0.0206,,0.24,0.068,0.0066,0.0001,False,True,False,,,
-401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,15.5,draftkings,1820.0,19.2,0.0645,15.5,0.0487,0.0487,0.0159,,0.2389,0.0524,0.0064,0.0001,False,True,False,,,
+401910147,CHI @ DAL,prop_stl,over,Cooper Flagg,1642843.0,3.5,draftkings,750.0,8.5,0.1479,6.76,0.11,0.11,0.038,,0.2572,0.1189,0.0107,0.0004,False,True,False,,,
+401910148,LAL @ DEN,prop_pr,under,Austin Reaves,1630559.0,30.5,draftkings,-118.0,1.85,0.6801,1.47,0.5059,0.5059,0.1742,,0.2564,0.547,0.0105,0.0031,True,True,True,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,13.5,draftkings,780.0,8.8,0.1427,7.01,0.1062,0.1062,0.0365,,0.2555,0.1148,0.0103,0.0003,False,True,False,,,
+401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,3.5,draftkings,123.0,2.23,0.5628,1.78,0.4191,0.4191,0.1437,,0.2551,0.453,0.0102,0.0021,False,True,True,Jrue Holiday,0.0,0.5608
+401910145,POR @ CHA,prop_ast,over,Jrue Holiday,201950.0,3.5,draftkings,123.0,2.23,0.5628,1.78,0.4191,0.4191,0.1437,,0.2551,0.453,0.0102,0.0021,False,True,True,Jrue Holiday,0.0,0.5608
+401910147,CHI @ DAL,prop_ast,over,Josh Giddey,1630581.0,15.5,draftkings,2100.0,22.0,0.0568,17.61,0.0425,0.0425,0.0143,,0.2493,0.0459,0.0089,0.0001,False,True,False,,,
+401910146,ORL @ ATL,prop_reb,over,Wendell Carter Jr.,1628976.0,11.5,draftkings,640.0,7.4,0.1684,5.94,0.1263,0.1263,0.0421,,0.2459,0.1362,0.008,0.0003,False,True,False,Wendell Carter Jr.,0.0,0.1688
+401910147,CHI @ DAL,prop_ast,over,Josh Giddey,1630581.0,12.5,draftkings,586.0,6.86,0.1814,5.51,0.1362,0.1362,0.0451,,0.2441,0.1469,0.0076,0.0003,False,False,False,,,
+401910147,CHI @ DAL,prop_pts,over,Cooper Flagg,1642843.0,39.5,draftkings,578.0,6.78,0.1826,5.48,0.1378,0.1378,0.0448,,0.2382,0.1484,0.0062,0.0003,False,True,False,,,
 401910146,ORL @ ATL,prop_ast,over,Wendell Carter Jr.,1628976.0,4.5,draftkings,1840.0,19.4,0.0638,15.67,0.0482,0.0482,0.0156,,0.2381,0.0519,0.0062,0.0001,False,False,False,Wendell Carter Jr.,0.0,0.0627
+401910146,ORL @ ATL,prop_pra,over,Wendell Carter Jr.,1628976.0,24.5,draftkings,248.0,3.48,0.3556,2.81,0.2686,0.2686,0.0871,,0.2376,0.2891,0.0061,0.0006,False,True,False,Wendell Carter Jr.,0.0,0.3542
 401910145,POR @ CHA,prop_pts,over,Ryan Kalkbrenner,1641750.0,5.5,draftkings,120.0,2.2,0.5623,1.78,0.4248,0.4248,0.1375,,0.2371,0.4573,0.006,0.0012,False,False,False,,,
-401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,3.5,draftkings,128.0,2.28,0.5391,1.86,0.4099,0.4108,0.1283,,0.2291,0.4411,0.0057,0.0011,False,True,True,Wendell Carter Jr.,0.5718,0.509
-401910145,POR @ CHA,prop_ra,over,Jrue Holiday,201950.0,6.5,draftkings,100.0,2.0,0.6121,1.63,0.4686,0.4686,0.1435,6.71,0.2242,0.5024,0.0049,0.0012,False,False,True,Jrue Holiday,0.0,0.6142
-401910147,CHI @ DAL,prop_stl,over,Cooper Flagg,1642843.0,3.5,draftkings,750.0,8.5,0.1447,6.91,0.11,0.11,0.0348,,0.2303,0.1182,0.0044,0.0001,False,True,False,,,
-401910148,LAL @ DEN,prop_reb,over,Cameron Johnson,1629661.0,6.5,draftkings,1260.0,13.6,0.0903,11.08,0.0687,0.0687,0.0216,,0.2279,0.0738,0.0038,0.0001,False,False,False,,,
+401910146,ORL @ ATL,prop_pra,over,Onyeka Okongwu,1630168.0,44.5,draftkings,2300.0,24.0,0.0515,19.41,0.0389,0.0389,0.0126,,0.2363,0.0419,0.0058,0.0001,False,True,False,,,
+401910146,ORL @ ATL,prop_reb,over,Wendell Carter Jr.,1628976.0,10.5,draftkings,412.0,5.12,0.2413,4.14,0.1825,0.1825,0.0587,,0.2353,0.1964,0.0056,0.0003,False,False,False,Wendell Carter Jr.,0.0,0.2414
+401910147,CHI @ DAL,prop_pa,over,Isaac Okoro,1630171.0,19.5,draftkings,750.0,8.5,0.1454,6.88,0.11,0.11,0.0354,,0.2356,0.1183,0.0056,0.0002,False,True,False,Norman Powell,0.2456,0.1705
+401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,34.5,draftkings,2300.0,24.0,0.0514,19.44,0.0389,0.0389,0.0125,,0.2347,0.0419,0.0054,0.0001,False,True,False,,,
+401910147,CHI @ DAL,prop_reb,over,Naji Marshall,1630230.0,5.5,draftkings,680.0,7.8,0.1581,6.32,0.1198,0.1198,0.0383,,0.2335,0.1289,0.0051,0.0002,False,True,False,,,
+401910147,CHI @ DAL,prop_stl,over,Cooper Flagg,1642843.0,2.5,draftkings,290.0,3.9,0.3159,3.17,0.2396,0.2396,0.0762,,0.2318,0.2576,0.0047,0.0004,False,True,False,,,
+401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,3.5,draftkings,127.0,2.27,0.5391,1.86,0.4117,0.4126,0.1264,,0.2237,0.4425,0.0044,0.0009,False,True,True,Wendell Carter Jr.,0.5718,0.509
 401910146,ORL @ ATL,prop_pra,over,Onyeka Okongwu,1630168.0,29.5,draftkings,196.0,2.96,0.4148,2.41,0.3157,0.3157,0.0991,,0.2278,0.3391,0.0038,0.0005,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Wendell Carter Jr.,1628976.0,2.5,draftkings,282.0,3.82,0.3206,3.12,0.2447,0.2447,0.076,,0.2248,0.2626,0.0031,0.0003,False,False,False,Wendell Carter Jr.,0.0,0.3178
-401910146,ORL @ ATL,prop_pra,over,Wendell Carter Jr.,1628976.0,24.5,draftkings,244.0,3.44,0.3556,2.81,0.2717,0.2717,0.084,,0.2234,0.2915,0.0027,0.0003,False,True,False,Wendell Carter Jr.,0.0,0.3542
-401910146,ORL @ ATL,prop_ra,over,Kevin Porter Jr.,1629645.0,6.5,draftkings,110.0,2.1,0.5796,1.73,0.4459,0.4459,0.1338,6.8,0.2172,0.4774,0.0026,0.0006,False,True,True,Wendell Carter Jr.,0.6244,0.5355
+401910148,LAL @ DEN,prop_reb,over,Cameron Johnson,1629661.0,6.5,draftkings,1260.0,13.6,0.0903,11.08,0.0687,0.0687,0.0216,,0.2279,0.0738,0.0038,0.0001,False,False,False,,,
+401910146,ORL @ ATL,prop_pa,over,Wendell Carter Jr.,1628976.0,19.5,draftkings,610.0,7.1,0.1728,5.79,0.1316,0.1316,0.0412,,0.227,0.1414,0.0036,0.0001,False,True,False,Wendell Carter Jr.,0.0,0.174
+401910148,LAL @ DEN,prop_ast,over,Christian Braun,1631128.0,4.5,draftkings,660.0,7.6,0.1613,6.2,0.123,0.123,0.0383,,0.2256,0.132,0.0033,0.0001,False,False,False,,,
+401910146,ORL @ ATL,prop_reb,over,Wendell Carter Jr.,1628976.0,12.5,draftkings,990.0,10.9,0.1123,8.91,0.0857,0.0857,0.0265,,0.2238,0.092,0.0028,0.0001,False,False,False,Wendell Carter Jr.,0.0,0.1151
+401910146,ORL @ ATL,prop_pa,over,Corey Kispert,1630557.0,24.5,draftkings,920.0,10.2,0.12,8.34,0.0916,0.0916,0.0283,,0.2237,0.0983,0.0028,0.0001,False,True,False,,,
+401910146,ORL @ ATL,prop_stl,over,Dyson Daniels,1630700.0,5.5,draftkings,1360.0,14.6,0.0838,11.94,0.064,0.064,0.0198,,0.2232,0.0687,0.0027,0.0,False,True,False,,,
+401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,19.5,draftkings,139.0,2.39,0.5112,1.96,0.391,0.391,0.1202,,0.2218,0.4194,0.0024,0.0004,False,True,False,,,
 401910146,ORL @ ATL,prop_pts,over,Nickeil Alexander-Walker,1629638.0,34.5,draftkings,770.0,8.7,0.1404,7.12,0.1074,0.1074,0.0329,,0.2211,0.1152,0.0022,0.0001,False,True,False,,,
-401910147,CHI @ DAL,prop_pra,over,Cooper Flagg,1642843.0,59.5,draftkings,750.0,8.5,0.1436,6.97,0.11,0.11,0.0336,,0.2204,0.1179,0.002,0.0001,False,True,False,,,
-401910147,CHI @ DAL,prop_reb,over,Daniel Gafford,1629655.0,9.5,draftkings,213.0,3.13,0.3895,2.57,0.2986,0.2986,0.091,,0.2193,0.3201,0.0018,0.0002,False,True,False,,,
-401910146,ORL @ ATL,prop_pra,over,Corey Kispert,1630557.0,19.5,draftkings,138.0,2.38,0.5112,1.96,0.3927,0.3927,0.1185,,0.2167,0.4207,0.0012,0.0002,False,True,False,,,
-401910146,ORL @ ATL,prop_ast,over,Kevin Porter Jr.,1629645.0,3.5,draftkings,127.0,2.27,0.5391,1.86,0.4117,0.4108,0.1283,,0.2237,0.4411,0.0012,0.0002,False,True,True,Wendell Carter Jr.,0.5718,0.509
-401910148,LAL @ DEN,prop_ast,over,Luka Doncic,1629029.0,7.5,draftkings,118.0,2.18,0.5571,1.79,0.4287,0.4287,0.1284,,0.2146,0.459,0.0007,0.0001,False,True,False,,,
+401910145,POR @ CHA,prop_ra,over,Jrue Holiday,201950.0,6.5,draftkings,-101.0,1.99,0.6121,1.63,0.4698,0.4698,0.1423,6.96,0.2181,0.5034,0.0018,0.0004,False,False,True,Jrue Holiday,0.0,0.6142
+401910146,ORL @ ATL,prop_ast,over,Wendell Carter Jr.,1628976.0,2.5,draftkings,280.0,3.8,0.3206,3.12,0.2459,0.2459,0.0747,,0.2184,0.2636,0.0016,0.0001,False,False,False,Wendell Carter Jr.,0.0,0.3178
+401910146,ORL @ ATL,prop_ra,over,Kevin Porter Jr.,1629645.0,6.5,draftkings,109.0,2.09,0.5796,1.73,0.4477,0.4477,0.1319,6.86,0.2114,0.4789,0.0008,0.0002,False,True,True,Wendell Carter Jr.,0.6244,0.5355
 401910146,ORL @ ATL,prop_pra,over,Nickeil Alexander-Walker,1629638.0,44.5,draftkings,1020.0,11.2,0.1084,9.23,0.0834,0.0834,0.0249,,0.2137,0.0893,0.0005,0.0,False,True,False,,,
-401910147,CHI @ DAL,moneyline,CHI,,,,draftkings,190.0,2.9,0.4818,2.08,0.3313,0.3449,0.1368,4.09,0.3971,0.3449,0.0003,0.0,False,True,True,,,
-401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,13.5,draftkings,750.0,8.5,0.1427,7.01,0.11,0.11,0.0327,,0.2127,0.1177,0.0002,0.0,False,True,False,,,
-401910146,ORL @ ATL,prop_reb,over,Wendell Carter Jr.,1628976.0,11.5,draftkings,620.0,7.2,0.1684,5.94,0.1298,0.1298,0.0386,,0.2122,0.1389,0.0001,0.0,False,True,False,Wendell Carter Jr.,0.0,0.1688
+401910146,ORL @ ATL,prop_pa,over,Onyeka Okongwu,1630168.0,34.5,draftkings,2300.0,24.0,0.0506,19.78,0.0389,0.0389,0.0116,,0.2133,0.0417,0.0003,0.0,False,True,False,,,
