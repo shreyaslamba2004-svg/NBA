@@ -1,6 +1,6 @@
 # NBA model · Sat 19 Dec 2026 (US date)
 
-Updated **Sun 20 Dec, 10:48 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-19/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 20 Dec, 10:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-19/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -54,7 +54,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| ORL @ ATL | Sun 20 Dec 11:00 | 110.6–111.7 | ORL 47% | 2.14 / 1.88 | ATL -1.5 | 222.5 | ATL -3.5 covers 44%; o217.5 60% |
+| ORL @ ATL | Sun 20 Dec 11:00 | 110.6–111.7 | ORL 47% | 2.14 / 1.88 | ATL -1.5 | 222.5 | ATL -3.5 covers 44%; o218.5 58% |
 | CHI @ DAL | Sun 20 Dec 12:00 | 114.3–117.2 | CHI 42% | 2.39 / 1.72 | DAL -3.5 | 231.5 | DAL -5.5 covers 43%; o227.5 58% |
 | LAL @ DEN | Sun 20 Dec 13:00 | 115.5–119.4 | LAL 39% | 2.53 / 1.65 | DEN -4.5 | 234.5 | DEN -7.5 covers 40%; o231.5 57% |
 
@@ -164,9 +164,9 @@ Out: Trevon Brazile (DEN), Bryce Hopkins (DEN), Cam Whitmore (DEN), Luka Doncic 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Austin Reaves 3PM under 2.5 | LAL @ DEN | draftkings | 2.15 | 2.13 | 1.71 | 58.4% | 43.5% | 47.0% | +1.0% | +25.6% | 0.2% |
 | Rui Hachimura 3PM under 1.5 | LAL @ DEN | draftkings | 2.10 | 2.09 | 1.70 | 59.0% | 44.5% | 47.9% | +0.6% | +23.9% | 0.1% |
 | Christian Braun RA under 6.5 | LAL @ DEN | draftkings | 2.01 | 2.01 | 1.66 | 60.4% | 46.6% | 49.8% | +0.2% | +21.4% | 0.0% |
-| Nikola Jokic PTS under 24.5 | LAL @ DEN | draftkings | 1.95 | 1.95 | 1.60 | 62.4% | 47.9% | 51.3% | +0.1% | +21.8% | 0.0% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
@@ -190,7 +190,7 @@ Out: Trevon Brazile (DEN), Bryce Hopkins (DEN), Cam Whitmore (DEN), Luka Doncic 
 | Walker Kessler | 99% | 32.7<br><sub>33,35,34,34,30</sub> | 13.6<br><sub>6,12,10,7,12</sub> | 12.5 · –<br><sub>o 50% · u 50%</sub> | 11.7<br><sub>11,12,10,12,8</sub> | 11.5<br><sub>o 51% · u 49%</sub> | 2.7<br><sub>6,4,2,4,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.8 | 1.9 | 1.8 | 28.0 |
 | Jake LaRavia | 99% | 31.5<br><sub>21,24,29,28,34</sub> | 10.0<br><sub>11,2,15,6,11</sub> | 7.5 · –<br><sub>o 54% · u 46%</sub> | 5.0<br><sub>2,4,8,4,2</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 2.9<br><sub>1,3,3,4,3</sub> |  | 1.1<br><sub>2,0,2,0,2</sub> | 0.5<br><sub>o 65% · u 35%</sub> | 1.4 | 0.6 | 1.3 | 17.9 |
 | Collin Sexton | 99% | 23.7<br><sub>11,20,18,11,17</sub> | 14.8<br><sub>7,16,9,6,8</sub> | 13.5 · –<br><sub>o 48% · u 52%</sub> | 2.6<br><sub>1,3,1,1,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 3.4<br><sub>0,2,4,1,2</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 1.3<br><sub>1,1,3,0,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.2 | 1.7 | 20.7 |
-| Ziaire Williams | 99% | 23.6<br><sub>26,21,17,13,20</sub> | 10.2<br><sub>17,5,4,3,3</sub> | 8.5 · –<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>3,2,3,3,1</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.6<br><sub>2,0,3,0,0</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>5,1,0,1,1</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 1.0 | 0.2 | 0.9 | 14.7 |
+| Ziaire Williams | 99% | 23.6<br><sub>26,21,17,13,20</sub> | 10.2<br><sub>17,5,4,3,3</sub> | 8.5 · –<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>3,2,3,3,1</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.6<br><sub>2,0,3,0,0</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>5,1,0,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.0 | 0.2 | 0.9 | 14.7 |
 | Sandro Mamukelashvili | 99% | 21.2<br><sub>14,17,22,17,9</sub> | 10.3<br><sub>6,10,9,4,0</sub> |  | 4.2<br><sub>6,1,3,0,2</sub> |  | 1.8<br><sub>0,0,1,3,1</sub> |  | 1.3<br><sub>1,2,0,0,0</sub> |  | 0.7 | 0.5 | 0.7 | 16.2 |
 | Jarred Vanderbilt | 58% | 13.5<br><sub>9,-,4,-,-</sub> | 3.2<br><sub>0,-,2,-,-</sub> |  | 4.0<br><sub>0,-,3,-,-</sub> |  | 1.0<br><sub>1,-,0,-,-</sub> |  | 0.1<br><sub>0,-,0,-,-</sub> |  | 0.6 | 0.3 | 0.6 | 8.3 |
 | Cameron Carr | 35% | 13.3<br><sub>-,-,-,-,-</sub> | 5.6<br><sub>-,-,-,-,-</sub> |  | 1.7<br><sub>-,-,-,-,-</sub> |  | 0.6<br><sub>-,-,-,-,-</sub> |  | 0.7<br><sub>-,-,-,-,-</sub> |  | 0.5 | 0.1 | 0.6 | 7.9 |
@@ -208,7 +208,7 @@ Out: Trevon Brazile (DEN), Bryce Hopkins (DEN), Cam Whitmore (DEN), Luka Doncic 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Jamal Murray | 99% | 33.0<br><sub>31,37,32,33,39</sub> | 21.9<br><sub>15,17,31,20,33</sub> | 24.5 · –<br><sub>o 45% · u 55%</sub> | 3.8<br><sub>3,2,5,2,5</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 5.6<br><sub>6,7,4,2,10</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 2.4<br><sub>1,1,5,2,4</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.6 | 2.3 | 31.2 |
-| Nikola Jokic | 99% | 32.8<br><sub>35,32,30,34,39</sub> | 22.8<br><sub>30,18,19,30,29</sub> | 24.5 · –<br><sub>o 48% · u 52%</sub> | 9.8<br><sub>13,4,5,5,11</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 8.8<br><sub>10,7,10,6,9</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 1.3<br><sub>2,2,0,1,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.4 | 0.7 | 3.5 | 41.4 |
+| Nikola Jokic | 99% | 32.8<br><sub>35,32,30,34,39</sub> | 22.8<br><sub>30,18,19,30,29</sub> | 25.5 · –<br><sub>o 44% · u 56%</sub> | 9.8<br><sub>13,4,5,5,11</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 8.8<br><sub>10,7,10,6,9</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 1.3<br><sub>2,2,0,1,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.4 | 0.7 | 3.5 | 41.4 |
 | Christian Braun | 99% | 28.0<br><sub>34,30,29,32,33</sub> | 11.0<br><sub>7,10,19,9,6</sub> | 11.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>2,4,2,7,3</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 2.3<br><sub>2,4,2,1,3</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 1.1<br><sub>1,1,3,1,0</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 1.1 | 0.3 | 1.1 | 17.1 |
 | Cameron Johnson | 99% | 25.9<br><sub>18,21,23,26,27</sub> | 11.4<br><sub>3,13,13,9,8</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 3.1<br><sub>3,1,5,3,3</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 2.2<br><sub>2,0,8,2,1</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 1.8<br><sub>1,3,2,1,2</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.0 | 0.3 | 1.1 | 16.6 |
 | Rui Hachimura | 99% | 23.0<br><sub>24,30,33,19,-</sub> | 10.8<br><sub>7,16,14,6,-</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 4.0<br><sub>2,11,8,6,-</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 1.2<br><sub>0,0,1,0,-</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>1,3,2,2,-</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.7 | 0.3 | 0.9 | 16.0 |
@@ -229,7 +229,7 @@ Out: Trevon Brazile (DEN), Bryce Hopkins (DEN), Cam Whitmore (DEN), Luka Doncic 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Jamal Murray (DEN) | 99% | 33.2<br><sub>31,37,32,33,39</sub> | 21.9<br><sub>15,17,31,20,33</sub> | 24.5 · –<br><sub>o 45% · u 55%</sub> | 3.7<br><sub>3,2,5,2,5</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 5.6<br><sub>6,7,4,2,10</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 2.4<br><sub>1,1,5,2,4</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.6 | 2.4 | 31.2 |
-| Nikola Jokic (DEN) | 99% | 32.8<br><sub>35,32,30,34,39</sub> | 22.7<br><sub>30,18,19,30,29</sub> | 24.5 · –<br><sub>o 48% · u 52%</sub> | 9.8<br><sub>13,4,5,5,11</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 8.8<br><sub>10,7,10,6,9</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 1.3<br><sub>2,2,0,1,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.4 | 0.7 | 3.5 | 41.4 |
+| Nikola Jokic (DEN) | 99% | 32.8<br><sub>35,32,30,34,39</sub> | 22.7<br><sub>30,18,19,30,29</sub> | 25.5 · –<br><sub>o 44% · u 56%</sub> | 9.8<br><sub>13,4,5,5,11</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 8.8<br><sub>10,7,10,6,9</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 1.3<br><sub>2,2,0,1,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.4 | 0.7 | 3.5 | 41.4 |
 | Christian Braun (DEN) | 99% | 28.0<br><sub>34,30,29,32,33</sub> | 11.1<br><sub>7,10,19,9,6</sub> | 11.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>2,4,2,7,3</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 2.4<br><sub>2,4,2,1,3</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 1.1<br><sub>1,1,3,1,0</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 1.1 | 0.3 | 1.1 | 17.1 |
 | Cameron Johnson (DEN) | 99% | 25.9<br><sub>18,21,23,26,27</sub> | 11.4<br><sub>3,13,13,9,8</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 3.0<br><sub>3,1,5,3,3</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 2.2<br><sub>2,0,8,2,1</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 1.8<br><sub>1,3,2,1,2</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.0 | 0.3 | 1.1 | 16.6 |
 | Rui Hachimura (DEN) | 99% | 23.0<br><sub>24,30,33,19,-</sub> | 10.8<br><sub>7,16,14,6,-</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 4.1<br><sub>2,11,8,6,-</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 1.2<br><sub>0,0,1,0,-</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>1,3,2,2,-</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.7 | 0.3 | 0.9 | 16.0 |
@@ -247,7 +247,7 @@ Out: Trevon Brazile (DEN), Bryce Hopkins (DEN), Cam Whitmore (DEN), Luka Doncic 
 | Walker Kessler (LAL) | 99% | 33.2<br><sub>33,35,34,34,30</sub> | 13.1<br><sub>6,12,10,7,12</sub> | 12.5 · –<br><sub>o 50% · u 50%</sub> | 11.8<br><sub>11,12,10,12,8</sub> | 11.5<br><sub>o 51% · u 49%</sub> | 2.7<br><sub>6,4,2,4,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.9 | 1.8 | 1.8 | 27.7 |
 | Jake LaRavia (LAL) | 99% | 30.6<br><sub>21,24,29,28,34</sub> | 9.4<br><sub>11,2,15,6,11</sub> | 7.5 · –<br><sub>o 54% · u 46%</sub> | 4.8<br><sub>2,4,8,4,2</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 2.8<br><sub>1,3,3,4,3</sub> |  | 1.0<br><sub>2,0,2,0,2</sub> | 0.5<br><sub>o 65% · u 35%</sub> | 1.4 | 0.5 | 1.2 | 17.0 |
 | Matisse Thybulle (LAL) | 100% | 23.0<br><sub>25,26,27,25,6</sub> | 7.2<br><sub>3,10,9,0,0</sub> | 6.5 · – | 2.7<br><sub>3,5,2,4,0</sub> | 2.5 | 1.3<br><sub>2,3,0,2,0</sub> |  | 1.1<br><sub>1,1,1,0,0</sub> | 1.5 | 1.9 | 0.6 | 0.9 | 11.2 |
-| Ziaire Williams (LAL) | 99% | 21.6<br><sub>26,21,17,13,20</sub> | 9.3<br><sub>17,5,4,3,3</sub> | 8.5 · –<br><sub>o 50% · u 50%</sub> | 2.7<br><sub>3,2,3,3,1</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.4<br><sub>2,0,3,0,0</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>5,1,0,1,1</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 0.9 | 0.2 | 0.8 | 13.4 |
+| Ziaire Williams (LAL) | 99% | 21.6<br><sub>26,21,17,13,20</sub> | 9.3<br><sub>17,5,4,3,3</sub> | 8.5 · –<br><sub>o 50% · u 50%</sub> | 2.7<br><sub>3,2,3,3,1</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.4<br><sub>2,0,3,0,0</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>5,1,0,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 0.9 | 0.2 | 0.8 | 13.4 |
 | Collin Sexton (LAL) | 99% | 20.4<br><sub>11,20,18,11,17</sub> | 12.4<br><sub>7,16,9,6,8</sub> | 13.5 · –<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>1,3,1,1,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.8<br><sub>0,2,4,1,2</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 1.2<br><sub>1,1,3,0,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.8 | 0.2 | 1.5 | 17.4 |
 | Sandro Mamukelashvili (LAL) | 99% | 19.0<br><sub>14,17,22,17,9</sub> | 9.2<br><sub>6,10,9,4,0</sub> |  | 3.7<br><sub>6,1,3,0,2</sub> |  | 1.6<br><sub>0,0,1,3,1</sub> |  | 1.1<br><sub>1,2,0,0,0</sub> |  | 0.6 | 0.4 | 0.7 | 14.5 |
 | Jarred Vanderbilt (LAL) | 58% | 11.7<br><sub>9,-,4,-,-</sub> | 3.0<br><sub>0,-,2,-,-</sub> |  | 3.4<br><sub>0,-,3,-,-</sub> |  | 1.0<br><sub>1,-,0,-,-</sub> |  | 0.1<br><sub>0,-,0,-,-</sub> |  | 0.5 | 0.2 | 0.5 | 7.3 |
