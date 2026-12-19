@@ -58,7 +58,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910146,ORL,1641710,Anthony Black,,,1.0,,,
 401910146,ORL,1631288,Jamal Cain,,,1.0,,,
 401910146,ORL,1628975,Jevon Carter,,,1.0,,,
-401910146,ORL,1628976,Wendell Carter Jr.,Questionable,Injury/Illness-LeftAnkleSprain,0.55,Carter (ankle) is listed as questionable for Saturday's game in Atlanta.,,
+401910146,ORL,1628976,Wendell Carter Jr.,Available,Injury/Illness-LeftAnkleSprain,1.0,,,
 401910146,ORL,1630658,Colin Castleton,,,1.0,,,
 401910146,ORL,1641783,Tristan da Silva,,,1.0,,,
 401910146,ORL,1628371,Jonathan Isaac,Out,,0.0,Isaac (knee) won't play Wednesday versus the Cavs.,,
