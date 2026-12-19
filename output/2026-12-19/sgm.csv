@@ -1,26 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ CHA,POR -4.5 + Scoot Henderson 10+ pa,2,0.2899,0.418,2.39,2.51,2.31,-0.0326,1.045,2.10-2.50
-POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pr,2,0.5615,0.4207,2.38,2.5,2.3,-0.0332,1.001,2.10-2.50
-POR @ CHA,POR -4.5 + Scoot Henderson 10+ pr,2,0.2866,0.4051,2.47,2.59,2.38,-0.0362,1.034,2.10-2.50
-POR @ CHA,Toumani Camara 3pm under 2.5 + Moussa Diabate 5+ pa,2,0.5987,0.4717,2.12,2.23,2.02,-0.0477,1.002,1.85-2.10
-POR @ CHA,Grant Williams 3pm under 1.5 + Toumani Camara 10+ pra,2,0.6292,0.4925,2.03,2.13,1.93,-0.0505,0.997,1.85-2.10
-POR @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 1+ 3pm,2,0.5856,0.4612,2.17,2.28,2.05,-0.0526,0.997,1.85-2.10
-POR @ CHA,Grant Williams reb under 4.5 + Toumani Camara 10+ pra,2,0.6835,0.5561,1.8,1.89,1.69,-0.0627,1.0,1.65-1.85
-POR @ CHA,Grant Williams reb under 4.5 + Naz Reid 1+ 3pm,2,0.6365,0.5211,1.92,2.02,1.8,-0.0642,1.001,1.65-1.85
-POR @ CHA,Grant Williams reb under 4.5 + Moussa Diabate 5+ pa,2,0.6752,0.5554,1.8,1.89,1.68,-0.0664,1.0,1.65-1.85
-POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Naz Reid 1+ 3pm,3,0.6731,0.5726,1.75,1.83,1.51,-0.1345,1.006,1.50-1.65
-ORL @ ATL,Onyeka Okongwu 20+ pr + ATL win,2,0.4176,0.4199,2.38,2.5,2.35,-0.015,1.036,2.10-2.50
-ORL @ ATL,ATL win + Corey Kispert 15+ pra,2,0.4329,0.4384,2.28,2.4,2.24,-0.0168,1.037,2.10-2.50
-ORL @ ATL,Corey Kispert 16+ pr + Onyeka Okongwu 20+ pra,2,0.5423,0.4193,2.38,2.5,2.31,-0.0312,1.013,2.10-2.50
-ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4721,0.4907,2.04,2.14,1.97,-0.0347,1.027,1.85-2.10
+POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pr,2,0.5615,0.4209,2.38,2.49,2.3,-0.0335,1.001,2.10-2.50
+POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pra,2,0.611,0.4649,2.15,2.26,2.07,-0.0382,1.001,1.85-2.10
+POR @ CHA,Toumani Camara 3pm under 2.5 + Scoot Henderson 10+ pr,2,0.5331,0.3978,2.51,2.64,2.41,-0.0409,0.991,2.10-2.50
+POR @ CHA,Grant Williams 3pm under 1.5 + Scoot Henderson 10+ pa,2,0.561,0.4289,2.33,2.45,2.23,-0.0415,0.999,2.10-2.50
+POR @ CHA,Toumani Camara 3pm under 2.5 + Sidy Cissoko 5+ pra,2,0.6141,0.4743,2.11,2.21,2.01,-0.0453,0.998,1.85-2.10
+POR @ CHA,Grant Williams 3pm under 1.5 + Sidy Cissoko 5+ pra,2,0.6409,0.4972,2.01,2.11,1.92,-0.0467,0.999,1.85-2.10
+POR @ CHA,Grant Williams reb under 4.5 + Scoot Henderson 10+ pra,2,0.6589,0.5212,1.92,2.01,1.81,-0.0575,0.996,1.65-1.85
+POR @ CHA,Grant Williams reb under 4.5 + Sidy Cissoko 5+ pra,2,0.6949,0.5604,1.78,1.87,1.68,-0.0608,0.999,1.65-1.85
+POR @ CHA,Grant Williams reb under 4.5 + Toumani Camara 10+ pra,2,0.6835,0.5552,1.8,1.89,1.69,-0.0622,1.0,1.65-1.85
+POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Deni Avdija 4+ ast,3,0.6377,0.5432,1.84,1.93,1.6,-0.1305,1.011,1.50-1.65
+POR @ CHA,Scoot Henderson 10+ pr + Sidy Cissoko 5+ pa + Naz Reid 1+ 3pm,3,0.6731,0.5674,1.76,1.85,1.53,-0.1319,1.006,1.50-1.65
+POR @ CHA,Sidy Cissoko 5+ pa + Scoot Henderson 10+ pa + Deni Avdija 4+ ast,3,0.6399,0.5559,1.8,1.89,1.56,-0.134,1.014,1.50-1.65
+ORL @ ATL,Onyeka Okongwu 20+ pr + ATL win,2,0.4176,0.4184,2.39,2.51,2.36,-0.0138,1.036,2.10-2.50
+ORL @ ATL,Corey Kispert 16+ pr + Onyeka Okongwu 20+ pra,2,0.5423,0.418,2.39,2.51,2.31,-0.0338,1.013,2.10-2.50
+ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4721,0.4905,2.04,2.14,1.97,-0.0345,1.027,1.85-2.10
+ORL @ ATL,Corey Kispert 16+ pr + Onyeka Okongwu 10+ pts,2,0.5572,0.4283,2.33,2.45,2.25,-0.0363,1.009,2.10-2.50
 ORL @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.4855,0.5029,1.99,2.09,1.92,-0.0364,1.024,1.85-2.10
 ORL @ ATL,ATL win + Corey Kispert 10+ pa,2,0.4705,0.4993,2.0,2.1,1.93,-0.0375,1.032,1.85-2.10
-ORL @ ATL,ATL win + Onyeka Okongwu 15+ pr,2,0.5083,0.5337,1.87,1.97,1.78,-0.0505,1.014,1.65-1.85
-ORL @ ATL,Corey Kispert 15+ pra + Onyeka Okongwu 20+ pra,2,0.6608,0.5344,1.87,1.96,1.77,-0.0546,1.009,1.65-1.85
-ORL @ ATL,Corey Kispert 15+ pra + Onyeka Okongwu 10+ pts,2,0.6794,0.5476,1.83,1.92,1.72,-0.0565,1.005,1.65-1.85
-ORL @ ATL,Corey Kispert 15+ pra + Onyeka Okongwu 15+ pr,2,0.7182,0.5867,1.7,1.79,1.6,-0.0613,1.005,1.50-1.65
-ORL @ ATL,Corey Kispert 15+ pra + Onyeka Okongwu 10+ pa,2,0.7331,0.6104,1.64,1.72,1.52,-0.0694,1.003,1.50-1.65
-ORL @ ATL,Corey Kispert 15+ pra + Onyeka Okongwu 1+ 3pm,2,0.6976,0.5901,1.69,1.78,1.57,-0.0738,1.003,1.50-1.65
+ORL @ ATL,ATL win + Onyeka Okongwu 15+ pr,2,0.5083,0.5331,1.88,1.97,1.78,-0.0501,1.014,1.65-1.85
+ORL @ ATL,ATL win + Onyeka Okongwu 10+ pa,2,0.5194,0.5558,1.8,1.89,1.7,-0.0577,1.013,1.65-1.85
+ORL @ ATL,ATL win + Corey Kispert 10+ pra,2,0.516,0.551,1.81,1.91,1.7,-0.0618,1.008,1.65-1.85
+ORL @ ATL,Onyeka Okongwu 10+ pts + Dyson Daniels 15+ pr + Corey Kispert 1+ 3pm,3,0.6663,0.5414,1.85,1.94,1.63,-0.1187,1.009,1.50-1.65
+ORL @ ATL,Corey Kispert 10+ pa + Onyeka Okongwu 10+ pa + Dyson Daniels 15+ pr,3,0.6724,0.5531,1.81,1.9,1.58,-0.1238,1.008,1.50-1.65
+ORL @ ATL,Corey Kispert 10+ pa + Onyeka Okongwu 15+ pra + Dyson Daniels 15+ pr,3,0.6837,0.5635,1.77,1.86,1.55,-0.1269,1.005,1.50-1.65
 CHI @ DAL,DAL win + Santi Aldama 10+ pa,2,0.4352,0.5181,1.93,2.03,1.87,-0.0314,1.035,1.85-2.10
 CHI @ DAL,DAL win + Caleb Martin 10+ pra,2,0.4593,0.5398,1.85,1.95,1.77,-0.0454,1.015,1.65-1.85
 CHI @ DAL,Josh Giddey ra under 15.5 + Caleb Martin 10+ pra,2,0.5426,0.4248,2.35,2.47,2.24,-0.048,1.0,2.10-2.50
