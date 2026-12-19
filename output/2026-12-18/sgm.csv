@@ -77,17 +77,17 @@ LAL @ MIN,Matisse Thybulle 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.721,0.5812,1.7
 LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jonathan Kuminga 15+ pra,2,0.7329,0.5962,1.68,1.76,1.57,-0.0618,1.001,1.50-1.65
 LAL @ MIN,Matisse Thybulle 3pm under 1.5 + Jonathan Kuminga 4+ reb,2,0.6473,0.5286,1.89,1.99,1.77,-0.065,0.998,1.65-1.85
 LAL @ MIN,Austin Reaves ast under 5.5 + Ayo Dosunmu 10+ pts,2,0.6212,0.526,1.9,2.0,1.75,-0.0784,0.998,1.65-1.85
-SAC @ NOP,Saddiq Bey 12+ pts + Jeremiah Fears 10+ pts,2,0.5052,0.4093,2.44,2.57,2.46,0.0051,1.015,2.10-2.50
-SAC @ NOP,Saddiq Bey 12+ pts + Jeremiah Fears 15+ pa,2,0.4929,0.4057,2.46,2.59,2.47,0.0032,1.019,2.10-2.50
+SAC @ NOP,Saddiq Bey 12+ pts + Jeremiah Fears 10+ pts,2,0.5052,0.4107,2.43,2.56,2.44,0.004,1.015,2.10-2.50
 SAC @ NOP,Saddiq Bey 12+ pts + Herbert Jones 5+ pr,2,0.5451,0.4372,2.29,2.4,2.29,-0.0007,1.006,2.10-2.50
+SAC @ NOP,Saddiq Bey 12+ pts + Herbert Jones 5+ pa,2,0.521,0.4248,2.35,2.47,2.35,-0.0029,1.009,2.10-2.50
 SAC @ NOP,Saddiq Bey 12+ pts + De'Andre Hunter 10+ pr,2,0.5738,0.4725,2.12,2.22,2.09,-0.0138,1.002,1.85-2.10
-SAC @ NOP,Jeremiah Fears 15+ pts + Herbert Jones 5+ pra,2,0.5303,0.4598,2.18,2.28,2.09,-0.0384,1.001,1.85-2.10
-SAC @ NOP,Jeremiah Fears 15+ pts + De'Andre Hunter 10+ pr,2,0.533,0.4621,2.16,2.27,2.08,-0.0405,0.999,1.85-2.10
-SAC @ NOP,Herbert Jones 3pm under 1.5 + Maxime Raynaud 10+ pr,2,0.657,0.5224,1.91,2.01,1.8,-0.0579,0.999,1.65-1.85
-SAC @ NOP,Herbert Jones 3pm under 1.5 + De'Andre Hunter 15+ pra,2,0.6713,0.5456,1.83,1.92,1.72,-0.0604,1.003,1.65-1.85
-SAC @ NOP,Herbert Jones 3pm under 1.5 + Jeremiah Fears 10+ pts,2,0.6379,0.5123,1.95,2.05,1.83,-0.0611,0.999,1.65-1.85
-SAC @ NOP,Herbert Jones 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7367,0.6014,1.66,1.75,1.56,-0.0632,1.002,1.50-1.65
-SAC @ NOP,Herbert Jones 3pm under 1.5 + De'Andre Hunter 10+ pa,2,0.6943,0.5685,1.76,1.85,1.65,-0.064,1.002,1.50-1.65
+SAC @ NOP,Jeremiah Fears 15+ pts + Herbert Jones 5+ pra,2,0.5303,0.4596,2.18,2.28,2.08,-0.0429,1.001,1.85-2.10
+SAC @ NOP,SAC +8.5 + Maxime Raynaud 5+ pa,2,0.5679,0.456,2.19,2.3,2.1,-0.0433,1.01,1.85-2.10
+SAC @ NOP,Herbert Jones 3pm under 1.5 + Maxime Raynaud 10+ pr,2,0.657,0.5243,1.91,2.0,1.79,-0.059,0.999,1.65-1.85
+SAC @ NOP,Herbert Jones 3pm under 1.5 + De'Andre Hunter 15+ pra,2,0.6713,0.5475,1.83,1.92,1.71,-0.0616,1.003,1.65-1.85
+SAC @ NOP,Herbert Jones 3pm under 1.5 + Jeremiah Fears 10+ pts,2,0.6379,0.5159,1.94,2.04,1.82,-0.0633,0.999,1.65-1.85
+SAC @ NOP,Herbert Jones 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7367,0.6036,1.66,1.74,1.55,-0.0644,1.002,1.50-1.65
+SAC @ NOP,Herbert Jones 3pm under 1.5 + Maxime Raynaud 5+ pa,2,0.7114,0.5845,1.71,1.8,1.6,-0.0669,1.0,1.50-1.65
 SAC @ NOP,Herbert Jones 5+ pr + Maxime Raynaud 10+ pr + De'Andre Hunter 15+ pra,3,0.6893,0.5535,1.81,1.9,1.59,-0.118,1.006,1.50-1.65
 CHI @ SAS,Norman Powell pts under 19.5 + SAS win,2,0.4278,0.4435,2.25,2.37,2.29,0.0164,1.046,2.10-2.50
 CHI @ SAS,Dylan Harper pts under 18.5 + Isaac Okoro 5+ pr,2,0.6125,0.4719,2.12,2.23,2.13,0.0043,0.999,2.10-2.50
