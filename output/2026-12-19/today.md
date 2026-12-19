@@ -1,6 +1,6 @@
 # NBA model · Sat 19 Dec 2026 (US date)
 
-Updated **Sun 20 Dec, 09:08 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-19/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 20 Dec, 09:13 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-19/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -27,16 +27,17 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Ryan Kalkbrenner PRA over 19.5 (20+) | POR @ CHA | draftkings | 13.60 | 11.57 | 6.97 | 14.4% | 6.9% | 8.6% | +17.5% | +95.2% | 0.4% |
 | Ryan Kalkbrenner PTS over 9.5 (10+) | POR @ CHA | draftkings | 8.10 | 7.26 | 4.76 | 21.0% | 11.5% | 13.8% | +11.6% | +70.1% | 0.4% |
-| Ryan Kalkbrenner PA over 9.5 (10+) | POR @ CHA | draftkings | 5.55 | 5.01 | 3.33 | 30.0% | 16.8% | 20.0% | +10.7% | +66.6% | 0.6% |
+| Ryan Kalkbrenner PA over 9.5 (10+) | POR @ CHA | draftkings | 5.57 | 5.03 | 3.33 | 30.0% | 16.8% | 19.9% | +10.8% | +67.2% | 0.6% |
 | Ja Morant PTS over 34.5 (35+) | POR @ CHA | draftkings | 20.80 | 18.80 | 12.51 | 8.0% | 4.5% | 5.3% | +10.7% | +66.3% | 0.1% |
 | Santi Aldama REB over 9.5 (10+) | CHI @ DAL | draftkings | 11.40 | 10.47 | 7.18 | 13.9% | 8.2% | 9.6% | +8.9% | +58.8% | 0.2% |
 | Ryan Kalkbrenner PA over 14.5 (15+) | POR @ CHA | draftkings | 21.00 | 19.46 | 13.54 | 7.4% | 4.5% | 5.1% | +8.0% | +55.0% | 0.1% |
 | Ja Morant PTS over 29.5 (30+) | POR @ CHA | draftkings | 8.80 | 8.26 | 5.93 | 16.9% | 10.6% | 12.1% | +6.4% | +48.5% | 0.2% |
 | Corey Kispert REB over 7.5 (8+) | ORL @ ATL | draftkings | 17.00 | 16.03 | 11.57 | 8.6% | 5.5% | 6.2% | +6.1% | +46.9% | 0.1% |
 | Corey Kispert REB over 5.5 (6+) | ORL @ ATL | draftkings | 5.47 | 5.18 | 3.78 | 26.4% | 17.1% | 19.3% | +5.5% | +44.6% | 0.3% |
+| Ryan Kalkbrenner REB over 7.5 (8+) | POR @ CHA | draftkings | 6.67 | 6.33 | 4.64 | 21.6% | 14.0% | 15.8% | +5.3% | +43.9% | 0.2% |
+| Ryan Kalkbrenner REB over 9.5 (10+) | POR @ CHA | draftkings | 15.80 | 14.99 | 10.98 | 9.1% | 5.9% | 6.7% | +5.3% | +43.9% | 0.1% |
 | Kevin Porter Jr. AST over 7.5 (8+) | ORL @ ATL | draftkings | 16.40 | 15.58 | 11.43 | 8.8% | 5.7% | 6.4% | +5.3% | +43.5% | 0.1% |
 | Santi Aldama REB over 7.5 (8+) | CHI @ DAL | draftkings | 4.59 | 4.36 | 3.20 | 31.2% | 20.4% | 22.9% | +5.2% | +43.3% | 0.4% |
-| Ryan Kalkbrenner REB over 7.5 (8+) | POR @ CHA | draftkings | 6.63 | 6.31 | 4.64 | 21.6% | 14.1% | 15.9% | +5.1% | +43.0% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -101,7 +102,7 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Liam McNeeley (CHA), Hannes Steinbach (C
 | Brandon Miller | 99% | 30.0<br><sub>32,36,33,32,17</sub> | 18.6<br><sub>11,25,23,23,7</sub> | 19.5 · –<br><sub>o 46% · u 54%</sub> | 4.8<br><sub>5,9,4,13,5</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 2.9<br><sub>3,1,4,6,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.6<br><sub>3,4,2,1,1</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 1.1 | 0.6 | 2.2 | 26.3 |
 | Grayson Allen | 99% | 28.9<br><sub>34,27,29,28,36</sub> | 13.8<br><sub>15,10,16,7,28</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 3.1<br><sub>2,5,0,3,1</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.9<br><sub>3,1,2,5,4</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 2.3<br><sub>2,2,4,1,5</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.2 | 0.3 | 1.6 | 19.8 |
 | Coby White | 76% | 27.3<br><sub>33,33,30,28,-</sub> | 18.9<br><sub>21,16,21,21,-</sub> | 19.5 · –<br><sub>o 46% · u 54%</sub> | 3.2<br><sub>5,2,2,5,-</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 4.2<br><sub>9,8,6,2,-</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 2.4<br><sub>4,2,1,3,-</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 0.8 | 0.2 | 2.6 | 26.3 |
-| Moussa Diabate | 96% | 27.0<br><sub>36,30,26,25,16</sub> | 9.8<br><sub>15,11,10,10,7</sub> | 8.5 · –<br><sub>o 52% · u 48%</sub> | 9.1<br><sub>9,10,16,10,4</sub> | 8.5<br><sub>o 54% · u 46%</sub> | 1.9<br><sub>3,1,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 1.1 | 0.9 | 1.2 | 20.8 |
+| Moussa Diabate | 96% | 27.0<br><sub>36,30,26,25,16</sub> | 9.8<br><sub>15,11,10,10,7</sub> | 8.5 · –<br><sub>o 52% · u 48%</sub> | 9.1<br><sub>9,10,16,10,4</sub> | 9.5<br><sub>o 45% · u 55%</sub> | 1.9<br><sub>3,1,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 1.1 | 0.9 | 1.2 | 20.8 |
 | Dennis Schroder | 88% | 22.2<br><sub>15,21,12,18,23</sub> | 7.9<br><sub>1,12,2,5,6</sub> |  | 2.2<br><sub>0,1,2,2,1</sub> |  | 3.3<br><sub>2,2,4,2,6</sub> |  | 0.7<br><sub>0,2,0,0,2</sub> |  | 0.7 | 0.1 | 1.6 | 13.5 |
 | Grant Williams | 97% | 21.9<br><sub>19,19,22,20,29</sub> | 7.5<br><sub>11,2,8,6,11</sub> | 5.5 · –<br><sub>o 56% · u 44%</sub> | 3.5<br><sub>0,4,0,2,4</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 1.3<br><sub>0,4,0,1,1</sub> |  | 1.1<br><sub>3,0,2,2,3</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.7 | 0.6 | 0.9 | 12.2 |
 | Ryan Kalkbrenner | 99% | 18.9<br><sub>13,13,18,21,26</sub> | 6.6<br><sub>2,2,5,7,16</sub> | 4.5 · –<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>5,2,3,10,13</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 1.1<br><sub>1,0,3,0,1</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.6 | 1.1 | 0.7 | 13.1 |
