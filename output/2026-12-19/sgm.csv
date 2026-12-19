@@ -12,15 +12,15 @@ POR @ CHA,Ryan Kalkbrenner 5+ pa + Scoot Henderson 5+ pa,2,0.7155,0.5723,1.75,1.
 POR @ CHA,Sidy Cissoko 5+ pa + Grant Williams 5+ pr + Ryan Kalkbrenner 5+ pra,3,0.7241,0.5701,1.75,1.84,1.55,-0.115,1.003,1.50-1.65
 POR @ CHA,Sidy Cissoko 5+ pa + Grant Williams 5+ pr + Naz Reid 1+ 3pm,3,0.686,0.5506,1.82,1.91,1.6,-0.1204,1.003,1.50-1.65
 ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 10+ pts,2,0.5159,0.3922,2.55,2.68,2.47,-0.0312,1.004,2.10-2.50
-ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4796,0.4874,2.05,2.15,1.98,-0.033,1.028,1.85-2.10
-ORL @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.4948,0.5046,1.98,2.08,1.91,-0.0357,1.027,1.85-2.10
+ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4796,0.487,2.05,2.16,1.98,-0.0338,1.028,1.85-2.10
+ORL @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.4948,0.5042,1.98,2.08,1.91,-0.0365,1.027,1.85-2.10
 ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pra,2,0.565,0.4384,2.28,2.4,2.19,-0.0416,1.001,2.10-2.50
-ORL @ ATL,ATL win + Dyson Daniels 15+ pr,2,0.4722,0.4886,2.05,2.15,1.96,-0.0434,1.024,1.85-2.10
+ORL @ ATL,ATL win + Dyson Daniels 15+ pr,2,0.4722,0.4882,2.05,2.15,1.96,-0.0442,1.024,1.85-2.10
 ORL @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.5268,0.4175,2.4,2.52,2.28,-0.0465,1.002,2.10-2.50
-ORL @ ATL,ATL win + Onyeka Okongwu 1+ 3pm,2,0.4995,0.5311,1.88,1.98,1.77,-0.0617,1.013,1.65-1.85
-ORL @ ATL,ATL win + Corey Kispert 1+ 3pm,2,0.4972,0.5293,1.89,1.98,1.76,-0.068,1.007,1.65-1.85
-ORL @ ATL,ATL win + Goga Bitadze 4+ reb,2,0.5283,0.5631,1.78,1.86,1.65,-0.0713,1.004,1.50-1.65
+ORL @ ATL,ATL win + Onyeka Okongwu 1+ 3pm,2,0.4995,0.5307,1.88,1.98,1.77,-0.0625,1.013,1.65-1.85
+ORL @ ATL,ATL win + Corey Kispert 1+ 3pm,2,0.4972,0.5289,1.89,1.99,1.76,-0.0688,1.007,1.65-1.85
 ORL @ ATL,Onyeka Okongwu 1+ blk + Dyson Daniels 15+ pr,2,0.6059,0.5078,1.97,2.07,1.83,-0.0716,1.003,1.65-1.85
+ORL @ ATL,ATL win + Goga Bitadze 4+ reb,2,0.5283,0.5627,1.78,1.87,1.65,-0.072,1.004,1.50-1.65
 ORL @ ATL,Onyeka Okongwu 1+ blk + Corey Kispert 1+ 3pm,2,0.6459,0.5569,1.8,1.89,1.64,-0.0843,0.999,1.50-1.65
 ORL @ ATL,Onyeka Okongwu 1+ blk + Goga Bitadze 4+ reb,2,0.6883,0.5944,1.68,1.77,1.54,-0.0846,0.999,1.50-1.65
 CHI @ DAL,Nic Claxton pr under 18.5 + Santi Aldama 4+ reb,2,0.6356,0.4296,2.33,2.44,2.35,0.0082,1.0,2.10-2.50
@@ -38,9 +38,9 @@ CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5548,0.5959,1.68,1.76,1.56,-0.067
 LAL @ DEN,Nikola Jokic pr under 36.5 + Ziaire Williams 5+ pa,2,0.6151,0.4517,2.21,2.32,2.16,-0.0256,1.0,2.10-2.50
 LAL @ DEN,Nikola Jokic reb under 11.5 + Ziaire Williams 5+ pa,2,0.6223,0.4623,2.16,2.27,2.1,-0.0313,0.999,1.85-2.10
 LAL @ DEN,Nikola Jokic pra under 46.5 + Ziaire Williams 5+ pa,2,0.6274,0.4668,2.14,2.25,2.07,-0.033,0.998,1.85-2.10
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6315,0.4756,2.1,2.21,2.03,-0.0354,0.998,1.85-2.10
+LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6315,0.4763,2.1,2.2,2.02,-0.0359,0.998,1.85-2.10
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 10+ pa,2,0.5774,0.4378,2.28,2.4,2.19,-0.0395,0.996,2.10-2.50
 LAL @ DEN,Nikola Jokic ra under 20.5 + Ziaire Williams 5+ pa,2,0.5844,0.4433,2.26,2.37,2.17,-0.0395,0.998,2.10-2.50
 LAL @ DEN,Rui Hachimura ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.6632,0.527,1.9,1.99,1.8,-0.0525,1.0,1.65-1.85
-LAL @ DEN,Rui Hachimura ra under 6.5 + Walker Kessler 15+ pr,2,0.6571,0.5221,1.92,2.01,1.81,-0.0547,0.997,1.65-1.85
+LAL @ DEN,Rui Hachimura ra under 6.5 + Walker Kessler 15+ pr,2,0.6571,0.5229,1.91,2.01,1.81,-0.0552,0.997,1.65-1.85
 LAL @ DEN,Christian Braun reb under 4.5 + Walker Kessler 6+ reb,2,0.6477,0.517,1.93,2.03,1.82,-0.0575,0.998,1.65-1.85
