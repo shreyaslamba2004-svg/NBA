@@ -1,0 +1,23 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+ORL @ ATL,Dyson Daniels 10+ pts + ATL win,2,0.37,0.4129,2.42,2.54,2.37,-0.023,1.058,2.10-2.50
+ORL @ ATL,ATL win + Onyeka Okongwu 2+ 3pm,2,0.3575,0.4024,2.49,2.61,2.36,-0.0495,1.032,2.10-2.50
+ORL @ ATL,Onyeka Okongwu 10+ pts + ATL win,2,0.4538,0.4983,2.01,2.11,1.91,-0.05,1.023,1.85-2.10
+ORL @ ATL,Onyeka Okongwu 10+ pts + game over 218.5,2,0.5302,0.4024,2.49,2.61,2.36,-0.052,1.027,2.10-2.50
+ORL @ ATL,Onyeka Okongwu 15+ pts + Corey Kispert 1+ 3pm,2,0.5569,0.4494,2.22,2.34,2.1,-0.0576,1.003,1.85-2.10
+ORL @ ATL,Corey Kispert 13+ pts + Onyeka Okongwu 1+ 3pm,2,0.5083,0.449,2.23,2.34,2.04,-0.0859,1.006,1.85-2.10
+ORL @ ATL,Corey Kispert 2+ 3pm + Onyeka Okongwu 1+ 3pm,2,0.606,0.5452,1.83,1.93,1.66,-0.0937,1.003,1.65-1.85
+CHI @ DAL,Isaac Okoro 3pm under 1.5 + Matas Buzelis 3pm under 2.5,2,0.566,0.4103,2.44,2.56,2.41,-0.0123,1.005,2.10-2.50
+CHI @ DAL,Isaac Okoro 3pm under 1.5 + Zaccharie Risacher 3pm under 1.5,2,0.5467,0.4031,2.48,2.6,2.43,-0.0185,1.006,2.10-2.50
+CHI @ DAL,Matas Buzelis 3pm under 2.5 + Zaccharie Risacher 3pm under 1.5,2,0.5037,0.402,2.49,2.61,2.37,-0.0459,1.007,2.10-2.50
+LAL @ DEN,DEN win + Christian Braun 10+ pa,2,0.418,0.4847,2.06,2.17,1.95,-0.0529,1.037,1.85-2.10
+LAL @ DEN,Jamal Murray 6+ ast + Cameron Johnson 10+ pr,2,0.4841,0.3937,2.54,2.67,2.41,-0.0531,1.009,2.10-2.50
+LAL @ DEN,DEN win + Jamal Murray 4+ ast,2,0.4103,0.4717,2.12,2.23,2.0,-0.0553,1.031,1.85-2.10
+LAL @ DEN,Jamal Murray 6+ ast + Cameron Johnson 10+ pa,2,0.4581,0.3777,2.65,2.78,2.5,-0.0571,1.009,2.10-2.50
+LAL @ DEN,DEN win + Cameron Johnson 10+ pa,2,0.4108,0.4842,2.07,2.17,1.95,-0.0581,1.037,1.85-2.10
+LAL @ DEN,Jamal Murray 6+ ast + Nikola Jokic 6+ ast,2,0.4908,0.4082,2.45,2.57,2.3,-0.0615,1.007,2.10-2.50
+LAL @ DEN,DEN win + Nikola Jokic 6+ ast,2,0.4359,0.5182,1.93,2.03,1.79,-0.0716,1.025,1.65-1.85
+LAL @ DEN,DEN win + Jamal Murray 1+ 3pm,2,0.4541,0.5372,1.86,1.95,1.7,-0.0876,1.005,1.65-1.85
+LAL @ DEN,Jamal Murray 4+ ast + Christian Braun 10+ pa + Cameron Johnson 10+ pr,3,0.6086,0.5082,1.97,2.07,1.72,-0.125,1.011,1.65-1.85
+LAL @ DEN,Jamal Murray 4+ ast + Cameron Johnson 10+ pr + Nikola Jokic 6+ ast,3,0.6405,0.5483,1.82,1.91,1.58,-0.1344,1.009,1.50-1.65
+LAL @ DEN,Jamal Murray 4+ ast + Christian Braun 10+ pa + Nikola Jokic 6+ ast,3,0.6149,0.5252,1.9,2.0,1.65,-0.1356,1.007,1.50-1.65
+LAL @ DEN,Jamal Murray 4+ ast + Cameron Johnson 10+ pa + Nikola Jokic 6+ ast,3,0.6071,0.527,1.9,1.99,1.64,-0.1365,1.011,1.50-1.65

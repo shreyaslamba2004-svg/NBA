@@ -1,0 +1,20 @@
+game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
+401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,24.5,draftkings,900.0,10.0,0.1618,6.18,0.0935,0.0935,0.0684,,0.6184,0.1096,0.096,0.0027,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,15.5,draftkings,1980.0,20.8,0.072,13.89,0.0449,0.0449,0.0271,,0.4974,0.0513,0.0674,0.0009,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Jamal Murray,1627750.0,9.5,draftkings,1200.0,13.0,0.1146,8.73,0.0719,0.0719,0.0427,,0.4899,0.082,0.0656,0.0014,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,14.5,draftkings,1320.0,14.2,0.1039,9.63,0.0658,0.0658,0.0381,,0.4752,0.0748,0.0622,0.0012,False,False,False,,,
+401910148,LAL @ DEN,prop_ast,over,Jamal Murray,1627750.0,8.5,draftkings,680.0,7.8,0.1842,5.43,0.1198,0.1198,0.0643,,0.4364,0.135,0.053,0.0019,False,False,False,,,
+401910148,LAL @ DEN,prop_ast,over,Jamal Murray,1627750.0,10.5,draftkings,2000.0,21.0,0.068,14.71,0.0445,0.0445,0.0235,,0.4276,0.05,0.0509,0.0006,False,False,False,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,13.5,draftkings,840.0,9.4,0.1518,6.59,0.0994,0.0994,0.0524,,0.4272,0.1118,0.0508,0.0015,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Jamal Murray,1627750.0,7.5,draftkings,383.0,4.83,0.2822,3.54,0.1935,0.1935,0.0887,,0.3628,0.2144,0.0356,0.0023,False,True,False,,,
+401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,19.5,draftkings,296.0,3.96,0.3415,2.93,0.236,0.236,0.1055,,0.3525,0.2609,0.0332,0.0028,False,True,False,,,
+401910148,LAL @ DEN,prop_ast,over,Nikola Jokic,203999.0,12.5,draftkings,526.0,6.26,0.2108,4.74,0.1493,0.1493,0.0615,,0.3197,0.1638,0.0255,0.0012,False,False,False,,,
+401910146,ORL @ ATL,prop_pts,over,Onyeka Okongwu,1630168.0,17.5,draftkings,186.0,2.86,0.4448,2.25,0.3268,0.3268,0.118,,0.272,0.3546,0.0142,0.0019,False,False,False,,,
+401910146,ORL @ ATL,prop_pts,over,Nickeil Alexander-Walker,1629638.0,39.5,draftkings,1740.0,18.4,0.0688,14.54,0.0508,0.0508,0.018,,0.2652,0.055,0.0126,0.0002,False,True,False,,,
+401910148,LAL @ DEN,prop_pra,under,Rui Hachimura,1629060.0,18.5,draftkings,-111.0,1.9,0.6616,1.51,0.4919,0.4919,0.1697,6.94,0.2577,0.532,0.0112,0.0031,True,False,True,Rui Hachimura,0.0,0.656
+401910147,CHI @ DAL,prop_pts,under,Norman Powell,1626181.0,21.5,draftkings,-114.0,1.88,0.6703,1.49,0.4979,0.4979,0.1725,,0.2584,0.5386,0.011,0.0031,True,True,True,,,
+401910147,CHI @ DAL,prop_pts,under,Josh Giddey,1630581.0,12.5,draftkings,-103.0,1.97,0.6353,1.57,0.4742,0.4742,0.1611,,0.2521,0.5122,0.0095,0.0024,True,True,True,,,
+401910148,LAL @ DEN,prop_ast,over,Jamal Murray,1627750.0,6.5,draftkings,206.0,3.06,0.4063,2.46,0.3054,0.3054,0.1009,,0.2433,0.3292,0.0074,0.0009,False,False,False,,,
+401910147,CHI @ DAL,prop_fg3m,under,Isaac Okoro,1630171.0,1.5,draftkings,-175.0,1.57,0.7822,1.28,0.5962,0.5962,0.186,6.74,0.2292,0.6401,0.0058,0.0026,True,True,True,,,
+401910148,LAL @ DEN,prop_pr,under,Rui Hachimura,1629060.0,17.5,draftkings,-125.0,1.8,0.6786,1.47,0.5192,0.5192,0.1594,,0.2215,0.5568,0.0023,0.0007,True,False,True,Rui Hachimura,0.0,0.6726
+401910148,LAL @ DEN,prop_ra,under,Rui Hachimura,1629060.0,6.5,draftkings,-116.0,1.86,0.6528,1.53,0.502,0.502,0.1508,6.97,0.2156,0.5376,0.0011,0.0003,True,False,True,Rui Hachimura,0.0,0.6582
