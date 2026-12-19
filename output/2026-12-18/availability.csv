@@ -3,31 +3,31 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910136,BOS,905142621,Chris Cenac Jr.,,,1.0,,,
 401910136,BOS,201144,Mike Conley,,,1.0,,,
 401910136,BOS,1630568,Luka Garza,,,1.0,,,
-401910136,BOS,202331,Paul George,Starting,,1.0,,,1.0
+401910136,BOS,202331,Paul George,,,1.0,,,
 401910136,BOS,1642864,Hugo Gonzalez,,,1.0,,,
 401910136,BOS,1631199,Ron Harper Jr.,,,1.0,,,
 401910136,BOS,1630573,Sam Hauser,,,1.0,,,
 401910136,BOS,905106283,Dillon Mitchell,Out,GLeague-Two-Way,0.0,,,
 401910136,BOS,1630202,Payton Pritchard,Available,PersonalReasons,1.0,,,
-401910136,BOS,1629674,Neemias Queta,Starting,,1.0,,,1.0
+401910136,BOS,1629674,Neemias Queta,,,1.0,,,
 401910136,BOS,1629011,Mitchell Robinson,,,1.0,,,
 401910136,BOS,1631248,Baylor Scheierman,Out,Rest,0.0,"Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",,
-401910136,BOS,1628369,Jayson Tatum,Starting,,1.0,,,1.0
-401910136,BOS,1641775,Jordan Walsh,Starting,,1.0,,,1.0
-401910136,BOS,1628401,Derrick White,Starting,,1.0,,,1.0
+401910136,BOS,1628369,Jayson Tatum,,,1.0,,,
+401910136,BOS,1641775,Jordan Walsh,,,1.0,,,
+401910136,BOS,1628401,Derrick White,,,1.0,,,
 401910136,BOS,1642873,Amari Williams,Out,GLeague-Two-Way,0.0,,,
 401910136,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401910136,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
+401910136,UTA,1642846,Ace Bailey,,,1.0,,,
 401910136,UTA,1628964,Mo Bamba,,,1.0,,,
 401910136,UTA,1641723,Kobe Bufkin,Out,GLeague-Two-Way,0.0,,,
-401910136,UTA,1642268,Isaiah Collier,Starting,,1.0,,,1.0
+401910136,UTA,1642268,Isaiah Collier,,,1.0,,,
 401910136,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401910136,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
+401910136,UTA,1641718,Keyonte George,,,1.0,,,
 401910136,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,
-401910136,UTA,1629637,Jaxson Hayes,Starting,,1.0,,,1.0
+401910136,UTA,1629637,Jaxson Hayes,,,1.0,,,
 401910136,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
 401910136,UTA,1628991,Jaren Jackson Jr.,,,1.0,,,
-401910136,UTA,1628374,Lauri Markkanen,Starting,,1.0,,,1.0
+401910136,UTA,1628374,Lauri Markkanen,,,1.0,,,
 401910136,UTA,1629004,Svi Mykhailiuk,,,1.0,,,
 401910136,UTA,203994,Jusuf Nurkic,,,1.0,,,
 401910136,UTA,1629006,Josh Okogie,,,1.0,,,
@@ -35,49 +35,49 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910136,UTA,1641729,Brice Sensabaugh,,,1.0,,,
 401910136,UTA,1630560,Cam Thomas,,,1.0,,,
 401910137,BKN,905105626,Tyler Bilodeau,,,1.0,,,
-401910137,BKN,905101761,Mikel Brown Jr.,Starting,,1.0,,,1.0
+401910137,BKN,905101761,Mikel Brown Jr.,,,1.0,,,
 401910137,BKN,1641730,Noah Clowney,,,1.0,,,
 401910137,BKN,1642856,Egor Demin,Out,Injury/Illness-Illness,0.0,"Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",,
 401910137,BKN,1631165,Keon Ellis,,,1.0,,,
 401910137,BKN,904870564,Joshua Jefferson,Out,GLeague-OnAssignment,0.0,,,
 401910137,BKN,905174655,Chaney Johnson,Out,GLeague-Two-Way,0.0,,,
 401910137,BKN,1631169,Josh Minott,,,1.0,,,
-401910137,BKN,1630530,Trey Murphy III,Starting,,1.0,,,1.0
+401910137,BKN,1630530,Trey Murphy III,,,1.0,,,
 401910137,BKN,1641761,Grant Nelson,,,1.0,,,
 401910137,BKN,1629673,Jordan Poole,,,1.0,,,
 401910137,BKN,1642962,Drake Powell,Out,GLeague-OnAssignment,0.0,,,
-401910137,BKN,203944,Julius Randle,Starting,,1.0,,,1.0
+401910137,BKN,203944,Julius Randle,,,1.0,,,
 401910137,BKN,1642879,Ben Saraf,Out,GLeague-OnAssignment,0.0,,,
-401910137,BKN,1630549,Day'Ron Sharpe,Starting,,1.0,,,1.0
+401910137,BKN,1630549,Day'Ron Sharpe,,,1.0,,,
 401910137,BKN,1642849,Nolan Traore,Out,Injury/Illness-RightHamstringStrain,0.0,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,
 401910137,BKN,1629021,Moritz Wagner,Available,,1.0,,,
-401910137,BKN,1642874,Danny Wolf,Starting,,1.0,,,1.0
+401910137,BKN,1642874,Danny Wolf,,,1.0,,,
 401910137,ORL,1631094,Paolo Banchero,Out,,0.0,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,,
-401910137,ORL,1630217,Desmond Bane,Starting,,1.0,,,1.0
-401910137,ORL,1629048,Goga Bitadze,Starting,Injury/Illness-Facemask,1.0,,,1.0
+401910137,ORL,1630217,Desmond Bane,,,1.0,,,
+401910137,ORL,1629048,Goga Bitadze,Available,Injury/Illness-Facemask,1.0,,,
 401910137,ORL,1641710,Anthony Black,,,1.0,,,
 401910137,ORL,1631288,Jamal Cain,,,1.0,,,
 401910137,ORL,1628975,Jevon Carter,,,1.0,,,
 401910137,ORL,1628976,Wendell Carter Jr.,Out,Injury/Illness-LeftAnkleSprain,0.0,Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.,,
 401910137,ORL,1630658,Colin Castleton,,,1.0,,,
-401910137,ORL,1641783,Tristan da Silva,Starting,,1.0,,,1.0
+401910137,ORL,1641783,Tristan da Silva,,,1.0,,,
 401910137,ORL,1628371,Jonathan Isaac,Out,,0.0,Isaac (knee) won't play Wednesday versus the Cavs.,,
 401910137,ORL,1631457,Alex Morales,,,1.0,,,
 401910137,ORL,905107251,Izaiyah Nelson,Out,,0.0,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,
 401910137,ORL,1642869,Noah Penda,Out,,0.0,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,
 401910137,ORL,1629645,Kevin Porter Jr.,,,1.0,,,
 401910137,ORL,1642859,Jase Richardson,,,1.0,,,
-401910137,ORL,1630591,Jalen Suggs,Starting,,1.0,,,1.0
-401910137,ORL,202696,Nikola Vucevic,Starting,,1.0,,,1.0
+401910137,ORL,1630591,Jalen Suggs,,,1.0,,,
+401910137,ORL,202696,Nikola Vucevic,,,1.0,,,
 401910137,ORL,1630532,Franz Wagner,Out,Injury/Illness-LeftAnkleSprain,0.0,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,
-401910138,DET,1628381,John Collins,Starting,,1.0,,,1.0
+401910138,DET,1628381,John Collins,,,1.0,,,
 401910138,DET,1630595,Cade Cunningham,Out,,0.0,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,
-401910138,DET,1631105,Jalen Duren,Starting,,1.0,,,1.0
+401910138,DET,1631105,Jalen Duren,,,1.0,,,
 401910138,DET,1629750,Javonte Green,Out,Injury/Illness-LeftAdductorStrain,0.0,Green (adductor) has been ruled out for Friday's game against the Cavaliers.,,
 401910138,DET,904397449,Elijah Harkless,,,1.0,,,
 401910138,DET,1641842,Ronald Holland II,,,1.0,,,
 401910138,DET,1628989,Kevin Huerter,,,1.0,,,
-401910138,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
+401910138,DET,1642450,Daniss Jenkins,,,1.0,,,
 401910138,DET,1630198,Isaiah Joe,Available,Injury/Illness-Illness,1.0,,,
 401910138,DET,905107818,Isaac Jones,Out,GLeague-Two-Way,0.0,,,
 401910138,DET,1642404,Chaz Lanier,,,1.0,,,
@@ -85,18 +85,18 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910138,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401910138,DET,1627752,Taurean Prince,Out,,0.0,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,
 401910138,DET,1630194,Paul Reed,Out,Injury/Illness-RightAnkleSprain,0.0,Reed (ankle) has been ruled out for Friday's game against the Cavaliers.,,
-401910138,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
+401910138,DET,1629130,Duncan Robinson,,,1.0,,,
 401910138,DET,1642449,Tolu Smith,,,1.0,,,
-401910138,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
-401910138,CLE,1628386,Jarrett Allen,Starting,,1.0,,,1.0
+401910138,DET,1641709,Ausar Thompson,,,1.0,,,
+401910138,CLE,1628386,Jarrett Allen,,,1.0,,,
 401910138,CLE,904702099,Zack Austin,Out,GLeague-Two-Way,0.0,,,
 401910138,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910138,CLE,904997530,Khalifa Diop,Out,GLeague-OnAssignment,0.0,,,
-401910138,CLE,201935,James Harden,Starting,,1.0,,,1.0
+401910138,CLE,201935,James Harden,,,1.0,,,
 401910138,CLE,1626209,Mario Hezonja,,,1.0,,,
-401910138,CLE,1630241,Sam Merrill,Starting,,1.0,,,1.0
-401910138,CLE,1628378,Donovan Mitchell,Starting,,1.0,,,1.0
-401910138,CLE,1630596,Evan Mobley,Starting,,1.0,,,1.0
+401910138,CLE,1630241,Sam Merrill,,,1.0,,,
+401910138,CLE,1628378,Donovan Mitchell,,,1.0,,,
+401910138,CLE,1630596,Evan Mobley,,,1.0,,,
 401910138,CLE,1641807,Norchad Omier,,,1.0,,,
 401910138,CLE,1641854,Craig Porter Jr.,,,1.0,,,
 401910138,CLE,1642878,Tyrese Proctor,,,1.0,,,
@@ -105,8 +105,8 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910138,CLE,1642281,Jaylon Tyson,,,1.0,,,
 401910138,CLE,905106261,Ernest Udeh Jr.,Out,GLeague-Two-Way,0.0,,,
 401910138,CLE,1631212,Peyton Watson,,,1.0,,,
-401910134,MIA,1628389,Bam Adebayo,,,1.0,,,
-401910134,MIA,203507,Giannis Antetokounmpo,,,1.0,,,
+401910134,MIA,1628389,Bam Adebayo,Starting,,1.0,,,1.0
+401910134,MIA,203507,Giannis Antetokounmpo,Starting,,1.0,,,1.0
 401910134,MIA,905107157,Ryan Conwell,,,1.0,,,
 401910134,MIA,904837356,Tre Donaldson,,,1.0,,,
 401910134,MIA,1631323,Simone Fontecchio,,,1.0,,,
@@ -115,33 +115,33 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910134,MIA,203501,Tim Hardaway Jr.,,,1.0,,,
 401910134,MIA,1642352,Keshad Johnson,Out,GLeague-Two-Way,0.0,,,
 401910134,MIA,1631107,Nikola Jovic,,,1.0,,,
-401910134,MIA,1641796,Pelle Larsson,Available,Injury/Illness-LeftAnkleSprain,1.0,,,
+401910134,MIA,1641796,Pelle Larsson,Starting,Injury/Illness-LeftAnkleSprain,1.0,,,1.0
 401910134,MIA,1630558,Davion Mitchell,Out,Injury/Illness-BilateralHamstring,0.0,"Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",,
 401910134,MIA,1626171,Bobby Portis,,,1.0,,,
 401910134,MIA,1630208,Nick Richards,,,1.0,,,
-401910134,MIA,1630696,Dru Smith,,,1.0,,,
-401910134,MIA,202691,Klay Thompson,,,1.0,,,
+401910134,MIA,1630696,Dru Smith,Starting,,1.0,,,1.0
+401910134,MIA,202691,Klay Thompson,Starting,,1.0,,,1.0
 401910134,MIA,203952,Andrew Wiggins,Out,PersonalReasons,0.0,Wiggins (personal) is out for Friday's game against the Clippers.,,
 401910134,LAC,203078,Bradley Beal,Out,,0.0,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,
 401910134,LAC,1642353,Cam Christie,,,1.0,,,
 401910134,LAC,1641711,Gradey Dick,,,1.0,,,
-401910134,LAC,1629636,Darius Garland,,,1.0,,,
+401910134,LAC,1629636,Darius Garland,Starting,,1.0,,,1.0
 401910134,LAC,203932,Aaron Gordon,Out,NotWithTeam,0.0,"Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",,
-401910134,LAC,1627742,Brandon Ingram,,,1.0,,,
-401910134,LAC,1630543,Isaiah Jackson,,,1.0,,,
-401910134,LAC,201572,Brook Lopez,,,1.0,,,
+401910134,LAC,1627742,Brandon Ingram,Starting,,1.0,,,1.0
+401910134,LAC,1630543,Isaiah Jackson,Starting,,1.0,,,1.0
+401910134,LAC,201572,Brook Lopez,Starting,,1.0,,,1.0
 401910134,LAC,905105832,Nick Martinelli,,,1.0,,,
 401910134,LAC,1641757,Baba Miller,,,1.0,,,
 401910134,LAC,905108024,Yanic Konan Niederhauser,,,1.0,,,
 401910134,LAC,1630192,Zeke Nnaji,Out,NotWithTeam,0.0,"Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",,
 401910134,LAC,1629618,Jalen Pickett,,,1.0,,,
-401910134,LAC,1642920,Kobe Sanders,,,1.0,,,
+401910134,LAC,1642920,Kobe Sanders,Starting,,1.0,,,1.0
 401910134,LAC,1629622,Max Strus,,,1.0,,,
 401910134,LAC,905254165,Keaton Wagler,,,1.0,,,
 401910134,LAC,1631104,Blake Wesley,,,1.0,,,
 401910140,MEM,905041935,Cameron Boozer,Out,,0.0,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,
-401910140,MEM,1642907,Cedric Coward,,,1.0,,,
-401910140,MEM,1641744,Zach Edey,,,1.0,,,
+401910140,MEM,1642907,Cedric Coward,Starting,,1.0,,,1.0
+401910140,MEM,1641744,Zach Edey,Starting,,1.0,,,1.0
 401910140,MEM,203924,Jerami Grant,,,1.0,,,
 401910140,MEM,1641707,Taylor Hendricks,,,1.0,,,
 401910140,MEM,1641713,GG Jackson,Out,,0.0,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,
@@ -149,32 +149,32 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910140,MEM,905231919,Karim Lopez,Out,Injury/Illness-RightHamstringStrain,0.0,Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.,,
 401910140,MEM,1643133,Lawson Lovering,Day-To-Day,Lovering will come off the bench in Tuesday's tilt with the 76ers.,0.7,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,0.0
 401910140,MEM,1642942,Jahmai Mashack,,,1.0,,,
-401910140,MEM,1631200,Kris Murray,,,1.0,,,
+401910140,MEM,1631200,Kris Murray,Starting,,1.0,,,1.0
 401910140,MEM,1630590,Scotty Pippen Jr.,,,1.0,,,
 401910140,MEM,904593016,Quinten Post,Out,Injury/Illness-LeftAnkleSprain,0.0,Post (ankle) is doubtful for Friday's game against Houston.,,
 401910140,MEM,1641765,Olivier-Maxence Prosper,,,1.0,,,
 401910140,MEM,905105462,Richie Saunders,Out,Injury/Illness-RightKneeSurgery,0.0,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,
 401910140,MEM,1642914,Javon Small,,,1.0,,,
-401910140,MEM,1642285,Cam Spencer,,,1.0,,,
+401910140,MEM,1642285,Cam Spencer,Starting,,1.0,,,1.0
 401910140,MEM,1630191,Isaiah Stewart,,,1.0,,,
-401910140,MEM,1642377,Jaylen Wells,,,1.0,,,
+401910140,MEM,1642377,Jaylen Wells,Starting,,1.0,,,1.0
 401910140,HOU,203500,Steven Adams,Out,Injury/Illness-LowBackSpasms,0.0,Adams (back) has been ruled out for Friday's game at Memphis.,,
 401910140,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
 401910140,HOU,203991,Clint Capela,,,1.0,,,
 401910140,HOU,904683860,Quadir Copeland,Out,GLeague-Two-Way,0.0,,,
 401910140,HOU,1642384,Isaiah Crawford,,,1.0,,,
-401910140,HOU,201142,Kevin Durant,,,1.0,,,
+401910140,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
 401910140,HOU,1631106,Tari Eason,,,1.0,,,
 401910140,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,,,
-401910140,HOU,1630578,Alperen Sengun,,,1.0,,,
+401910140,HOU,1630578,Alperen Sengun,Starting,,1.0,,,1.0
 401910140,HOU,1642263,Reed Sheppard,,,1.0,,,
 401910140,HOU,203935,Marcus Smart,,,1.0,,,
-401910140,HOU,1631095,Jabari Smith Jr.,,,1.0,,,
+401910140,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
 401910140,HOU,1630256,Jae'Sean Tate,,,1.0,,,
-401910140,HOU,1641708,Amen Thompson,,,1.0,,,
+401910140,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
 401910140,HOU,905105837,Bruce Thornton,Out,GLeague-OnAssignment,0.0,,,
 401910140,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
-401910140,HOU,1627832,Fred VanVleet,,,1.0,,,
+401910140,HOU,1627832,Fred VanVleet,Starting,,1.0,,,1.0
 401910141,MIL,905164559,Nate Ament,Out,Injury/Illness-LumbarSpineSpasm,0.0,Ament (back) is listed as out for Friday's game against the Suns.,,
 401910141,MIL,905082206,Brayden Burries,Starting,,1.0,,,1.0
 401910141,MIL,1631172,Ousmane Dieng,Starting,,1.0,,,1.0
@@ -210,40 +210,40 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910141,PHX,1630311,Pat Spencer,,,1.0,,,
 401910141,PHX,1631166,Drew Timme,Out,GLeague-Two-Way,0.0,,,
 401910141,PHX,1631109,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery,0.0,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,
-401910142,MIN,1630163,LaMelo Ball,,,1.0,,,
+401910142,MIN,1630163,LaMelo Ball,Starting,,1.0,,,1.0
 401910142,MIN,1642866,Joan Beringer,Out,Injury/Illness-LeftKneeSprain,0.0,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,
 401910142,MIN,1641780,Johni Broome,,,1.0,,,
 401910142,MIN,1641740,Jaylen Clark,,,1.0,,,
 401910142,MIN,1628978,Donte DiVincenzo,Out,,0.0,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,
-401910142,MIN,1630245,Ayo Dosunmu,,,1.0,,,
+401910142,MIN,1630245,Ayo Dosunmu,Starting,,1.0,,,1.0
 401910142,MIN,1630162,Anthony Edwards,Out,,0.0,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,
 401910142,MIN,905061585,Isaiah Evans,Out,GLeague-OnAssignment,0.0,,,
-401910142,MIN,203497,Rudy Gobert,,,1.0,,,
+401910142,MIN,203497,Rudy Gobert,Starting,,1.0,,,1.0
 401910142,MIN,1630538,Bones Hyland,Available,Injury/Illness-RightAnkleSprain,1.0,,,
-401910142,MIN,1630228,Jonathan Kuminga,Available,,1.0,,,
+401910142,MIN,1630228,Jonathan Kuminga,Starting,,1.0,,,1.0
 401910142,MIN,1626168,Trey Lyles,,,1.0,,,
-401910142,MIN,1630183,Jaden McDaniels,,,1.0,,,
+401910142,MIN,1630183,Jaden McDaniels,Starting,,1.0,,,1.0
 401910142,MIN,1642389,Zyon Pullin,,,1.0,,,
 401910142,MIN,1630545,Terrence Shannon Jr.,Out,Injury/Illness-LeftWristContusion,0.0,Shannon (wrist) has been ruled out for Friday's game against the Lakers.,,
 401910142,MIN,904895758,Cody Williams,,,1.0,,,
 401910142,MIN,1642911,Rocco Zikarsky,,,1.0,,,
 401910142,LAL,905113969,Cameron Carr,,,1.0,,,
 401910142,LAL,905105817,Carson Cooper,,,1.0,,,
-401910142,LAL,1629029,Luka Doncic,Available,Injury/Illness-RightCalfContusion,1.0,,,
+401910142,LAL,1629029,Luka Doncic,Starting,Injury/Illness-RightCalfContusion,1.0,,,1.0
 401910142,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
 401910142,LAL,1630702,Jaden Hardy,,,1.0,,,
 401910142,LAL,904683774,Bronny James,Out,Injury/Illness-Illness,0.0,James (illness) is listed as out for Friday's game in Minnesota.,,
 401910142,LAL,904433599,Arthur Kaluma,,,1.0,,,
-401910142,LAL,1631117,Walker Kessler,,,1.0,,,
-401910142,LAL,1631222,Jake LaRavia,,,1.0,,,
+401910142,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
+401910142,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
 401910142,LAL,1626172,Kevon Looney,,,1.0,,,
 401910142,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401910142,LAL,1643024,Chris Manon,,,1.0,,,
 401910142,LAL,905114350,AK Okereke,,,1.0,,,
-401910142,LAL,1630559,Austin Reaves,,,1.0,,,
+401910142,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
 401910142,LAL,1629012,Collin Sexton,,,1.0,,,
 401910142,LAL,1642876,Adou Thiero,,,1.0,,,
-401910142,LAL,1629680,Matisse Thybulle,,,1.0,,,
+401910142,LAL,1629680,Matisse Thybulle,Starting,,1.0,,,1.0
 401910142,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
 401910142,LAL,1630533,Ziaire Williams,,,1.0,,,
 401910143,NOP,1630180,Saddiq Bey,,,1.0,,,
@@ -284,11 +284,11 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910144,SAS,203084,Harrison Barnes,,,1.0,,,
 401910144,SAS,905105337,Maliq Brown,Out,GLeague-Two-Way,0.0,,,
 401910144,SAS,1642868,Carter Bryant,,,1.0,,,
-401910144,SAS,1642264,Stephon Castle,,,1.0,,,
-401910144,SAS,1630577,Julian Champagnie,,,1.0,,,
+401910144,SAS,1642264,Stephon Castle,Starting,,1.0,,,1.0
+401910144,SAS,1630577,Julian Champagnie,Starting,,1.0,,,1.0
 401910144,SAS,1628368,De'Aaron Fox,Out,Injury/Illness-RightHamstringStrain,0.0,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,
 401910144,SAS,905107968,Ja'Kobi Gillespie,,,1.0,,,
-401910144,SAS,1642844,Dylan Harper,,,1.0,,,
+401910144,SAS,1642844,Dylan Harper,Starting,,1.0,,,1.0
 401910144,SAS,202699,Tobias Harris,,,1.0,,,
 401910144,SAS,1629640,Keldon Johnson,Out,Injury/Illness-RightHamstringStrain,0.0,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,
 401910144,SAS,1642357,David Jones Garcia,,,1.0,,,
@@ -296,24 +296,24 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910144,SAS,1629162,Jordan McLaughlin,,,1.0,,,
 401910144,SAS,905101845,Jayden Quaintance,Out,Injury/Illness-RightKneeSurgery,0.0,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,
 401910144,SAS,905105809,Tarris Reed Jr.,,,1.0,,,
-401910144,SAS,1630170,Devin Vassell,,,1.0,,,
-401910144,SAS,1641705,Victor Wembanyama,,,1.0,,,
+401910144,SAS,1630170,Devin Vassell,Starting,,1.0,,,1.0
+401910144,SAS,1641705,Victor Wembanyama,Starting,,1.0,,,1.0
 401910144,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
-401910144,CHI,1641824,Matas Buzelis,,,1.0,,,
+401910144,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
 401910144,CHI,1629651,Nic Claxton,,,1.0,,,
 401910144,CHI,1628380,Zach Collins,,,1.0,,,
 401910144,CHI,1642855,Noa Essengue,Out,,0.0,Essengue (neck) is out for Friday's game against the Spurs.,,
-401910144,CHI,1630581,Josh Giddey,,,1.0,,,
+401910144,CHI,1630581,Josh Giddey,Starting,,1.0,,,1.0
 401910144,CHI,1641722,Jordan Hawkins,,,1.0,,,
 401910144,CHI,1627741,Buddy Hield,,,1.0,,,
 401910144,CHI,1630200,Tre Jones,,,1.0,,,
 401910144,CHI,1631159,Leonard Miller,,,1.0,,,
-401910144,CHI,1630171,Isaac Okoro,,,1.0,,,
+401910144,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
 401910144,CHI,1641809,Drew Peterson,Out,GLeague-OnAssignment,0.0,,,
-401910144,CHI,1626181,Norman Powell,,,1.0,,,
+401910144,CHI,1626181,Norman Powell,Starting,,1.0,,,1.0
 401910144,CHI,1631115,Orlando Robinson,,,1.0,,,
 401910144,CHI,904898010,Jaylin Sellers,Out,GLeague-Two-Way,0.0,,,
-401910144,CHI,1630188,Jalen Smith,,,1.0,,,
+401910144,CHI,1630188,Jalen Smith,Starting,,1.0,,,1.0
 401910144,CHI,904848625,Dailyn Swain,Out,GLeague-OnAssignment,0.0,,,
 401910144,CHI,1630172,Patrick Williams,,,1.0,,,
 401910144,CHI,905095151,Caleb Wilson,Out,,0.0,"Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",,
