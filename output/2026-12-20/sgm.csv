@@ -11,14 +11,14 @@ WAS @ BKN,Kyshawn George 15+ pa + Trae Young 10+ pts + Alex Sarr 1+ blk,3,0.6256
 WAS @ BKN,Kyshawn George 15+ pa + Trae Young 1+ 3pm + Alex Sarr 1+ blk,3,0.6259,0.5074,1.97,2.07,1.73,-0.1198,1.007,1.65-1.85
 WAS @ BKN,Kyshawn George 15+ pra + Trae Young 6+ ast + Alex Sarr 1+ blk,3,0.6734,0.5527,1.81,1.9,1.58,-0.1269,1.004,1.50-1.65
 WAS @ BKN,Kyshawn George 15+ pra + Trae Young 10+ pts + Alex Sarr 1+ blk,3,0.7004,0.5786,1.73,1.81,1.51,-0.1281,1.004,1.50-1.65
-HOU @ TOR,Kevin Durant 4+ ast + Jabari Smith Jr. 10+ pa,2,0.5033,0.3934,2.54,2.67,2.45,-0.0354,1.008,2.10-2.50
-HOU @ TOR,Kevin Durant 4+ ast + Reed Sheppard 5+ pr,2,0.5097,0.3951,2.53,2.66,2.43,-0.0383,1.002,2.10-2.50
-HOU @ TOR,Kevin Durant 4+ ast + Tari Eason 10+ pr,2,0.4895,0.3862,2.59,2.72,2.49,-0.0387,1.008,2.10-2.50
+HOU @ TOR,Kevin Durant 4+ ast + Jabari Smith Jr. 10+ pa,2,0.5033,0.3948,2.53,2.66,2.43,-0.0415,1.008,2.10-2.50
+HOU @ TOR,Kevin Durant 4+ ast + Reed Sheppard 5+ pr,2,0.5097,0.3965,2.52,2.65,2.41,-0.0444,1.002,2.10-2.50
+HOU @ TOR,Kevin Durant 4+ ast + Tari Eason 10+ pr,2,0.4895,0.3876,2.58,2.71,2.46,-0.0448,1.008,2.10-2.50
+HOU @ TOR,Kevin Durant 4+ ast + Jabari Smith Jr. 10+ pr,2,0.5668,0.4515,2.21,2.33,2.1,-0.053,1.001,1.85-2.10
 HOU @ TOR,Jabari Smith Jr. 21+ pra + Marcus Smart 5+ pr,2,0.535,0.4484,2.23,2.34,2.08,-0.0682,1.005,1.85-2.10
 HOU @ TOR,Jabari Smith Jr. 21+ pra + Tari Eason 10+ pra,2,0.5246,0.4436,2.25,2.37,2.1,-0.0688,1.007,1.85-2.10
 HOU @ TOR,Marcus Smart 3pm under 1.5 + Reed Sheppard 5+ pr,2,0.6481,0.5374,1.86,1.95,1.73,-0.0706,1.0,1.65-1.85
-HOU @ TOR,Immanuel Quickley 8+ ast + Jabari Smith Jr. 10+ pr,2,0.532,0.4448,2.25,2.36,2.09,-0.0716,0.999,1.85-2.10
-HOU @ TOR,Marcus Smart 3pm under 1.5 + Reed Sheppard 5+ pa,2,0.6487,0.5425,1.84,1.94,1.71,-0.0731,1.001,1.65-1.85
+HOU @ TOR,Marcus Smart 3pm under 1.5 + Reed Sheppard 5+ pa,2,0.6487,0.5433,1.84,1.93,1.71,-0.0736,1.001,1.65-1.85
 HOU @ TOR,Allen Graves 3pm under 1.5 + Reed Sheppard 5+ pr,2,0.6185,0.5169,1.93,2.03,1.79,-0.0748,0.999,1.65-1.85
 HOU @ TOR,Jabari Smith Jr. 15+ pr + Marcus Smart 5+ pr + Tari Eason 10+ pra,3,0.6587,0.5349,1.87,1.96,1.64,-0.1204,1.007,1.50-1.65
 HOU @ TOR,Reed Sheppard 5+ pr + Jabari Smith Jr. 10+ pa + Tari Eason 10+ pra,3,0.6623,0.5394,1.85,1.95,1.63,-0.123,1.005,1.50-1.65
@@ -46,18 +46,18 @@ UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 15+ pra,2,0.6354,0.5163,1.94,
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Meleek Thomas 5+ pa,2,0.6744,0.5522,1.81,1.9,1.69,-0.0664,1.0,1.65-1.85
 UTA @ CLE,CLE win + Meleek Thomas 5+ pa,2,0.6405,0.6111,1.64,1.72,1.53,-0.0674,1.008,1.50-1.65
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.5834,1.71,1.8,1.6,-0.0681,1.0,1.50-1.65
-SAC @ MIA,De'Andre Hunter 5+ reb + MIA win,2,0.5184,0.4077,2.45,2.58,2.39,-0.0245,0.998,2.10-2.50
-SAC @ MIA,SAC +13.5 + De'Andre Hunter 10+ pts,2,0.3879,0.4025,2.48,2.61,2.39,-0.0372,1.034,2.10-2.50
-SAC @ MIA,De'Andre Hunter 5+ reb + Domantas Sabonis 8+ reb,2,0.5439,0.4118,2.43,2.55,2.33,-0.0386,0.999,2.10-2.50
+SAC @ MIA,De'Andre Hunter 5+ reb + MIA win,2,0.5184,0.4098,2.44,2.56,2.39,-0.0195,0.998,2.10-2.50
+SAC @ MIA,De'Andre Hunter 5+ reb + Domantas Sabonis 8+ reb,2,0.5439,0.4149,2.41,2.53,2.33,-0.0344,0.999,2.10-2.50
+SAC @ MIA,De'Andre Hunter 5+ reb + Domantas Sabonis 15+ pr,2,0.5728,0.44,2.27,2.39,2.19,-0.0355,1.0,2.10-2.50
 SAC @ MIA,Bam Adebayo 12+ ra + MIA win,2,0.5701,0.4724,2.12,2.22,2.03,-0.0387,1.003,1.85-2.10
+SAC @ MIA,Domantas Sabonis 12+ reb + MIA win,2,0.5317,0.4557,2.19,2.3,2.08,-0.0506,0.998,1.85-2.10
 SAC @ MIA,Domantas Sabonis 16+ ra + De'Andre Hunter 10+ pr,2,0.6148,0.4875,2.05,2.15,1.94,-0.0524,1.002,1.85-2.10
-SAC @ MIA,Klay Thompson 3pm under 3.5 + MIA win,2,0.5742,0.4728,2.11,2.22,2.0,-0.0528,0.987,1.85-2.10
 SAC @ MIA,Klay Thompson 3pm under 3.5 + De'Andre Hunter 10+ pr,2,0.6545,0.5182,1.93,2.03,1.82,-0.0562,0.998,1.65-1.85
 SAC @ MIA,Klay Thompson 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.6414,0.5134,1.95,2.05,1.84,-0.0579,1.0,1.65-1.85
-SAC @ MIA,Bobby Portis 3pm under 1.5 + MIA win,2,0.6036,0.5117,1.95,2.05,1.83,-0.0621,0.989,1.65-1.85
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Darius Acuff Jr. 1+ 3pm,2,0.6674,0.5645,1.77,1.86,1.63,-0.0773,0.999,1.50-1.65
-SAC @ MIA,MIA win + Domantas Sabonis 8+ reb + Pelle Larsson 10+ pr,3,0.6209,0.5473,1.83,1.92,1.61,-0.1198,1.008,1.50-1.65
-SAC @ MIA,MIA win + Bam Adebayo 6+ reb + Pelle Larsson 10+ pr,3,0.6094,0.5424,1.84,1.94,1.62,-0.1234,1.007,1.50-1.65
+SAC @ MIA,Bobby Portis 3pm under 1.5 + MIA win,2,0.6036,0.5125,1.95,2.05,1.83,-0.0626,0.989,1.65-1.85
+SAC @ MIA,Bobby Portis 3pm under 1.5 + Darius Acuff Jr. 1+ 3pm,2,0.6674,0.5654,1.77,1.86,1.63,-0.0778,0.999,1.50-1.65
+SAC @ MIA,MIA win + Domantas Sabonis 8+ reb + Pelle Larsson 10+ pr,3,0.6209,0.5485,1.82,1.91,1.6,-0.1205,1.008,1.50-1.65
+SAC @ MIA,MIA win + Bam Adebayo 6+ reb + Pelle Larsson 10+ pr,3,0.6094,0.5417,1.85,1.94,1.62,-0.123,1.007,1.50-1.65
 OKC @ ATL,OKC win + Shai Gilgeous-Alexander 4+ ast,2,0.5292,0.4226,2.37,2.48,2.32,-0.0184,1.013,2.10-2.50
 OKC @ ATL,OKC win + Kenrich Williams 10+ pra,2,0.5695,0.4531,2.21,2.32,2.16,-0.0207,1.009,2.10-2.50
 OKC @ ATL,OKC win + Onyeka Okongwu 6+ reb,2,0.5014,0.3921,2.55,2.68,2.49,-0.0245,1.0,2.10-2.50
