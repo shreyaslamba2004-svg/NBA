@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ORL @ ATL,Wendell Carter Jr. 11+ pts + Dyson Daniels 15+ pr,2,0.4642,0.4037,2.48,2.6,2.46,-0.0055,1.011,2.10-2.50
-ORL @ ATL,Wendell Carter Jr. 11+ pts + Onyeka Okongwu 10+ pts,2,0.477,0.4093,2.44,2.57,2.42,-0.0091,1.003,2.10-2.50
-ORL @ ATL,Wendell Carter Jr. 11+ pts + Onyeka Okongwu 15+ pr,2,0.5052,0.4328,2.31,2.43,2.29,-0.0109,1.0,2.10-2.50
+ORL @ ATL,Wendell Carter Jr. 11+ pts + Dyson Daniels 15+ pr,2,0.4642,0.4012,2.49,2.62,2.47,-0.008,1.011,2.10-2.50
+ORL @ ATL,Wendell Carter Jr. 11+ pts + Onyeka Okongwu 10+ pts,2,0.477,0.408,2.45,2.57,2.42,-0.0125,1.003,2.10-2.50
+ORL @ ATL,Wendell Carter Jr. 11+ pts + Onyeka Okongwu 15+ pr,2,0.5052,0.4302,2.32,2.44,2.29,-0.0132,1.0,2.10-2.50
+ORL @ ATL,Kingston Flemings pts under 12.5 + Wendell Carter Jr. 10+ pra,2,0.5509,0.465,2.15,2.26,2.1,-0.0234,0.999,1.85-2.10
+ORL @ ATL,Anthony Black pts under 13.5 + Wendell Carter Jr. 10+ pra,2,0.525,0.4642,2.15,2.26,2.1,-0.0251,0.998,1.85-2.10
 ORL @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4598,0.4813,2.08,2.18,2.02,-0.0284,1.025,1.85-2.10
-ORL @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.4744,0.5042,1.98,2.08,1.92,-0.0325,1.026,1.85-2.10
-ORL @ ATL,ATL win + Dyson Daniels 15+ pr,2,0.457,0.4923,2.03,2.13,1.95,-0.0386,1.024,1.85-2.10
-ORL @ ATL,ATL win + Onyeka Okongwu 15+ pr,2,0.4957,0.526,1.9,2.0,1.81,-0.047,1.01,1.65-1.85
-ORL @ ATL,ATL win + Wendell Carter Jr. 4+ reb,2,0.4972,0.5368,1.86,1.96,1.74,-0.0644,0.997,1.65-1.85
-ORL @ ATL,ATL win + Wendell Carter Jr. 10+ pra,2,0.5178,0.5597,1.79,1.88,1.67,-0.0666,0.995,1.65-1.85
-ORL @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 15+ pr + Wendell Carter Jr. 10+ pra,3,0.6921,0.5712,1.75,1.84,1.53,-0.125,1.007,1.50-1.65
-ORL @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 15+ pr + Wendell Carter Jr. 4+ reb,3,0.6624,0.5462,1.83,1.92,1.6,-0.1257,1.006,1.50-1.65
-ORL @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 15+ pr + Wendell Carter Jr. 5+ pa,3,0.6913,0.5711,1.75,1.84,1.53,-0.1258,1.007,1.50-1.65
+ORL @ ATL,ATL win + Onyeka Okongwu 15+ pr,2,0.4957,0.5246,1.91,2.0,1.82,-0.0461,1.01,1.65-1.85
+ORL @ ATL,ATL win + Wendell Carter Jr. 4+ reb,2,0.4972,0.5406,1.85,1.94,1.73,-0.0666,0.997,1.65-1.85
+ORL @ ATL,ATL win + Onyeka Okongwu 4+ reb,2,0.4976,0.5378,1.86,1.95,1.73,-0.0671,0.995,1.65-1.85
+ORL @ ATL,Onyeka Okongwu 20+ pra + Wendell Carter Jr. 15+ pra,2,0.72,0.6087,1.64,1.73,1.52,-0.076,1.001,1.50-1.65
+ORL @ ATL,Wendell Carter Jr. 15+ pra + Onyeka Okongwu 15+ pr + Dyson Daniels 15+ pr,3,0.6628,0.5344,1.87,1.96,1.65,-0.1185,1.007,1.50-1.65
+ORL @ ATL,Wendell Carter Jr. 15+ pra + Onyeka Okongwu 15+ pra + Dyson Daniels 15+ pr,3,0.6912,0.5645,1.77,1.86,1.55,-0.1245,1.005,1.50-1.65
 CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 10+ pra,2,0.6754,0.4519,2.21,2.32,2.23,0.0098,0.997,2.10-2.50
 CHI @ DAL,Nic Claxton pr under 17.5 + Caleb Martin 5+ pa,2,0.7256,0.4943,2.02,2.12,2.03,0.0045,0.998,1.85-2.10
 CHI @ DAL,Nic Claxton pr under 17.5 + Daniel Gafford 6+ reb,2,0.6205,0.4243,2.36,2.47,2.36,0.0015,0.996,2.10-2.50
