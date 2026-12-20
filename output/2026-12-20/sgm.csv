@@ -1,14 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-UTA @ CLE,Jusuf Nurkic 7+ pts + Peyton Watson 10+ pra,2,0.6158,0.4582,2.18,2.29,2.17,-0.0052,1.005,2.10-2.50
-UTA @ CLE,Peyton Watson 10+ pts + Jusuf Nurkic 15+ pra,2,0.5428,0.4235,2.36,2.48,2.35,-0.0055,1.007,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 7+ pts + Jaren Jackson Jr. 10+ pra,2,0.6451,0.4808,2.08,2.18,2.07,-0.0069,1.003,1.85-2.10
-UTA @ CLE,Peyton Watson 10+ pts + Jusuf Nurkic 6+ reb,2,0.5245,0.409,2.45,2.57,2.42,-0.0087,1.003,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 7+ pts + Jaren Jackson Jr. 5+ pa,2,0.6764,0.5174,1.93,2.03,1.9,-0.0187,1.0,1.85-2.10
+UTA @ CLE,Peyton Watson 10+ pts + Jusuf Nurkic 15+ pra,2,0.5428,0.4307,2.32,2.44,2.31,-0.0054,1.007,2.10-2.50
+UTA @ CLE,Peyton Watson 10+ pts + Jusuf Nurkic 6+ reb,2,0.5245,0.4162,2.4,2.52,2.38,-0.0088,1.003,2.10-2.50
+UTA @ CLE,Jusuf Nurkic 7+ pts + Brice Sensabaugh 10+ pr,2,0.5619,0.4291,2.33,2.45,2.3,-0.0117,1.007,2.10-2.50
 UTA @ CLE,Jusuf Nurkic 7+ pts + Sam Merrill 5+ pr,2,0.6694,0.5136,1.95,2.04,1.91,-0.0192,1.001,1.85-2.10
-UTA @ CLE,Peyton Watson 10+ pra + Jaren Jackson Jr. 10+ pra + Brice Sensabaugh 10+ pr,3,0.6629,0.5267,1.9,1.99,1.68,-0.1171,1.004,1.65-1.85
-UTA @ CLE,Peyton Watson 10+ pra + Brice Sensabaugh 10+ pr + Jaren Jackson Jr. 5+ pa,3,0.6958,0.5674,1.76,1.85,1.54,-0.1267,1.002,1.50-1.65
-UTA @ CLE,Peyton Watson 10+ pra + Brice Sensabaugh 10+ pr + Jusuf Nurkic 4+ reb,3,0.682,0.5589,1.79,1.88,1.56,-0.127,1.003,1.50-1.65
-UTA @ CLE,Peyton Watson 10+ pra + Brice Sensabaugh 10+ pr + Sam Merrill 5+ pr,3,0.6879,0.5627,1.78,1.87,1.55,-0.1279,1.001,1.50-1.65
+UTA @ CLE,Jusuf Nurkic 7+ pts + Donovan Mitchell 1+ 3pm,2,0.6583,0.5065,1.97,2.07,1.93,-0.0205,1.0,1.85-2.10
+UTA @ CLE,Peyton Watson 10+ pts + Donovan Mitchell 1+ 3pm,2,0.5792,0.4754,2.1,2.21,2.06,-0.0209,1.002,1.85-2.10
+UTA @ CLE,Ace Bailey 1+ 3pm + Brice Sensabaugh 10+ pr,2,0.6799,0.6029,1.66,1.74,1.51,-0.0909,1.001,1.50-1.65
+UTA @ CLE,Brice Sensabaugh 10+ pr + Sam Merrill 10+ pra,2,0.6747,0.6035,1.66,1.74,1.5,-0.0934,1.002,1.50-1.65
+UTA @ CLE,Jusuf Nurkic 15+ pra + Ace Bailey 1+ 3pm + Brice Sensabaugh 1+ 3pm,3,0.6378,0.5257,1.9,2.0,1.66,-0.1269,1.005,1.65-1.85
+UTA @ CLE,Jusuf Nurkic 6+ reb + Ace Bailey 1+ 3pm + Brice Sensabaugh 1+ 3pm,3,0.6174,0.509,1.96,2.06,1.71,-0.1283,1.003,1.65-1.85
+UTA @ CLE,Jusuf Nurkic 15+ pra + Ace Bailey 1+ 3pm + Sam Merrill 10+ pra,3,0.6241,0.5121,1.95,2.05,1.7,-0.131,0.999,1.65-1.85
+UTA @ CLE,Jusuf Nurkic 6+ reb + Ace Bailey 1+ 3pm + Donovan Mitchell 1+ 3pm,3,0.6862,0.5625,1.78,1.87,1.54,-0.1315,0.998,1.50-1.65
 SAC @ MIA,Bam Adebayo 31+ pra + MIA win,2,0.5316,0.45,2.22,2.33,2.19,-0.0146,1.028,2.10-2.50
 SAC @ MIA,Bam Adebayo 12+ ra + MIA win,2,0.5534,0.4523,2.21,2.32,2.16,-0.022,1.004,2.10-2.50
 SAC @ MIA,Precious Achiuwa 11+ pts + Bam Adebayo 25+ pra,2,0.4812,0.3956,2.53,2.65,2.46,-0.0255,1.001,2.10-2.50
@@ -21,17 +23,18 @@ SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Davion Mitchell 20+ pra,3,0.5924,0.504
 SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Davion Mitchell 10+ pr,3,0.657,0.5631,1.78,1.86,1.62,-0.0905,1.023,1.50-1.65
 SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Domantas Sabonis 8+ reb,3,0.6415,0.5471,1.83,1.92,1.65,-0.0973,1.013,1.50-1.65
 SAC @ MIA,MIA win + Davion Mitchell 20+ pra + Bam Adebayo 20+ pra,3,0.6645,0.5844,1.71,1.8,1.54,-0.0987,1.023,1.50-1.65
-OKC @ ATL,Corey Kispert 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5797,0.41,2.44,2.56,2.43,-0.0055,1.005,2.10-2.50
-OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pr,2,0.6069,0.4348,2.3,2.41,2.27,-0.0128,1.002,2.10-2.50
-OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.5867,0.4243,2.36,2.47,2.32,-0.0143,1.004,2.10-2.50
-OKC @ ATL,Corey Kispert 4+ reb + Kenrich Williams 5+ pa,2,0.64,0.4668,2.14,2.25,2.1,-0.0196,1.001,1.85-2.10
-OKC @ ATL,Shai Gilgeous-Alexander 6+ ast + Onyeka Okongwu 15+ pr,2,0.6107,0.4757,2.1,2.21,2.02,-0.0414,1.002,1.85-2.10
-OKC @ ATL,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 10+ pra,2,0.6245,0.4893,2.04,2.15,1.95,-0.0442,1.001,1.85-2.10
-OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6925,0.5545,1.8,1.89,1.7,-0.0566,1.002,1.65-1.85
-OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 15+ pr,2,0.6747,0.5371,1.86,1.95,1.76,-0.0572,0.999,1.65-1.85
-OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.6514,0.5234,1.91,2.01,1.8,-0.0599,1.0,1.65-1.85
-OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 5+ pa,2,0.7138,0.5785,1.73,1.81,1.62,-0.0608,1.002,1.50-1.65
-OKC @ ATL,Kenrich Williams 10+ pra + Dyson Daniels 15+ pr + Onyeka Okongwu 10+ pts,3,0.6809,0.5691,1.76,1.85,1.53,-0.1297,1.006,1.50-1.65
+OKC @ ATL,Corey Kispert 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5814,0.412,2.43,2.55,2.42,-0.0012,1.002,2.10-2.50
+OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.5894,0.4227,2.37,2.48,2.36,-0.0034,1.004,2.10-2.50
+OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 10+ pts,2,0.5588,0.4025,2.48,2.61,2.47,-0.0064,1.002,2.10-2.50
+OKC @ ATL,Onyeka Okongwu 8+ reb + Kenrich Williams 10+ pra,2,0.5927,0.4621,2.16,2.27,2.06,-0.0466,1.002,1.85-2.10
+OKC @ ATL,Zuby Ejiofor 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.647,0.5044,1.98,2.08,1.89,-0.0468,1.003,1.85-2.10
+OKC @ ATL,Shai Gilgeous-Alexander 6+ ast + Onyeka Okongwu 1+ 3pm,2,0.5912,0.4693,2.13,2.24,2.03,-0.0479,1.003,1.85-2.10
+OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.6535,0.5157,1.94,2.04,1.84,-0.0523,1.001,1.65-1.85
+OKC @ ATL,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 5+ pa,2,0.6454,0.5201,1.92,2.02,1.82,-0.0539,1.002,1.65-1.85
+OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6931,0.5517,1.81,1.9,1.71,-0.0548,1.001,1.65-1.85
+OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 5+ pa,2,0.7143,0.5722,1.75,1.84,1.65,-0.0571,1.001,1.50-1.65
+OKC @ ATL,Luguentz Dort 3pm under 2.5 + Onyeka Okongwu 4+ reb,2,0.6877,0.5775,1.73,1.82,1.6,-0.0731,1.002,1.50-1.65
+OKC @ ATL,Shai Gilgeous-Alexander 1+ stl + Corey Kispert 1+ 3pm,2,0.6996,0.593,1.69,1.77,1.56,-0.0732,1.003,1.50-1.65
 SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4924,0.4276,2.34,2.46,2.39,0.0204,1.042,2.10-2.50
 SAS @ NOP,Stephon Castle 17+ pts + SAS win,2,0.5319,0.4518,2.21,2.32,2.25,0.0165,1.033,2.10-2.50
 SAS @ NOP,Stephon Castle 23+ pr + SAS win,2,0.5098,0.44,2.27,2.39,2.3,0.0122,1.034,2.10-2.50
