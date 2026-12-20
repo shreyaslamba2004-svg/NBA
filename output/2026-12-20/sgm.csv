@@ -35,30 +35,30 @@ UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.5252,1
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.5767,1.73,1.82,1.63,-0.0609,1.0,1.50-1.65
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 15+ pra,2,0.6354,0.5127,1.95,2.05,1.83,-0.0621,0.999,1.65-1.85
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.5807,1.72,1.81,1.61,-0.0664,1.0,1.50-1.65
-SAC @ MIA,SAC +13.5 + De'Andre Hunter 15+ pr,2,0.3659,0.3915,2.55,2.68,2.49,-0.0244,1.042,2.10-2.50
-SAC @ MIA,Bam Adebayo 32+ pra + MIA win,2,0.52,0.4381,2.28,2.4,2.21,-0.0322,1.02,2.10-2.50
-SAC @ MIA,SAC +13.5 + De'Andre Hunter 10+ pts,2,0.3726,0.4117,2.43,2.55,2.35,-0.0335,1.043,2.10-2.50
+SAC @ MIA,SAC +13.5 + De'Andre Hunter 10+ pts,2,0.3726,0.409,2.45,2.57,2.37,-0.0313,1.043,2.10-2.50
+SAC @ MIA,Bam Adebayo 32+ pra + MIA win,2,0.52,0.443,2.26,2.37,2.17,-0.0381,1.02,2.10-2.50
 SAC @ MIA,Bam Adebayo 12+ ra + MIA win,2,0.5667,0.4685,2.13,2.24,2.05,-0.0387,1.005,1.85-2.10
-SAC @ MIA,Domantas Sabonis 16+ ra + De'Andre Hunter 1+ 3pm,2,0.5631,0.4517,2.21,2.32,2.09,-0.054,1.004,1.85-2.10
-SAC @ MIA,Bam Adebayo 12+ ra + Ryan Conwell 5+ pa,2,0.5877,0.4737,2.11,2.22,2.0,-0.0546,1.005,1.85-2.10
-SAC @ MIA,Bobby Portis 3pm under 1.5 + MIA win,2,0.6499,0.5429,1.84,1.93,1.74,-0.0555,0.992,1.65-1.85
-SAC @ MIA,Klay Thompson 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.6482,0.5196,1.92,2.02,1.81,-0.0603,0.999,1.65-1.85
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Domantas Sabonis 15+ pr,2,0.7135,0.5752,1.74,1.83,1.63,-0.0624,0.999,1.50-1.65
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Ryan Conwell 5+ pa,2,0.6795,0.5534,1.81,1.9,1.69,-0.0636,1.001,1.65-1.85
-SAC @ MIA,MIA win + Domantas Sabonis 8+ reb + Bam Adebayo 6+ reb,3,0.6869,0.5714,1.75,1.84,1.55,-0.1131,0.998,1.50-1.65
-SAC @ MIA,MIA win + Bam Adebayo 6+ reb + Ryan Conwell 5+ pa,3,0.691,0.587,1.7,1.79,1.51,-0.1152,1.003,1.50-1.65
+SAC @ MIA,Klay Thompson 3pm under 3.5 + De'Andre Hunter 4+ reb,2,0.5155,0.3883,2.58,2.7,2.47,-0.0395,0.999,2.10-2.50
+SAC @ MIA,Domantas Sabonis 12+ reb + MIA win,2,0.5397,0.4538,2.2,2.31,2.1,-0.0487,1.0,1.85-2.10
+SAC @ MIA,Domantas Sabonis 16+ ra + MIA win,2,0.5438,0.4527,2.21,2.32,2.09,-0.0544,0.991,1.85-2.10
+SAC @ MIA,Bobby Portis 3pm under 1.5 + MIA win,2,0.6499,0.5436,1.84,1.93,1.74,-0.0559,0.992,1.65-1.85
+SAC @ MIA,Klay Thompson 3pm under 3.5 + De'Andre Hunter 10+ pr,2,0.662,0.5363,1.86,1.96,1.75,-0.0606,1.002,1.65-1.85
+SAC @ MIA,Klay Thompson 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.6482,0.5224,1.91,2.01,1.8,-0.062,0.999,1.65-1.85
+SAC @ MIA,Bobby Portis 3pm under 1.5 + Domantas Sabonis 15+ pr,2,0.7135,0.5791,1.73,1.81,1.62,-0.0645,0.999,1.50-1.65
+SAC @ MIA,Bobby Portis 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7261,0.5923,1.69,1.77,1.58,-0.0664,0.998,1.50-1.65
+SAC @ MIA,Bobby Portis 3pm under 1.5 + Maxime Raynaud 5+ pr,2,0.7189,0.5939,1.68,1.77,1.56,-0.0715,0.997,1.50-1.65
 OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pr,2,0.6014,0.4382,2.28,2.4,2.24,-0.0203,1.002,2.10-2.50
 OKC @ ATL,Corey Kispert 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5682,0.4156,2.41,2.53,2.36,-0.0209,1.003,2.10-2.50
 OKC @ ATL,Corey Kispert 4+ reb + Dyson Daniels 15+ pr,2,0.5496,0.405,2.47,2.59,2.42,-0.0215,1.004,2.10-2.50
-OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 6+ reb,2,0.6104,0.4706,2.13,2.23,2.03,-0.0436,1.002,1.85-2.10
-OKC @ ATL,Onyeka Okongwu 8+ reb + Kenrich Williams 10+ pra,2,0.594,0.4703,2.13,2.23,2.02,-0.0493,1.001,1.85-2.10
-OKC @ ATL,Onyeka Okongwu 8+ reb + Corey Kispert 1+ 3pm,2,0.5908,0.4729,2.11,2.22,2.01,-0.0515,1.002,1.85-2.10
+OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 6+ reb,2,0.6104,0.4718,2.12,2.23,2.03,-0.0445,1.002,1.85-2.10
+OKC @ ATL,Onyeka Okongwu 8+ reb + Kenrich Williams 10+ pra,2,0.594,0.47,2.13,2.23,2.02,-0.0528,1.001,1.85-2.10
+OKC @ ATL,Zuby Ejiofor 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.6383,0.5065,1.97,2.07,1.87,-0.053,1.003,1.85-2.10
 OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 15+ pr,2,0.675,0.5335,1.87,1.97,1.77,-0.0533,1.001,1.65-1.85
-OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6869,0.5489,1.82,1.91,1.72,-0.057,1.001,1.65-1.85
-OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.6486,0.5198,1.92,2.02,1.81,-0.0587,1.0,1.65-1.85
+OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6869,0.5502,1.82,1.91,1.71,-0.0577,1.001,1.65-1.85
+OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.6486,0.5185,1.93,2.02,1.82,-0.0579,1.0,1.65-1.85
 OKC @ ATL,Corey Kispert 10+ pts + Dyson Daniels 15+ pr,2,0.6826,0.6021,1.66,1.74,1.51,-0.0883,1.002,1.50-1.65
 OKC @ ATL,Onyeka Okongwu 15+ pr + Shai Gilgeous-Alexander 4+ ast + Corey Kispert 10+ pts,3,0.6545,0.5333,1.88,1.97,1.64,-0.1241,1.004,1.50-1.65
-OKC @ ATL,Onyeka Okongwu 15+ pr + Corey Kispert 10+ pts + Kenrich Williams 10+ pra,3,0.7053,0.5788,1.73,1.81,1.51,-0.1266,1.004,1.50-1.65
+OKC @ ATL,Onyeka Okongwu 15+ pr + Shai Gilgeous-Alexander 4+ ast + Dyson Daniels 15+ pr,3,0.6808,0.5573,1.79,1.88,1.57,-0.1266,1.003,1.50-1.65
 SAS @ NOP,Stephon Castle 17+ pts + SAS win,2,0.5304,0.4465,2.24,2.35,2.27,0.0155,1.028,2.10-2.50
 SAS @ NOP,Stephon Castle 23+ pr + SAS win,2,0.5084,0.4389,2.28,2.39,2.3,0.0096,1.031,2.10-2.50
 SAS @ NOP,Stephon Castle 32+ pra + SAS win,2,0.4737,0.4205,2.38,2.5,2.4,0.0079,1.045,2.10-2.50
