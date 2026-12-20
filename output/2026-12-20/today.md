@@ -1,6 +1,6 @@
 # NBA model · Sun 20 Dec 2026 (US date)
 
-Updated **Mon 21 Dec, 08:48 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-20/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 21 Dec, 08:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-20/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -28,9 +28,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Aday Mara REB over 13.5 (14+) | OKC @ ATL | draftkings | 11.40 | 9.48 | 5.50 | 18.2% | 8.2% | 10.5% | +20.3% | +107.1% | 0.5% |
 | Corey Kispert REB over 7.5 (8+) | OKC @ ATL | draftkings | 15.60 | 13.26 | 7.97 | 12.6% | 6.0% | 7.5% | +17.6% | +95.9% | 0.3% |
 | Brayden Burries REB over 9.5 (10+) | GSW @ MIL | draftkings | 11.60 | 10.00 | 6.14 | 16.3% | 8.1% | 10.0% | +16.0% | +88.8% | 0.4% |
-| Victor Wembanyama AST over 5.5 (6+) | SAS @ NOP | draftkings | 10.40 | 9.03 | 5.60 | 17.9% | 9.0% | 11.1% | +15.2% | +85.7% | 0.4% |
-| Zuby Ejiofor REB over 9.5 (10+) | OKC @ ATL | draftkings | 20.80 | 18.05 | 11.21 | 8.9% | 4.5% | 5.5% | +15.2% | +85.6% | 0.2% |
+| Victor Wembanyama AST over 5.5 (6+) | SAS @ NOP | draftkings | 10.50 | 9.08 | 5.60 | 17.9% | 8.9% | 11.0% | +15.7% | +87.5% | 0.4% |
 | Brayden Burries AST over 7.5 (8+) | GSW @ MIL | draftkings | 21.00 | 18.21 | 11.31 | 8.8% | 4.5% | 5.5% | +15.2% | +85.7% | 0.2% |
+| Zuby Ejiofor REB over 9.5 (10+) | OKC @ ATL | draftkings | 20.80 | 18.05 | 11.21 | 8.9% | 4.5% | 5.5% | +15.2% | +85.6% | 0.2% |
 | Zuby Ejiofor REB over 7.5 (8+) | OKC @ ATL | draftkings | 8.30 | 7.26 | 4.57 | 21.9% | 11.3% | 13.8% | +14.3% | +81.8% | 0.5% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ ATL | draftkings | 10.20 | 8.96 | 5.68 | 17.6% | 9.2% | 11.2% | +13.8% | +79.7% | 0.4% |
 | Brayden Burries AST over 5.5 (6+) | GSW @ MIL | draftkings | 6.77 | 5.96 | 3.78 | 26.4% | 13.8% | 16.8% | +13.6% | +79.0% | 0.6% |
@@ -45,10 +45,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Darius Garland PTS over 34.5 (35+) | IND @ LAC | draftkings | 17.40 | 15.97 | 10.93 | 9.2% | 5.4% | 6.3% | +9.0% | +59.2% | 0.1% |
 | Onyeka Okongwu REB over 11.5 (12+) | OKC @ ATL | draftkings | 7.30 | 6.72 | 4.62 | 21.7% | 12.8% | 14.9% | +8.7% | +58.1% | 0.4% |
 | Zion Williamson PRA over 44.5 (45+) | SAS @ NOP | draftkings | 12.20 | 11.24 | 7.74 | 12.9% | 7.7% | 8.9% | +8.6% | +57.6% | 0.2% |
+| Zion Williamson PTS over 39.5 (40+) | SAS @ NOP | draftkings | 31.00 | 28.57 | 19.73 | 5.1% | 3.0% | 3.5% | +8.5% | +57.1% | 0.1% |
 | Onyeka Okongwu REB over 13.5 (14+) | OKC @ ATL | draftkings | 15.60 | 14.41 | 10.01 | 10.0% | 6.0% | 6.9% | +8.2% | +55.9% | 0.1% |
 | Domantas Sabonis REB over 19.5 (20+) | SAC @ MIA | draftkings | 15.20 | 14.12 | 9.92 | 10.1% | 6.2% | 7.1% | +7.5% | +53.2% | 0.1% |
 | Davion Mitchell AST over 13.5 (14+) | SAC @ MIA | draftkings | 13.00 | 12.09 | 8.49 | 11.8% | 7.2% | 8.3% | +7.5% | +53.1% | 0.2% |
-| Zion Williamson PRA over 49.5 (50+) | SAS @ NOP | draftkings | 23.00 | 21.41 | 15.04 | 6.7% | 4.1% | 4.7% | +7.5% | +52.9% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -249,7 +249,7 @@ Out: Bennedict Mathurin (NOP), Karlo Matkovic (NOP), Jaron Pierre Jr. (NOP), De'
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Stephon Castle PA over 25.5 (26+) | SAS @ NOP | draftkings | 1.94 | 1.93 | 1.58 | 63.1% | 48.3% | 51.8% | +0.7% | +22.6% | 0.2% |
+| Stephon Castle PA over 25.5 (26+) | SAS @ NOP | draftkings | 1.93 | 1.92 | 1.58 | 63.1% | 48.7% | 52.1% | +0.4% | +21.5% | 0.1% |
 | Yves Missi PTS over 4.5 (5+) | SAS @ NOP | draftkings | 2.08 | 2.07 | 1.72 | 58.2% | 45.1% | 48.2% | +0.3% | +21.1% | 0.1% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
@@ -288,12 +288,12 @@ Out: Bennedict Mathurin (NOP), Karlo Matkovic (NOP), Jaron Pierre Jr. (NOP), De'
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Zion Williamson | 96% | 35.5<br><sub>39,35,34,36,36</sub> | 23.3<br><sub>31,23,24,28,20</sub> | 20.5 · –<br><sub>o 51% · u 49%</sub> | 6.3<br><sub>5,3,5,5,6</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 3.7<br><sub>6,3,3,2,3</sub> | 2.5<br><sub>o 61% · u 39%</sub> | 0.5<br><sub>1,0,2,0,0</sub> | 0.5<br><sub>o 35% · u 65%</sub> | 1.2 | 0.8 | 2.5 | 33.3 |
 | Michael Porter Jr. | 98% | 35.2<br><sub>42,34,33,31,31</sub> | 18.3<br><sub>21,28,13,15,24</sub> | 17.5 · –<br><sub>o 47% · u 53%</sub> | 6.7<br><sub>13,7,2,5,6</sub> | 6.5<br><sub>o 47% · u 53%</sub> | 2.1<br><sub>2,1,1,1,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 2.8<br><sub>3,3,3,3,4</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.4 | 1.7 | 27.1 |
-| Jeremiah Fears | 99% | 31.9<br><sub>24,23,30,29,34</sub> | 15.3<br><sub>4,12,14,12,8</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 4.7<br><sub>2,5,1,5,7</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 5.3<br><sub>2,4,5,5,5</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 1.2<br><sub>0,2,2,1,0</sub> | 0.5<br><sub>o 66% · u 34%</sub> | 1.2 | 0.5 | 2.4 | 25.3 |
+| Jeremiah Fears | 99% | 31.9<br><sub>24,23,30,29,34</sub> | 15.3<br><sub>4,12,14,12,8</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 4.7<br><sub>2,5,1,5,7</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 5.3<br><sub>2,4,5,5,5</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 1.2<br><sub>0,2,2,1,0</sub> | 0.5<br><sub>o 66% · u 34%</sub> | 1.2 | 0.5 | 2.4 | 25.3 |
 | Jalen Green | 99% | 30.5<br><sub>31,26,30,29,34</sub> | 15.5<br><sub>12,4,21,18,23</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 4.2<br><sub>4,3,6,2,5</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 3.3<br><sub>4,2,4,6,4</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.7<br><sub>2,0,0,3,2</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 1.0 | 0.3 | 1.9 | 23.0 |
 | Saddiq Bey | 99% | 27.8<br><sub>32,16,23,24,23</sub> | 12.6<br><sub>11,7,5,15,16</sub> |  | 4.4<br><sub>5,3,3,5,3</sub> |  | 2.2<br><sub>2,2,1,1,2</sub> |  | 1.7<br><sub>3,1,1,2,2</sub> |  | 0.8 | 0.2 | 0.8 | 19.3 |
-| Herbert Jones | 99% | 23.8<br><sub>29,24,18,29,22</sub> | 6.5<br><sub>3,8,0,9,3</sub> | 4.5 · –<br><sub>o 57% · u 43%</sub> | 2.8<br><sub>3,3,1,3,0</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.8<br><sub>1,1,1,0,0</sub> |  | 0.8<br><sub>1,1,0,1,1</sub> |  | 1.2 | 0.3 | 1.0 | 11.1 |
-| Derik Queen | 99% | 21.6<br><sub>24,28,24,18,16</sub> | 10.6<br><sub>14,14,14,6,4</sub> | 10.5 · –<br><sub>o 45% · u 55%</sub> | 6.7<br><sub>5,10,7,5,5</sub> | 6.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>1,5,3,1,2</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.4<br><sub>0,0,0,0,0</sub> |  | 0.8 | 0.8 | 1.8 | 19.5 |
-| Yves Missi | 99% | 19.1<br><sub>20,19,17,20,19</sub> | 5.8<br><sub>7,8,6,4,9</sub> | 4.5 · –<br><sub>o 48% · u 52%</sub> | 6.3<br><sub>5,10,8,1,4</sub> | 6.5<br><sub>o 43% · u 57%</sub> | 1.2<br><sub>0,2,1,0,3</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.3 | 0.9 | 0.7 | 13.3 |
+| Herbert Jones | 99% | 23.8<br><sub>29,24,18,29,22</sub> | 6.5<br><sub>3,8,0,9,3</sub> | 4.5 · –<br><sub>o 57% · u 43%</sub> | 2.8<br><sub>3,3,1,3,0</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 1.8<br><sub>1,1,1,0,0</sub> |  | 0.8<br><sub>1,1,0,1,1</sub> |  | 1.2 | 0.3 | 1.0 | 11.1 |
+| Derik Queen | 99% | 21.6<br><sub>24,28,24,18,16</sub> | 10.6<br><sub>14,14,14,6,4</sub> | 9.5 · –<br><sub>o 53% · u 47%</sub> | 6.7<br><sub>5,10,7,5,5</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.3<br><sub>1,5,3,1,2</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.4<br><sub>0,0,0,0,0</sub> |  | 0.8 | 0.8 | 1.8 | 19.5 |
+| Yves Missi | 99% | 19.1<br><sub>20,19,17,20,19</sub> | 5.8<br><sub>7,8,6,4,9</sub> | 4.5 · –<br><sub>o 48% · u 52%</sub> | 6.3<br><sub>5,10,8,1,4</sub> | 6.5<br><sub>o 44% · u 56%</sub> | 1.2<br><sub>0,2,1,0,3</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.3 | 0.9 | 0.7 | 13.3 |
 | Bryce McGowens | 78% | 14.0<br><sub>-,23,17,7,-</sub> | 5.0<br><sub>-,13,2,0,-</sub> |  | 1.6<br><sub>-,2,1,1,-</sub> |  | 0.9<br><sub>-,3,0,2,-</sub> |  | 0.5<br><sub>-,2,0,0,-</sub> |  | 0.5 | 0.2 | 0.4 | 7.6 |
 | DeAndre Jordan | 38% | 12.5<br><sub>-,-,-,-,7</sub> | 3.3<br><sub>-,-,-,-,1</sub> |  | 4.5<br><sub>-,-,-,-,1</sub> |  | 0.7<br><sub>-,-,-,-,1</sub> |  | 0.0<br><sub>-,-,-,-,0</sub> |  | 0.3 | 0.4 | 0.6 | 8.5 |
 | Terance Mann | 48% | 8.8<br><sub>-,-,-,-,6</sub> | 2.1<br><sub>-,-,-,-,0</sub> |  | 1.1<br><sub>-,-,-,-,0</sub> |  | 0.8<br><sub>-,-,-,-,0</sub> |  | 0.1<br><sub>-,-,-,-,0</sub> |  | 0.3 | 0.1 | 0.3 | 4.0 |

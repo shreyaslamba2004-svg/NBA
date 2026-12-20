@@ -34,8 +34,8 @@ OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6869,0.5528,1.81,1.
 OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.6486,0.5229,1.91,2.01,1.8,-0.0609,1.0,1.65-1.85
 OKC @ ATL,Dyson Daniels 15+ pr + Onyeka Okongwu 10+ pts + Corey Kispert 1+ 3pm,3,0.6728,0.5708,1.75,1.84,1.52,-0.1311,1.01,1.50-1.65
 OKC @ ATL,Dyson Daniels 15+ pr + Kenrich Williams 10+ pra + Onyeka Okongwu 10+ pts,3,0.6743,0.5671,1.76,1.85,1.53,-0.1326,1.005,1.50-1.65
-SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4904,0.4221,2.37,2.49,2.43,0.0253,1.043,2.10-2.50
 SAS @ NOP,Stephon Castle 17+ pts + SAS win,2,0.5304,0.447,2.24,2.35,2.27,0.0168,1.028,2.10-2.50
+SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4904,0.4248,2.35,2.47,2.39,0.0136,1.043,2.10-2.50
 SAS @ NOP,Stephon Castle 32+ pra + SAS win,2,0.4737,0.4172,2.4,2.52,2.43,0.0134,1.045,2.10-2.50
 SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pa,2,0.6238,0.4656,2.15,2.26,2.1,-0.0224,1.008,1.85-2.10
 SAS @ NOP,Stephon Castle 17+ pts + Herbert Jones 5+ pra,2,0.638,0.4759,2.1,2.21,2.04,-0.0284,1.002,1.85-2.10
@@ -44,7 +44,7 @@ SAS @ NOP,SAS win + Devin Vassell 15+ pra,2,0.6305,0.6067,1.65,1.73,1.57,-0.0482
 SAS @ NOP,Carter Bryant 3pm under 1.5 + Herbert Jones 5+ pra,2,0.6744,0.5292,1.89,1.98,1.79,-0.0529,0.999,1.65-1.85
 SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 15+ pra,2,0.6572,0.5151,1.94,2.04,1.84,-0.0538,0.997,1.65-1.85
 SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pa,2,0.6538,0.5134,1.95,2.05,1.84,-0.055,0.997,1.65-1.85
-SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.6209,0.6154,1.62,1.71,1.51,-0.0718,0.999,1.50-1.65
+SAS @ NOP,SAS win + Victor Wembanyama 10+ reb,2,0.6172,0.6131,1.63,1.71,1.51,-0.0713,1.0,1.50-1.65
 SAS @ NOP,SAS win + Devin Vassell 10+ pa + Stephon Castle 1+ 3pm,3,0.6054,0.5578,1.79,1.88,1.62,-0.0962,1.016,1.50-1.65
 DET @ BOS,Daniss Jenkins pa under 20.5 + BOS win,2,0.456,0.4199,2.38,2.5,2.4,0.0091,1.054,2.10-2.50
 DET @ BOS,Isaiah Joe pa under 17.5 + BOS win,2,0.4594,0.4252,2.35,2.47,2.36,0.0056,1.052,2.10-2.50
