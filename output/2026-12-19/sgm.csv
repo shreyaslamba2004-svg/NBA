@@ -1,22 +1,21 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHI @ DAL,DAL win + Santi Aldama 15+ pra,2,0.4848,0.4643,2.15,2.26,2.2,0.0198,1.02,2.10-2.50
-CHI @ DAL,Isaac Okoro 9+ pts + Santi Aldama 10+ pr,2,0.587,0.4535,2.21,2.32,2.21,0.0031,1.005,2.10-2.50
-CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 10+ pra,2,0.614,0.4257,2.35,2.47,2.35,0.0003,1.003,2.10-2.50
-CHI @ DAL,Isaac Okoro 9+ pts + Santi Aldama 10+ pra,2,0.6049,0.4799,2.08,2.19,2.06,-0.0094,1.002,1.85-2.10
-CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 5+ pa,2,0.6752,0.4824,2.07,2.18,2.05,-0.012,1.001,1.85-2.10
-CHI @ DAL,Santi Aldama 5+ reb + Caleb Martin 5+ pa,2,0.6612,0.474,2.11,2.22,2.08,-0.0147,1.0,1.85-2.10
-CHI @ DAL,DAL win + Santi Aldama 10+ pr,2,0.547,0.5581,1.79,1.88,1.76,-0.0175,1.007,1.65-1.85
-CHI @ DAL,DAL win + Caleb Martin 10+ pra,2,0.5081,0.5487,1.82,1.91,1.77,-0.0297,1.015,1.65-1.85
-CHI @ DAL,Santi Aldama 15+ pra + Isaac Okoro 10+ pra,2,0.7171,0.539,1.86,1.95,1.79,-0.0336,1.003,1.65-1.85
-CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5414,0.5893,1.7,1.78,1.63,-0.0373,1.009,1.50-1.65
-CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5544,0.6014,1.66,1.75,1.6,-0.0385,1.007,1.50-1.65
-CHI @ DAL,DAL win + Santi Aldama 5+ pa,2,0.5725,0.6209,1.61,1.69,1.54,-0.042,1.003,1.50-1.65
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6351,0.4719,2.12,2.22,2.06,-0.0297,0.999,1.85-2.10
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pra,2,0.6589,0.4909,2.04,2.14,1.97,-0.0305,0.999,1.85-2.10
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 10+ pa,2,0.5899,0.4361,2.29,2.41,2.22,-0.031,0.996,2.10-2.50
-LAL @ DEN,Nikola Jokic pr under 36.5 + Derrick Jones Jr. 5+ pr,2,0.635,0.4759,2.1,2.21,2.03,-0.0346,0.997,1.85-2.10
-LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 10+ pa,2,0.6017,0.4516,2.21,2.33,2.13,-0.0363,0.997,2.10-2.50
-LAL @ DEN,Nikola Jokic reb under 11.5 + Walker Kessler 10+ pa,2,0.6038,0.4546,2.2,2.31,2.12,-0.0372,0.997,2.10-2.50
+CHI @ DAL,Santi Aldama 15+ pra + DAL win,2,0.4961,0.4661,2.15,2.25,2.2,0.0238,1.016,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 10+ pr,2,0.7242,0.4831,2.07,2.17,2.09,0.0113,1.0,1.85-2.10
+CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 10+ pra,2,0.6246,0.4278,2.34,2.45,2.35,0.0053,1.003,2.10-2.50
+CHI @ DAL,Isaac Okoro 9+ pts + Santi Aldama 10+ pr,2,0.5899,0.4533,2.21,2.32,2.21,0.0027,1.002,2.10-2.50
+CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 10+ pra,2,0.746,0.5121,1.95,2.05,1.95,0.0005,1.0,1.85-2.10
+CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 5+ pa,2,0.6846,0.4845,2.06,2.17,2.05,-0.0075,1.002,1.85-2.10
+CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 5+ pa,2,0.7567,0.5385,1.86,1.95,1.83,-0.0119,1.0,1.65-1.85
+CHI @ DAL,Nic Claxton pr under 17.5 + Caleb Martin 5+ pr,2,0.7477,0.5334,1.87,1.97,1.85,-0.0134,0.999,1.65-1.85
+CHI @ DAL,DAL win + Santi Aldama 10+ pr,2,0.55,0.5579,1.79,1.88,1.76,-0.018,1.004,1.65-1.85
+CHI @ DAL,DAL win + Santi Aldama 10+ pra,2,0.5653,0.5902,1.69,1.78,1.64,-0.0305,1.002,1.50-1.65
+CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5598,0.6052,1.65,1.73,1.6,-0.0324,1.012,1.50-1.65
+CHI @ DAL,Santi Aldama 15+ pra + Isaac Okoro 5+ pa,2,0.8108,0.6152,1.63,1.71,1.56,-0.0385,1.0,1.50-1.65
+LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pra,2,0.6589,0.4917,2.03,2.14,1.97,-0.031,0.999,1.85-2.10
+LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6351,0.4744,2.11,2.21,2.04,-0.0314,0.999,1.85-2.10
+LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 15+ pra,2,0.6715,0.5018,1.99,2.09,1.93,-0.0317,0.999,1.85-2.10
+LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 10+ pa,2,0.6017,0.447,2.24,2.35,2.17,-0.0317,0.997,2.10-2.50
+LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 10+ pa,2,0.5899,0.4376,2.29,2.4,2.21,-0.032,0.996,2.10-2.50
+LAL @ DEN,Nikola Jokic reb under 11.5 + Walker Kessler 10+ pa,2,0.6038,0.4501,2.22,2.33,2.15,-0.0327,0.997,2.10-2.50
+LAL @ DEN,Christian Braun reb under 4.5 + Walker Kessler 15+ pra,2,0.6693,0.5202,1.92,2.02,1.83,-0.0468,1.0,1.65-1.85
 LAL @ DEN,Christian Braun reb under 4.5 + Walker Kessler 6+ reb,2,0.6567,0.5175,1.93,2.03,1.83,-0.0508,1.0,1.65-1.85
-LAL @ DEN,Rui Hachimura ra under 6.5 + Walker Kessler 15+ pr,2,0.6587,0.5252,1.9,2.0,1.79,-0.0573,0.999,1.65-1.85
-LAL @ DEN,Rui Hachimura ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.6596,0.5305,1.89,1.98,1.77,-0.0606,0.998,1.65-1.85
