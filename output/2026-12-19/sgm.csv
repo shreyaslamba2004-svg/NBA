@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHI @ DAL,DAL win + Zaccharie Risacher 10+ pr,2,0.5201,0.5573,1.79,1.88,1.75,-0.0256,1.016,1.65-1.85
-CHI @ DAL,Isaac Okoro 9+ pts + Daniel Gafford 6+ reb,2,0.5148,0.4064,2.46,2.58,2.39,-0.0291,1.008,2.10-2.50
-CHI @ DAL,Zaccharie Risacher 11+ pts + Caleb Martin 5+ pa,2,0.5038,0.4449,2.25,2.36,2.18,-0.0308,1.006,2.10-2.50
-CHI @ DAL,Zaccharie Risacher 11+ pts + Isaac Okoro 10+ pra,2,0.4644,0.4061,2.46,2.59,2.39,-0.0309,1.003,2.10-2.50
-CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5544,0.591,1.69,1.78,1.64,-0.0328,1.007,1.50-1.65
-CHI @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.5394,0.5828,1.72,1.8,1.66,-0.0332,1.011,1.65-1.85
-CHI @ DAL,DAL win + Daniel Gafford 6+ reb,2,0.4762,0.5067,1.97,2.07,1.9,-0.0367,1.002,1.85-2.10
-CHI @ DAL,Isaac Okoro 9+ pts + Patrick Williams 5+ pr,2,0.5791,0.4642,2.15,2.26,2.07,-0.0378,1.004,1.85-2.10
-CHI @ DAL,Isaac Okoro 9+ pts + Caleb Martin 5+ pa,2,0.5911,0.4675,2.14,2.25,2.06,-0.0385,0.998,1.85-2.10
-CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5414,0.5929,1.69,1.77,1.62,-0.0392,1.009,1.50-1.65
-CHI @ DAL,DAL win + Zaccharie Risacher 5+ pa,2,0.5632,0.6152,1.63,1.71,1.56,-0.0431,1.004,1.50-1.65
-CHI @ DAL,Max Christie 5+ pts + Isaac Okoro 5+ pa,2,0.6598,0.5213,1.92,2.01,1.82,-0.0528,1.001,1.65-1.85
+CHI @ DAL,Santi Aldama 12+ pts + Isaac Okoro 10+ pra,2,0.4754,0.4095,2.44,2.56,2.44,-0.0021,1.003,2.10-2.50
+CHI @ DAL,Santi Aldama 12+ pts + Caleb Martin 10+ pra,2,0.4689,0.4174,2.4,2.52,2.37,-0.0101,1.006,2.10-2.50
+CHI @ DAL,Santi Aldama 12+ pts + Daniel Gafford 15+ pra,2,0.5027,0.4518,2.21,2.32,2.19,-0.0126,1.007,2.10-2.50
+CHI @ DAL,Santi Aldama 12+ pts + Caleb Martin 5+ pr,2,0.5248,0.4697,2.13,2.24,2.09,-0.018,1.0,1.85-2.10
+CHI @ DAL,DAL win + Caleb Martin 10+ pra,2,0.5081,0.5497,1.82,1.91,1.76,-0.0302,1.015,1.65-1.85
+CHI @ DAL,Isaac Okoro 9+ pts + Santi Aldama 10+ pra,2,0.6049,0.4818,2.08,2.18,2.0,-0.0375,1.002,1.85-2.10
+CHI @ DAL,DAL win + Santi Aldama 10+ pra,2,0.5634,0.6049,1.65,1.74,1.59,-0.0384,1.003,1.50-1.65
+CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5414,0.5915,1.69,1.78,1.63,-0.0385,1.009,1.50-1.65
+CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5544,0.6019,1.66,1.74,1.6,-0.0387,1.007,1.50-1.65
+CHI @ DAL,Isaac Okoro 9+ pts + Patrick Williams 5+ pr,2,0.5791,0.4675,2.14,2.25,2.05,-0.0402,1.004,1.85-2.10
+CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 5+ pa,2,0.6752,0.5205,1.92,2.02,1.84,-0.0418,1.001,1.65-1.85
+CHI @ DAL,Santi Aldama 5+ reb + Daniel Gafford 4+ reb,2,0.6637,0.5177,1.93,2.03,1.85,-0.0446,1.002,1.65-1.85
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6315,0.4753,2.1,2.21,2.03,-0.0352,0.998,1.85-2.10
 LAL @ DEN,Nikola Jokic pr under 36.5 + Derrick Jones Jr. 5+ pr,2,0.635,0.4789,2.09,2.19,2.01,-0.037,0.997,1.85-2.10
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 6+ reb,2,0.6441,0.4898,2.04,2.14,1.96,-0.0383,0.998,1.85-2.10
