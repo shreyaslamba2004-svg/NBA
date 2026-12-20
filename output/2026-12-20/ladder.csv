@@ -1265,17 +1265,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,pts,21.5,False,0.4355,0.3885,est,0.3996
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,pts,22.5,False,0.3887,0.3438,est,0.3544
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,pts,23.5,False,0.3454,0.303,est,0.313
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,5.5,False,0.8786,0.8029,book,0.8208
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,6.5,False,0.7978,0.705,book,0.7269
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,7.5,False,0.6985,0.5935,book,0.6183
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,8.5,True,0.5896,0.4731,book,0.5006
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,9.5,False,0.4747,0.3608,book,0.3877
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,10.5,False,0.3683,0.2625,book,0.2875
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,11.5,False,0.2766,0.1843,book,0.2061
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,0.5,False,0.974,0.9655,est,0.9675
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,1.5,False,0.8857,0.8526,est,0.8604
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,5.5,False,0.8786,0.7997,book,0.8183
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,6.5,False,0.7978,0.7038,book,0.726
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,7.5,False,0.6985,0.591,book,0.6164
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,8.5,True,0.5896,0.4708,book,0.4988
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,9.5,False,0.4747,0.3595,book,0.3867
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,10.5,False,0.3683,0.2618,book,0.2869
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,reb,11.5,False,0.2766,0.1833,book,0.2053
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,0.5,False,0.974,0.9659,est,0.9678
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,1.5,False,0.8857,0.8543,est,0.8617
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,2.5,False,0.7234,0.6548,book,0.671
-401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,3.5,True,0.5301,0.457,book,0.4742
+401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,3.5,True,0.5301,0.4604,book,0.4768
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,4.5,False,0.3543,0.2824,book,0.2994
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,5.5,False,0.2126,0.1584,book,0.1712
 401910153,SAC @ MIA,MIA,1628389,Bam Adebayo,ast,6.5,False,0.1147,0.0865,book,0.0932
@@ -1336,7 +1336,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,8.5,False,0.8276,0.7973,book,0.8045
 401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,9.5,False,0.7503,0.7231,book,0.7295
 401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,10.5,False,0.665,0.635,book,0.6421
-401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,11.5,True,0.5741,0.5411,book,0.5489
+401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,11.5,True,0.5741,0.5369,book,0.5457
 401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,12.5,False,0.4795,0.4429,book,0.4515
 401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,13.5,False,0.3912,0.35,book,0.3597
 401910153,SAC @ MIA,MIA,203507,Giannis Antetokounmpo,reb,14.5,False,0.3097,0.2693,book,0.2788
@@ -1411,10 +1411,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,ast,2.5,False,0.1868,0.3074,book,0.2789
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,ast,3.5,False,0.0706,0.1491,book,0.1306
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,ast,4.5,False,0.0243,0.0687,book,0.0582
-401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,0.5,False,0.8186,0.7938,book,0.7997
-401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,1.5,True,0.4893,0.521,book,0.5135
+401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,0.5,False,0.8186,0.7983,book,0.8031
+401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,1.5,True,0.4893,0.5229,book,0.515
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,2.5,False,0.2164,0.2798,book,0.2648
-401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,3.5,False,0.0763,0.1316,book,0.1185
+401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,fg3m,3.5,False,0.0763,0.1335,book,0.12
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,stl,0.5,False,0.5092,0.5779,book,0.5617
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,stl,1.5,False,0.1761,0.2409,book,0.2256
 401910153,SAC @ MIA,MIA,905107157,Ryan Conwell,stl,2.5,False,0.0493,0.085,book,0.0766
@@ -1693,15 +1693,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pr,15.5,False,0.3856,0.3857,est,0.3857
 401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pr,16.5,False,0.3281,0.3282,est,0.3282
 401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pr,17.5,False,0.2746,0.2746,est,0.2746
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,9.5,False,0.7903,0.7827,est,0.7845
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,10.5,False,0.7286,0.7196,est,0.7217
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,11.5,False,0.6587,0.6485,est,0.6509
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,12.5,False,0.5878,0.5768,est,0.5794
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,13.5,True,0.5182,0.5069,book,0.5096
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,14.5,False,0.4487,0.4375,est,0.4402
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,15.5,False,0.385,0.3743,est,0.3768
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,16.5,False,0.3255,0.3156,est,0.3179
-401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,17.5,False,0.27,0.2612,est,0.2632
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,9.5,False,0.7903,0.7813,est,0.7834
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,10.5,False,0.7286,0.718,est,0.7205
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,11.5,False,0.6587,0.6466,est,0.6495
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,12.5,False,0.5878,0.5748,est,0.5779
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,13.5,True,0.5182,0.5049,book,0.508
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,14.5,False,0.4487,0.4356,est,0.4387
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,15.5,False,0.385,0.3724,est,0.3754
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,16.5,False,0.3255,0.3139,est,0.3166
+401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,pa,17.5,False,0.27,0.2596,est,0.2621
 401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,ra,3.5,False,0.8484,0.8343,est,0.8377
 401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,ra,4.5,False,0.7349,0.7138,est,0.7188
 401910153,SAC @ MIA,MIA,1641796,Pelle Larsson,ra,5.5,False,0.6014,0.5758,est,0.5818
@@ -1775,31 +1775,31 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,1630558,Davion Mitchell,ra,11.5,False,0.5219,0.4368,est,0.4569
 401910153,SAC @ MIA,MIA,1630558,Davion Mitchell,ra,12.5,False,0.4303,0.3492,est,0.3683
 401910153,SAC @ MIA,MIA,1630558,Davion Mitchell,ra,13.5,False,0.3423,0.2699,est,0.287
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,3.5,False,0.7702,0.835,est,0.8197
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,4.5,False,0.6764,0.7593,est,0.7398
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,3.5,False,0.7702,0.8361,est,0.8206
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,4.5,False,0.6764,0.7608,est,0.7409
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,5.5,False,0.5775,0.6443,book,0.6285
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,6.5,False,0.4871,0.5891,est,0.5651
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,7.5,True,0.4003,0.5019,book,0.4779
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,8.5,False,0.3247,0.4206,est,0.398
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,9.5,False,0.2593,0.3665,book,0.3412
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,10.5,False,0.2017,0.2761,est,0.2586
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,11.5,False,0.1562,0.2499,book,0.2278
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,6.5,False,0.4871,0.5911,est,0.5665
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,7.5,True,0.4003,0.5039,book,0.4794
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,8.5,False,0.3247,0.4226,est,0.3995
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,9.5,False,0.2593,0.3679,book,0.3423
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,10.5,False,0.2017,0.2777,est,0.2598
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,pts,11.5,False,0.1562,0.2506,book,0.2283
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,1.5,False,0.8495,0.8746,est,0.8687
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,2.5,False,0.7156,0.7615,book,0.7507
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,2.5,False,0.7156,0.7609,book,0.7502
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,3.5,False,0.5686,0.6282,book,0.6141
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,4.5,True,0.4263,0.4787,book,0.4663
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,5.5,False,0.3057,0.3423,book,0.3337
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,6.5,False,0.2024,0.2285,book,0.2224
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,7.5,False,0.1291,0.15,book,0.1451
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,6.5,False,0.2024,0.2274,book,0.2215
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,reb,7.5,False,0.1291,0.1491,book,0.1444
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,ast,0.5,False,0.5672,,model only,0.5672
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,ast,1.5,False,0.241,,model only,0.241
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,ast,2.5,False,0.0832,,model only,0.0832
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,ast,3.5,False,0.025,,model only,0.025
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,ast,4.5,False,0.0063,,model only,0.0063
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,0.5,False,0.6059,0.6873,book,0.6681
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,1.5,True,0.247,0.3761,book,0.3456
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,2.5,False,0.073,0.1721,book,0.1487
-401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,3.5,False,0.0172,0.0754,book,0.0617
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,0.5,False,0.6059,0.688,book,0.6686
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,1.5,True,0.247,0.3768,book,0.3462
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,2.5,False,0.073,0.1728,book,0.1492
+401910153,SAC @ MIA,MIA,1626171,Bobby Portis,fg3m,3.5,False,0.0172,0.0766,book,0.0626
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,stl,0.5,False,0.368,,model only,0.368
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,stl,1.5,False,0.0906,,model only,0.0906
 401910153,SAC @ MIA,MIA,1626171,Bobby Portis,blk,0.5,False,0.2168,,model only,0.2168
@@ -1915,11 +1915,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pts,16.5,False,0.335,0.35,est,0.3465
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pts,17.5,False,0.2883,0.3022,est,0.299
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,0.5,False,0.889,,model only,0.889
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,1.5,False,0.6611,0.5792,book,0.5985
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,2.5,False,0.4166,0.3326,book,0.3524
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,3.5,False,0.2275,0.1693,book,0.183
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,4.5,False,0.1106,0.0806,book,0.0877
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,5.5,False,0.048,0.0425,book,0.0438
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,1.5,False,0.6611,0.6112,book,0.623
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,2.5,False,0.4166,0.3679,book,0.3794
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,3.5,False,0.2275,0.1939,book,0.2018
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,4.5,False,0.1106,0.0954,book,0.099
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,reb,5.5,False,0.048,0.0487,book,0.0485
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,ast,0.5,False,0.8407,,model only,0.8407
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,ast,1.5,False,0.5714,,model only,0.5714
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,ast,2.5,False,0.3185,0.3608,book,0.3508
@@ -1935,26 +1935,26 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,stl,1.5,False,0.094,,model only,0.094
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,blk,0.5,False,0.4395,,model only,0.4395
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,blk,1.5,False,0.1262,,model only,0.1262
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,13.5,False,0.7372,0.7438,est,0.7423
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,14.5,False,0.6861,0.6935,est,0.6917
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,15.5,False,0.6346,0.6426,est,0.6407
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,16.5,False,0.5794,0.5878,est,0.5858
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,17.5,False,0.5247,0.5334,est,0.5313
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,18.5,True,0.4712,0.4798,book,0.4778
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,19.5,False,0.4201,0.4285,est,0.4265
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,20.5,False,0.37,0.3781,est,0.3762
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,21.5,False,0.3286,0.3362,est,0.3344
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,22.5,False,0.2893,0.2964,est,0.2947
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,23.5,False,0.2504,0.257,est,0.2554
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,11.5,False,0.7546,0.7528,est,0.7532
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,12.5,False,0.7007,0.6987,est,0.6992
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,13.5,False,0.6417,0.6395,est,0.64
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,14.5,False,0.5831,0.5808,est,0.5813
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,15.5,True,0.5271,0.5247,book,0.5253
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,16.5,False,0.4684,0.466,est,0.4665
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,17.5,False,0.4152,0.4129,est,0.4134
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,18.5,False,0.3654,0.3631,est,0.3637
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,19.5,False,0.3178,0.3157,est,0.3162
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,13.5,False,0.7372,0.7463,est,0.7442
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,14.5,False,0.6861,0.6963,est,0.6939
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,15.5,False,0.6346,0.6457,est,0.6431
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,16.5,False,0.5794,0.591,est,0.5883
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,17.5,False,0.5247,0.5367,est,0.5338
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,18.5,True,0.4712,0.4831,book,0.4803
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,19.5,False,0.4201,0.4317,est,0.429
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,20.5,False,0.37,0.3813,est,0.3786
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,21.5,False,0.3286,0.3392,est,0.3367
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,22.5,False,0.2893,0.2992,est,0.2968
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pra,23.5,False,0.2504,0.2595,est,0.2574
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,12.5,False,0.7007,0.7094,est,0.7073
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,13.5,False,0.6417,0.6512,est,0.649
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,14.5,False,0.5831,0.5931,est,0.5908
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,15.5,False,0.5271,0.5374,est,0.535
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,16.5,True,0.4684,0.4787,book,0.4763
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,17.5,False,0.4152,0.4253,est,0.4229
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,18.5,False,0.3654,0.375,est,0.3727
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,19.5,False,0.3178,0.3268,est,0.3247
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,pr,20.5,False,0.2774,0.2858,est,0.2838
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pa,12.5,False,0.6762,0.704,est,0.6975
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pa,13.5,False,0.6212,0.6512,est,0.6442
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pa,14.5,False,0.5618,0.5934,est,0.586
@@ -1964,13 +1964,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pa,18.5,False,0.3456,0.3755,est,0.3685
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pa,19.5,False,0.297,0.3248,est,0.3182
 401910153,SAC @ MIA,MIA,202691,Klay Thompson,pa,20.5,False,0.2575,0.2831,est,0.277
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,0.5,False,0.9763,0.9734,est,0.974
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,1.5,False,0.9021,0.891,est,0.8936
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,2.5,False,0.7713,0.7494,est,0.7546
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,3.5,True,0.6031,0.574,book,0.5809
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,4.5,False,0.4327,0.4035,est,0.4104
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,5.5,False,0.2878,0.2638,est,0.2695
-401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,6.5,False,0.1787,0.1617,est,0.1657
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,1.5,False,0.9021,0.8997,est,0.9003
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,2.5,False,0.7713,0.7664,est,0.7676
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,3.5,False,0.6031,0.5965,est,0.598
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,4.5,True,0.4327,0.426,book,0.4276
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,5.5,False,0.2878,0.2822,est,0.2835
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,6.5,False,0.1787,0.1747,est,0.1756
+401910153,SAC @ MIA,MIA,202691,Klay Thompson,ra,7.5,False,0.1029,0.1004,est,0.101
 401910153,SAC @ MIA,MIA,203952,Andrew Wiggins,pts,2.5,False,0.9155,0.8911,est,0.8968
 401910153,SAC @ MIA,MIA,203952,Andrew Wiggins,pts,3.5,False,0.8464,0.8062,est,0.8157
 401910153,SAC @ MIA,MIA,203952,Andrew Wiggins,pts,4.5,False,0.763,0.7084,est,0.7213
@@ -2034,15 +2034,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,MIA,203952,Andrew Wiggins,ra,5.5,False,0.2352,,model only,0.2352
 401910153,SAC @ MIA,MIA,203952,Andrew Wiggins,ra,6.5,False,0.1461,,model only,0.1461
 401910153,SAC @ MIA,MIA,203952,Andrew Wiggins,ra,7.5,False,0.0802,,model only,0.0802
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,7.5,False,0.7669,0.7378,book,0.7447
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,8.5,False,0.6935,0.6923,est,0.6926
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,9.5,False,0.6162,0.6067,book,0.6089
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,10.5,False,0.5409,0.5396,est,0.5399
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,11.5,True,0.4687,0.4673,book,0.4676
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,12.5,False,0.3995,0.3982,est,0.3985
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,13.5,False,0.3369,0.3357,est,0.336
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,14.5,False,0.2802,0.2849,book,0.2838
-401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,15.5,False,0.2299,0.2289,est,0.2291
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,6.5,False,0.8312,0.8229,est,0.8249
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,7.5,False,0.7669,0.7564,est,0.7589
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,8.5,False,0.6935,0.681,est,0.684
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,9.5,False,0.6162,0.6025,est,0.6057
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,10.5,True,0.5409,0.5265,book,0.5299
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,11.5,False,0.4687,0.4543,est,0.4577
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,12.5,False,0.3995,0.3857,est,0.389
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,13.5,False,0.3369,0.3241,est,0.3271
+401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,pts,14.5,False,0.2802,0.2687,est,0.2714
 401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,reb,4.5,False,0.841,0.7947,book,0.8056
 401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,reb,5.5,False,0.7408,0.6962,book,0.7067
 401910153,SAC @ MIA,SAC,1630173,Precious Achiuwa,reb,6.5,False,0.6237,0.5806,book,0.5908
@@ -2320,10 +2320,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,ast,4.5,False,0.14,0.1316,book,0.1336
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,ast,5.5,False,0.0606,0.0649,book,0.0639
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,0.5,False,0.9328,0.8769,book,0.8901
-401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,1.5,False,0.7547,0.7003,book,0.7131
+401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,1.5,False,0.7547,0.6998,book,0.7128
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,2.5,True,0.5152,0.4831,book,0.4907
-401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,3.5,False,0.2911,0.2876,book,0.2884
-401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,4.5,False,0.1401,0.1611,book,0.1562
+401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,3.5,False,0.2911,0.2885,book,0.2891
+401910153,SAC @ MIA,SAC,203897,Zach LaVine,fg3m,4.5,False,0.1401,0.1631,book,0.1577
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,stl,0.5,False,0.5247,0.5531,book,0.5464
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,stl,1.5,False,0.1808,0.2173,book,0.2087
 401910153,SAC @ MIA,SAC,203897,Zach LaVine,stl,2.5,False,0.0463,0.0754,book,0.0685
@@ -2430,20 +2430,20 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,SAC,1628370,Malik Monk,ra,6.5,False,0.1593,,model only,0.1593
 401910153,SAC @ MIA,SAC,1628370,Malik Monk,ra,7.5,False,0.0971,,model only,0.0971
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,4.5,False,0.7899,,model only,0.7899
-401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,5.5,False,0.7038,0.636,book,0.652
+401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,5.5,False,0.7038,0.635,book,0.6512
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,6.5,False,0.6109,,model only,0.6109
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,7.5,False,0.5189,0.465,book,0.4777
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,8.5,False,0.432,,model only,0.432
-401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,9.5,False,0.3547,0.3179,book,0.3266
+401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,9.5,False,0.3547,0.3168,book,0.3257
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,10.5,False,0.2865,,model only,0.2865
-401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,11.5,False,0.2307,0.205,book,0.2111
+401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,11.5,False,0.2307,0.2045,book,0.2107
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,pts,12.5,False,0.1822,,model only,0.1822
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,2.5,False,0.8578,0.8116,book,0.8225
-401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,3.5,False,0.7436,0.6956,book,0.7069
+401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,3.5,False,0.7436,0.6943,book,0.7059
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,4.5,False,0.6108,0.5592,book,0.5714
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,5.5,False,0.4762,0.4267,book,0.4384
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,6.5,False,0.3551,0.3074,book,0.3187
-401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,7.5,False,0.2533,0.2134,book,0.2228
+401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,7.5,False,0.2533,0.2129,book,0.2224
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,reb,8.5,False,0.1727,0.1422,book,0.1494
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,ast,0.5,False,0.7142,,model only,0.7142
 401910153,SAC @ MIA,SAC,1642875,Maxime Raynaud,ast,1.5,False,0.3831,,model only,0.3831
@@ -2503,12 +2503,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pts,15.5,False,0.3583,0.3154,est,0.3255
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pts,16.5,False,0.3055,0.2663,est,0.2755
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,8.5,False,0.8463,0.7572,book,0.7782
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,9.5,False,0.7792,0.6854,book,0.7075
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,10.5,False,0.7029,0.6032,book,0.6267
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,9.5,False,0.7792,0.6833,book,0.7059
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,10.5,False,0.7029,0.602,book,0.6258
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,11.5,True,0.6204,0.5145,book,0.5395
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,12.5,False,0.5326,0.4248,book,0.4502
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,13.5,False,0.4506,0.3436,book,0.3689
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,14.5,False,0.3711,0.2693,book,0.2933
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,13.5,False,0.4506,0.3411,book,0.3669
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,reb,14.5,False,0.3711,0.2709,book,0.2946
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,ast,0.5,False,0.9816,0.9756,est,0.977
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,ast,1.5,False,0.9139,0.8882,est,0.8942
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,ast,2.5,False,0.7923,0.7222,book,0.7388
@@ -2523,17 +2523,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,stl,1.5,False,0.1534,,model only,0.1534
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,blk,0.5,False,0.3086,,model only,0.3086
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,blk,1.5,False,0.0555,,model only,0.0555
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,23.5,False,0.7995,0.7305,est,0.7468
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,24.5,False,0.7629,0.6863,est,0.7044
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,25.5,False,0.7244,0.6412,est,0.6608
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,26.5,False,0.684,0.5954,est,0.6163
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,27.5,False,0.6457,0.5534,est,0.5752
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,28.5,True,0.6028,0.5078,book,0.5302
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,29.5,False,0.5613,0.4651,est,0.4878
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,30.5,False,0.5201,0.4242,est,0.4468
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,31.5,False,0.4782,0.3839,est,0.4061
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,32.5,False,0.4379,0.3462,est,0.3679
-401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,33.5,False,0.3964,0.3087,est,0.3294
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,23.5,False,0.7995,0.7298,est,0.7463
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,24.5,False,0.7629,0.6855,est,0.7038
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,25.5,False,0.7244,0.6404,est,0.6602
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,26.5,False,0.684,0.5945,est,0.6156
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,27.5,False,0.6457,0.5525,est,0.5745
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,28.5,True,0.6028,0.5069,book,0.5295
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,29.5,False,0.5613,0.4642,est,0.4871
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,30.5,False,0.5201,0.4233,est,0.4462
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,31.5,False,0.4782,0.383,est,0.4055
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,32.5,False,0.4379,0.3454,est,0.3673
+401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pra,33.5,False,0.3964,0.3079,est,0.3288
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pr,20.5,False,0.7699,0.6991,est,0.7158
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pr,21.5,False,0.7277,0.6498,est,0.6682
 401910153,SAC @ MIA,SAC,1627734,Domantas Sabonis,pr,22.5,False,0.6847,0.6012,est,0.6209
