@@ -1,13 +1,13 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910152,CLE,1628386,Jarrett Allen,,,1.0,,,
+401910152,CLE,1628386,Jarrett Allen,Starting,,1.0,,,1.0
 401910152,CLE,904702099,Zack Austin,Out,GLeague-Two-Way,0.0,,,
 401910152,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910152,CLE,904997530,Khalifa Diop,Out,GLeague-OnAssignment,0.0,,,
-401910152,CLE,201935,James Harden,,,1.0,,,
+401910152,CLE,201935,James Harden,Starting,,1.0,,,1.0
 401910152,CLE,1626209,Mario Hezonja,,,1.0,,,
-401910152,CLE,1630241,Sam Merrill,,,1.0,,,
-401910152,CLE,1628378,Donovan Mitchell,,,1.0,,,
-401910152,CLE,1630596,Evan Mobley,,,1.0,,,
+401910152,CLE,1630241,Sam Merrill,Starting,,1.0,,,1.0
+401910152,CLE,1628378,Donovan Mitchell,Starting,,1.0,,,1.0
+401910152,CLE,1630596,Evan Mobley,Starting,,1.0,,,1.0
 401910152,CLE,1641807,Norchad Omier,,,1.0,,,
 401910152,CLE,1641854,Craig Porter Jr.,,,1.0,,,
 401910152,CLE,1642878,Tyrese Proctor,,,1.0,,,
@@ -17,25 +17,25 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910152,CLE,905106261,Ernest Udeh Jr.,Out,GLeague-Two-Way,0.0,,,
 401910152,CLE,1631212,Peyton Watson,,,1.0,,,
 401910152,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401910152,UTA,1642846,Ace Bailey,,,1.0,,,
+401910152,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
 401910152,UTA,1628964,Mo Bamba,,,1.0,,,
 401910152,UTA,1641723,Kobe Bufkin,Out,GLeague-Two-Way,0.0,,,
 401910152,UTA,1642268,Isaiah Collier,,,1.0,,,
 401910152,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401910152,UTA,1641718,Keyonte George,,,1.0,,,
+401910152,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
 401910152,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,
 401910152,UTA,1629637,Jaxson Hayes,,,1.0,,,
 401910152,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
-401910152,UTA,1628991,Jaren Jackson Jr.,,,1.0,,,
-401910152,UTA,1628374,Lauri Markkanen,,,1.0,,,
+401910152,UTA,1628991,Jaren Jackson Jr.,Starting,,1.0,,,1.0
+401910152,UTA,1628374,Lauri Markkanen,Starting,,1.0,,,1.0
 401910152,UTA,1629004,Svi Mykhailiuk,,,1.0,,,
-401910152,UTA,203994,Jusuf Nurkic,,,1.0,,,
+401910152,UTA,203994,Jusuf Nurkic,Starting,,1.0,,,1.0
 401910152,UTA,1629006,Josh Okogie,,,1.0,,,
 401910152,UTA,905041955,Darryn Peterson,Out,Injury/Illness-RightAdductorStrain,0.0,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,
 401910152,UTA,1641729,Brice Sensabaugh,,,1.0,,,
 401910152,UTA,1630560,Cam Thomas,,,1.0,,,
-401910153,MIA,1628389,Bam Adebayo,,,1.0,,,
-401910153,MIA,203507,Giannis Antetokounmpo,,,1.0,,,
+401910153,MIA,1628389,Bam Adebayo,Starting,,1.0,,,1.0
+401910153,MIA,203507,Giannis Antetokounmpo,Starting,,1.0,,,1.0
 401910153,MIA,905107157,Ryan Conwell,,,1.0,,,
 401910153,MIA,904837356,Tre Donaldson,,,1.0,,,
 401910153,MIA,1631323,Simone Fontecchio,,,1.0,,,
@@ -44,27 +44,27 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910153,MIA,203501,Tim Hardaway Jr.,,,1.0,,,
 401910153,MIA,1642352,Keshad Johnson,Out,GLeague-Two-Way,0.0,,,
 401910153,MIA,1631107,Nikola Jovic,,,1.0,,,
-401910153,MIA,1641796,Pelle Larsson,,,1.0,,,
-401910153,MIA,1630558,Davion Mitchell,Available,,1.0,,,
+401910153,MIA,1641796,Pelle Larsson,Starting,,1.0,,,1.0
+401910153,MIA,1630558,Davion Mitchell,Starting,,1.0,,,1.0
 401910153,MIA,1626171,Bobby Portis,,,1.0,,,
 401910153,MIA,1630208,Nick Richards,,,1.0,,,
 401910153,MIA,1630696,Dru Smith,,,1.0,,,
-401910153,MIA,202691,Klay Thompson,,,1.0,,,
-401910153,MIA,203952,Andrew Wiggins,Out,Injury/Illness-BilateralBackSpasms,0.0,Wiggins (personal) is available for Sunday's game against the Kings.,,
-401910153,SAC,1630173,Precious Achiuwa,,,1.0,,,
-401910153,SAC,905142620,Darius Acuff Jr.,,,1.0,,,
+401910153,MIA,202691,Klay Thompson,Starting,,1.0,,,1.0
+401910153,MIA,203952,Andrew Wiggins,Out,Injury/Illness-BilateralBackSpasms,0.0,Wiggins (back) has been ruled out for Sunday's game against the Kings.,,
+401910153,SAC,1630173,Precious Achiuwa,Starting,,1.0,,,1.0
+401910153,SAC,905142620,Darius Acuff Jr.,Starting,,1.0,,,1.0
 401910153,SAC,1641778,Leaky Black,,,1.0,,,
 401910153,SAC,1642928,Dylan Cardwell,,,1.0,,,
-401910153,SAC,1629631,De'Andre Hunter,,,1.0,,,
+401910153,SAC,1629631,De'Andre Hunter,Starting,,1.0,,,1.0
 401910153,SAC,904917149,Alex Karaban,Out,GLeague-OnAssignment,0.0,,,
-401910153,SAC,203897,Zach LaVine,,,1.0,,,
+401910153,SAC,203897,Zach LaVine,Starting,,1.0,,,1.0
 401910153,SAC,905107897,Jonathan Mogbo,Out,GLeague-Two-Way,0.0,,,
 401910153,SAC,1628370,Malik Monk,,,1.0,,,
 401910153,SAC,1631099,Keegan Murray,Out,,0.0,Murray (ankle) has been ruled out for Sunday's game against the Heat.,,
 401910153,SAC,904709131,Sean Pedulla,Out,GLeague-Two-Way,0.0,,,
 401910153,SAC,1631342,Daeqwon Plowden,,,1.0,,,
 401910153,SAC,1642875,Maxime Raynaud,,,1.0,,,
-401910153,SAC,1627734,Domantas Sabonis,,,1.0,,,
+401910153,SAC,1627734,Domantas Sabonis,Starting,,1.0,,,1.0
 401910153,SAC,905106058,Emanuel Sharp,,,1.0,,,
 401910153,SAC,1627732,Ben Simmons,Out,,0.0,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,
 401910153,SAC,1629216,Gabe Vincent,,,1.0,,,
@@ -114,13 +114,13 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910155,NOP,1629611,Terance Mann,,,1.0,,,
 401910155,NOP,1631097,Bennedict Mathurin,Out,Injury/Illness-LeftPlantarFasciitis,0.0,Mathurin (foot) won't play in Sunday's game versus San Antonio.,,
 401910155,NOP,1631255,Karlo Matkovic,Out,Injury/Illness-LeftAchillesTendinitis,0.0,Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.,,
-401910155,NOP,1631121,Bryce McGowens,Available,Injury/Illness-Flu-LikeSymptoms,1.0,McGowens (illness) is probable to face the Spurs on Sunday.,,
+401910155,NOP,1631121,Bryce McGowens,Available,Injury/Illness-Flu-LikeSymptoms,1.0,,,
 401910155,NOP,1642274,Yves Missi,,,1.0,,,
 401910155,NOP,904703115,Jaron Pierre Jr.,Out,GLeague-Two-Way,0.0,,,
 401910155,NOP,1629008,Michael Porter Jr.,,,1.0,,,
 401910155,NOP,1642852,Derik Queen,,,1.0,,,
 401910155,NOP,904683742,Julian Reese,Out,GLeague-Two-Way,0.0,,,
-401910155,NOP,1630570,Trendon Watford,Out,Injury/Illness-RightAnkleSprain,0.0,Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain.,,
+401910155,NOP,1630570,Trendon Watford,Out,Injury/Illness-RightAnkleSprain,0.0,"Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",,
 401910155,NOP,1629627,Zion Williamson,,,1.0,,,
 401910155,SAS,203084,Harrison Barnes,,,1.0,,,
 401910155,SAS,905105337,Maliq Brown,Out,GLeague-Two-Way,0.0,,,
