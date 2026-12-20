@@ -23,29 +23,29 @@ HOU @ TOR,Jamal Shead 10+ pa + Jabari Smith Jr. 15+ pr + Reed Sheppard 5+ pr,3,0
 HOU @ TOR,Jamal Shead 10+ pa + Jabari Smith Jr. 15+ pr + Reed Sheppard 5+ pa,3,0.6509,0.5014,1.99,2.09,1.79,-0.1038,1.008,1.65-1.85
 HOU @ TOR,Jamal Shead 10+ pa + Jabari Smith Jr. 15+ pr + Marcus Smart 5+ pr,3,0.6675,0.5132,1.95,2.05,1.74,-0.1048,1.006,1.65-1.85
 HOU @ TOR,Jamal Shead 10+ pa + Jabari Smith Jr. 10+ pa + Marcus Smart 5+ pr,3,0.6964,0.5409,1.85,1.94,1.65,-0.1097,1.004,1.50-1.65
-PHX @ MEM,Oso Ighodaro 7+ ra + Jordan Goodwin 10+ pr,2,0.5567,0.4288,2.33,2.45,2.26,-0.0291,1.011,2.10-2.50
-PHX @ MEM,Oso Ighodaro 7+ ra + Khaman Maluach 4+ reb,2,0.6331,0.4791,2.09,2.19,2.03,-0.0293,1.005,1.85-2.10
-PHX @ MEM,Oso Ighodaro 10+ pr + Jordan Goodwin 10+ pr,2,0.5395,0.4244,2.36,2.47,2.28,-0.0307,1.014,2.10-2.50
-PHX @ MEM,Oso Ighodaro 7+ ra + Dejounte Murray 10+ pts,2,0.5277,0.41,2.44,2.56,2.36,-0.0332,1.009,2.10-2.50
-PHX @ MEM,Oso Ighodaro 10+ pr + Khaman Maluach 4+ reb,2,0.6118,0.4728,2.12,2.22,2.04,-0.0339,1.005,1.85-2.10
-PHX @ MEM,Oso Ighodaro 7+ ra + Devin Booker 1+ 3pm,2,0.6119,0.4693,2.13,2.24,2.05,-0.0371,1.001,1.85-2.10
-PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7008,0.5703,1.75,1.84,1.65,-0.0601,1.004,1.50-1.65
-PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 10+ pr,2,0.6148,0.5092,1.96,2.06,1.84,-0.0619,1.008,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Miles Bridges 4+ reb,2,0.644,0.5264,1.9,1.99,1.78,-0.0644,1.001,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 1+ 3pm,2,0.6041,0.5046,1.98,2.08,1.85,-0.0675,1.005,1.65-1.85
-PHX @ MEM,Oso Ighodaro 5+ pr + Jordan Goodwin 10+ pr + Dejounte Murray 10+ pts,3,0.6204,0.538,1.86,1.95,1.61,-0.1315,1.016,1.50-1.65
-PHX @ MEM,Oso Ighodaro 5+ pr + Miles Bridges 4+ reb + Dejounte Murray 10+ pts,3,0.6472,0.5538,1.81,1.9,1.56,-0.1374,1.005,1.50-1.65
+PHX @ MEM,Oso Ighodaro 7+ ra + Jordan Goodwin 10+ pr,2,0.5583,0.4301,2.33,2.44,2.26,-0.0261,1.014,2.10-2.50
+PHX @ MEM,Oso Ighodaro 10+ pr + Jordan Goodwin 10+ pr,2,0.5451,0.4257,2.35,2.47,2.28,-0.0276,1.014,2.10-2.50
+PHX @ MEM,Oso Ighodaro 10+ pr + Dejounte Murray 10+ pts,2,0.5146,0.4075,2.45,2.58,2.38,-0.0308,1.016,2.10-2.50
+PHX @ MEM,Oso Ighodaro 7+ ra + Khaman Maluach 4+ reb,2,0.6289,0.478,2.09,2.2,2.03,-0.0316,1.004,1.85-2.10
+PHX @ MEM,Oso Ighodaro 10+ pr + Khaman Maluach 4+ reb,2,0.6138,0.473,2.11,2.22,2.04,-0.0335,1.004,1.85-2.10
+PHX @ MEM,Oso Ighodaro 7+ ra + Devin Booker 1+ 3pm,2,0.6084,0.4692,2.13,2.24,2.05,-0.0374,1.003,1.85-2.10
+PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 10+ pr,2,0.6215,0.5109,1.96,2.06,1.84,-0.0588,1.009,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7035,0.5706,1.75,1.84,1.65,-0.0595,1.003,1.50-1.65
+PHX @ MEM,Oso Ighodaro 4+ reb + Miles Bridges 4+ reb,2,0.6477,0.5279,1.89,1.99,1.78,-0.0618,1.003,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 1+ 3pm,2,0.6042,0.5053,1.98,2.08,1.85,-0.0662,1.006,1.65-1.85
+PHX @ MEM,Oso Ighodaro 5+ pr + Jordan Goodwin 10+ pr + Dejounte Murray 10+ pts,3,0.6219,0.5372,1.86,1.95,1.61,-0.1327,1.014,1.50-1.65
+PHX @ MEM,Oso Ighodaro 5+ pr + Miles Bridges 4+ reb + Dejounte Murray 10+ pts,3,0.6466,0.5538,1.81,1.9,1.56,-0.1375,1.005,1.50-1.65
 UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.4053,2.47,2.59,2.44,-0.0106,1.03,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 16+ pr + Peyton Watson 10+ pra,2,0.561,0.4149,2.41,2.53,2.35,-0.0263,1.002,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 16+ pr + Brice Sensabaugh 10+ pr,2,0.5149,0.3885,2.57,2.7,2.49,-0.0308,1.005,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 16+ pr + Donovan Mitchell 1+ 3pm,2,0.5944,0.4591,2.18,2.29,2.08,-0.0429,1.0,1.85-2.10
-UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pa,2,0.6116,0.4748,2.11,2.21,2.01,-0.0445,1.003,1.85-2.10
-UTA @ CLE,Peyton Watson 15+ pra + Jusuf Nurkic 10+ pr,2,0.5931,0.4625,2.16,2.27,2.06,-0.0453,1.005,1.85-2.10
-UTA @ CLE,CLE win + Peyton Watson 10+ pra,2,0.6334,0.5817,1.72,1.81,1.62,-0.0553,1.008,1.50-1.65
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 10+ pr,2,0.6732,0.537,1.86,1.96,1.76,-0.0571,1.001,1.65-1.85
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.6651,0.5249,1.91,2.0,1.8,-0.0573,0.997,1.65-1.85
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.527,1.9,1.99,1.78,-0.061,1.0,1.65-1.85
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.5794,1.73,1.81,1.62,-0.0627,1.0,1.50-1.65
+UTA @ CLE,game over 237.5 + Brice Sensabaugh 10+ pr,2,0.4427,0.3948,2.53,2.66,2.45,-0.0334,1.038,2.10-2.50
+UTA @ CLE,Jusuf Nurkic 15+ pr + Peyton Watson 10+ pra,2,0.6087,0.4591,2.18,2.29,2.1,-0.0351,1.001,2.10-2.50
+UTA @ CLE,Jusuf Nurkic 15+ pr + Brice Sensabaugh 10+ pra,2,0.5977,0.4633,2.16,2.27,2.07,-0.0427,1.003,1.85-2.10
+UTA @ CLE,Jusuf Nurkic 15+ pr + Brice Sensabaugh 5+ pa,2,0.6524,0.5074,1.97,2.07,1.88,-0.0451,1.001,1.85-2.10
+UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pa,2,0.6116,0.4788,2.09,2.19,1.99,-0.0471,1.003,1.85-2.10
+UTA @ CLE,CLE win + Peyton Watson 10+ pra,2,0.6334,0.5822,1.72,1.8,1.62,-0.0556,1.008,1.50-1.65
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.6651,0.5253,1.9,2.0,1.79,-0.0575,0.997,1.65-1.85
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.531,1.88,1.98,1.76,-0.0634,1.0,1.65-1.85
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.5824,1.72,1.8,1.61,-0.0643,1.0,1.50-1.65
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 15+ pra,2,0.6354,0.516,1.94,2.04,1.81,-0.0644,0.999,1.65-1.85
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.584,1.71,1.8,1.6,-0.0684,1.0,1.50-1.65
 SAC @ MIA,SAC +13.5 + De'Andre Hunter 15+ pr,2,0.3659,0.3907,2.56,2.69,2.5,-0.0236,1.042,2.10-2.50
 SAC @ MIA,Bam Adebayo 32+ pra + MIA win,2,0.52,0.4348,2.3,2.41,2.23,-0.0316,1.02,2.10-2.50
@@ -84,24 +84,23 @@ SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pa,2,0.6538,0.5125,1.9
 SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.6209,0.6099,1.64,1.72,1.52,-0.073,0.999,1.50-1.65
 SAS @ NOP,SAS win + Stephon Castle 10+ pts + Devin Vassell 10+ pa,3,0.6407,0.5723,1.75,1.83,1.59,-0.0877,1.019,1.50-1.65
 DET @ BOS,Duncan Robinson 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.5904,0.4538,2.2,2.31,2.12,-0.04,1.001,2.10-2.50
-DET @ BOS,Duncan Robinson 3pm under 2.5 + Jayson Tatum 4+ ast,2,0.5254,0.4061,2.46,2.59,2.36,-0.0421,1.001,2.10-2.50
 DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.646,0.4936,2.03,2.13,1.94,-0.0424,0.998,1.85-2.10
-DET @ BOS,Duncan Robinson 3pm under 2.5 + Jayson Tatum 1+ 3pm,2,0.5808,0.4496,2.22,2.34,2.13,-0.043,1.0,2.10-2.50
-DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 1+ 3pm,2,0.7379,0.5775,1.73,1.82,1.65,-0.0481,1.0,1.50-1.65
+DET @ BOS,Duncan Robinson 3pm under 2.5 + Jayson Tatum 4+ ast,2,0.5254,0.4067,2.46,2.58,2.35,-0.0425,1.001,2.10-2.50
+DET @ BOS,Duncan Robinson 3pm under 2.5 + Jayson Tatum 1+ 3pm,2,0.5808,0.4492,2.23,2.34,2.13,-0.0428,1.0,2.10-2.50
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6161,0.4798,2.08,2.19,1.99,-0.0475,0.999,1.85-2.10
 DET @ BOS,Isaiah Joe 3pm under 3.5 + Derrick White 1+ 3pm,2,0.6952,0.5467,1.83,1.92,1.74,-0.0487,1.001,1.65-1.85
-DET @ BOS,Isaiah Joe 3pm under 3.5 + Ausar Thompson 10+ pr,2,0.7317,0.5738,1.74,1.83,1.65,-0.0508,0.997,1.65-1.85
-DET @ BOS,Ausar Thompson ast under 5.5 + Jayson Tatum 1+ 3pm,2,0.6535,0.5157,1.94,2.04,1.84,-0.0509,1.0,1.65-1.85
+DET @ BOS,Ausar Thompson ast under 5.5 + Jayson Tatum 1+ 3pm,2,0.6535,0.5152,1.94,2.04,1.84,-0.0506,1.0,1.65-1.85
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Ausar Thompson 10+ pr,2,0.7317,0.5743,1.74,1.83,1.65,-0.0511,0.997,1.65-1.85
 DET @ BOS,Ausar Thompson ast under 5.5 + Derrick White 1+ 3pm,2,0.6159,0.4883,2.05,2.15,1.94,-0.0511,1.001,1.85-2.10
-DET @ BOS,Isaiah Joe pra under 20.5 + Jayson Tatum 1+ 3pm,2,0.6087,0.4826,2.07,2.18,1.96,-0.0521,1.001,1.85-2.10
 GSW @ MIL,GSW win + Brayden Burries 4+ reb,2,0.5631,0.4878,2.05,2.15,2.11,0.0292,0.998,2.10-2.50
 GSW @ MIL,GSW win + Brandin Podziemski 10+ pts,2,0.5951,0.5597,1.79,1.88,1.82,0.0167,1.014,1.65-1.85
 GSW @ MIL,GSW win + Kyle Kuzma 1+ 3pm,2,0.5618,0.4984,2.01,2.11,2.03,0.0138,0.992,1.85-2.10
 GSW @ MIL,GSW win + Brandin Podziemski 1+ 3pm,2,0.6133,0.5734,1.74,1.83,1.76,0.0079,1.004,1.65-1.85
 GSW @ MIL,GSW win + Yaxel Lendeborg 4+ reb,2,0.598,0.5708,1.75,1.84,1.75,-0.0015,1.001,1.65-1.85
-GSW @ MIL,Kyle Kuzma 16+ pa + Brayden Burries 4+ reb,2,0.5695,0.4014,2.49,2.62,2.47,-0.0084,0.999,2.10-2.50
-GSW @ MIL,Brayden Burries 9+ ra + Kyle Kuzma 1+ 3pm,2,0.6008,0.4254,2.35,2.47,2.33,-0.0085,1.002,2.10-2.50
-GSW @ MIL,Brayden Burries 9+ ra + Brandin Podziemski 10+ pts,2,0.6243,0.4687,2.13,2.24,2.08,-0.0245,1.005,1.85-2.10
-GSW @ MIL,Brayden Burries 9+ ra + Brandin Podziemski 1+ 3pm,2,0.6488,0.4842,2.07,2.17,2.01,-0.0248,1.003,1.85-2.10
+GSW @ MIL,Brayden Burries 9+ ra + Kyle Kuzma 1+ 3pm,2,0.6008,0.42,2.38,2.5,2.37,-0.0043,1.002,2.10-2.50
+GSW @ MIL,Brayden Burries 22+ pra + Kyle Kuzma 1+ 3pm,2,0.5864,0.4117,2.43,2.55,2.41,-0.0062,1.002,2.10-2.50
+GSW @ MIL,Brayden Burries 9+ ra + Brandin Podziemski 1+ 3pm,2,0.6488,0.478,2.09,2.2,2.05,-0.0207,1.003,1.85-2.10
+GSW @ MIL,Brayden Burries 22+ pra + Brandin Podziemski 1+ 3pm,2,0.6331,0.4684,2.13,2.24,2.09,-0.0228,1.003,1.85-2.10
 GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm,2,0.7406,0.5942,1.68,1.77,1.59,-0.0579,1.002,1.50-1.65
 GSW @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Brandin Podziemski 10+ pts,3,0.6858,0.5588,1.79,1.88,1.57,-0.1236,1.004,1.50-1.65
 GSW @ MIL,Brayden Burries 4+ reb + Brandin Podziemski 1+ 3pm + Ryan Rollins 1+ 3pm,3,0.7126,0.5772,1.73,1.82,1.52,-0.124,1.001,1.50-1.65
