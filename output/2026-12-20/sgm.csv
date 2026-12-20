@@ -1,28 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ TOR,Jamal Shead 8+ pts + Ja'Kobe Walter 10+ pr,2,0.6153,0.4421,2.26,2.38,2.31,0.0193,1.008,2.10-2.50
-HOU @ TOR,Jamal Shead 8+ pts + Immanuel Quickley 4+ ast,2,0.6321,0.4591,2.18,2.29,2.2,0.0087,1.001,2.10-2.50
-HOU @ TOR,Jamal Shead 8+ pts + Jabari Smith Jr. 15+ pr,2,0.5683,0.4178,2.39,2.51,2.41,0.0063,1.003,2.10-2.50
-HOU @ TOR,Jamal Shead 10+ pr + Immanuel Quickley 4+ ast,2,0.6244,0.4703,2.13,2.23,2.06,-0.0308,1.001,1.85-2.10
-HOU @ TOR,Jamal Shead 10+ pr + Ja'Kobe Walter 1+ 3pm,2,0.611,0.4693,2.13,2.24,2.06,-0.0344,1.004,1.85-2.10
-HOU @ TOR,Jamal Shead 10+ pr + Reed Sheppard 5+ pa,2,0.5959,0.4593,2.18,2.29,2.1,-0.0365,1.003,1.85-2.10
-HOU @ TOR,Jamal Shead 10+ pa + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.7417,0.5472,1.83,1.92,1.66,-0.0908,1.007,1.65-1.85
-HOU @ TOR,Jamal Shead 10+ pa + Ja'Kobe Walter 10+ pr + Jabari Smith Jr. 15+ pr,3,0.6655,0.497,2.01,2.11,1.82,-0.0948,1.007,1.65-1.85
-HOU @ TOR,Jamal Shead 10+ pa + Ja'Kobe Walter 10+ pr + Reed Sheppard 5+ pr,3,0.7002,0.5242,1.91,2.0,1.72,-0.0969,1.006,1.65-1.85
-HOU @ TOR,Jamal Shead 10+ pa + Immanuel Quickley 4+ ast + Ja'Kobe Walter 1+ 3pm,3,0.7472,0.5682,1.76,1.85,1.58,-0.1019,1.005,1.50-1.65
-HOU @ TOR,Jamal Shead 10+ pa + Ja'Kobe Walter 10+ pr + Marcus Smart 5+ pr,3,0.7221,0.5481,1.82,1.92,1.64,-0.102,1.005,1.50-1.65
-HOU @ TOR,Jamal Shead 10+ pa + Immanuel Quickley 4+ ast + Reed Sheppard 5+ pr,3,0.7223,0.5466,1.83,1.92,1.64,-0.1028,1.003,1.50-1.65
-PHX @ MEM,Oso Ighodaro 5+ pts + Ryan Dunn 5+ pa,2,0.5547,0.4244,2.36,2.47,2.38,0.009,1.006,2.10-2.50
-PHX @ MEM,Cedric Coward pts under 21.5 + Ryan Dunn 5+ pa,2,0.5726,0.4192,2.39,2.5,2.39,0.0005,0.996,2.10-2.50
-PHX @ MEM,Oso Ighodaro 5+ pts + Jordan Goodwin 10+ pr,2,0.5402,0.4354,2.3,2.41,2.28,-0.0065,1.009,2.10-2.50
-PHX @ MEM,Cedric Coward pts under 21.5 + Oso Ighodaro 5+ pr,2,0.6519,0.4904,2.04,2.14,2.03,-0.0068,0.998,1.85-2.10
-PHX @ MEM,Oso Ighodaro 5+ pts + Miles Bridges 15+ pra,2,0.6291,0.5032,1.99,2.09,1.97,-0.007,1.006,1.85-2.10
-PHX @ MEM,Oso Ighodaro 5+ pts + Khaman Maluach 4+ reb,2,0.6283,0.4973,2.01,2.11,2.0,-0.0078,1.001,1.85-2.10
-PHX @ MEM,Ryan Dunn 5+ pa + Jordan Goodwin 10+ pr,2,0.6851,0.5856,1.71,1.79,1.58,-0.0765,1.004,1.50-1.65
-PHX @ MEM,Ryan Dunn 5+ pa + Dejounte Murray 10+ pts,2,0.6766,0.5867,1.7,1.79,1.57,-0.0791,1.006,1.50-1.65
-PHX @ MEM,Jordan Goodwin 10+ pr + Dejounte Murray 10+ pts,2,0.658,0.601,1.66,1.75,1.51,-0.0943,1.007,1.50-1.65
-PHX @ MEM,Ryan Dunn 5+ pa + Miles Bridges 15+ pra + Jordan Goodwin 10+ pr,3,0.6557,0.5277,1.9,1.99,1.68,-0.1145,1.011,1.65-1.85
-PHX @ MEM,Ryan Dunn 5+ pa + Oso Ighodaro 5+ pr + Jordan Goodwin 10+ pr,3,0.6523,0.516,1.94,2.03,1.72,-0.1149,1.004,1.65-1.85
-PHX @ MEM,Ryan Dunn 5+ pa + Oso Ighodaro 5+ pr + Dejounte Murray 10+ pts,3,0.6452,0.5179,1.93,2.03,1.71,-0.1158,1.008,1.65-1.85
+PHX @ MEM,Cedric Coward pts under 21.5 + Oso Ighodaro 5+ pr,2,0.6519,0.4885,2.05,2.15,2.04,-0.0011,0.998,1.85-2.10
+PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 20+ pra,2,0.555,0.4194,2.38,2.5,2.38,-0.0033,0.999,2.10-2.50
+PHX @ MEM,Cedric Coward pts under 21.5 + Jordan Goodwin 5+ pa,2,0.6596,0.505,1.98,2.08,1.97,-0.005,1.001,1.85-2.10
+PHX @ MEM,Cedric Coward pts under 21.5 + Ryan Dunn 5+ pa,2,0.5726,0.432,2.31,2.43,2.3,-0.0055,0.996,2.10-2.50
+PHX @ MEM,Cedric Coward pts under 21.5 + Khaman Maluach 10+ pra,2,0.6592,0.504,1.98,2.08,1.97,-0.0069,0.999,1.85-2.10
+PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 4+ reb,2,0.6016,0.4619,2.16,2.27,2.14,-0.0096,0.998,2.10-2.50
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 10+ pra,2,0.713,0.569,1.76,1.85,1.66,-0.0559,1.001,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7068,0.565,1.77,1.86,1.67,-0.0571,1.001,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 5+ pa,2,0.7109,0.568,1.76,1.85,1.66,-0.0574,1.0,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Ryan Dunn 5+ pr,2,0.7199,0.577,1.73,1.82,1.63,-0.0589,1.0,1.50-1.65
+PHX @ MEM,Ryan Dunn 5+ pa + Miles Bridges 20+ pra,2,0.6842,0.5865,1.7,1.79,1.58,-0.0745,1.008,1.50-1.65
+PHX @ MEM,Miles Bridges 20+ pra + Dejounte Murray 10+ pts,2,0.6548,0.5765,1.73,1.82,1.59,-0.083,1.008,1.50-1.65
 UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.41,2.44,2.56,2.41,-0.011,1.03,2.10-2.50
 UTA @ CLE,Donovan Mitchell 5+ ast + CLE win,2,0.4408,0.3963,2.52,2.65,2.47,-0.0194,1.031,2.10-2.50
 UTA @ CLE,Jusuf Nurkic 16+ pr + Peyton Watson 10+ pra,2,0.561,0.4193,2.38,2.5,2.31,-0.0322,1.002,2.10-2.50
