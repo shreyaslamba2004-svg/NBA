@@ -1,10 +1,7 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ DEN,Ziaire Williams 9+ pts + Jake LaRavia 10+ pra,2,0.6394,0.4432,2.26,2.37,2.31,0.0249,1.004,2.10-2.50
-LAL @ DEN,Nikola Jokic pts under 25.5 + Ziaire Williams 10+ pra,2,0.5962,0.434,2.3,2.42,2.35,0.0199,0.999,2.10-2.50
-LAL @ DEN,Nikola Jokic pts under 25.5 + Jake LaRavia 10+ pra,2,0.6186,0.4514,2.22,2.33,2.26,0.0189,0.999,2.10-2.50
-LAL @ DEN,Nikola Jokic pts under 25.5 + Derrick Jones Jr. 5+ pr,2,0.6299,0.4841,2.07,2.17,2.07,0.0015,1.0,1.85-2.10
-LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 15+ pra,2,0.6491,0.4956,2.02,2.12,2.02,0.001,0.997,1.85-2.10
-LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 15+ pr,2,0.6249,0.4791,2.09,2.19,2.08,-0.0014,0.996,1.85-2.10
-LAL @ DEN,Ziaire Williams 10+ pra + Jake LaRavia 10+ pra + Walker Kessler 20+ pra,3,0.7,0.5441,1.84,1.93,1.64,-0.1077,1.006,1.50-1.65
-LAL @ DEN,Ziaire Williams 10+ pra + Jake LaRavia 10+ pra + Walker Kessler 10+ pa,3,0.7098,0.5573,1.79,1.88,1.59,-0.112,1.005,1.50-1.65
-LAL @ DEN,Ziaire Williams 10+ pra + Jake LaRavia 10+ pra + Walker Kessler 8+ reb,3,0.6924,0.5497,1.82,1.91,1.61,-0.1172,1.003,1.50-1.65
+LAL @ DEN,Nikola Jokic pts under 25.5 + Sandro Mamukelashvili 5+ pa,2,0.6116,0.4478,2.23,2.34,2.27,0.0176,1.0,2.10-2.50
+LAL @ DEN,Rui Hachimura pts under 11.5 + Sandro Mamukelashvili 5+ pa,2,0.5627,0.4318,2.32,2.43,2.33,0.0051,1.003,2.10-2.50
+LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 15+ pr,2,0.6166,0.4804,2.08,2.19,2.07,-0.0034,1.0,1.85-2.10
+LAL @ DEN,Nikola Jokic pr under 36.5 + Sandro Mamukelashvili 5+ pa,2,0.6307,0.4394,2.28,2.39,2.26,-0.006,1.0,2.10-2.50
+LAL @ DEN,Nikola Jokic pts under 25.5 + Derrick Jones Jr. 5+ pr,2,0.616,0.4805,2.08,2.19,2.07,-0.0067,0.997,1.85-2.10
+LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 6+ reb,2,0.6263,0.4905,2.04,2.14,2.02,-0.0069,0.998,1.85-2.10

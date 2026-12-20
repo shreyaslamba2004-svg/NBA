@@ -1,38 +1,38 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910148,DEN,1628963,Marvin Bagley III,,,1.0,,,
-401910148,DEN,1631128,Christian Braun,Starting,,1.0,,,1.0
+401910148,DEN,1631128,Christian Braun,,,1.0,,,
 401910148,DEN,904698719,Trevon Brazile,Out,Injury/Illness-RightThumbSprain,0.0,Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.,,
 401910148,DEN,201942,DeMar DeRozan,,,1.0,,,
 401910148,DEN,904065813,Alpha Diallo,,,1.0,,,
 401910148,DEN,1627739,Kris Dunn,Available,TradePending,1.0,,,
-401910148,DEN,1629060,Rui Hachimura,Starting,TradePending,1.0,,,1.0
+401910148,DEN,1629060,Rui Hachimura,Available,TradePending,1.0,,,
 401910148,DEN,1641747,DaRon Holmes II,Out,GLeague-OnAssignment,0.0,,,
 401910148,DEN,904565698,Bryce Hopkins,Out,GLeague-Two-Way,0.0,,,
-401910148,DEN,1629661,Cameron Johnson,Starting,,1.0,,,1.0
-401910148,DEN,203999,Nikola Jokic,Starting,,1.0,,,1.0
+401910148,DEN,1629661,Cameron Johnson,,,1.0,,,
+401910148,DEN,203999,Nikola Jokic,,,1.0,,,
 401910148,DEN,904592427,Spencer Jones,,,1.0,,,
 401910148,DEN,1626145,Tyus Jones,,,1.0,,,
 401910148,DEN,1627884,Derrick Jones Jr.,Available,TradePending,1.0,,,
-401910148,DEN,1627750,Jamal Murray,Starting,,1.0,,,1.0
+401910148,DEN,1627750,Jamal Murray,,,1.0,,,
 401910148,DEN,904433629,Ryan Nembhard,,,1.0,,,
 401910148,DEN,1631124,Julian Strawther,,,1.0,,,
 401910148,DEN,1641715,Cam Whitmore,Out,GLeague-Two-Way,0.0,,,
 401910148,LAL,905113969,Cameron Carr,,,1.0,,,
 401910148,LAL,905105817,Carson Cooper,,,1.0,,,
 401910148,LAL,1629029,Luka Doncic,Out,Injury/Illness-RightCalfContusion,0.0,"Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",,
-401910148,LAL,1629656,Quentin Grimes,Starting,Injury/Illness-RightFingerSplint,1.0,,,1.0
+401910148,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
 401910148,LAL,1630702,Jaden Hardy,,,1.0,,,
 401910148,LAL,904683774,Bronny James,Out,Injury/Illness-Illness,0.0,"James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",,
 401910148,LAL,904433599,Arthur Kaluma,,,1.0,,,
-401910148,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
-401910148,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
+401910148,LAL,1631117,Walker Kessler,,,1.0,,,
+401910148,LAL,1631222,Jake LaRavia,,,1.0,,,
 401910148,LAL,1626172,Kevon Looney,,,1.0,,,
 401910148,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401910148,LAL,1643024,Chris Manon,,,1.0,,,
 401910148,LAL,905114350,AK Okereke,,,1.0,,,
-401910148,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
+401910148,LAL,1630559,Austin Reaves,,,1.0,,,
 401910148,LAL,1629012,Collin Sexton,,,1.0,,,
 401910148,LAL,1642876,Adou Thiero,Out,Injury/Illness-LeftOrbitalContusion,0.0,Thiero (face) is out for Saturday's game against the Nuggets.,,
 401910148,LAL,1629680,Matisse Thybulle,Out,,0.0,"Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",,
 401910148,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
-401910148,LAL,1630533,Ziaire Williams,Starting,,1.0,,,1.0
+401910148,LAL,1630533,Ziaire Williams,,,1.0,,,
