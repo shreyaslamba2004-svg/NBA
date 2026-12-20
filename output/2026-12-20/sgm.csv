@@ -1,6 +1,6 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 PHX @ MEM,Cedric Coward pts under 21.5 + Oso Ighodaro 5+ pr,2,0.6519,0.4885,2.05,2.15,2.04,-0.0011,0.998,1.85-2.10
-PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 20+ pra,2,0.555,0.4194,2.38,2.5,2.38,-0.0033,0.999,2.10-2.50
+PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 20+ pra,2,0.555,0.4199,2.38,2.5,2.37,-0.0038,0.999,2.10-2.50
 PHX @ MEM,Cedric Coward pts under 21.5 + Jordan Goodwin 5+ pa,2,0.6596,0.505,1.98,2.08,1.97,-0.005,1.001,1.85-2.10
 PHX @ MEM,Cedric Coward pts under 21.5 + Ryan Dunn 5+ pa,2,0.5726,0.432,2.31,2.43,2.3,-0.0055,0.996,2.10-2.50
 PHX @ MEM,Cedric Coward pts under 21.5 + Khaman Maluach 10+ pra,2,0.6592,0.504,1.98,2.08,1.97,-0.0069,0.999,1.85-2.10
@@ -9,20 +9,20 @@ PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 10+ pra,2,0.713,0.569,1.76,1.85,1
 PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7068,0.565,1.77,1.86,1.67,-0.0571,1.001,1.65-1.85
 PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 5+ pa,2,0.7109,0.568,1.76,1.85,1.66,-0.0574,1.0,1.65-1.85
 PHX @ MEM,Oso Ighodaro 4+ reb + Ryan Dunn 5+ pr,2,0.7199,0.577,1.73,1.82,1.63,-0.0589,1.0,1.50-1.65
-PHX @ MEM,Ryan Dunn 5+ pa + Miles Bridges 20+ pra,2,0.6842,0.5865,1.7,1.79,1.58,-0.0745,1.008,1.50-1.65
-PHX @ MEM,Miles Bridges 20+ pra + Dejounte Murray 10+ pts,2,0.6548,0.5765,1.73,1.82,1.59,-0.083,1.008,1.50-1.65
-UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.41,2.44,2.56,2.41,-0.011,1.03,2.10-2.50
+PHX @ MEM,Ryan Dunn 5+ pa + Miles Bridges 20+ pra,2,0.6842,0.5873,1.7,1.79,1.58,-0.0749,1.008,1.50-1.65
+PHX @ MEM,Miles Bridges 20+ pra + Dejounte Murray 10+ pts,2,0.6548,0.5773,1.73,1.82,1.59,-0.0834,1.008,1.50-1.65
+UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.4115,2.43,2.55,2.4,-0.0107,1.03,2.10-2.50
 UTA @ CLE,Donovan Mitchell 5+ ast + CLE win,2,0.4408,0.3963,2.52,2.65,2.47,-0.0194,1.031,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 16+ pr + Peyton Watson 10+ pra,2,0.561,0.4193,2.38,2.5,2.31,-0.0322,1.002,2.10-2.50
-UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pa,2,0.6116,0.4764,2.1,2.2,2.01,-0.0433,1.003,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 16+ pr + Brice Sensabaugh 5+ pa,2,0.6007,0.4638,2.16,2.26,2.06,-0.0436,1.001,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 16+ pr + James Harden 1+ 3pm,2,0.5914,0.4646,2.15,2.26,2.05,-0.0486,1.002,1.85-2.10
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.6651,0.5192,1.93,2.02,1.82,-0.0536,0.997,1.65-1.85
-UTA @ CLE,CLE win + Peyton Watson 10+ pra,2,0.6334,0.5888,1.7,1.78,1.6,-0.0562,1.008,1.50-1.65
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.5252,1.9,2.0,1.79,-0.0596,1.0,1.65-1.85
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.5767,1.73,1.82,1.63,-0.0609,1.0,1.50-1.65
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 15+ pra,2,0.6354,0.5127,1.95,2.05,1.83,-0.0621,0.999,1.65-1.85
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.5807,1.72,1.81,1.61,-0.0664,1.0,1.50-1.65
+UTA @ CLE,Jusuf Nurkic 16+ pr + Peyton Watson 10+ pra,2,0.561,0.4191,2.39,2.51,2.31,-0.032,1.002,2.10-2.50
+UTA @ CLE,Jusuf Nurkic 16+ pr + Brice Sensabaugh 5+ pa,2,0.6007,0.463,2.16,2.27,2.07,-0.0432,1.001,1.85-2.10
+UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pa,2,0.6116,0.4763,2.1,2.2,2.0,-0.0455,1.003,1.85-2.10
+UTA @ CLE,Peyton Watson 12+ pa + Brice Sensabaugh 5+ pa,2,0.5908,0.4626,2.16,2.27,2.06,-0.0484,1.002,1.85-2.10
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.6651,0.5148,1.94,2.04,1.84,-0.0504,0.997,1.65-1.85
+UTA @ CLE,CLE win + Peyton Watson 10+ pra,2,0.6334,0.5886,1.7,1.78,1.6,-0.056,1.008,1.50-1.65
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.5202,1.92,2.02,1.81,-0.0562,1.0,1.65-1.85
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.571,1.75,1.84,1.65,-0.0574,1.0,1.65-1.85
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.5759,1.74,1.82,1.63,-0.0634,1.0,1.50-1.65
+UTA @ CLE,Sam Merrill 3pm under 2.5 + James Harden 1+ 3pm,2,0.7035,0.5725,1.75,1.83,1.64,-0.0635,1.0,1.50-1.65
 SAC @ MIA,SAC +13.5 + De'Andre Hunter 15+ pr,2,0.3659,0.3921,2.55,2.68,2.49,-0.0249,1.042,2.10-2.50
 SAC @ MIA,SAC +13.5 + De'Andre Hunter 10+ pts,2,0.3726,0.4125,2.42,2.55,2.34,-0.034,1.043,2.10-2.50
 SAC @ MIA,Bam Adebayo 32+ pra + MIA win,2,0.52,0.4436,2.25,2.37,2.17,-0.0367,1.02,2.10-2.50
@@ -83,15 +83,15 @@ GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Brandin Podziemski 1+ 3pm
 GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 15+ pra,3,0.6771,0.5276,1.9,1.99,1.69,-0.1083,1.006,1.65-1.85
 GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Kel'el Ware 15+ pra,3,0.6928,0.5418,1.85,1.94,1.64,-0.1118,1.003,1.50-1.65
 GSW @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Brandin Podziemski 1+ 3pm,3,0.7126,0.5781,1.73,1.82,1.51,-0.1245,1.001,1.50-1.65
-IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4109,0.4164,2.4,2.52,2.46,0.0233,1.044,2.10-2.50
-IND @ LAC,game over 224.5 + Max Strus 10+ pr,2,0.3935,0.4119,2.43,2.55,2.36,-0.0283,1.054,2.10-2.50
-IND @ LAC,Brook Lopez 1+ blk + IND win,2,0.3701,0.3917,2.55,2.68,2.46,-0.0353,1.001,2.10-2.50
-IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 10+ pts,2,0.7185,0.5607,1.78,1.87,1.69,-0.0511,0.997,1.65-1.85
-IND @ LAC,Brook Lopez 16+ pr + Darius Garland 10+ pts,2,0.5775,0.4576,2.19,2.29,2.07,-0.0521,1.002,1.85-2.10
-IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.7016,0.5512,1.81,1.91,1.72,-0.0531,0.998,1.65-1.85
-IND @ LAC,Max Strus 3pm under 2.5 + Obi Toppin 5+ pa,2,0.7045,0.5619,1.78,1.87,1.68,-0.056,0.999,1.65-1.85
-IND @ LAC,game over 224.5 + Kelly Oubre Jr. 10+ pra,2,0.4394,0.4601,2.17,2.28,2.05,-0.0568,1.023,1.85-2.10
-IND @ LAC,game over 224.5 + Andrew Nembhard 15+ pra,2,0.4395,0.4611,2.17,2.28,2.05,-0.0569,1.024,1.85-2.10
-IND @ LAC,IND win + Andrew Nembhard 15+ pra,2,0.4913,0.5826,1.72,1.8,1.61,-0.0597,1.015,1.50-1.65
-IND @ LAC,IND win + Kelly Oubre Jr. 10+ pra,2,0.4909,0.581,1.72,1.81,1.62,-0.0602,1.014,1.50-1.65
-IND @ LAC,IND win + Obi Toppin 5+ pa,2,0.4898,0.5771,1.73,1.82,1.62,-0.0637,1.009,1.50-1.65
+IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4109,0.4123,2.43,2.55,2.49,0.0273,1.044,2.10-2.50
+IND @ LAC,game over 224.5 + Keaton Wagler 15+ pra,2,0.3976,0.4075,2.45,2.58,2.42,-0.014,1.062,2.10-2.50
+IND @ LAC,game over 224.5 + Max Strus 10+ pr,2,0.3935,0.4152,2.41,2.53,2.33,-0.0307,1.054,2.10-2.50
+IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 10+ pts,2,0.7185,0.5563,1.8,1.89,1.71,-0.048,0.997,1.65-1.85
+IND @ LAC,Brook Lopez 16+ pr + Darius Garland 10+ pts,2,0.5775,0.46,2.17,2.28,2.07,-0.0497,1.002,1.85-2.10
+IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.7016,0.5501,1.82,1.91,1.72,-0.0518,0.998,1.65-1.85
+IND @ LAC,Max Strus 3pm under 2.5 + Obi Toppin 5+ pa,2,0.7045,0.5557,1.8,1.89,1.71,-0.0519,0.999,1.65-1.85
+IND @ LAC,Max Strus 3pm under 2.5 + Keaton Wagler 15+ pra,2,0.6082,0.4725,2.12,2.22,2.0,-0.053,0.993,1.85-2.10
+IND @ LAC,Brook Lopez 16+ pr + Darius Garland 1+ 3pm,2,0.5637,0.4547,2.2,2.31,2.08,-0.0539,1.002,1.85-2.10
+IND @ LAC,IND win + Andrew Nembhard 15+ pra,2,0.4913,0.5816,1.72,1.81,1.62,-0.0592,1.015,1.50-1.65
+IND @ LAC,IND win + Kelly Oubre Jr. 10+ pra,2,0.4909,0.5829,1.72,1.8,1.61,-0.0613,1.014,1.50-1.65
+IND @ LAC,IND win + Obi Toppin 5+ pa,2,0.4898,0.5763,1.74,1.82,1.63,-0.0634,1.009,1.50-1.65
