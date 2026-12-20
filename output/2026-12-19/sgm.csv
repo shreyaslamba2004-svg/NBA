@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHI @ DAL,Santi Aldama 15+ pra + DAL win,2,0.4961,0.4661,2.15,2.25,2.2,0.0238,1.016,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 10+ pr,2,0.7242,0.4831,2.07,2.17,2.09,0.0113,1.0,1.85-2.10
-CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 10+ pra,2,0.6246,0.4278,2.34,2.45,2.35,0.0053,1.003,2.10-2.50
-CHI @ DAL,Isaac Okoro 9+ pts + Santi Aldama 10+ pr,2,0.5899,0.4533,2.21,2.32,2.21,0.0027,1.002,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 10+ pra,2,0.746,0.5121,1.95,2.05,1.95,0.0005,1.0,1.85-2.10
-CHI @ DAL,Santi Aldama 5+ reb + Isaac Okoro 5+ pa,2,0.6846,0.4845,2.06,2.17,2.05,-0.0075,1.002,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 5+ pa,2,0.7567,0.5385,1.86,1.95,1.83,-0.0119,1.0,1.65-1.85
-CHI @ DAL,Nic Claxton pr under 17.5 + Caleb Martin 5+ pr,2,0.7477,0.5334,1.87,1.97,1.85,-0.0134,0.999,1.65-1.85
-CHI @ DAL,DAL win + Santi Aldama 10+ pr,2,0.55,0.5579,1.79,1.88,1.76,-0.018,1.004,1.65-1.85
-CHI @ DAL,DAL win + Santi Aldama 10+ pra,2,0.5653,0.5902,1.69,1.78,1.64,-0.0305,1.002,1.50-1.65
-CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5598,0.6052,1.65,1.73,1.6,-0.0324,1.012,1.50-1.65
-CHI @ DAL,Santi Aldama 15+ pra + Isaac Okoro 5+ pa,2,0.8108,0.6152,1.63,1.71,1.56,-0.0385,1.0,1.50-1.65
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pra,2,0.6589,0.4917,2.03,2.14,1.97,-0.031,0.999,1.85-2.10
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6351,0.4744,2.11,2.21,2.04,-0.0314,0.999,1.85-2.10
 LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 15+ pra,2,0.6715,0.5018,1.99,2.09,1.93,-0.0317,0.999,1.85-2.10
