@@ -1,9 +1,7 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pra,2,0.6589,0.4917,2.03,2.14,1.97,-0.031,0.999,1.85-2.10
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6351,0.4744,2.11,2.21,2.04,-0.0314,0.999,1.85-2.10
-LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 15+ pra,2,0.6715,0.5018,1.99,2.09,1.93,-0.0317,0.999,1.85-2.10
-LAL @ DEN,Nikola Jokic pra under 46.5 + Walker Kessler 10+ pa,2,0.6017,0.447,2.24,2.35,2.17,-0.0317,0.997,2.10-2.50
-LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 10+ pa,2,0.5899,0.4376,2.29,2.4,2.21,-0.032,0.996,2.10-2.50
-LAL @ DEN,Nikola Jokic reb under 11.5 + Walker Kessler 10+ pa,2,0.6038,0.4501,2.22,2.33,2.15,-0.0327,0.997,2.10-2.50
-LAL @ DEN,Christian Braun reb under 4.5 + Walker Kessler 15+ pra,2,0.6693,0.5202,1.92,2.02,1.83,-0.0468,1.0,1.65-1.85
-LAL @ DEN,Christian Braun reb under 4.5 + Walker Kessler 6+ reb,2,0.6567,0.5175,1.93,2.03,1.83,-0.0508,1.0,1.65-1.85
+LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 15+ pr,2,0.6166,0.4767,2.1,2.2,2.1,-0.0008,1.0,1.85-2.10
+LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 15+ pra,2,0.639,0.4946,2.02,2.12,2.02,-0.0023,0.999,1.85-2.10
+LAL @ DEN,Nikola Jokic pts under 25.5 + Walker Kessler 10+ pa,2,0.5725,0.4408,2.27,2.38,2.26,-0.0027,0.997,2.10-2.50
+LAL @ DEN,Nikola Jokic pts under 25.5 + Derrick Jones Jr. 5+ pr,2,0.616,0.4792,2.09,2.19,2.07,-0.0059,0.997,1.85-2.10
+LAL @ DEN,Nikola Jokic pts under 25.5 + Quentin Grimes 10+ pts,2,0.5781,0.4584,2.18,2.29,2.15,-0.0127,0.997,2.10-2.50
+LAL @ DEN,Rui Hachimura pts under 11.5 + Walker Kessler 10+ pa,2,0.5276,0.4258,2.35,2.47,2.32,-0.0133,1.002,2.10-2.50
