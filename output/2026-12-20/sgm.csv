@@ -11,16 +11,16 @@ OKC @ ATL,Zuby Ejiofor 4+ reb + Luguentz Dort 10+ pr,2,0.6453,0.5195,1.93,2.02,1
 OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 5+ pa,2,0.7025,0.5713,1.75,1.84,1.64,-0.0626,1.001,1.50-1.65
 OKC @ ATL,Isaiah Hartenstein 8+ reb + Luguentz Dort 10+ pr + Shai Gilgeous-Alexander 4+ ast,3,0.685,0.5593,1.79,1.88,1.56,-0.1254,1.004,1.50-1.65
 OKC @ ATL,Isaiah Hartenstein 8+ reb + Luguentz Dort 10+ pr + Kenrich Williams 1+ 3pm,3,0.6604,0.54,1.85,1.94,1.62,-0.1262,1.003,1.50-1.65
-SAS @ NOP,Stephon Castle 18+ pts + SAS win,2,0.4896,0.4256,2.35,2.47,2.45,0.0436,1.039,2.10-2.50
+SAS @ NOP,Stephon Castle 18+ pts + SAS win,2,0.4896,0.4231,2.36,2.48,2.45,0.0375,1.039,2.10-2.50
 SAS @ NOP,Devin Vassell 12+ pts + SAS win,2,0.4666,0.4383,2.28,2.4,2.37,0.0371,1.038,2.10-2.50
-SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4832,0.4259,2.35,2.47,2.39,0.0164,1.044,2.10-2.50
-SAS @ NOP,Stephon Castle 18+ pts + Jeremiah Fears 10+ pa,2,0.6023,0.4691,2.13,2.24,2.1,-0.0168,1.002,1.85-2.10
-SAS @ NOP,Devin Vassell 12+ pts + Jeremiah Fears 10+ pr,2,0.569,0.4743,2.11,2.21,2.07,-0.0191,1.001,1.85-2.10
-SAS @ NOP,Devin Vassell 12+ pts + Jeremiah Fears 10+ pa,2,0.5738,0.4828,2.07,2.17,2.02,-0.0234,1.0,1.85-2.10
+SAS @ NOP,Jeremiah Fears 13+ pts + Saddiq Bey 10+ pr,2,0.5552,0.4322,2.31,2.43,2.33,0.0075,1.008,2.10-2.50
+SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 15+ pra,2,0.6268,0.473,2.11,2.22,2.09,-0.0124,1.003,1.85-2.10
+SAS @ NOP,Devin Vassell 12+ pts + Stephon Castle 10+ pts,2,0.5714,0.4744,2.11,2.21,2.08,-0.0139,1.005,1.85-2.10
+SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 10+ pr,2,0.6432,0.4913,2.04,2.14,2.0,-0.0159,1.003,1.85-2.10
 SAS @ NOP,SAS win + Devin Vassell 15+ pra,2,0.6314,0.6108,1.64,1.72,1.56,-0.047,1.017,1.50-1.65
 SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 15+ pra,2,0.6771,0.5209,1.92,2.02,1.83,-0.0471,0.998,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pa,2,0.6581,0.5134,1.95,2.04,1.85,-0.0504,0.999,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 10+ pr,2,0.6943,0.5407,1.85,1.94,1.75,-0.0513,0.997,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6952,0.5394,1.85,1.95,1.76,-0.0488,0.999,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Stephon Castle 15+ pr,2,0.6868,0.533,1.88,1.97,1.78,-0.0499,0.998,1.65-1.85
 SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.6289,0.6089,1.64,1.72,1.54,-0.0651,0.998,1.50-1.65
 SAS @ NOP,SAS win + Saddiq Bey 10+ pr,2,0.6492,0.6193,1.61,1.7,1.51,-0.0672,0.991,1.50-1.65
 DET @ BOS,Daniss Jenkins pa under 20.5 + BOS win,2,0.4335,0.4247,2.35,2.47,2.37,0.0082,1.057,2.10-2.50
@@ -35,15 +35,17 @@ DET @ BOS,Daniss Jenkins 3pm under 2.5 + Ausar Thompson 4+ reb,2,0.6174,0.5182,1
 DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5449,0.5869,1.7,1.79,1.57,-0.0764,1.002,1.50-1.65
 DET @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5184,0.5873,1.7,1.79,1.57,-0.0807,1.014,1.50-1.65
 DET @ BOS,BOS win + Jayson Tatum 4+ ast + Derrick White 1+ 3pm,3,0.5114,0.5465,1.83,1.92,1.62,-0.114,1.026,1.50-1.65
-GSW @ MIL,Kyle Kuzma 17+ pa + Brayden Burries 4+ reb,2,0.5634,0.4252,2.35,2.47,2.28,-0.0293,1.007,2.10-2.50
-GSW @ MIL,Brayden Burries 10+ ra + Kyle Kuzma 10+ pts,2,0.5449,0.4135,2.42,2.54,2.35,-0.0298,1.01,2.10-2.50
-GSW @ MIL,Kyle Kuzma 14+ pts + Brayden Burries 4+ reb,2,0.5635,0.4302,2.32,2.44,2.25,-0.0313,1.007,2.10-2.50
-GSW @ MIL,Kyle Kuzma 17+ pa + Brayden Burries 10+ pa,2,0.6114,0.4709,2.12,2.23,2.05,-0.0343,1.008,1.85-2.10
-GSW @ MIL,Kyle Kuzma 14+ pts + Brayden Burries 10+ pa,2,0.6109,0.476,2.1,2.21,2.02,-0.0373,1.008,1.85-2.10
-GSW @ MIL,Kyle Kuzma 17+ pa + Yaxel Lendeborg 4+ reb,2,0.5908,0.4617,2.17,2.27,2.08,-0.0405,1.006,1.85-2.10
-GSW @ MIL,Brayden Burries 6+ reb + Kyle Kuzma 10+ pr,2,0.6109,0.5102,1.96,2.06,1.83,-0.0675,1.003,1.65-1.85
-GSW @ MIL,Brayden Burries 6+ reb + Brandin Podziemski 1+ 3pm,2,0.5846,0.5003,2.0,2.1,1.84,-0.0783,0.999,1.65-1.85
-GSW @ MIL,Brayden Burries 6+ reb + Yaxel Lendeborg 4+ reb,2,0.5726,0.4982,2.01,2.11,1.84,-0.0839,0.999,1.65-1.85
+GSW @ MIL,MIL +3.5 + Kyle Kuzma 15+ pr,2,0.3454,0.3926,2.55,2.67,2.47,-0.0286,1.036,2.10-2.50
+GSW @ MIL,MIL +3.5 + Kyle Kuzma 10+ pts,2,0.3544,0.4052,2.47,2.59,2.39,-0.0298,1.037,2.10-2.50
+GSW @ MIL,Charles Bassey pr under 18.5 + Kyle Kuzma 10+ pts,2,0.5141,0.4041,2.47,2.6,2.35,-0.0496,1.003,2.10-2.50
+GSW @ MIL,Kyle Kuzma 17+ pa + Brayden Burries 4+ reb,2,0.5634,0.4575,2.19,2.3,2.06,-0.0569,1.007,1.85-2.10
+GSW @ MIL,Kyle Kuzma 23+ pra + Brayden Burries 10+ pa,2,0.5663,0.4649,2.15,2.26,2.02,-0.0595,1.009,1.85-2.10
+GSW @ MIL,Kyle Kuzma 20+ pr + Brayden Burries 10+ pa,2,0.5651,0.4684,2.13,2.24,2.0,-0.0612,1.006,1.85-2.10
+GSW @ MIL,Kyle Kuzma 17+ pa + Brayden Burries 10+ pa,2,0.6114,0.511,1.96,2.05,1.83,-0.0645,1.008,1.65-1.85
+GSW @ MIL,Kyle Kuzma 2+ 3pm + Brayden Burries 10+ pa,2,0.5796,0.5028,1.99,2.09,1.84,-0.0733,1.007,1.65-1.85
+GSW @ MIL,Kyle Kuzma 3+ ast + Brayden Burries 10+ pa,2,0.5723,0.503,1.99,2.09,1.84,-0.0761,1.007,1.65-1.85
+GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm,3,0.6664,0.5541,1.8,1.89,1.58,-0.1255,1.009,1.50-1.65
+GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Brandin Podziemski 10+ pts,3,0.6648,0.5526,1.81,1.9,1.58,-0.127,1.007,1.50-1.65
 IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4095,0.4152,2.41,2.53,2.41,-0.0011,1.03,2.10-2.50
 IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pr,2,0.5318,0.4179,2.39,2.51,2.31,-0.0339,1.012,2.10-2.50
 IND @ LAC,Max Strus 3pm under 2.5 + Brook Lopez 1+ blk,2,0.5198,0.3861,2.59,2.72,2.5,-0.0359,0.997,2.10-2.50
