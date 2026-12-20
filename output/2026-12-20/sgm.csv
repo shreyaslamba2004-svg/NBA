@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHX @ MEM,Cedric Coward pts under 21.5 + Oso Ighodaro 5+ pr,2,0.6519,0.4885,2.05,2.15,2.04,-0.0011,0.998,1.85-2.10
-PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 20+ pra,2,0.555,0.4199,2.38,2.5,2.37,-0.0038,0.999,2.10-2.50
-PHX @ MEM,Cedric Coward pts under 21.5 + Jordan Goodwin 5+ pa,2,0.6596,0.505,1.98,2.08,1.97,-0.005,1.001,1.85-2.10
-PHX @ MEM,Cedric Coward pts under 21.5 + Ryan Dunn 5+ pa,2,0.5726,0.432,2.31,2.43,2.3,-0.0055,0.996,2.10-2.50
-PHX @ MEM,Cedric Coward pts under 21.5 + Khaman Maluach 10+ pra,2,0.6592,0.504,1.98,2.08,1.97,-0.0069,0.999,1.85-2.10
-PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 4+ reb,2,0.6016,0.4619,2.16,2.27,2.14,-0.0096,0.998,2.10-2.50
-PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 10+ pra,2,0.713,0.569,1.76,1.85,1.66,-0.0559,1.001,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7068,0.565,1.77,1.86,1.67,-0.0571,1.001,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 5+ pa,2,0.7109,0.568,1.76,1.85,1.66,-0.0574,1.0,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Ryan Dunn 5+ pr,2,0.7199,0.577,1.73,1.82,1.63,-0.0589,1.0,1.50-1.65
-PHX @ MEM,Ryan Dunn 5+ pa + Miles Bridges 20+ pra,2,0.6842,0.5873,1.7,1.79,1.58,-0.0749,1.008,1.50-1.65
-PHX @ MEM,Miles Bridges 20+ pra + Dejounte Murray 10+ pts,2,0.6548,0.5773,1.73,1.82,1.59,-0.0834,1.008,1.50-1.65
+PHX @ MEM,Cedric Coward pts under 21.5 + Oso Ighodaro 5+ pr,2,0.6461,0.4878,2.05,2.15,2.04,-0.0026,1.0,1.85-2.10
+PHX @ MEM,Cedric Coward pts under 21.5 + Miles Bridges 20+ pra,2,0.5499,0.4185,2.39,2.51,2.37,-0.0073,0.998,2.10-2.50
+PHX @ MEM,Cedric Coward pts under 21.5 + Jordan Goodwin 5+ pa,2,0.6498,0.5018,1.99,2.09,1.97,-0.0114,0.999,1.85-2.10
+PHX @ MEM,Oso Ighodaro 5+ pts + Miles Bridges 20+ pra,2,0.5482,0.4184,2.39,2.51,2.36,-0.0114,1.008,2.10-2.50
+PHX @ MEM,Cedric Coward pts under 21.5 + Khaman Maluach 10+ pra,2,0.6457,0.5014,1.99,2.09,1.97,-0.0121,1.0,1.85-2.10
+PHX @ MEM,Cedric Coward pts under 21.5 + Dejounte Murray 10+ pts,2,0.5449,0.4248,2.35,2.47,2.32,-0.0141,0.999,2.10-2.50
+PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 5+ pa,2,0.7175,0.569,1.76,1.85,1.66,-0.0558,0.999,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 10+ pra,2,0.7133,0.5689,1.76,1.85,1.66,-0.056,1.001,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7068,0.5649,1.77,1.86,1.67,-0.0574,1.0,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Ryan Dunn 5+ pr,2,0.701,0.5743,1.74,1.83,1.63,-0.0634,1.002,1.50-1.65
+PHX @ MEM,Miles Bridges 20+ pra + Dejounte Murray 10+ pts,2,0.6596,0.578,1.73,1.82,1.59,-0.0824,1.007,1.50-1.65
+PHX @ MEM,Oso Ighodaro 5+ pr + Miles Bridges 4+ reb + Dejounte Murray 10+ pts,3,0.6721,0.5518,1.81,1.9,1.58,-0.1304,0.999,1.50-1.65
 UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.4115,2.43,2.55,2.4,-0.0107,1.03,2.10-2.50
 UTA @ CLE,Donovan Mitchell 5+ ast + CLE win,2,0.4408,0.3963,2.52,2.65,2.47,-0.0194,1.031,2.10-2.50
 UTA @ CLE,Jusuf Nurkic 16+ pr + Peyton Watson 10+ pra,2,0.561,0.4191,2.39,2.51,2.31,-0.032,1.002,2.10-2.50
@@ -71,18 +71,18 @@ DET @ BOS,Isaiah Joe 3pm under 3.5 + Ausar Thompson 10+ pr,2,0.7317,0.5778,1.73,
 DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 4+ ast,2,0.6641,0.5223,1.91,2.01,1.81,-0.0547,0.995,1.65-1.85
 DET @ BOS,Isaiah Joe 3pm under 3.5 + John Collins 10+ pr,2,0.7045,0.5608,1.78,1.87,1.68,-0.0573,0.996,1.65-1.85
 DET @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5412,0.5798,1.72,1.81,1.58,-0.0815,1.013,1.50-1.65
+GSW @ MIL,Brayden Burries 22+ pra + Kyle Kuzma 1+ 3pm,2,0.5864,0.4099,2.44,2.56,2.43,-0.0042,1.002,2.10-2.50
 GSW @ MIL,Brayden Burries 9+ ra + Kyle Kuzma 1+ 3pm,2,0.6008,0.4222,2.37,2.49,2.35,-0.0066,1.002,2.10-2.50
-GSW @ MIL,Kyle Kuzma 16+ pa + Brayden Burries 4+ reb,2,0.5695,0.4018,2.49,2.61,2.47,-0.0088,0.999,2.10-2.50
-GSW @ MIL,Kyle Kuzma 21+ pra + Brayden Burries 4+ reb,2,0.5635,0.3998,2.5,2.63,2.48,-0.0093,1.001,2.10-2.50
+GSW @ MIL,Kyle Kuzma 16+ pa + Brayden Burries 4+ reb,2,0.5695,0.4033,2.48,2.6,2.46,-0.01,0.999,2.10-2.50
+GSW @ MIL,Brayden Burries 22+ pra + Brandin Podziemski 1+ 3pm,2,0.6331,0.4668,2.14,2.25,2.1,-0.021,1.003,1.85-2.10
+GSW @ MIL,Brayden Burries 22+ pra + Ryan Rollins 10+ pr,2,0.6398,0.4718,2.12,2.23,2.07,-0.0227,1.002,1.85-2.10
 GSW @ MIL,Brayden Burries 9+ ra + Brandin Podziemski 1+ 3pm,2,0.6488,0.4809,2.08,2.18,2.03,-0.023,1.003,1.85-2.10
-GSW @ MIL,Brayden Burries 9+ ra + Ryan Rollins 10+ pr,2,0.6559,0.4874,2.05,2.15,2.0,-0.0251,1.002,1.85-2.10
-GSW @ MIL,Brayden Burries 9+ ra + Ryan Rollins 15+ pra,2,0.6369,0.4771,2.1,2.2,2.04,-0.0251,1.004,1.85-2.10
-GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm,2,0.7406,0.596,1.68,1.76,1.58,-0.059,1.002,1.50-1.65
-GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 1+ 3pm,3,0.662,0.5091,1.96,2.06,1.75,-0.1069,1.003,1.65-1.85
-GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Brandin Podziemski 1+ 3pm,3,0.6887,0.5311,1.88,1.98,1.68,-0.1078,1.003,1.65-1.85
-GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 15+ pra,3,0.6771,0.5276,1.9,1.99,1.69,-0.1083,1.006,1.65-1.85
-GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Kel'el Ware 15+ pra,3,0.6928,0.5418,1.85,1.94,1.64,-0.1118,1.003,1.50-1.65
-GSW @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Brandin Podziemski 1+ 3pm,3,0.7126,0.5781,1.73,1.82,1.51,-0.1245,1.001,1.50-1.65
+GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm,2,0.7406,0.5982,1.67,1.76,1.57,-0.0601,1.002,1.50-1.65
+GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 1+ 3pm,3,0.662,0.511,1.96,2.05,1.75,-0.108,1.003,1.65-1.85
+GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 15+ pra,3,0.6771,0.5284,1.89,1.99,1.69,-0.1087,1.006,1.65-1.85
+GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 10+ pr,3,0.6973,0.5397,1.85,1.95,1.65,-0.1088,1.003,1.65-1.85
+GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Kel'el Ware 15+ pra,3,0.6928,0.5437,1.84,1.93,1.63,-0.1128,1.003,1.50-1.65
+GSW @ MIL,Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm + Brandin Podziemski 1+ 3pm,3,0.7126,0.5802,1.72,1.81,1.51,-0.1256,1.001,1.50-1.65
 IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4109,0.4123,2.43,2.55,2.49,0.0273,1.044,2.10-2.50
 IND @ LAC,game over 224.5 + Keaton Wagler 15+ pra,2,0.3976,0.4075,2.45,2.58,2.42,-0.014,1.062,2.10-2.50
 IND @ LAC,game over 224.5 + Max Strus 10+ pr,2,0.3935,0.4152,2.41,2.53,2.33,-0.0307,1.054,2.10-2.50
