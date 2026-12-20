@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ BKN,Trae Young 29+ pra + Kyshawn George 15+ pa,2,0.5332,0.4092,2.44,2.57,2.39,-0.0226,1.021,2.10-2.50
-WAS @ BKN,Trae Young 26+ pa + Kyshawn George 15+ pa,2,0.5429,0.4153,2.41,2.53,2.35,-0.0244,1.02,2.10-2.50
-WAS @ BKN,Mikel Brown Jr. pts under 16.5 + Kyshawn George 15+ pa,2,0.5362,0.3913,2.56,2.68,2.49,-0.0264,0.998,2.10-2.50
-WAS @ BKN,Mikel Brown Jr. pts under 16.5 + Trey Murphy III 1+ 3pm,2,0.5966,0.4598,2.17,2.28,2.08,-0.0434,0.999,1.85-2.10
-WAS @ BKN,Trae Young 29+ pra + Kyshawn George 15+ pra,2,0.592,0.4677,2.14,2.25,2.04,-0.0446,1.007,1.85-2.10
-WAS @ BKN,Mikel Brown Jr. pr under 19.5 + Kyshawn George 15+ pra,2,0.6104,0.4711,2.12,2.23,2.03,-0.0458,0.999,1.85-2.10
+WAS @ BKN,Trae Young 26+ pa + Kyshawn George 15+ pa,2,0.5429,0.4164,2.4,2.52,2.34,-0.0253,1.02,2.10-2.50
+WAS @ BKN,Trae Young 28+ pra + Kyshawn George 15+ pa,2,0.5657,0.4335,2.31,2.42,2.25,-0.0266,1.018,2.10-2.50
+WAS @ BKN,Mikel Brown Jr. pts under 16.5 + Kyshawn George 15+ pa,2,0.5362,0.3923,2.55,2.68,2.48,-0.0273,0.998,2.10-2.50
+WAS @ BKN,Mikel Brown Jr. pts under 16.5 + Trae Young 10+ pr,2,0.613,0.4671,2.14,2.25,2.06,-0.0379,1.001,1.85-2.10
+WAS @ BKN,Trae Young 11+ ra + Kyshawn George 15+ pra,2,0.6317,0.494,2.02,2.13,1.94,-0.0439,1.004,1.85-2.10
+WAS @ BKN,Mikel Brown Jr. pr under 19.5 + Kyshawn George 15+ pra,2,0.6104,0.4721,2.12,2.22,2.02,-0.0465,0.999,1.85-2.10
 HOU @ TOR,Kevin Durant 4+ ast + Jabari Smith Jr. 15+ pr,2,0.4819,0.3879,2.58,2.71,2.45,-0.0488,1.01,2.10-2.50
 HOU @ TOR,Kevin Durant 4+ ast + Marcus Smart 5+ pr,2,0.5224,0.4212,2.37,2.49,2.25,-0.0541,1.005,2.10-2.50
 HOU @ TOR,Kevin Durant 4+ ast + Reed Sheppard 5+ pa,2,0.51,0.412,2.43,2.55,2.29,-0.0558,1.004,2.10-2.50
@@ -29,18 +29,18 @@ PHX @ MEM,Khaman Maluach 8+ ra + Dejounte Murray 10+ pr,2,0.6572,0.5344,1.87,1.9
 PHX @ MEM,Khaman Maluach 5+ pa + Miles Bridges 4+ reb + Devin Booker 4+ ast,3,0.6453,0.5337,1.87,1.97,1.63,-0.1319,1.0,1.50-1.65
 PHX @ MEM,Miles Bridges 4+ reb + Khaman Maluach 4+ reb + Devin Booker 4+ ast,3,0.6521,0.5452,1.83,1.93,1.59,-0.1344,1.001,1.50-1.65
 PHX @ MEM,Miles Bridges 4+ reb + Devin Booker 4+ ast + Dejounte Murray 10+ pr,3,0.6481,0.5606,1.78,1.87,1.53,-0.1431,1.002,1.50-1.65
+UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 20+ pa,2,0.5362,0.4097,2.44,2.56,2.35,-0.0363,1.004,2.10-2.50
+UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 2+ 3pm,2,0.5144,0.3938,2.54,2.67,2.44,-0.0376,1.003,2.10-2.50
 UTA @ CLE,Jusuf Nurkic 8+ reb + Meleek Thomas 5+ pa,2,0.5866,0.4469,2.24,2.35,2.15,-0.0382,1.001,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 20+ pa,2,0.5362,0.4137,2.42,2.54,2.32,-0.0395,1.004,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 8+ reb + Donovan Mitchell 1+ 3pm,2,0.6146,0.47,2.13,2.23,2.04,-0.0409,1.0,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 10+ pts,2,0.6087,0.4673,2.14,2.25,2.05,-0.0409,1.001,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 2+ 3pm,2,0.5144,0.4012,2.49,2.62,2.38,-0.0435,1.003,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 16+ pr + James Harden 10+ pts,2,0.5957,0.4631,2.16,2.27,2.06,-0.0451,1.002,1.85-2.10
-UTA @ CLE,Jaxson Hayes ra under 7.5 + Donovan Mitchell 1+ 3pm,2,0.6701,0.5276,1.9,1.99,1.8,-0.0486,1.002,1.65-1.85
-UTA @ CLE,Jaxson Hayes ra under 7.5 + James Harden 10+ pts,2,0.6624,0.5236,1.91,2.01,1.81,-0.0504,1.001,1.65-1.85
+UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 10+ pts,2,0.6087,0.4651,2.15,2.26,2.07,-0.0395,1.001,1.85-2.10
+UTA @ CLE,Jusuf Nurkic 8+ reb + Donovan Mitchell 1+ 3pm,2,0.6146,0.4702,2.13,2.23,2.04,-0.041,1.0,1.85-2.10
+UTA @ CLE,Jusuf Nurkic 8+ reb + James Harden 20+ pra,2,0.5998,0.465,2.15,2.26,2.06,-0.0412,1.004,1.85-2.10
+UTA @ CLE,Jaxson Hayes ra under 7.5 + Donovan Mitchell 1+ 3pm,2,0.6701,0.5278,1.89,1.99,1.8,-0.0488,1.002,1.65-1.85
+UTA @ CLE,Jaxson Hayes ra under 7.5 + James Harden 10+ pts,2,0.6624,0.5212,1.92,2.01,1.82,-0.049,1.001,1.65-1.85
 UTA @ CLE,Jaxson Hayes ra under 7.5 + Jusuf Nurkic 4+ reb,2,0.6586,0.5185,1.93,2.03,1.83,-0.0531,0.997,1.65-1.85
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7072,0.5795,1.73,1.81,1.61,-0.0669,0.999,1.50-1.65
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7072,0.5798,1.72,1.81,1.61,-0.067,0.999,1.50-1.65
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 4+ reb,2,0.6976,0.5715,1.75,1.84,1.63,-0.068,0.998,1.50-1.65
-UTA @ CLE,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.6968,0.5732,1.74,1.83,1.62,-0.0717,0.995,1.50-1.65
+UTA @ CLE,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.6968,0.5705,1.75,1.84,1.63,-0.0703,0.995,1.50-1.65
 SAC @ MIA,Bam Adebayo 13+ ra + MIA win,2,0.4946,0.4107,2.44,2.56,2.33,-0.0448,1.005,2.10-2.50
 SAC @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 1+ 3pm,2,0.5037,0.387,2.58,2.71,2.46,-0.0462,0.995,2.10-2.50
 SAC @ MIA,Domantas Sabonis 16+ ra + De'Andre Hunter 10+ pr,2,0.6141,0.4807,2.08,2.18,1.98,-0.0466,1.002,1.85-2.10
@@ -58,10 +58,10 @@ SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4875,0.4197,2.38,2.5,2.39,0.0043,1
 SAS @ NOP,Stephon Castle 23+ pr + SAS win,2,0.5079,0.4307,2.32,2.44,2.31,-0.004,1.031,2.10-2.50
 SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 10+ pr,2,0.647,0.4768,2.1,2.2,2.05,-0.0242,1.002,1.85-2.10
 SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pa,2,0.622,0.4658,2.15,2.25,2.09,-0.0257,1.006,1.85-2.10
-SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pr,2,0.6381,0.4791,2.09,2.19,2.02,-0.0301,1.002,1.85-2.10
+SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pr,2,0.6381,0.4805,2.08,2.19,2.02,-0.031,1.002,1.85-2.10
 SAS @ NOP,Victor Wembanyama 3+ ast + Julian Champagnie 5+ pa,2,0.6571,0.5227,1.91,2.01,1.81,-0.0526,1.003,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 10+ pr,2,0.6872,0.5458,1.83,1.92,1.73,-0.0578,0.999,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pr,2,0.6784,0.5491,1.82,1.91,1.71,-0.0624,1.0,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.7113,0.5846,1.71,1.8,1.59,-0.0677,0.999,1.50-1.65
-SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.6208,0.6057,1.65,1.73,1.51,-0.0871,0.996,1.50-1.65
-SAS @ NOP,Zion Williamson 4+ reb + Jalen Green 1+ 3pm,2,0.6713,0.5988,1.67,1.75,1.51,-0.0939,1.0,1.50-1.65
+SAS @ NOP,Stephon Castle 31+ pra + Julian Champagnie 5+ pa,2,0.6276,0.5086,1.97,2.06,1.85,-0.0593,1.003,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pa,2,0.6578,0.5303,1.89,1.98,1.77,-0.0626,0.998,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.7113,0.5838,1.71,1.8,1.6,-0.0671,0.999,1.50-1.65
+SAS @ NOP,SAS win + Jalen Green 1+ 3pm,2,0.593,0.5879,1.7,1.79,1.54,-0.0963,0.991,1.50-1.65
+SAS @ NOP,SAS win + Devin Vassell 10+ pa + Stephon Castle 20+ pra,3,0.6504,0.5924,1.69,1.77,1.51,-0.1082,1.018,1.50-1.65
