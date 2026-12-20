@@ -1,22 +1,22 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHI @ DAL,Nic Claxton pr under 17.5 + Caleb Martin 5+ pa,2,0.7319,0.4912,2.04,2.14,2.06,0.0142,1.001,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 10+ pra,2,0.6748,0.4481,2.23,2.34,2.26,0.0135,0.996,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Daniel Gafford 6+ reb,2,0.6238,0.4202,2.38,2.5,2.4,0.0079,0.996,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Santi Aldama 15+ pra,2,0.6442,0.4378,2.28,2.4,2.3,0.0074,0.998,2.10-2.50
-CHI @ DAL,Nic Claxton pr under 17.5 + Patrick Williams 5+ pr,2,0.7114,0.4837,2.07,2.17,2.08,0.0067,0.998,1.85-2.10
-CHI @ DAL,Nic Claxton pr under 17.5 + Isaac Okoro 5+ pa,2,0.7426,0.5072,1.97,2.07,1.98,0.0062,0.999,1.85-2.10
-CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5598,0.5947,1.68,1.77,1.64,-0.0266,1.012,1.50-1.65
-CHI @ DAL,DAL win + Santi Aldama 15+ pra,2,0.4961,0.5337,1.87,1.97,1.82,-0.0267,1.016,1.65-1.85
-CHI @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.5277,0.5806,1.72,1.81,1.66,-0.0369,1.013,1.65-1.85
-CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5423,0.5941,1.68,1.77,1.62,-0.0373,1.011,1.50-1.65
-CHI @ DAL,Max Christie 5+ pts + Isaac Okoro 5+ pa,2,0.6831,0.5259,1.9,2.0,1.82,-0.0444,0.999,1.65-1.85
-CHI @ DAL,DAL win + Patrick Williams 5+ pr,2,0.5343,0.5751,1.74,1.83,1.65,-0.0513,0.991,1.50-1.65
-LAL @ DEN,Nikola Jokic pr under 36.5 + Ziaire Williams 5+ pa,2,0.6151,0.4479,2.23,2.34,2.18,-0.0228,1.0,2.10-2.50
-LAL @ DEN,Nikola Jokic pr under 36.5 + Ziaire Williams 5+ pra,2,0.6512,0.4845,2.06,2.17,2.0,-0.0288,1.001,1.85-2.10
-LAL @ DEN,Nikola Jokic reb under 11.5 + Ziaire Williams 5+ pa,2,0.6223,0.4596,2.18,2.28,2.11,-0.0296,0.999,2.10-2.50
-LAL @ DEN,Nikola Jokic pra under 46.5 + Ziaire Williams 5+ pa,2,0.6274,0.4629,2.16,2.27,2.1,-0.0302,0.998,1.85-2.10
+CHI @ DAL,DAL win + Zaccharie Risacher 10+ pr,2,0.5201,0.5573,1.79,1.88,1.75,-0.0256,1.016,1.65-1.85
+CHI @ DAL,Isaac Okoro 9+ pts + Daniel Gafford 6+ reb,2,0.5148,0.4064,2.46,2.58,2.39,-0.0291,1.008,2.10-2.50
+CHI @ DAL,Zaccharie Risacher 11+ pts + Caleb Martin 5+ pa,2,0.5038,0.4449,2.25,2.36,2.18,-0.0308,1.006,2.10-2.50
+CHI @ DAL,Zaccharie Risacher 11+ pts + Isaac Okoro 10+ pra,2,0.4644,0.4061,2.46,2.59,2.39,-0.0309,1.003,2.10-2.50
+CHI @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5544,0.591,1.69,1.78,1.64,-0.0328,1.007,1.50-1.65
+CHI @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.5394,0.5828,1.72,1.8,1.66,-0.0332,1.011,1.65-1.85
+CHI @ DAL,DAL win + Daniel Gafford 6+ reb,2,0.4762,0.5067,1.97,2.07,1.9,-0.0367,1.002,1.85-2.10
+CHI @ DAL,Isaac Okoro 9+ pts + Patrick Williams 5+ pr,2,0.5791,0.4642,2.15,2.26,2.07,-0.0378,1.004,1.85-2.10
+CHI @ DAL,Isaac Okoro 9+ pts + Caleb Martin 5+ pa,2,0.5911,0.4675,2.14,2.25,2.06,-0.0385,0.998,1.85-2.10
+CHI @ DAL,DAL win + Daniel Gafford 15+ pra,2,0.5414,0.5929,1.69,1.77,1.62,-0.0392,1.009,1.50-1.65
+CHI @ DAL,DAL win + Zaccharie Risacher 5+ pa,2,0.5632,0.6152,1.63,1.71,1.56,-0.0431,1.004,1.50-1.65
+CHI @ DAL,Max Christie 5+ pts + Isaac Okoro 5+ pa,2,0.6598,0.5213,1.92,2.01,1.82,-0.0528,1.001,1.65-1.85
 LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 15+ pr,2,0.6315,0.4753,2.1,2.21,2.03,-0.0352,0.998,1.85-2.10
-LAL @ DEN,Jamal Murray pr under 28.5 + Ziaire Williams 5+ pa,2,0.5965,0.4456,2.24,2.36,2.16,-0.0361,0.997,2.10-2.50
-LAL @ DEN,Rui Hachimura ra under 6.5 + Ziaire Williams 5+ pra,2,0.6774,0.5374,1.86,1.95,1.76,-0.0519,1.0,1.65-1.85
-LAL @ DEN,Rui Hachimura ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.6632,0.5342,1.87,1.97,1.77,-0.0567,1.0,1.65-1.85
+LAL @ DEN,Nikola Jokic pr under 36.5 + Derrick Jones Jr. 5+ pr,2,0.635,0.4789,2.09,2.19,2.01,-0.037,0.997,1.85-2.10
+LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 6+ reb,2,0.6441,0.4898,2.04,2.14,1.96,-0.0383,0.998,1.85-2.10
+LAL @ DEN,Nikola Jokic pr under 36.5 + Walker Kessler 10+ pa,2,0.5774,0.4371,2.29,2.4,2.2,-0.039,0.996,2.10-2.50
+LAL @ DEN,Nikola Jokic reb under 11.5 + Walker Kessler 10+ pa,2,0.5867,0.4505,2.22,2.33,2.13,-0.0416,0.999,2.10-2.50
+LAL @ DEN,Nikola Jokic pr under 36.5 + Quentin Grimes 10+ pts,2,0.5826,0.4488,2.23,2.34,2.13,-0.0436,0.997,2.10-2.50
+LAL @ DEN,Rui Hachimura ra under 6.5 + Derrick Jones Jr. 5+ pr,2,0.6632,0.5333,1.87,1.97,1.77,-0.0562,1.0,1.65-1.85
 LAL @ DEN,Rui Hachimura ra under 6.5 + Walker Kessler 15+ pr,2,0.6571,0.5273,1.9,1.99,1.79,-0.0579,0.997,1.65-1.85
+LAL @ DEN,Rui Hachimura ra under 6.5 + Walker Kessler 6+ reb,2,0.6699,0.5431,1.84,1.93,1.73,-0.0614,0.997,1.65-1.85
