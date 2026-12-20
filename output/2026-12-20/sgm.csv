@@ -35,18 +35,18 @@ OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6931,0.5517,1.81,1.
 OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 5+ pa,2,0.7143,0.5722,1.75,1.84,1.65,-0.0571,1.001,1.50-1.65
 OKC @ ATL,Luguentz Dort 3pm under 2.5 + Onyeka Okongwu 4+ reb,2,0.6877,0.5775,1.73,1.82,1.6,-0.0731,1.002,1.50-1.65
 OKC @ ATL,Shai Gilgeous-Alexander 1+ stl + Corey Kispert 1+ 3pm,2,0.6996,0.593,1.69,1.77,1.56,-0.0732,1.003,1.50-1.65
-SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4924,0.4276,2.34,2.46,2.39,0.0204,1.042,2.10-2.50
-SAS @ NOP,Stephon Castle 17+ pts + SAS win,2,0.5319,0.4518,2.21,2.32,2.25,0.0165,1.033,2.10-2.50
-SAS @ NOP,Stephon Castle 23+ pr + SAS win,2,0.5098,0.44,2.27,2.39,2.3,0.0122,1.034,2.10-2.50
-SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pa,2,0.6201,0.4677,2.14,2.24,2.07,-0.0305,1.006,1.85-2.10
-SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 15+ pra,2,0.6337,0.4738,2.11,2.22,2.04,-0.0319,1.002,1.85-2.10
-SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pr,2,0.6402,0.4853,2.06,2.16,1.99,-0.0335,1.005,1.85-2.10
-SAS @ NOP,SAS win + Devin Vassell 15+ pra,2,0.637,0.6127,1.63,1.71,1.56,-0.0445,1.018,1.50-1.65
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 15+ pra,2,0.6715,0.5188,1.93,2.02,1.84,-0.0475,0.999,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pr,2,0.6776,0.5308,1.88,1.98,1.79,-0.0501,1.001,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Herbert Jones 5+ pra,2,0.6829,0.5324,1.88,1.97,1.78,-0.0502,0.999,1.65-1.85
-SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.634,0.6144,1.63,1.71,1.52,-0.0639,1.0,1.50-1.65
-SAS @ NOP,SAS win + Victor Wembanyama 10+ reb,2,0.6192,0.609,1.64,1.72,1.53,-0.0696,0.999,1.50-1.65
+SAS @ NOP,Stephon Castle 26+ pa + SAS win,2,0.4924,0.427,2.34,2.46,2.39,0.0189,1.042,2.10-2.50
+SAS @ NOP,Stephon Castle 17+ pts + SAS win,2,0.5319,0.4523,2.21,2.32,2.25,0.0177,1.033,2.10-2.50
+SAS @ NOP,Stephon Castle 32+ pra + SAS win,2,0.4741,0.416,2.4,2.52,2.44,0.0152,1.041,2.10-2.50
+SAS @ NOP,Victor Wembanyama 3+ ast + SAS win,2,0.5221,0.4696,2.13,2.24,2.08,-0.0217,1.016,1.85-2.10
+SAS @ NOP,Stephon Castle 17+ pts + Devin Vassell 10+ pa,2,0.6201,0.4683,2.14,2.24,2.07,-0.0293,1.006,1.85-2.10
+SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 15+ pra,2,0.6337,0.4744,2.11,2.21,2.04,-0.0307,1.002,1.85-2.10
+SAS @ NOP,SAS win + Devin Vassell 15+ pra,2,0.637,0.6126,1.63,1.71,1.56,-0.0443,1.018,1.50-1.65
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 15+ pra,2,0.6715,0.5214,1.92,2.01,1.82,-0.0494,0.999,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pa,2,0.6547,0.513,1.95,2.05,1.85,-0.0513,1.0,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pr,2,0.6776,0.5343,1.87,1.97,1.77,-0.0525,1.001,1.65-1.85
+SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.634,0.6171,1.62,1.7,1.51,-0.0652,1.0,1.50-1.65
+SAS @ NOP,SAS win + Victor Wembanyama 10+ reb,2,0.6192,0.6041,1.66,1.74,1.54,-0.0672,0.999,1.50-1.65
 DET @ BOS,Daniss Jenkins pa under 20.5 + BOS win,2,0.456,0.4199,2.38,2.5,2.4,0.0091,1.054,2.10-2.50
 DET @ BOS,Isaiah Joe pa under 17.5 + BOS win,2,0.4594,0.4252,2.35,2.47,2.36,0.0056,1.052,2.10-2.50
 DET @ BOS,Isaiah Joe pra under 20.5 + BOS win,2,0.4579,0.4194,2.38,2.5,2.39,0.0037,1.046,2.10-2.50
