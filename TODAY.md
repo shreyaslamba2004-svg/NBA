@@ -1,6 +1,6 @@
 # NBA model · Sun 20 Dec 2026 (US date)
 
-Updated **Mon 21 Dec, 08:28 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-20/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 21 Dec, 08:33 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-20/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -14,7 +14,9 @@ Updated **Mon 21 Dec, 08:28 AM** Sydney time. Decimal odds. Stakes are quarter-K
 
 DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Australian books are priced about 40 minutes before each tip. **A DraftKings bet is an early flag:** Aussie lines usually sit close, so check Sportsbet's line and price. **Min odds** is the break-even price on the Blend: any price at or above it is +EV, and the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) works out the stake at the price you actually find.
 
-_No bets clear the edge threshold right now._
+| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Shai Gilgeous-Alexander AST over 7.5 (8+) | OKC @ ATL | draftkings | 3.86 | 3.66 | 2.68 | 37.3% | 24.2% | 27.3% | +5.4% | +44.1% | 0.5% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -26,14 +28,14 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Aday Mara REB over 13.5 (14+) | OKC @ ATL | draftkings | 11.40 | 9.48 | 5.50 | 18.2% | 8.2% | 10.5% | +20.3% | +107.1% | 0.5% |
 | Corey Kispert REB over 7.5 (8+) | OKC @ ATL | draftkings | 15.60 | 13.26 | 7.97 | 12.6% | 6.0% | 7.5% | +17.6% | +95.9% | 0.3% |
 | Brayden Burries REB over 9.5 (10+) | GSW @ MIL | draftkings | 11.60 | 10.00 | 6.14 | 16.3% | 8.1% | 10.0% | +16.0% | +88.8% | 0.4% |
-| Zuby Ejiofor REB over 9.5 (10+) | OKC @ ATL | draftkings | 21.00 | 18.15 | 11.21 | 8.9% | 4.5% | 5.5% | +15.6% | +87.4% | 0.2% |
-| Zuby Ejiofor REB over 7.5 (8+) | OKC @ ATL | draftkings | 8.50 | 7.37 | 4.57 | 21.9% | 11.0% | 13.6% | +15.3% | +86.2% | 0.5% |
 | Victor Wembanyama AST over 5.5 (6+) | SAS @ NOP | draftkings | 10.40 | 9.03 | 5.60 | 17.9% | 9.0% | 11.1% | +15.2% | +85.7% | 0.4% |
 | Brayden Burries AST over 7.5 (8+) | GSW @ MIL | draftkings | 21.00 | 18.21 | 11.31 | 8.8% | 4.5% | 5.5% | +15.2% | +85.7% | 0.2% |
+| Zuby Ejiofor REB over 9.5 (10+) | OKC @ ATL | draftkings | 20.80 | 18.05 | 11.21 | 8.9% | 4.5% | 5.5% | +15.2% | +85.6% | 0.2% |
+| Zuby Ejiofor REB over 7.5 (8+) | OKC @ ATL | draftkings | 8.30 | 7.26 | 4.57 | 21.9% | 11.3% | 13.8% | +14.3% | +81.8% | 0.5% |
+| Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ ATL | draftkings | 10.20 | 8.96 | 5.68 | 17.6% | 9.2% | 11.2% | +13.8% | +79.7% | 0.4% |
 | Brayden Burries AST over 5.5 (6+) | GSW @ MIL | draftkings | 6.77 | 5.96 | 3.78 | 26.4% | 13.8% | 16.8% | +13.6% | +79.0% | 0.6% |
-| Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ ATL | draftkings | 9.90 | 8.80 | 5.68 | 17.6% | 9.4% | 11.4% | +12.6% | +74.4% | 0.4% |
+| Shai Gilgeous-Alexander AST over 11.5 (12+) | OKC @ ATL | draftkings | 25.00 | 22.27 | 14.47 | 6.9% | 3.7% | 4.5% | +12.2% | +72.8% | 0.1% |
 | Brayden Burries REB over 11.5 (12+) | GSW @ MIL | draftkings | 26.00 | 23.42 | 15.52 | 6.4% | 3.6% | 4.3% | +10.9% | +67.5% | 0.1% |
-| Shai Gilgeous-Alexander AST over 11.5 (12+) | OKC @ ATL | draftkings | 24.00 | 21.69 | 14.47 | 6.9% | 3.9% | 4.6% | +10.5% | +65.9% | 0.1% |
 | Darius Garland PTS over 34.5 (35+) | IND @ LAC | draftkings | 18.00 | 16.31 | 10.93 | 9.2% | 5.2% | 6.1% | +10.3% | +64.7% | 0.1% |
 | Kyle Kuzma AST over 5.5 (6+) | GSW @ MIL | draftkings | 14.20 | 12.90 | 8.67 | 11.5% | 6.6% | 7.8% | +10.1% | +63.8% | 0.2% |
 | Jeremiah Fears PA over 29.5 (30+) | SAS @ NOP | draftkings | 15.00 | 13.64 | 9.17 | 10.9% | 6.2% | 7.3% | +10.0% | +63.5% | 0.2% |
@@ -68,7 +70,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Zuby Ejiofor REB over 5.5 (6+) | OKC @ ATL | draftkings | 3.29 | 3.09 | 2.22 | 45.0% | 28.4% | 32.3% | +6.4% | +48.2% | 0.7% |
+| Zuby Ejiofor REB over 5.5 (6+) | OKC @ ATL | draftkings | 3.25 | 3.07 | 2.22 | 45.0% | 28.8% | 32.6% | +5.9% | +46.4% | 0.7% |
 | Victor Wembanyama AST over 3.5 (4+) | SAS @ NOP | draftkings | 2.90 | 2.76 | 2.04 | 49.1% | 32.2% | 36.2% | +5.0% | +42.4% | 0.7% |
 
 ## Projections
@@ -211,7 +213,7 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), CJ McCollum (ATL), Asa Newell (A
 | Jared McCain | 99% | 33.2<br><sub>33,34,30,29,31</sub> | 18.2<br><sub>21,20,17,16,23</sub> | 17.5 · –<br><sub>o 47% · u 53%</sub> | 3.1<br><sub>3,1,2,1,1</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 2.2<br><sub>3,1,3,1,5</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 2.7<br><sub>4,2,4,2,4</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.2 | 1.6 | 23.4 |
 | Isaiah Hartenstein | 67% | 30.3<br><sub>30,29,-,-,30</sub> | 9.9<br><sub>8,10,-,-,11</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 12.3<br><sub>13,12,-,-,5</sub> | 10.5<br><sub>o 55% · u 45%</sub> | 4.3<br><sub>0,2,-,-,4</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 0.1<br><sub>0,0,-,-,1</sub> |  | 1.2 | 0.8 | 2.2 | 26.4 |
 | Kenrich Williams | 99% | 30.3<br><sub>27,24,25,29,30</sub> | 11.8<br><sub>9,8,6,6,12</sub> | 10.5 · –<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>6,5,6,3,4</sub> | 4.5<br><sub>o 52% · u 48%</sub> | 2.4<br><sub>1,1,2,3,3</sub> |  | 1.7<br><sub>3,2,1,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.1 | 0.3 | 1.2 | 19.5 |
-| Aday Mara | 80% | 29.9<br><sub>26,25,33,31,26</sub> | 13.2<br><sub>14,10,17,21,6</sub> | 12.5 · –<br><sub>o 47% · u 53%</sub> | 10.3<br><sub>14,12,12,8,4</sub> | 7.5<br><sub>o 58% · u 42%</sub> | 2.9<br><sub>1,2,4,2,1</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.5 | 1.9 | 2.2 | 26.4 |
+| Aday Mara | 80% | 29.9<br><sub>26,25,33,31,26</sub> | 13.2<br><sub>14,10,17,21,6</sub> | 12.5 · –<br><sub>o 47% · u 53%</sub> | 10.3<br><sub>14,12,12,8,4</sub> | 7.5<br><sub>o 58% · u 42%</sub> | 2.9<br><sub>1,2,4,2,1</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.5 | 1.9 | 2.2 | 26.4 |
 | Bennett Stirtz | 99% | 27.8<br><sub>10,23,24,24,26</sub> | 11.4<br><sub>12,20,11,6,7</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 2.7<br><sub>1,3,3,3,3</sub> |  | 2.0<br><sub>0,1,1,4,0</sub> |  | 2.0<br><sub>4,3,3,2,1</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 1.0 | 0.2 | 0.9 | 16.1 |
 | Nikola Topic | 88% | 20.1<br><sub>-,1,9,14,22</sub> | 7.3<br><sub>-,0,4,6,15</sub> |  | 2.3<br><sub>-,0,1,3,2</sub> |  | 3.2<br><sub>-,1,0,2,1</sub> |  | 0.5<br><sub>-,0,0,0,1</sub> |  | 0.7 | 0.1 | 1.8 | 12.8 |
 | Nique Clifford | 88% | 17.8<br><sub>-,8,3,23,8</sub> | 5.7<br><sub>-,0,0,11,0</sub> |  | 2.9<br><sub>-,1,0,7,2</sub> |  | 1.2<br><sub>-,0,0,1,0</sub> |  | 0.5<br><sub>-,0,0,1,0</sub> |  | 0.7 | 0.2 | 0.8 | 9.8 |
