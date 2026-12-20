@@ -69,7 +69,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910150,HOU,905105837,Bruce Thornton,Out,GLeague-OnAssignment,0.0,,,
 401910150,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
 401910150,HOU,1627832,Fred VanVleet,,,1.0,,,
-401910151,MEM,905041935,Cameron Boozer,Doubtful,,0.2,Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.,,
+401910151,MEM,905041935,Cameron Boozer,Out,,0.0,Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.,,
 401910151,MEM,1642907,Cedric Coward,,,1.0,,,
 401910151,MEM,1641744,Zach Edey,,,1.0,,,
 401910151,MEM,203924,Jerami Grant,,,1.0,,,
