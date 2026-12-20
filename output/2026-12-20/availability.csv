@@ -37,20 +37,20 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910149,WAS,1629027,Trae Young,Starting,,1.0,,,1.0
 401910150,TOR,203937,Kyle Anderson,,,1.0,,,
 401910150,TOR,1630567,Scottie Barnes,Out,Injury/Illness-RightKneeStrain,0.0,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",,
-401910150,TOR,1629628,RJ Barrett,,,1.0,,,
+401910150,TOR,1629628,RJ Barrett,Starting,,1.0,,,1.0
 401910150,TOR,1642419,Jamison Battle,Available,Injury/Illness-LowBackTightness,1.0,,,
 401910150,TOR,904432586,Nate Bittle,,,1.0,,,
 401910150,TOR,904432737,Jaden Bradley,Out,GLeague-OnAssignment,0.0,,,
-401910150,TOR,905149115,Allen Graves,,,1.0,,,
+401910150,TOR,905149115,Allen Graves,Starting,,1.0,,,1.0
 401910150,TOR,1631218,Trayce Jackson-Davis,Out,Injury/Illness-LeftAnkleSprain,0.0,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,
 401910150,TOR,904279143,Tyreke Key,,,1.0,,,
 401910150,TOR,202695,Kawhi Leonard,Out,Injury/Illness-LeftKneeSurgery,0.0,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,
 401910150,TOR,1642918,Alijah Martin,,,1.0,,,
 401910150,TOR,1641755,Kevin McCullar Jr.,Day-To-Day,,0.7,,,
-401910150,TOR,1642867,Collin Murray-Boyles,,,1.0,,,
+401910150,TOR,1642867,Collin Murray-Boyles,Starting,,1.0,,,1.0
 401910150,TOR,1627751,Jakob Poeltl,Out,Injury/Illness-RightObliqueStrain,0.0,"Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",,
-401910150,TOR,1630193,Immanuel Quickley,,,1.0,,,
-401910150,TOR,1642347,Jamal Shead,Available,Injury/Illness-Illness,1.0,,,
+401910150,TOR,1630193,Immanuel Quickley,Starting,,1.0,,,1.0
+401910150,TOR,1642347,Jamal Shead,Starting,Injury/Illness-Illness,1.0,,,1.0
 401910150,TOR,1641869,Malachi Smith,,,1.0,,,
 401910150,TOR,1642266,Ja'Kobe Walter,,,1.0,,,
 401910150,HOU,203500,Steven Adams,Out,Injury/Illness-LowBackSpasms,0.0,Adams (back) won't play Sunday in Toronto.,,
@@ -58,18 +58,18 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910150,HOU,203991,Clint Capela,,,1.0,,,
 401910150,HOU,904683860,Quadir Copeland,Out,GLeague-Two-Way,0.0,,,
 401910150,HOU,1642384,Isaiah Crawford,,,1.0,,,
-401910150,HOU,201142,Kevin Durant,,,1.0,,,
+401910150,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
 401910150,HOU,1631106,Tari Eason,,,1.0,,,
 401910150,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,,,
-401910150,HOU,1630578,Alperen Sengun,,,1.0,,,
+401910150,HOU,1630578,Alperen Sengun,Starting,,1.0,,,1.0
 401910150,HOU,1642263,Reed Sheppard,,,1.0,,,
 401910150,HOU,203935,Marcus Smart,,,1.0,,,
-401910150,HOU,1631095,Jabari Smith Jr.,,,1.0,,,
+401910150,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
 401910150,HOU,1630256,Jae'Sean Tate,,,1.0,,,
-401910150,HOU,1641708,Amen Thompson,,,1.0,,,
+401910150,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
 401910150,HOU,905105837,Bruce Thornton,Out,GLeague-OnAssignment,0.0,,,
 401910150,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
-401910150,HOU,1627832,Fred VanVleet,,,1.0,,,
+401910150,HOU,1627832,Fred VanVleet,Starting,,1.0,,,1.0
 401910151,MEM,905041935,Cameron Boozer,Out,,0.0,Boozer (ankle) has been ruled out for Sunday's game against the Suns.,,
 401910151,MEM,1642907,Cedric Coward,,,1.0,,,
 401910151,MEM,1641744,Zach Edey,,,1.0,,,
@@ -92,7 +92,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910151,PHX,1626164,Devin Booker,,,1.0,,,
 401910151,PHX,1631123,Jamaree Bouyea,,,1.0,,,
 401910151,PHX,1628970,Miles Bridges,,,1.0,,,
-401910151,PHX,1628415,Dillon Brooks,Doubtful,Injury/Illness-LeftKneeSoreness,0.2,Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.,,
+401910151,PHX,1628415,Dillon Brooks,Out,Injury/Illness-LeftKneeSoreness,0.0,"Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",,
 401910151,PHX,1642346,Ryan Dunn,,,1.0,,,
 401910151,PHX,1642853,Rasheer Fleming,,,1.0,,,
 401910151,PHX,1631221,Collin Gillespie,Out,Injury/Illness-RightAnkleSprain,0.0,Gillespie (ankle) has been ruled out for Sunday's game against Memphis.,,

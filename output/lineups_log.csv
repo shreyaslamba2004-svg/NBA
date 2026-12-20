@@ -5048,3 +5048,6 @@ checked_utc,game,mins_to_tip,nba_id_found,source
 2026-12-20T19:57Z,WAS@BKN,3,False,espn
 2026-12-20T19:57Z,HOU@TOR,33,False,none
 2026-12-20T19:57Z,PHX@MEM,63,False,none
+2026-12-20T20:02Z,WAS@BKN,-2,False,espn
+2026-12-20T20:02Z,HOU@TOR,28,False,espn
+2026-12-20T20:02Z,PHX@MEM,58,False,none
