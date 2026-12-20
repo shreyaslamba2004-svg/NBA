@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-WAS @ BKN,Trae Young 17+ pts + Kyshawn George 15+ pa,2,0.4925,0.4089,2.45,2.57,2.45,0.0011,1.018,2.10-2.50
-WAS @ BKN,Trae Young 17+ pts + Anthony Davis 8+ reb,2,0.5132,0.4177,2.39,2.51,2.39,-0.0001,1.009,2.10-2.50
-WAS @ BKN,Mikel Brown Jr. pts under 17.5 + Trae Young 20+ pa,2,0.5822,0.4208,2.38,2.5,2.36,-0.0057,0.996,2.10-2.50
-WAS @ BKN,Mikel Brown Jr. pts under 17.5 + Kyshawn George 15+ pra,2,0.6517,0.4871,2.05,2.16,2.03,-0.0135,0.999,1.85-2.10
-WAS @ BKN,Anthony Davis 13+ ra + Trae Young 6+ ast,2,0.6426,0.4697,2.13,2.24,2.09,-0.0172,1.004,1.85-2.10
-WAS @ BKN,Mikel Brown Jr. pts under 17.5 + AJ Dybantsa 4+ reb,2,0.6313,0.4767,2.1,2.2,2.06,-0.0179,0.998,1.85-2.10
-WAS @ BKN,Anthony Davis 1+ blk + Kyshawn George 15+ pa,2,0.6905,0.5823,1.72,1.8,1.59,-0.0747,1.002,1.50-1.65
-WAS @ BKN,Trae Young 20+ pa + Anthony Davis 1+ blk + Kyshawn George 15+ pra,3,0.6753,0.5146,1.94,2.04,1.74,-0.103,1.005,1.65-1.85
-WAS @ BKN,Trae Young 20+ pa + Kyshawn George 15+ pa + AJ Dybantsa 4+ reb,3,0.6566,0.5138,1.95,2.04,1.74,-0.1069,1.01,1.65-1.85
-WAS @ BKN,Trae Young 20+ pa + Anthony Davis 1+ blk + AJ Dybantsa 4+ reb,3,0.6538,0.5033,1.99,2.09,1.77,-0.1074,1.003,1.65-1.85
-WAS @ BKN,Anthony Davis 8+ reb + Kyshawn George 15+ pa + Trae Young 15+ pa,3,0.7013,0.5538,1.81,1.9,1.6,-0.1126,1.007,1.50-1.65
-WAS @ BKN,Anthony Davis 1+ blk + Trae Young 6+ ast + Kyshawn George 15+ pra,3,0.7008,0.5487,1.82,1.91,1.61,-0.114,1.002,1.50-1.65
+WAS @ BKN,Trae Young 17+ pts + Kyshawn George 15+ pa,2,0.4925,0.4105,2.44,2.56,2.48,0.0161,1.018,2.10-2.50
+WAS @ BKN,Trae Young 17+ pts + Anthony Davis 8+ reb,2,0.5132,0.4264,2.35,2.46,2.37,0.0089,1.009,2.10-2.50
+WAS @ BKN,Trae Young 17+ pts + Anthony Davis 1+ blk,2,0.4867,0.4045,2.47,2.6,2.48,0.0033,1.004,2.10-2.50
+WAS @ BKN,Mikel Brown Jr. pts under 17.5 + Kyshawn George 15+ pra,2,0.6517,0.4866,2.05,2.16,2.03,-0.0118,0.999,1.85-2.10
+WAS @ BKN,Alex Sarr 10+ pts + Kyshawn George 10+ pa,2,0.5463,0.4675,2.14,2.25,2.08,-0.0253,1.004,1.85-2.10
+WAS @ BKN,Alex Sarr 10+ pts + Trae Young 15+ pa,2,0.5424,0.4663,2.14,2.25,2.08,-0.0279,1.003,1.85-2.10
+WAS @ BKN,Anthony Davis 1+ blk + Kyshawn George 15+ pa,2,0.6905,0.5805,1.72,1.81,1.6,-0.0737,1.002,1.50-1.65
+WAS @ BKN,Trae Young 20+ pa + Anthony Davis 8+ reb + Alex Sarr 10+ pr,3,0.6627,0.5037,1.99,2.08,1.79,-0.1007,1.007,1.65-1.85
+WAS @ BKN,Trae Young 20+ pa + Anthony Davis 1+ blk + Kyshawn George 15+ pra,3,0.6753,0.5153,1.94,2.04,1.74,-0.1034,1.005,1.65-1.85
+WAS @ BKN,Anthony Davis 8+ reb + Kyshawn George 15+ pa + Alex Sarr 10+ pr,3,0.6457,0.5019,1.99,2.09,1.78,-0.1073,1.007,1.65-1.85
+WAS @ BKN,Anthony Davis 1+ blk + Alex Sarr 10+ pr + Kyshawn George 15+ pra,3,0.7011,0.5511,1.81,1.91,1.61,-0.1155,1.002,1.50-1.65
+WAS @ BKN,Kyshawn George 15+ pa + Alex Sarr 10+ pr + Trae Young 15+ pa,3,0.714,0.5719,1.75,1.84,1.54,-0.1165,1.007,1.50-1.65
 HOU @ TOR,Jamal Shead 8+ pts + Jabari Smith Jr. 15+ pr,2,0.5656,0.4201,2.38,2.5,2.33,-0.0228,1.005,2.10-2.50
 HOU @ TOR,Ja'Kobe Walter 14+ pa + Jamal Shead 10+ pa,2,0.5226,0.3989,2.51,2.63,2.44,-0.0262,1.015,2.10-2.50
 HOU @ TOR,Jamal Shead 8+ pts + Reed Sheppard 5+ pr,2,0.5982,0.4483,2.23,2.34,2.17,-0.0277,1.003,2.10-2.50
@@ -23,29 +23,29 @@ HOU @ TOR,Jamal Shead 10+ pa + Jabari Smith Jr. 10+ pa + Reed Sheppard 5+ pr,3,0
 HOU @ TOR,Jamal Shead 5+ pr + Jabari Smith Jr. 15+ pr + Marcus Smart 5+ pr,3,0.7144,0.556,1.8,1.89,1.6,-0.1093,1.005,1.50-1.65
 HOU @ TOR,Jamal Shead 10+ pa + Reed Sheppard 5+ pr + Ja'Kobe Walter 1+ 3pm,3,0.7014,0.5473,1.83,1.92,1.63,-0.1094,1.006,1.50-1.65
 HOU @ TOR,Jamal Shead 10+ pa + Reed Sheppard 5+ pr + Marcus Smart 5+ pr,3,0.7049,0.5461,1.83,1.92,1.63,-0.1101,1.003,1.50-1.65
-PHX @ MEM,Oso Ighodaro 7+ ra + Jordan Goodwin 10+ pr,2,0.5583,0.4301,2.33,2.44,2.26,-0.0261,1.014,2.10-2.50
-PHX @ MEM,Oso Ighodaro 10+ pr + Jordan Goodwin 10+ pr,2,0.5451,0.4257,2.35,2.47,2.28,-0.0276,1.014,2.10-2.50
-PHX @ MEM,Oso Ighodaro 10+ pr + Dejounte Murray 10+ pts,2,0.5146,0.4075,2.45,2.58,2.38,-0.0308,1.016,2.10-2.50
-PHX @ MEM,Oso Ighodaro 7+ ra + Khaman Maluach 4+ reb,2,0.6289,0.478,2.09,2.2,2.03,-0.0316,1.004,1.85-2.10
-PHX @ MEM,Oso Ighodaro 10+ pr + Khaman Maluach 4+ reb,2,0.6138,0.473,2.11,2.22,2.04,-0.0335,1.004,1.85-2.10
-PHX @ MEM,Oso Ighodaro 7+ ra + Devin Booker 1+ 3pm,2,0.6084,0.4692,2.13,2.24,2.05,-0.0374,1.003,1.85-2.10
-PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 10+ pr,2,0.6215,0.5109,1.96,2.06,1.84,-0.0588,1.009,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7035,0.5706,1.75,1.84,1.65,-0.0595,1.003,1.50-1.65
-PHX @ MEM,Oso Ighodaro 4+ reb + Miles Bridges 4+ reb,2,0.6477,0.5279,1.89,1.99,1.78,-0.0618,1.003,1.65-1.85
-PHX @ MEM,Oso Ighodaro 4+ reb + Jordan Goodwin 1+ 3pm,2,0.6042,0.5053,1.98,2.08,1.85,-0.0662,1.006,1.65-1.85
-PHX @ MEM,Oso Ighodaro 5+ pr + Jordan Goodwin 10+ pr + Dejounte Murray 10+ pts,3,0.6219,0.5372,1.86,1.95,1.61,-0.1327,1.014,1.50-1.65
-PHX @ MEM,Oso Ighodaro 5+ pr + Miles Bridges 4+ reb + Dejounte Murray 10+ pts,3,0.6466,0.5538,1.81,1.9,1.56,-0.1375,1.005,1.50-1.65
+PHX @ MEM,Oso Ighodaro 7+ ra + Jordan Goodwin 10+ pr,2,0.5583,0.4252,2.35,2.47,2.3,-0.0235,1.014,2.10-2.50
+PHX @ MEM,Oso Ighodaro 12+ pra + Jordan Goodwin 10+ pr,2,0.578,0.4409,2.27,2.38,2.21,-0.0246,1.015,2.10-2.50
+PHX @ MEM,Oso Ighodaro 10+ pr + Jordan Goodwin 10+ pr,2,0.5451,0.4187,2.39,2.51,2.33,-0.0254,1.014,2.10-2.50
+PHX @ MEM,Oso Ighodaro 7+ ra + Khaman Maluach 10+ pr,2,0.625,0.4685,2.13,2.24,2.07,-0.028,1.004,1.85-2.10
+PHX @ MEM,Oso Ighodaro 12+ pra + Khaman Maluach 10+ pr,2,0.6469,0.4856,2.06,2.16,2.0,-0.0294,1.004,1.85-2.10
+PHX @ MEM,Oso Ighodaro 7+ ra + Khaman Maluach 4+ reb,2,0.6289,0.4739,2.11,2.22,2.05,-0.0299,1.004,1.85-2.10
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 10+ pr,2,0.6991,0.5585,1.79,1.88,1.69,-0.0542,1.003,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Khaman Maluach 4+ reb,2,0.7035,0.565,1.77,1.86,1.67,-0.056,1.003,1.65-1.85
+PHX @ MEM,Oso Ighodaro 4+ reb + Miles Bridges 4+ reb,2,0.6477,0.5249,1.91,2.0,1.79,-0.0595,1.003,1.65-1.85
+PHX @ MEM,Oso Ighodaro 5+ pr + Miles Bridges 4+ reb + Jordan Goodwin 10+ pr,3,0.6871,0.579,1.73,1.81,1.5,-0.1312,1.007,1.50-1.65
+PHX @ MEM,Oso Ighodaro 5+ pr + Jordan Goodwin 10+ pr + Dejounte Murray 10+ pts,3,0.6219,0.5379,1.86,1.95,1.61,-0.133,1.014,1.50-1.65
+PHX @ MEM,Khaman Maluach 10+ pr + Jordan Goodwin 10+ pr + Dejounte Murray 10+ pts,3,0.6144,0.5419,1.85,1.94,1.59,-0.1365,1.016,1.50-1.65
 UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.411,2.43,2.55,2.4,-0.0119,1.03,2.10-2.50
 UTA @ CLE,Donovan Mitchell 5+ ast + CLE win,2,0.4408,0.3947,2.53,2.66,2.47,-0.0235,1.031,2.10-2.50
-UTA @ CLE,game over 237.5 + Brice Sensabaugh 10+ pr,2,0.4427,0.3952,2.53,2.66,2.45,-0.0324,1.038,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 15+ pr + Brice Sensabaugh 10+ pra,2,0.5977,0.4633,2.16,2.27,2.07,-0.0427,1.003,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 15+ pr + Brice Sensabaugh 5+ pa,2,0.6524,0.5074,1.97,2.07,1.88,-0.0451,1.001,1.85-2.10
-UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pa,2,0.6116,0.4788,2.09,2.19,1.99,-0.0471,1.003,1.85-2.10
+UTA @ CLE,game over 237.5 + Brice Sensabaugh 10+ pr,2,0.4427,0.3991,2.51,2.63,2.42,-0.0356,1.038,2.10-2.50
+UTA @ CLE,Jusuf Nurkic 15+ pr + Brice Sensabaugh 10+ pra,2,0.5977,0.4628,2.16,2.27,2.07,-0.0437,1.003,1.85-2.10
+UTA @ CLE,Peyton Watson 15+ pra + Jusuf Nurkic 10+ pr,2,0.5931,0.4633,2.16,2.27,2.06,-0.0459,1.005,1.85-2.10
+UTA @ CLE,Jusuf Nurkic 15+ pr + Brice Sensabaugh 5+ pa,2,0.6524,0.5068,1.97,2.07,1.88,-0.0461,1.001,1.85-2.10
 UTA @ CLE,CLE win + Peyton Watson 10+ pra,2,0.6334,0.5903,1.69,1.78,1.6,-0.0569,1.008,1.50-1.65
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.6651,0.5253,1.9,2.0,1.79,-0.0575,0.997,1.65-1.85
+UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 10+ pr,2,0.6732,0.5378,1.86,1.95,1.75,-0.0576,1.001,1.65-1.85
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.531,1.88,1.98,1.76,-0.0634,1.0,1.65-1.85
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.5824,1.72,1.8,1.61,-0.0643,1.0,1.50-1.65
-UTA @ CLE,Sam Merrill 3pm under 2.5 + Jusuf Nurkic 15+ pra,2,0.6354,0.516,1.94,2.04,1.81,-0.0644,0.999,1.65-1.85
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.584,1.71,1.8,1.6,-0.0684,1.0,1.50-1.65
 SAC @ MIA,SAC +13.5 + De'Andre Hunter 15+ pr,2,0.3659,0.3912,2.56,2.68,2.49,-0.0241,1.042,2.10-2.50
 SAC @ MIA,Bam Adebayo 32+ pra + MIA win,2,0.52,0.4381,2.28,2.4,2.21,-0.0322,1.02,2.10-2.50
