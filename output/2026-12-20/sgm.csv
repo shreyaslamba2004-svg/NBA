@@ -2,9 +2,9 @@ matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,
 UTA @ CLE,Peyton Watson 15+ pra + CLE win,2,0.4716,0.4105,2.44,2.56,2.41,-0.0097,1.03,2.10-2.50
 UTA @ CLE,Donovan Mitchell 5+ ast + CLE win,2,0.4408,0.3952,2.53,2.66,2.47,-0.0221,1.031,2.10-2.50
 UTA @ CLE,Jusuf Nurkic 16+ pr + Peyton Watson 10+ pra,2,0.561,0.4189,2.39,2.51,2.31,-0.034,1.002,2.10-2.50
+UTA @ CLE,Peyton Watson 14+ pr + Brice Sensabaugh 5+ pa,2,0.586,0.4662,2.14,2.25,2.05,-0.0444,1.004,1.85-2.10
 UTA @ CLE,Jusuf Nurkic 16+ pr + Brice Sensabaugh 5+ pa,2,0.6007,0.4635,2.16,2.27,2.06,-0.0455,1.001,1.85-2.10
 UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pa,2,0.6116,0.4775,2.09,2.2,2.0,-0.0463,1.003,1.85-2.10
-UTA @ CLE,Peyton Watson 12+ pa + Brice Sensabaugh 5+ pa,2,0.5908,0.4654,2.15,2.26,2.04,-0.0504,1.002,1.85-2.10
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.6651,0.5196,1.92,2.02,1.82,-0.0538,0.997,1.65-1.85
 UTA @ CLE,CLE win + Peyton Watson 10+ pra,2,0.6334,0.5892,1.7,1.78,1.6,-0.0564,1.008,1.50-1.65
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 10+ pra,2,0.6541,0.5261,1.9,2.0,1.79,-0.0603,1.0,1.65-1.85
@@ -13,16 +13,16 @@ UTA @ CLE,Sam Merrill 3pm under 2.5 + Brice Sensabaugh 5+ pa,2,0.7151,0.5773,1.7
 UTA @ CLE,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7085,0.5807,1.72,1.81,1.61,-0.0664,1.0,1.50-1.65
 SAC @ MIA,Bam Adebayo 32+ pra + MIA win,2,0.52,0.4384,2.28,2.39,2.21,-0.0315,1.02,2.10-2.50
 SAC @ MIA,Bam Adebayo 9+ reb + MIA win,2,0.5124,0.4143,2.41,2.53,2.33,-0.0359,0.999,2.10-2.50
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Bam Adebayo 8+ reb,2,0.5277,0.3998,2.5,2.63,2.41,-0.0372,1.003,2.10-2.50
+SAC @ MIA,Bobby Portis 3pm under 1.5 + Bam Adebayo 8+ reb,2,0.5277,0.4003,2.5,2.62,2.4,-0.0378,1.003,2.10-2.50
 SAC @ MIA,Bam Adebayo 12+ ra + MIA win,2,0.5667,0.4688,2.13,2.24,2.05,-0.038,1.005,1.85-2.10
 SAC @ MIA,Domantas Sabonis 25+ pr + De'Andre Hunter 10+ pr,2,0.5747,0.4653,2.15,2.26,2.04,-0.053,1.003,1.85-2.10
 SAC @ MIA,Domantas Sabonis 16+ ra + MIA win,2,0.5438,0.4531,2.21,2.32,2.09,-0.0537,0.991,1.85-2.10
-SAC @ MIA,Bobby Portis 3pm under 1.5 + MIA win,2,0.6499,0.5426,1.84,1.94,1.74,-0.0543,0.992,1.65-1.85
+SAC @ MIA,Bobby Portis 3pm under 1.5 + MIA win,2,0.6499,0.5433,1.84,1.93,1.74,-0.0549,0.992,1.65-1.85
 SAC @ MIA,Klay Thompson 3pm under 3.5 + De'Andre Hunter 10+ pr,2,0.662,0.5337,1.87,1.97,1.76,-0.0591,1.002,1.65-1.85
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Domantas Sabonis 8+ reb,2,0.6772,0.5432,1.84,1.93,1.73,-0.0608,0.998,1.65-1.85
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Domantas Sabonis 15+ pr,2,0.7135,0.576,1.74,1.82,1.63,-0.0627,0.999,1.50-1.65
-SAC @ MIA,Bobby Portis 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7261,0.5881,1.7,1.79,1.59,-0.064,0.998,1.50-1.65
-SAC @ MIA,Bobby Portis 3pm under 1.5 + Maxime Raynaud 5+ pr,2,0.7189,0.5904,1.69,1.78,1.58,-0.0696,0.997,1.50-1.65
+SAC @ MIA,Klay Thompson 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.6482,0.5209,1.92,2.02,1.8,-0.0611,0.999,1.65-1.85
+SAC @ MIA,Bobby Portis 3pm under 1.5 + Domantas Sabonis 15+ pr,2,0.7135,0.5766,1.73,1.82,1.62,-0.0632,0.999,1.50-1.65
+SAC @ MIA,Bobby Portis 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.7261,0.5888,1.7,1.78,1.59,-0.0645,0.998,1.50-1.65
+SAC @ MIA,Bobby Portis 3pm under 1.5 + Maxime Raynaud 5+ pr,2,0.7189,0.5911,1.69,1.78,1.57,-0.0701,0.997,1.50-1.65
 OKC @ ATL,Corey Kispert 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5682,0.4071,2.46,2.58,2.43,-0.0127,1.003,2.10-2.50
 OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pr,2,0.6014,0.4336,2.31,2.42,2.27,-0.0157,1.002,2.10-2.50
 OKC @ ATL,Corey Kispert 4+ reb + Dyson Daniels 15+ pr,2,0.5496,0.3995,2.5,2.63,2.46,-0.0157,1.004,2.10-2.50
