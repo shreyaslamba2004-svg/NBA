@@ -433,3 +433,7 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910142,2026-12-18,MIN,LAL,DraftKings,-1.5,225.5,-109.0,-110.0,-114,-104,-104.0,-116.0,-1.5,224.5,"Curtis Blair, Dedric Taylor, Intae Hwang"
 401910143,2026-12-18,NOP,SAC,DraftKings,-8.5,232.5,-115.0,-106.0,-308,250,-105.0,-115.0,-8.5,232.5,"CJ Washington, Kevin Scott, Nate Cearley"
 401910144,2026-12-18,SAS,CHI,DraftKings,-12.5,224.5,-108.0,-112.0,-598,444,-115.0,-105.0,-13.5,225.5,"Eric Dalen, Rodney Mott, J.B. DeRosa"
+401910145,2026-12-19,CHA,POR,Draft Kings,3.5,213.5,-109.0,-111.0,141,-168,-109.0,-111.0,4.5,209.5,"James Capers, Tyler Ricks, Brandon Schwab"
+401910146,2026-12-19,ATL,ORL,Draft Kings,-3.5,218.5,-115.0,-105.0,-155,130,-111.0,-109.0,-4.5,219.5,"Zach Zarba, Mark Lindsay, Scott Twardoski"
+401910147,2026-12-19,DAL,CHI,Draft Kings,-5.5,227.5,-105.0,-115.0,-215,179,-113.0,-107.0,-6.5,228.5,"Brent Barnaky, Marc Davis, Agon Abazi"
+401910148,2026-12-19,DEN,LAL,Draft Kings,-6.5,233.5,-108.0,-112.0,-249,205,-115.0,-105.0,-2.5,231.5,"Josh Tiven, Eric Dalen, Chelisa Painter"
