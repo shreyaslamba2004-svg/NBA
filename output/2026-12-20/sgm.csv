@@ -1,28 +1,26 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-UTA @ CLE,Peyton Watson 10+ pts + Jusuf Nurkic 6+ reb,2,0.5245,0.4169,2.4,2.52,2.38,-0.0094,1.003,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 7+ pts + Brice Sensabaugh 5+ pr,2,0.6768,0.5118,1.95,2.05,1.93,-0.0123,1.003,1.85-2.10
-UTA @ CLE,Peyton Watson 10+ pts + Sam Merrill 10+ pra,2,0.5139,0.4199,2.38,2.5,2.35,-0.0126,1.009,2.10-2.50
-UTA @ CLE,Jusuf Nurkic 7+ pts + Jaren Jackson Jr. 10+ pa,2,0.5778,0.4471,2.24,2.35,2.21,-0.0133,1.01,2.10-2.50
-UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pr,2,0.5917,0.4773,2.09,2.2,2.06,-0.019,0.999,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 7+ pts + Donovan Mitchell 1+ 3pm,2,0.6583,0.5056,1.98,2.08,1.94,-0.0199,1.0,1.85-2.10
-UTA @ CLE,Jusuf Nurkic 6+ reb + Brice Sensabaugh 5+ pr + Sam Merrill 10+ pra,3,0.6999,0.5667,1.76,1.85,1.54,-0.1256,1.0,1.50-1.65
-UTA @ CLE,Jusuf Nurkic 6+ reb + Brice Sensabaugh 5+ pr + Ace Bailey 1+ 3pm,3,0.7038,0.5666,1.76,1.85,1.54,-0.126,0.998,1.50-1.65
-UTA @ CLE,Jusuf Nurkic 6+ reb + Brice Sensabaugh 5+ pr + Jaren Jackson Jr. 10+ pa,3,0.6929,0.5668,1.76,1.85,1.54,-0.126,1.003,1.50-1.65
-UTA @ CLE,Jusuf Nurkic 6+ reb + Ace Bailey 1+ 3pm + Brice Sensabaugh 1+ 3pm,3,0.6174,0.5052,1.98,2.08,1.73,-0.1261,1.003,1.65-1.85
-UTA @ CLE,Jusuf Nurkic 6+ reb + Ace Bailey 1+ 3pm + Jaren Jackson Jr. 10+ pa,3,0.6,0.4943,2.02,2.12,1.76,-0.1281,1.003,1.65-1.85
-UTA @ CLE,Jusuf Nurkic 6+ reb + Brice Sensabaugh 1+ 3pm + Jaren Jackson Jr. 10+ pa,3,0.6061,0.5039,1.98,2.08,1.73,-0.1286,1.006,1.65-1.85
-SAC @ MIA,Bam Adebayo 31+ pra + MIA win,2,0.5316,0.4507,2.22,2.33,2.19,-0.0131,1.028,2.10-2.50
-SAC @ MIA,Precious Achiuwa 11+ pts + De'Andre Hunter 15+ pra,2,0.5102,0.4177,2.39,2.51,2.35,-0.0175,1.008,2.10-2.50
-SAC @ MIA,Bam Adebayo 28+ pr + MIA win,2,0.5057,0.435,2.3,2.41,2.25,-0.0216,1.027,2.10-2.50
-SAC @ MIA,Precious Achiuwa 11+ pts + De'Andre Hunter 10+ pr,2,0.5562,0.4689,2.13,2.24,2.06,-0.0324,1.003,1.85-2.10
-SAC @ MIA,Bam Adebayo 12+ ra + Davion Mitchell 10+ pr,2,0.5992,0.462,2.16,2.27,2.09,-0.0352,1.007,1.85-2.10
-SAC @ MIA,Bam Adebayo 12+ ra + Domantas Sabonis 15+ pr,2,0.6176,0.4745,2.11,2.21,2.02,-0.0397,1.001,1.85-2.10
-SAC @ MIA,Klay Thompson 3pm under 3.5 + Domantas Sabonis 15+ pr,2,0.647,0.5203,1.92,2.02,1.81,-0.06,1.0,1.65-1.85
-SAC @ MIA,Klay Thompson 3pm under 3.5 + De'Andre Hunter 10+ pr,2,0.6586,0.5304,1.89,1.98,1.77,-0.0607,1.0,1.65-1.85
-SAC @ MIA,De'Andre Hunter 15+ pra + Bam Adebayo 25+ pra,2,0.732,0.6103,1.64,1.72,1.52,-0.0732,1.0,1.50-1.65
-SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Davion Mitchell 20+ pra,3,0.5924,0.504,1.98,2.08,1.83,-0.0761,1.036,1.65-1.85
-SAC @ MIA,De'Andre Hunter 15+ pra + Davion Mitchell 20+ pra,2,0.7144,0.6071,1.65,1.73,1.52,-0.0765,1.003,1.50-1.65
-SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Davion Mitchell 10+ pr,3,0.657,0.5631,1.78,1.86,1.62,-0.0904,1.023,1.50-1.65
+UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 5+ pr,2,0.6212,0.4851,2.06,2.16,2.06,-0.003,1.002,1.85-2.10
+UTA @ CLE,Peyton Watson 10+ pts + Jusuf Nurkic 6+ reb,2,0.5273,0.4196,2.38,2.5,2.38,-0.0031,1.009,2.10-2.50
+UTA @ CLE,Peyton Watson 10+ pts + Ace Bailey 1+ 3pm,2,0.5359,0.4219,2.37,2.49,2.35,-0.0081,1.0,2.10-2.50
+UTA @ CLE,Peyton Watson 10+ pts + Brice Sensabaugh 1+ 3pm,2,0.5415,0.4293,2.33,2.45,2.3,-0.0105,1.0,2.10-2.50
+UTA @ CLE,Peyton Watson 10+ pts + Ace Bailey 10+ pr,2,0.5848,0.4721,2.12,2.22,2.09,-0.0116,1.005,1.85-2.10
+UTA @ CLE,Peyton Watson 10+ pts + Donovan Mitchell 1+ 3pm,2,0.6032,0.4785,2.09,2.19,2.06,-0.0122,0.998,1.85-2.10
+UTA @ CLE,Ace Bailey 1+ 3pm + Brice Sensabaugh 1+ 3pm + Jusuf Nurkic 6+ reb,3,0.598,0.5026,1.99,2.09,1.73,-0.1306,1.007,1.65-1.85
+UTA @ CLE,Brice Sensabaugh 5+ pr + Ace Bailey 1+ 3pm + Jusuf Nurkic 6+ reb,3,0.6804,0.5632,1.78,1.86,1.54,-0.1313,1.001,1.50-1.65
+UTA @ CLE,Ace Bailey 1+ 3pm + Brice Sensabaugh 1+ 3pm + Donovan Mitchell 1+ 3pm,3,0.6869,0.5755,1.74,1.82,1.5,-0.135,1.001,1.50-1.65
+UTA @ CLE,Ace Bailey 1+ 3pm + Brice Sensabaugh 1+ 3pm + Keyonte George 1+ 3pm,3,0.6485,0.5533,1.81,1.9,1.56,-0.1364,1.006,1.50-1.65
+SAC @ MIA,Ryan Conwell 9+ pts + MIA win,2,0.5063,0.4251,2.35,2.47,2.36,0.004,1.018,2.10-2.50
+SAC @ MIA,Bam Adebayo 31+ pra + MIA win,2,0.5648,0.4566,2.19,2.3,2.19,-0.0001,1.022,2.10-2.50
+SAC @ MIA,Bam Adebayo 12+ ra + MIA win,2,0.5778,0.4585,2.18,2.29,2.16,-0.0085,1.006,2.10-2.50
+SAC @ MIA,Bam Adebayo 12+ ra + Domantas Sabonis 15+ pr,2,0.6467,0.4808,2.08,2.18,2.02,-0.027,1.001,1.85-2.10
+SAC @ MIA,Bam Adebayo 12+ ra + De'Andre Hunter 10+ pr,2,0.6566,0.49,2.04,2.14,1.98,-0.028,1.001,1.85-2.10
+SAC @ MIA,Bam Adebayo 31+ pra + Domantas Sabonis 15+ pr,2,0.622,0.4711,2.12,2.23,2.05,-0.0345,1.001,1.85-2.10
+SAC @ MIA,MIA win + Bam Adebayo 25+ pra + De'Andre Hunter 15+ pra,3,0.646,0.5207,1.92,2.02,1.75,-0.0891,1.003,1.65-1.85
+SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Domantas Sabonis 8+ reb,3,0.6601,0.5491,1.82,1.91,1.65,-0.0936,1.009,1.65-1.85
+SAC @ MIA,MIA win + Bam Adebayo 25+ pra + Domantas Sabonis 15+ pr,3,0.6927,0.5774,1.73,1.82,1.57,-0.0961,1.007,1.50-1.65
+SAC @ MIA,MIA win + Bam Adebayo 25+ pra + De'Andre Hunter 10+ pa,3,0.6621,0.5472,1.83,1.92,1.65,-0.0966,1.003,1.65-1.85
+SAC @ MIA,MIA win + Bam Adebayo 25+ pra + De'Andre Hunter 10+ pr,3,0.7033,0.5884,1.7,1.78,1.53,-0.0972,1.007,1.50-1.65
+SAC @ MIA,MIA win + De'Andre Hunter 15+ pra + Bam Adebayo 6+ reb,3,0.6659,0.5459,1.83,1.92,1.64,-0.1052,0.991,1.50-1.65
 OKC @ ATL,Corey Kispert 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5814,0.4122,2.43,2.55,2.4,-0.0088,1.002,2.10-2.50
 OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 15+ pr,2,0.6082,0.4343,2.3,2.42,2.28,-0.0119,1.002,2.10-2.50
 OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.5894,0.425,2.35,2.47,2.32,-0.0126,1.004,2.10-2.50
@@ -71,15 +69,15 @@ GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 1+ 3pm,3,0.6
 GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Ryan Rollins 15+ pra,3,0.6771,0.5251,1.9,2.0,1.7,-0.1068,1.006,1.65-1.85
 GSW @ MIL,Brayden Burries 4+ reb + Kyle Kuzma 1+ 3pm + Kel'el Ware 15+ pra,3,0.6928,0.5419,1.85,1.94,1.64,-0.1118,1.003,1.50-1.65
 GSW @ MIL,Brayden Burries 4+ reb + Brandin Podziemski 15+ pr + Ryan Rollins 1+ 3pm,3,0.6728,0.5396,1.85,1.95,1.63,-0.1214,1.001,1.50-1.65
+IND @ LAC,game over 224.5 + Keaton Wagler 15+ pra,2,0.3976,0.4075,2.45,2.58,2.42,-0.014,1.062,2.10-2.50
+IND @ LAC,game over 224.5 + Max Strus 10+ pr,2,0.3935,0.4105,2.44,2.56,2.37,-0.0272,1.054,2.10-2.50
 IND @ LAC,Brook Lopez 1+ blk + IND win,2,0.3701,0.3917,2.55,2.68,2.46,-0.0353,1.001,2.10-2.50
 IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 10+ pts,2,0.7185,0.551,1.81,1.91,1.73,-0.0444,0.997,1.65-1.85
 IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.7016,0.5444,1.84,1.93,1.75,-0.0479,0.998,1.65-1.85
 IND @ LAC,Max Strus 3pm under 2.5 + Andrew Nembhard 15+ pra,2,0.7026,0.5509,1.82,1.91,1.73,-0.0485,1.0,1.65-1.85
 IND @ LAC,Max Strus 3pm under 2.5 + Keaton Wagler 15+ pra,2,0.6082,0.4676,2.14,2.25,2.03,-0.0491,0.993,1.85-2.10
 IND @ LAC,Max Strus 3pm under 2.5 + Obi Toppin 10+ pra,2,0.6351,0.5028,1.99,2.09,1.88,-0.0535,0.998,1.85-2.10
-IND @ LAC,Darius Garland 27+ pa + Max Strus 10+ pr,2,0.4752,0.4008,2.5,2.62,2.36,-0.0547,1.018,2.10-2.50
-IND @ LAC,Brook Lopez 16+ pr + Keaton Wagler 15+ pra,2,0.4922,0.3972,2.52,2.64,2.38,-0.0561,1.005,2.10-2.50
-IND @ LAC,Brook Lopez 16+ pr + Darius Garland 10+ pts,2,0.5775,0.4649,2.15,2.26,2.03,-0.0579,1.002,1.85-2.10
+IND @ LAC,game over 224.5 + Andrew Nembhard 15+ pra,2,0.4395,0.4594,2.18,2.29,2.06,-0.0558,1.024,1.85-2.10
 IND @ LAC,IND win + Andrew Nembhard 15+ pra,2,0.4913,0.5805,1.72,1.81,1.62,-0.0586,1.015,1.50-1.65
 IND @ LAC,IND win + Kelly Oubre Jr. 10+ pra,2,0.4909,0.5829,1.72,1.8,1.61,-0.0613,1.014,1.50-1.65
 IND @ LAC,IND win + Obi Toppin 5+ pa,2,0.4898,0.5778,1.73,1.82,1.62,-0.0641,1.009,1.50-1.65
