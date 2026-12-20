@@ -1,6 +1,6 @@
 # NBA model · Sun 20 Dec 2026 (US date)
 
-Updated **Mon 21 Dec, 09:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-20/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 21 Dec, 09:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-20/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -16,7 +16,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Bam Adebayo PTS over 19.5 (20+) | SAC @ MIA | draftkings | 2.10 | 1.98 | 1.94 | 51.4% | 50.3% | 50.5% | +6.2% | +8.0% | 1.4% |
+| Bam Adebayo PTS over 19.5 (20+) | SAC @ MIA | draftkings | 2.09 | 1.98 | 1.94 | 51.4% | 50.3% | 50.5% | +5.7% | +7.5% | 1.3% |
 | Onyeka Okongwu REB over 9.5 (10+) | OKC @ ATL | draftkings | 3.56 | 3.37 | 2.46 | 40.6% | 26.2% | 29.6% | +5.5% | +44.6% | 0.5% |
 | Shai Gilgeous-Alexander AST over 7.5 (8+) | OKC @ ATL | draftkings | 3.68 | 3.50 | 2.57 | 38.9% | 25.4% | 28.6% | +5.2% | +43.2% | 0.5% |
 
@@ -28,29 +28,29 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Corey Kispert REB over 7.5 (8+) | OKC @ ATL | draftkings | 16.00 | 13.59 | 8.16 | 12.3% | 5.8% | 7.4% | +17.7% | +96.2% | 0.3% |
 | Aday Mara REB over 15.5 (16+) | OKC @ ATL | draftkings | 18.80 | 16.00 | 9.63 | 10.4% | 5.0% | 6.2% | +17.5% | +95.2% | 0.2% |
-| Bam Adebayo PRA over 44.5 (45+) | SAC @ MIA | draftkings | 12.20 | 10.54 | 6.48 | 15.4% | 7.7% | 9.5% | +15.8% | +88.2% | 0.4% |
 | Zuby Ejiofor REB over 9.5 (10+) | OKC @ ATL | draftkings | 21.00 | 18.15 | 11.19 | 8.9% | 4.5% | 5.5% | +15.7% | +87.6% | 0.2% |
 | Brayden Burries AST over 7.5 (8+) | GSW @ MIL | draftkings | 21.00 | 18.21 | 11.31 | 8.8% | 4.5% | 5.5% | +15.2% | +85.7% | 0.2% |
+| Bam Adebayo PRA over 44.5 (45+) | SAC @ MIA | draftkings | 12.00 | 10.43 | 6.48 | 15.4% | 7.8% | 9.6% | +15.1% | +85.2% | 0.3% |
 | Zuby Ejiofor REB over 7.5 (8+) | OKC @ ATL | draftkings | 8.50 | 7.40 | 4.61 | 21.7% | 11.0% | 13.5% | +14.9% | +84.5% | 0.5% |
+| Bam Adebayo PRA over 49.5 (50+) | SAC @ MIA | draftkings | 23.00 | 20.04 | 12.51 | 8.0% | 4.1% | 5.0% | +14.8% | +83.9% | 0.2% |
+| Bam Adebayo REB over 13.5 (14+) | SAC @ MIA | draftkings | 12.20 | 10.66 | 6.69 | 14.9% | 7.7% | 9.4% | +14.4% | +82.3% | 0.3% |
 | Brayden Burries REB over 9.5 (10+) | GSW @ MIL | draftkings | 11.20 | 9.78 | 6.14 | 16.3% | 8.3% | 10.2% | +14.4% | +82.3% | 0.4% |
 | Aday Mara REB over 13.5 (14+) | OKC @ ATL | draftkings | 8.80 | 7.73 | 4.90 | 20.4% | 10.6% | 12.9% | +13.8% | +79.8% | 0.4% |
 | Onyeka Okongwu REB over 13.5 (14+) | OKC @ ATL | draftkings | 17.40 | 15.29 | 9.69 | 10.3% | 5.4% | 6.5% | +13.8% | +79.6% | 0.2% |
 | Brayden Burries AST over 5.5 (6+) | GSW @ MIL | draftkings | 6.77 | 5.96 | 3.78 | 26.4% | 13.8% | 16.8% | +13.6% | +79.0% | 0.6% |
 | Shai Gilgeous-Alexander AST over 11.5 (12+) | OKC @ ATL | draftkings | 24.00 | 21.23 | 13.61 | 7.3% | 3.9% | 4.7% | +13.0% | +76.3% | 0.1% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ ATL | draftkings | 9.60 | 8.50 | 5.45 | 18.4% | 9.7% | 11.8% | +13.0% | +76.2% | 0.4% |
-| Bam Adebayo PRA over 49.5 (50+) | SAC @ MIA | draftkings | 22.00 | 19.49 | 12.51 | 8.0% | 4.2% | 5.1% | +12.9% | +75.9% | 0.1% |
 | Zion Williamson PA over 39.5 (40+) | SAS @ NOP | draftkings | 16.20 | 14.35 | 9.22 | 10.8% | 5.8% | 7.0% | +12.9% | +75.7% | 0.2% |
-| Bam Adebayo REB over 13.5 (14+) | SAC @ MIA | draftkings | 11.60 | 10.33 | 6.69 | 14.9% | 8.1% | 9.7% | +12.3% | +73.4% | 0.3% |
 | Onyeka Okongwu REB over 11.5 (12+) | OKC @ ATL | draftkings | 7.70 | 6.92 | 4.55 | 22.0% | 12.1% | 14.5% | +11.4% | +69.4% | 0.4% |
 | Jeremiah Fears PRA over 34.5 (35+) | SAS @ NOP | draftkings | 12.20 | 11.01 | 7.32 | 13.7% | 7.7% | 9.1% | +10.7% | +66.7% | 0.2% |
-| Bam Adebayo PR over 44.5 (45+) | SAC @ MIA | draftkings | 19.80 | 17.89 | 11.89 | 8.4% | 4.7% | 5.6% | +10.7% | +66.5% | 0.1% |
-| Bam Adebayo PA over 34.5 (35+) | SAC @ MIA | draftkings | 12.40 | 11.21 | 7.47 | 13.4% | 7.5% | 8.9% | +10.6% | +66.1% | 0.2% |
 | Zion Williamson PTS over 39.5 (40+) | SAS @ NOP | draftkings | 29.00 | 26.25 | 17.55 | 5.7% | 3.2% | 3.8% | +10.4% | +65.2% | 0.1% |
+| Davion Mitchell AST over 13.5 (14+) | SAC @ MIA | draftkings | 15.60 | 14.14 | 9.46 | 10.6% | 6.0% | 7.1% | +10.3% | +65.0% | 0.2% |
 | Jeremiah Fears PA over 29.5 (30+) | SAS @ NOP | draftkings | 13.20 | 11.98 | 8.02 | 12.5% | 7.1% | 8.3% | +10.2% | +64.6% | 0.2% |
-| Bam Adebayo PR over 39.5 (40+) | SAC @ MIA | draftkings | 9.80 | 8.89 | 5.96 | 16.8% | 9.5% | 11.2% | +10.2% | +64.4% | 0.3% |
 | Jusuf Nurkic REB over 15.5 (16+) | UTA @ CLE | draftkings | 16.60 | 15.08 | 10.15 | 9.9% | 5.6% | 6.6% | +10.0% | +63.6% | 0.2% |
 | Jusuf Nurkic REB over 13.5 (14+) | UTA @ CLE | draftkings | 8.60 | 7.82 | 5.27 | 19.0% | 10.9% | 12.8% | +9.9% | +63.2% | 0.3% |
 | Pascal Siakam AST over 7.5 (8+) | IND @ LAC | draftkings | 20.20 | 18.45 | 12.49 | 8.0% | 4.6% | 5.4% | +9.6% | +61.7% | 0.1% |
+| Brayden Burries REB over 11.5 (12+) | GSW @ MIL | draftkings | 25.00 | 22.83 | 15.52 | 6.4% | 3.7% | 4.4% | +9.4% | +61.1% | 0.1% |
+| Brayden Burries REB over 7.5 (8+) | GSW @ MIL | draftkings | 4.50 | 4.12 | 2.81 | 35.6% | 20.8% | 24.3% | +9.2% | +60.3% | 0.7% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -58,7 +58,7 @@ Bets that pass the best-bets rules but that Sportsbet doesn't list as far as we 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Bam Adebayo REB over 10.5 (11+) | SAC @ MIA | draftkings | 3.78 | 3.57 | 2.60 | 38.5% | 24.7% | 28.0% | +5.8% | +45.6% | 0.5% |
+| Bam Adebayo REB over 10.5 (11+) | SAC @ MIA | draftkings | 3.75 | 3.55 | 2.60 | 38.5% | 24.9% | 28.1% | +5.5% | +44.4% | 0.5% |
 
 ## Check news first
 
@@ -77,7 +77,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | UTA @ CLE | Mon 21 Dec 10:00 | 115.5–122.9 | UTA 30% | 3.34 / 1.43 | CLE -7.5 | 238.5 | CLE -8.5 covers 47%; o237.5 52% |
-| SAC @ MIA | Mon 21 Dec 10:00 | 109.1–123.5 | SAC 16% | 6.44 / 1.18 | MIA -14.5 | 232.5 | MIA -14.5 covers 50%; o232.5 50% |
+| SAC @ MIA | Mon 21 Dec 10:00 | 109.1–123.5 | SAC 16% | 6.44 / 1.18 | MIA -14.5 | 232.5 | MIA -14.5 covers 50%; o233.5 48% |
 | OKC @ ATL | Mon 21 Dec 11:00 | 113.3–109.8 | OKC 59% | 1.68 / 2.46 | ATL +3.5 | 223.5 | ATL +1.5 covers 44%; o229.5 37% |
 | SAS @ NOP | Mon 21 Dec 11:00 | 118.5–108.9 | SAS 75% | 1.34 / 3.95 | NOP +9.5 | 227.5 | NOP +10.5 covers 52%; o225.5 54% |
 | DET @ BOS | Mon 21 Dec 12:00 | 107.1–112.6 | DET 35% | 2.87 / 1.53 | BOS -5.5 | 219.5 | BOS -9.5 covers 39%; o214.5 61% |
@@ -147,19 +147,19 @@ Out: Keshad Johnson (MIA), Andrew Wiggins (MIA), Jonathan Mogbo (SAC), Keegan Mu
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Bam Adebayo PTS over 19.5 (20+) | SAC @ MIA | draftkings | 2.10 | 1.98 | 1.94 | 51.4% | 50.3% | 50.5% | +6.2% | +8.0% | 1.4% |
+| Bam Adebayo PTS over 19.5 (20+) | SAC @ MIA | draftkings | 2.09 | 1.98 | 1.94 | 51.4% | 50.3% | 50.5% | +5.7% | +7.5% | 1.3% |
 | Precious Achiuwa PTS over 10.5 (11+) | SAC @ MIA | tab | 1.95 | 1.93 | 1.73 | 57.6% | 50.0% | 51.8% | +1.1% | +12.5% | 0.3% |
-| Bam Adebayo REB over 8.5 (9+) | SAC @ MIA | draftkings | 2.05 | 2.04 | 1.68 | 59.7% | 45.8% | 49.1% | +0.6% | +22.3% | 0.1% |
-| Davion Mitchell PTS over 14.5 (15+) | SAC @ MIA | draftkings | 2.15 | 2.14 | 2.19 | 45.6% | 47.1% | 46.8% | +0.5% | -1.9% | 0.1% |
+| Bam Adebayo REB over 8.5 (9+) | SAC @ MIA | draftkings | 2.04 | 2.03 | 1.68 | 59.7% | 45.9% | 49.2% | +0.3% | +21.7% | 0.1% |
+| Davion Mitchell PTS over 14.5 (15+) | SAC @ MIA | draftkings | 2.14 | 2.14 | 2.19 | 45.6% | 47.2% | 46.8% | +0.2% | -2.3% | 0.1% |
 | Klay Thompson PTS under 14.5 | SAC @ MIA | tab | 1.90 | 1.90 | 1.77 | 56.4% | 51.5% | 52.6% | +0.0% | +7.2% | 0.0% |
 
 <details><summary>SAC players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Darius Acuff Jr. | 100% | 37.6<br><sub>37,41,38,34,37</sub> | 24.7<br><sub>22,29,36,10,20</sub> | 24.5 · 24.5<br><sub>o 51% · u 49%</sub> | 3.9<br><sub>3,8,5,3,3</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 7.2<br><sub>5,7,5,7,11</sub> | 6.5<br><sub>o 55% · u 45%</sub> | 3.0<br><sub>2,4,7,0,1</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.0 | 0.3 | 3.2 | 35.8 |
-| De'Andre Hunter | 100% | 35.3<br><sub>37,37,34,33,36</sub> | 15.3<br><sub>26,25,14,14,12</sub> | 14.5 · 14.5<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>10,4,2,7,6</sub> | 4.5<br><sub>o 50% · u 50%</sub> | 2.4<br><sub>4,1,1,1,3</sub> |  | 2.1<br><sub>3,3,3,4,2</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 0.8 | 0.3 | 1.9 | 23.0 |
-| Zach LaVine | 100% | 32.5<br><sub>-,-,32,29,27</sub> | 18.9<br><sub>-,-,20,14,24</sub> | 17.5 · 17.5<br><sub>o 50% · u 50%</sub> | 3.6<br><sub>-,-,8,3,2</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 2.7<br><sub>-,-,3,2,0</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 2.7<br><sub>-,-,3,4,5</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.8 | 0.3 | 1.9 | 25.2 |
+| Darius Acuff Jr. | 100% | 37.6<br><sub>37,41,38,34,37</sub> | 24.7<br><sub>22,29,36,10,20</sub> | 24.5 · 24.5<br><sub>o 51% · u 49%</sub> | 3.9<br><sub>3,8,5,3,3</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 7.2<br><sub>5,7,5,7,11</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 3.0<br><sub>2,4,7,0,1</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.0 | 0.3 | 3.2 | 35.8 |
+| De'Andre Hunter | 100% | 35.3<br><sub>37,37,34,33,36</sub> | 15.3<br><sub>26,25,14,14,12</sub> | 14.5 · 14.5<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>10,4,2,7,6</sub> | 4.5<br><sub>o 50% · u 50%</sub> | 2.4<br><sub>4,1,1,1,3</sub> |  | 2.1<br><sub>3,3,3,4,2</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.8 | 0.3 | 1.9 | 23.0 |
+| Zach LaVine | 100% | 32.5<br><sub>-,-,32,29,27</sub> | 18.9<br><sub>-,-,20,14,24</sub> | 17.5 · 17.5<br><sub>o 50% · u 50%</sub> | 3.6<br><sub>-,-,8,3,2</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 2.7<br><sub>-,-,3,2,0</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 2.7<br><sub>-,-,3,4,5</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.8 | 0.3 | 1.9 | 25.2 |
 | Domantas Sabonis | 100% | 30.9<br><sub>30,29,19,21,37</sub> | 13.7<br><sub>8,5,6,12,22</sub> | 12.5 · 12.5<br><sub>o 49% · u 51%</sub> | 13.3<br><sub>13,13,7,10,19</sub> | 11.5<br><sub>o 54% · u 46%</sub> | 4.6<br><sub>4,1,1,2,3</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 0.2<br><sub>0,0,0,0,0</sub> |  | 0.7 | 0.4 | 2.7 | 31.6 |
 | Precious Achiuwa | 100% | 28.9<br><sub>30,20,25,17,37</sub> | 12.3<br><sub>9,9,8,12,21</sub> | 10.5 · 10.5<br><sub>o 52% · u 48%</sub> | 8.1<br><sub>5,7,6,8,11</sub> | 7.5<br><sub>o 48% · u 52%</sub> | 1.7<br><sub>2,1,0,1,2</sub> |  | 0.4<br><sub>0,0,0,0,1</sub> |  | 1.0 | 0.8 | 1.4 | 22.1 |
 | Maxime Raynaud | 98% | 18.2<br><sub>15,19,24,23,11</sub> | 7.8<br><sub>4,11,16,10,6</sub> | 7.5 · –<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>2,3,6,9,4</sub> |  | 1.2<br><sub>5,2,5,0,2</sub> |  | 0.3<br><sub>0,0,2,0,0</sub> |  | 0.4 | 0.3 | 1.1 | 14.4 |
@@ -176,9 +176,9 @@ Out: Keshad Johnson (MIA), Andrew Wiggins (MIA), Jonathan Mogbo (SAC), Keegan Mu
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Davion Mitchell | 100% | 35.2<br><sub>24,38,35,37,-</sub> | 14.6<br><sub>7,15,10,16,-</sub> | 13.5 · 13.5<br><sub>o 51% · u 49%</sub> | 3.0<br><sub>3,1,4,6,-</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 9.0<br><sub>5,7,14,10,-</sub> | 7.5<br><sub>o 58% · u 42%</sub> | 1.8<br><sub>1,1,2,1,-</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 1.2 | 0.3 | 2.4 | 26.6 |
-| Bam Adebayo | 100% | 34.2<br><sub>23,31,35,38,36</sub> | 20.8<br><sub>20,11,30,30,18</sub> | 18.5 · 19.5<br><sub>o 51% · u 49%</sub> | 9.7<br><sub>11,14,7,5,10</sub> | 8.5<br><sub>o 49% · u 51%</sub> | 3.8<br><sub>6,2,1,1,4</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.4<br><sub>3,0,2,2,2</sub> | 0.5<br><sub>o 68% · u 32%</sub> | 1.4 | 0.8 | 1.5 | 34.3 |
-| Giannis Antetokounmpo | 100% | 32.4<br><sub>27,33,33,34,32</sub> | 27.4<br><sub>21,23,28,12,30</sub> | 28.5 · 28.5<br><sub>o 49% · u 51%</sub> | 12.3<br><sub>4,16,13,20,14</sub> | 12.5<br><sub>o 47% · u 53%</sub> | 5.7<br><sub>7,7,10,3,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 0.4<br><sub>0,1,0,0,0</sub> |  | 1.0 | 1.2 | 2.9 | 45.4 |
+| Davion Mitchell | 100% | 35.2<br><sub>24,38,35,37,-</sub> | 14.6<br><sub>7,15,10,16,-</sub> | 13.5 · 13.5<br><sub>o 51% · u 49%</sub> | 3.0<br><sub>3,1,4,6,-</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 9.0<br><sub>5,7,14,10,-</sub> | 7.5<br><sub>o 58% · u 42%</sub> | 1.8<br><sub>1,1,2,1,-</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 1.2 | 0.3 | 2.4 | 26.6 |
+| Bam Adebayo | 100% | 34.2<br><sub>23,31,35,38,36</sub> | 20.8<br><sub>20,11,30,30,18</sub> | 18.5 · 19.5<br><sub>o 51% · u 49%</sub> | 9.7<br><sub>11,14,7,5,10</sub> | 8.5<br><sub>o 49% · u 51%</sub> | 3.8<br><sub>6,2,1,1,4</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.4<br><sub>3,0,2,2,2</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 1.4 | 0.8 | 1.5 | 34.3 |
+| Giannis Antetokounmpo | 100% | 32.4<br><sub>27,33,33,34,32</sub> | 27.4<br><sub>21,23,28,12,30</sub> | 28.5 · 28.5<br><sub>o 49% · u 51%</sub> | 12.3<br><sub>4,16,13,20,14</sub> | 12.5<br><sub>o 46% · u 54%</sub> | 5.7<br><sub>7,7,10,3,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 0.4<br><sub>0,1,0,0,0</sub> |  | 1.0 | 1.2 | 2.9 | 45.4 |
 | Pelle Larsson | 100% | 27.7<br><sub>23,-,28,30,26</sub> | 11.2<br><sub>10,-,7,8,18</sub> | 10.5 · 10.5<br><sub>o 50% · u 50%</sub> | 3.4<br><sub>1,-,2,4,3</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 3.2<br><sub>1,-,3,5,3</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.0<br><sub>0,-,0,2,1</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 0.9 | 0.2 | 1.6 | 17.8 |
 | Klay Thompson | 100% | 25.6<br><sub>23,22,28,22,27</sub> | 14.4<br><sub>12,15,14,11,14</sub> | 13.5 · 14.5<br><sub>o 47% · u 53%</sub> | 2.5<br><sub>4,1,3,2,4</sub> |  | 2.0<br><sub>5,0,3,2,1</sub> |  | 2.9<br><sub>4,3,4,3,4</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 0.5 | 0.6 | 0.9 | 18.8 |
 | Ryan Conwell | 98% | 21.8<br><sub>19,28,20,27,20</sub> | 9.2<br><sub>19,17,9,14,9</sub> | 8.5 · 8.5<br><sub>o 54% · u 46%</sub> | 2.1<br><sub>0,4,0,0,2</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.5<br><sub>1,0,2,1,3</sub> |  | 1.6<br><sub>5,4,2,4,3</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.8 | 0.1 | 1.0 | 12.8 |
