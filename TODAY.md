@@ -1,6 +1,6 @@
 # NBA model · Sat 19 Dec 2026 (US date)
 
-Updated **Sun 20 Dec, 11:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-19/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 20 Dec, 11:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-19/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -10,7 +10,9 @@ All automatic checks passed (team minutes, player minutes vs recent games, team 
 
 DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Australian books are priced about 40 minutes before each tip. **A DraftKings bet is an early flag:** Aussie lines usually sit close, so check Sportsbet's line and price. **Min odds** is the break-even price on the Blend: any price at or above it is +EV, and the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) works out the stake at the price you actually find.
 
-_No bets clear the edge threshold right now._
+| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Santi Aldama PTS over 11.5 (12+) | CHI @ DAL | draftkings | 2.18 | 1.93 | 1.85 | 54.1% | 51.0% | 51.7% | +12.8% | +18.0% | 2.0% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -18,20 +20,31 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Santi Aldama REB over 9.5 (10+) | CHI @ DAL | draftkings | 13.60 | 12.09 | 7.80 | 12.8% | 6.9% | 8.3% | +12.5% | +74.3% | 0.2% |
-| Daniel Gafford REB over 13.5 (14+) | CHI @ DAL | draftkings | 16.00 | 14.51 | 9.71 | 10.3% | 5.8% | 6.9% | +10.3% | +64.7% | 0.2% |
-| Santi Aldama REB over 7.5 (8+) | CHI @ DAL | draftkings | 5.48 | 4.99 | 3.36 | 29.8% | 17.1% | 20.1% | +9.9% | +63.1% | 0.5% |
-| Daniel Gafford REB over 11.5 (12+) | CHI @ DAL | draftkings | 7.20 | 6.68 | 4.68 | 21.4% | 13.0% | 15.0% | +7.7% | +53.9% | 0.3% |
-| Josh Giddey AST over 13.5 (14+) | CHI @ DAL | draftkings | 12.40 | 11.57 | 8.20 | 12.2% | 7.5% | 8.6% | +7.1% | +51.3% | 0.2% |
-| Josh Giddey AST over 15.5 (16+) | CHI @ DAL | draftkings | 26.00 | 24.63 | 17.99 | 5.6% | 3.6% | 4.1% | +5.5% | +44.6% | 0.1% |
-| Santi Aldama PRA over 29.5 (30+) | CHI @ DAL | draftkings | 10.20 | 9.68 | 7.09 | 14.1% | 9.2% | 10.3% | +5.3% | +43.8% | 0.1% |
-| Norman Powell PTS over 34.5 (35+) | CHI @ DAL | draftkings | 15.40 | 14.66 | 10.80 | 9.3% | 6.1% | 6.8% | +5.1% | +42.6% | 0.1% |
+| Santi Aldama REB over 9.5 (10+) | CHI @ DAL | draftkings | 17.40 | 14.03 | 7.80 | 12.8% | 5.4% | 7.1% | +24.0% | +123.0% | 0.4% |
+| Santi Aldama PRA over 29.5 (30+) | CHI @ DAL | draftkings | 12.40 | 11.00 | 7.09 | 14.1% | 7.5% | 9.1% | +12.7% | +74.8% | 0.3% |
+| Santi Aldama PR over 24.5 (25+) | CHI @ DAL | draftkings | 8.00 | 7.22 | 4.78 | 20.9% | 11.7% | 13.9% | +10.9% | +67.5% | 0.4% |
+| Daniel Gafford REB over 13.5 (14+) | CHI @ DAL | draftkings | 16.20 | 14.62 | 9.71 | 10.3% | 5.8% | 6.8% | +10.8% | +66.8% | 0.2% |
+| Santi Aldama PRA over 24.5 (25+) | CHI @ DAL | draftkings | 5.32 | 4.81 | 3.21 | 31.1% | 17.6% | 20.8% | +10.5% | +65.7% | 0.6% |
+| Daniel Gafford REB over 11.5 (12+) | CHI @ DAL | draftkings | 7.50 | 6.86 | 4.68 | 21.4% | 12.5% | 14.6% | +9.2% | +60.4% | 0.4% |
+| Josh Giddey AST over 13.5 (14+) | CHI @ DAL | draftkings | 12.80 | 11.82 | 8.20 | 12.2% | 7.3% | 8.5% | +8.3% | +56.2% | 0.2% |
+| Josh Giddey AST over 15.5 (16+) | CHI @ DAL | draftkings | 27.00 | 25.25 | 17.99 | 5.6% | 3.5% | 4.0% | +6.8% | +50.1% | 0.1% |
+| Santi Aldama PR over 29.5 (30+) | CHI @ DAL | draftkings | 18.00 | 16.86 | 12.01 | 8.3% | 5.2% | 5.9% | +6.8% | +49.9% | 0.1% |
+| Morez Johnson Jr. PTS over 14.5 (15+) | CHI @ DAL | draftkings | 7.90 | 7.51 | 5.51 | 18.1% | 11.8% | 13.3% | +5.2% | +43.4% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
 Bets that pass the best-bets rules but that Sportsbet doesn't list as far as we know (e.g. odd-number assist milestones like 7+, alt-line unders, turnovers). Ladbrokes, TAB and others sometimes do. Graded in HEALTH.md.
 
 _Nothing clears the edge threshold right now._
+
+## Check news first
+
+The model and the no-vig market disagree by more than 15 points on these. That's usually late team news the model hasn't seen yet, so confirm before betting.
+
+| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Santi Aldama REB over 5.5 (6+) | CHI @ DAL | draftkings | 2.75 | 2.55 | 1.78 | 56.1% | 34.0% | 39.2% | +7.8% | +54.3% | 1.1% |
+| Santi Aldama PR over 19.5 (20+) | CHI @ DAL | draftkings | 3.35 | 3.17 | 2.31 | 43.4% | 27.9% | 31.6% | +5.7% | +45.3% | 0.6% |
 
 ## Projections
 
@@ -51,19 +64,21 @@ Out: Sergio de Larrea (DAL), Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Wa
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Santi Aldama PTS over 11.5 (12+) | CHI @ DAL | draftkings | 2.00 | 1.94 | 1.85 | 54.1% | 50.7% | 51.5% | +3.0% | +8.3% | 0.8% |
-| Isaac Okoro PTS over 8.5 (9+) | CHI @ DAL | ladbrokes_au | 1.87 | 1.86 | 1.60 | 62.6% | 50.9% | 53.7% | +0.4% | +17.0% | 0.1% |
+| Santi Aldama PTS over 11.5 (12+) | CHI @ DAL | draftkings | 2.18 | 1.93 | 1.85 | 54.1% | 51.0% | 51.7% | +12.8% | +18.0% | 2.0% |
+| Isaac Okoro PTS over 8.5 (9+) | CHI @ DAL | ladbrokes_au | 1.87 | 1.83 | 1.60 | 62.6% | 52.4% | 54.8% | +2.4% | +17.0% | 0.7% |
+| Daniel Gafford REB over 7.5 (8+) | CHI @ DAL | draftkings | 1.98 | 1.97 | 1.64 | 60.9% | 47.5% | 50.7% | +0.4% | +20.6% | 0.1% |
+| Daniel Gafford PTS over 14.5 (15+) | CHI @ DAL | draftkings | 2.20 | 2.20 | 2.23 | 44.8% | 45.7% | 45.5% | +0.1% | -1.5% | 0.0% |
 
 <details><summary>CHI players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Norman Powell | 100% | 31.8<br><sub>26,-,34,25,31</sub> | 21.8<br><sub>14,-,34,14,24</sub> | 19.5 · 20.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>1,-,3,2,1</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.6<br><sub>2,-,2,2,1</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 2.6<br><sub>1,-,5,2,4</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.1 | 0.2 | 2.2 | 27.5 |
-| Josh Giddey | 100% | 31.2<br><sub>32,26,30,26,33</sub> | 13.6<br><sub>18,9,14,9,13</sub> | 12.5 · 12.5<br><sub>o 49% · u 51%</sub> | 7.6<br><sub>8,3,8,10,10</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 9.0<br><sub>4,11,7,6,10</sub> | 8.5<br><sub>o 48% · u 52%</sub> | 1.6<br><sub>3,1,2,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.0 | 0.6 | 2.9 | 30.1 |
-| Isaac Okoro | 100% | 30.2<br><sub>34,28,27,26,35</sub> | 10.7<br><sub>9,18,12,15,14</sub> | 9.5 · 9.5<br><sub>o 54% · u 46%</sub> | 3.5<br><sub>3,7,4,2,1</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 2.3<br><sub>2,2,2,1,5</sub> |  | 1.3<br><sub>1,3,0,2,3</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.1 | 0.5 | 1.1 | 16.4 |
-| Matas Buzelis | 100% | 29.7<br><sub>26,37,22,28,25</sub> | 16.9<br><sub>10,18,12,19,12</sub> | 15.5 · 15.5<br><sub>o 51% · u 49%</sub> | 5.0<br><sub>2,8,5,3,2</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>5,2,0,4,1</sub> |  | 2.2<br><sub>2,3,0,3,3</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.6 | 1.5 | 2.1 | 24.0 |
-| Nic Claxton | 100% | 25.6<br><sub>24,24,25,18,20</sub> | 9.6<br><sub>5,15,6,6,8</sub> | 10.5 · 10.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>6,5,6,5,4</sub> | 6.5<br><sub>o 51% · u 49%</sub> | 2.0<br><sub>2,0,3,1,1</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.6 | 1.1 | 1.2 | 17.8 |
-| Patrick Williams | 98% | 22.7<br><sub>18,16,22,21,25</sub> | 7.8<br><sub>0,3,10,11,5</sub> | 6.5 · 6.5<br><sub>o 52% · u 48%</sub> | 3.2<br><sub>1,0,5,3,3</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 1.6<br><sub>3,2,0,0,3</sub> |  | 1.1<br><sub>0,1,2,2,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 0.8 | 0.5 | 1.1 | 12.6 |
+| Norman Powell | 100% | 31.8<br><sub>26,-,34,25,31</sub> | 21.8<br><sub>14,-,34,14,24</sub> | 20.5 · 20.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>1,-,3,2,1</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.6<br><sub>2,-,2,2,1</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 2.6<br><sub>1,-,5,2,4</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.1 | 0.2 | 2.2 | 27.5 |
+| Josh Giddey | 100% | 31.2<br><sub>32,26,30,26,33</sub> | 13.6<br><sub>18,9,14,9,13</sub> | 12.5 · 12.5<br><sub>o 49% · u 51%</sub> | 7.6<br><sub>8,3,8,10,10</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 9.0<br><sub>4,11,7,6,10</sub> | 8.5<br><sub>o 47% · u 53%</sub> | 1.6<br><sub>3,1,2,1,1</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.0 | 0.6 | 2.9 | 30.1 |
+| Isaac Okoro | 100% | 30.2<br><sub>34,28,27,26,35</sub> | 10.7<br><sub>9,18,12,15,14</sub> | 8.5 · 9.5<br><sub>o 55% · u 45%</sub> | 3.5<br><sub>3,7,4,2,1</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 2.3<br><sub>2,2,2,1,5</sub> |  | 1.3<br><sub>1,3,0,2,3</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.1 | 0.5 | 1.1 | 16.4 |
+| Matas Buzelis | 100% | 29.7<br><sub>26,37,22,28,25</sub> | 16.9<br><sub>10,18,12,19,12</sub> | 15.5 · 15.5<br><sub>o 51% · u 49%</sub> | 5.0<br><sub>2,8,5,3,2</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 2.1<br><sub>5,2,0,4,1</sub> |  | 2.2<br><sub>2,3,0,3,3</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.6 | 1.5 | 2.1 | 24.0 |
+| Nic Claxton | 100% | 25.6<br><sub>24,24,25,18,20</sub> | 9.6<br><sub>5,15,6,6,8</sub> | 10.5 · 10.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>6,5,6,5,4</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.0<br><sub>2,0,3,1,1</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.6 | 1.1 | 1.2 | 17.8 |
+| Patrick Williams | 98% | 22.7<br><sub>18,16,22,21,25</sub> | 7.8<br><sub>0,3,10,11,5</sub> | 6.5 · 6.5<br><sub>o 52% · u 48%</sub> | 3.2<br><sub>1,0,5,3,3</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.6<br><sub>3,2,0,0,3</sub> |  | 1.1<br><sub>0,1,2,2,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 0.8 | 0.5 | 1.1 | 12.6 |
 | Tre Jones | 99% | 21.2<br><sub>20,25,18,17,19</sub> | 12.3<br><sub>17,11,13,13,15</sub> | 10.5 · 10.5<br><sub>o 53% · u 47%</sub> | 2.6<br><sub>3,0,3,0,3</sub> |  | 4.7<br><sub>1,5,4,11,4</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 0.3<br><sub>1,0,0,0,0</sub> |  | 0.9 | 0.2 | 1.4 | 19.6 |
 | Buddy Hield | 98% | 20.0<br><sub>22,18,13,16,20</sub> | 10.2<br><sub>10,14,6,16,7</sub> |  | 3.2<br><sub>5,3,2,5,4</sub> |  | 1.8<br><sub>1,1,1,3,4</sub> |  | 1.9<br><sub>1,4,2,4,1</sub> |  | 0.8 | 0.2 | 1.0 | 15.2 |
 | Jordan Hawkins | 91% | 14.7<br><sub>-,28,-,-,4</sub> | 6.5<br><sub>-,19,-,-,0</sub> |  | 1.7<br><sub>-,1,-,-,1</sub> |  | 1.0<br><sub>-,0,-,-,0</sub> |  | 0.9<br><sub>-,3,-,-,0</sub> |  | 0.4 | 0.2 | 0.6 | 9.2 |
@@ -77,13 +92,13 @@ Out: Sergio de Larrea (DAL), Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Wa
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Cooper Flagg | 100% | 37.9<br><sub>41,37,38,41,39</sub> | 29.2<br><sub>38,25,35,35,19</sub> | 29.5 · 29.5<br><sub>o 49% · u 51%</sub> | 7.5<br><sub>7,8,7,7,13</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 8.3<br><sub>8,10,11,13,13</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 1.7<br><sub>2,0,2,1,1</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 2.0 | 1.1 | 3.6 | 45.0 |
-| Daniel Gafford | 100% | 30.4<br><sub>33,31,29,30,27</sub> | 14.6<br><sub>32,22,16,9,18</sub> | 13.5 · 13.5<br><sub>o 52% · u 48%</sub> | 8.8<br><sub>11,9,11,7,8</sub> | 7.5<br><sub>o 51% · u 49%</sub> | 2.1<br><sub>5,1,1,3,0</sub> |  | 0.3<br><sub>3,2,1,0,0</sub> | 0.5<br><sub>o 27% · u 73%</sub> | 1.2 | 1.8 | 1.5 | 25.4 |
+| Cooper Flagg | 100% | 37.9<br><sub>41,37,38,41,39</sub> | 29.2<br><sub>38,25,35,35,19</sub> | 29.5 · 29.5<br><sub>o 49% · u 51%</sub> | 7.5<br><sub>7,8,7,7,13</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 8.3<br><sub>8,10,11,13,13</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 1.7<br><sub>2,0,2,1,1</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 2.0 | 1.1 | 3.6 | 45.0 |
+| Daniel Gafford | 100% | 30.4<br><sub>33,31,29,30,27</sub> | 14.6<br><sub>32,22,16,9,18</sub> | 13.5 · 13.5<br><sub>o 52% · u 48%</sub> | 8.8<br><sub>11,9,11,7,8</sub> | 7.5<br><sub>o 51% · u 49%</sub> | 2.1<br><sub>5,1,1,3,0</sub> |  | 0.3<br><sub>3,2,1,0,0</sub> | 0.5<br><sub>o 26% · u 74%</sub> | 1.2 | 1.8 | 1.5 | 25.4 |
 | Zaccharie Risacher | 100% | 29.3<br><sub>23,15,28,26,22</sub> | 11.6<br><sub>6,3,18,13,12</sub> | 10.5 · 10.5<br><sub>o 51% · u 49%</sub> | 5.0<br><sub>4,1,2,3,3</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 1.4<br><sub>2,1,0,1,1</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.2<br><sub>0,1,2,1,2</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 1.2 | 0.8 | 1.2 | 18.0 |
-| Caleb Martin | 100% | 28.8<br><sub>-,16,28,36,24</sub> | 8.3<br><sub>-,7,4,11,2</sub> | 7.5 · 7.5<br><sub>o 55% · u 45%</sub> | 4.2<br><sub>-,3,2,4,3</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 3.0<br><sub>-,2,4,2,3</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.0<br><sub>-,1,0,2,0</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 1.4 | 0.4 | 1.1 | 15.6 |
-| Santi Aldama | 99% | 28.2<br><sub>32,21,15,15,39</sub> | 12.9<br><sub>5,10,3,10,23</sub> | 11.5 · 11.5<br><sub>o 52% · u 48%</sub> | 6.2<br><sub>11,3,1,1,9</sub> | 4.5<br><sub>o 58% · u 42%</sub> | 2.3<br><sub>3,1,3,0,5</sub> |  | 1.5<br><sub>1,2,0,1,3</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 0.9 | 0.6 | 1.2 | 21.4 |
-| Naji Marshall | 98% | 26.5<br><sub>5,19,19,29,25</sub> | 13.4<br><sub>0,9,3,24,15</sub> | 12.5 · 12.5<br><sub>o 50% · u 50%</sub> | 3.4<br><sub>1,1,3,0,4</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.0<br><sub>0,1,2,1,1</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.0<br><sub>0,1,0,3,1</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 1.4 | 0.1 | 1.5 | 19.9 |
-| Morez Johnson Jr. | 100% | 26.3<br><sub>14,18,22,30,8</sub> | 10.2<br><sub>4,9,2,12,3</sub> |  | 5.7<br><sub>2,2,8,9,2</sub> |  | 2.3<br><sub>1,2,1,1,1</sub> |  | 0.4<br><sub>0,0,0,0,0</sub> |  | 0.9 | 0.4 | 1.4 | 18.1 |
+| Caleb Martin | 100% | 28.8<br><sub>-,16,28,36,24</sub> | 8.3<br><sub>-,7,4,11,2</sub> | 7.5 · 7.5<br><sub>o 55% · u 45%</sub> | 4.2<br><sub>-,3,2,4,3</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 3.0<br><sub>-,2,4,2,3</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 1.0<br><sub>-,1,0,2,0</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 1.4 | 0.4 | 1.1 | 15.6 |
+| Santi Aldama | 99% | 28.2<br><sub>32,21,15,15,39</sub> | 12.9<br><sub>5,10,3,10,23</sub> | 10.5 · 11.5<br><sub>o 52% · u 48%</sub> | 6.2<br><sub>11,3,1,1,9</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>3,1,3,0,5</sub> |  | 1.5<br><sub>1,2,0,1,3</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.9 | 0.6 | 1.2 | 21.4 |
+| Naji Marshall | 98% | 26.5<br><sub>5,19,19,29,25</sub> | 13.4<br><sub>0,9,3,24,15</sub> | 12.5 · 12.5<br><sub>o 50% · u 50%</sub> | 3.4<br><sub>1,1,3,0,4</sub> | 2.5<br><sub>o 60% · u 40%</sub> | 3.0<br><sub>0,1,2,1,1</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.0<br><sub>0,1,0,3,1</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 1.4 | 0.1 | 1.5 | 19.9 |
+| Morez Johnson Jr. | 100% | 26.3<br><sub>14,18,22,30,8</sub> | 10.2<br><sub>4,9,2,12,3</sub> | 7.5 · –<br><sub>o 52% · u 48%</sub> | 5.7<br><sub>2,2,8,9,2</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>1,2,1,1,1</sub> |  | 0.4<br><sub>0,0,0,0,0</sub> |  | 0.9 | 0.4 | 1.4 | 18.1 |
 | Walter Clayton Jr. | 98% | 19.0<br><sub>5,4,21,9,15</sub> | 8.1<br><sub>0,8,16,5,11</sub> |  | 2.3<br><sub>0,0,2,0,1</sub> |  | 3.0<br><sub>1,0,1,2,4</sub> |  | 1.1<br><sub>0,2,2,1,3</sub> |  | 0.7 | 0.2 | 1.3 | 13.3 |
 | Max Christie | 99% | 18.1<br><sub>17,14,12,4,12</sub> | 6.9<br><sub>3,3,6,0,3</sub> |  | 2.2<br><sub>2,1,1,1,1</sub> |  | 1.0<br><sub>0,1,0,0,0</sub> |  | 1.0<br><sub>1,1,2,0,1</sub> |  | 0.6 | 0.3 | 0.6 | 10.1 |
 | Marcus Sasser | 52% | 13.5<br><sub>-,-,1,-,9</sub> | 4.9<br><sub>-,-,0,-,0</sub> |  | 1.1<br><sub>-,-,0,-,0</sub> |  | 1.6<br><sub>-,-,0,-,0</sub> |  | 0.6<br><sub>-,-,0,-,0</sub> |  | 0.5 | 0.1 | 0.6 | 7.6 |
