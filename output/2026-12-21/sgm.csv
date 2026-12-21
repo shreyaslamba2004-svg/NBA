@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Moussa Diabate 5+ pa,2,0.6108,0.4994,2.0,2.1,1.95,-0.0243,0.999,1.85-2.10
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pa,2,0.5677,0.458,2.18,2.29,2.13,-0.0246,0.995,2.10-2.50
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pra,2,0.6113,0.4963,2.02,2.12,1.96,-0.0252,0.996,1.85-2.10
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Grant Williams 5+ pr,2,0.5469,0.4414,2.27,2.38,2.21,-0.0256,0.994,2.10-2.50
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Naz Reid 1+ 3pm,2,0.5666,0.4651,2.15,2.26,2.09,-0.0266,0.998,1.85-2.10
-PHI @ CHA,CHA +1.5 + Grayson Allen 15+ pra,2,0.5376,0.3883,2.58,2.7,2.45,-0.0494,1.024,2.10-2.50
-PHI @ CHA,LeBron James ast under 6.5 + Moussa Diabate 5+ pa,2,0.6401,0.5269,1.9,1.99,1.77,-0.0688,1.002,1.65-1.85
-PHI @ CHA,LeBron James ast under 6.5 + Grayson Allen 10+ pra,2,0.6412,0.5241,1.91,2.0,1.78,-0.0689,1.0,1.65-1.85
-PHI @ CHA,LeBron James ast under 6.5 + Naz Reid 4+ reb,2,0.6369,0.5253,1.9,2.0,1.77,-0.0716,1.0,1.65-1.85
-PHI @ CHA,Grant Williams 3pm under 1.5 + Grayson Allen 10+ pra,2,0.688,0.5737,1.74,1.83,1.61,-0.0759,0.999,1.50-1.65
-PHI @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 4+ reb,2,0.6836,0.5752,1.74,1.83,1.6,-0.0785,0.999,1.50-1.65
-PHI @ CHA,Grant Williams 3pm under 1.5 + Jaylen Brown 15+ pra,2,0.6758,0.5716,1.75,1.84,1.61,-0.0794,1.0,1.50-1.65
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Ryan Kalkbrenner 5+ pr,2,0.56,0.4549,2.2,2.31,2.14,-0.0244,0.997,2.10-2.50
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pa,2,0.5677,0.4584,2.18,2.29,2.13,-0.0249,0.995,2.10-2.50
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Grant Williams 5+ pr,2,0.5469,0.4406,2.27,2.38,2.21,-0.0252,0.994,2.10-2.50
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Naz Reid 10+ pa,2,0.5996,0.4905,2.04,2.14,1.99,-0.0252,0.999,1.85-2.10
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Moussa Diabate 5+ pa,2,0.6108,0.5011,2.0,2.1,1.95,-0.0253,0.999,1.85-2.10
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pra,2,0.6113,0.4967,2.01,2.11,1.96,-0.0254,0.996,1.85-2.10
+PHI @ CHA,LeBron James ast under 6.5 + Grayson Allen 10+ pra,2,0.6412,0.521,1.92,2.02,1.79,-0.0667,1.0,1.65-1.85
+PHI @ CHA,LeBron James ast under 6.5 + Moussa Diabate 5+ pa,2,0.6401,0.5252,1.9,2.0,1.78,-0.0674,1.002,1.65-1.85
+PHI @ CHA,LeBron James ast under 6.5 + Naz Reid 10+ pa,2,0.6272,0.5132,1.95,2.05,1.81,-0.069,1.0,1.65-1.85
+PHI @ CHA,Grant Williams 5+ pr + Grayson Allen 15+ pra + Naz Reid 10+ pa,3,0.6531,0.5664,1.77,1.85,1.52,-0.141,1.008,1.50-1.65
+PHI @ CHA,Grant Williams 5+ pr + Grayson Allen 15+ pra + Ryan Kalkbrenner 5+ pr,3,0.6092,0.5246,1.91,2.0,1.64,-0.1415,1.005,1.50-1.65
+PHI @ CHA,Grant Williams 5+ pr + Grayson Allen 15+ pra + Jaylen Brown 15+ pr,3,0.6185,0.5392,1.85,1.95,1.58,-0.1455,1.004,1.50-1.65
 NYK @ CLE,Josh Hart 11+ pts + Mikal Bridges 10+ pts,2,0.556,0.4371,2.29,2.4,2.27,-0.0066,1.007,2.10-2.50
 NYK @ CLE,Mikal Bridges 19+ pa + Josh Hart 4+ ast,2,0.5657,0.4005,2.5,2.62,2.48,-0.0086,1.009,2.10-2.50
 NYK @ CLE,Josh Hart 11+ pts + Mikal Bridges 15+ pra,2,0.5871,0.4635,2.16,2.27,2.14,-0.0098,1.006,2.10-2.50
@@ -56,9 +56,9 @@ CHI @ MIA,Nic Claxton ra under 7.5 + Matas Buzelis 10+ pr,2,0.6156,0.4649,2.15,2
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Matas Buzelis 10+ pa,2,0.6836,0.5287,1.89,1.99,1.8,-0.049,1.001,1.65-1.85
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Matas Buzelis 10+ pr,2,0.7206,0.5622,1.78,1.87,1.69,-0.0526,1.0,1.65-1.85
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pr,2,0.6841,0.527,1.9,1.99,1.8,-0.0531,0.995,1.65-1.85
+CHI @ MIA,MIA win + Bam Adebayo 20+ pr,2,0.644,0.6092,1.64,1.72,1.52,-0.0724,1.008,1.50-1.65
+CHI @ MIA,MIA win + Patrick Williams 5+ pr,2,0.6346,0.5819,1.72,1.8,1.59,-0.0769,0.993,1.50-1.65
 CHI @ MIA,Bobby Portis 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6739,0.5714,1.75,1.84,1.61,-0.081,1.0,1.50-1.65
-CHI @ MIA,Bobby Portis 3pm under 1.5 + Matas Buzelis 10+ pa,2,0.6816,0.5769,1.73,1.82,1.59,-0.0811,0.999,1.50-1.65
-CHI @ MIA,Bobby Portis 3pm under 1.5 + Bam Adebayo 20+ pr,2,0.6849,0.5774,1.73,1.82,1.59,-0.0812,0.998,1.50-1.65
 PHX @ MIN,Jordan Goodwin 3pm under 1.5 + MIN win,2,0.4516,0.4097,2.44,2.56,2.44,-0.0025,1.034,2.10-2.50
 PHX @ MIN,MIN win + Jonathan Kuminga 23+ pra,2,0.4223,0.4135,2.42,2.54,2.36,-0.022,1.039,2.10-2.50
 PHX @ MIN,MIN win + Jonathan Kuminga 21+ pr,2,0.4002,0.3975,2.52,2.64,2.44,-0.0284,1.039,2.10-2.50
