@@ -34,15 +34,15 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910159,PHI,1629014,Anfernee Simons,,,1.0,,,
 401910159,PHI,1629731,Dean Wade,,,1.0,,,
 401910159,PHI,1631133,Jabari Walker,,,1.0,,,
-401910160,CLE,1628386,Jarrett Allen,,,1.0,,,
+401910160,CLE,1628386,Jarrett Allen,Starting,,1.0,,,1.0
 401910160,CLE,904702099,Zack Austin,Out,GLeague-Two-Way,0.0,,,
 401910160,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910160,CLE,904997530,Khalifa Diop,Out,GLeague-OnAssignment,0.0,,,
-401910160,CLE,201935,James Harden,,,1.0,,,
+401910160,CLE,201935,James Harden,Starting,,1.0,,,1.0
 401910160,CLE,1626209,Mario Hezonja,,,1.0,,,
-401910160,CLE,1630241,Sam Merrill,,,1.0,,,
-401910160,CLE,1628378,Donovan Mitchell,,,1.0,,,
-401910160,CLE,1630596,Evan Mobley,,,1.0,,,
+401910160,CLE,1630241,Sam Merrill,Starting,,1.0,,,1.0
+401910160,CLE,1628378,Donovan Mitchell,Starting,,1.0,,,1.0
+401910160,CLE,1630596,Evan Mobley,Starting,,1.0,,,1.0
 401910160,CLE,1641807,Norchad Omier,,,1.0,,,
 401910160,CLE,1641854,Craig Porter Jr.,,,1.0,,,
 401910160,CLE,1642878,Tyrese Proctor,,,1.0,,,
@@ -53,20 +53,20 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910160,CLE,1631212,Peyton Watson,Out,Injury/Illness-LowBackSoreness,0.0,"Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",,
 401910160,NYK,904683730,Jaden Akins,,,1.0,,,
 401910160,NYK,1630631,Jose Alvarado,,,1.0,,,
-401910160,NYK,1628384,OG Anunoby,,,1.0,,,
-401910160,NYK,1628969,Mikal Bridges,,,1.0,,,
+401910160,NYK,1628384,OG Anunoby,Starting,,1.0,,,1.0
+401910160,NYK,1628969,Mikal Bridges,Starting,,1.0,,,1.0
 401910160,NYK,1628973,Jalen Brunson,Out,Injury/Illness-LeftWristSoreness,0.0,"Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",,
 401910160,NYK,203903,Jordan Clarkson,Out,Injury/Illness-RightPlantarFasciitis,0.0,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,
 401910160,NYK,1642359,Pacome Dadiet,,,1.0,,,
 401910160,NYK,1642885,Mohamed Diawara,Out,Injury/Illness-LeftCalfStrain,0.0,"Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",,
 401910160,NYK,203083,Andre Drummond,,,1.0,,,
-401910160,NYK,1628404,Josh Hart,,,1.0,,,
+401910160,NYK,1628404,Josh Hart,Starting,,1.0,,,1.0
 401910160,NYK,1642261,Dalton Knecht,,,1.0,,,
-401910160,NYK,1642278,Tyler Kolek,,,1.0,,,
+401910160,NYK,1642278,Tyler Kolek,Starting,,1.0,,,1.0
 401910160,NYK,1630540,Miles McBride,Out,Injury/Illness-LeftAthleticPubalgia,0.0,"McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",,
 401910160,NYK,904838721,Tyler Nickel,,,1.0,,,
 401910160,NYK,1629013,Landry Shamet,Out,Injury/Illness-RightCalfStrain,0.0,Shamet (calf) is out for Monday's game against the Cavaliers.,,
-401910160,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
+401910160,NYK,1626157,Karl-Anthony Towns,Starting,,1.0,,,1.0
 401910160,NYK,1630164,James Wiseman,,,1.0,,,
 401910161,ORL,1631094,Paolo Banchero,Out,,0.0,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,
 401910161,ORL,1630217,Desmond Bane,Starting,,1.0,,,1.0
@@ -187,7 +187,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910164,MIN,1626168,Trey Lyles,,,1.0,,,
 401910164,MIN,1630183,Jaden McDaniels,,,1.0,,,
 401910164,MIN,1642389,Zyon Pullin,,,1.0,,,
-401910164,MIN,1630545,Terrence Shannon Jr.,Available,Injury/Illness-LeftWristContusion,1.0,Shannon (wrist) is questionable for Monday's game against Phoenix.,,
+401910164,MIN,1630545,Terrence Shannon Jr.,Available,Injury/Illness-LeftWristContusion,1.0,,,
 401910164,MIN,904895758,Cody Williams,,,1.0,,,
 401910164,MIN,1642911,Rocco Zikarsky,,,1.0,,,
 401910164,PHX,1626164,Devin Booker,,,1.0,,,
