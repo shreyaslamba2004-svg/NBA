@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ LAC,Keaton Wagler 6+ ra + Brook Lopez 1+ 3pm,2,0.5799,0.4477,2.23,2.35,2.15,-0.0382,1.007,2.10-2.50
-IND @ LAC,Max Strus 7+ ra + Keaton Wagler 10+ pa,2,0.5745,0.4448,2.25,2.36,2.16,-0.0404,1.007,2.10-2.50
-IND @ LAC,Keaton Wagler 19+ pra + Brook Lopez 1+ 3pm,2,0.53,0.4124,2.42,2.55,2.33,-0.0406,1.008,2.10-2.50
-IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 4+ ast,2,0.6392,0.5012,2.0,2.09,1.9,-0.0474,1.002,1.85-2.10
-IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 1+ 3pm,2,0.6582,0.5191,1.93,2.02,1.83,-0.0495,1.002,1.65-1.85
-IND @ LAC,Keaton Wagler 19+ pra + Darius Garland 4+ ast,2,0.5836,0.4612,2.17,2.28,2.06,-0.0508,1.002,1.85-2.10
-IND @ LAC,Keaton Wagler 6+ ra + Obi Toppin 5+ pa,2,0.6585,0.5229,1.91,2.01,1.81,-0.0509,1.003,1.65-1.85
-IND @ LAC,Keaton Wagler 6+ ra + Obi Toppin 10+ pra,2,0.5964,0.4763,2.1,2.2,1.99,-0.051,1.004,1.85-2.10
-IND @ LAC,Keaton Wagler 6+ ra + Kelly Oubre Jr. 10+ pra,2,0.657,0.5237,1.91,2.0,1.81,-0.0541,1.001,1.65-1.85
-IND @ LAC,Max Strus 3pm under 2.5 + Obi Toppin 5+ pa,2,0.6926,0.5716,1.75,1.84,1.63,-0.0669,1.001,1.50-1.65
-IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.6898,0.5654,1.77,1.86,1.65,-0.0689,0.997,1.50-1.65
-IND @ LAC,Max Strus 3pm under 2.5 + Kelly Oubre Jr. 10+ pra,2,0.6899,0.5715,1.75,1.84,1.62,-0.0716,0.998,1.50-1.65
+IND @ LAC,Darius Garland 29+ pra + Keaton Wagler 10+ pa,2,0.5472,0.422,2.37,2.49,2.28,-0.0384,1.01,2.10-2.50
+IND @ LAC,Darius Garland 29+ pra + Brook Lopez 1+ 3pm,2,0.5036,0.3947,2.53,2.66,2.43,-0.0417,1.012,2.10-2.50
+IND @ LAC,Keaton Wagler 6+ ra + Brook Lopez 1+ 3pm,2,0.5727,0.4442,2.25,2.36,2.15,-0.0458,1.001,2.10-2.50
+IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 4+ ast,2,0.6365,0.5015,1.99,2.09,1.9,-0.0469,1.005,1.85-2.10
+IND @ LAC,Keaton Wagler 19+ pra + Darius Garland 4+ ast,2,0.5773,0.462,2.16,2.27,2.06,-0.0491,1.009,1.85-2.10
+IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 1+ 3pm,2,0.6549,0.5169,1.93,2.03,1.83,-0.0536,0.998,1.65-1.85
+IND @ LAC,Max Strus 4+ reb + Keaton Wagler 10+ pa,2,0.6279,0.5018,1.99,2.09,1.88,-0.0552,1.003,1.85-2.10
+IND @ LAC,Keaton Wagler 6+ ra + Kelly Oubre Jr. 10+ pra,2,0.6479,0.5215,1.92,2.01,1.81,-0.058,1.0,1.65-1.85
+IND @ LAC,Max Strus 3pm under 2.5 + Keaton Wagler 10+ pa,2,0.6585,0.5189,1.93,2.02,1.81,-0.0592,0.994,1.65-1.85
+IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.6981,0.5687,1.76,1.85,1.65,-0.0634,1.001,1.50-1.65
+IND @ LAC,Max Strus 3pm under 2.5 + Obi Toppin 5+ pa,2,0.6926,0.572,1.75,1.84,1.63,-0.0663,1.002,1.50-1.65
+IND @ LAC,Max Strus 3pm under 2.5 + Kelly Oubre Jr. 10+ pra,2,0.6882,0.5719,1.75,1.84,1.62,-0.0709,0.999,1.50-1.65
