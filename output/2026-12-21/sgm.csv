@@ -11,37 +11,36 @@ PHI @ CHA,LeBron James ast under 6.5 + Moussa Diabate 5+ pa,2,0.6308,0.5216,1.92
 PHI @ CHA,Grant Williams 3pm under 1.5 + VJ Edgecombe 10+ pr,2,0.6777,0.5632,1.78,1.86,1.64,-0.0754,0.999,1.50-1.65
 PHI @ CHA,Grant Williams 3pm under 1.5 + Grayson Allen 10+ pra,2,0.6904,0.573,1.75,1.83,1.61,-0.0761,0.997,1.50-1.65
 PHI @ CHA,Grant Williams 3pm under 1.5 + Moussa Diabate 5+ pa,2,0.6859,0.5746,1.74,1.83,1.6,-0.0781,0.998,1.50-1.65
-NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 20+ pra,2,0.6913,0.4257,2.35,2.47,2.43,0.0323,0.999,2.10-2.50
-NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 10+ pts,2,0.7708,0.5242,1.91,2.0,1.9,-0.0027,1.0,1.85-2.10
-NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 1+ 3pm,2,0.7769,0.5464,1.83,1.92,1.8,-0.0143,0.999,1.65-1.85
-NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 10+ pr,2,0.8349,0.5877,1.7,1.79,1.68,-0.0149,0.999,1.65-1.85
-NYK @ CLE,Sam Merrill 3pm under 2.5 + Josh Hart 15+ pra,2,0.8188,0.5792,1.73,1.81,1.7,-0.0158,1.0,1.65-1.85
-NYK @ CLE,Mikal Bridges 22+ pra + OG Anunoby 15+ pts,2,0.579,0.4301,2.33,2.44,2.29,-0.0164,1.016,2.10-2.50
-NYK @ CLE,Mikal Bridges 19+ pa + OG Anunoby 15+ pts,2,0.5518,0.4071,2.46,2.58,2.42,-0.0168,1.017,2.10-2.50
-NYK @ CLE,Sam Merrill 3pm under 2.5 + Karl-Anthony Towns 1+ 3pm,2,0.7326,0.5256,1.9,2.0,1.87,-0.0197,1.0,1.85-2.10
-NYK @ CLE,Sam Merrill 3pm under 2.5 + OG Anunoby 15+ pts,2,0.6864,0.4951,2.02,2.12,1.98,-0.0208,1.001,1.85-2.10
-NYK @ CLE,Karl-Anthony Towns 10+ reb + OG Anunoby 15+ pts,2,0.649,0.5935,1.69,1.77,1.52,-0.1,1.003,1.50-1.65
-NYK @ CLE,Mikal Bridges 1+ 3pm + Josh Hart 15+ pra + OG Anunoby 15+ pts,3,0.6844,0.5746,1.74,1.83,1.5,-0.1361,1.004,1.50-1.65
-NYK @ CLE,Josh Hart 15+ pra + Karl-Anthony Towns 10+ reb + OG Anunoby 15+ pts,3,0.6199,0.5324,1.88,1.97,1.62,-0.1381,1.008,1.50-1.65
-SAC @ ORL,Darius Acuff Jr. pa under 29.5 + ORL win,2,0.5105,0.4298,2.33,2.44,2.37,0.0177,1.045,2.10-2.50
-SAC @ ORL,Darius Acuff Jr. pts under 22.5 + ORL win,2,0.5072,0.4251,2.35,2.47,2.39,0.016,1.042,2.10-2.50
-SAC @ ORL,Darius Acuff Jr. pra under 33.5 + ORL win,2,0.5247,0.443,2.26,2.37,2.29,0.0132,1.042,2.10-2.50
+NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 20+ pra,2,0.6489,0.4133,2.42,2.54,2.46,0.0185,1.0,2.10-2.50
+NYK @ CLE,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pts,2,0.6266,0.4461,2.24,2.35,2.21,-0.0128,1.005,2.10-2.50
+NYK @ CLE,Karl-Anthony Towns 4+ ast + Mikal Bridges 15+ pra,2,0.6607,0.4713,2.12,2.23,2.09,-0.0165,1.002,1.85-2.10
+NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 10+ pts,2,0.7232,0.509,1.96,2.06,1.93,-0.0179,0.999,1.85-2.10
+NYK @ CLE,Mikal Bridges 19+ pa + Josh Hart 15+ pra,2,0.6526,0.4732,2.11,2.22,2.07,-0.0191,1.004,1.85-2.10
+NYK @ CLE,Mikal Bridges 19+ pa + Josh Hart 4+ ast,2,0.5685,0.4226,2.37,2.48,2.31,-0.0226,1.009,2.10-2.50
+NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 10+ pr,2,0.786,0.5721,1.75,1.84,1.7,-0.027,1.001,1.65-1.85
+NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 1+ 3pm,2,0.7275,0.5289,1.89,1.99,1.84,-0.0291,0.998,1.65-1.85
+NYK @ CLE,Sam Merrill 3pm under 2.5 + Josh Hart 15+ pra,2,0.7669,0.5622,1.78,1.87,1.73,-0.0302,1.0,1.65-1.85
+NYK @ CLE,Mikal Bridges 1+ 3pm + Karl-Anthony Towns 1+ 3pm + Josh Hart 4+ ast,3,0.6358,0.5442,1.84,1.93,1.58,-0.1396,1.006,1.50-1.65
+NYK @ CLE,OG Anunoby 1+ 3pm + Karl-Anthony Towns 1+ 3pm + Josh Hart 4+ ast,3,0.6507,0.5663,1.77,1.85,1.51,-0.1454,1.004,1.50-1.65
+NYK @ CLE,Karl-Anthony Towns 1+ 3pm + James Harden 10+ pts + Josh Hart 4+ ast,3,0.6406,0.5627,1.78,1.87,1.52,-0.1475,1.004,1.50-1.65
+SAC @ ORL,Darius Acuff Jr. pra under 33.5 + ORL win,2,0.5247,0.4376,2.29,2.4,2.33,0.0178,1.042,2.10-2.50
+SAC @ ORL,Darius Acuff Jr. pa under 30.5 + ORL win,2,0.5393,0.4541,2.2,2.31,2.23,0.0143,1.042,2.10-2.50
+SAC @ ORL,Darius Acuff Jr. pts under 23.5 + ORL win,2,0.5396,0.4521,2.21,2.32,2.24,0.0138,1.039,2.10-2.50
 SAC @ ORL,ORL win + Desmond Bane 15+ pts,2,0.6546,0.6236,1.6,1.68,1.53,-0.0479,1.021,1.50-1.65
 SAC @ ORL,ORL win + Tristan da Silva 10+ pts,2,0.6653,0.6261,1.6,1.68,1.52,-0.0511,1.013,1.50-1.65
+SAC @ ORL,Precious Achiuwa reb under 7.5 + De'Andre Hunter 10+ pra,2,0.6809,0.5288,1.89,1.99,1.79,-0.0516,0.998,1.65-1.85
 SAC @ ORL,Precious Achiuwa reb under 7.5 + Jalen Suggs 1+ 3pm,2,0.6525,0.5094,1.96,2.06,1.86,-0.0518,0.999,1.85-2.10
-SAC @ ORL,Precious Achiuwa reb under 7.5 + De'Andre Hunter 10+ pra,2,0.6809,0.5294,1.89,1.98,1.79,-0.0518,0.998,1.65-1.85
 SAC @ ORL,Precious Achiuwa reb under 7.5 + Desmond Bane 2+ 3pm,2,0.6535,0.5102,1.96,2.06,1.86,-0.0523,0.999,1.85-2.10
 SAC @ ORL,Precious Achiuwa reb under 7.5 + Wendell Carter Jr. 6+ reb,2,0.6203,0.482,2.07,2.18,1.96,-0.0533,0.997,1.85-2.10
-SAC @ ORL,Tristan da Silva 10+ pts + Desmond Bane 15+ pts,2,0.6793,0.5882,1.7,1.79,1.56,-0.0831,1.005,1.50-1.65
+SAC @ ORL,ORL win + Jalen Suggs 1+ stl,2,0.6436,0.6186,1.62,1.7,1.5,-0.0694,1.0,1.50-1.65
 SAC @ ORL,ORL win + Desmond Bane 15+ pts + Wendell Carter Jr. 6+ reb,3,0.5615,0.5173,1.93,2.03,1.74,-0.1005,1.021,1.65-1.85
 SAC @ ORL,ORL win + Tristan da Silva 10+ pts + Wendell Carter Jr. 6+ reb,3,0.5713,0.52,1.92,2.02,1.73,-0.1025,1.015,1.65-1.85
+POR @ BKN,Mikel Brown Jr. pr under 19.5 + Donovan Clingan 1+ blk,2,0.6147,0.4264,2.34,2.46,2.33,-0.008,0.997,2.10-2.50
+POR @ BKN,Mikel Brown Jr. pr under 19.5 + Deni Avdija 4+ ast,2,0.6353,0.4446,2.25,2.36,2.23,-0.0101,0.997,2.10-2.50
 POR @ BKN,Mikel Brown Jr. pa under 21.5 + Donovan Clingan 1+ blk,2,0.6332,0.4428,2.26,2.37,2.24,-0.0102,0.998,2.10-2.50
-POR @ BKN,Mikel Brown Jr. pra under 24.5 + Donovan Clingan 1+ blk,2,0.6458,0.4516,2.21,2.32,2.19,-0.0106,0.998,2.10-2.50
-POR @ BKN,Mikel Brown Jr. pa under 21.5 + Deni Avdija 4+ ast,2,0.6535,0.4599,2.17,2.28,2.15,-0.0127,0.997,2.10-2.50
-POR @ BKN,Mikel Brown Jr. pa under 21.5 + Toumani Camara 1+ 3pm,2,0.7055,0.5051,1.98,2.08,1.95,-0.0161,0.999,1.85-2.10
-POR @ BKN,Mikel Brown Jr. pra under 24.5 + Toumani Camara 1+ 3pm,2,0.7197,0.5153,1.94,2.04,1.91,-0.0163,0.999,1.85-2.10
-POR @ BKN,Mikel Brown Jr. pra under 24.5 + Danny Wolf 5+ pa,2,0.6575,0.4706,2.12,2.23,2.08,-0.0206,0.995,1.85-2.10
-POR @ BKN,Mikel Brown Jr. pr under 20.5 + Toumani Camara 1+ 3pm,2,0.7195,0.5285,1.89,1.99,1.84,-0.0272,0.999,1.65-1.85
+POR @ BKN,Mikel Brown Jr. pr under 19.5 + Toumani Camara 1+ 3pm,2,0.6856,0.4862,2.06,2.16,2.03,-0.0123,0.999,1.85-2.10
+POR @ BKN,Mikel Brown Jr. pra under 24.5 + Deni Avdija 4+ ast,2,0.6664,0.4701,2.13,2.23,2.1,-0.0141,0.997,1.85-2.10
+POR @ BKN,Mikel Brown Jr. pa under 21.5 + Toumani Camara 1+ 3pm,2,0.7055,0.5043,1.98,2.08,1.95,-0.0155,0.999,1.85-2.10
 CHI @ MIA,Isaac Okoro 3pm under 1.5 + MIA win,2,0.5191,0.4487,2.23,2.34,2.19,-0.0189,1.022,2.10-2.50
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Patrick Williams 5+ pr,2,0.7095,0.5151,1.94,2.04,1.89,-0.0275,1.0,1.85-2.10
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Josh Giddey 15+ pa,2,0.6378,0.4651,2.15,2.26,2.09,-0.0297,0.999,1.85-2.10
@@ -76,7 +75,7 @@ MEM @ NOP,MEM win + Kris Murray 5+ pr,2,0.5332,0.5504,1.82,1.91,1.71,-0.0595,1.0
 MEM @ NOP,MEM win + Kris Murray 5+ pra,2,0.5531,0.576,1.74,1.82,1.63,-0.0638,1.003,1.50-1.65
 MEM @ NOP,MEM -4.5 + Jaylen Wells 5+ pa,2,0.4256,0.4499,2.22,2.33,2.08,-0.066,1.014,1.85-2.10
 MEM @ NOP,MEM win + Cedric Coward 4+ reb,2,0.533,0.561,1.78,1.87,1.66,-0.0674,1.002,1.65-1.85
-MEM @ NOP,MEM win + Michael Porter Jr. 10+ pa,2,0.5318,0.5595,1.79,1.88,1.64,-0.0808,0.988,1.50-1.65
+MEM @ NOP,MEM win + Michael Porter Jr. 10+ pa,2,0.5318,0.5585,1.79,1.88,1.65,-0.0802,0.988,1.50-1.65
 MEM @ NOP,Jaylen Wells 10+ pra + Kris Murray 5+ pa,2,0.645,0.5992,1.67,1.75,1.5,-0.1001,1.008,1.50-1.65
 MIL @ SAS,Brayden Burries pa under 17.5 + SAS win,2,0.5364,0.4566,2.19,2.3,2.18,-0.0069,1.031,2.10-2.50
 MIL @ SAS,Brayden Burries pts under 14.5 + SAS win,2,0.5691,0.4844,2.06,2.17,2.03,-0.0143,1.023,1.85-2.10
@@ -96,15 +95,15 @@ IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pa,2,0.6618,0.5157,1.9
 IND @ LAL,LAL win + Quentin Grimes 10+ pr,2,0.6767,0.5934,1.69,1.77,1.59,-0.0568,1.006,1.50-1.65
 IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6155,0.5178,1.93,2.03,1.81,-0.0603,0.988,1.65-1.85
 IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7427,0.6053,1.65,1.73,1.54,-0.0683,1.0,1.50-1.65
-DEN @ LAC,Darius Garland 28+ pra + Max Strus 10+ pr,2,0.577,0.419,2.39,2.51,2.34,-0.0211,1.007,2.10-2.50
-DEN @ LAC,Darius Garland 21+ pr + Max Strus 10+ pr,2,0.5547,0.4092,2.44,2.57,2.39,-0.0224,1.007,2.10-2.50
-DEN @ LAC,Rui Hachimura pr under 18.5 + Max Strus 10+ pr,2,0.5841,0.4147,2.41,2.53,2.36,-0.0226,0.999,2.10-2.50
-DEN @ LAC,Rui Hachimura pr under 18.5 + Brook Lopez 10+ pra,2,0.6301,0.4637,2.16,2.26,2.09,-0.0325,1.0,1.85-2.10
-DEN @ LAC,Darius Garland 28+ pra + Brook Lopez 10+ pra,2,0.6186,0.4657,2.15,2.25,2.07,-0.0368,1.003,1.85-2.10
-DEN @ LAC,Rui Hachimura pr under 18.5 + Darius Garland 10+ pts,2,0.6185,0.4586,2.18,2.29,2.1,-0.0379,0.997,1.85-2.10
-DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 5+ pa,2,0.6816,0.5319,1.88,1.97,1.78,-0.052,0.999,1.65-1.85
-DEN @ LAC,Max Strus 10+ pr + Darius Garland 20+ pa,2,0.7544,0.6047,1.65,1.74,1.55,-0.06,1.004,1.50-1.65
-DEN @ LAC,Max Strus 10+ pr + Brook Lopez 1+ 3pm,2,0.7422,0.6143,1.63,1.71,1.51,-0.0751,0.998,1.50-1.65
-DEN @ LAC,Max Strus 10+ pr + Darius Garland 20+ pa + Brook Lopez 10+ pra,3,0.7223,0.5352,1.87,1.96,1.68,-0.0987,1.006,1.65-1.85
-DEN @ LAC,Max Strus 10+ pr + Darius Garland 20+ pa + Brook Lopez 5+ pa,3,0.742,0.5584,1.79,1.88,1.61,-0.103,1.006,1.50-1.65
-DEN @ LAC,Darius Garland 20+ pa + Brook Lopez 1+ 3pm + Max Strus 1+ 3pm,3,0.6566,0.5122,1.95,2.05,1.73,-0.1124,1.007,1.65-1.85
+DEN @ LAC,Rui Hachimura pr under 18.5 + Max Strus 10+ pr,2,0.5841,0.4164,2.4,2.52,2.34,-0.0241,0.999,2.10-2.50
+DEN @ LAC,Darius Garland 26+ pa + Max Strus 10+ pr,2,0.5502,0.41,2.44,2.56,2.38,-0.0262,1.007,2.10-2.50
+DEN @ LAC,Darius Garland 21+ pr + Max Strus 10+ pr,2,0.5547,0.4149,2.41,2.53,2.34,-0.0277,1.007,2.10-2.50
+DEN @ LAC,Rui Hachimura pr under 18.5 + Brook Lopez 10+ pra,2,0.6301,0.4642,2.15,2.26,2.08,-0.0332,1.0,1.85-2.10
+DEN @ LAC,Rui Hachimura pr under 18.5 + Brook Lopez 5+ pa,2,0.6467,0.4853,2.06,2.16,1.98,-0.0394,1.0,1.85-2.10
+DEN @ LAC,Rui Hachimura pr under 18.5 + Darius Garland 1+ 3pm,2,0.608,0.4606,2.17,2.28,2.08,-0.0407,1.001,1.85-2.10
+DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 5+ pa,2,0.6816,0.5324,1.88,1.97,1.78,-0.0522,0.999,1.65-1.85
+DEN @ LAC,Christian Braun pr under 16.5 + Brook Lopez 5+ pa,2,0.6575,0.5131,1.95,2.05,1.85,-0.0533,1.0,1.65-1.85
+DEN @ LAC,Max Strus 10+ pr + Darius Garland 20+ pa,2,0.7544,0.6061,1.65,1.73,1.55,-0.0606,1.004,1.50-1.65
+DEN @ LAC,Max Strus 10+ pr + Keaton Wagler 15+ pra,2,0.7111,0.6035,1.66,1.74,1.53,-0.0756,1.006,1.50-1.65
+DEN @ LAC,Brook Lopez 1+ 3pm + Keaton Wagler 15+ pra,2,0.6701,0.5935,1.68,1.77,1.53,-0.0895,1.005,1.50-1.65
+DEN @ LAC,Max Strus 10+ pr + Darius Garland 20+ pa + Brook Lopez 10+ pra,3,0.7223,0.5354,1.87,1.96,1.68,-0.0987,1.006,1.65-1.85
