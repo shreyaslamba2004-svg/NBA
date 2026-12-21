@@ -35,18 +35,18 @@ SAC @ ORL,De'Andre Hunter 6+ ra + Precious Achiuwa 5+ pa,2,0.6263,0.5138,1.95,2.
 SAC @ ORL,ORL win + Jalen Suggs 1+ stl,2,0.6549,0.6173,1.62,1.7,1.51,-0.0696,0.999,1.50-1.65
 SAC @ ORL,Tristan da Silva 16+ pa + Precious Achiuwa 5+ pa,2,0.5857,0.4995,2.0,2.1,1.84,-0.0806,1.002,1.65-1.85
 SAC @ ORL,ORL win + Tristan da Silva 10+ pts + De'Andre Hunter 10+ pa,3,0.5901,0.5005,2.0,2.1,1.81,-0.0958,1.005,1.65-1.85
-POR @ BKN,Keon Ellis 3pm under 1.5 + POR win,2,0.6172,0.4334,2.31,2.42,2.28,-0.0114,1.016,2.10-2.50
-POR @ BKN,Keon Ellis 3pm under 1.5 + Danny Wolf 10+ pa,2,0.6184,0.4296,2.33,2.44,2.28,-0.0214,0.993,2.10-2.50
 POR @ BKN,Keon Ellis 3pm under 1.5 + Julius Randle 4+ ast,2,0.5886,0.4118,2.43,2.55,2.37,-0.0236,0.993,2.10-2.50
-POR @ BKN,Danny Wolf 10+ pa + Julius Randle 4+ ast,2,0.612,0.4595,2.18,2.29,2.09,-0.0379,1.005,1.85-2.10
+POR @ BKN,game over 221.5 + Jordan Poole 10+ pr,2,0.4021,0.4131,2.42,2.54,2.35,-0.0291,1.039,2.10-2.50
+POR @ BKN,Keon Ellis 3pm under 1.5 + Jordan Poole 10+ pr,2,0.6781,0.4973,2.01,2.11,1.94,-0.0343,0.998,1.85-2.10
+POR @ BKN,Julius Randle 5+ ast + Jordan Poole 10+ pr,2,0.5377,0.4082,2.45,2.57,2.36,-0.0364,1.009,2.10-2.50
+POR @ BKN,Keon Ellis 3pm under 1.5 + Jordan Poole 10+ pra,2,0.7329,0.5549,1.8,1.89,1.72,-0.0433,0.999,1.65-1.85
 POR @ BKN,Keon Ellis 3pm under 1.5 + Noah Clowney 1+ 3pm,2,0.6405,0.4812,2.08,2.18,1.99,-0.0436,0.996,1.85-2.10
-POR @ BKN,Danny Wolf 10+ pts + Noah Clowney 5+ pa,2,0.6037,0.4671,2.14,2.25,2.04,-0.0469,1.003,1.85-2.10
-POR @ BKN,Keon Ellis 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7504,0.575,1.74,1.83,1.65,-0.0486,0.997,1.65-1.85
+POR @ BKN,Keon Ellis 3pm under 1.5 + Donovan Clingan 1+ blk,2,0.648,0.502,1.99,2.09,1.9,-0.0478,1.001,1.85-2.10
+POR @ BKN,Keon Ellis 3pm under 1.5 + Noah Clowney 5+ pa,2,0.7504,0.5746,1.74,1.83,1.66,-0.0483,0.997,1.65-1.85
 POR @ BKN,Keon Ellis 3pm under 1.5 + Deni Avdija 4+ ast,2,0.6687,0.5219,1.92,2.01,1.81,-0.0529,0.998,1.65-1.85
-POR @ BKN,Danny Wolf 12+ pa + Noah Clowney 5+ pa,2,0.6536,0.5185,1.93,2.03,1.82,-0.0548,1.004,1.65-1.85
-POR @ BKN,POR win + Deni Avdija 4+ ast,2,0.6768,0.5731,1.74,1.83,1.6,-0.0804,1.008,1.50-1.65
-POR @ BKN,POR win + Noah Clowney 10+ pra,2,0.7054,0.5976,1.67,1.76,1.51,-0.0954,0.992,1.50-1.65
-POR @ BKN,POR win + Danny Wolf 5+ pa + Noah Clowney 5+ pa,3,0.7354,0.5741,1.74,1.83,1.51,-0.132,0.993,1.50-1.65
+POR @ BKN,Noah Clowney 1+ 3pm + Jordan Poole 10+ pra + Donovan Clingan 1+ blk,3,0.6495,0.5495,1.82,1.91,1.57,-0.1377,1.004,1.50-1.65
+POR @ BKN,Noah Clowney 1+ 3pm + Jordan Poole 10+ pra + Julius Randle 1+ 3pm,3,0.6495,0.5544,1.8,1.89,1.55,-0.1402,1.004,1.50-1.65
+POR @ BKN,Jordan Poole 10+ pr + Julius Randle 1+ 3pm + Danny Wolf 4+ reb,3,0.6054,0.5213,1.92,2.01,1.65,-0.1407,1.006,1.50-1.65
 CHI @ MIA,Isaac Okoro 3pm under 1.5 + MIA win,2,0.5189,0.4427,2.26,2.37,2.22,-0.0175,1.019,2.10-2.50
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Patrick Williams 5+ pr,2,0.7056,0.5095,1.96,2.06,1.91,-0.026,1.0,1.85-2.10
 CHI @ MIA,Klay Thompson 3pm under 3.5 + MIA win,2,0.5269,0.4248,2.35,2.47,2.27,-0.0349,0.979,2.10-2.50
@@ -96,17 +96,17 @@ MIL @ SAS,SAS win + Tobias Harris 15+ pr + Stephon Castle 1+ 3pm,3,0.5707,0.595,
 MIL @ SAS,SAS win + Tobias Harris 15+ pr + Julian Champagnie 4+ reb,3,0.521,0.5402,1.85,1.94,1.77,-0.0461,1.021,1.65-1.85
 MIL @ SAS,SAS win + Tobias Harris 15+ pr + Brayden Burries 4+ reb,3,0.5365,0.5543,1.8,1.89,1.72,-0.0477,1.018,1.65-1.85
 IND @ LAL,Ivica Zubac pa under 15.5 + LAL win,2,0.4811,0.4052,2.47,2.59,2.44,-0.0126,1.04,2.10-2.50
-IND @ LAL,Ivica Zubac pts under 13.5 + LAL win,2,0.484,0.4115,2.43,2.55,2.38,-0.0187,1.037,2.10-2.50
-IND @ LAL,game over 228.5 + Quentin Grimes 10+ pr,2,0.4315,0.4043,2.47,2.6,2.42,-0.0201,1.038,2.10-2.50
-IND @ LAL,LAL win + Quentin Grimes 10+ pa,2,0.6708,0.5907,1.69,1.78,1.61,-0.0514,1.014,1.50-1.65
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pr,2,0.6772,0.5195,1.92,2.02,1.82,-0.0524,0.997,1.65-1.85
-IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ ast,2,0.5847,0.4666,2.14,2.25,2.02,-0.0564,1.003,1.85-2.10
+IND @ LAL,game over 228.5 + Quentin Grimes 10+ pa,2,0.4229,0.4024,2.49,2.61,2.44,-0.0202,1.043,2.10-2.50
+IND @ LAL,Quentin Grimes 17+ pra + LAL win,2,0.4976,0.4159,2.4,2.52,2.36,-0.0205,1.029,2.10-2.50
+IND @ LAL,LAL win + Quentin Grimes 10+ pa,2,0.6708,0.5904,1.69,1.78,1.61,-0.0514,1.014,1.50-1.65
+IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ ast,2,0.5847,0.4659,2.15,2.25,2.03,-0.056,1.003,1.85-2.10
 IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6184,0.5208,1.92,2.02,1.81,-0.0574,0.993,1.65-1.85
-IND @ LAL,game over 228.5 + Walker Kessler 15+ pra,2,0.4609,0.4661,2.15,2.25,2.02,-0.0578,1.023,1.85-2.10
 IND @ LAL,Quentin Grimes 6+ ra + Walker Kessler 1+ blk,2,0.5631,0.4502,2.22,2.33,2.09,-0.0581,1.001,1.85-2.10
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pa,2,0.6584,0.5131,1.95,2.05,1.83,-0.0602,0.994,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7453,0.6078,1.65,1.73,1.54,-0.0669,1.001,1.50-1.65
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.58,1.72,1.81,1.61,-0.0675,0.999,1.50-1.65
+IND @ LAL,Quentin Grimes 6+ ra + Ziaire Williams 5+ pra,2,0.5673,0.4558,2.19,2.3,2.06,-0.0588,1.002,1.85-2.10
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pa,2,0.6584,0.5129,1.95,2.05,1.83,-0.0602,0.994,1.65-1.85
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7453,0.607,1.65,1.73,1.54,-0.0665,1.001,1.50-1.65
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.5789,1.73,1.81,1.61,-0.067,0.999,1.50-1.65
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 1+ 3pm,2,0.6694,0.5499,1.82,1.91,1.69,-0.0697,1.001,1.65-1.85
 DEN @ LAC,Keaton Wagler reb under 4.5 + Max Strus 10+ pra,2,0.6147,0.4486,2.23,2.34,2.16,-0.0293,0.999,2.10-2.50
 DEN @ LAC,Keaton Wagler reb under 4.5 + Brook Lopez 10+ pra,2,0.6078,0.4444,2.25,2.36,2.18,-0.0299,0.999,2.10-2.50
 DEN @ LAC,Keaton Wagler reb under 4.5 + Brook Lopez 5+ pa,2,0.6254,0.4618,2.17,2.27,2.09,-0.0327,1.0,1.85-2.10
