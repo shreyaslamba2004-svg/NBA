@@ -11,22 +11,22 @@ CHI @ MIA,Isaac Okoro 3pm under 1.5 + Patrick Williams 5+ pr,2,0.6486,0.5149,1.9
 CHI @ MIA,Isaac Okoro 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6403,0.5216,1.92,2.01,1.79,-0.0664,0.998,1.65-1.85
 CHI @ MIA,Isaac Okoro 3pm under 1.5 + Bam Adebayo 20+ pr,2,0.6432,0.5266,1.9,1.99,1.77,-0.0673,0.998,1.65-1.85
 CHI @ MIA,Matas Buzelis 15+ pr + Josh Giddey 6+ ast,2,0.6723,0.5969,1.68,1.76,1.53,-0.0886,1.004,1.50-1.65
-CHI @ MIA,Matas Buzelis 15+ pr + Bam Adebayo 15+ pts,2,0.6635,0.5963,1.68,1.76,1.52,-0.0951,1.001,1.50-1.65
+CHI @ MIA,Matas Buzelis 15+ pr + Bam Adebayo 15+ pts,2,0.6635,0.5961,1.68,1.76,1.52,-0.0951,1.001,1.50-1.65
 CHI @ MIA,Patrick Williams 5+ pr + Matas Buzelis 15+ pra + Josh Giddey 6+ ast,3,0.6649,0.543,1.84,1.93,1.62,-0.1227,1.007,1.50-1.65
-PHX @ MIN,Khaman Maluach 8+ ra + Miles Bridges 10+ pts,2,0.5782,0.4306,2.32,2.44,2.26,-0.0264,1.003,2.10-2.50
-PHX @ MIN,Khaman Maluach 17+ pra + Miles Bridges 10+ pts,2,0.5409,0.4077,2.45,2.58,2.39,-0.0275,1.009,2.10-2.50
-PHX @ MIN,Khaman Maluach 16+ pr + Miles Bridges 10+ pts,2,0.5402,0.4128,2.42,2.54,2.34,-0.0338,1.008,2.10-2.50
-PHX @ MIN,Khaman Maluach 8+ ra + Devin Booker 1+ 3pm,2,0.6057,0.4649,2.15,2.26,2.07,-0.0365,1.002,1.85-2.10
-PHX @ MIN,Devin Booker 8+ ra + Khaman Maluach 5+ pa,2,0.6242,0.4777,2.09,2.2,2.01,-0.039,1.002,1.85-2.10
-PHX @ MIN,Khaman Maluach 8+ ra + LaMelo Ball 2+ 3pm,2,0.5925,0.4593,2.18,2.29,2.09,-0.0408,1.001,1.85-2.10
-PHX @ MIN,Miles Bridges 10+ pts + Jonathan Kuminga 4+ reb,2,0.6702,0.6009,1.66,1.75,1.51,-0.0944,1.001,1.50-1.65
-PHX @ MIN,Khaman Maluach 5+ pa + Miles Bridges 10+ pts + Devin Booker 1+ 3pm,3,0.7071,0.5801,1.72,1.81,1.51,-0.1257,1.005,1.50-1.65
-PHX @ MIN,Khaman Maluach 5+ pa + Miles Bridges 10+ pts + Jonathan Kuminga 4+ reb,3,0.622,0.5118,1.95,2.05,1.71,-0.1259,1.005,1.65-1.85
-PHX @ MIN,Khaman Maluach 5+ pa + Miles Bridges 10+ pts + Jonathan Kuminga 10+ pts,3,0.6464,0.5391,1.85,1.95,1.61,-0.1305,1.004,1.50-1.65
-PHX @ MIN,Miles Bridges 10+ pts + Devin Booker 1+ 3pm + Jonathan Kuminga 4+ reb,3,0.5996,0.516,1.94,2.03,1.66,-0.1413,1.003,1.65-1.85
-PHX @ MIN,Miles Bridges 10+ pts + Jonathan Kuminga 4+ reb + LaMelo Ball 2+ 3pm,3,0.5877,0.511,1.96,2.05,1.68,-0.1434,1.003,1.65-1.85
-MIL @ SAS,SAS win + game under 226.5,2,0.4762,0.4246,2.36,2.47,2.16,-0.0815,1.002,2.10-2.50
-MIL @ SAS,SAS win + game over 226.5,2,0.4009,0.4263,2.35,2.46,2.14,-0.0857,0.997,2.10-2.50
+PHX @ MIN,Khaman Maluach 16+ pr + Miles Bridges 10+ pts,2,0.5402,0.4128,2.42,2.54,2.36,-0.0272,1.008,2.10-2.50
+PHX @ MIN,Khaman Maluach 8+ ra + Miles Bridges 10+ pts,2,0.5782,0.4336,2.31,2.42,2.24,-0.0292,1.003,2.10-2.50
+PHX @ MIN,Khaman Maluach 17+ pra + Miles Bridges 10+ pts,2,0.5409,0.4099,2.44,2.56,2.37,-0.0295,1.009,2.10-2.50
+PHX @ MIN,Dejounte Murray 21+ pra + Khaman Maluach 5+ pa,2,0.5967,0.4619,2.17,2.27,2.07,-0.0418,1.004,1.85-2.10
+PHX @ MIN,Khaman Maluach 8+ ra + LaMelo Ball 2+ 3pm,2,0.5925,0.4598,2.17,2.28,2.08,-0.0419,1.001,1.85-2.10
+PHX @ MIN,Khaman Maluach 8+ ra + Devin Booker 1+ 3pm,2,0.6057,0.472,2.12,2.22,2.03,-0.0419,1.002,1.85-2.10
+PHX @ MIN,Miles Bridges 10+ pts + Jonathan Kuminga 4+ reb,2,0.6702,0.6031,1.66,1.74,1.5,-0.0954,1.001,1.50-1.65
+PHX @ MIN,Khaman Maluach 5+ pa + Miles Bridges 10+ pts + Jonathan Kuminga 4+ reb,3,0.622,0.5142,1.94,2.04,1.7,-0.1272,1.005,1.65-1.85
+PHX @ MIN,Khaman Maluach 5+ pa + Miles Bridges 10+ pts + Ayo Dosunmu 1+ 3pm,3,0.6995,0.578,1.73,1.82,1.51,-0.1274,1.005,1.50-1.65
+PHX @ MIN,Khaman Maluach 5+ pa + Miles Bridges 10+ pts + Jonathan Kuminga 10+ pts,3,0.6464,0.5351,1.87,1.96,1.63,-0.1283,1.004,1.50-1.65
+PHX @ MIN,Miles Bridges 10+ pts + LaMelo Ball 2+ 3pm + Jonathan Kuminga 4+ reb,3,0.5877,0.509,1.96,2.06,1.69,-0.1423,1.003,1.65-1.85
+PHX @ MIN,Miles Bridges 10+ pts + Ayo Dosunmu 1+ 3pm + Jonathan Kuminga 4+ reb,3,0.5928,0.5159,1.94,2.04,1.66,-0.1447,1.002,1.65-1.85
+MIL @ SAS,SAS win + game under 225.5,2,0.4587,0.4382,2.28,2.4,2.1,-0.0815,1.003,1.85-2.10
+MIL @ SAS,SAS win + game over 225.5,2,0.4185,0.4355,2.3,2.41,2.1,-0.087,0.997,1.85-2.10
 IND @ LAL,LAL win + game under 228.5,2,0.3719,0.3804,2.63,2.76,2.42,-0.08,1.003,2.10-2.50
 IND @ LAL,LAL win + game over 228.5,2,0.3772,0.3881,2.58,2.71,2.36,-0.0856,0.997,2.10-2.50
 DEN @ LAC,DEN win + game under 228.5,2,0.3619,0.3802,2.63,2.76,2.45,-0.0687,1.016,2.10-2.50
