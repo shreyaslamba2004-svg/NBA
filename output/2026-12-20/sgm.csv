@@ -1,32 +1,37 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ BOS,Duncan Robinson pts under 13.5 + BOS win,2,0.4128,0.4237,2.36,2.48,2.44,0.0348,1.049,2.10-2.50
-DET @ BOS,Daniss Jenkins pts under 15.5 + BOS win,2,0.4264,0.4289,2.33,2.45,2.4,0.0304,1.052,2.10-2.50
-DET @ BOS,Sam Hauser 6+ pts + BOS win,2,0.4654,0.4427,2.26,2.37,2.31,0.0239,1.028,2.10-2.50
-DET @ BOS,Isaiah Joe pts under 14.5 + Jayson Tatum 1+ 3pm,2,0.617,0.4943,2.02,2.12,2.02,-0.0019,1.0,1.85-2.10
-DET @ BOS,Isaiah Joe pts under 14.5 + Ausar Thompson 10+ pr,2,0.6018,0.4864,2.06,2.16,2.03,-0.0105,0.994,1.85-2.10
-DET @ BOS,Sam Hauser 6+ pts + Derrick White 1+ 3pm,2,0.6526,0.4941,2.02,2.13,1.99,-0.0181,1.004,1.85-2.10
-DET @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5019,0.5917,1.69,1.77,1.57,-0.0715,1.023,1.50-1.65
-DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5222,0.5952,1.68,1.76,1.54,-0.0844,0.998,1.50-1.65
-DET @ BOS,BOS win + Derrick White 1+ 3pm + Jayson Tatum 2+ 3pm,3,0.4523,0.5123,1.95,2.05,1.73,-0.1124,1.034,1.65-1.85
-DET @ BOS,BOS win + Derrick White 1+ 3pm + Jayson Tatum 4+ ast,3,0.4906,0.5468,1.83,1.92,1.62,-0.115,1.025,1.50-1.65
-DET @ BOS,BOS win + Jayson Tatum 6+ reb + Derrick White 1+ 3pm,3,0.47,0.5146,1.94,2.04,1.7,-0.1259,1.007,1.65-1.85
-GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 15+ pr,2,0.5404,0.4151,2.41,2.53,2.46,0.0232,1.001,2.10-2.50
-GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pts,2,0.5492,0.4273,2.34,2.46,2.38,0.0159,0.998,2.10-2.50
-GSW @ MIL,Kyle Kuzma 15+ pts + Brandin Podziemski 20+ pra,2,0.5668,0.4138,2.42,2.54,2.45,0.0153,1.006,2.10-2.50
-GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pa,2,0.592,0.4846,2.06,2.17,2.06,0.0005,1.001,1.85-2.10
-GSW @ MIL,Charles Bassey pts under 10.5 + Ryan Rollins 1+ 3pm,2,0.5635,0.4721,2.12,2.22,2.1,-0.0101,0.999,1.85-2.10
-GSW @ MIL,Charles Bassey pts under 10.5 + Brandin Podziemski 15+ pra,2,0.5937,0.5039,1.98,2.08,1.96,-0.014,0.999,1.85-2.10
-GSW @ MIL,Brayden Burries 6+ reb + Kyle Kuzma 10+ pa,2,0.6574,0.5163,1.94,2.03,1.85,-0.0469,1.003,1.65-1.85
-GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Brandin Podziemski 15+ pr + Ryan Rollins 1+ 3pm,4,0.6579,0.4686,2.13,2.24,1.82,-0.1454,1.002,1.65-1.85
-IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4095,0.4152,2.41,2.53,2.41,-0.0011,1.03,2.10-2.50
-IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pr,2,0.5318,0.4179,2.39,2.51,2.31,-0.0339,1.012,2.10-2.50
-IND @ LAC,Max Strus 3pm under 2.5 + Brook Lopez 1+ blk,2,0.5198,0.3861,2.59,2.72,2.5,-0.0359,0.997,2.10-2.50
-IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pra,2,0.5936,0.4692,2.13,2.24,2.04,-0.0446,1.003,1.85-2.10
-IND @ LAC,Keaton Wagler 19+ pra + Darius Garland 1+ 3pm,2,0.6014,0.4772,2.1,2.2,2.0,-0.0459,1.003,1.85-2.10
-IND @ LAC,Keaton Wagler 19+ pra + Darius Garland 4+ ast,2,0.5836,0.4706,2.12,2.23,2.02,-0.0514,1.002,1.85-2.10
-IND @ LAC,IND win + Obi Toppin 10+ pra,2,0.4604,0.5357,1.87,1.96,1.76,-0.0552,1.023,1.65-1.85
-IND @ LAC,IND win + Obi Toppin 5+ pa,2,0.5042,0.5804,1.72,1.81,1.62,-0.0611,1.013,1.50-1.65
-IND @ LAC,IND win + Andrew Nembhard 1+ 3pm,2,0.4537,0.5269,1.9,1.99,1.78,-0.0615,1.015,1.65-1.85
-IND @ LAC,IND win + Andrew Nembhard 15+ pra,2,0.5032,0.5811,1.72,1.81,1.61,-0.0621,1.013,1.50-1.65
-IND @ LAC,IND win + Kelly Oubre Jr. 10+ pra,2,0.5037,0.5819,1.72,1.8,1.61,-0.0629,1.012,1.50-1.65
-IND @ LAC,Max Strus 3pm under 2.5 + Darius Garland 1+ 3pm,2,0.6898,0.5596,1.79,1.88,1.67,-0.0654,0.997,1.65-1.85
+DET @ BOS,Daniss Jenkins pts under 15.5 + BOS win,2,0.4253,0.4301,2.33,2.44,2.4,0.0332,1.057,2.10-2.50
+DET @ BOS,Isaiah Joe pra under 20.5 + BOS win,2,0.44,0.4179,2.39,2.51,2.46,0.0297,1.048,2.10-2.50
+DET @ BOS,Isaiah Joe pa under 17.5 + BOS win,2,0.4368,0.4208,2.38,2.5,2.44,0.0277,1.052,2.10-2.50
+DET @ BOS,Isaiah Joe 3pm under 3.5 + BOS win,2,0.5103,0.4926,2.03,2.13,2.04,0.0032,1.028,1.85-2.10
+DET @ BOS,Mitchell Robinson pr under 15.5 + Paul George 1+ 3pm,2,0.6933,0.4899,2.04,2.14,2.03,-0.0034,0.999,1.85-2.10
+DET @ BOS,Mitchell Robinson pr under 15.5 + Jayson Tatum 1+ 3pm,2,0.7092,0.5038,1.98,2.08,1.98,-0.0047,1.0,1.85-2.10
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 4+ ast,2,0.6779,0.5278,1.89,1.99,1.81,-0.0458,1.0,1.65-1.85
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Derrick White 1+ 3pm,2,0.7044,0.5463,1.83,1.92,1.75,-0.0459,0.998,1.65-1.85
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Paul George 1+ 3pm,2,0.7282,0.5671,1.76,1.85,1.68,-0.0464,0.999,1.65-1.85
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 1+ 3pm,2,0.7446,0.583,1.72,1.8,1.63,-0.048,0.999,1.50-1.65
+DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5066,0.5891,1.7,1.78,1.54,-0.0925,0.996,1.50-1.65
+DET @ BOS,BOS win + Ronald Holland II 5+ pr,2,0.5242,0.6033,1.66,1.74,1.5,-0.0941,0.991,1.50-1.65
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 15+ pr,2,0.6378,0.4279,2.34,2.45,2.42,0.0373,1.007,2.10-2.50
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pts,2,0.648,0.4404,2.27,2.38,2.34,0.0296,1.004,2.10-2.50
+GSW @ MIL,AJ Green 8+ pts + Brayden Burries 4+ reb,2,0.6604,0.4675,2.14,2.25,2.17,0.0127,1.002,2.10-2.50
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pa,2,0.6988,0.4975,2.01,2.11,2.03,0.0102,1.002,1.85-2.10
+GSW @ MIL,AJ Green 8+ pts + Ryan Rollins 1+ 3pm,2,0.6677,0.4862,2.06,2.16,2.06,0.0026,1.002,1.85-2.10
+GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pa,2,0.5678,0.479,2.09,2.19,2.06,-0.011,1.0,1.85-2.10
+GSW @ MIL,Brayden Burries 6+ reb + Kyle Kuzma 10+ pa,2,0.6676,0.5184,1.93,2.03,1.85,-0.0432,1.002,1.65-1.85
+GSW @ MIL,Kyle Kuzma 15+ pr + Brandin Podziemski 20+ pra + Stephen Curry 3+ 3pm,3,0.6135,0.4817,2.08,2.18,1.85,-0.1108,1.005,1.65-1.85
+GSW @ MIL,Kyle Kuzma 10+ pts + Brandin Podziemski 20+ pra + Stephen Curry 3+ 3pm,3,0.6247,0.497,2.01,2.11,1.78,-0.1153,1.005,1.65-1.85
+GSW @ MIL,Kyle Kuzma 1+ 3pm + Ryan Rollins 1+ 3pm + Brandin Podziemski 20+ pra,3,0.6892,0.5667,1.76,1.85,1.54,-0.1291,1.002,1.50-1.65
+GSW @ MIL,Kyle Kuzma 10+ pa + Brandin Podziemski 20+ pra + Stephen Curry 3+ 3pm,3,0.6753,0.5627,1.78,1.87,1.55,-0.1299,1.005,1.50-1.65
+GSW @ MIL,Kyle Kuzma 1+ 3pm + Brandin Podziemski 15+ pr + Stephen Curry 3+ 3pm,3,0.6556,0.5498,1.82,1.91,1.58,-0.1316,1.005,1.50-1.65
+IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pr,2,0.5318,0.4173,2.4,2.52,2.31,-0.0353,1.012,2.10-2.50
+IND @ LAC,Brook Lopez 16+ pr + Keaton Wagler 10+ pa,2,0.5441,0.4167,2.4,2.52,2.31,-0.0369,1.007,2.10-2.50
+IND @ LAC,Keaton Wagler 6+ ra + Max Strus 10+ pr,2,0.5836,0.4639,2.16,2.26,2.07,-0.039,1.014,1.85-2.10
+IND @ LAC,Keaton Wagler 16+ pr + Max Strus 10+ pr,2,0.5333,0.4285,2.33,2.45,2.23,-0.043,1.012,2.10-2.50
+IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pra,2,0.5936,0.468,2.14,2.24,2.04,-0.0456,1.003,1.85-2.10
+IND @ LAC,Keaton Wagler 19+ pra + Darius Garland 1+ 3pm,2,0.6014,0.4765,2.1,2.2,2.0,-0.0472,1.003,1.85-2.10
+IND @ LAC,Keaton Wagler 6+ ra + Max Strus 10+ pra,2,0.6505,0.5194,1.93,2.02,1.83,-0.0505,1.003,1.65-1.85
+IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 4+ ast,2,0.6392,0.5132,1.95,2.05,1.84,-0.0533,1.002,1.65-1.85
+IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 1+ 3pm,2,0.6582,0.5283,1.89,1.99,1.79,-0.0533,1.002,1.65-1.85
+IND @ LAC,Max Strus 3pm under 2.5 + Obi Toppin 5+ pa,2,0.6926,0.5699,1.75,1.84,1.64,-0.0655,1.001,1.50-1.65
+IND @ LAC,Max Strus 3pm under 2.5 + Andrew Nembhard 15+ pra,2,0.6894,0.5665,1.77,1.85,1.65,-0.0677,0.999,1.50-1.65
+IND @ LAC,Max Strus 3pm under 2.5 + Andrew Nembhard 4+ ast,2,0.6961,0.5778,1.73,1.82,1.61,-0.0693,1.0,1.50-1.65
