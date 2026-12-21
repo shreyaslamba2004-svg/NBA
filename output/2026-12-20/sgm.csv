@@ -10,18 +10,14 @@ DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5222,0.5952,1.68,1.76,1.54,-0.0844,0
 DET @ BOS,BOS win + Derrick White 1+ 3pm + Jayson Tatum 2+ 3pm,3,0.4523,0.5123,1.95,2.05,1.73,-0.1124,1.034,1.65-1.85
 DET @ BOS,BOS win + Derrick White 1+ 3pm + Jayson Tatum 4+ ast,3,0.4906,0.5468,1.83,1.92,1.62,-0.115,1.025,1.50-1.65
 DET @ BOS,BOS win + Jayson Tatum 6+ reb + Derrick White 1+ 3pm,3,0.47,0.5146,1.94,2.04,1.7,-0.1259,1.007,1.65-1.85
-GSW @ MIL,Kyle Kuzma 15+ pts + Brayden Burries 4+ reb,2,0.5884,0.4378,2.28,2.4,2.37,0.0377,1.001,2.10-2.50
-GSW @ MIL,Kyle Kuzma 15+ pts + Ryan Rollins 1+ 3pm,2,0.6042,0.4564,2.19,2.3,2.26,0.0322,1.001,2.10-2.50
-GSW @ MIL,Kyle Kuzma 15+ pts + Ryan Rollins 4+ ast,2,0.536,0.4153,2.41,2.53,2.48,0.0291,1.006,2.10-2.50
-GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pa,2,0.592,0.4864,2.06,2.16,2.04,-0.0094,1.001,1.85-2.10
-GSW @ MIL,Charles Bassey pts under 10.5 + Ryan Rollins 1+ 3pm,2,0.5635,0.469,2.13,2.24,2.1,-0.0165,0.999,1.85-2.10
-GSW @ MIL,Charles Bassey pts under 10.5 + Brandin Podziemski 1+ 3pm,2,0.57,0.4851,2.06,2.16,2.01,-0.0237,0.998,1.85-2.10
-GSW @ MIL,Brayden Burries 6+ reb + Brandin Podziemski 1+ 3pm,2,0.6328,0.5173,1.93,2.03,1.81,-0.0637,1.0,1.65-1.85
-GSW @ MIL,Brayden Burries 6+ reb + Kel'el Ware 6+ reb,2,0.6215,0.511,1.96,2.05,1.83,-0.0642,1.001,1.65-1.85
-GSW @ MIL,Kyle Kuzma 15+ pr + Brayden Burries 4+ reb + Ryan Rollins 4+ ast,3,0.6409,0.5047,1.98,2.08,1.76,-0.1129,1.004,1.65-1.85
-GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm,3,0.7369,0.5733,1.74,1.83,1.55,-0.1135,1.0,1.50-1.65
-GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Kel'el Ware 6+ reb,3,0.7342,0.5873,1.7,1.79,1.5,-0.118,1.004,1.50-1.65
-GSW @ MIL,Kyle Kuzma 10+ pts + Ryan Rollins 4+ ast + Kel'el Ware 6+ reb,3,0.6654,0.5543,1.8,1.89,1.57,-0.1298,1.004,1.50-1.65
+GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 15+ pr,2,0.5404,0.4151,2.41,2.53,2.46,0.0232,1.001,2.10-2.50
+GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pts,2,0.5492,0.4273,2.34,2.46,2.38,0.0159,0.998,2.10-2.50
+GSW @ MIL,Kyle Kuzma 15+ pts + Brandin Podziemski 20+ pra,2,0.5668,0.4138,2.42,2.54,2.45,0.0153,1.006,2.10-2.50
+GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pa,2,0.592,0.4846,2.06,2.17,2.06,0.0005,1.001,1.85-2.10
+GSW @ MIL,Charles Bassey pts under 10.5 + Ryan Rollins 1+ 3pm,2,0.5635,0.4721,2.12,2.22,2.1,-0.0101,0.999,1.85-2.10
+GSW @ MIL,Charles Bassey pts under 10.5 + Brandin Podziemski 15+ pra,2,0.5937,0.5039,1.98,2.08,1.96,-0.014,0.999,1.85-2.10
+GSW @ MIL,Brayden Burries 6+ reb + Kyle Kuzma 10+ pa,2,0.6574,0.5163,1.94,2.03,1.85,-0.0469,1.003,1.65-1.85
+GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Brandin Podziemski 15+ pr + Ryan Rollins 1+ 3pm,4,0.6579,0.4686,2.13,2.24,1.82,-0.1454,1.002,1.65-1.85
 IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4095,0.4152,2.41,2.53,2.41,-0.0011,1.03,2.10-2.50
 IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pr,2,0.5318,0.4179,2.39,2.51,2.31,-0.0339,1.012,2.10-2.50
 IND @ LAC,Max Strus 3pm under 2.5 + Brook Lopez 1+ blk,2,0.5198,0.3861,2.59,2.72,2.5,-0.0359,0.997,2.10-2.50
