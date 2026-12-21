@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ BOS,Daniss Jenkins pts under 15.5 + BOS win,2,0.4253,0.4301,2.33,2.44,2.44,0.0515,1.057,2.10-2.50
-DET @ BOS,Isaiah Joe pa under 17.5 + BOS win,2,0.4368,0.422,2.37,2.49,2.48,0.0445,1.052,2.10-2.50
-DET @ BOS,Duncan Robinson pts under 13.5 + BOS win,2,0.4197,0.4245,2.36,2.47,2.45,0.042,1.046,2.10-2.50
-DET @ BOS,Isaiah Joe pts under 14.5 + Kevin Huerter 5+ pr,2,0.6119,0.4784,2.09,2.19,2.09,0.0001,0.999,1.85-2.10
-DET @ BOS,Isaiah Joe pts under 14.5 + Paul George 1+ 3pm,2,0.5844,0.4741,2.11,2.21,2.09,-0.0089,1.002,1.85-2.10
-DET @ BOS,Mitchell Robinson pr under 14.5 + Kevin Huerter 5+ pr,2,0.6791,0.4836,2.07,2.17,2.04,-0.0118,1.0,1.85-2.10
-DET @ BOS,Isaiah Joe 3pm under 3.5 + Kevin Huerter 5+ pr,2,0.7643,0.5617,1.78,1.87,1.73,-0.0272,0.998,1.65-1.85
-DET @ BOS,Isaiah Joe 3pm under 3.5 + Derrick White 1+ 3pm,2,0.7044,0.5285,1.89,1.99,1.83,-0.0339,0.998,1.65-1.85
-DET @ BOS,Isaiah Joe 3pm under 3.5 + Jayson Tatum 4+ reb,2,0.7617,0.5785,1.73,1.82,1.67,-0.0359,1.0,1.65-1.85
-DET @ BOS,BOS win + Jayson Tatum 4+ ast,2,0.5392,0.6308,1.59,1.66,1.5,-0.0538,1.022,1.50-1.65
-DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5066,0.585,1.71,1.79,1.58,-0.0743,0.996,1.50-1.65
-DET @ BOS,BOS win + Ronald Holland II 5+ pr,2,0.5242,0.6062,1.65,1.73,1.52,-0.0794,0.991,1.50-1.65
-GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 15+ pr,2,0.6378,0.4721,2.12,2.22,2.43,0.1453,1.007,2.10-2.50
-GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pts,2,0.648,0.4892,2.04,2.15,2.32,0.134,1.004,2.10-2.50
-GSW @ MIL,AJ Green 8+ pts + Brandin Podziemski 20+ pra,2,0.6192,0.4894,2.04,2.15,2.29,0.121,1.009,2.10-2.50
-GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pa,2,0.6988,0.5518,1.81,1.9,2.02,0.1135,1.002,1.85-2.10
-GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pa,2,0.5678,0.48,2.08,2.19,2.05,-0.0152,1.0,1.85-2.10
-GSW @ MIL,Gui Santos 10+ pts + Kyle Kuzma 10+ pa,2,0.5526,0.4741,2.11,2.21,2.05,-0.0273,1.001,1.85-2.10
-GSW @ MIL,Brayden Burries 6+ reb + Kyle Kuzma 10+ pa,2,0.6676,0.5235,1.91,2.01,1.82,-0.0479,1.002,1.65-1.85
-GSW @ MIL,Kyle Kuzma 10+ pts + AJ Green 10+ pra,2,0.7653,0.6134,1.63,1.71,1.54,-0.0572,1.003,1.50-1.65
-GSW @ MIL,Kyle Kuzma 10+ pts + Brandin Podziemski 20+ pra,2,0.7468,0.6144,1.63,1.71,1.52,-0.0668,1.002,1.50-1.65
-GSW @ MIL,AJ Green 10+ pra + Brandin Podziemski 20+ pra,2,0.7296,0.6121,1.63,1.72,1.52,-0.0701,1.005,1.50-1.65
-GSW @ MIL,Kyle Kuzma 10+ pts + AJ Green 10+ pra + Brayden Burries 4+ reb,3,0.6934,0.5122,1.95,2.05,1.77,-0.0934,1.005,1.65-1.85
-GSW @ MIL,Kyle Kuzma 15+ pr + Brayden Burries 4+ reb + Brandin Podziemski 20+ pra,3,0.664,0.4935,2.03,2.13,1.83,-0.0966,1.003,1.65-1.85
+DET @ BOS,Daniss Jenkins pts under 15.5 + BOS win,2,0.4264,0.4289,2.33,2.45,2.44,0.0487,1.052,2.10-2.50
+DET @ BOS,Sam Hauser 6+ pts + BOS win,2,0.4654,0.4451,2.25,2.36,2.35,0.0478,1.028,2.10-2.50
+DET @ BOS,Duncan Robinson pts under 13.5 + BOS win,2,0.4128,0.4237,2.36,2.48,2.45,0.04,1.049,2.10-2.50
+DET @ BOS,Isaiah Joe pts under 14.5 + Kevin Huerter 5+ pr,2,0.6272,0.4809,2.08,2.18,2.09,0.007,0.998,1.85-2.10
+DET @ BOS,Isaiah Joe pts under 14.5 + Jayson Tatum 1+ 3pm,2,0.617,0.4906,2.04,2.14,2.03,-0.0032,1.0,1.85-2.10
+DET @ BOS,Sam Hauser 6+ pts + Kevin Huerter 5+ pr,2,0.6995,0.5169,1.93,2.03,1.92,-0.0066,1.0,1.85-2.10
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Kevin Huerter 5+ pr,2,0.7799,0.5648,1.77,1.86,1.73,-0.0203,0.999,1.65-1.85
+DET @ BOS,Isaiah Joe 3pm under 3.5 + Derrick White 1+ 3pm,2,0.7246,0.5371,1.86,1.96,1.81,-0.0281,0.999,1.65-1.85
+DET @ BOS,Ausar Thompson ast under 5.5 + Jayson Tatum 1+ 3pm,2,0.6666,0.5184,1.93,2.03,1.84,-0.047,0.998,1.65-1.85
+DET @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5019,0.5848,1.71,1.8,1.62,-0.0514,1.023,1.50-1.65
+DET @ BOS,BOS win + Jayson Tatum 4+ ast,2,0.5452,0.6291,1.59,1.67,1.5,-0.0546,1.017,1.50-1.65
+DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5222,0.5917,1.69,1.77,1.58,-0.0664,0.998,1.50-1.65
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 15+ pr,2,0.5568,0.4562,2.19,2.3,2.43,0.1068,1.009,2.10-2.50
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pts,2,0.5659,0.4728,2.11,2.22,2.32,0.096,1.006,2.10-2.50
+GSW @ MIL,AJ Green 8+ pts + Brandin Podziemski 20+ pra,2,0.5411,0.4707,2.12,2.23,2.29,0.0781,1.004,2.10-2.50
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pa,2,0.6071,0.5328,1.88,1.97,2.02,0.0752,1.004,1.85-2.10
+GSW @ MIL,AJ Green 8+ pts + Kyle Kuzma 10+ pr + Brandin Podziemski 15+ pra,3,0.5991,0.5008,2.0,2.1,2.04,0.0197,1.004,1.85-2.10
+GSW @ MIL,Charles Bassey pts under 10.5 + Kyle Kuzma 10+ pa,2,0.592,0.4856,2.06,2.16,2.05,-0.0037,1.001,1.85-2.10
+GSW @ MIL,Brayden Burries 6+ reb + Kyle Kuzma 10+ pa,2,0.6574,0.5214,1.92,2.01,1.82,-0.0517,1.003,1.65-1.85
+GSW @ MIL,Kyle Kuzma 15+ pr + Brandin Podziemski 20+ pra + Brayden Burries 4+ reb,3,0.6776,0.4963,2.01,2.12,1.83,-0.0913,1.003,1.65-1.85
+GSW @ MIL,Kyle Kuzma 10+ pts + Brandin Podziemski 20+ pra + Brayden Burries 4+ reb,3,0.6896,0.5151,1.94,2.04,1.75,-0.0989,1.002,1.65-1.85
+GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Brandin Podziemski 10+ pts,3,0.7197,0.5485,1.82,1.91,1.63,-0.1051,1.002,1.50-1.65
+GSW @ MIL,Brandin Podziemski 20+ pra + Kyle Kuzma 1+ 3pm + Brayden Burries 4+ reb,3,0.6891,0.542,1.85,1.94,1.63,-0.1159,1.002,1.50-1.65
+GSW @ MIL,Brandin Podziemski 20+ pra + Kyle Kuzma 10+ pa + Brayden Burries 4+ reb,3,0.7396,0.5803,1.72,1.81,1.52,-0.1162,1.0,1.50-1.65
 IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pr,2,0.5318,0.4173,2.4,2.52,2.31,-0.0353,1.012,2.10-2.50
 IND @ LAC,Brook Lopez 16+ pr + Keaton Wagler 10+ pa,2,0.5441,0.4167,2.4,2.52,2.31,-0.0369,1.007,2.10-2.50
 IND @ LAC,Keaton Wagler 6+ ra + Max Strus 10+ pr,2,0.5836,0.4639,2.16,2.26,2.07,-0.039,1.014,1.85-2.10
