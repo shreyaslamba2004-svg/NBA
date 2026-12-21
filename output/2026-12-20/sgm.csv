@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ ATL,Kingston Flemings pts under 12.5 + Shai Gilgeous-Alexander 4+ ast,2,0.5454,0.4202,2.38,2.5,2.39,0.0026,0.999,2.10-2.50
-OKC @ ATL,Kingston Flemings pts under 12.5 + Kenrich Williams 10+ pra,2,0.5956,0.4591,2.18,2.29,2.18,0.0023,0.999,2.10-2.50
-OKC @ ATL,Kingston Flemings pts under 12.5 + Isaiah Hartenstein 8+ reb,2,0.5352,0.4097,2.44,2.56,2.44,-0.0014,0.993,2.10-2.50
-OKC @ ATL,Corey Kispert 4+ reb + Kenrich Williams 5+ pa,2,0.6354,0.468,2.14,2.24,2.08,-0.0251,1.0,1.85-2.10
-OKC @ ATL,Isaiah Hartenstein pts under 9.5 + Kenrich Williams 5+ pa,2,0.5252,0.4669,2.14,2.25,2.05,-0.0416,0.998,1.85-2.10
-OKC @ ATL,Onyeka Okongwu 8+ reb + Kenrich Williams 10+ pra,2,0.6054,0.4697,2.13,2.24,2.03,-0.045,1.002,1.85-2.10
-OKC @ ATL,Onyeka Okongwu 6+ reb + Isaiah Hartenstein 8+ reb + Luguentz Dort 10+ pr,3,0.66,0.5158,1.94,2.04,1.73,-0.1096,1.006,1.65-1.85
-OKC @ ATL,Onyeka Okongwu 6+ reb + Luguentz Dort 10+ pr + Shai Gilgeous-Alexander 4+ ast,3,0.6687,0.526,1.9,2.0,1.69,-0.1112,1.007,1.65-1.85
-OKC @ ATL,Onyeka Okongwu 6+ reb + Isaiah Hartenstein 8+ reb + Shai Gilgeous-Alexander 4+ ast,3,0.6387,0.4996,2.0,2.1,1.78,-0.1117,1.004,1.65-1.85
-OKC @ ATL,Isaiah Hartenstein 8+ reb + Luguentz Dort 10+ pr + Shai Gilgeous-Alexander 4+ ast,3,0.685,0.5593,1.79,1.88,1.56,-0.1254,1.004,1.50-1.65
-OKC @ ATL,Isaiah Hartenstein 8+ reb + Luguentz Dort 10+ pr + Kenrich Williams 1+ 3pm,3,0.6604,0.54,1.85,1.94,1.62,-0.1262,1.003,1.50-1.65
-OKC @ ATL,Luguentz Dort 10+ pr + Shai Gilgeous-Alexander 4+ ast + Isaiah Hartenstein 15+ pr,3,0.6818,0.5654,1.77,1.86,1.54,-0.128,1.006,1.50-1.65
-SAS @ NOP,Stephon Castle 18+ pts + SAS win,2,0.4896,0.4231,2.36,2.48,2.45,0.0375,1.039,2.10-2.50
-SAS @ NOP,Devin Vassell 12+ pts + SAS win,2,0.4666,0.4383,2.28,2.4,2.37,0.0371,1.038,2.10-2.50
-SAS @ NOP,Jeremiah Fears 13+ pts + Saddiq Bey 10+ pr,2,0.5552,0.4322,2.31,2.43,2.33,0.0075,1.008,2.10-2.50
-SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 15+ pra,2,0.6268,0.473,2.11,2.22,2.09,-0.0124,1.003,1.85-2.10
-SAS @ NOP,Devin Vassell 12+ pts + Stephon Castle 10+ pts,2,0.5714,0.4744,2.11,2.21,2.08,-0.0139,1.005,1.85-2.10
-SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 10+ pr,2,0.6432,0.4913,2.04,2.14,2.0,-0.0159,1.003,1.85-2.10
-SAS @ NOP,SAS win + Devin Vassell 15+ pra,2,0.6314,0.6108,1.64,1.72,1.56,-0.047,1.017,1.50-1.65
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 15+ pra,2,0.6771,0.5209,1.92,2.02,1.83,-0.0471,0.998,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6952,0.5394,1.85,1.95,1.76,-0.0488,0.999,1.65-1.85
-SAS @ NOP,Carter Bryant 3pm under 1.5 + Stephon Castle 15+ pr,2,0.6868,0.533,1.88,1.97,1.78,-0.0499,0.998,1.65-1.85
-SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.6289,0.6089,1.64,1.72,1.54,-0.0651,0.998,1.50-1.65
-SAS @ NOP,SAS win + Saddiq Bey 10+ pr,2,0.6492,0.6193,1.61,1.7,1.51,-0.0672,0.991,1.50-1.65
+OKC @ ATL,Corey Kispert 4+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.5814,0.4174,2.4,2.52,2.36,-0.0137,1.002,2.10-2.50
+OKC @ ATL,Corey Kispert 4+ reb + Dyson Daniels 15+ pr,2,0.5565,0.4027,2.48,2.61,2.45,-0.0155,1.003,2.10-2.50
+OKC @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.5894,0.4279,2.34,2.45,2.3,-0.0155,1.004,2.10-2.50
+OKC @ ATL,Corey Kispert 4+ reb + Kenrich Williams 5+ pa,2,0.6423,0.4699,2.13,2.23,2.08,-0.021,1.001,1.85-2.10
+OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 6+ reb,2,0.6105,0.4674,2.14,2.25,2.05,-0.0398,1.004,1.85-2.10
+OKC @ ATL,Luguentz Dort pts under 12.5 + Kenrich Williams 5+ pa,2,0.5836,0.4914,2.03,2.14,1.95,-0.0413,0.998,1.85-2.10
+OKC @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 1+ 3pm,2,0.6535,0.521,1.92,2.02,1.81,-0.0559,1.001,1.65-1.85
+OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 10+ pra,2,0.6931,0.5541,1.8,1.89,1.7,-0.0565,1.001,1.65-1.85
+OKC @ ATL,Shai Gilgeous-Alexander 6+ ast + Kenrich Williams 5+ pa,2,0.6454,0.5194,1.93,2.02,1.82,-0.0568,1.002,1.65-1.85
+OKC @ ATL,Zuby Ejiofor 4+ reb + Kenrich Williams 5+ pa,2,0.7143,0.5738,1.74,1.83,1.64,-0.0584,1.001,1.50-1.65
+OKC @ ATL,Dyson Daniels 15+ pr + Onyeka Okongwu 10+ pts + Corey Kispert 1+ 3pm,3,0.6754,0.5704,1.75,1.84,1.52,-0.1305,1.009,1.50-1.65
+OKC @ ATL,Dyson Daniels 15+ pr + Kenrich Williams 10+ pra + Onyeka Okongwu 10+ pts,3,0.6818,0.5705,1.75,1.84,1.52,-0.1316,1.005,1.50-1.65
+SAS @ NOP,Stephon Castle 18+ pts + SAS win,2,0.4986,0.4249,2.35,2.47,2.45,0.0418,1.038,2.10-2.50
+SAS @ NOP,Devin Vassell 12+ pts + SAS win,2,0.4694,0.4388,2.28,2.39,2.37,0.0383,1.037,2.10-2.50
+SAS @ NOP,Stephon Castle 24+ pr + SAS win,2,0.4793,0.4153,2.41,2.53,2.44,0.0135,1.039,2.10-2.50
+SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 15+ pra,2,0.6337,0.4743,2.11,2.21,2.09,-0.0098,1.002,1.85-2.10
+SAS @ NOP,Stephon Castle 17+ pts + Jeremiah Fears 10+ pr,2,0.6523,0.4925,2.03,2.13,2.0,-0.0135,1.001,1.85-2.10
+SAS @ NOP,Devin Vassell 12+ pts + Stephon Castle 10+ pts,2,0.5749,0.4738,2.11,2.22,2.08,-0.0153,1.001,1.85-2.10
+SAS @ NOP,SAS win + Devin Vassell 15+ pra,2,0.637,0.6126,1.63,1.71,1.56,-0.0443,1.018,1.50-1.65
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 15+ pra,2,0.6715,0.5193,1.93,2.02,1.83,-0.048,0.999,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Stephon Castle 10+ pts,2,0.6927,0.5378,1.86,1.95,1.77,-0.0494,0.998,1.65-1.85
+SAS @ NOP,Carter Bryant 3pm under 1.5 + Jeremiah Fears 10+ pr,2,0.6921,0.54,1.85,1.94,1.76,-0.0503,0.999,1.65-1.85
+SAS @ NOP,SAS win + Zion Williamson 4+ reb,2,0.634,0.6109,1.64,1.72,1.54,-0.062,1.0,1.50-1.65
+SAS @ NOP,SAS win + Victor Wembanyama 10+ reb,2,0.6192,0.6037,1.66,1.74,1.55,-0.067,0.999,1.50-1.65
 DET @ BOS,Daniss Jenkins pa under 20.5 + BOS win,2,0.4492,0.4332,2.31,2.42,2.37,0.0283,1.053,2.10-2.50
 DET @ BOS,Isaiah Joe pa under 17.5 + BOS win,2,0.4461,0.4289,2.33,2.45,2.39,0.0261,1.049,2.10-2.50
 DET @ BOS,Isaiah Joe pra under 20.5 + BOS win,2,0.4445,0.4249,2.35,2.47,2.4,0.0206,1.041,2.10-2.50
@@ -34,18 +34,14 @@ DET @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5222,0.5941,1.68,1.77,1.54,-0.0839,0
 DET @ BOS,BOS win + Derrick White 1+ 3pm + Jayson Tatum 2+ 3pm,3,0.4523,0.5132,1.95,2.05,1.73,-0.1129,1.034,1.65-1.85
 DET @ BOS,BOS win + Jayson Tatum 4+ ast + Derrick White 1+ 3pm,3,0.4906,0.5461,1.83,1.92,1.62,-0.1146,1.025,1.50-1.65
 DET @ BOS,BOS win + Jayson Tatum 6+ reb + Derrick White 1+ 3pm,3,0.47,0.5137,1.95,2.04,1.7,-0.1254,1.007,1.65-1.85
-GSW @ MIL,Kyle Kuzma 23+ pra + Brayden Burries 15+ pa,2,0.5705,0.4105,2.44,2.56,2.41,-0.0101,1.009,2.10-2.50
-GSW @ MIL,Kyle Kuzma 23+ pra + Brayden Burries 4+ reb,2,0.6079,0.4335,2.31,2.42,2.28,-0.0126,1.003,2.10-2.50
-GSW @ MIL,Brayden Burries 10+ ra + Kyle Kuzma 15+ pr,2,0.6234,0.4508,2.22,2.33,2.19,-0.0131,1.007,2.10-2.50
-GSW @ MIL,Kyle Kuzma 17+ pa + Brayden Burries 4+ reb,2,0.6452,0.4734,2.11,2.22,2.06,-0.024,1.002,1.85-2.10
-GSW @ MIL,Kyle Kuzma 17+ pa + Ryan Rollins 1+ 3pm,2,0.6623,0.4956,2.02,2.12,1.96,-0.0296,1.003,1.85-2.10
-GSW @ MIL,Brayden Burries 10+ ra + Kyle Kuzma 1+ 3pm,2,0.6328,0.4778,2.09,2.2,2.03,-0.0313,1.004,1.85-2.10
-GSW @ MIL,Brayden Burries 4+ ast + Ryan Rollins 1+ 3pm,2,0.6268,0.5196,1.92,2.02,1.8,-0.0664,1.002,1.65-1.85
-GSW @ MIL,Brayden Burries 4+ ast + Kel'el Ware 10+ pa,2,0.6189,0.521,1.92,2.02,1.79,-0.0682,1.005,1.65-1.85
-GSW @ MIL,Brayden Burries 4+ ast + Brandin Podziemski 10+ pts,2,0.6114,0.515,1.94,2.04,1.8,-0.0737,0.999,1.65-1.85
-GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Ryan Rollins 1+ 3pm,3,0.7316,0.5654,1.77,1.86,1.58,-0.1077,1.004,1.50-1.65
-GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Kel'el Ware 10+ pa,3,0.7212,0.566,1.77,1.86,1.57,-0.1108,1.006,1.50-1.65
-GSW @ MIL,Kyle Kuzma 10+ pts + Brayden Burries 4+ reb + Brandin Podziemski 10+ pts,3,0.7135,0.5603,1.78,1.87,1.58,-0.1148,1.002,1.50-1.65
+GSW @ MIL,Charles Bassey pr under 18.5 + Brandin Podziemski 1+ 3pm,2,0.5552,0.458,2.18,2.29,2.03,-0.0702,0.998,1.85-2.10
+GSW @ MIL,Charles Bassey pts under 10.5 + Brandin Podziemski 1+ 3pm,2,0.5629,0.4655,2.15,2.26,2.0,-0.0709,0.998,1.85-2.10
+GSW @ MIL,Yaxel Lendeborg pts under 19.5 + Brandin Podziemski 1+ 3pm,2,0.543,0.4503,2.22,2.33,2.06,-0.0735,0.996,1.85-2.10
+GSW @ MIL,GSW win + Brandin Podziemski 1+ 3pm,2,0.6653,0.5268,1.9,1.99,1.75,-0.0767,1.005,1.65-1.85
+GSW @ MIL,Charles Bassey reb under 7.5 + Brandin Podziemski 1+ 3pm,2,0.4999,0.434,2.3,2.42,2.11,-0.0855,1.0,2.10-2.50
+GSW @ MIL,GSW win + Yaxel Lendeborg 4+ reb,2,0.6471,0.5197,1.92,2.02,1.75,-0.0879,0.998,1.65-1.85
+GSW @ MIL,Charles Bassey reb under 7.5 + Yaxel Lendeborg 4+ reb,2,0.4905,0.4319,2.32,2.43,2.11,-0.0887,1.001,2.10-2.50
+GSW @ MIL,Brandin Podziemski 5+ ast + Yaxel Lendeborg 4+ reb,2,0.4695,0.4251,2.35,2.47,2.13,-0.0942,1.007,2.10-2.50
 IND @ LAC,Max Strus 3pm under 2.5 + IND win,2,0.4095,0.4152,2.41,2.53,2.41,-0.0011,1.03,2.10-2.50
 IND @ LAC,Keaton Wagler 19+ pra + Max Strus 10+ pr,2,0.5318,0.4179,2.39,2.51,2.31,-0.0339,1.012,2.10-2.50
 IND @ LAC,Max Strus 3pm under 2.5 + Brook Lopez 1+ blk,2,0.5198,0.3861,2.59,2.72,2.5,-0.0359,0.997,2.10-2.50
