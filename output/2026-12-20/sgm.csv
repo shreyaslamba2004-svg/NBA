@@ -1,10 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ LAC,Darius Garland 19+ pts + Keaton Wagler 10+ pr,2,0.5185,0.444,2.25,2.37,2.26,0.0033,1.005,2.10-2.50
-IND @ LAC,Darius Garland 19+ pts + Brandon Ingram 4+ reb,2,0.4728,0.4089,2.45,2.57,2.45,0.0027,1.007,2.10-2.50
-IND @ LAC,Darius Garland 19+ pts + Keaton Wagler 10+ pa,2,0.4988,0.4358,2.29,2.41,2.3,0.0016,1.01,2.10-2.50
-IND @ LAC,Darius Garland 19+ pts + Kobe Sanders 5+ pr,2,0.5689,0.4881,2.05,2.15,2.05,0.0012,1.003,1.85-2.10
-IND @ LAC,Darius Garland 19+ pts + Kobe Sanders 5+ pa,2,0.5581,0.4784,2.09,2.19,2.09,0.0002,1.002,1.85-2.10
-IND @ LAC,Ivica Zubac pts under 14.5 + Kobe Sanders 5+ pa,2,0.5996,0.4888,2.05,2.15,2.04,-0.0023,1.0,1.85-2.10
-IND @ LAC,Keaton Wagler 10+ pr + Darius Garland 4+ ast + Brandon Ingram 4+ reb,3,0.6409,0.5603,1.78,1.87,1.53,-0.1428,1.006,1.50-1.65
-IND @ LAC,Darius Garland 4+ ast + Brandon Ingram 4+ reb + Keaton Wagler 10+ pa,3,0.6145,0.5482,1.82,1.92,1.56,-0.147,1.008,1.50-1.65
-IND @ LAC,Keaton Wagler 10+ pr + Darius Garland 4+ ast + Brandon Ingram 1+ 3pm,3,0.6385,0.5657,1.77,1.86,1.51,-0.1481,1.004,1.50-1.65
+IND @ LAC,Darius Garland 19+ pts + Keaton Wagler 10+ pr,2,0.5683,0.4551,2.2,2.31,2.26,0.0299,1.007,2.10-2.50
+IND @ LAC,Darius Garland 19+ pts + Keaton Wagler 10+ pa,2,0.5516,0.4482,2.23,2.34,2.29,0.0282,1.01,2.10-2.50
+IND @ LAC,Darius Garland 19+ pts + Brandon Ingram 4+ reb,2,0.4905,0.4117,2.43,2.55,2.46,0.0118,1.005,2.10-2.50
+IND @ LAC,Darius Garland 19+ pts + Andrew Nembhard 4+ ast,2,0.5794,0.4892,2.04,2.15,2.06,0.009,1.004,1.85-2.10
+IND @ LAC,Darius Garland 19+ pts + Obi Toppin 5+ pr,2,0.5914,0.4936,2.03,2.13,2.04,0.0082,1.0,1.85-2.10
+IND @ LAC,Darius Garland 19+ pts + Andrew Nembhard 15+ pra,2,0.5688,0.4819,2.07,2.18,2.09,0.0077,1.004,1.85-2.10
+IND @ LAC,Max Strus 4+ reb + Keaton Wagler 10+ pr,2,0.6541,0.5172,1.93,2.03,1.83,-0.0535,1.0,1.65-1.85
+IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 4+ ast,2,0.6363,0.512,1.95,2.05,1.85,-0.0536,1.005,1.65-1.85
+IND @ LAC,Keaton Wagler 6+ ra + Darius Garland 1+ 3pm,2,0.6524,0.5262,1.9,2.0,1.79,-0.0583,1.001,1.65-1.85
+IND @ LAC,Keaton Wagler 10+ pr + Darius Garland 1+ 3pm + Brandon Ingram 4+ reb,3,0.6772,0.5749,1.74,1.83,1.5,-0.1371,1.003,1.50-1.65
+IND @ LAC,Keaton Wagler 10+ pr + Darius Garland 4+ ast + Brandon Ingram 4+ reb,3,0.657,0.5564,1.8,1.89,1.55,-0.1373,1.002,1.50-1.65
+IND @ LAC,Keaton Wagler 10+ pa + Darius Garland 4+ ast + Brandon Ingram 4+ reb,3,0.6368,0.5472,1.83,1.92,1.57,-0.14,1.004,1.50-1.65
