@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 09:09 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 09:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -28,9 +28,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Stephon Castle AST over 13.5 (14+) | MIL @ SAS | draftkings | 22.00 | 18.45 | 10.59 | 9.4% | 4.2% | 5.4% | +19.3% | +107.8% | 0.2% |
 | Giannis Antetokounmpo PA over 54.5 (55+) | CHI @ MIA | draftkings | 23.00 | 19.34 | 11.15 | 9.0% | 4.1% | 5.2% | +19.0% | +106.3% | 0.2% |
 | Baba Miller PRA over 24.5 (25+) | DEN @ LAC | draftkings | 9.50 | 8.02 | 4.66 | 21.5% | 9.8% | 12.5% | +18.4% | +104.0% | 0.5% |
-| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 7.60 | 6.43 | 3.74 | 26.7% | 12.3% | 15.6% | +18.2% | +103.0% | 0.7% |
 | Giannis Antetokounmpo PTS over 49.5 (50+) | CHI @ MIA | draftkings | 28.00 | 23.75 | 13.86 | 7.2% | 3.3% | 4.2% | +18.0% | +102.0% | 0.2% |
-| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 18.80 | 16.00 | 9.41 | 10.6% | 5.0% | 6.2% | +17.5% | +99.8% | 0.2% |
 | Giannis Antetokounmpo PTS over 44.5 (45+) | CHI @ MIA | draftkings | 15.60 | 13.48 | 8.11 | 12.3% | 6.0% | 7.4% | +15.8% | +92.4% | 0.3% |
 | Stephon Castle AST over 11.5 (12+) | MIL @ SAS | draftkings | 9.30 | 8.14 | 5.01 | 20.0% | 10.1% | 12.3% | +14.3% | +85.8% | 0.4% |
 | Giannis Antetokounmpo PA over 49.5 (50+) | CHI @ MIA | draftkings | 12.20 | 10.72 | 6.65 | 15.0% | 7.7% | 9.3% | +13.8% | +83.4% | 0.3% |
@@ -42,8 +40,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Luka Doncic STL over 3.5 (4+) | IND @ LAL | draftkings | 13.20 | 11.83 | 7.61 | 13.2% | 7.1% | 8.5% | +11.6% | +73.5% | 0.2% |
 | Luka Doncic PTS over 59.5 (60+) | IND @ LAL | draftkings | 31.00 | 27.93 | 18.13 | 5.5% | 3.0% | 3.6% | +11.0% | +71.0% | 0.1% |
 | Bam Adebayo PTS over 34.5 (35+) | CHI @ MIA | draftkings | 19.00 | 17.18 | 11.21 | 8.9% | 4.9% | 5.8% | +10.7% | +69.6% | 0.1% |
+| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 15.80 | 14.33 | 9.41 | 10.6% | 5.9% | 7.0% | +10.3% | +68.0% | 0.2% |
 | Tristan da Silva AST over 3.5 (4+) | SAC @ ORL | draftkings | 8.10 | 7.36 | 4.85 | 20.6% | 11.5% | 13.6% | +10.1% | +67.1% | 0.4% |
 | Max Strus AST over 5.5 (6+) | DEN @ LAC | draftkings | 9.20 | 8.39 | 5.57 | 18.0% | 10.2% | 11.9% | +9.7% | +65.2% | 0.3% |
+| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 6.17 | 5.63 | 3.74 | 26.7% | 15.2% | 17.8% | +9.6% | +64.8% | 0.5% |
 | Mikal Bridges PTS over 29.5 (30+) | NYK @ CLE | draftkings | 21.00 | 19.27 | 12.98 | 7.7% | 4.5% | 5.2% | +8.9% | +61.7% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
@@ -68,7 +68,6 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Baba Miller PRA over 19.5 (20+) | DEN @ LAC | draftkings | 3.78 | 3.44 | 2.28 | 43.9% | 24.7% | 29.0% | +9.8% | +65.8% | 0.9% |
 | Baba Miller PTS over 9.5 (10+) | DEN @ LAC | draftkings | 2.71 | 2.48 | 1.67 | 60.0% | 34.5% | 40.3% | +9.1% | +62.7% | 1.3% |
-| Baba Miller PR over 14.5 (15+) | DEN @ LAC | draftkings | 2.94 | 2.71 | 1.83 | 54.7% | 31.8% | 37.0% | +8.7% | +60.7% | 1.1% |
 | AJ Green 3PM under 2.5 | MIL @ SAS | draftkings | 1.83 | 1.72 | 1.22 | 82.3% | 51.0% | 58.1% | +6.4% | +50.9% | 1.9% |
 | Luke Kornet PRA under 16.5 | MIL @ SAS | draftkings | 1.88 | 1.78 | 1.28 | 77.8% | 49.8% | 56.1% | +5.3% | +46.1% | 1.5% |
 
