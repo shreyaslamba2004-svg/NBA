@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ CHA,PHI win + VJ Edgecombe 15+ pra,2,0.3516,0.4925,2.03,2.13,2.01,-0.0092,1.027,1.85-2.10
+PHI @ CHA,PHI win + VJ Edgecombe 15+ pra,2,0.3516,0.4937,2.03,2.13,2.0,-0.0101,1.027,1.85-2.10
 PHI @ CHA,PHI win + VJ Edgecombe 10+ pr,2,0.3665,0.5134,1.95,2.05,1.9,-0.0227,1.013,1.85-2.10
 PHI @ CHA,PHI win + VJ Edgecombe 1+ 3pm,2,0.3139,0.4416,2.26,2.38,2.21,-0.0237,1.013,2.10-2.50
+PHI @ CHA,PHI win + Naz Reid 4+ reb,2,0.3666,0.5208,1.92,2.02,1.85,-0.0368,1.003,1.65-1.85
 PHI @ CHA,CHA +2.5 + Grayson Allen 15+ pra,2,0.554,0.3906,2.56,2.69,2.45,-0.0428,1.029,2.10-2.50
-PHI @ CHA,PHI win + Moussa Diabate 10+ pr,2,0.3635,0.518,1.93,2.03,1.85,-0.0429,0.997,1.65-1.85
 PHI @ CHA,PHI win + Grayson Allen 10+ pra,2,0.365,0.5113,1.96,2.05,1.87,-0.0445,0.991,1.85-2.10
 PHI @ CHA,CHA +2.5 + Grayson Allen 10+ pa,2,0.6118,0.4302,2.32,2.44,2.2,-0.052,1.018,2.10-2.50
+PHI @ CHA,Tyrese Maxey pa under 30.5 + Moussa Diabate 5+ pa,2,0.6121,0.5031,1.99,2.09,1.85,-0.0713,0.998,1.65-1.85
 PHI @ CHA,LeBron James ast under 6.5 + VJ Edgecombe 10+ pr,2,0.6232,0.5121,1.95,2.05,1.81,-0.0722,0.998,1.65-1.85
-PHI @ CHA,LeBron James ast under 6.5 + Grayson Allen 10+ pra,2,0.6346,0.5214,1.92,2.01,1.78,-0.0726,0.998,1.65-1.85
 PHI @ CHA,Grant Williams 3pm under 1.5 + VJ Edgecombe 10+ pr,2,0.6793,0.5628,1.78,1.87,1.65,-0.0738,0.999,1.50-1.65
 PHI @ CHA,Grant Williams 3pm under 1.5 + Grayson Allen 10+ pra,2,0.6909,0.5724,1.75,1.83,1.62,-0.0752,0.998,1.50-1.65
-PHI @ CHA,Grant Williams 3pm under 1.5 + Moussa Diabate 5+ pa,2,0.6852,0.5753,1.74,1.83,1.6,-0.0785,0.998,1.50-1.65
+PHI @ CHA,Grant Williams 3pm under 1.5 + Naz Reid 4+ reb,2,0.6861,0.5764,1.73,1.82,1.6,-0.0784,0.999,1.50-1.65
 NYK @ CLE,Sam Merrill 3pm under 2.5 + Mikal Bridges 20+ pra,2,0.6489,0.4181,2.39,2.51,2.43,0.0142,1.0,2.10-2.50
 NYK @ CLE,Mikal Bridges 19+ pa + Karl-Anthony Towns 20+ pa,2,0.5914,0.426,2.35,2.46,2.33,-0.0067,1.016,2.10-2.50
 NYK @ CLE,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pts,2,0.6266,0.4406,2.27,2.38,2.25,-0.0086,1.005,2.10-2.50
@@ -23,18 +23,18 @@ NYK @ CLE,Sam Merrill 3pm under 2.5 + Josh Hart 15+ pra,2,0.7669,0.5635,1.77,1.8
 NYK @ CLE,Mikal Bridges 10+ pts + Josh Hart 15+ pra + OG Anunoby 15+ pts,3,0.689,0.5531,1.81,1.9,1.6,-0.1173,1.01,1.50-1.65
 NYK @ CLE,Josh Hart 15+ pra + Karl-Anthony Towns 20+ pa + OG Anunoby 15+ pts,3,0.6551,0.5577,1.79,1.88,1.55,-0.1329,1.012,1.50-1.65
 NYK @ CLE,Mikal Bridges 10+ pr + Karl-Anthony Towns 1+ 3pm + OG Anunoby 15+ pts,3,0.6629,0.5577,1.79,1.88,1.55,-0.1371,1.003,1.50-1.65
-SAC @ ORL,Tristan da Silva 2+ ast + ORL win,2,0.527,0.4395,2.28,2.39,2.25,-0.0106,1.013,2.10-2.50
-SAC @ ORL,ORL win + Tristan da Silva 21+ pra,2,0.4778,0.4135,2.42,2.54,2.39,-0.0118,1.034,2.10-2.50
-SAC @ ORL,ORL win + Tristan da Silva 16+ pa,2,0.5088,0.4483,2.23,2.34,2.2,-0.0134,1.036,2.10-2.50
-SAC @ ORL,Tristan da Silva 2+ ast + De'Andre Hunter 10+ pra,2,0.6316,0.492,2.03,2.13,1.94,-0.0456,1.002,1.85-2.10
-SAC @ ORL,ORL win + Tristan da Silva 10+ pts,2,0.6817,0.6285,1.59,1.67,1.52,-0.0475,1.016,1.50-1.65
-SAC @ ORL,SAC +11.5 + De'Andre Hunter 10+ pra,2,0.4811,0.462,2.16,2.27,2.06,-0.0485,1.006,1.85-2.10
-SAC @ ORL,SAC +11.5 + Precious Achiuwa 5+ pa,2,0.4742,0.4636,2.16,2.27,2.05,-0.0511,1.009,1.85-2.10
+SAC @ ORL,Tristan da Silva 2+ ast + ORL win,2,0.527,0.4365,2.29,2.41,2.27,-0.0098,1.013,2.10-2.50
+SAC @ ORL,Tristan da Silva 21+ pra + ORL win,2,0.4778,0.4142,2.41,2.53,2.39,-0.01,1.034,2.10-2.50
+SAC @ ORL,ORL win + Desmond Bane 24+ pa,2,0.4895,0.4401,2.27,2.39,2.24,-0.0132,1.036,2.10-2.50
+SAC @ ORL,Tristan da Silva 2+ ast + De'Andre Hunter 10+ pra,2,0.6316,0.4894,2.04,2.15,1.95,-0.0454,1.002,1.85-2.10
+SAC @ ORL,Tristan da Silva 2+ ast + Domantas Sabonis 10+ pa,2,0.5907,0.458,2.18,2.29,2.08,-0.0469,1.001,1.85-2.10
+SAC @ ORL,ORL win + Tristan da Silva 10+ pts,2,0.6817,0.628,1.59,1.67,1.52,-0.0473,1.016,1.50-1.65
+SAC @ ORL,SAC +11.5 + De'Andre Hunter 10+ pra,2,0.4811,0.4628,2.16,2.27,2.05,-0.0491,1.006,1.85-2.10
 SAC @ ORL,ORL win + Desmond Bane 15+ pts,2,0.6634,0.6239,1.6,1.68,1.52,-0.0526,1.017,1.50-1.65
-SAC @ ORL,De'Andre Hunter 6+ ra + Precious Achiuwa 5+ pa,2,0.6263,0.51,1.96,2.06,1.83,-0.0647,1.002,1.65-1.85
-SAC @ ORL,ORL win + Jalen Suggs 1+ stl,2,0.6549,0.6194,1.61,1.7,1.5,-0.0706,0.999,1.50-1.65
-SAC @ ORL,ORL win + De'Andre Hunter 10+ pa + Tristan da Silva 10+ pts,3,0.5901,0.5009,2.0,2.1,1.8,-0.096,1.005,1.65-1.85
-SAC @ ORL,ORL win + Tristan da Silva 10+ pts + Domantas Sabonis 20+ pra,3,0.598,0.5143,1.94,2.04,1.76,-0.0968,1.009,1.65-1.85
+SAC @ ORL,ORL win + Jalen Suggs 1+ stl,2,0.6549,0.6178,1.62,1.7,1.51,-0.0698,0.999,1.50-1.65
+SAC @ ORL,ORL win + Tristan da Silva 10+ pts + De'Andre Hunter 10+ pa,3,0.5901,0.5005,2.0,2.1,1.81,-0.0958,1.005,1.65-1.85
+SAC @ ORL,ORL win + Tristan da Silva 10+ pts + Darius Acuff Jr. 4+ ast,3,0.6054,0.5247,1.91,2.0,1.72,-0.0979,1.01,1.65-1.85
+SAC @ ORL,ORL win + De'Andre Hunter 10+ pa + Desmond Bane 15+ pts,3,0.5756,0.4984,2.01,2.11,1.81,-0.0987,1.009,1.65-1.85
 POR @ BKN,game over 221.5 + Noah Clowney 10+ pr,2,0.3894,0.4258,2.35,2.47,2.25,-0.044,1.045,2.10-2.50
 POR @ BKN,game over 221.5 + Noah Clowney 1+ 3pm,2,0.3728,0.4018,2.49,2.61,2.37,-0.0492,1.035,2.10-2.50
 POR @ BKN,Danny Wolf 10+ pts + Noah Clowney 1+ 3pm,2,0.5033,0.4031,2.48,2.6,2.35,-0.0544,1.008,2.10-2.50
