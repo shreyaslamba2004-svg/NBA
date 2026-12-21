@@ -35,18 +35,18 @@ SAC @ ORL,De'Andre Hunter 6+ ra + Precious Achiuwa 5+ pa,2,0.6263,0.51,1.96,2.06
 SAC @ ORL,ORL win + Jalen Suggs 1+ stl,2,0.6549,0.6194,1.61,1.7,1.5,-0.0706,0.999,1.50-1.65
 SAC @ ORL,ORL win + De'Andre Hunter 10+ pa + Tristan da Silva 10+ pts,3,0.5901,0.5009,2.0,2.1,1.8,-0.096,1.005,1.65-1.85
 SAC @ ORL,ORL win + Tristan da Silva 10+ pts + Domantas Sabonis 20+ pra,3,0.598,0.5143,1.94,2.04,1.76,-0.0968,1.009,1.65-1.85
-POR @ BKN,Julius Randle 4+ ast + Danny Wolf 10+ pa,2,0.5949,0.4746,2.11,2.21,1.99,-0.0535,1.009,1.85-2.10
-POR @ BKN,Danny Wolf 10+ pts + Donovan Clingan 1+ blk,2,0.5088,0.4095,2.44,2.56,2.3,-0.0568,1.002,2.10-2.50
-POR @ BKN,game over 221.5 + Deni Avdija 4+ ast,2,0.3915,0.4339,2.3,2.42,2.17,-0.0586,1.034,2.10-2.50
-POR @ BKN,Toumani Camara 2+ ast + Danny Wolf 5+ pa,2,0.5714,0.4598,2.17,2.28,2.04,-0.0636,1.0,1.85-2.10
-POR @ BKN,Danny Wolf 10+ pts + Deni Avdija 4+ ast,2,0.5233,0.4255,2.35,2.47,2.2,-0.0643,0.997,2.10-2.50
-POR @ BKN,Deni Avdija reb under 7.5 + Danny Wolf 5+ pa,2,0.5992,0.4876,2.05,2.15,1.91,-0.0691,0.998,1.85-2.10
-POR @ BKN,POR win + Deni Avdija 4+ ast,2,0.6647,0.5732,1.74,1.83,1.61,-0.0789,1.01,1.50-1.65
-POR @ BKN,Danny Wolf 10+ pa + Donovan Clingan 1+ blk,2,0.6583,0.5649,1.77,1.86,1.63,-0.0806,1.004,1.50-1.65
-POR @ BKN,POR win + Deni Avdija 1+ 3pm,2,0.6681,0.5821,1.72,1.8,1.57,-0.0854,1.006,1.50-1.65
-POR @ BKN,POR win + Donovan Clingan 1+ blk,2,0.636,0.5428,1.84,1.93,1.68,-0.0863,0.998,1.65-1.85
-POR @ BKN,POR win + Danny Wolf 4+ reb,2,0.6313,0.5463,1.83,1.92,1.67,-0.0903,0.998,1.65-1.85
-POR @ BKN,POR win + Danny Wolf 1+ 3pm,2,0.6229,0.5415,1.85,1.94,1.66,-0.0988,0.99,1.65-1.85
+POR @ BKN,game over 221.5 + Noah Clowney 10+ pr,2,0.3894,0.4258,2.35,2.47,2.25,-0.044,1.045,2.10-2.50
+POR @ BKN,game over 221.5 + Noah Clowney 1+ 3pm,2,0.3728,0.4018,2.49,2.61,2.37,-0.0492,1.035,2.10-2.50
+POR @ BKN,Danny Wolf 10+ pts + Noah Clowney 1+ 3pm,2,0.5033,0.4031,2.48,2.6,2.35,-0.0544,1.008,2.10-2.50
+POR @ BKN,Noah Clowney 10+ pa + Danny Wolf 10+ pa,2,0.5638,0.4549,2.2,2.31,2.08,-0.0551,1.011,1.85-2.10
+POR @ BKN,game over 221.5 + Noah Clowney 10+ pra,2,0.4113,0.4503,2.22,2.33,2.1,-0.0552,1.033,1.85-2.10
+POR @ BKN,Danny Wolf 10+ pts + Noah Clowney 5+ pa,2,0.5893,0.4716,2.12,2.23,2.0,-0.0578,1.004,1.85-2.10
+POR @ BKN,Danny Wolf 10+ pa + Noah Clowney 1+ 3pm,2,0.6499,0.5515,1.81,1.9,1.68,-0.0736,1.008,1.65-1.85
+POR @ BKN,POR win + Deni Avdija 4+ ast,2,0.6647,0.5711,1.75,1.84,1.61,-0.0779,1.01,1.50-1.65
+POR @ BKN,Danny Wolf 10+ pa + Noah Clowney 10+ pr,2,0.6703,0.5772,1.73,1.82,1.59,-0.0801,1.006,1.50-1.65
+POR @ BKN,Julius Randle reb under 7.5 + Noah Clowney 5+ pa,2,0.602,0.5111,1.96,2.05,1.8,-0.0818,0.999,1.65-1.85
+POR @ BKN,Julius Randle reb under 7.5 + Danny Wolf 5+ pa,2,0.6133,0.5215,1.92,2.01,1.76,-0.0825,0.999,1.65-1.85
+POR @ BKN,Danny Wolf 10+ pa + Donovan Clingan 1+ blk,2,0.6583,0.57,1.75,1.84,1.61,-0.0834,1.004,1.50-1.65
 CHI @ MIA,Isaac Okoro 3pm under 1.5 + MIA win,2,0.5189,0.4427,2.26,2.37,2.22,-0.0175,1.019,2.10-2.50
 CHI @ MIA,Klay Thompson 3pm under 3.5 + Patrick Williams 5+ pr,2,0.7056,0.5061,1.98,2.07,1.93,-0.0224,1.0,1.85-2.10
 CHI @ MIA,Klay Thompson 3pm under 3.5 + MIA win,2,0.5269,0.4171,2.4,2.52,2.33,-0.0277,0.979,2.10-2.50
@@ -74,12 +74,12 @@ PHX @ MIN,MIN win + Jonathan Kuminga 4+ reb,2,0.55,0.5731,1.75,1.83,1.59,-0.0882
 MEM @ NOP,Kris Murray 4+ reb + Jaylen Wells 10+ pra,2,0.5537,0.4317,2.32,2.43,2.22,-0.0406,1.008,2.10-2.50
 MEM @ NOP,game over 227.5 + Jeremiah Fears 15+ pa,2,0.5129,0.4006,2.5,2.62,2.39,-0.042,1.038,2.10-2.50
 MEM @ NOP,Kris Murray 4+ reb + Jeremiah Fears 10+ pts,2,0.5669,0.4391,2.28,2.39,2.18,-0.0433,1.003,2.10-2.50
-MEM @ NOP,MEM win + Jaylen Wells 10+ pra,2,0.4871,0.4901,2.04,2.14,1.95,-0.0448,1.01,1.85-2.10
-MEM @ NOP,MEM win + Kris Murray 5+ pr,2,0.5507,0.5488,1.82,1.91,1.74,-0.0451,1.007,1.65-1.85
+MEM @ NOP,MEM win + Jaylen Wells 10+ pra,2,0.4871,0.4905,2.04,2.14,1.95,-0.044,1.01,1.85-2.10
+MEM @ NOP,MEM win + Kris Murray 5+ pr,2,0.5507,0.5492,1.82,1.91,1.74,-0.0443,1.007,1.65-1.85
 MEM @ NOP,Kris Murray 4+ reb + Jaylen Wells 5+ pa,2,0.6251,0.495,2.02,2.12,1.92,-0.0492,1.004,1.85-2.10
 MEM @ NOP,Kris Murray 4+ reb + Jeremiah Fears 15+ pra,2,0.6149,0.4879,2.05,2.15,1.95,-0.0494,1.004,1.85-2.10
-MEM @ NOP,MEM win + Jaylen Wells 5+ pa,2,0.5504,0.5624,1.78,1.87,1.68,-0.0525,1.007,1.65-1.85
-MEM @ NOP,MEM win + Cedric Coward 4+ reb,2,0.5439,0.5532,1.81,1.9,1.71,-0.0557,1.002,1.65-1.85
+MEM @ NOP,MEM win + Jaylen Wells 5+ pa,2,0.5504,0.5629,1.78,1.87,1.68,-0.0517,1.007,1.65-1.85
+MEM @ NOP,MEM win + Cedric Coward 4+ reb,2,0.5439,0.5536,1.81,1.9,1.71,-0.055,1.002,1.65-1.85
 MEM @ NOP,Jaylen Wells 10+ pra + Jeremiah Fears 15+ pa,2,0.6789,0.6019,1.66,1.74,1.51,-0.0923,1.002,1.50-1.65
 MEM @ NOP,Kris Murray 5+ pr + Zion Williamson 4+ reb + Jeremiah Fears 10+ pts,3,0.6706,0.5382,1.86,1.95,1.63,-0.1233,1.004,1.50-1.65
 MEM @ NOP,Kris Murray 5+ pr + Jeremiah Fears 10+ pts + Jaylen Wells 10+ pra,3,0.6706,0.5424,1.84,1.94,1.61,-0.1258,1.004,1.50-1.65
