@@ -1,16 +1,15 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 PHI @ CHA,Tyrese Maxey pts under 25.5 + Ryan Kalkbrenner 5+ pr,2,0.5794,0.4599,2.17,2.28,2.15,-0.0107,1.002,2.10-2.50
 PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pa,2,0.5871,0.4639,2.16,2.26,2.13,-0.0131,0.999,2.10-2.50
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pra,2,0.6329,0.5023,1.99,2.09,1.96,-0.0143,0.999,1.85-2.10
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Grant Williams 5+ pr,2,0.5649,0.4517,2.21,2.32,2.18,-0.0151,1.0,2.10-2.50
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 1+ 3pm,2,0.6123,0.4917,2.03,2.14,2.0,-0.0166,1.0,1.85-2.10
-PHI @ CHA,Tyrese Maxey pts under 25.5 + Naz Reid 10+ pa,2,0.6136,0.4948,2.02,2.12,1.98,-0.0186,0.999,1.85-2.10
-PHI @ CHA,LeBron James ast under 6.5 + Grayson Allen 10+ pra,2,0.6419,0.5162,1.94,2.03,1.81,-0.0634,0.999,1.65-1.85
-PHI @ CHA,LeBron James ast under 6.5 + Grayson Allen 1+ 3pm,2,0.6213,0.5055,1.98,2.08,1.85,-0.0653,1.001,1.65-1.85
-PHI @ CHA,LeBron James ast under 6.5 + Jaylen Brown 15+ pra,2,0.63,0.5131,1.95,2.05,1.82,-0.0681,0.998,1.65-1.85
-PHI @ CHA,Grant Williams 3pm under 1.5 + Grayson Allen 10+ pra,2,0.6911,0.5761,1.74,1.82,1.6,-0.0768,0.998,1.50-1.65
-PHI @ CHA,Grant Williams 3pm under 1.5 + VJ Edgecombe 10+ pr,2,0.6711,0.5662,1.77,1.85,1.63,-0.0792,0.999,1.50-1.65
-PHI @ CHA,Grant Williams 3pm under 1.5 + Jaylen Brown 15+ pra,2,0.6795,0.5736,1.74,1.83,1.6,-0.0797,0.999,1.50-1.65
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Grant Williams 5+ pr,2,0.5649,0.4489,2.23,2.34,2.2,-0.0133,1.0,2.10-2.50
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 10+ pra,2,0.6329,0.5034,1.99,2.09,1.96,-0.0149,0.999,1.85-2.10
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Grayson Allen 1+ 3pm,2,0.6123,0.4925,2.03,2.13,2.0,-0.0171,1.0,1.85-2.10
+PHI @ CHA,Tyrese Maxey pts under 25.5 + Moussa Diabate 5+ pa,2,0.6246,0.5028,1.99,2.09,1.95,-0.0183,0.999,1.85-2.10
+PHI @ CHA,Adem Bona reb under 5.5 + Grayson Allen 10+ pra,2,0.679,0.5405,1.85,1.94,1.74,-0.0599,0.999,1.65-1.85
+PHI @ CHA,Adem Bona reb under 5.5 + Grayson Allen 1+ 3pm,2,0.657,0.5288,1.89,1.99,1.77,-0.0619,1.0,1.65-1.85
+PHI @ CHA,Adem Bona reb under 5.5 + Naz Reid 1+ 3pm,2,0.6313,0.5073,1.97,2.07,1.85,-0.062,1.0,1.65-1.85
+PHI @ CHA,Grayson Allen 15+ pra + Grant Williams 5+ pr + Naz Reid 1+ 3pm,3,0.6086,0.5426,1.84,1.94,1.57,-0.1479,1.009,1.50-1.65
+PHI @ CHA,Grayson Allen 15+ pra + Ryan Kalkbrenner 5+ pr + Grant Williams 5+ pr,3,0.5944,0.5239,1.91,2.0,1.62,-0.1493,1.003,1.50-1.65
 NYK @ CLE,Mikal Bridges 19+ pa + Tyler Kolek 15+ pra,2,0.5747,0.4045,2.47,2.6,2.44,-0.0127,1.007,2.10-2.50
 NYK @ CLE,Mikal Bridges 16+ pts + Tyler Kolek 15+ pra,2,0.4988,0.3947,2.53,2.66,2.5,-0.0133,1.007,2.10-2.50
 NYK @ CLE,Mikal Bridges 22+ pra + Tyler Kolek 15+ pra,2,0.6026,0.4298,2.33,2.44,2.29,-0.0149,1.006,2.10-2.50
