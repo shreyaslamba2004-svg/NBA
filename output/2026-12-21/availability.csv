@@ -69,37 +69,37 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910160,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
 401910160,NYK,1630164,James Wiseman,,,1.0,,,
 401910161,ORL,1631094,Paolo Banchero,Out,,0.0,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,
-401910161,ORL,1630217,Desmond Bane,,,1.0,,,
+401910161,ORL,1630217,Desmond Bane,Starting,,1.0,,,1.0
 401910161,ORL,1629048,Goga Bitadze,Out,,0.0,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,
 401910161,ORL,1641710,Anthony Black,,,1.0,,,
 401910161,ORL,1631288,Jamal Cain,,,1.0,,,
 401910161,ORL,1628975,Jevon Carter,,,1.0,,,
-401910161,ORL,1628976,Wendell Carter Jr.,,,1.0,,,
+401910161,ORL,1628976,Wendell Carter Jr.,Starting,,1.0,,,1.0
 401910161,ORL,1630658,Colin Castleton,,,1.0,,,
-401910161,ORL,1641783,Tristan da Silva,,,1.0,,,
+401910161,ORL,1641783,Tristan da Silva,Starting,,1.0,,,1.0
 401910161,ORL,1628371,Jonathan Isaac,Out,,0.0,Isaac (knee) won't play Wednesday versus the Cavs.,,
 401910161,ORL,1631457,Alex Morales,,,1.0,,,
 401910161,ORL,905107251,Izaiyah Nelson,Out,,0.0,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,
 401910161,ORL,1642869,Noah Penda,Out,,0.0,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,
 401910161,ORL,1629645,Kevin Porter Jr.,,,1.0,,,
 401910161,ORL,1642859,Jase Richardson,,,1.0,,,
-401910161,ORL,1630591,Jalen Suggs,,,1.0,,,
-401910161,ORL,202696,Nikola Vucevic,,,1.0,,,
+401910161,ORL,1630591,Jalen Suggs,Starting,,1.0,,,1.0
+401910161,ORL,202696,Nikola Vucevic,Starting,,1.0,,,1.0
 401910161,ORL,1630532,Franz Wagner,Out,Injury/Illness-LeftAnkleSprain,0.0,Wagner (ankle) has been ruled out for Monday's game against Sacramento.,,
-401910161,SAC,1630173,Precious Achiuwa,,,1.0,,,
-401910161,SAC,905142620,Darius Acuff Jr.,,,1.0,,,
+401910161,SAC,1630173,Precious Achiuwa,Starting,,1.0,,,1.0
+401910161,SAC,905142620,Darius Acuff Jr.,Starting,,1.0,,,1.0
 401910161,SAC,1641778,Leaky Black,,,1.0,,,
 401910161,SAC,1642928,Dylan Cardwell,,,1.0,,,
-401910161,SAC,1629631,De'Andre Hunter,,,1.0,,,
+401910161,SAC,1629631,De'Andre Hunter,Starting,,1.0,,,1.0
 401910161,SAC,904917149,Alex Karaban,Out,GLeague-OnAssignment,0.0,,,
-401910161,SAC,203897,Zach LaVine,,,1.0,,,
+401910161,SAC,203897,Zach LaVine,Starting,,1.0,,,1.0
 401910161,SAC,905107897,Jonathan Mogbo,Out,GLeague-Two-Way,0.0,,,
 401910161,SAC,1628370,Malik Monk,,,1.0,,,
 401910161,SAC,1631099,Keegan Murray,Out,,0.0,Murray (ankle) has been ruled out for Monday's game against the Magic.,,
 401910161,SAC,904709131,Sean Pedulla,Out,GLeague-Two-Way,0.0,,,
 401910161,SAC,1631342,Daeqwon Plowden,,,1.0,,,
 401910161,SAC,1642875,Maxime Raynaud,,,1.0,,,
-401910161,SAC,1627734,Domantas Sabonis,,,1.0,,,
+401910161,SAC,1627734,Domantas Sabonis,Starting,,1.0,,,1.0
 401910161,SAC,905106058,Emanuel Sharp,,,1.0,,,
 401910161,SAC,1627732,Ben Simmons,Out,,0.0,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,
 401910161,SAC,1629216,Gabe Vincent,,,1.0,,,
