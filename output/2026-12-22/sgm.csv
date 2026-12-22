@@ -11,18 +11,18 @@ TOR @ WAS,Ja'Kobe Walter 10+ pts + Anthony Davis 8+ reb,2,0.6351,0.5091,1.96,2.0
 TOR @ WAS,Ja'Kobe Walter 10+ pa + Anthony Davis 1+ blk,2,0.7418,0.5915,1.69,1.78,1.59,-0.0617,1.0,1.50-1.65
 TOR @ WAS,Ja'Kobe Walter 10+ pa + Trae Young 6+ ast,2,0.7362,0.5969,1.68,1.76,1.57,-0.065,1.002,1.50-1.65
 TOR @ WAS,Ja'Kobe Walter 15+ pra + Trae Young 1+ 3pm,2,0.7254,0.6075,1.65,1.73,1.52,-0.0751,1.002,1.50-1.65
-DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Jared McCain 10+ pts,2,0.5764,0.4228,2.37,2.48,2.31,-0.0214,1.008,2.10-2.50
-DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kenrich Williams 10+ pr,2,0.5646,0.4191,2.39,2.51,2.33,-0.0249,1.008,2.10-2.50
-DET @ OKC,Isaiah Joe 3pm under 3.5 + Shai Gilgeous-Alexander 4+ ast,2,0.6577,0.4753,2.1,2.21,2.04,-0.0313,0.998,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Jared McCain 10+ pts,2,0.5764,0.4236,2.36,2.48,2.31,-0.022,1.008,2.10-2.50
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kenrich Williams 10+ pr,2,0.5646,0.4167,2.4,2.52,2.34,-0.0231,1.008,2.10-2.50
 DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Jared McCain 10+ pa,2,0.6055,0.4541,2.2,2.31,2.13,-0.0317,1.004,2.10-2.50
-DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kevin Huerter 5+ pr,2,0.6362,0.4786,2.09,2.19,2.01,-0.0358,1.001,1.85-2.10
-DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Duncan Robinson 10+ pra,2,0.6131,0.4614,2.17,2.28,2.09,-0.0359,1.001,1.85-2.10
-DET @ OKC,Isaiah Joe 3pm under 3.5 + Jared McCain 10+ pts,2,0.6709,0.5151,1.94,2.04,1.85,-0.0473,1.001,1.65-1.85
-DET @ OKC,Isaiah Joe 3pm under 3.5 + Jared McCain 10+ pa,2,0.7074,0.5553,1.8,1.89,1.7,-0.0539,1.001,1.65-1.85
-DET @ OKC,Isaiah Joe 3pm under 3.5 + Kevin Huerter 5+ pr,2,0.7441,0.5859,1.71,1.79,1.61,-0.0568,0.999,1.50-1.65
-DET @ OKC,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pra,2,0.7166,0.5645,1.77,1.86,1.67,-0.0576,0.999,1.65-1.85
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 10+ pts,2,0.7662,0.6169,1.62,1.7,1.52,-0.0623,1.003,1.50-1.65
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 10+ pr,2,0.7515,0.6123,1.63,1.71,1.53,-0.0646,1.004,1.50-1.65
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Duncan Robinson 10+ pra,2,0.6131,0.4627,2.16,2.27,2.08,-0.0368,1.001,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Ronald Holland II 5+ pra,2,0.6048,0.4647,2.15,2.26,2.06,-0.0425,1.0,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 10+ pr,2,0.7515,0.6097,1.64,1.72,1.54,-0.0634,1.004,1.50-1.65
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 10+ pts,2,0.7662,0.619,1.62,1.7,1.51,-0.0634,1.003,1.50-1.65
+DET @ OKC,Isaiah Joe pa under 17.5 + Jared McCain 10+ pa,2,0.5642,0.4567,2.19,2.3,2.05,-0.0646,1.001,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 1+ 3pm,2,0.7119,0.599,1.67,1.75,1.55,-0.0741,1.004,1.50-1.65
+DET @ OKC,Daniss Jenkins ra under 8.5 + Duncan Robinson 10+ pra,2,0.6109,0.5097,1.96,2.06,1.82,-0.0744,0.998,1.65-1.85
+DET @ OKC,Daniss Jenkins ra under 8.5 + Ronald Holland II 5+ pra,2,0.6026,0.5118,1.95,2.05,1.8,-0.08,0.998,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 10+ pts + Kenrich Williams 10+ pr,3,0.6648,0.4997,2.0,2.1,1.8,-0.1007,1.008,1.65-1.85
 DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 5+ pa,2,0.6065,0.4917,2.03,2.14,1.91,-0.061,1.004,1.85-2.10
 DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 10+ pra,2,0.5582,0.4539,2.2,2.31,2.07,-0.0615,1.005,1.85-2.10
 DAL @ GSW,Gui Santos 8+ ra + Caleb Martin 10+ pra,2,0.5117,0.4179,2.39,2.51,2.24,-0.0636,1.003,2.10-2.50
