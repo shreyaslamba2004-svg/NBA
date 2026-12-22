@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 01:08 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 01:13 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,14 +18,15 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Baba Miller PA over 19.5 (20+) | DEN @ LAC | draftkings | 15.40 | 10.59 | 4.76 | 21.0% | 6.1% | 9.4% | +45.4% | +223.4% | 0.8% |
 | Baba Miller PTS over 19.5 (20+) | DEN @ LAC | draftkings | 29.00 | 22.03 | 11.02 | 9.1% | 3.2% | 4.5% | +31.8% | +163.1% | 0.3% |
 | Baba Miller PRA over 24.5 (25+) | DEN @ LAC | draftkings | 10.30 | 8.42 | 4.66 | 21.5% | 9.1% | 11.9% | +22.3% | +121.2% | 0.6% |
 | Baba Miller PRA over 29.5 (30+) | DEN @ LAC | draftkings | 23.00 | 19.57 | 11.47 | 8.7% | 4.1% | 5.1% | +17.6% | +100.5% | 0.2% |
+| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 18.20 | 15.67 | 9.41 | 10.6% | 5.1% | 6.4% | +16.1% | +93.5% | 0.2% |
 | Baba Miller AST over 5.5 (6+) | DEN @ LAC | draftkings | 16.60 | 14.31 | 8.59 | 11.7% | 5.6% | 7.0% | +16.0% | +93.3% | 0.3% |
 | Max Strus AST over 5.5 (6+) | DEN @ LAC | draftkings | 10.60 | 9.19 | 5.57 | 18.0% | 8.8% | 10.9% | +15.4% | +90.4% | 0.4% |
-| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 17.20 | 15.13 | 9.41 | 10.6% | 5.4% | 6.6% | +13.7% | +82.8% | 0.2% |
+| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 6.90 | 6.05 | 3.74 | 26.7% | 13.5% | 16.5% | +14.0% | +84.3% | 0.6% |
 | Brandon Ingram AST over 7.5 (8+) | DEN @ LAC | draftkings | 14.40 | 12.87 | 8.23 | 12.2% | 6.5% | 7.8% | +11.9% | +75.0% | 0.2% |
-| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 6.41 | 5.77 | 3.74 | 26.7% | 14.6% | 17.3% | +11.0% | +71.2% | 0.5% |
 | Luka Doncic PRA over 69.5 (70+) | IND @ LAL | draftkings | 14.40 | 13.30 | 9.05 | 11.1% | 6.5% | 7.5% | +8.3% | +59.1% | 0.1% |
 | LAC to win | DEN @ LAC | unibet | 5.10 | 4.72 | 3.67 | 27.2% | 21.2% | 21.2% | +8.1% | +38.8% | 0.5% |
 | Luka Doncic STL over 3.5 (4+) | IND @ LAL | draftkings | 12.00 | 11.17 | 7.74 | 12.9% | 7.8% | 8.9% | +7.4% | +55.0% | 0.2% |
@@ -46,7 +47,8 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Baba Miller PTS over 9.5 (10+) | DEN @ LAC | draftkings | 2.86 | 2.57 | 1.67 | 60.0% | 32.7% | 38.9% | +11.1% | +71.7% | 1.5% |
-| Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.86 | 1.76 | 1.26 | 79.4% | 50.2% | 56.8% | +5.8% | +47.9% | 1.7% |
+| Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.90 | 1.79 | 1.26 | 79.4% | 49.2% | 56.0% | +6.5% | +50.9% | 1.8% |
+| Baba Miller PR over 14.5 (15+) | DEN @ LAC | draftkings | 2.66 | 2.53 | 1.83 | 54.7% | 35.1% | 39.6% | +5.2% | +45.4% | 0.8% |
 
 ## Projections
 
@@ -57,7 +59,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | IND @ LAL | Tue 22 Dec 14:00 | 108.1–120.1 | IND 20% | 5.10 / 1.24 | LAL -11.5 | 228.5 | LAL -9.5 covers 57%; o232.5 40% |
-| DEN @ LAC | Tue 22 Dec 14:30 | 118.7–110.1 | DEN 73% | 1.37 / 3.67 | LAC +8.5 | 228.5 | LAC +10.5 covers 56%; o229.5 48% |
+| DEN @ LAC | Tue 22 Dec 14:30 | 118.7–110.1 | DEN 73% | 1.37 / 3.67 | LAC +8.5 | 228.5 | LAC +10.5 covers 56%; o228.5 50% |
 
 ### IND @ LAL
 Out: Adou Thiero (LAL), Tyrese Haliburton (IND), Quenton Jackson (IND), Ben Sheppard (IND), Braden Smith (IND)
@@ -132,9 +134,9 @@ Out: Bradley Beal (LAC), Darius Garland (LAC), Isaiah Jackson (LAC), Trevon Braz
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Brandon Ingram PA over 20.5 (21+) | DEN @ LAC | draftkings | 1.94 | 1.93 | 1.59 | 62.9% | 48.5% | 51.8% | +0.6% | +22.2% | 0.2% |
-| Brook Lopez PR over 16.5 (17+) | DEN @ LAC | draftkings | 1.97 | 1.96 | 1.69 | 59.3% | 48.5% | 50.9% | +0.4% | +16.9% | 0.1% |
+| Brandon Ingram PA over 20.5 (21+) | DEN @ LAC | draftkings | 1.91 | 1.89 | 1.59 | 62.9% | 50.0% | 52.9% | +1.0% | +20.1% | 0.3% |
 | Rui Hachimura 3PM under 1.5 | DEN @ LAC | draftkings | 2.41 | 2.41 | 1.95 | 51.2% | 38.8% | 41.6% | +0.2% | +23.3% | 0.0% |
+| Brook Lopez PR over 16.5 (17+) | DEN @ LAC | draftkings | 1.97 | 1.97 | 1.69 | 59.3% | 48.3% | 50.8% | +0.1% | +16.9% | 0.0% |
 
 <details><summary>DEN players (confirmed only)</summary>
 
