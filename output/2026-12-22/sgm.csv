@@ -1,7 +1,7 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 TOR @ WAS,AJ Dybantsa pts under 17.5 + Anthony Davis 1+ blk,2,0.5244,0.4138,2.42,2.54,2.41,-0.0017,0.996,2.10-2.50
 TOR @ WAS,AJ Dybantsa pts under 17.5 + Ja'Kobe Walter 10+ pr,2,0.5474,0.4436,2.25,2.37,2.23,-0.009,0.998,2.10-2.50
-TOR @ WAS,AJ Dybantsa pts under 17.5 + Trae Young 1+ 3pm,2,0.5542,0.4536,2.2,2.31,2.18,-0.0103,0.999,2.10-2.50
+TOR @ WAS,AJ Dybantsa pts under 17.5 + Trae Young 1+ 3pm,2,0.5542,0.4539,2.2,2.31,2.18,-0.0106,0.999,2.10-2.50
 TOR @ WAS,AJ Dybantsa pts under 17.5 + Ja'Kobe Walter 10+ pra,2,0.5793,0.4747,2.11,2.21,2.08,-0.0121,0.998,1.85-2.10
 TOR @ WAS,AJ Dybantsa pts under 17.5 + Kyshawn George 10+ pr,2,0.5793,0.4755,2.1,2.21,2.07,-0.0136,0.997,1.85-2.10
 TOR @ WAS,TOR win + Ja'Kobe Walter 10+ pra,2,0.5828,0.4686,2.13,2.24,2.07,-0.0294,1.009,1.85-2.10
