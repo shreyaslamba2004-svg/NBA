@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 12:53 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 12:58 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -10,7 +10,9 @@ All automatic checks passed (team minutes, player minutes vs recent games, team 
 
 DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Australian books are priced about 40 minutes before each tip. **A DraftKings bet is an early flag:** Aussie lines usually sit close, so check Sportsbet's line and price. **Min odds** is the break-even price on the Blend: any price at or above it is +EV, and the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) works out the stake at the price you actually find.
 
-_No bets clear the edge threshold right now._
+| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Brandon Ingram PR over 24.5 (25+) | DEN @ LAC | draftkings | 2.66 | 2.28 | 2.18 | 45.8% | 43.2% | 43.8% | +16.6% | +21.8% | 2.0% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -18,20 +20,23 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Baba Miller PA over 19.5 (20+) | DEN @ LAC | draftkings | 15.40 | 10.59 | 4.76 | 21.0% | 6.1% | 9.4% | +45.4% | +223.4% | 0.8% |
 | Baba Miller PTS over 19.5 (20+) | DEN @ LAC | draftkings | 28.00 | 21.60 | 11.02 | 9.1% | 3.3% | 4.6% | +29.7% | +154.0% | 0.3% |
 | Baba Miller PRA over 24.5 (25+) | DEN @ LAC | draftkings | 9.80 | 8.18 | 4.66 | 21.5% | 9.5% | 12.2% | +19.9% | +110.5% | 0.6% |
+| Brandon Ingram PA over 34.5 (35+) | DEN @ LAC | draftkings | 14.80 | 12.79 | 7.70 | 13.0% | 6.3% | 7.8% | +15.8% | +92.3% | 0.3% |
 | Baba Miller PRA over 29.5 (30+) | DEN @ LAC | draftkings | 22.00 | 19.01 | 11.47 | 8.7% | 4.2% | 5.3% | +15.7% | +91.7% | 0.2% |
 | Baba Miller AST over 5.5 (6+) | DEN @ LAC | draftkings | 16.00 | 13.99 | 8.59 | 11.7% | 5.8% | 7.1% | +14.4% | +86.3% | 0.2% |
+| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 17.20 | 15.13 | 9.41 | 10.6% | 5.4% | 6.6% | +13.7% | +82.8% | 0.2% |
 | Luka Doncic PRA over 69.5 (70+) | IND @ LAL | draftkings | 14.80 | 13.19 | 8.38 | 11.9% | 6.3% | 7.6% | +12.2% | +76.5% | 0.2% |
-| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 16.20 | 14.56 | 9.41 | 10.6% | 5.8% | 6.9% | +11.3% | +72.2% | 0.2% |
+| Brandon Ingram PA over 29.5 (30+) | DEN @ LAC | draftkings | 6.77 | 6.09 | 3.95 | 25.3% | 13.8% | 16.4% | +11.1% | +71.5% | 0.5% |
+| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 6.41 | 5.77 | 3.74 | 26.7% | 14.6% | 17.3% | +11.0% | +71.2% | 0.5% |
 | Max Strus AST over 5.5 (6+) | DEN @ LAC | draftkings | 9.50 | 8.57 | 5.57 | 18.0% | 9.8% | 11.7% | +10.9% | +70.6% | 0.3% |
-| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 6.32 | 5.72 | 3.74 | 26.7% | 14.8% | 17.5% | +10.5% | +68.8% | 0.5% |
 | Andrew Nembhard AST over 13.5 (14+) | IND @ LAL | draftkings | 15.20 | 13.77 | 9.04 | 11.1% | 6.2% | 7.3% | +10.3% | +68.2% | 0.2% |
 | Luka Doncic PTS over 59.5 (60+) | IND @ LAL | draftkings | 29.00 | 26.74 | 18.13 | 5.5% | 3.2% | 3.7% | +8.5% | +60.0% | 0.1% |
 | Andrew Nembhard AST over 11.5 (12+) | IND @ LAL | draftkings | 6.83 | 6.30 | 4.28 | 23.4% | 13.7% | 15.9% | +8.4% | +59.5% | 0.4% |
 | LAC to win | DEN @ LAC | unibet | 5.10 | 4.72 | 3.67 | 27.2% | 21.2% | 21.2% | +8.1% | +38.8% | 0.5% |
 | Luka Doncic PTS over 54.5 (55+) | IND @ LAL | draftkings | 17.20 | 15.92 | 10.92 | 9.2% | 5.4% | 6.3% | +7.9% | +57.5% | 0.1% |
+| Brandon Ingram PR over 34.5 (35+) | DEN @ LAC | draftkings | 11.40 | 10.58 | 7.27 | 13.8% | 8.2% | 9.4% | +7.8% | +56.8% | 0.2% |
+| Brandon Ingram PA over 39.5 (40+) | DEN @ LAC | draftkings | 26.00 | 24.21 | 16.72 | 6.0% | 3.6% | 4.1% | +7.5% | +55.5% | 0.1% |
 | Luka Doncic PRA over 64.5 (65+) | IND @ LAL | draftkings | 8.20 | 7.76 | 5.55 | 18.0% | 11.4% | 12.9% | +5.7% | +47.7% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
@@ -59,7 +64,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | IND @ LAL | Tue 22 Dec 14:00 | 108.2–120.0 | IND 20% | 5.02 / 1.25 | LAL -11.5 | 227.5 | LAL -9.5 covers 57%; o232.5 40% |
-| DEN @ LAC | Tue 22 Dec 14:30 | 118.7–110.1 | DEN 73% | 1.37 / 3.67 | LAC +8.5 | 228.5 | LAC +10.5 covers 56%; o228.5 50% |
+| DEN @ LAC | Tue 22 Dec 14:30 | 118.7–110.1 | DEN 73% | 1.37 / 3.67 | LAC +8.5 | 228.5 | LAC +10.5 covers 56%; o229.5 48% |
 
 ### IND @ LAL
 Out: Adou Thiero (LAL), Tyrese Haliburton (IND), Quenton Jackson (IND), Ben Sheppard (IND), Braden Smith (IND)
@@ -134,8 +139,8 @@ Out: Bradley Beal (LAC), Darius Garland (LAC), Isaiah Jackson (LAC), Trevon Braz
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Brandon Ingram PR over 24.5 (25+) | DEN @ LAC | draftkings | 2.66 | 2.28 | 2.18 | 45.8% | 43.2% | 43.8% | +16.6% | +21.8% | 2.0% |
 | Rui Hachimura 3PM under 1.5 | DEN @ LAC | draftkings | 2.41 | 2.41 | 1.95 | 51.2% | 38.8% | 41.6% | +0.2% | +23.3% | 0.0% |
-| Max Strus PA over 13.5 (14+) | DEN @ LAC | draftkings | 1.96 | 1.96 | 1.64 | 60.9% | 48.1% | 51.0% | +0.0% | +19.5% | 0.0% |
 
 <details><summary>DEN players (confirmed only)</summary>
 
