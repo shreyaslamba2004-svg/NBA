@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 01:23 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 01:28 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -127,6 +127,7 @@ Out: Bradley Beal (LAC), Darius Garland (LAC), Isaiah Jackson (LAC), Trevon Braz
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Rui Hachimura 3PM under 1.5 | DEN @ LAC | draftkings | 2.41 | 2.41 | 1.95 | 51.2% | 38.8% | 41.6% | +0.2% | +23.3% | 0.0% |
+| Brandon Ingram PA over 20.5 (21+) | DEN @ LAC | draftkings | 1.88 | 1.88 | 1.59 | 62.9% | 50.3% | 53.1% | +0.1% | +18.6% | 0.0% |
 
 <details><summary>DEN players (confirmed only)</summary>
 
