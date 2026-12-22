@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 01:53 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 01:58 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -24,9 +24,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Baba Miller PRA over 24.5 (25+) | DEN @ LAC | draftkings | 10.90 | 8.70 | 4.66 | 21.5% | 8.6% | 11.5% | +25.2% | +134.1% | 0.6% |
 | Baba Miller PRA over 29.5 (30+) | DEN @ LAC | draftkings | 24.00 | 20.08 | 11.47 | 8.7% | 3.9% | 5.0% | +19.6% | +109.2% | 0.2% |
 | Baba Miller AST over 5.5 (6+) | DEN @ LAC | draftkings | 16.80 | 14.41 | 8.59 | 11.7% | 5.6% | 6.9% | +16.6% | +95.7% | 0.3% |
-| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 18.20 | 15.67 | 9.41 | 10.6% | 5.1% | 6.4% | +16.1% | +93.5% | 0.2% |
+| Baba Miller PR over 24.5 (25+) | DEN @ LAC | draftkings | 18.40 | 15.80 | 9.41 | 10.6% | 5.1% | 6.3% | +16.5% | +95.6% | 0.2% |
 | Brandon Ingram PRA over 39.5 (40+) | DEN @ LAC | draftkings | 13.00 | 11.26 | 6.82 | 14.7% | 7.2% | 8.9% | +15.4% | +90.7% | 0.3% |
-| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 6.90 | 6.05 | 3.74 | 26.7% | 13.5% | 16.5% | +14.0% | +84.3% | 0.6% |
+| Baba Miller PR over 19.5 (20+) | DEN @ LAC | draftkings | 7.00 | 6.11 | 3.74 | 26.7% | 13.4% | 16.4% | +14.6% | +86.9% | 0.6% |
 | Brandon Ingram AST over 7.5 (8+) | DEN @ LAC | draftkings | 14.60 | 12.99 | 8.23 | 12.2% | 6.4% | 7.7% | +12.4% | +77.5% | 0.2% |
 | Brandon Ingram PRA over 44.5 (45+) | DEN @ LAC | draftkings | 24.00 | 21.51 | 13.79 | 7.2% | 3.9% | 4.7% | +11.7% | +74.1% | 0.1% |
 | Max Strus AST over 5.5 (6+) | DEN @ LAC | draftkings | 9.50 | 8.57 | 5.57 | 18.0% | 9.8% | 11.7% | +10.9% | +70.6% | 0.3% |
@@ -51,7 +51,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Baba Miller PTS over 9.5 (10+) | DEN @ LAC | draftkings | 2.92 | 2.61 | 1.67 | 60.0% | 32.0% | 38.3% | +11.9% | +75.3% | 1.6% |
 | Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.92 | 1.80 | 1.26 | 79.4% | 48.7% | 55.7% | +6.7% | +52.2% | 1.8% |
-| Baba Miller PR over 14.5 (15+) | DEN @ LAC | draftkings | 2.66 | 2.53 | 1.83 | 54.7% | 35.1% | 39.6% | +5.2% | +45.4% | 0.8% |
+| Baba Miller PR over 14.5 (15+) | DEN @ LAC | draftkings | 2.68 | 2.54 | 1.83 | 54.7% | 34.9% | 39.4% | +5.5% | +46.5% | 0.8% |
 
 ## Projections
 
@@ -136,7 +136,6 @@ Out: Bradley Beal (LAC), Darius Garland (LAC), Isaiah Jackson (LAC), Trevon Braz
 | Brook Lopez PTS over 11.5 (12+) | DEN @ LAC | draftkings | 1.95 | 1.93 | 1.69 | 59.1% | 49.5% | 51.7% | +0.9% | +15.3% | 0.2% |
 | Keaton Wagler PTS under 15.5 | DEN @ LAC | sportsbet | 1.93 | 1.91 | 1.59 | 62.9% | 49.3% | 52.4% | +0.9% | +21.2% | 0.2% |
 | Rui Hachimura PTS under 12.5 | DEN @ LAC | draftkings | 1.95 | 1.95 | 1.64 | 60.9% | 48.5% | 51.3% | +0.2% | +18.9% | 0.1% |
-| Brandon Ingram PA over 20.5 (21+) | DEN @ LAC | draftkings | 1.92 | 1.91 | 1.59 | 62.9% | 49.2% | 52.3% | +0.2% | +20.6% | 0.1% |
 | Rui Hachimura 3PM under 1.5 | DEN @ LAC | draftkings | 2.41 | 2.41 | 1.95 | 51.2% | 38.8% | 41.6% | +0.2% | +23.3% | 0.0% |
 
 <details><summary>DEN players (confirmed only)</summary>
