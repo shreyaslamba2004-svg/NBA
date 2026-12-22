@@ -12,17 +12,17 @@ PHX @ MIN,Trey Lyles 3pm under 1.5 + Khaman Maluach 4+ reb,2,0.7071,0.5718,1.75,
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Miles Bridges 15+ pra,2,0.7089,0.5717,1.75,1.84,1.63,-0.0663,0.998,1.50-1.65
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Jaden McDaniels 4+ reb,2,0.644,0.5257,1.9,2.0,1.77,-0.068,1.0,1.65-1.85
 MEM @ NOP,Cam Spencer pts under 16.5 + Zach Edey 4+ reb,2,0.5613,0.4316,2.32,2.43,2.25,-0.0308,0.998,2.10-2.50
-MEM @ NOP,Cam Spencer pts under 16.5 + Zion Williamson 4+ reb,2,0.4949,0.3879,2.58,2.71,2.49,-0.0358,0.999,2.10-2.50
-MEM @ NOP,Saddiq Bey pts under 11.5 + Zach Edey 4+ reb,2,0.5039,0.4407,2.27,2.38,2.19,-0.0368,0.998,2.10-2.50
+MEM @ NOP,Cam Spencer pts under 16.5 + Zach Edey 10+ pr,2,0.5514,0.4237,2.36,2.48,2.28,-0.0326,0.996,2.10-2.50
+MEM @ NOP,Saddiq Bey pts under 11.5 + Zach Edey 10+ pr,2,0.4971,0.4344,2.3,2.42,2.22,-0.0347,1.0,2.10-2.50
 MEM @ NOP,Cam Spencer pts under 16.5 + Jeremiah Fears 10+ pa,2,0.5848,0.4696,2.13,2.24,2.04,-0.0434,0.998,1.85-2.10
-MEM @ NOP,Cam Spencer pts under 16.5 + Michael Porter Jr. 10+ pa,2,0.5798,0.4673,2.14,2.25,2.05,-0.0436,0.999,1.85-2.10
 MEM @ NOP,Cam Spencer pts under 16.5 + Kris Murray 5+ pra,2,0.5838,0.4693,2.13,2.24,2.03,-0.0453,0.997,1.85-2.10
+MEM @ NOP,Saddiq Bey pts under 11.5 + Kris Murray 5+ pra,2,0.5252,0.4802,2.08,2.19,1.98,-0.0494,0.999,1.85-2.10
 MEM @ NOP,Zion Williamson 4+ reb + Jeremiah Fears 10+ pts,2,0.6477,0.5797,1.73,1.81,1.56,-0.0937,1.003,1.50-1.65
 MEM @ NOP,Zion Williamson 4+ reb + Jalen Green 1+ 3pm,2,0.6625,0.5959,1.68,1.76,1.52,-0.097,1.001,1.50-1.65
-MEM @ NOP,Zion Williamson 4+ reb + Jeremiah Fears 10+ pts + Michael Porter Jr. 10+ pts,3,0.5758,0.4985,2.01,2.11,1.73,-0.1395,1.009,1.65-1.85
-MEM @ NOP,Zion Williamson 4+ reb + Jeremiah Fears 10+ pts + Michael Porter Jr. 10+ pa,3,0.6078,0.5267,1.9,1.99,1.63,-0.1407,1.008,1.50-1.65
-MEM @ NOP,Zion Williamson 4+ reb + Jeremiah Fears 10+ pts + Cedric Coward 4+ reb,3,0.5871,0.5086,1.97,2.06,1.68,-0.1437,1.004,1.65-1.85
-MEM @ NOP,Zion Williamson 4+ reb + Jalen Green 1+ 3pm + Michael Porter Jr. 10+ pts,3,0.5876,0.5112,1.96,2.05,1.67,-0.1446,1.005,1.65-1.85
+MEM @ NOP,Zach Edey 10+ pr + Zion Williamson 4+ reb + Jeremiah Fears 10+ pts,3,0.5791,0.4785,2.09,2.19,1.82,-0.1292,1.007,1.65-1.85
+MEM @ NOP,Zach Edey 10+ pr + Zion Williamson 4+ reb + Kris Murray 5+ pr,3,0.6407,0.5282,1.89,1.99,1.64,-0.1332,1.001,1.50-1.65
+MEM @ NOP,Zach Edey 10+ pr + Zion Williamson 4+ reb + Jalen Green 1+ 3pm,3,0.5917,0.4914,2.03,2.14,1.76,-0.1332,1.003,1.65-1.85
+MEM @ NOP,Zach Edey 10+ pr + Jeremiah Fears 10+ pts + Jalen Green 1+ 3pm,3,0.6019,0.5044,1.98,2.08,1.72,-0.134,1.005,1.65-1.85
 MIL @ SAS,Carter Bryant 9+ pts + SAS win,2,0.5147,0.4374,2.29,2.4,2.46,0.076,1.032,2.10-2.50
 MIL @ SAS,Carter Bryant 9+ pts + AJ Green 5+ pr,2,0.6363,0.4498,2.22,2.33,2.33,0.0466,1.0,2.10-2.50
 MIL @ SAS,Carter Bryant 9+ pts + Brayden Burries 4+ reb,2,0.5833,0.441,2.27,2.38,2.32,0.0245,1.0,2.10-2.50
@@ -40,13 +40,13 @@ IND @ LAL,Ivica Zubac pts under 13.5 + LAL win,2,0.484,0.4075,2.45,2.58,2.41,-0.
 IND @ LAL,Quentin Grimes 17+ pra + LAL win,2,0.4976,0.4179,2.39,2.51,2.34,-0.0231,1.029,2.10-2.50
 IND @ LAL,LAL win + Quentin Grimes 10+ pr,2,0.6862,0.5943,1.68,1.77,1.6,-0.0494,1.012,1.50-1.65
 IND @ LAL,LAL win + Quentin Grimes 10+ pa,2,0.6708,0.5905,1.69,1.78,1.61,-0.052,1.014,1.50-1.65
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pr,2,0.6772,0.5277,1.89,1.99,1.79,-0.0575,0.997,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6184,0.5222,1.91,2.01,1.8,-0.0591,0.993,1.65-1.85
-IND @ LAL,LAL -9.5 + Luka Doncic 4+ ast,2,0.5202,0.4554,2.2,2.31,2.06,-0.0616,1.009,1.85-2.10
-IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ ast,2,0.5847,0.4715,2.12,2.23,1.99,-0.0616,1.003,1.85-2.10
-IND @ LAL,Quentin Grimes 6+ ra + Walker Kessler 1+ blk,2,0.5631,0.4533,2.21,2.32,2.07,-0.0623,1.001,1.85-2.10
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pa,2,0.6584,0.5214,1.92,2.01,1.79,-0.0654,0.994,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.5844,1.71,1.8,1.59,-0.07,0.999,1.50-1.65
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pr,2,0.6772,0.5217,1.92,2.01,1.81,-0.0537,0.997,1.65-1.85
+IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6184,0.5163,1.94,2.03,1.83,-0.0552,0.993,1.65-1.85
+IND @ LAL,LAL -9.5 + Luka Doncic 4+ ast,2,0.5202,0.4544,2.2,2.31,2.07,-0.061,1.009,1.85-2.10
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pa,2,0.6584,0.5155,1.94,2.04,1.82,-0.0616,0.994,1.65-1.85
+IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ reb,2,0.5606,0.4489,2.23,2.34,2.09,-0.0619,1.0,1.85-2.10
+IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ ast,2,0.5847,0.4718,2.12,2.23,1.99,-0.0621,1.003,1.85-2.10
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.5794,1.73,1.81,1.61,-0.0671,0.999,1.50-1.65
 DEN @ LAC,Keaton Wagler pra under 24.5 + DEN win,2,0.5061,0.4427,2.26,2.37,2.32,0.0284,1.045,2.10-2.50
 DEN @ LAC,Keaton Wagler pr under 20.5 + DEN win,2,0.5047,0.4434,2.26,2.37,2.3,0.0218,1.04,2.10-2.50
 DEN @ LAC,Keaton Wagler pa under 19.5 + DEN win,2,0.483,0.4397,2.27,2.39,2.31,0.0173,1.05,2.10-2.50
