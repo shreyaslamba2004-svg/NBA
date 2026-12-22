@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ LAL,Ivica Zubac pa under 15.5 + LAL win,2,0.4811,0.4024,2.48,2.61,2.46,-0.0111,1.04,2.10-2.50
-IND @ LAL,Ivica Zubac pts under 13.5 + LAL win,2,0.484,0.4075,2.45,2.58,2.41,-0.0159,1.037,2.10-2.50
-IND @ LAL,Pascal Siakam pr under 27.5 + LAL win,2,0.4986,0.43,2.33,2.44,2.29,-0.0168,1.043,2.10-2.50
-IND @ LAL,Ivica Zubac ast under 2.5 + LAL win,2,0.548,0.4678,2.14,2.24,2.06,-0.0367,1.02,1.85-2.10
+IND @ LAL,Ivica Zubac pa under 15.5 + LAL win,2,0.4811,0.4128,2.42,2.54,2.37,-0.0198,1.04,2.10-2.50
+IND @ LAL,Quentin Grimes 17+ pra + LAL win,2,0.4976,0.4254,2.35,2.47,2.29,-0.0274,1.029,2.10-2.50
+IND @ LAL,Ivica Zubac pra under 26.5 + LAL win,2,0.479,0.4107,2.43,2.56,2.37,-0.0285,1.03,2.10-2.50
+IND @ LAL,Aaron Nesmith 3pm under 2.5 + LAL win,2,0.5537,0.4714,2.12,2.23,2.04,-0.036,1.02,1.85-2.10
 IND @ LAL,LAL win + Quentin Grimes 10+ pr,2,0.6862,0.5967,1.68,1.76,1.59,-0.0507,1.012,1.50-1.65
 IND @ LAL,LAL win + Quentin Grimes 10+ pa,2,0.6708,0.5924,1.69,1.77,1.6,-0.053,1.014,1.50-1.65
 IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pr,2,0.6772,0.5238,1.91,2.0,1.8,-0.0549,0.997,1.65-1.85
 IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6184,0.5163,1.94,2.03,1.83,-0.0552,0.993,1.65-1.85
-IND @ LAL,Ivica Zubac ast under 2.5 + Quentin Grimes 10+ pr,2,0.5863,0.4636,2.16,2.26,2.03,-0.0586,1.001,1.85-2.10
-IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ reb,2,0.5606,0.4514,2.22,2.33,2.08,-0.0617,1.0,1.85-2.10
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 1+ stl,2,0.6506,0.5177,1.93,2.03,1.81,-0.0621,0.999,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.5799,1.72,1.81,1.61,-0.0674,0.999,1.50-1.65
+IND @ LAL,Andrew Nembhard 8+ ast + Luka Doncic 4+ reb,2,0.5848,0.4717,2.12,2.23,2.0,-0.0565,1.009,1.85-2.10
+IND @ LAL,Aaron Nesmith 3pm under 2.5 + Quentin Grimes 10+ pr,2,0.593,0.4677,2.14,2.25,2.02,-0.057,1.001,1.85-2.10
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Andrew Nembhard 6+ ast,2,0.6642,0.5251,1.9,2.0,1.79,-0.0603,0.998,1.65-1.85
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Andrew Nembhard 15+ pra,2,0.7484,0.6026,1.66,1.74,1.55,-0.0651,0.999,1.50-1.65
 DEN @ LAC,Keaton Wagler pra under 24.5 + DEN win,2,0.5061,0.4413,2.27,2.38,2.32,0.0252,1.045,2.10-2.50
 DEN @ LAC,Keaton Wagler pr under 20.5 + DEN win,2,0.5047,0.442,2.26,2.38,2.3,0.0186,1.04,2.10-2.50
 DEN @ LAC,Keaton Wagler pa under 19.5 + DEN win,2,0.483,0.4383,2.28,2.4,2.31,0.0141,1.05,2.10-2.50
