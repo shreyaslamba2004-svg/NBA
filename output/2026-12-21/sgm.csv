@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ LAL,Ivica Zubac pts under 13.5 + LAL win,2,0.4829,0.4127,2.42,2.54,2.48,0.0235,1.035,2.10-2.50
-IND @ LAL,Kelly Oubre Jr. pts under 13.5 + LAL win,2,0.4491,0.405,2.47,2.59,2.46,-0.0047,1.038,2.10-2.50
-IND @ LAL,Pascal Siakam pts under 21.5 + LAL win,2,0.4712,0.4068,2.46,2.58,2.44,-0.0093,1.037,2.10-2.50
-IND @ LAL,Ivica Zubac pts under 13.5 + Quentin Grimes 5+ pr,2,0.5662,0.4856,2.06,2.16,1.99,-0.0318,1.0,1.85-2.10
-IND @ LAL,Ivica Zubac pts under 13.5 + Luka Doncic 4+ ast,2,0.543,0.4694,2.13,2.24,2.06,-0.0325,1.001,1.85-2.10
-IND @ LAL,Austin Reaves pts under 23.5 + Quentin Grimes 5+ pr,2,0.539,0.4739,2.11,2.22,2.0,-0.0507,0.998,1.85-2.10
-IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6382,0.5203,1.92,2.02,1.81,-0.0566,0.993,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Aaron Nesmith 10+ pr,2,0.7358,0.5988,1.67,1.75,1.56,-0.0677,1.0,1.50-1.65
-IND @ LAL,Aaron Nesmith 6+ ra + Luka Doncic 4+ ast,2,0.6139,0.5099,1.96,2.06,1.83,-0.0689,1.004,1.65-1.85
-IND @ LAL,Aaron Nesmith 6+ ra + Quentin Grimes 5+ pr,2,0.6391,0.5266,1.9,1.99,1.77,-0.0697,1.001,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7465,0.6157,1.62,1.71,1.51,-0.0723,0.999,1.50-1.65
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Walker Kessler 1+ blk,2,0.7128,0.5877,1.7,1.79,1.58,-0.0728,0.999,1.50-1.65
+IND @ LAL,Ivica Zubac pts under 13.5 + LAL win,2,0.4896,0.414,2.42,2.54,2.48,0.0266,1.035,2.10-2.50
+IND @ LAL,Kelly Oubre Jr. pts under 13.5 + LAL win,2,0.4574,0.407,2.46,2.58,2.46,0.0001,1.039,2.10-2.50
+IND @ LAL,Pascal Siakam pts under 21.5 + LAL win,2,0.4866,0.4102,2.44,2.56,2.44,-0.0008,1.037,2.10-2.50
+IND @ LAL,Matisse Thybulle 3pm under 1.5 + LAL win,2,0.6743,0.4919,2.03,2.13,2.0,-0.018,0.991,1.85-2.10
+IND @ LAL,Matisse Thybulle 3pm under 1.5 + Collin Sexton 5+ pr,2,0.7355,0.5365,1.86,1.96,1.81,-0.0292,0.999,1.65-1.85
+IND @ LAL,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 5+ pr,2,0.8268,0.6046,1.65,1.74,1.61,-0.0293,0.999,1.50-1.65
+IND @ LAL,Ivica Zubac pts under 13.5 + Quentin Grimes 5+ pr,2,0.5743,0.4866,2.06,2.16,1.99,-0.0293,0.998,1.85-2.10
+IND @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.7492,0.5573,1.79,1.88,1.74,-0.0321,1.002,1.65-1.85
+IND @ LAL,Ivica Zubac pts under 13.5 + Luka Doncic 4+ ast,2,0.5492,0.4696,2.13,2.24,2.06,-0.0322,0.998,1.85-2.10
+IND @ LAL,Matisse Thybulle 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7898,0.5828,1.72,1.8,1.66,-0.0333,0.998,1.65-1.85
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Collin Sexton 5+ pr,2,0.6943,0.566,1.77,1.86,1.64,-0.0697,0.998,1.50-1.65
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Andrew Nembhard 6+ ast,2,0.6796,0.5644,1.77,1.86,1.64,-0.0723,1.001,1.50-1.65
 DEN @ LAC,Keaton Wagler pra under 24.5 + DEN win,2,0.5061,0.4319,2.32,2.43,2.39,0.0339,1.045,2.10-2.50
-DEN @ LAC,Keaton Wagler pr under 20.5 + DEN win,2,0.5047,0.4342,2.3,2.42,2.36,0.0257,1.04,2.10-2.50
+DEN @ LAC,Keaton Wagler pr under 20.5 + DEN win,2,0.5047,0.4395,2.28,2.39,2.32,0.0209,1.04,2.10-2.50
 DEN @ LAC,Keaton Wagler pa under 19.5 + DEN win,2,0.483,0.4331,2.31,2.42,2.35,0.0187,1.05,2.10-2.50
-DEN @ LAC,Keaton Wagler pra under 24.5 + Brook Lopez 10+ pra,2,0.6337,0.466,2.15,2.25,2.07,-0.0358,0.996,1.85-2.10
-DEN @ LAC,Keaton Wagler reb under 4.5 + Brook Lopez 5+ pa,2,0.6254,0.4656,2.15,2.26,2.07,-0.036,1.0,1.85-2.10
-DEN @ LAC,Keaton Wagler pra under 24.5 + Brook Lopez 5+ pa,2,0.6537,0.486,2.06,2.16,1.98,-0.0364,0.999,1.85-2.10
-DEN @ LAC,Max Strus 13+ pa + Brook Lopez 5+ pa,2,0.6676,0.5203,1.92,2.02,1.83,-0.05,1.001,1.65-1.85
-DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 10+ pra,2,0.6632,0.5146,1.94,2.04,1.84,-0.0509,0.999,1.65-1.85
-DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 5+ pa,2,0.6827,0.5354,1.87,1.96,1.77,-0.0535,0.999,1.65-1.85
-DEN @ LAC,DEN win + Brook Lopez 1+ 3pm,2,0.5967,0.611,1.64,1.72,1.5,-0.0814,0.991,1.50-1.65
-DEN @ LAC,DEN win + Brook Lopez 1+ 3pm + Derrick Jones Jr. 5+ pra,3,0.5644,0.5548,1.8,1.89,1.57,-0.1278,0.994,1.50-1.65
-DEN @ LAC,DEN win + Brook Lopez 1+ 3pm + Jamal Murray 1+ 3pm,3,0.5574,0.5533,1.81,1.9,1.58,-0.1284,0.997,1.50-1.65
+DEN @ LAC,Keaton Wagler pra under 24.5 + Brook Lopez 10+ pra,2,0.6337,0.4657,2.15,2.25,2.07,-0.0356,0.996,1.85-2.10
+DEN @ LAC,Keaton Wagler reb under 4.5 + Brook Lopez 5+ pa,2,0.6254,0.4651,2.15,2.26,2.07,-0.0357,1.0,1.85-2.10
+DEN @ LAC,Keaton Wagler pra under 24.5 + Brook Lopez 5+ pa,2,0.6537,0.4855,2.06,2.16,1.99,-0.0361,0.999,1.85-2.10
+DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 10+ pra,2,0.6632,0.5142,1.94,2.04,1.85,-0.0507,0.999,1.65-1.85
+DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 5+ pa,2,0.6827,0.5349,1.87,1.96,1.77,-0.0532,0.999,1.65-1.85
+DEN @ LAC,Christian Braun ra under 7.5 + Derrick Jones Jr. 5+ pra,2,0.6524,0.5189,1.93,2.02,1.81,-0.0599,0.997,1.65-1.85
+DEN @ LAC,DEN win + Brook Lopez 1+ 3pm,2,0.5967,0.612,1.63,1.72,1.5,-0.0819,0.991,1.50-1.65
+DEN @ LAC,DEN win + Max Strus 10+ pr + Brook Lopez 10+ pra,3,0.6221,0.5681,1.76,1.85,1.56,-0.114,0.987,1.50-1.65
+DEN @ LAC,DEN win + Max Strus 10+ pr + Derrick Jones Jr. 5+ pra,3,0.6169,0.5779,1.73,1.82,1.53,-0.1156,0.993,1.50-1.65
