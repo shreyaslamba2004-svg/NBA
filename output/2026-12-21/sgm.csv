@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ BKN,Danny Wolf 10+ pts + Sidy Cissoko 5+ pr,2,0.536,0.4089,2.45,2.57,2.48,0.0125,1.001,2.10-2.50
+POR @ BKN,Danny Wolf 10+ pts + Sidy Cissoko 5+ pr,2,0.536,0.4055,2.47,2.59,2.49,0.0083,1.001,2.10-2.50
 POR @ BKN,Julius Randle pts under 24.5 + POR win,2,0.4738,0.4109,2.43,2.56,2.43,-0.0011,1.043,2.10-2.50
-POR @ BKN,Danny Wolf 10+ pts + Ja Morant 20+ pa,2,0.51,0.4155,2.41,2.53,2.39,-0.0064,1.004,2.10-2.50
-POR @ BKN,Danny Wolf 10+ pts + Toumani Camara 10+ pra,2,0.5858,0.4858,2.06,2.16,2.03,-0.0135,1.002,1.85-2.10
-POR @ BKN,Scoot Henderson 10+ pts + POR win,2,0.5944,0.4799,2.08,2.19,2.04,-0.0214,1.024,1.85-2.10
-POR @ BKN,Scoot Henderson 12+ pts + Toumani Camara 10+ pra,2,0.5633,0.4717,2.12,2.23,2.04,-0.0376,1.003,1.85-2.10
-POR @ BKN,POR win + Sidy Cissoko 5+ pr,2,0.7053,0.5829,1.72,1.8,1.63,-0.0477,1.005,1.50-1.65
+POR @ BKN,Danny Wolf 10+ pts + Egor Demin 10+ pts,2,0.5115,0.4136,2.42,2.54,2.41,-0.0032,1.012,2.10-2.50
+POR @ BKN,Scoot Henderson 10+ pts + POR win,2,0.5944,0.482,2.07,2.18,2.03,-0.023,1.024,1.85-2.10
+POR @ BKN,Egor Demin 4+ ast + Keon Ellis 5+ pr,2,0.6196,0.4731,2.11,2.22,2.03,-0.0414,1.003,1.85-2.10
+POR @ BKN,Egor Demin 4+ ast + Keon Ellis 5+ pa,2,0.6024,0.4633,2.16,2.27,2.07,-0.0431,1.004,1.85-2.10
+POR @ BKN,POR win + Sidy Cissoko 5+ pr,2,0.7053,0.5811,1.72,1.81,1.64,-0.0466,1.005,1.50-1.65
 POR @ BKN,POR win + Ja Morant 20+ pa,2,0.678,0.5985,1.67,1.75,1.58,-0.0559,1.018,1.50-1.65
-POR @ BKN,POR win + Toumani Camara 10+ pa,2,0.6704,0.6086,1.64,1.73,1.53,-0.068,1.014,1.50-1.65
-POR @ BKN,Keon Ellis 3pm under 1.5 + Ja Morant 15+ pr,2,0.6121,0.5081,1.97,2.07,1.82,-0.0736,0.998,1.65-1.85
-POR @ BKN,Keon Ellis 3pm under 1.5 + Ja Morant 20+ pra,2,0.6226,0.5196,1.92,2.02,1.78,-0.075,0.999,1.65-1.85
-POR @ BKN,Keon Ellis 3pm under 1.5 + Toumani Camara 10+ pra,2,0.6516,0.5464,1.83,1.92,1.69,-0.0761,0.999,1.65-1.85
+POR @ BKN,Sidy Cissoko 5+ pr + Noah Clowney 1+ 3pm,2,0.7209,0.5929,1.69,1.77,1.57,-0.0703,1.001,1.50-1.65
+POR @ BKN,POR win + Sidy Cissoko 5+ pr + Ja Morant 15+ pr,3,0.6383,0.5005,2.0,2.1,1.82,-0.0876,1.014,1.65-1.85
+POR @ BKN,POR win + Sidy Cissoko 5+ pr + Keon Ellis 5+ pr,3,0.6579,0.5024,1.99,2.09,1.81,-0.0889,1.004,1.65-1.85
+POR @ BKN,POR win + Sidy Cissoko 5+ pr + Keon Ellis 5+ pa,3,0.6374,0.4903,2.04,2.14,1.85,-0.0938,1.001,1.65-1.85
 CHI @ MIA,Josh Giddey 12+ pts + Matas Buzelis 10+ pts,2,0.4562,0.4073,2.46,2.58,2.4,-0.0223,1.009,2.10-2.50
 CHI @ MIA,game over 235.5 + Davion Mitchell 20+ pra,2,0.4746,0.3989,2.51,2.63,2.45,-0.0231,1.057,2.10-2.50
 CHI @ MIA,Josh Giddey 12+ pts + Matas Buzelis 10+ pa,2,0.4896,0.4377,2.28,2.4,2.23,-0.0238,1.008,2.10-2.50
@@ -23,33 +23,33 @@ CHI @ MIA,Klay Thompson 3pm under 3.5 + Josh Giddey 10+ pr,2,0.7056,0.5557,1.8,1
 CHI @ MIA,Bobby Portis 3pm under 1.5 + Matas Buzelis 10+ pa,2,0.6855,0.5692,1.76,1.84,1.63,-0.0737,1.0,1.50-1.65
 CHI @ MIA,Bobby Portis 3pm under 1.5 + Josh Giddey 10+ pr,2,0.7126,0.5939,1.68,1.77,1.56,-0.0743,1.001,1.50-1.65
 CHI @ MIA,Bobby Portis 3pm under 1.5 + Davion Mitchell 15+ pra,2,0.7182,0.5966,1.68,1.76,1.55,-0.0744,0.999,1.50-1.65
-PHX @ MIN,Jordan Goodwin 3pm under 1.5 + MIN win,2,0.4443,0.3992,2.51,2.63,2.47,-0.0126,1.03,2.10-2.50
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Ryan Dunn 4+ reb,2,0.5917,0.4304,2.32,2.44,2.25,-0.0301,1.001,2.10-2.50
-PHX @ MIN,MIN win + Jonathan Kuminga 2+ ast,2,0.5044,0.472,2.12,2.22,2.04,-0.0361,1.017,1.85-2.10
-PHX @ MIN,Ryan Dunn 5+ reb + Khaman Maluach 5+ pa,2,0.5776,0.4327,2.31,2.43,2.23,-0.0365,1.003,2.10-2.50
+PHX @ MIN,Terrence Shannon Jr. 12+ pts + Ryan Dunn 5+ pr,2,0.5254,0.447,2.24,2.35,2.17,-0.0303,1.001,2.10-2.50
+PHX @ MIN,Jordan Goodwin 8+ pts + Khaman Maluach 5+ pa,2,0.4926,0.4391,2.28,2.39,2.21,-0.0313,1.005,2.10-2.50
+PHX @ MIN,Ryan Dunn 5+ pts + Khaman Maluach 5+ pa,2,0.6149,0.4732,2.11,2.22,2.03,-0.0377,1.003,1.85-2.10
 PHX @ MIN,Ryan Dunn 10+ pr + Khaman Maluach 5+ pa,2,0.6201,0.4744,2.11,2.21,2.02,-0.0419,1.004,1.85-2.10
-PHX @ MIN,Ryan Dunn 4+ reb + MIN win,2,0.5378,0.4894,2.04,2.15,1.95,-0.0455,1.0,1.85-2.10
+PHX @ MIN,Ryan Dunn 5+ pts + Miles Bridges 15+ pra,2,0.626,0.493,2.03,2.13,1.94,-0.0432,1.004,1.85-2.10
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Ryan Dunn 5+ pr,2,0.7379,0.5721,1.75,1.84,1.66,-0.051,1.001,1.65-1.85
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Khaman Maluach 5+ pa,2,0.6992,0.5472,1.83,1.92,1.73,-0.0546,1.0,1.65-1.85
-PHX @ MIN,MIN win + Terrence Shannon Jr. 10+ pa,2,0.5715,0.5691,1.76,1.84,1.66,-0.0568,1.018,1.65-1.85
+PHX @ MIN,Trey Lyles 3pm under 1.5 + Terrence Shannon Jr. 10+ pra,2,0.6841,0.5466,1.83,1.92,1.72,-0.061,1.0,1.65-1.85
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Khaman Maluach 4+ reb,2,0.7071,0.5693,1.76,1.84,1.64,-0.0635,1.0,1.50-1.65
 PHX @ MIN,Trey Lyles 3pm under 1.5 + Miles Bridges 15+ pra,2,0.7089,0.5678,1.76,1.85,1.65,-0.064,0.998,1.50-1.65
-PHX @ MIN,MIN win + Jaden McDaniels 4+ reb,2,0.5854,0.5928,1.69,1.77,1.55,-0.0799,0.998,1.50-1.65
-MEM @ NOP,Kris Murray 5+ pa + MEM win,2,0.4814,0.4561,2.19,2.3,2.16,-0.0168,1.034,2.10-2.50
-MEM @ NOP,Zach Edey 7+ reb + Kris Murray 5+ pa,2,0.5621,0.4014,2.49,2.62,2.45,-0.0172,1.006,2.10-2.50
-MEM @ NOP,Kris Murray 10+ pra + Zach Edey 6+ reb,2,0.5793,0.4112,2.43,2.55,2.39,-0.0182,1.004,2.10-2.50
-MEM @ NOP,Zach Edey 7+ reb + Kris Murray 5+ pra,2,0.6601,0.4994,2.0,2.1,1.92,-0.0403,1.001,1.85-2.10
-MEM @ NOP,Kris Murray 10+ pra + Zach Edey 10+ pr,2,0.6773,0.5163,1.94,2.03,1.85,-0.0436,1.002,1.85-2.10
-MEM @ NOP,Kris Murray 4+ reb + Zach Edey 4+ reb,2,0.622,0.4774,2.09,2.2,2.0,-0.0459,1.003,1.85-2.10
+PHX @ MIN,Ryan Dunn 5+ pr + Khaman Maluach 5+ pa + Terrence Shannon Jr. 10+ pa,3,0.7068,0.5693,1.76,1.84,1.54,-0.1261,1.002,1.50-1.65
+MEM @ NOP,Kris Murray 5+ pts + Zach Edey 10+ pr,2,0.6032,0.4699,2.13,2.23,2.12,-0.0059,1.004,2.10-2.50
+MEM @ NOP,Kris Murray 5+ pts + Zach Edey 4+ reb,2,0.611,0.4736,2.11,2.22,2.1,-0.0066,1.002,1.85-2.10
+MEM @ NOP,Zach Edey 9+ pts + Kris Murray 5+ pra,2,0.5602,0.4723,2.12,2.22,2.1,-0.0074,1.004,2.10-2.50
+MEM @ NOP,Cam Spencer 17+ pts + Kris Murray 5+ pra,2,0.4786,0.4613,2.17,2.28,2.14,-0.0115,1.004,2.10-2.50
+MEM @ NOP,Kris Murray 5+ pts + Michael Porter Jr. 10+ pts,2,0.5926,0.475,2.11,2.21,2.07,-0.0165,1.002,1.85-2.10
+MEM @ NOP,Kris Murray 5+ pts + Saddiq Bey 5+ pa,2,0.6349,0.5132,1.95,2.05,1.91,-0.0177,1.004,1.85-2.10
+MEM @ NOP,Kris Murray 10+ pra + Zach Edey 4+ reb,2,0.6872,0.5212,1.92,2.01,1.84,-0.0429,1.001,1.65-1.85
 MEM @ NOP,Zach Edey 7+ reb + Saddiq Bey 5+ pa,2,0.6504,0.5154,1.94,2.04,1.84,-0.0535,1.002,1.65-1.85
 MEM @ NOP,Kris Murray 10+ pra + Michael Porter Jr. 10+ pts,2,0.6657,0.5221,1.92,2.01,1.81,-0.0535,1.001,1.65-1.85
-MEM @ NOP,Kris Murray 10+ pra + Saddiq Bey 10+ pra,2,0.65,0.5138,1.95,2.04,1.84,-0.0537,1.003,1.65-1.85
-MEM @ NOP,Kris Murray 5+ pa + Zach Edey 4+ reb,2,0.7625,0.612,1.63,1.72,1.53,-0.0628,1.001,1.50-1.65
-MEM @ NOP,Kris Murray 5+ pa + Jalen Green 1+ 3pm,2,0.6851,0.5674,1.76,1.85,1.64,-0.0722,1.001,1.50-1.65
-MEM @ NOP,Kris Murray 5+ pa + Michael Porter Jr. 10+ pts,2,0.7393,0.6136,1.63,1.71,1.51,-0.0724,1.001,1.50-1.65
+MEM @ NOP,Zion Williamson 4+ reb + Jalen Green 1+ 3pm,2,0.6682,0.5998,1.67,1.75,1.51,-0.0923,1.006,1.50-1.65
+MEM @ NOP,Zion Williamson 4+ reb + Saddiq Bey 10+ pr,2,0.6469,0.5781,1.73,1.82,1.56,-0.0954,1.001,1.50-1.65
+MEM @ NOP,Zion Williamson 4+ reb + Derik Queen 4+ reb,2,0.6594,0.5946,1.68,1.77,1.51,-0.1005,0.998,1.50-1.65
+MIL @ SAS,Carter Bryant 9+ pts + SAS win,2,0.4889,0.4278,2.34,2.45,2.46,0.0523,1.031,2.10-2.50
 MIL @ SAS,Luke Kornet pr under 14.5 + AJ Green 5+ pr,2,0.6944,0.4469,2.24,2.35,2.29,0.0233,0.998,2.10-2.50
 MIL @ SAS,Luke Kornet pr under 14.5 + SAS win,2,0.5736,0.4262,2.35,2.46,2.4,0.0229,0.99,2.10-2.50
-MIL @ SAS,Luke Kornet pr under 14.5 + Tobias Harris 4+ reb,2,0.6289,0.4116,2.43,2.55,2.47,0.0183,0.998,2.10-2.50
 MIL @ SAS,Luke Kornet pra under 17.5 + AJ Green 5+ pr,2,0.7387,0.4898,2.04,2.14,2.06,0.0094,0.998,1.85-2.10
 MIL @ SAS,Luke Kornet pra under 17.5 + Carter Bryant 1+ 3pm,2,0.7249,0.4934,2.03,2.13,2.02,-0.0008,0.996,1.85-2.10
 MIL @ SAS,Luke Kornet pra under 17.5 + Stephon Castle 1+ 3pm,2,0.7446,0.5131,1.95,2.05,1.95,-0.0019,0.999,1.85-2.10
@@ -59,18 +59,18 @@ MIL @ SAS,AJ Green 3pm under 2.5 + Tobias Harris 10+ pa,2,0.7263,0.5564,1.8,1.89
 MIL @ SAS,Tobias Harris 15+ pr + Stephon Castle 6+ ast,2,0.6677,0.6033,1.66,1.74,1.5,-0.0937,1.006,1.50-1.65
 MIL @ SAS,SAS win + Tobias Harris 15+ pr + Stephon Castle 1+ 3pm,3,0.5707,0.5531,1.81,1.9,1.61,-0.11,1.026,1.50-1.65
 MIL @ SAS,SAS win + Stephon Castle 6+ ast + Tobias Harris 10+ pa,3,0.5596,0.5532,1.81,1.9,1.61,-0.11,1.032,1.50-1.65
-IND @ LAL,Ivica Zubac pa under 15.5 + LAL win,2,0.4811,0.4077,2.45,2.58,2.41,-0.0155,1.04,2.10-2.50
+IND @ LAL,Ivica Zubac pa under 15.5 + LAL win,2,0.4811,0.4064,2.46,2.58,2.43,-0.0145,1.04,2.10-2.50
 IND @ LAL,Kelly Oubre Jr. pra under 19.5 + LAL win,2,0.4707,0.3983,2.51,2.64,2.47,-0.0166,1.038,2.10-2.50
-IND @ LAL,Ivica Zubac pra under 26.5 + LAL win,2,0.479,0.4057,2.46,2.59,2.4,-0.0245,1.03,2.10-2.50
+IND @ LAL,Quentin Grimes 17+ pra + LAL win,2,0.4976,0.4208,2.38,2.5,2.32,-0.0237,1.029,2.10-2.50
 IND @ LAL,LAL win + Quentin Grimes 10+ pr,2,0.6862,0.5948,1.68,1.77,1.6,-0.0497,1.012,1.50-1.65
-IND @ LAL,Ivica Zubac ast under 2.5 + Quentin Grimes 10+ pr,2,0.5863,0.4528,2.21,2.32,2.1,-0.0509,1.001,1.85-2.10
 IND @ LAL,LAL win + Quentin Grimes 10+ pa,2,0.6708,0.5912,1.69,1.78,1.6,-0.0524,1.014,1.50-1.65
 IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pr,2,0.6772,0.5242,1.91,2.0,1.8,-0.0553,0.997,1.65-1.85
 IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6184,0.5183,1.93,2.03,1.82,-0.0566,0.993,1.65-1.85
-IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ reb,2,0.5606,0.4483,2.23,2.34,2.1,-0.0595,1.0,1.85-2.10
-IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ ast,2,0.5847,0.4711,2.12,2.23,2.0,-0.0597,1.003,1.85-2.10
+IND @ LAL,Andrew Nembhard 11+ ra + Luka Doncic 4+ reb,2,0.5522,0.4512,2.22,2.33,2.08,-0.0622,1.005,1.85-2.10
+IND @ LAL,Quentin Grimes 6+ ra + Luka Doncic 4+ reb,2,0.5606,0.4494,2.23,2.34,2.09,-0.0622,1.0,1.85-2.10
+IND @ LAL,Quentin Grimes 6+ ra + Ziaire Williams 5+ pra,2,0.5673,0.4581,2.18,2.29,2.05,-0.0627,1.002,1.85-2.10
 IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pa,2,0.6584,0.5181,1.93,2.03,1.81,-0.0633,0.994,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.5817,1.72,1.81,1.6,-0.0685,0.999,1.50-1.65
+IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ reb,2,0.7147,0.5822,1.72,1.8,1.6,-0.0688,0.999,1.50-1.65
 DEN @ LAC,Keaton Wagler pra under 24.5 + DEN win,2,0.5061,0.4427,2.26,2.37,2.32,0.0284,1.045,2.10-2.50
 DEN @ LAC,Keaton Wagler pr under 20.5 + DEN win,2,0.5047,0.4434,2.26,2.37,2.3,0.0218,1.04,2.10-2.50
 DEN @ LAC,Keaton Wagler pa under 19.5 + DEN win,2,0.483,0.4397,2.27,2.39,2.31,0.0173,1.05,2.10-2.50
