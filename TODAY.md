@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 02:08 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 02:13 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,7 +18,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Baba Miller PA over 19.5 (20+) | DEN @ LAC | draftkings | 15.80 | 10.99 | 5.00 | 20.0% | 5.9% | 9.1% | +43.7% | +215.9% | 0.7% |
+| Baba Miller PA over 19.5 (20+) | DEN @ LAC | draftkings | 16.60 | 11.26 | 5.00 | 20.0% | 5.6% | 8.9% | +47.3% | +231.9% | 0.8% |
 | Baba Miller PRA over 24.5 (25+) | DEN @ LAC | draftkings | 13.20 | 9.79 | 4.78 | 20.9% | 7.1% | 10.2% | +34.7% | +176.0% | 0.7% |
 | Baba Miller PRA over 29.5 (30+) | DEN @ LAC | draftkings | 26.00 | 20.92 | 11.34 | 8.8% | 3.6% | 4.8% | +24.2% | +129.3% | 0.2% |
 | Baba Miller AST over 5.5 (6+) | DEN @ LAC | draftkings | 18.00 | 14.97 | 8.49 | 11.8% | 5.2% | 6.7% | +20.2% | +112.0% | 0.3% |
@@ -28,14 +28,14 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Brandon Ingram AST over 7.5 (8+) | DEN @ LAC | draftkings | 14.60 | 12.84 | 7.98 | 12.5% | 6.4% | 7.8% | +13.7% | +82.9% | 0.2% |
 | Max Strus AST over 5.5 (6+) | DEN @ LAC | draftkings | 10.10 | 8.97 | 5.67 | 17.6% | 9.2% | 11.2% | +12.6% | +78.2% | 0.4% |
 | Brandon Ingram PRA over 44.5 (45+) | DEN @ LAC | draftkings | 24.00 | 21.37 | 13.57 | 7.4% | 3.9% | 4.7% | +12.3% | +76.9% | 0.1% |
+| Brandon Ingram PR over 34.5 (35+) | DEN @ LAC | draftkings | 12.00 | 10.96 | 7.31 | 13.7% | 7.8% | 9.1% | +9.4% | +64.2% | 0.2% |
 | Brandon Ingram PRA over 34.5 (35+) | DEN @ LAC | draftkings | 6.12 | 5.61 | 3.75 | 26.6% | 15.3% | 17.8% | +9.2% | +63.0% | 0.4% |
-| Brandon Ingram PR over 34.5 (35+) | DEN @ LAC | draftkings | 11.80 | 10.85 | 7.31 | 13.7% | 7.9% | 9.2% | +8.8% | +61.4% | 0.2% |
 | Brandon Ingram AST over 5.5 (6+) | DEN @ LAC | draftkings | 4.76 | 4.40 | 3.00 | 33.4% | 19.6% | 22.7% | +8.2% | +58.8% | 0.5% |
 | LAC to win | DEN @ LAC | unibet | 5.10 | 4.72 | 3.67 | 27.2% | 21.2% | 21.2% | +8.1% | +38.8% | 0.5% |
 | Baba Miller STL over 1.5 (2+) | DEN @ LAC | draftkings | 7.20 | 6.68 | 4.60 | 21.8% | 13.0% | 15.0% | +7.7% | +56.6% | 0.3% |
-| Luka Doncic STL over 3.5 (4+) | IND @ LAL | draftkings | 12.20 | 11.34 | 7.81 | 12.8% | 7.7% | 8.8% | +7.6% | +56.2% | 0.2% |
+| Brandon Ingram PR over 39.5 (40+) | DEN @ LAC | draftkings | 23.00 | 21.65 | 15.36 | 6.5% | 4.1% | 4.6% | +6.2% | +49.7% | 0.1% |
 | Brook Lopez AST over 3.5 (4+) | DEN @ LAC | draftkings | 7.80 | 7.38 | 5.29 | 18.9% | 12.0% | 13.6% | +5.7% | +47.6% | 0.2% |
-| Luka Doncic STL over 2.5 (3+) | IND @ LAL | draftkings | 5.06 | 4.81 | 3.48 | 28.7% | 18.5% | 20.8% | +5.2% | +45.4% | 0.3% |
+| Kobe Sanders PA over 19.5 (20+) | DEN @ LAC | draftkings | 7.90 | 7.49 | 5.39 | 18.5% | 11.8% | 13.4% | +5.5% | +46.5% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -50,8 +50,9 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Baba Miller PTS over 9.5 (10+) | DEN @ LAC | draftkings | 3.21 | 2.80 | 1.71 | 58.3% | 29.1% | 35.7% | +14.7% | +87.3% | 1.7% |
+| Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.94 | 1.83 | 1.29 | 77.5% | 48.1% | 54.7% | +6.4% | +50.5% | 1.7% |
 | Baba Miller PRA over 14.5 (15+) | DEN @ LAC | draftkings | 2.13 | 2.01 | 1.42 | 70.4% | 43.9% | 49.9% | +6.2% | +49.9% | 1.4% |
-| Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.92 | 1.81 | 1.29 | 77.5% | 48.7% | 55.2% | +5.9% | +48.5% | 1.6% |
+| Baba Miller PR over 14.5 (15+) | DEN @ LAC | draftkings | 2.72 | 2.59 | 1.88 | 53.1% | 34.4% | 38.6% | +5.0% | +44.5% | 0.7% |
 
 ## Projections
 
@@ -61,66 +62,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| IND @ LAL | Tue 22 Dec 14:00 | 107.7–120.0 | IND 19% | 5.32 / 1.23 | LAL -12.5 | 227.5 | LAL -10.5 covers 55%; o232.5 39% |
-| DEN @ LAC | Tue 22 Dec 14:30 | 118.7–110.1 | DEN 73% | 1.37 / 3.67 | LAC +8.5 | 228.5 | LAC +10.5 covers 56%; o228.5 50% |
-
-### IND @ LAL
-Out: Adou Thiero (LAL), Tyrese Haliburton (IND), Quenton Jackson (IND), T.J. McConnell (IND), Ben Sheppard (IND), Braden Smith (IND)
-
-**Best player props (main lines)**
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Walker Kessler PTS under 10.5 | IND @ LAL | pointsbetau | 2.10 | 2.05 | 1.93 | 51.7% | 47.9% | 48.7% | +2.3% | +8.6% | 0.5% |
-| Ivica Zubac PTS under 13.5 | IND @ LAL | tab | 1.95 | 1.91 | 1.74 | 57.5% | 50.7% | 52.2% | +2.0% | +12.2% | 0.5% |
-| Luka Doncic STL over 1.5 (2+) | IND @ LAL | draftkings | 2.28 | 2.28 | 1.85 | 54.0% | 41.0% | 43.9% | +0.2% | +23.1% | 0.0% |
-| Aaron Nesmith AST over 2.5 (3+) | IND @ LAL | draftkings | 2.30 | 2.30 | 1.89 | 52.9% | 40.7% | 43.5% | +0.0% | +21.7% | 0.0% |
-
-<details><summary>IND players (confirmed only)</summary>
-
-| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Andrew Nembhard | 98% | 33.9<br><sub>28,38,29,37,33</sub> | 14.8<br><sub>4,11,8,10,21</sub> | 14.5 · 13.5<br><sub>o 52% · u 48%</sub> | 2.9<br><sub>3,3,2,5,5</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 9.3<br><sub>4,10,6,9,10</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 1.7<br><sub>0,3,0,2,3</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.0 | 0.1 | 3.0 | 27.0 |
-| Pascal Siakam | 98% | 32.9<br><sub>28,30,23,36,36</sub> | 21.3<br><sub>20,19,14,18,24</sub> | 21.5 · 21.5<br><sub>o 48% · u 52%</sub> | 5.2<br><sub>6,5,2,1,5</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 4.1<br><sub>3,3,2,3,3</sub> | 3.5<br><sub>o 50% · u 50%</sub> | 1.8<br><sub>4,2,1,1,2</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 1.0 | 0.3 | 2.4 | 30.6 |
-| Aaron Nesmith | 96% | 32.2<br><sub>33,34,23,33,31</sub> | 14.9<br><sub>10,32,13,22,16</sub> | 14.5 · 14.5<br><sub>o 49% · u 51%</sub> | 4.0<br><sub>6,6,1,2,4</sub> | 3.5<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>4,3,2,1,2</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 2.0<br><sub>2,6,3,3,3</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 0.8 | 0.3 | 1.9 | 21.7 |
-| Kelly Oubre Jr. | 98% | 29.2<br><sub>33,31,30,24,26</sub> | 13.9<br><sub>14,8,33,9,12</sub> | 13.5 · 13.5<br><sub>o 49% · u 51%</sub> | 3.9<br><sub>7,4,2,3,1</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 1.6<br><sub>0,2,1,0,2</sub> | 1.5<br><sub>o 39% · u 61%</sub> | 1.6<br><sub>2,2,8,0,1</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.5 | 1.4 | 19.4 |
-| Ivica Zubac | 98% | 28.5<br><sub>32,36,24,28,29</sub> | 13.2<br><sub>14,28,7,16,16</sub> | 13.5 · 13.5<br><sub>o 47% · u 53%</sub> | 10.7<br><sub>13,16,8,10,13</sub> | 10.5<br><sub>o 49% · u 51%</sub> | 2.0<br><sub>1,3,2,2,1</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.5 | 0.5 | 1.9 | 25.9 |
-| Obi Toppin | 98% | 20.9<br><sub>20,18,24,21,17</sub> | 11.0<br><sub>9,9,15,9,16</sub> | 10.5 · 10.5<br><sub>o 50% · u 50%</sub> | 4.0<br><sub>5,4,4,1,7</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 1.8<br><sub>0,3,2,2,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.5<br><sub>1,1,3,3,4</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.6 | 0.2 | 1.3 | 16.9 |
-| Jalen Slawson | 98% | 16.6<br><sub>9,14,21,27,13</sub> | 4.7<br><sub>3,5,5,8,0</sub> |  | 3.6<br><sub>0,2,7,9,2</sub> |  | 1.7<br><sub>2,0,4,4,1</sub> |  | 0.4<br><sub>1,1,1,1,0</sub> |  | 0.9 | 0.6 | 0.9 | 10.1 |
-| Blake Wesley | 63% | 15.0<br><sub>-,-,-,-,16</sub> | 5.3<br><sub>-,-,-,-,7</sub> |  | 1.6<br><sub>-,-,-,-,1</sub> |  | 2.2<br><sub>-,-,-,-,1</sub> |  | 0.3<br><sub>-,-,-,-,1</sub> |  | 0.7 | 0.2 | 1.1 | 9.2 |
-| Larry Nance Jr. | 72% | 13.5<br><sub>-,10,10,-,16</sub> | 4.4<br><sub>-,0,2,-,7</sub> |  | 2.7<br><sub>-,0,1,-,3</sub> |  | 0.9<br><sub>-,2,1,-,2</sub> |  | 0.5<br><sub>-,0,0,-,1</sub> |  | 0.6 | 0.2 | 0.6 | 8.1 |
-| Jay Huff | 67% | 12.8<br><sub>16,2,10,10,-</sub> | 5.5<br><sub>13,0,5,0,-</sub> |  | 2.4<br><sub>5,0,3,1,-</sub> |  | 0.8<br><sub>1,0,0,1,-</sub> |  | 0.6<br><sub>3,0,0,0,-</sub> |  | 0.4 | 0.6 | 0.6 | 8.7 |
-| Jarace Walker | 52% | 12.8<br><sub>-,-,10,1,-</sub> | 5.1<br><sub>-,-,6,0,-</sub> |  | 2.8<br><sub>-,-,2,0,-</sub> |  | 1.4<br><sub>-,-,2,0,-</sub> |  | 0.5<br><sub>-,-,0,0,-</sub> |  | 0.4 | 0.2 | 0.8 | 9.4 |
-| Johnny Furphy | 96% | 12.3<br><sub>-,-,-,-,7</sub> | 3.3<br><sub>-,-,-,-,0</sub> |  | 2.8<br><sub>-,-,-,-,3</sub> |  | 1.0<br><sub>-,-,-,-,0</sub> |  | 0.3<br><sub>-,-,-,-,0</sub> |  | 0.5 | 0.1 | 0.6 | 7.2 |
-| Kobe Brown | 63% | 12.2<br><sub>-,-,-,1,-</sub> | 4.2<br><sub>-,-,-,2,-</sub> |  | 2.1<br><sub>-,-,-,1,-</sub> |  | 1.2<br><sub>-,-,-,0,-</sub> |  | 0.4<br><sub>-,-,-,0,-</sub> |  | 0.3 | 0.1 | 0.7 | 7.5 |
-
-</details>
-
-<details><summary>LAL players (confirmed only)</summary>
-
-| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Luka Doncic | 99% | 36.2<br><sub>-,-,35,37,-</sub> | 35.2<br><sub>-,-,42,42,-</sub> | 34.5 · 33.5<br><sub>o 49% · u 51%</sub> | 7.1<br><sub>-,-,4,7,-</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 8.4<br><sub>-,-,4,11,-</sub> | 7.5<br><sub>o 50% · u 50%</sub> | 4.5<br><sub>-,-,8,6,-</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 1.9 | 0.5 | 4.0 | 50.6 |
-| Austin Reaves | 99% | 35.5<br><sub>35,36,39,38,36</sub> | 23.6<br><sub>34,31,35,35,27</sub> | 23.5 · 23.5<br><sub>o 49% · u 51%</sub> | 4.5<br><sub>3,3,10,7,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 5.6<br><sub>7,10,4,8,8</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 2.6<br><sub>0,1,5,6,4</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 1.0 | 0.4 | 2.8 | 33.7 |
-| Walker Kessler | 99% | 31.1<br><sub>35,34,34,30,35</sub> | 10.9<br><sub>12,10,7,12,12</sub> | 11.5 · 10.5<br><sub>o 47% · u 53%</sub> | 11.7<br><sub>12,10,12,8,13</sub> | 10.5<br><sub>o 54% · u 46%</sub> | 2.0<br><sub>4,2,4,3,0</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.9 | 2.5 | 1.4 | 24.6 |
-| Quentin Grimes | 99% | 29.5<br><sub>39,40,32,31,37</sub> | 12.2<br><sub>24,19,14,9,25</sub> | 10.5 · 10.5<br><sub>o 52% · u 48%</sub> | 3.3<br><sub>2,8,4,2,3</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 3.1<br><sub>3,5,1,3,7</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.8<br><sub>2,5,3,3,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.8 | 0.4 | 1.4 | 18.6 |
-| Jake LaRavia | 99% | 26.2<br><sub>24,29,28,34,37</sub> | 7.5<br><sub>2,15,6,11,13</sub> | 6.5 · 6.5<br><sub>o 52% · u 48%</sub> | 4.3<br><sub>4,8,4,2,2</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 2.0<br><sub>3,3,4,3,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.9<br><sub>0,2,0,2,2</sub> | 1.5<br><sub>o 31% · u 69%</sub> | 1.4 | 0.6 | 0.9 | 13.8 |
-| Ziaire Williams | 99% | 19.8<br><sub>21,17,13,20,32</sub> | 7.1<br><sub>5,4,3,3,14</sub> |  | 2.5<br><sub>2,3,3,1,6</sub> |  | 1.1<br><sub>0,3,0,0,3</sub> |  | 1.1<br><sub>1,0,1,1,3</sub> |  | 1.0 | 0.3 | 0.6 | 10.8 |
-| Collin Sexton | 99% | 16.3<br><sub>20,18,11,17,23</sub> | 9.7<br><sub>16,9,6,8,14</sub> | 8.5 · 8.5<br><sub>o 49% · u 51%</sub> | 1.8<br><sub>3,1,1,3,2</sub> |  | 2.0<br><sub>2,4,1,2,4</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.0<br><sub>1,3,0,1,0</sub> | 0.5<br><sub>o 59% · u 41%</sub> | 0.6 | 0.2 | 1.3 | 13.5 |
-| Sandro Mamukelashvili | 99% | 16.2<br><sub>17,22,17,9,19</sub> | 6.6<br><sub>10,9,4,0,6</sub> | 6.5 · 6.5<br><sub>o 46% · u 54%</sub> | 3.5<br><sub>1,3,0,2,6</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 1.2<br><sub>0,1,3,1,2</sub> |  | 0.8<br><sub>2,0,0,0,0</sub> | 0.5<br><sub>o 58% · u 42%</sub> | 0.6 | 0.4 | 0.5 | 11.3 |
-| Matisse Thybulle | 99% | 16.1<br><sub>26,27,25,6,-</sub> | 4.5<br><sub>10,9,0,0,-</sub> | 5.5 · 5.5<br><sub>o 44% · u 56%</sub> | 2.0<br><sub>5,2,4,0,-</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.8<br><sub>3,0,2,0,-</sub> |  | 0.6<br><sub>1,1,0,0,-</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 1.6 | 0.5 | 0.5 | 7.3 |
-| Arthur Kaluma | 23% | 8.6<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.5<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 5.9 |
-| AK Okereke | 23% | 8.5<br><sub>-,-,-,-,-</sub> | 3.5<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.1 | 0.4 | 5.9 |
-| Jarred Vanderbilt | 63% | 7.9<br><sub>-,4,-,-,11</sub> | 1.8<br><sub>-,2,-,-,0</sub> |  | 2.4<br><sub>-,3,-,-,5</sub> |  | 0.6<br><sub>-,0,-,-,1</sub> |  | 0.0<br><sub>-,0,-,-,0</sub> |  | 0.5 | 0.1 | 0.3 | 4.8 |
-| Carson Cooper | 35% | 6.9<br><sub>13,-,-,-,-</sub> | 2.1<br><sub>4,-,-,-,-</sub> |  | 2.1<br><sub>4,-,-,-,-</sub> |  | 0.9<br><sub>4,-,-,-,-</sub> |  | 0.0<br><sub>0,-,-,-,-</sub> |  | 0.2 | 0.2 | 0.4 | 5.1 |
-| Kevon Looney | 8% | 6.6<br><sub>-,-,-,-,-</sub> | 1.4<br><sub>-,-,-,-,-</sub> |  | 2.5<br><sub>-,-,-,-,-</sub> |  | 0.5<br><sub>-,-,-,-,-</sub> |  | 0.0<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.2 | 0.2 | 4.4 |
-| Cameron Carr | 48% | 6.5<br><sub>-,-,-,-,8</sub> | 3.0<br><sub>-,-,-,-,3</sub> |  | 0.9<br><sub>-,-,-,-,2</sub> |  | 0.4<br><sub>-,-,-,-,0</sub> |  | 0.3<br><sub>-,-,-,-,1</sub> |  | 0.3 | 0.1 | 0.4 | 4.3 |
-| Jaden Hardy | 16% | 6.0<br><sub>-,-,-,-,-</sub> | 3.1<br><sub>-,-,-,-,-</sub> |  | 0.6<br><sub>-,-,-,-,-</sub> |  | 0.6<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.0 | 0.3 | 4.3 |
-| Chris Manon | 52% | 5.3<br><sub>-,-,-,-,-</sub> | 1.5<br><sub>-,-,-,-,-</sub> |  | 1.2<br><sub>-,-,-,-,-</sub> |  | 0.4<br><sub>-,-,-,-,-</sub> |  | 0.1<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.1 | 0.2 | 3.0 |
-| Bronny James | 36% | 5.0<br><sub>-,-,-,-,-</sub> | 1.8<br><sub>-,-,-,-,-</sub> |  | 0.1<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.1<br><sub>-,-,-,-,-</sub> |  | 0.1 | 0.1 | 0.3 | 2.2 |
-
-</details>
-
+| DEN @ LAC | Tue 22 Dec 14:30 | 118.7–110.1 | DEN 73% | 1.37 / 3.67 | LAC +8.5 | 228.5 | LAC +10.5 covers 56%; o229.5 48% |
 
 ### DEN @ LAC
 Out: Bradley Beal (LAC), Darius Garland (LAC), Isaiah Jackson (LAC), Trevon Brazile (DEN), Bryce Hopkins (DEN), Cam Whitmore (DEN)
@@ -133,12 +75,12 @@ Out: Bradley Beal (LAC), Darius Garland (LAC), Isaiah Jackson (LAC), Trevon Braz
 | Aaron Gordon PTS under 12.5 | DEN @ LAC | draftkings | 2.00 | 1.95 | 1.92 | 52.2% | 51.0% | 51.3% | +2.5% | +4.4% | 0.6% |
 | Rui Hachimura PTS under 13.5 | DEN @ LAC | tab | 1.80 | 1.78 | 1.49 | 67.0% | 53.0% | 56.2% | +1.2% | +20.7% | 0.4% |
 | Brook Lopez PTS over 11.5 (12+) | DEN @ LAC | draftkings | 1.96 | 1.94 | 1.72 | 58.0% | 49.5% | 51.4% | +0.9% | +13.8% | 0.2% |
-| Brandon Ingram PA over 20.5 (21+) | DEN @ LAC | draftkings | 1.94 | 1.93 | 1.60 | 62.6% | 48.6% | 51.8% | +0.6% | +21.6% | 0.2% |
+| Brandon Ingram PA over 20.5 (21+) | DEN @ LAC | draftkings | 1.94 | 1.93 | 1.60 | 62.6% | 48.7% | 51.9% | +0.8% | +21.6% | 0.2% |
 | Max Strus PTS over 10.5 (11+) | DEN @ LAC | sportsbet | 2.05 | 2.04 | 1.89 | 52.9% | 48.0% | 49.1% | +0.6% | +8.3% | 0.1% |
 | Brandon Ingram PTS over 16.5 (17+) | DEN @ LAC | draftkings | 1.91 | 1.90 | 1.66 | 60.2% | 50.4% | 52.6% | +0.5% | +15.0% | 0.1% |
 | Brandon Ingram RA over 8.5 (9+) | DEN @ LAC | draftkings | 2.07 | 2.06 | 1.68 | 59.5% | 45.2% | 48.4% | +0.3% | +23.1% | 0.1% |
+| Kobe Sanders PR over 12.5 (13+) | DEN @ LAC | draftkings | 1.96 | 1.96 | 1.61 | 62.2% | 47.9% | 51.1% | +0.2% | +22.0% | 0.1% |
 | Rui Hachimura 3PM under 1.5 | DEN @ LAC | draftkings | 2.41 | 2.40 | 1.95 | 51.2% | 38.8% | 41.6% | +0.2% | +23.4% | 0.0% |
-| Kobe Sanders PR over 12.5 (13+) | DEN @ LAC | draftkings | 1.94 | 1.94 | 1.61 | 62.2% | 48.4% | 51.5% | +0.1% | +20.8% | 0.0% |
 | Rui Hachimura PTS under 12.5 | DEN @ LAC | betright | 1.94 | 1.94 | 1.64 | 60.9% | 48.7% | 51.5% | +0.1% | +18.4% | 0.0% |
 | Christian Braun PRA under 18.5 | DEN @ LAC | draftkings | 1.93 | 1.93 | 1.58 | 63.3% | 48.3% | 51.7% | +0.0% | +22.4% | 0.0% |
 

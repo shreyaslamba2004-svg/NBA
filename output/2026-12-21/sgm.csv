@@ -1,25 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ LAL,Ivica Zubac pts under 13.5 + LAL win,2,0.4829,0.4132,2.42,2.54,2.48,0.0248,1.035,2.10-2.50
-IND @ LAL,Kelly Oubre Jr. pts under 13.5 + LAL win,2,0.4491,0.4056,2.47,2.59,2.44,-0.0122,1.038,2.10-2.50
-IND @ LAL,Obi Toppin pts under 11.5 + LAL win,2,0.494,0.4199,2.38,2.5,2.35,-0.0145,1.025,2.10-2.50
-IND @ LAL,Ivica Zubac pts under 13.5 + Luka Doncic 4+ ast,2,0.543,0.4694,2.13,2.24,2.06,-0.0308,1.001,1.85-2.10
-IND @ LAL,LAL win + Quentin Grimes 10+ pr,2,0.6879,0.582,1.72,1.8,1.63,-0.0506,1.012,1.50-1.65
-IND @ LAL,Jake LaRavia 3pm under 1.5 + LAL win,2,0.6382,0.5203,1.92,2.02,1.81,-0.0566,0.993,1.65-1.85
-IND @ LAL,Jake LaRavia 7+ pts + Luka Doncic 4+ ast,2,0.5232,0.4651,2.15,2.26,2.03,-0.057,1.005,1.85-2.10
-IND @ LAL,Austin Reaves pts under 23.5 + Luka Doncic 4+ ast,2,0.5155,0.4562,2.19,2.3,2.06,-0.0582,0.997,1.85-2.10
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Quentin Grimes 10+ pr,2,0.6595,0.5137,1.95,2.04,1.83,-0.0585,0.996,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Kelly Oubre Jr. 1+ 3pm,2,0.6308,0.5176,1.93,2.03,1.8,-0.0694,1.001,1.65-1.85
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Luka Doncic 4+ ast,2,0.7465,0.6149,1.63,1.71,1.51,-0.0719,0.999,1.50-1.65
-IND @ LAL,Jake LaRavia 3pm under 1.5 + Collin Sexton 5+ pr,2,0.6928,0.5676,1.76,1.85,1.63,-0.0725,0.997,1.50-1.65
 DEN @ LAC,Aaron Gordon pts under 12.5 + DEN win,2,0.4,0.4257,2.35,2.47,2.48,0.0536,1.053,2.10-2.50
-DEN @ LAC,Kobe Sanders 10+ pts + Max Strus 10+ pr,2,0.542,0.4101,2.44,2.56,2.44,0.0001,1.007,2.10-2.50
-DEN @ LAC,Kobe Sanders 10+ pts + Brandon Ingram 15+ pr,2,0.5413,0.4123,2.43,2.55,2.42,-0.0013,1.008,2.10-2.50
-DEN @ LAC,Aaron Gordon pts under 12.5 + Brook Lopez 5+ pa,2,0.5122,0.4736,2.11,2.22,2.06,-0.025,0.999,1.85-2.10
+DEN @ LAC,Kobe Sanders 10+ pts + Brandon Ingram 15+ pr,2,0.5413,0.4127,2.42,2.54,2.42,-0.0015,1.008,2.10-2.50
+DEN @ LAC,Kobe Sanders 10+ pts + Brook Lopez 10+ pra,2,0.5854,0.4464,2.24,2.35,2.23,-0.0059,1.004,2.10-2.50
+DEN @ LAC,Aaron Gordon pts under 12.5 + Max Strus 5+ pa,2,0.5141,0.4724,2.12,2.22,2.07,-0.0226,0.999,1.85-2.10
 DEN @ LAC,Christian Braun ra under 7.5 + Kobe Sanders 10+ pra,2,0.6322,0.4615,2.17,2.28,2.1,-0.0314,0.999,1.85-2.10
 DEN @ LAC,Rui Hachimura pts under 13.5 + Kobe Sanders 5+ pa,2,0.6555,0.5075,1.97,2.07,1.91,-0.0315,0.999,1.85-2.10
-DEN @ LAC,Christian Braun ra under 7.5 + Brook Lopez 5+ pa,2,0.6843,0.5282,1.89,1.99,1.8,-0.0475,1.0,1.65-1.85
-DEN @ LAC,Brandon Ingram 20+ pra + Max Strus 10+ pr,2,0.752,0.62,1.61,1.69,1.5,-0.0696,1.003,1.50-1.65
+DEN @ LAC,Christian Braun ra under 7.5 + Max Strus 5+ pa,2,0.6845,0.5251,1.9,2.0,1.81,-0.0484,0.998,1.65-1.85
+DEN @ LAC,Brandon Ingram 20+ pra + Max Strus 10+ pr,2,0.752,0.6068,1.65,1.73,1.54,-0.0629,1.003,1.50-1.65
+DEN @ LAC,DEN win + Max Strus 10+ pr,2,0.6376,0.6217,1.61,1.69,1.5,-0.0673,0.99,1.50-1.65
 DEN @ LAC,DEN win + Brandon Ingram 20+ pra,2,0.6054,0.5874,1.7,1.79,1.58,-0.0739,0.982,1.50-1.65
-DEN @ LAC,Brandon Ingram 20+ pra + Brook Lopez 1+ 3pm,2,0.707,0.5949,1.68,1.76,1.55,-0.0762,1.002,1.50-1.65
-DEN @ LAC,Kobe Sanders 10+ pra + Brandon Ingram 20+ pra + Max Strus 10+ pr,3,0.6895,0.506,1.98,2.08,1.8,-0.0904,1.011,1.65-1.85
-DEN @ LAC,Kobe Sanders 10+ pra + Max Strus 10+ pr + Brandon Ingram 15+ pr,3,0.7167,0.5437,1.84,1.93,1.65,-0.1022,1.009,1.65-1.85
+DEN @ LAC,Kobe Sanders 10+ pra + Max Strus 10+ pr + Brandon Ingram 15+ pr,3,0.7167,0.5325,1.88,1.97,1.7,-0.096,1.009,1.65-1.85
+DEN @ LAC,Brandon Ingram 20+ pra + Max Strus 10+ pr + Brook Lopez 10+ pra,3,0.7227,0.5408,1.85,1.94,1.66,-0.1015,1.005,1.65-1.85
