@@ -2,6 +2,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910171,DAL @ GSW,moneyline,GSW,,,,draftkings,123.0,2.23,0.5176,1.93,0.4311,0.5786,-0.061,4.03,0.1543,0.5786,0.2902,0.059,False,True,True,Naji Marshall,0.4958,0.4224
 401910169,TOR @ WAS,prop_ast,over,Trae Young,1629027.0,14.5,draftkings,2300.0,24.0,0.0988,10.12,0.0389,0.0389,0.0599,,1.3721,0.0525,0.2595,0.0028,False,False,False,,,
 401910169,TOR @ WAS,prop_ast,over,Trae Young,1629027.0,13.5,draftkings,1520.0,16.2,0.145,6.89,0.0577,0.0577,0.0874,,1.3497,0.0774,0.2544,0.0042,False,True,False,,,
+401910170,DET @ OKC,prop_pra,over,Shai Gilgeous-Alexander,1628983.0,64.5,draftkings,2600.0,27.0,0.0827,12.1,0.0346,0.0346,0.048,,1.2317,0.0455,0.2277,0.0022,False,True,False,,,
 401910169,TOR @ WAS,prop_ast,over,Trae Young,1629027.0,12.5,draftkings,950.0,10.5,0.2054,4.87,0.089,0.089,0.1164,,1.1563,0.1153,0.2107,0.0055,False,False,False,,,
 401910170,DET @ OKC,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,9.5,draftkings,1100.0,12.0,0.1676,5.97,0.0779,0.0779,0.0898,,1.0116,0.0982,0.178,0.004,False,True,False,,,
 401910169,TOR @ WAS,prop_pts,over,Anthony Davis,203076.0,39.5,draftkings,2400.0,25.0,0.0802,12.47,0.0374,0.0374,0.0428,,1.0047,0.0471,0.1764,0.0018,False,True,False,,,

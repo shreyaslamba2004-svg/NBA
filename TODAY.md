@@ -1,6 +1,6 @@
 # NBA model · Tue 22 Dec 2026 (US date)
 
-Updated **Wed 23 Dec, 08:24 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-22/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 23 Dec, 08:29 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-22/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -19,6 +19,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Trae Young AST over 13.5 (14+) | TOR @ WAS | draftkings | 16.20 | 12.92 | 6.89 | 14.5% | 5.8% | 7.7% | +25.4% | +135.0% | 0.4% |
+| Shai Gilgeous-Alexander PRA over 64.5 (65+) | DET @ OKC | draftkings | 27.00 | 21.98 | 12.10 | 8.3% | 3.5% | 4.5% | +22.8% | +123.2% | 0.2% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | DET @ OKC | draftkings | 12.00 | 10.18 | 5.97 | 16.8% | 7.8% | 9.8% | +17.8% | +101.2% | 0.4% |
 | Anthony Davis PTS over 39.5 (40+) | TOR @ WAS | draftkings | 25.00 | 21.23 | 12.47 | 8.0% | 3.7% | 4.7% | +17.6% | +100.5% | 0.2% |
 | Trae Young AST over 11.5 (12+) | TOR @ WAS | draftkings | 6.88 | 5.93 | 3.56 | 28.1% | 13.6% | 16.9% | +16.0% | +93.0% | 0.7% |
