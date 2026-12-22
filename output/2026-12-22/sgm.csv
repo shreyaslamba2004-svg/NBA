@@ -1,1 +1,37 @@
-
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+TOR @ WAS,Anthony Davis 3+ ast + Kyshawn George 10+ pts,2,0.5282,0.4076,2.45,2.58,2.36,-0.0374,1.012,2.10-2.50
+TOR @ WAS,Anthony Davis 3+ ast + Trae Young 6+ ast,2,0.545,0.4151,2.41,2.53,2.32,-0.0379,1.008,2.10-2.50
+TOR @ WAS,Anthony Davis 3+ ast + Kyshawn George 15+ pra,2,0.5817,0.4495,2.22,2.34,2.13,-0.0414,1.008,2.10-2.50
+TOR @ WAS,Anthony Davis 3+ ast + Kyshawn George 10+ pa,2,0.5943,0.4609,2.17,2.28,2.07,-0.0457,1.005,1.85-2.10
+TOR @ WAS,Anthony Davis 3+ ast + Kyshawn George 10+ pr,2,0.6009,0.4645,2.15,2.26,2.05,-0.0461,1.004,1.85-2.10
+TOR @ WAS,Anthony Davis 14+ ra + Trae Young 1+ 3pm,2,0.5926,0.4635,2.16,2.27,2.05,-0.0498,1.002,1.85-2.10
+TOR @ WAS,Trae Young 11+ ra + Kyshawn George 10+ pa,2,0.6162,0.506,1.98,2.07,1.85,-0.064,1.005,1.65-1.85
+TOR @ WAS,Trae Young 11+ ra + Kyshawn George 10+ pr,2,0.6215,0.5087,1.97,2.06,1.83,-0.0667,1.001,1.65-1.85
+TOR @ WAS,Trae Young 2+ 3pm + Anthony Davis 1+ blk,2,0.6181,0.5054,1.98,2.08,1.84,-0.0695,1.0,1.65-1.85
+TOR @ WAS,Jamal Shead 3pm under 1.5 + Trae Young 1+ 3pm,2,0.7004,0.5885,1.7,1.78,1.57,-0.0774,1.001,1.50-1.65
+TOR @ WAS,Trae Young 2+ 3pm + Kyshawn George 15+ pra,2,0.6731,0.5687,1.76,1.85,1.62,-0.0782,1.001,1.50-1.65
+TOR @ WAS,Trae Young 2+ 3pm + Kyshawn George 10+ pr,2,0.6985,0.5904,1.69,1.78,1.56,-0.0785,1.001,1.50-1.65
+DET @ OKC,Isaiah Joe pra under 20.5 + Shai Gilgeous-Alexander 4+ ast,2,0.5684,0.3976,2.52,2.64,2.47,-0.0177,0.998,2.10-2.50
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Bennett Stirtz 10+ pra,2,0.5549,0.4068,2.46,2.58,2.41,-0.0186,1.011,2.10-2.50
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kenrich Williams 10+ pr,2,0.5659,0.4209,2.38,2.49,2.32,-0.0251,1.009,2.10-2.50
+DET @ OKC,Shai Gilgeous-Alexander 5+ ast + Bennett Stirtz 10+ pra,2,0.6524,0.4929,2.03,2.13,1.97,-0.0314,1.01,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Jared McCain 10+ pr,2,0.6155,0.4642,2.15,2.26,2.08,-0.0342,1.004,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Duncan Robinson 10+ pra,2,0.6024,0.4586,2.18,2.29,2.1,-0.0383,1.002,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 5+ ast + Jared McCain 10+ pr,2,0.7228,0.5618,1.78,1.87,1.69,-0.0478,1.002,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 5+ ast + Ronald Holland II 5+ pr,2,0.668,0.5157,1.94,2.04,1.85,-0.0478,1.0,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 5+ ast + Duncan Robinson 10+ pra,2,0.7085,0.5557,1.8,1.89,1.71,-0.0507,1.002,1.65-1.85
+DET @ OKC,Bennett Stirtz 10+ pra + Kenrich Williams 10+ pr + Jared McCain 15+ pra,3,0.6369,0.532,1.88,1.97,1.64,-0.1262,1.014,1.50-1.65
+DET @ OKC,Bennett Stirtz 10+ pra + Kenrich Williams 10+ pr + Ronald Holland II 5+ pr,3,0.6528,0.5425,1.84,1.94,1.61,-0.1282,1.01,1.50-1.65
+DET @ OKC,Bennett Stirtz 10+ pra + Ronald Holland II 5+ pr + Jared McCain 15+ pra,3,0.6399,0.5385,1.86,1.95,1.61,-0.1346,1.006,1.50-1.65
+DAL @ GSW,Daniel Gafford 13+ pa + Brandin Podziemski 20+ pra,2,0.5223,0.3992,2.5,2.63,2.41,-0.0375,1.008,2.10-2.50
+DAL @ GSW,Daniel Gafford 20+ pra + Brandin Podziemski 20+ pra,2,0.528,0.4004,2.5,2.62,2.4,-0.0389,1.006,2.10-2.50
+DAL @ GSW,Santi Aldama 16+ pr + Daniel Gafford 15+ pra,2,0.5089,0.4047,2.47,2.59,2.37,-0.0394,1.017,2.10-2.50
+DAL @ GSW,Morez Johnson Jr. 2+ ast + Daniel Gafford 15+ pra,2,0.636,0.4907,2.04,2.14,1.94,-0.0477,1.002,1.85-2.10
+DAL @ GSW,Daniel Gafford 20+ pra + Zaccharie Risacher 10+ pra,2,0.5867,0.459,2.18,2.29,2.07,-0.0489,1.006,1.85-2.10
+DAL @ GSW,Daniel Gafford 13+ pa + Caleb Martin 5+ pa,2,0.5926,0.4621,2.16,2.27,2.06,-0.049,1.003,1.85-2.10
+DAL @ GSW,Morez Johnson Jr. 2+ ast + Caleb Martin 10+ pra,2,0.6548,0.5228,1.91,2.01,1.8,-0.0568,1.004,1.65-1.85
+DAL @ GSW,Morez Johnson Jr. 2+ ast + Brandin Podziemski 15+ pr,2,0.6491,0.5188,1.93,2.02,1.82,-0.0572,1.004,1.65-1.85
+DAL @ GSW,Morez Johnson Jr. 2+ ast + Caleb Martin 5+ pa,2,0.7102,0.5723,1.75,1.83,1.64,-0.0614,1.002,1.50-1.65
+DAL @ GSW,Morez Johnson Jr. 2+ ast + Zaccharie Risacher 10+ pr,2,0.6655,0.5424,1.84,1.94,1.73,-0.0636,1.003,1.65-1.85
+DAL @ GSW,Morez Johnson Jr. 2+ ast + Caleb Martin 5+ pr,2,0.7199,0.587,1.7,1.79,1.59,-0.0658,1.001,1.50-1.65
+DAL @ GSW,Caleb Martin 10+ pra + Brandin Podziemski 15+ pr + Zaccharie Risacher 10+ pr,3,0.6954,0.5611,1.78,1.87,1.57,-0.1213,1.008,1.50-1.65
