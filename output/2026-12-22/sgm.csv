@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-TOR @ WAS,WAS win + Anthony Davis 30+ pra,2,0.332,0.4017,2.49,2.61,2.48,-0.0026,1.048,2.10-2.50
-TOR @ WAS,WAS win + Trae Young 6+ ast,2,0.3507,0.4135,2.42,2.54,2.41,-0.0043,1.037,2.10-2.50
-TOR @ WAS,WAS win + Trae Young 10+ pts,2,0.36,0.4354,2.3,2.41,2.24,-0.0228,1.027,2.10-2.50
-TOR @ WAS,WAS win + Kyshawn George 10+ pr,2,0.3808,0.4593,2.18,2.29,2.09,-0.0416,1.006,1.85-2.10
-TOR @ WAS,Ja'Kobe Walter 10+ pts + Anthony Davis 1+ blk,2,0.6322,0.4857,2.06,2.16,1.96,-0.048,1.001,1.85-2.10
-TOR @ WAS,Trae Young 8+ ast + Ja'Kobe Walter 10+ pr,2,0.6087,0.4748,2.11,2.21,2.0,-0.0513,1.0,1.85-2.10
-TOR @ WAS,Ja'Kobe Walter 10+ pts + Trae Young 1+ 3pm,2,0.6682,0.5324,1.88,1.97,1.77,-0.0595,1.001,1.65-1.85
-TOR @ WAS,Ja'Kobe Walter 10+ pts + Kyshawn George 10+ pr,2,0.7013,0.5605,1.78,1.87,1.68,-0.0599,1.002,1.65-1.85
-TOR @ WAS,Ja'Kobe Walter 10+ pts + Anthony Davis 8+ reb,2,0.6351,0.5091,1.96,2.06,1.84,-0.061,1.001,1.65-1.85
-TOR @ WAS,Ja'Kobe Walter 10+ pa + Anthony Davis 1+ blk,2,0.7418,0.5915,1.69,1.78,1.59,-0.0617,1.0,1.50-1.65
-TOR @ WAS,Ja'Kobe Walter 10+ pa + Trae Young 6+ ast,2,0.7362,0.5969,1.68,1.76,1.57,-0.065,1.002,1.50-1.65
-TOR @ WAS,Ja'Kobe Walter 15+ pra + Trae Young 1+ 3pm,2,0.7254,0.6075,1.65,1.73,1.52,-0.0751,1.002,1.50-1.65
+TOR @ WAS,AJ Dybantsa pts under 17.5 + Anthony Davis 1+ blk,2,0.5251,0.4136,2.42,2.54,2.42,0.0013,0.993,2.10-2.50
+TOR @ WAS,AJ Dybantsa pts under 17.5 + Ja'Kobe Walter 10+ pr,2,0.557,0.4462,2.24,2.35,2.24,0.0003,0.997,2.10-2.50
+TOR @ WAS,AJ Dybantsa pts under 17.5 + Ja'Kobe Walter 1+ 3pm,2,0.5483,0.4419,2.26,2.38,2.26,0.0001,0.999,2.10-2.50
+TOR @ WAS,AJ Dybantsa pts under 17.5 + Ja'Kobe Walter 10+ pra,2,0.5863,0.4774,2.09,2.2,2.08,-0.005,0.997,1.85-2.10
+TOR @ WAS,AJ Dybantsa pts under 17.5 + Kyshawn George 10+ pr,2,0.5847,0.4782,2.09,2.2,2.08,-0.0068,0.997,1.85-2.10
+TOR @ WAS,Will Riley pts under 7.5 + Ja'Kobe Walter 10+ pra,2,0.596,0.4944,2.02,2.12,1.96,-0.0295,1.0,1.85-2.10
+TOR @ WAS,Ja'Kobe Walter 10+ pa + Anthony Davis 1+ blk,2,0.7418,0.5905,1.69,1.78,1.59,-0.0612,1.0,1.50-1.65
+TOR @ WAS,Ja'Kobe Walter 10+ pa + Trae Young 6+ ast,2,0.7362,0.5974,1.67,1.76,1.56,-0.0653,1.002,1.50-1.65
+TOR @ WAS,Ja'Kobe Walter 15+ pr + Kyshawn George 10+ pr,2,0.6338,0.518,1.93,2.03,1.8,-0.068,1.001,1.65-1.85
+TOR @ WAS,Ja'Kobe Walter 10+ pa + Trae Young 20+ pa,2,0.6901,0.5695,1.76,1.84,1.63,-0.0697,1.003,1.50-1.65
+TOR @ WAS,Ja'Kobe Walter 10+ pa + Anthony Davis 1+ blk + Trae Young 20+ pra,3,0.6566,0.4874,2.05,2.15,1.85,-0.1,1.004,1.65-1.85
+TOR @ WAS,Ja'Kobe Walter 10+ pa + Anthony Davis 1+ blk + Trae Young 1+ 3pm,3,0.6793,0.5078,1.97,2.07,1.76,-0.1039,1.002,1.65-1.85
 DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kenrich Williams 10+ pr,2,0.5931,0.4217,2.37,2.49,2.34,-0.0115,1.006,2.10-2.50
 DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Jared McCain 10+ pts,2,0.5999,0.428,2.34,2.45,2.31,-0.0117,1.007,2.10-2.50
 DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kenrich Williams 1+ 3pm,2,0.5584,0.415,2.41,2.53,2.36,-0.021,1.011,2.10-2.50
@@ -23,14 +23,14 @@ DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pa,2,0.7319,0.60
 DET @ OKC,Daniss Jenkins ra under 8.5 + Duncan Robinson 10+ pra,2,0.614,0.5098,1.96,2.06,1.82,-0.0743,0.997,1.65-1.85
 DET @ OKC,Daniss Jenkins ra under 8.5 + Ronald Holland II 5+ pra,2,0.6091,0.5139,1.95,2.04,1.8,-0.0762,1.0,1.65-1.85
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 10+ pr + Jared McCain 10+ pts,3,0.7007,0.5063,1.98,2.07,1.8,-0.0889,1.008,1.65-1.85
-DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 5+ pa,2,0.6065,0.4917,2.03,2.14,1.91,-0.061,1.004,1.85-2.10
-DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 10+ pra,2,0.5582,0.4539,2.2,2.31,2.07,-0.0615,1.005,1.85-2.10
-DAL @ GSW,Gui Santos 8+ ra + Caleb Martin 10+ pra,2,0.5117,0.4179,2.39,2.51,2.24,-0.0636,1.003,2.10-2.50
-DAL @ GSW,Zaccharie Risacher 6+ ra + Caleb Martin 10+ pra,2,0.5556,0.4541,2.2,2.31,2.06,-0.0643,1.003,1.85-2.10
-DAL @ GSW,Santi Aldama 5+ reb + Caleb Martin 10+ pra,2,0.534,0.4416,2.26,2.38,2.11,-0.0676,1.004,2.10-2.50
-DAL @ GSW,Brandin Podziemski 23+ pr + Caleb Martin 10+ pra,2,0.5122,0.4284,2.33,2.45,2.18,-0.0677,1.004,2.10-2.50
-DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 5+ pr,2,0.6127,0.5049,1.98,2.08,1.85,-0.0679,1.002,1.65-1.85
-DAL @ GSW,Zaccharie Risacher 6+ ra + Caleb Martin 5+ pr,2,0.6104,0.5056,1.98,2.08,1.84,-0.0697,1.001,1.65-1.85
-DAL @ GSW,Caleb Martin 10+ pa + Zaccharie Risacher 10+ pra,2,0.6229,0.5209,1.92,2.02,1.78,-0.0711,1.005,1.65-1.85
-DAL @ GSW,Gui Santos 3+ ast + Brandin Podziemski 1+ 3pm,2,0.6172,0.5536,1.81,1.9,1.65,-0.0876,1.003,1.50-1.65
+DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4347,0.4815,2.08,2.18,2.0,-0.0383,1.024,1.85-2.10
+DAL @ GSW,DAL -3.5 + Caleb Martin 10+ pra,2,0.3557,0.4134,2.42,2.54,2.31,-0.0432,1.025,2.10-2.50
+DAL @ GSW,DAL win + Caleb Martin 5+ pa,2,0.4665,0.5173,1.93,2.03,1.83,-0.0508,1.011,1.65-1.85
+DAL @ GSW,DAL -3.5 + Caleb Martin 5+ pa,2,0.3817,0.4442,2.25,2.36,2.13,-0.0556,1.012,2.10-2.50
+DAL @ GSW,DAL win + Caleb Martin 5+ pr,2,0.4699,0.5274,1.9,1.99,1.78,-0.0593,1.006,1.65-1.85
+DAL @ GSW,DAL win + Zaccharie Risacher 10+ pra,2,0.4546,0.5144,1.94,2.04,1.83,-0.0597,1.008,1.65-1.85
+DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 10+ pra,2,0.5582,0.4513,2.22,2.33,2.08,-0.0606,1.005,1.85-2.10
+DAL @ GSW,Santi Aldama 7+ ra + Caleb Martin 5+ pa,2,0.6065,0.4909,2.04,2.14,1.91,-0.0613,1.004,1.85-2.10
+DAL @ GSW,Gui Santos 8+ ra + Brandin Podziemski 10+ pts,2,0.5388,0.4444,2.25,2.36,2.11,-0.0617,1.008,2.10-2.50
+DAL @ GSW,Caleb Martin 3pm under 1.5 + Zaccharie Risacher 5+ pa,2,0.6718,0.5689,1.76,1.85,1.62,-0.0813,0.999,1.50-1.65
 DAL @ GSW,Caleb Martin 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.6391,0.5544,1.8,1.89,1.64,-0.0882,0.998,1.50-1.65
