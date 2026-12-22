@@ -1,6 +1,6 @@
 # NBA model · Mon 21 Dec 2026 (US date)
 
-Updated **Tue 22 Dec, 01:38 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 22 Dec, 01:43 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-21/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,7 +18,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Baba Miller PA over 19.5 (20+) | DEN @ LAC | draftkings | 15.40 | 10.59 | 4.76 | 21.0% | 6.1% | 9.4% | +45.4% | +223.4% | 0.8% |
 | Baba Miller PTS over 19.5 (20+) | DEN @ LAC | draftkings | 30.00 | 22.42 | 11.02 | 9.1% | 3.1% | 4.5% | +33.8% | +172.1% | 0.3% |
 | Baba Miller PRA over 24.5 (25+) | DEN @ LAC | draftkings | 10.90 | 8.70 | 4.66 | 21.5% | 8.6% | 11.5% | +25.2% | +134.1% | 0.6% |
 | Baba Miller PRA over 29.5 (30+) | DEN @ LAC | draftkings | 24.00 | 20.08 | 11.47 | 8.7% | 3.9% | 5.0% | +19.6% | +109.2% | 0.2% |
@@ -47,7 +46,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Baba Miller PTS over 9.5 (10+) | DEN @ LAC | draftkings | 2.92 | 2.61 | 1.67 | 60.0% | 32.0% | 38.3% | +11.9% | +75.3% | 1.6% |
-| Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.90 | 1.79 | 1.26 | 79.4% | 49.2% | 56.0% | +6.5% | +50.9% | 1.8% |
+| Baba Miller PA over 9.5 (10+) | DEN @ LAC | draftkings | 1.92 | 1.80 | 1.26 | 79.4% | 48.7% | 55.7% | +6.7% | +52.2% | 1.8% |
 | Baba Miller PR over 14.5 (15+) | DEN @ LAC | draftkings | 2.66 | 2.53 | 1.83 | 54.7% | 35.1% | 39.6% | +5.2% | +45.4% | 0.8% |
 | Max Strus AST over 3.5 (4+) | DEN @ LAC | draftkings | 3.00 | 2.85 | 2.07 | 48.4% | 31.1% | 35.0% | +5.1% | +45.2% | 0.6% |
 
