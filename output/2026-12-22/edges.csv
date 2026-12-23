@@ -1,19 +1,20 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
 401910171,DAL @ GSW,prop_reb,over,Naji Marshall,1630230.0,5.5,draftkings,800.0,9.0,0.1551,6.45,0.1038,0.1038,0.0513,,0.3959,0.1154,0.0388,0.0012,False,True,False,Naji Marshall,0.0,0.1525
-401910171,DAL @ GSW,prop_ast,over,Zaccharie Risacher,905211175.0,2.5,draftkings,510.0,6.1,0.226,4.42,0.1532,0.1532,0.0728,,0.3788,0.1697,0.035,0.0017,False,False,False,,,
-401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,6.5,draftkings,990.0,10.9,0.1251,7.99,0.0857,0.0857,0.0394,,0.3636,0.0946,0.0315,0.0008,False,False,False,De'Anthony Melton,0.0,0.1294
-401910171,DAL @ GSW,prop_pra,over,Gui Santos,1630611.0,29.5,draftkings,1020.0,11.2,0.1191,8.4,0.0834,0.0834,0.0357,,0.334,0.0915,0.0248,0.0006,False,True,False,De'Anthony Melton,0.138,0.0956
-401910171,DAL @ GSW,prop_ast,over,Zaccharie Risacher,905211175.0,3.5,draftkings,1400.0,15.0,0.0888,11.26,0.0623,0.0623,0.0265,,0.332,0.0683,0.0244,0.0004,False,True,False,,,
-401910171,DAL @ GSW,prop_ast,over,Santi Aldama,1630583.0,4.5,draftkings,1060.0,11.6,0.1137,8.79,0.0806,0.0806,0.0331,,0.3189,0.0881,0.0214,0.0005,False,False,False,Naji Marshall,0.1447,0.0875
-401910171,DAL @ GSW,prop_reb,over,Naji Marshall,1630230.0,4.5,draftkings,390.0,4.9,0.2678,3.73,0.1907,0.1907,0.077,,0.312,0.2081,0.0199,0.0013,False,False,False,Naji Marshall,0.0,0.2682
+401910171,DAL @ GSW,prop_ast,over,Zaccharie Risacher,905211175.0,2.5,draftkings,505.0,6.05,0.226,4.42,0.1545,0.1545,0.0716,,0.3675,0.1706,0.0324,0.0016,False,False,False,,,
+401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,6.5,draftkings,980.0,10.8,0.1251,7.99,0.0865,0.0865,0.0386,,0.3511,0.0953,0.0287,0.0007,False,False,False,De'Anthony Melton,0.0,0.1294
+401910171,DAL @ GSW,prop_reb,over,Naji Marshall,1630230.0,4.5,draftkings,399.0,4.99,0.2678,3.73,0.1873,0.1873,0.0805,,0.3361,0.2055,0.0253,0.0016,False,False,False,Naji Marshall,0.0,0.2682
+401910171,DAL @ GSW,prop_ast,over,Zaccharie Risacher,905211175.0,3.5,draftkings,1380.0,14.8,0.0888,11.26,0.0631,0.0631,0.0257,,0.3142,0.0689,0.0204,0.0004,False,True,False,,,
 401910171,DAL @ GSW,prop_ast,over,Gui Santos,1630611.0,6.5,draftkings,1300.0,14.0,0.0927,10.79,0.0668,0.0668,0.0259,,0.2972,0.0726,0.0165,0.0003,False,False,False,,,
 401910171,DAL @ GSW,prop_pa,over,Brandin Podziemski,1641764.0,39.5,draftkings,2300.0,24.0,0.0538,18.58,0.0389,0.0389,0.0149,,0.2919,0.0423,0.0153,0.0002,False,True,False,,,
-401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,7.5,draftkings,1820.0,19.2,0.0673,14.86,0.0487,0.0487,0.0186,,0.2918,0.0529,0.0153,0.0002,False,True,False,De'Anthony Melton,0.0,0.0698
-401910171,DAL @ GSW,prop_ast,over,Santi Aldama,1630583.0,3.5,draftkings,458.0,5.58,0.2296,4.36,0.1675,0.1675,0.0621,,0.281,0.1815,0.0129,0.0007,False,True,False,Naji Marshall,0.2763,0.1912
+401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,5.5,draftkings,491.0,5.91,0.2163,4.62,0.1581,0.1581,0.0582,,0.2783,0.1713,0.0123,0.0006,False,True,False,De'Anthony Melton,0.0,0.2198
 401910171,DAL @ GSW,moneyline,GSW,,,,unibet,138.0,2.38,0.5275,1.9,0.4035,0.4252,0.1023,4.14,0.2554,0.4252,0.012,0.0022,False,True,True,Naji Marshall,0.5342,0.461
-401910171,DAL @ GSW,prop_pra,over,Gui Santos,1630611.0,24.5,draftkings,367.0,4.67,0.2734,3.66,0.2001,0.2001,0.0733,,0.277,0.2167,0.012,0.0008,False,True,False,De'Anthony Melton,0.3046,0.2287
+401910171,DAL @ GSW,prop_blk,over,Charles Bassey,1629646.0,2.5,draftkings,700.0,8.0,0.1589,6.29,0.1168,0.1168,0.0421,,0.2712,0.1263,0.0107,0.0004,False,True,False,,,
+401910171,DAL @ GSW,prop_reb,over,Daniel Gafford,1629655.0,11.5,draftkings,900.0,10.0,0.1271,7.87,0.0935,0.0935,0.0337,,0.2711,0.1011,0.0106,0.0003,False,True,False,,,
 401910171,DAL @ GSW,prop_ast,over,Gui Santos,1630611.0,5.5,draftkings,650.0,7.5,0.1693,5.91,0.1246,0.1246,0.0447,,0.2695,0.1347,0.0103,0.0004,False,True,False,De'Anthony Melton,0.1926,0.1508
-401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,5.5,draftkings,483.0,5.83,0.2163,4.62,0.1603,0.1603,0.056,,0.261,0.173,0.0083,0.0004,False,True,False,De'Anthony Melton,0.0,0.2198
-401910171,DAL @ GSW,prop_pa,over,Cooper Flagg,1642843.0,59.5,draftkings,2400.0,25.0,0.0503,19.9,0.0374,0.0374,0.0129,,0.2563,0.0403,0.0073,0.0001,False,True,False,,,
-401910171,DAL @ GSW,prop_reb,over,Daniel Gafford,1629655.0,11.5,draftkings,880.0,9.8,0.1271,7.87,0.0954,0.0954,0.0317,,0.2457,0.1025,0.0049,0.0001,False,True,False,,,
+401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,7.5,draftkings,1780.0,18.8,0.0673,14.86,0.0497,0.0497,0.0176,,0.2648,0.0537,0.0092,0.0001,False,True,False,De'Anthony Melton,0.0,0.0698
+401910171,DAL @ GSW,prop_reb,over,Daniel Gafford,1629655.0,10.5,draftkings,565.0,6.65,0.1861,5.37,0.1405,0.1405,0.0456,,0.2378,0.1508,0.0031,0.0001,False,False,False,,,
+401910171,DAL @ GSW,prop_pts,over,Cooper Flagg,1642843.0,44.5,draftkings,1340.0,14.4,0.0854,11.72,0.0649,0.0649,0.0205,,0.2292,0.0695,0.0012,0.0,False,True,False,,,
+401910171,DAL @ GSW,prop_pts,over,Cooper Flagg,1642843.0,49.5,draftkings,2600.0,27.0,0.0455,21.98,0.0346,0.0346,0.0109,,0.2283,0.0371,0.001,0.0,False,True,False,,,
+401910171,DAL @ GSW,prop_reb,over,Naji Marshall,1630230.0,3.5,draftkings,183.0,2.83,0.4339,2.3,0.3302,0.3302,0.1036,,0.2278,0.3537,0.0009,0.0001,False,True,False,Naji Marshall,0.0,0.4293
 401910171,DAL @ GSW,prop_fg3m,under,Yaxel Lendeborg,905175737.0,1.5,draftkings,134.0,2.34,0.5242,1.91,0.3994,0.3994,0.1248,,0.2266,0.4276,0.0006,0.0001,False,True,True,,,
+401910171,DAL @ GSW,prop_pr,over,Charles Bassey,1629646.0,29.5,draftkings,670.0,7.7,0.1592,6.28,0.1214,0.1214,0.0378,,0.2255,0.1299,0.0003,0.0,False,True,False,,,
