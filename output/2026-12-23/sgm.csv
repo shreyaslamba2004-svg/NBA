@@ -1,15 +1,15 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Naz Reid 10+ pts,2,0.6158,0.4385,2.28,2.39,2.24,-0.0187,1.0,2.10-2.50
-CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Naz Reid 10+ pa,2,0.6584,0.483,2.07,2.17,2.01,-0.0277,1.001,1.85-2.10
+CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Naz Reid 10+ pts,2,0.6158,0.4374,2.29,2.4,2.25,-0.0178,1.0,2.10-2.50
+CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Naz Reid 10+ pa,2,0.6584,0.4823,2.07,2.18,2.02,-0.0272,1.001,1.85-2.10
 CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Desmond Bane 15+ pr,2,0.6237,0.461,2.17,2.28,2.1,-0.0317,0.999,2.10-2.50
-CHA @ ORL,Ryan Kalkbrenner reb under 6.5 + Naz Reid 10+ pts,2,0.548,0.3996,2.5,2.63,2.42,-0.0328,0.997,2.10-2.50
+CHA @ ORL,Ryan Kalkbrenner reb under 6.5 + Naz Reid 10+ pts,2,0.548,0.3987,2.51,2.63,2.43,-0.032,0.997,2.10-2.50
 CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Tristan da Silva 10+ pr,2,0.6411,0.4767,2.1,2.2,2.02,-0.0352,0.997,1.85-2.10
-CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Wendell Carter Jr. 10+ pr,2,0.667,0.4988,2.0,2.1,1.93,-0.0361,0.998,1.85-2.10
-CHA @ ORL,Christian Anderson 3pm under 1.5 + Naz Reid 10+ pa,2,0.6928,0.5411,1.85,1.94,1.75,-0.0547,0.999,1.65-1.85
-CHA @ ORL,Christian Anderson 3pm under 1.5 + Tristan da Silva 10+ pr,2,0.6775,0.5364,1.86,1.96,1.76,-0.058,1.0,1.65-1.85
-CHA @ ORL,Christian Anderson 3pm under 1.5 + Desmond Bane 15+ pr,2,0.6567,0.5167,1.94,2.03,1.82,-0.0581,0.998,1.65-1.85
-CHA @ ORL,Tristan da Silva 10+ pa + Naz Reid 10+ pa + Grayson Allen 10+ pts,3,0.6488,0.5445,1.84,1.93,1.59,-0.1352,1.005,1.50-1.65
-CHA @ ORL,Naz Reid 10+ pa + Desmond Bane 15+ pr + Grayson Allen 10+ pts,3,0.6778,0.5734,1.74,1.83,1.51,-0.1363,1.006,1.50-1.65
+CHA @ ORL,Ryan Kalkbrenner ra under 8.5 + Tristan da Silva 10+ pra,2,0.6652,0.4955,2.02,2.12,1.95,-0.0354,0.997,1.85-2.10
+CHA @ ORL,Christian Anderson 3pm under 1.5 + Naz Reid 10+ pa,2,0.6928,0.5422,1.84,1.94,1.74,-0.0554,0.999,1.65-1.85
+CHA @ ORL,Christian Anderson 3pm under 1.5 + Tristan da Silva 10+ pr,2,0.6775,0.5383,1.86,1.95,1.75,-0.0592,1.0,1.65-1.85
+CHA @ ORL,Christian Anderson 3pm under 1.5 + Desmond Bane 15+ pr,2,0.6567,0.5186,1.93,2.02,1.81,-0.0593,0.998,1.65-1.85
+CHA @ ORL,Naz Reid 10+ pa + Tristan da Silva 10+ pa + Grayson Allen 10+ pts,3,0.6488,0.5437,1.84,1.93,1.59,-0.1347,1.005,1.50-1.65
+CHA @ ORL,Naz Reid 10+ pa + Desmond Bane 15+ pr + Grayson Allen 10+ pts,3,0.6778,0.5726,1.75,1.83,1.51,-0.1358,1.006,1.50-1.65
 CHA @ ORL,Desmond Bane 15+ pr + Tristan da Silva 10+ pr + Grayson Allen 10+ pts,3,0.6631,0.5685,1.76,1.85,1.51,-0.1391,1.007,1.50-1.65
 CLE @ WAS,CLE win + game under 227.5,2,0.2922,0.3748,2.67,2.8,2.46,-0.0796,1.003,2.10-2.50
 POR @ BOS,Toumani Camara pts under 14.5 + BOS win,2,0.4825,0.42,2.38,2.5,2.3,-0.0323,1.042,2.10-2.50
