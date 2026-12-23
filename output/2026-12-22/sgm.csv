@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ OKC,Daniss Jenkins pts under 16.5 + Shai Gilgeous-Alexander 4+ ast,2,0.5585,0.4284,2.33,2.45,2.33,0.0004,0.996,2.10-2.50
-DET @ OKC,Isaiah Joe pts under 14.5 + Shai Gilgeous-Alexander 4+ ast,2,0.5454,0.4168,2.4,2.52,2.4,-0.0006,0.997,2.10-2.50
-DET @ OKC,Daniss Jenkins pts under 16.5 + Bennett Stirtz 10+ pra,2,0.5668,0.4502,2.22,2.33,2.2,-0.0105,0.997,2.10-2.50
+DET @ OKC,OKC win + Bennett Stirtz 10+ pra,2,0.4663,0.4396,2.27,2.39,2.34,0.0267,1.023,2.10-2.50
+DET @ OKC,OKC win + Jared McCain 15+ pra,2,0.4473,0.4334,2.31,2.42,2.36,0.0228,1.028,2.10-2.50
+DET @ OKC,OKC win + Kenrich Williams 1+ 3pm,2,0.439,0.4285,2.33,2.45,2.36,0.0117,1.019,2.10-2.50
 DET @ OKC,Daniss Jenkins pts under 16.5 + Jared McCain 10+ pr,2,0.6053,0.494,2.02,2.13,1.99,-0.0162,1.0,1.85-2.10
 DET @ OKC,Isaiah Joe pts under 14.5 + Jared McCain 10+ pr,2,0.5913,0.4806,2.08,2.18,2.05,-0.0169,1.001,1.85-2.10
-DET @ OKC,Daniss Jenkins pts under 16.5 + Kevin Huerter 5+ pa,2,0.6188,0.5052,1.98,2.08,1.94,-0.0182,0.998,1.85-2.10
-DET @ OKC,Shai Gilgeous-Alexander 10+ ra + Kevin Huerter 5+ pa,2,0.6438,0.5166,1.94,2.03,1.82,-0.0593,1.002,1.65-1.85
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Jared McCain 15+ pra,3,0.6708,0.5348,1.87,1.96,1.65,-0.118,1.007,1.50-1.65
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Kenrich Williams 1+ 3pm,3,0.6621,0.532,1.88,1.97,1.65,-0.1226,1.005,1.50-1.65
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Ronald Holland II 5+ pr,3,0.686,0.5459,1.83,1.92,1.61,-0.1227,1.001,1.50-1.65
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Ronald Holland II 5+ pa,3,0.6195,0.4952,2.02,2.12,1.77,-0.1238,1.002,1.65-1.85
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 15+ pra + Ronald Holland II 5+ pa,3,0.5947,0.4909,2.04,2.14,1.78,-0.1278,1.007,1.65-1.85
+DET @ OKC,Daniss Jenkins pts under 16.5 + Bennett Stirtz 1+ 3pm,2,0.5718,0.4711,2.12,2.23,2.08,-0.0199,0.999,1.85-2.10
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Jared McCain 15+ pra,3,0.6708,0.5288,1.89,1.99,1.67,-0.1148,1.007,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Kenrich Williams 1+ 3pm,3,0.6621,0.5258,1.9,2.0,1.67,-0.1193,1.005,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Ronald Holland II 5+ pr,3,0.686,0.5423,1.84,1.94,1.62,-0.1207,1.001,1.50-1.65
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Ronald Holland II 5+ pa,3,0.6195,0.4925,2.03,2.13,1.78,-0.1221,1.002,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 15+ pra + Ronald Holland II 5+ pr,3,0.6586,0.5351,1.87,1.96,1.64,-0.1233,1.007,1.50-1.65
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Jared McCain 15+ pra + Bennett Stirtz 1+ 3pm,3,0.674,0.5512,1.81,1.9,1.58,-0.1266,1.005,1.50-1.65
 DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4347,0.4758,2.1,2.21,2.03,-0.0345,1.024,1.85-2.10
 DAL @ GSW,DAL -3.5 + Caleb Martin 10+ pra,2,0.3557,0.4133,2.42,2.54,2.32,-0.042,1.025,2.10-2.50
 DAL @ GSW,DAL win + Caleb Martin 5+ pa,2,0.4665,0.5169,1.93,2.03,1.84,-0.0506,1.011,1.65-1.85
