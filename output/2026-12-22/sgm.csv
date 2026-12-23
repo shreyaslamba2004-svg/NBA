@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4167,0.472,2.12,2.22,2.05,-0.0331,1.023,1.85-2.10
-DAL @ GSW,DAL -3.5 + Caleb Martin 10+ pra,2,0.3418,0.4118,2.43,2.55,2.34,-0.0365,1.028,2.10-2.50
-DAL @ GSW,DAL win + Caleb Martin 5+ pa,2,0.4479,0.5168,1.93,2.03,1.84,-0.0498,1.011,1.65-1.85
-DAL @ GSW,Brandin Podziemski 28+ pra + Gui Santos 10+ pr,2,0.5025,0.4165,2.4,2.52,2.27,-0.0534,1.02,2.10-2.50
-DAL @ GSW,Zaccharie Risacher 6+ ra + Caleb Martin 10+ pra,2,0.5611,0.4474,2.24,2.35,2.11,-0.0545,1.005,2.10-2.50
-DAL @ GSW,DAL win + Zaccharie Risacher 10+ pra,2,0.4361,0.5171,1.93,2.03,1.82,-0.0588,1.01,1.65-1.85
-DAL @ GSW,Zaccharie Risacher 6+ ra + Gui Santos 10+ pr,2,0.5558,0.453,2.21,2.32,2.07,-0.0616,1.005,1.85-2.10
-DAL @ GSW,Caleb Martin 11+ pr + Gui Santos 10+ pr,2,0.5607,0.4538,2.2,2.31,2.06,-0.063,1.004,1.85-2.10
-DAL @ GSW,Caleb Martin 10+ pa + Zaccharie Risacher 10+ pra,2,0.6219,0.5176,1.93,2.03,1.79,-0.0712,1.004,1.65-1.85
-DAL @ GSW,Caleb Martin 10+ pra + Charles Bassey 15+ pr + Zaccharie Risacher 10+ pra,3,0.6804,0.5493,1.82,1.91,1.59,-0.1246,1.004,1.50-1.65
-DAL @ GSW,Caleb Martin 10+ pra + Zaccharie Risacher 10+ pra + Brandin Podziemski 4+ reb,3,0.6461,0.5409,1.85,1.94,1.6,-0.134,1.005,1.50-1.65
-DAL @ GSW,Caleb Martin 10+ pra + Daniel Gafford 4+ reb + Brandin Podziemski 4+ reb,3,0.6224,0.526,1.9,2.0,1.64,-0.1386,1.002,1.50-1.65
+DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4227,0.4705,2.13,2.23,2.05,-0.0362,1.021,1.85-2.10
+DAL @ GSW,DAL -3.5 + Caleb Martin 10+ pra,2,0.3472,0.4103,2.44,2.56,2.34,-0.04,1.026,2.10-2.50
+DAL @ GSW,DAL win + Caleb Martin 5+ pa,2,0.4573,0.5162,1.94,2.03,1.84,-0.0508,1.01,1.65-1.85
+DAL @ GSW,DAL -3.5 + Caleb Martin 5+ pa,2,0.375,0.4493,2.23,2.34,2.1,-0.0563,1.013,2.10-2.50
+DAL @ GSW,DAL win + Zaccharie Risacher 10+ pra,2,0.4439,0.5176,1.93,2.03,1.82,-0.0579,1.013,1.65-1.85
+DAL @ GSW,Morez Johnson Jr. reb under 6.5 + Gui Santos 10+ pr,2,0.5586,0.4441,2.25,2.36,2.11,-0.0608,1.0,2.10-2.50
+DAL @ GSW,DAL -3.5 + Zaccharie Risacher 10+ pra,2,0.3637,0.4501,2.22,2.33,2.08,-0.0642,1.015,1.85-2.10
+DAL @ GSW,Morez Johnson Jr. reb under 6.5 + Caleb Martin 5+ pa,2,0.6065,0.4832,2.07,2.17,1.94,-0.0643,0.997,1.85-2.10
+DAL @ GSW,DAL win + Charles Bassey 4+ reb,2,0.4523,0.529,1.89,1.98,1.76,-0.07,1.001,1.65-1.85
+DAL @ GSW,Charles Bassey 15+ pr + Brandin Podziemski 4+ reb,2,0.6453,0.5803,1.72,1.81,1.57,-0.091,1.008,1.50-1.65
+DAL @ GSW,Caleb Martin 10+ pra + Zaccharie Risacher 10+ pra + Brandin Podziemski 4+ reb,3,0.6367,0.5391,1.86,1.95,1.6,-0.137,1.005,1.50-1.65
+DAL @ GSW,Caleb Martin 10+ pra + Daniel Gafford 4+ reb + Brandin Podziemski 4+ reb,3,0.6208,0.5257,1.9,2.0,1.64,-0.1391,1.003,1.50-1.65
