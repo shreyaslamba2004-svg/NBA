@@ -1,6 +1,6 @@
 # NBA model · Wed 23 Dec 2026 (US date)
 
-Updated **Thu 24 Dec, 09:15 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 24 Dec, 09:20 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -39,8 +39,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Trae Young AST over 13.5 (14+) | CLE @ WAS | draftkings | 10.60 | 9.41 | 5.93 | 16.9% | 8.8% | 10.6% | +12.7% | +78.6% | 0.3% |
 | Cooper Flagg PRA over 64.5 (65+) | DAL @ SAC | draftkings | 19.60 | 17.48 | 11.16 | 9.0% | 4.8% | 5.7% | +12.0% | +75.6% | 0.2% |
 | Deni Avdija AST over 11.5 (12+) | POR @ BOS | draftkings | 16.80 | 15.04 | 9.64 | 10.4% | 5.6% | 6.7% | +11.7% | +74.3% | 0.2% |
-| Trae Young AST over 15.5 (16+) | CLE @ WAS | draftkings | 21.00 | 18.87 | 12.19 | 8.2% | 4.5% | 5.3% | +11.3% | +72.3% | 0.1% |
 | Domantas Sabonis REB over 15.5 (16+) | DAL @ SAC | draftkings | 5.65 | 5.08 | 3.28 | 30.5% | 16.5% | 19.7% | +11.3% | +72.3% | 0.6% |
+| Trae Young AST over 15.5 (16+) | CLE @ WAS | draftkings | 21.00 | 18.87 | 12.19 | 8.2% | 4.5% | 5.3% | +11.3% | +72.3% | 0.1% |
 | Baba Miller PA over 14.5 (15+) | GSW @ LAC | draftkings | 5.32 | 4.78 | 3.09 | 32.4% | 17.6% | 20.9% | +11.3% | +72.2% | 0.7% |
 | Kevin Durant PR over 39.5 (40+) | HOU @ PHI | draftkings | 8.40 | 7.60 | 4.97 | 20.1% | 11.1% | 13.2% | +10.5% | +68.9% | 0.4% |
 | Baba Miller PTS over 19.5 (20+) | GSW @ LAC | draftkings | 31.00 | 28.33 | 18.92 | 5.3% | 3.0% | 3.5% | +9.4% | +63.8% | 0.1% |

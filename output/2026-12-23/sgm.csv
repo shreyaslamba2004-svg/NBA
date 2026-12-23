@@ -26,14 +26,14 @@ CHA @ ORL,Tristan da Silva 10+ pa + Naz Reid 1+ 3pm + Wendell Carter Jr. 15+ pra
 CLE @ WAS,Jarrett Allen 11+ ra + Trae Young 6+ ast,2,0.5256,0.3998,2.5,2.63,2.4,-0.0418,1.002,2.10-2.50
 CLE @ WAS,Trae Young 9+ ast + Kyshawn George 1+ 3pm,2,0.5723,0.4341,2.3,2.42,2.2,-0.0439,1.002,2.10-2.50
 CLE @ WAS,Trae Young 9+ ast + Jarrett Allen 10+ pa,2,0.5355,0.4028,2.48,2.61,2.37,-0.0441,0.999,2.10-2.50
-CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pr,2,0.6084,0.4695,2.13,2.24,2.02,-0.0509,1.0,1.85-2.10
+CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pr,2,0.6084,0.4691,2.13,2.24,2.02,-0.0506,1.0,1.85-2.10
+CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pa,2,0.6016,0.4641,2.15,2.26,2.04,-0.0514,1.0,1.85-2.10
 CLE @ WAS,Trae Young 11+ ra + Kyshawn George 1+ 3pm,2,0.6193,0.4828,2.07,2.17,1.96,-0.0516,1.001,1.85-2.10
-CLE @ WAS,Meleek Thomas pts under 10.5 + Trae Young 1+ 3pm,2,0.5861,0.4544,2.2,2.31,2.09,-0.0521,0.999,1.85-2.10
-CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pr,2,0.6589,0.5227,1.91,2.01,1.8,-0.0578,1.0,1.65-1.85
-CLE @ WAS,Kyshawn George 2+ 3pm + Jarrett Allen 6+ reb,2,0.6242,0.5085,1.97,2.07,1.84,-0.0637,1.002,1.65-1.85
-CLE @ WAS,Jarrett Allen 23+ pra + Sam Merrill 5+ pr,2,0.6297,0.5089,1.96,2.06,1.84,-0.0637,1.002,1.65-1.85
-CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pr,2,0.7033,0.5803,1.72,1.81,1.61,-0.0686,1.001,1.50-1.65
-CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pr + Trae Young 4+ ast,3,0.6862,0.5372,1.86,1.95,1.65,-0.1145,1.002,1.50-1.65
+CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pr,2,0.6589,0.5222,1.92,2.01,1.81,-0.0575,1.0,1.65-1.85
+CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pa,2,0.6512,0.5163,1.94,2.03,1.82,-0.0589,0.999,1.65-1.85
+CLE @ WAS,Jarrett Allen 23+ pra + Sam Merrill 5+ pr,2,0.6297,0.5084,1.97,2.07,1.84,-0.0634,1.002,1.65-1.85
+CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pa,2,0.6961,0.5741,1.74,1.83,1.62,-0.0682,1.001,1.50-1.65
+CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pr,2,0.7033,0.5797,1.72,1.81,1.61,-0.0682,1.001,1.50-1.65
 CLE @ WAS,Trae Young 1+ 3pm + Jarrett Allen 6+ reb + Evan Mobley 6+ reb,3,0.7009,0.5779,1.73,1.82,1.51,-0.1297,1.005,1.50-1.65
 POR @ BOS,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pa,2,0.6387,0.4603,2.17,2.28,2.14,-0.0163,1.005,2.10-2.50
 POR @ BOS,Scoot Henderson 3+ ast + Toumani Camara 15+ pra,2,0.5748,0.4261,2.35,2.46,2.3,-0.0198,1.01,2.10-2.50
@@ -83,16 +83,16 @@ UTA @ NYK,Mikal Bridges 10+ pts + Jusuf Nurkic 10+ pr + OG Anunoby 1+ 3pm,3,0.68
 UTA @ NYK,Mikal Bridges 10+ pts + Jusuf Nurkic 10+ pr + Josh Hart 1+ 3pm,3,0.6172,0.5244,1.91,2.0,1.65,-0.1359,1.008,1.50-1.65
 HOU @ PHI,Anfernee Simons 3pm under 2.5 + HOU win,2,0.583,0.4285,2.33,2.45,2.41,0.0335,1.018,2.10-2.50
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win,2,0.5768,0.4393,2.28,2.39,2.32,0.0201,1.02,2.10-2.50
-HOU @ PHI,HOU win + Reed Sheppard 10+ pr,2,0.5204,0.4195,2.38,2.5,2.38,-0.0008,1.021,2.10-2.50
-HOU @ PHI,Anfernee Simons 3pm under 2.5 + Reed Sheppard 5+ pr,2,0.77,0.5423,1.84,1.94,1.82,-0.0154,1.001,1.65-1.85
+HOU @ PHI,Reed Sheppard 10+ pr + HOU win,2,0.5204,0.4133,2.42,2.54,2.43,0.0048,1.021,2.10-2.50
+HOU @ PHI,Anfernee Simons 3pm under 2.5 + Reed Sheppard 5+ pr,2,0.77,0.5404,1.85,1.94,1.82,-0.0143,1.001,1.65-1.85
 HOU @ PHI,Anfernee Simons 3pm under 2.5 + Reed Sheppard 5+ pa,2,0.7711,0.5493,1.82,1.91,1.79,-0.0183,1.001,1.65-1.85
 HOU @ PHI,Anfernee Simons 3pm under 2.5 + Reed Sheppard 5+ pra,2,0.7901,0.5727,1.75,1.83,1.7,-0.0243,1.001,1.65-1.85
 HOU @ PHI,Anfernee Simons 3pm under 2.5 + Jaylen Brown 1+ 3pm,2,0.6479,0.4702,2.13,2.23,2.07,-0.0255,1.0,1.85-2.10
 HOU @ PHI,Anfernee Simons 3pm under 2.5 + Kevin Durant 1+ 3pm,2,0.6911,0.5071,1.97,2.07,1.92,-0.0284,1.0,1.85-2.10
 HOU @ PHI,Anfernee Simons 3pm under 2.5 + Kevin Durant 25+ pra,2,0.685,0.501,2.0,2.1,1.94,-0.0299,0.998,1.85-2.10
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Reed Sheppard 5+ pra,2,0.7801,0.586,1.71,1.79,1.64,-0.0389,1.0,1.50-1.65
+HOU @ PHI,HOU win + Reed Sheppard 5+ pr,2,0.679,0.5937,1.68,1.77,1.61,-0.0447,1.004,1.50-1.65
 HOU @ PHI,HOU win + Amen Thompson 20+ pra,2,0.6404,0.5918,1.69,1.77,1.6,-0.0522,1.014,1.50-1.65
-HOU @ PHI,HOU win + Reed Sheppard 5+ pra,2,0.695,0.6276,1.59,1.67,1.5,-0.0567,1.002,1.50-1.65
 TOR @ MEM,Allen Graves 3pm under 1.5 + MEM win,2,0.5447,0.4801,2.08,2.19,2.03,-0.0251,1.012,1.85-2.10
 TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray stl under 1.5,2,0.612,0.4613,2.17,2.28,2.08,-0.0412,1.002,1.85-2.10
 TOR @ MEM,Zach Edey pr under 17.5 + Ja'Kobe Walter 1+ 3pm,2,0.5627,0.4283,2.33,2.45,2.23,-0.0471,0.997,2.10-2.50
