@@ -7,11 +7,11 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910171,DAL @ GSW,prop_ast,over,Santi Aldama,1630583.0,4.5,draftkings,1060.0,11.6,0.1137,8.79,0.0806,0.0806,0.0331,,0.3189,0.0881,0.0214,0.0005,False,False,False,Naji Marshall,0.1447,0.0875
 401910171,DAL @ GSW,prop_reb,over,Naji Marshall,1630230.0,4.5,draftkings,390.0,4.9,0.2678,3.73,0.1907,0.1907,0.077,,0.312,0.2081,0.0199,0.0013,False,False,False,Naji Marshall,0.0,0.2682
 401910171,DAL @ GSW,prop_ast,over,Gui Santos,1630611.0,6.5,draftkings,1300.0,14.0,0.0927,10.79,0.0668,0.0668,0.0259,,0.2972,0.0726,0.0165,0.0003,False,False,False,,,
-401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,7.5,draftkings,1820.0,19.2,0.0673,14.86,0.0487,0.0487,0.0186,,0.2918,0.0529,0.0153,0.0002,False,True,False,De'Anthony Melton,0.0,0.0698
 401910171,DAL @ GSW,prop_pa,over,Brandin Podziemski,1641764.0,39.5,draftkings,2300.0,24.0,0.0538,18.58,0.0389,0.0389,0.0149,,0.2919,0.0423,0.0153,0.0002,False,True,False,,,
+401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,7.5,draftkings,1820.0,19.2,0.0673,14.86,0.0487,0.0487,0.0186,,0.2918,0.0529,0.0153,0.0002,False,True,False,De'Anthony Melton,0.0,0.0698
 401910171,DAL @ GSW,prop_ast,over,Santi Aldama,1630583.0,3.5,draftkings,458.0,5.58,0.2296,4.36,0.1675,0.1675,0.0621,,0.281,0.1815,0.0129,0.0007,False,True,False,Naji Marshall,0.2763,0.1912
-401910171,DAL @ GSW,prop_pra,over,Gui Santos,1630611.0,24.5,draftkings,367.0,4.67,0.2734,3.66,0.2001,0.2001,0.0733,,0.277,0.2167,0.012,0.0008,False,True,False,De'Anthony Melton,0.3046,0.2287
 401910171,DAL @ GSW,moneyline,GSW,,,,unibet,138.0,2.38,0.5275,1.9,0.4035,0.4252,0.1023,4.14,0.2554,0.4252,0.012,0.0022,False,True,True,Naji Marshall,0.5342,0.461
+401910171,DAL @ GSW,prop_pra,over,Gui Santos,1630611.0,24.5,draftkings,367.0,4.67,0.2734,3.66,0.2001,0.2001,0.0733,,0.277,0.2167,0.012,0.0008,False,True,False,De'Anthony Melton,0.3046,0.2287
 401910171,DAL @ GSW,prop_ast,over,Gui Santos,1630611.0,5.5,draftkings,650.0,7.5,0.1693,5.91,0.1246,0.1246,0.0447,,0.2695,0.1347,0.0103,0.0004,False,True,False,De'Anthony Melton,0.1926,0.1508
 401910171,DAL @ GSW,prop_ast,over,De'Anthony Melton,1629001.0,5.5,draftkings,483.0,5.83,0.2163,4.62,0.1603,0.1603,0.056,,0.261,0.173,0.0083,0.0004,False,True,False,De'Anthony Melton,0.0,0.2198
 401910171,DAL @ GSW,prop_pa,over,Cooper Flagg,1642843.0,59.5,draftkings,2400.0,25.0,0.0503,19.9,0.0374,0.0374,0.0129,,0.2563,0.0403,0.0073,0.0001,False,True,False,,,
