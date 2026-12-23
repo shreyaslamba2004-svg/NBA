@@ -1,6 +1,6 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 DET @ OKC,Kevin Huerter 10+ pts + Shai Gilgeous-Alexander 4+ ast,2,0.5142,0.4116,2.43,2.55,2.44,0.0048,0.999,2.10-2.50
-DET @ OKC,Kevin Huerter 10+ pts + Ronald Holland II 5+ pa,2,0.4936,0.4132,2.42,2.54,2.42,-0.0002,1.009,2.10-2.50
+DET @ OKC,Kevin Huerter 10+ pts + Ronald Holland II 5+ pa,2,0.4936,0.4138,2.42,2.54,2.41,-0.0007,1.009,2.10-2.50
 DET @ OKC,Kevin Huerter 10+ pts + Duncan Robinson 10+ pr,2,0.525,0.4411,2.27,2.38,2.27,-0.0009,1.01,2.10-2.50
 DET @ OKC,Kevin Huerter 10+ pts + Duncan Robinson 10+ pra,2,0.5558,0.4722,2.12,2.22,2.1,-0.0097,1.004,1.85-2.10
 DET @ OKC,Kevin Huerter 10+ pts + Jared McCain 10+ pr,2,0.5636,0.4786,2.09,2.19,2.06,-0.0119,1.002,1.85-2.10
@@ -8,7 +8,7 @@ DET @ OKC,Kenrich Williams 10+ pts + Jared McCain 10+ pr,2,0.5652,0.4859,2.06,2.
 DET @ OKC,Ausar Thompson ast under 5.5 + Jared McCain 10+ pr,2,0.6209,0.5097,1.96,2.06,1.82,-0.0704,1.0,1.65-1.85
 DET @ OKC,Ausar Thompson ast under 5.5 + Kevin Huerter 5+ pa,2,0.6319,0.5187,1.93,2.02,1.79,-0.0734,0.997,1.65-1.85
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pr + Jared McCain 15+ pra,3,0.7001,0.5443,1.84,1.93,1.63,-0.112,1.006,1.50-1.65
-DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pa + Jared McCain 15+ pra,3,0.6426,0.4999,2.0,2.1,1.78,-0.1124,1.006,1.65-1.85
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pa + Jared McCain 15+ pra,3,0.6426,0.5007,2.0,2.1,1.77,-0.1128,1.006,1.65-1.85
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pr + Duncan Robinson 10+ pa,3,0.7072,0.5507,1.82,1.91,1.61,-0.1156,1.003,1.50-1.65
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pr + Duncan Robinson 10+ pr,3,0.7078,0.5506,1.82,1.91,1.61,-0.1157,1.002,1.50-1.65
 DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4347,0.4758,2.1,2.21,2.03,-0.0345,1.024,1.85-2.10
