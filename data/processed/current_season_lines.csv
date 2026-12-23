@@ -457,3 +457,6 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910166,2026-12-21,SAS,MIL,Draft Kings,-12.5,223.5,-107.0,-113.0,-597,443,-108.0,-112.0,-15.5,226.5,"Ed Malloy, Brent Barnaky, Intae Hwang"
 401910167,2026-12-21,LAL,IND,Draft Kings,-10.5,232.5,-110.0,-110.0,-406,319,-106.0,-114.0,-10.5,228.5,"Derrick Collins, Kevin Cutler, Jason Goldenberg"
 401910168,2026-12-21,LAC,DEN,Draft Kings,10.5,229.5,-112.0,-108.0,331,-424,-112.0,-108.0,8.5,228.5,"Jacyn Goble, Rodney Mott, J.B. DeRosa"
+401910169,2026-12-22,WAS,TOR,Draft Kings,1.5,221.5,-110.0,-110.0,102,-121,-111.0,-109.0,1.5,218.5,"Bill Kennedy, CJ Washington, Matt Myers"
+401910170,2026-12-22,OKC,DET,Draft Kings,1.5,218.5,-107.0,-113.0,102,-121,-113.0,-107.0,2.5,217.5,"James Williams, Natalie Sago, Kladji Mulla"
+401910171,2026-12-22,GSW,DAL,Draft Kings,3.5,222.5,-107.0,-113.0,129,-153,-112.0,-108.0,-3.5,225.5,"J.T. Orr, J.B. DeRosa, John Butler"
