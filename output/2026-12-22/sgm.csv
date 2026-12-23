@@ -1,12 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Gui Santos 10+ pa,2,0.5114,0.4315,2.32,2.43,2.33,0.0062,0.997,2.10-2.50
-DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Caleb Martin 5+ pa,2,0.5627,0.4762,2.1,2.2,2.11,0.0047,0.997,2.10-2.50
-DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Charles Bassey 6+ reb,2,0.5095,0.4358,2.29,2.41,2.3,0.0031,0.998,2.10-2.50
-DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Zaccharie Risacher 10+ pra,2,0.5413,0.4759,2.1,2.21,2.08,-0.0105,0.993,1.85-2.10
-DAL @ GSW,Brandon Williams 13+ pts + Caleb Martin 5+ pa,2,0.6333,0.4906,2.04,2.14,1.98,-0.028,1.001,1.85-2.10
-DAL @ GSW,Brandon Williams 13+ pts + Naji Marshall 10+ pra,2,0.6128,0.4785,2.09,2.19,2.02,-0.0314,1.0,1.85-2.10
-DAL @ GSW,Naji Marshall 10+ pr + Gui Santos 10+ pa + Caleb Martin 5+ pa,3,0.6871,0.5491,1.82,1.91,1.6,-0.1231,1.003,1.50-1.65
-DAL @ GSW,Naji Marshall 10+ pr + Gui Santos 10+ pa + Charles Bassey 6+ reb,3,0.6226,0.503,1.99,2.09,1.74,-0.1239,1.005,1.65-1.85
-DAL @ GSW,Naji Marshall 10+ pr + Caleb Martin 5+ pa + Charles Bassey 6+ reb,3,0.6846,0.5547,1.8,1.89,1.58,-0.1259,1.004,1.50-1.65
-DAL @ GSW,Gui Santos 10+ pa + Caleb Martin 5+ pa + Charles Bassey 6+ reb,3,0.7072,0.5742,1.74,1.83,1.52,-0.1261,1.004,1.50-1.65
-DAL @ GSW,Gui Santos 10+ pa + Charles Bassey 6+ reb + Naji Marshall 10+ pa,3,0.6088,0.5018,1.99,2.09,1.73,-0.1305,1.004,1.65-1.85
+DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Georges Niang 5+ pr,2,0.5671,0.4543,2.2,2.31,2.26,0.0277,1.001,2.10-2.50
+DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Gui Santos 10+ pa,2,0.5114,0.4279,2.34,2.45,2.36,0.0089,0.997,2.10-2.50
+DAL @ GSW,Morez Johnson Jr. pts under 10.5 + Caleb Martin 10+ pra,2,0.5108,0.4247,2.35,2.47,2.37,0.0071,0.993,2.10-2.50
+DAL @ GSW,Brandon Williams 13+ pts + Brandin Podziemski 15+ pr,2,0.611,0.4791,2.09,2.19,2.03,-0.0262,1.007,1.85-2.10
+DAL @ GSW,Gary Payton II 14+ pra + Georges Niang 5+ pr,2,0.6466,0.4682,2.14,2.24,2.08,-0.0268,1.001,1.85-2.10
+DAL @ GSW,Brandon Williams 13+ pts + Caleb Martin 5+ pa,2,0.6333,0.4897,2.04,2.14,1.99,-0.0274,1.001,1.85-2.10
+DAL @ GSW,Caleb Martin 10+ pra + Naji Marshall 10+ pr,2,0.7257,0.6139,1.63,1.71,1.5,-0.0769,1.004,1.50-1.65
+DAL @ GSW,Georges Niang 5+ pr + Caleb Martin 10+ pra + Gui Santos 10+ pa,3,0.714,0.529,1.89,1.98,1.7,-0.101,1.003,1.65-1.85
+DAL @ GSW,Georges Niang 5+ pr + Caleb Martin 10+ pra + Naji Marshall 10+ pr,3,0.6921,0.5156,1.94,2.04,1.74,-0.1015,1.004,1.65-1.85
+DAL @ GSW,Georges Niang 5+ pr + Gui Santos 10+ pa + Naji Marshall 10+ pr,3,0.6888,0.5165,1.94,2.03,1.73,-0.1052,1.002,1.65-1.85
+DAL @ GSW,Georges Niang 5+ pr + Gui Santos 10+ pa + Caleb Martin 5+ pa,3,0.7837,0.59,1.7,1.78,1.52,-0.1058,1.002,1.50-1.65
+DAL @ GSW,Georges Niang 5+ pr + Naji Marshall 10+ pr + Caleb Martin 5+ pa,3,0.7593,0.5747,1.74,1.83,1.55,-0.1068,1.003,1.50-1.65

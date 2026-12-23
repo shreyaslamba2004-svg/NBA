@@ -1,6 +1,6 @@
 # NBA model · Tue 22 Dec 2026 (US date)
 
-Updated **Wed 23 Dec, 02:39 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-22/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 23 Dec, 02:44 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-22/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -20,9 +20,11 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Brandin Podziemski PTS over 29.5 (30+) | DAL @ GSW | draftkings | 12.60 | 11.83 | 8.35 | 12.0% | 7.4% | 8.5% | +6.5% | +51.0% | 0.1% |
-| Gui Santos AST over 5.5 (6+) | DAL @ GSW | draftkings | 7.60 | 7.16 | 5.09 | 19.7% | 12.3% | 14.0% | +6.1% | +49.4% | 0.2% |
-| Brandin Podziemski PTS over 34.5 (35+) | DAL @ GSW | draftkings | 28.00 | 26.53 | 19.10 | 5.2% | 3.3% | 3.8% | +5.5% | +46.6% | 0.1% |
+| Gary Payton II REB over 7.5 (8+) | DAL @ GSW | draftkings | 16.20 | 13.81 | 8.14 | 12.3% | 5.8% | 7.2% | +17.3% | +99.1% | 0.3% |
+| Brandin Podziemski PTS over 29.5 (30+) | DAL @ GSW | draftkings | 13.60 | 12.45 | 8.35 | 12.0% | 6.9% | 8.0% | +9.2% | +63.0% | 0.2% |
+| Georges Niang PR over 19.5 (20+) | DAL @ GSW | draftkings | 12.00 | 11.04 | 7.46 | 13.4% | 7.8% | 9.1% | +8.7% | +60.9% | 0.2% |
+| Brandin Podziemski PTS over 34.5 (35+) | DAL @ GSW | draftkings | 30.00 | 27.86 | 19.10 | 5.2% | 3.1% | 3.6% | +7.8% | +57.1% | 0.1% |
+| Gui Santos AST over 5.5 (6+) | DAL @ GSW | draftkings | 7.70 | 7.23 | 5.09 | 19.7% | 12.1% | 13.8% | +6.6% | +51.4% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -50,21 +52,21 @@ Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Draymond Green (GSW), Al Horfo
 | Morez Johnson Jr. PTS under 10.5 | DAL @ GSW | tab | 1.95 | 1.85 | 1.68 | 59.4% | 52.5% | 54.0% | +5.5% | +16.0% | 1.5% |
 | Daniel Gafford PTS under 11.5 | DAL @ GSW | pointsbetau | 2.05 | 2.00 | 2.15 | 46.6% | 50.9% | 49.9% | +2.4% | -4.4% | 0.6% |
 | Brandon Williams PTS over 12.5 (13+) | DAL @ GSW | pointsbetau | 1.83 | 1.80 | 1.50 | 66.6% | 52.2% | 55.4% | +1.6% | +22.0% | 0.5% |
-| Brandon Williams PTS over 13.5 (14+) | DAL @ GSW | unibet | 1.93 | 1.91 | 1.64 | 60.9% | 49.9% | 52.4% | +1.4% | +17.9% | 0.4% |
-| Yaxel Lendeborg 3PM under 1.5 | DAL @ GSW | draftkings | 2.37 | 2.34 | 1.85 | 54.1% | 39.4% | 42.8% | +1.3% | +28.2% | 0.2% |
-| Brandin Podziemski PTS over 17.5 (18+) | DAL @ GSW | pointsbetau | 2.00 | 2.00 | 1.75 | 57.2% | 48.0% | 50.1% | +0.1% | +14.5% | 0.0% |
+| Gui Santos PTS over 10.5 (11+) | DAL @ GSW | pointsbetau | 1.87 | 1.84 | 1.66 | 60.2% | 52.5% | 54.2% | +1.4% | +12.6% | 0.4% |
+| Brandon Williams PTS over 13.5 (14+) | DAL @ GSW | unibet | 1.93 | 1.91 | 1.64 | 60.9% | 49.8% | 52.3% | +1.3% | +17.9% | 0.3% |
+| Yaxel Lendeborg 3PM under 1.5 | DAL @ GSW | draftkings | 2.30 | 2.29 | 1.85 | 54.1% | 40.6% | 43.7% | +0.5% | +24.4% | 0.1% |
 
 <details><summary>DAL players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Cooper Flagg | 99% | 37.2<br><sub>37,38,41,39,33</sub> | 28.2<br><sub>25,35,35,19,48</sub> | 28.5 · 29.5<br><sub>o 47% · u 53%</sub> | 7.1<br><sub>8,7,7,13,7</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 8.8<br><sub>10,11,13,13,8</sub> | 8.5<br><sub>o 52% · u 48%</sub> | 1.6<br><sub>0,2,1,1,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 2.0 | 0.9 | 4.0 | 44.1 |
-| Zaccharie Risacher | 99% | 29.5<br><sub>15,28,26,22,33</sub> | 11.4<br><sub>3,18,13,12,15</sub> | 11.5 · 11.5<br><sub>o 48% · u 52%</sub> | 4.9<br><sub>1,2,3,3,5</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 1.6<br><sub>1,0,1,1,2</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 1.2<br><sub>1,2,1,2,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.1 | 0.7 | 1.1 | 17.9 |
-| Caleb Martin | 99% | 28.8<br><sub>16,28,36,24,28</sub> | 8.3<br><sub>7,4,11,2,7</sub> | 6.5 · 6.5<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>3,2,4,3,3</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 3.3<br><sub>2,4,2,3,5</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1<br><sub>1,0,2,0,1</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.4 | 0.4 | 1.1 | 15.7 |
+| Cooper Flagg | 99% | 37.2<br><sub>37,38,41,39,33</sub> | 28.2<br><sub>25,35,35,19,48</sub> | 28.5 · 29.5<br><sub>o 47% · u 53%</sub> | 7.1<br><sub>8,7,7,13,7</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 8.8<br><sub>10,11,13,13,8</sub> | 8.5<br><sub>o 52% · u 48%</sub> | 1.6<br><sub>0,2,1,1,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 2.0 | 0.9 | 4.0 | 44.1 |
+| Zaccharie Risacher | 99% | 29.5<br><sub>15,28,26,22,33</sub> | 11.4<br><sub>3,18,13,12,15</sub> | 11.5 · 11.5<br><sub>o 48% · u 52%</sub> | 4.9<br><sub>1,2,3,3,5</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 1.6<br><sub>1,0,1,1,2</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.2<br><sub>1,2,1,2,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.1 | 0.7 | 1.1 | 17.9 |
+| Caleb Martin | 99% | 28.8<br><sub>16,28,36,24,28</sub> | 8.3<br><sub>7,4,11,2,7</sub> | 6.5 · 6.5<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>3,2,4,3,3</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 3.3<br><sub>2,4,2,3,5</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1<br><sub>1,0,2,0,1</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.4 | 0.4 | 1.1 | 15.7 |
 | Daniel Gafford | 99% | 27.5<br><sub>31,29,30,27,20</sub> | 12.8<br><sub>22,16,9,18,7</sub> | 11.5 · 11.5<br><sub>o 52% · u 48%</sub> | 7.6<br><sub>9,11,7,8,5</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 2.0<br><sub>1,1,3,0,0</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 0.4<br><sub>2,1,0,0,1</sub> | 0.5<br><sub>o 30% · u 70%</sub> | 1.1 | 1.3 | 1.4 | 22.4 |
 | Morez Johnson Jr. | 99% | 26.6<br><sub>18,22,30,8,35</sub> | 10.0<br><sub>9,2,12,3,14</sub> | 9.5 · 10.5<br><sub>o 51% · u 49%</sub> | 5.6<br><sub>2,8,9,2,9</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 2.6<br><sub>2,1,1,1,5</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.4<br><sub>0,0,0,0,0</sub> | 0.5<br><sub>o 35% · u 65%</sub> | 0.9 | 0.4 | 1.7 | 18.2 |
 | Naji Marshall | 98% | 25.6<br><sub>19,19,29,25,23</sub> | 12.6<br><sub>9,3,24,15,10</sub> | 11.5 · 11.5<br><sub>o 49% · u 51%</sub> | 3.4<br><sub>1,3,0,4,5</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 3.1<br><sub>1,2,1,1,2</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 1.0<br><sub>1,0,3,1,0</sub> | 0.5<br><sub>o 62% · u 38%</sub> | 1.4 | 0.1 | 1.7 | 19.1 |
-| Santi Aldama | 99% | 24.5<br><sub>21,15,15,39,25</sub> | 11.3<br><sub>10,3,10,23,7</sub> | 10.5 · 10.5<br><sub>o 51% · u 49%</sub> | 5.3<br><sub>3,1,1,9,8</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 2.2<br><sub>1,3,0,5,4</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.4<br><sub>2,0,1,3,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.8 | 0.4 | 1.2 | 18.7 |
+| Santi Aldama | 99% | 24.5<br><sub>21,15,15,39,25</sub> | 11.3<br><sub>10,3,10,23,7</sub> | 10.5 · 10.5<br><sub>o 51% · u 49%</sub> | 5.3<br><sub>3,1,1,9,8</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 2.2<br><sub>1,3,0,5,4</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.4<br><sub>2,0,1,3,1</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.8 | 0.4 | 1.2 | 18.7 |
 | Walter Clayton Jr. | 98% | 19.3<br><sub>4,21,9,15,19</sub> | 8.4<br><sub>8,16,5,11,14</sub> |  | 2.2<br><sub>0,2,0,1,0</sub> |  | 2.9<br><sub>0,1,2,4,2</sub> |  | 1.2<br><sub>2,2,1,3,2</sub> |  | 0.7 | 0.2 | 1.6 | 13.5 |
 | Max Christie | 99% | 16.7<br><sub>14,12,4,12,12</sub> | 6.5<br><sub>3,6,0,3,3</sub> |  | 1.9<br><sub>1,1,1,1,2</sub> |  | 1.0<br><sub>1,0,0,0,0</sub> |  | 1.0<br><sub>1,2,0,1,0</sub> |  | 0.5 | 0.2 | 0.7 | 9.4 |
 | Sergio de Larrea | 58% | 11.1<br><sub>-,-,-,-,-</sub> | 4.4<br><sub>-,-,-,-,-</sub> |  | 1.9<br><sub>-,-,-,-,-</sub> |  | 1.0<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.1 | 0.7 | 7.4 |
@@ -77,14 +79,14 @@ Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Draymond Green (GSW), Al Horfo
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Brandin Podziemski | 99% | 35.6<br><sub>37,30,31,37,34</sub> | 19.9<br><sub>24,4,26,14,15</sub> | 17.5 · 16.5<br><sub>o 54% · u 46%</sub> | 5.6<br><sub>6,6,4,6,5</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 5.5<br><sub>6,5,4,4,3</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 2.6<br><sub>4,1,2,2,3</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 1.2 | 0.3 | 2.7 | 31.0 |
-| Yaxel Lendeborg | 99% | 33.8<br><sub>36,33,29,29,34</sub> | 20.4<br><sub>27,12,15,6,26</sub> | 20.5 · 19.5<br><sub>o 48% · u 52%</sub> | 7.3<br><sub>7,8,5,2,6</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 5.4<br><sub>9,3,4,6,4</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>3,2,1,0,2</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.9 | 0.8 | 3.5 | 33.1 |
-| Gui Santos | 98% | 28.4<br><sub>25,22,25,27,24</sub> | 12.7<br><sub>6,6,16,12,2</sub> | 11.5 · 11.5<br><sub>o 53% · u 47%</sub> | 5.0<br><sub>1,2,2,4,5</sub> | 4.5<br><sub>o 46% · u 54%</sub> | 3.8<br><sub>4,3,2,2,3</sub> | 2.5<br><sub>o 62% · u 38%</sub> | 1.4<br><sub>0,0,2,0,0</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 0.9 | 0.4 | 2.0 | 21.4 |
-| Charles Bassey | 99% | 26.6<br><sub>24,15,19,24,29</sub> | 12.5<br><sub>12,5,4,8,13</sub> | 11.5 · 11.5<br><sub>o 50% · u 50%</sub> | 9.7<br><sub>7,2,6,4,13</sub> | 8.5<br><sub>o 52% · u 48%</sub> | 2.1<br><sub>3,1,2,4,3</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 1.4 | 1.9 | 24.2 |
+| Brandin Podziemski | 99% | 35.6<br><sub>37,30,31,37,34</sub> | 19.9<br><sub>24,4,26,14,15</sub> | 17.5 · 16.5<br><sub>o 54% · u 46%</sub> | 5.6<br><sub>6,6,4,6,5</sub> | 5.5<br><sub>o 48% · u 52%</sub> | 5.5<br><sub>6,5,4,4,3</sub> | 4.5<br><sub>o 59% · u 41%</sub> | 2.6<br><sub>4,1,2,2,3</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 1.2 | 0.3 | 2.7 | 31.0 |
+| Yaxel Lendeborg | 99% | 33.8<br><sub>36,33,29,29,34</sub> | 20.4<br><sub>27,12,15,6,26</sub> | 20.5 · 19.5<br><sub>o 48% · u 52%</sub> | 7.3<br><sub>7,8,5,2,6</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 5.4<br><sub>9,3,4,6,4</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>3,2,1,0,2</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 0.9 | 0.8 | 3.5 | 33.1 |
+| Gui Santos | 98% | 28.4<br><sub>25,22,25,27,24</sub> | 12.7<br><sub>6,6,16,12,2</sub> | 10.5 · 11.5<br><sub>o 49% · u 51%</sub> | 5.0<br><sub>1,2,2,4,5</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 3.8<br><sub>4,3,2,2,3</sub> | 2.5<br><sub>o 61% · u 39%</sub> | 1.4<br><sub>0,0,2,0,0</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 0.9 | 0.4 | 2.0 | 21.4 |
+| Charles Bassey | 99% | 26.6<br><sub>24,15,19,24,29</sub> | 12.5<br><sub>12,5,4,8,13</sub> | 11.5 · 11.5<br><sub>o 50% · u 50%</sub> | 9.7<br><sub>7,2,6,4,13</sub> | 8.5<br><sub>o 54% · u 46%</sub> | 2.1<br><sub>3,1,2,4,3</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 1.4 | 1.9 | 24.2 |
 | Brandon Williams | 98% | 25.3<br><sub>13,15,17,18,19</sub> | 16.6<br><sub>2,22,11,12,11</sub> | 13.5 · 12.5<br><sub>o 52% · u 48%</sub> | 3.2<br><sub>0,1,3,0,3</sub> |  | 4.0<br><sub>0,0,1,2,2</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 1.1<br><sub>0,3,1,0,0</sub> |  | 0.8 | 0.4 | 2.1 | 23.8 |
-| Will Richard | 80% | 25.2<br><sub>-,-,21,13,16</sub> | 7.7<br><sub>-,-,6,12,3</sub> | 5.5 · –<br><sub>o 53% · u 47%</sub> | 3.5<br><sub>-,-,3,1,6</sub> |  | 1.8<br><sub>-,-,0,1,0</sub> |  | 1.1<br><sub>-,-,0,4,1</sub> |  | 1.2 | 0.3 | 1.1 | 12.9 |
-| Gary Payton II | 98% | 24.4<br><sub>10,14,17,24,19</sub> | 10.2<br><sub>0,4,4,18,11</sub> | 7.5 · –<br><sub>o 52% · u 48%</sub> | 4.5<br><sub>4,1,4,3,7</sub> |  | 2.5<br><sub>2,3,1,3,5</sub> |  | 0.9<br><sub>0,0,0,2,1</sub> |  | 1.3 | 0.4 | 1.2 | 17.2 |
-| Georges Niang | 99% | 24.0<br><sub>18,16,14,14,17</sub> | 9.8<br><sub>6,7,2,2,2</sub> | 6.5 · –<br><sub>o 54% · u 46%</sub> | 3.2<br><sub>2,1,3,1,1</sub> |  | 1.9<br><sub>0,2,0,3,3</sub> |  | 1.6<br><sub>2,1,0,0,0</sub> |  | 0.5 | 0.2 | 1.3 | 14.9 |
+| Will Richard | 80% | 25.2<br><sub>-,-,21,13,16</sub> | 7.7<br><sub>-,-,6,12,3</sub> | 5.5 · –<br><sub>o 55% · u 45%</sub> | 3.5<br><sub>-,-,3,1,6</sub> |  | 1.8<br><sub>-,-,0,1,0</sub> |  | 1.1<br><sub>-,-,0,4,1</sub> |  | 1.2 | 0.3 | 1.1 | 12.9 |
+| Gary Payton II | 98% | 24.4<br><sub>10,14,17,24,19</sub> | 10.2<br><sub>0,4,4,18,11</sub> | 8.5 · –<br><sub>o 51% · u 49%</sub> | 4.5<br><sub>4,1,4,3,7</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 2.5<br><sub>2,3,1,3,5</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 0.9<br><sub>0,0,0,2,1</sub> |  | 1.3 | 0.4 | 1.2 | 17.2 |
+| Georges Niang | 99% | 24.0<br><sub>18,16,14,14,17</sub> | 9.8<br><sub>6,7,2,2,2</sub> | 6.5 · –<br><sub>o 55% · u 45%</sub> | 3.2<br><sub>2,1,3,1,1</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 1.9<br><sub>0,2,0,3,3</sub> |  | 1.6<br><sub>2,1,0,0,0</sub> |  | 0.5 | 0.2 | 1.3 | 14.9 |
 | LJ Cryer | 48% | 17.5<br><sub>-,-,15,-,-</sub> | 8.5<br><sub>-,-,10,-,-</sub> |  | 1.4<br><sub>-,-,4,-,-</sub> |  | 1.8<br><sub>-,-,0,-,-</sub> |  | 1.5<br><sub>-,-,2,-,-</sub> |  | 0.5 | 0.1 | 0.9 | 11.7 |
 | Graham Ike | 58% | 14.2<br><sub>2,-,6,-,-</sub> | 5.7<br><sub>0,-,1,-,-</sub> |  | 3.3<br><sub>0,-,1,-,-</sub> |  | 1.6<br><sub>0,-,2,-,-</sub> |  | 0.4<br><sub>0,-,0,-,-</sub> |  | 0.4 | 0.7 | 0.8 | 10.6 |
 | Malevy Leons | 38% | 13.1<br><sub>-,-,7,-,-</sub> | 3.8<br><sub>-,-,6,-,-</sub> |  | 2.5<br><sub>-,-,0,-,-</sub> |  | 1.0<br><sub>-,-,1,-,-</sub> |  | 0.2<br><sub>-,-,1,-,-</sub> |  | 0.6 | 0.5 | 0.6 | 7.3 |
