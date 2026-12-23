@@ -1,6 +1,6 @@
 # Line ladders · Tue 22 Dec 2026 (US date)
 
-Updated **Wed 23 Dec, 01:49 PM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Wed 23 Dec, 01:54 PM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -11,14 +11,14 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
 | PTS | 7.5 | 77% | 1.30 | 23% | 4.34 | book |
-| PTS | 8.5 | 72% | 1.39 | 28% | 3.57 | est |
+| PTS | 8.5 | 72% | 1.39 | 28% | 3.55 | est |
 | PTS | 9.5 | 64% | 1.57 | 36% | 2.76 | book |
-| PTS | 10.5 | 57% | 1.74 | 43% | 2.34 | est |
-| PTS | 11.5 ★ | 50% | 2.00 | 50% | 2.00 | book |
-| PTS | 12.5 | 43% | 2.33 | 57% | 1.75 | est |
-| PTS | 13.5 | 37% | 2.73 | 63% | 1.58 | est |
+| PTS | 10.5 | 57% | 1.75 | 43% | 2.33 | est |
+| PTS | 11.5 ★ | 50% | 2.01 | 50% | 1.99 | book |
+| PTS | 12.5 | 43% | 2.34 | 57% | 1.75 | est |
+| PTS | 13.5 | 36% | 2.75 | 64% | 1.57 | est |
 | PTS | 14.5 | 30% | 3.36 | 70% | 1.42 | book |
-| PTS | 15.5 | 26% | 3.85 | 74% | 1.35 | est |
+| PTS | 15.5 | 26% | 3.88 | 74% | 1.35 | est |
 | REB | 5.5 | 82% | 1.22 | 18% | 5.62 | book |
 | REB | 6.5 | 74% | 1.34 | 26% | 3.92 | book |
 | REB | 7.5 | 65% | 1.54 | 35% | 2.86 | book |
@@ -72,19 +72,51 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 </details>
 
+<details><summary>LJ Cryer (GSW)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 5.5 | 77% | 1.30 | 23% | 4.30 | est |
+| PTS | 6.5 | 70% | 1.44 | 30% | 3.29 | est |
+| PTS | 7.5 | 62% | 1.61 | 38% | 2.63 | est |
+| PTS | 8.5 | 54% | 1.84 | 46% | 2.19 | est |
+| PTS | 9.5 ★ | 47% | 2.13 | 53% | 1.88 | book |
+| PTS | 10.5 | 40% | 2.52 | 60% | 1.66 | est |
+| PTS | 11.5 | 33% | 3.01 | 67% | 1.50 | est |
+| PTS | 12.5 | 27% | 3.72 | 73% | 1.37 | est |
+| PTS | 13.5 | 22% | 4.57 | 78% | 1.28 | est |
+
+</details>
+
+<details><summary>Graham Ike (GSW)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 0.5 | 95% | 1.06 | 5% | 18.69 | est |
+| PTS | 1.5 | 87% | 1.16 | 13% | 7.45 | est |
+| PTS | 2.5 | 75% | 1.33 | 25% | 4.05 | est |
+| PTS | 3.5 | 63% | 1.58 | 37% | 2.73 | est |
+| PTS | 4.5 ★ | 52% | 1.93 | 48% | 2.07 | book |
+| PTS | 5.5 | 42% | 2.41 | 58% | 1.71 | est |
+| PTS | 6.5 | 32% | 3.10 | 68% | 1.48 | est |
+| PTS | 7.5 | 25% | 4.04 | 75% | 1.33 | est |
+| PTS | 8.5 | 19% | 5.38 | 81% | 1.23 | est |
+
+</details>
+
 <details><summary>Yaxel Lendeborg (GSW)</summary>
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 16.5 | 68% | 1.48 | 32% | 3.08 | est |
-| PTS | 17.5 | 63% | 1.60 | 37% | 2.67 | est |
+| PTS | 16.5 | 68% | 1.48 | 32% | 3.09 | est |
+| PTS | 17.5 | 63% | 1.60 | 37% | 2.68 | est |
 | PTS | 18.5 | 58% | 1.73 | 42% | 2.37 | est |
-| PTS | 19.5 | 53% | 1.90 | 47% | 2.12 | est |
-| PTS | 20.5 ★ | 48% | 2.08 | 52% | 1.92 | book |
-| PTS | 21.5 | 43% | 2.31 | 57% | 1.76 | est |
-| PTS | 22.5 | 39% | 2.58 | 61% | 1.63 | est |
+| PTS | 19.5 | 52% | 1.92 | 48% | 2.08 | book |
+| PTS | 20.5 ★ | 48% | 2.08 | 52% | 1.93 | book |
+| PTS | 21.5 | 43% | 2.30 | 57% | 1.77 | est |
+| PTS | 22.5 | 39% | 2.57 | 61% | 1.64 | est |
 | PTS | 23.5 | 35% | 2.89 | 65% | 1.53 | est |
-| PTS | 24.5 | 31% | 3.25 | 69% | 1.44 | est |
+| PTS | 24.5 | 31% | 3.25 | 69% | 1.45 | est |
 | REB | 4.5 | 82% | 1.23 | 19% | 5.41 | book |
 | REB | 5.5 | 71% | 1.41 | 29% | 3.46 | book |
 | REB | 6.5 | 59% | 1.69 | 41% | 2.44 | book |
@@ -147,6 +179,38 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 </details>
 
+<details><summary>Georges Niang (GSW)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 4.5 | 83% | 1.20 | 17% | 5.91 | est |
+| PTS | 5.5 | 75% | 1.33 | 25% | 4.06 | est |
+| PTS | 6.5 | 66% | 1.51 | 34% | 2.97 | est |
+| PTS | 7.5 | 57% | 1.75 | 43% | 2.34 | est |
+| PTS | 8.5 ★ | 48% | 2.06 | 52% | 1.94 | book |
+| PTS | 9.5 | 40% | 2.49 | 60% | 1.67 | est |
+| PTS | 10.5 | 33% | 3.03 | 67% | 1.49 | est |
+| PTS | 11.5 | 27% | 3.69 | 73% | 1.37 | est |
+| PTS | 12.5 | 22% | 4.61 | 78% | 1.28 | est |
+
+</details>
+
+<details><summary>Gary Payton II (GSW)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 4.5 | 86% | 1.17 | 14% | 7.00 | est |
+| PTS | 5.5 | 78% | 1.28 | 22% | 4.56 | est |
+| PTS | 6.5 | 70% | 1.43 | 30% | 3.32 | est |
+| PTS | 7.5 | 61% | 1.64 | 39% | 2.56 | est |
+| PTS | 8.5 ★ | 52% | 1.91 | 48% | 2.09 | book |
+| PTS | 9.5 | 44% | 2.26 | 56% | 1.79 | est |
+| PTS | 10.5 | 37% | 2.72 | 63% | 1.58 | est |
+| PTS | 11.5 | 30% | 3.32 | 70% | 1.43 | est |
+| PTS | 12.5 | 24% | 4.10 | 76% | 1.32 | est |
+
+</details>
+
 <details><summary>Brandin Podziemski (GSW)</summary>
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
@@ -156,7 +220,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 14.5 | 65% | 1.55 | 35% | 2.82 | est |
 | PTS | 15.5 | 59% | 1.69 | 41% | 2.45 | est |
 | PTS | 16.5 ★ | 54% | 1.85 | 46% | 2.17 | book |
-| PTS | 17.5 | 49% | 2.05 | 51% | 1.96 | est |
+| PTS | 17.5 | 50% | 2.01 | 50% | 1.99 | book |
 | PTS | 18.5 | 44% | 2.29 | 56% | 1.77 | est |
 | PTS | 19.5 | 39% | 2.58 | 61% | 1.63 | est |
 | PTS | 20.5 | 34% | 2.91 | 66% | 1.52 | est |
@@ -221,19 +285,35 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 </details>
 
+<details><summary>Will Richard (GSW)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 1.5 | 96% | 1.05 | 4% | 23.04 | est |
+| PTS | 2.5 | 89% | 1.12 | 11% | 9.04 | est |
+| PTS | 3.5 | 79% | 1.26 | 21% | 4.85 | est |
+| PTS | 4.5 | 68% | 1.47 | 32% | 3.14 | est |
+| PTS | 5.5 ★ | 56% | 1.78 | 44% | 2.28 | book |
+| PTS | 6.5 | 45% | 2.20 | 55% | 1.83 | est |
+| PTS | 7.5 | 36% | 2.80 | 64% | 1.56 | est |
+| PTS | 8.5 | 28% | 3.58 | 72% | 1.39 | est |
+| PTS | 9.5 | 22% | 4.63 | 78% | 1.28 | est |
+
+</details>
+
 <details><summary>Gui Santos (GSW)</summary>
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
+| PTS | 6.5 | 83% | 1.21 | 17% | 5.72 | est |
 | PTS | 7.5 | 75% | 1.34 | 25% | 3.96 | book |
-| PTS | 8.5 | 71% | 1.41 | 29% | 3.42 | est |
+| PTS | 8.5 | 68% | 1.46 | 32% | 3.16 | est |
 | PTS | 9.5 | 62% | 1.61 | 38% | 2.64 | book |
-| PTS | 10.5 | 56% | 1.79 | 44% | 2.27 | est |
-| PTS | 11.5 ★ | 49% | 2.05 | 51% | 1.95 | book |
-| PTS | 12.5 | 42% | 2.40 | 58% | 1.71 | est |
-| PTS | 13.5 | 35% | 2.83 | 65% | 1.55 | est |
+| PTS | 10.5 ★ | 53% | 1.88 | 47% | 2.13 | book |
+| PTS | 11.5 | 49% | 2.05 | 51% | 1.96 | book |
+| PTS | 12.5 | 39% | 2.57 | 61% | 1.64 | est |
+| PTS | 13.5 | 33% | 3.04 | 67% | 1.49 | est |
 | PTS | 14.5 | 31% | 3.27 | 69% | 1.44 | book |
-| PTS | 15.5 | 25% | 4.05 | 75% | 1.33 | est |
 | REB | 1.5 | 92% | 1.08 | 8% | 12.97 | est |
 | REB | 2.5 | 79% | 1.26 | 21% | 4.80 | book |
 | REB | 3.5 | 65% | 1.55 | 35% | 2.83 | book |
@@ -298,15 +378,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 9.5 | 74% | 1.34 | 26% | 3.92 | est |
-| PTS | 10.5 | 69% | 1.46 | 31% | 3.18 | est |
-| PTS | 11.5 | 63% | 1.60 | 37% | 2.68 | est |
-| PTS | 12.5 | 56% | 1.78 | 44% | 2.29 | est |
-| PTS | 13.5 ★ | 50% | 1.99 | 50% | 2.01 | book |
-| PTS | 14.5 | 45% | 2.24 | 55% | 1.81 | est |
-| PTS | 15.5 | 39% | 2.54 | 61% | 1.65 | est |
-| PTS | 16.5 | 35% | 2.90 | 65% | 1.53 | est |
-| PTS | 17.5 | 30% | 3.30 | 70% | 1.43 | est |
+| PTS | 9.5 | 75% | 1.33 | 25% | 4.03 | est |
+| PTS | 10.5 | 69% | 1.44 | 31% | 3.26 | est |
+| PTS | 11.5 | 63% | 1.58 | 37% | 2.74 | est |
+| PTS | 12.5 | 55% | 1.80 | 45% | 2.24 | book |
+| PTS | 13.5 ★ | 51% | 1.96 | 49% | 2.05 | book |
+| PTS | 14.5 | 46% | 2.20 | 54% | 1.84 | est |
+| PTS | 15.5 | 40% | 2.49 | 60% | 1.67 | est |
+| PTS | 16.5 | 35% | 2.84 | 65% | 1.54 | est |
+| PTS | 17.5 | 31% | 3.23 | 69% | 1.45 | est |
 | AST | 0.5 | 95% | 1.05 | 5% | 20.79 | est |
 | AST | 1.5 | 83% | 1.21 | 17% | 5.76 | est |
 | AST | 2.5 | 64% | 1.55 | 36% | 2.81 | book |
@@ -330,15 +410,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 6.5 | 80% | 1.26 | 20% | 4.91 | est |
-| PTS | 7.5 | 73% | 1.37 | 27% | 3.69 | est |
-| PTS | 8.5 | 66% | 1.52 | 34% | 2.92 | est |
-| PTS | 9.5 | 58% | 1.72 | 42% | 2.38 | est |
-| PTS | 10.5 ★ | 50% | 1.99 | 50% | 2.01 | book |
-| PTS | 11.5 | 43% | 2.31 | 57% | 1.76 | est |
-| PTS | 12.5 | 37% | 2.73 | 63% | 1.58 | est |
-| PTS | 13.5 | 31% | 3.27 | 69% | 1.44 | est |
-| PTS | 14.5 | 25% | 3.95 | 75% | 1.34 | est |
+| PTS | 6.5 | 80% | 1.24 | 20% | 5.10 | est |
+| PTS | 7.5 | 74% | 1.35 | 26% | 3.82 | est |
+| PTS | 8.5 | 67% | 1.50 | 33% | 3.01 | est |
+| PTS | 9.5 | 59% | 1.69 | 41% | 2.45 | est |
+| PTS | 10.5 ★ | 51% | 1.94 | 49% | 2.06 | book |
+| PTS | 11.5 | 44% | 2.25 | 56% | 1.80 | est |
+| PTS | 12.5 | 38% | 2.65 | 62% | 1.61 | est |
+| PTS | 13.5 | 32% | 3.17 | 68% | 1.46 | est |
+| PTS | 14.5 | 26% | 3.82 | 74% | 1.36 | est |
 | REB | 1.5 | 93% | 1.07 | 7% | 15.22 | est |
 | REB | 2.5 | 82% | 1.22 | 18% | 5.61 | book |
 | REB | 3.5 | 69% | 1.44 | 31% | 3.26 | book |
@@ -394,19 +474,51 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 </details>
 
+<details><summary>Max Christie (DAL)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 1.5 | 91% | 1.10 | 9% | 11.20 | est |
+| PTS | 2.5 | 82% | 1.22 | 18% | 5.50 | est |
+| PTS | 3.5 | 71% | 1.41 | 29% | 3.46 | est |
+| PTS | 4.5 | 60% | 1.67 | 40% | 2.49 | est |
+| PTS | 5.5 ★ | 49% | 2.03 | 51% | 1.97 | book |
+| PTS | 6.5 | 39% | 2.53 | 61% | 1.65 | est |
+| PTS | 7.5 | 31% | 3.25 | 69% | 1.45 | est |
+| PTS | 8.5 | 24% | 4.18 | 76% | 1.31 | est |
+| PTS | 9.5 | 18% | 5.51 | 82% | 1.22 | est |
+
+</details>
+
+<details><summary>Walter Clayton Jr. (DAL)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 3.5 | 86% | 1.16 | 14% | 7.37 | est |
+| PTS | 4.5 | 79% | 1.27 | 21% | 4.69 | est |
+| PTS | 5.5 | 70% | 1.43 | 30% | 3.33 | est |
+| PTS | 6.5 | 61% | 1.64 | 39% | 2.56 | est |
+| PTS | 7.5 ★ | 52% | 1.93 | 48% | 2.08 | book |
+| PTS | 8.5 | 43% | 2.31 | 57% | 1.76 | est |
+| PTS | 9.5 | 36% | 2.79 | 64% | 1.56 | est |
+| PTS | 10.5 | 29% | 3.48 | 71% | 1.40 | est |
+| PTS | 11.5 | 23% | 4.37 | 77% | 1.30 | est |
+
+</details>
+
 <details><summary>Cooper Flagg (DAL)</summary>
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 24.5 | 64% | 1.55 | 36% | 2.81 | est |
-| PTS | 25.5 | 60% | 1.65 | 40% | 2.53 | est |
-| PTS | 26.5 | 57% | 1.76 | 43% | 2.31 | est |
-| PTS | 27.5 | 53% | 1.89 | 47% | 2.12 | est |
-| PTS | 28.5 ★ | 50% | 2.01 | 50% | 1.99 | book |
-| PTS | 29.5 | 46% | 2.18 | 54% | 1.85 | est |
-| PTS | 30.5 | 42% | 2.37 | 58% | 1.73 | est |
-| PTS | 31.5 | 39% | 2.57 | 61% | 1.64 | est |
-| PTS | 32.5 | 36% | 2.81 | 64% | 1.55 | est |
+| PTS | 26.5 | 61% | 1.64 | 39% | 2.57 | est |
+| PTS | 27.5 | 57% | 1.74 | 43% | 2.35 | est |
+| PTS | 28.5 | 49% | 2.03 | 51% | 1.97 | book |
+| PTS | 29.5 | 47% | 2.12 | 53% | 1.89 | book |
+| PTS | 30.5 ★ | 47% | 2.13 | 53% | 1.88 | book |
+| PTS | 31.5 | 43% | 2.31 | 57% | 1.77 | est |
+| PTS | 32.5 | 40% | 2.50 | 60% | 1.67 | est |
+| PTS | 33.5 | 37% | 2.72 | 63% | 1.58 | est |
+| PTS | 34.5 | 34% | 2.97 | 66% | 1.51 | est |
 | REB | 4.5 | 79% | 1.26 | 21% | 4.88 | book |
 | REB | 5.5 | 69% | 1.45 | 31% | 3.24 | book |
 | REB | 6.5 | 57% | 1.74 | 43% | 2.35 | book |
@@ -474,15 +586,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
+| PTS | 6.5 | 82% | 1.22 | 18% | 5.45 | est |
 | PTS | 7.5 | 77% | 1.30 | 23% | 4.36 | book |
-| PTS | 8.5 | 71% | 1.40 | 29% | 3.48 | est |
+| PTS | 8.5 | 67% | 1.49 | 33% | 3.05 | est |
 | PTS | 9.5 | 64% | 1.57 | 36% | 2.75 | book |
-| PTS | 10.5 | 57% | 1.77 | 43% | 2.31 | est |
-| PTS | 11.5 ★ | 49% | 2.02 | 51% | 1.98 | book |
-| PTS | 12.5 | 42% | 2.35 | 58% | 1.74 | est |
-| PTS | 13.5 | 36% | 2.75 | 64% | 1.57 | est |
+| PTS | 10.5 ★ | 52% | 1.92 | 48% | 2.08 | book |
+| PTS | 11.5 | 49% | 2.02 | 51% | 1.98 | book |
+| PTS | 12.5 | 38% | 2.63 | 62% | 1.61 | est |
+| PTS | 13.5 | 32% | 3.10 | 68% | 1.48 | est |
 | PTS | 14.5 | 30% | 3.29 | 70% | 1.44 | book |
-| PTS | 15.5 | 26% | 3.88 | 74% | 1.35 | est |
 | REB | 3.5 | 86% | 1.16 | 14% | 7.29 | book |
 | REB | 4.5 | 78% | 1.29 | 22% | 4.47 | book |
 | REB | 5.5 | 67% | 1.50 | 33% | 3.00 | book |
@@ -552,7 +664,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 7.5 | 67% | 1.50 | 33% | 3.00 | book |
 | PTS | 8.5 | 59% | 1.68 | 41% | 2.46 | est |
 | PTS | 9.5 ★ | 51% | 1.96 | 49% | 2.04 | book |
-| PTS | 10.5 | 43% | 2.33 | 57% | 1.75 | est |
+| PTS | 10.5 | 46% | 2.18 | 54% | 1.85 | book |
 | PTS | 11.5 | 36% | 2.75 | 64% | 1.57 | book |
 | PTS | 12.5 | 29% | 3.44 | 71% | 1.41 | est |
 | PTS | 13.5 | 23% | 4.30 | 77% | 1.30 | est |
@@ -618,7 +730,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 7.5 | 75% | 1.34 | 25% | 3.92 | book |
 | PTS | 8.5 | 71% | 1.42 | 29% | 3.40 | est |
 | PTS | 9.5 | 62% | 1.61 | 38% | 2.63 | book |
-| PTS | 10.5 | 56% | 1.77 | 44% | 2.29 | est |
+| PTS | 10.5 | 54% | 1.86 | 46% | 2.17 | book |
 | PTS | 11.5 ★ | 49% | 2.03 | 51% | 1.97 | book |
 | PTS | 12.5 | 43% | 2.34 | 57% | 1.74 | est |
 | PTS | 13.5 | 36% | 2.74 | 64% | 1.57 | est |
@@ -685,15 +797,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 2.5 | 93% | 1.07 | 7% | 14.71 | est |
-| PTS | 3.5 | 86% | 1.16 | 14% | 7.25 | est |
-| PTS | 4.5 | 77% | 1.30 | 23% | 4.32 | est |
-| PTS | 5.5 | 67% | 1.50 | 33% | 2.99 | est |
-| PTS | 6.5 ★ | 55% | 1.81 | 45% | 2.23 | book |
-| PTS | 7.5 | 45% | 2.22 | 55% | 1.82 | est |
-| PTS | 8.5 | 36% | 2.77 | 64% | 1.57 | est |
-| PTS | 9.5 | 28% | 3.56 | 72% | 1.39 | est |
-| PTS | 10.5 | 22% | 4.62 | 78% | 1.28 | est |
+| PTS | 3.5 | 88% | 1.14 | 12% | 8.33 | est |
+| PTS | 4.5 | 80% | 1.26 | 20% | 4.89 | est |
+| PTS | 5.5 | 70% | 1.43 | 30% | 3.33 | est |
+| PTS | 6.5 | 55% | 1.82 | 45% | 2.23 | book |
+| PTS | 7.5 ★ | 49% | 2.04 | 51% | 1.96 | book |
+| PTS | 8.5 | 40% | 2.52 | 60% | 1.66 | est |
+| PTS | 9.5 | 31% | 3.20 | 69% | 1.45 | est |
+| PTS | 10.5 | 24% | 4.12 | 76% | 1.32 | est |
+| PTS | 11.5 | 19% | 5.34 | 81% | 1.23 | est |
 | REB | 0.5 | 97% | 1.03 | 3% | 34.13 | est |
 | REB | 1.5 | 88% | 1.14 | 12% | 8.16 | est |
 | REB | 2.5 | 71% | 1.41 | 29% | 3.44 | book |
@@ -758,14 +870,14 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
 | PTS | 7.5 | 75% | 1.33 | 25% | 4.04 | book |
-| PTS | 8.5 | 70% | 1.42 | 30% | 3.38 | est |
+| PTS | 8.5 | 70% | 1.42 | 30% | 3.36 | est |
 | PTS | 9.5 | 62% | 1.61 | 38% | 2.65 | book |
-| PTS | 10.5 | 55% | 1.81 | 45% | 2.23 | est |
-| PTS | 11.5 ★ | 48% | 2.08 | 52% | 1.93 | book |
-| PTS | 12.5 | 41% | 2.46 | 59% | 1.69 | est |
-| PTS | 13.5 | 34% | 2.96 | 66% | 1.51 | est |
+| PTS | 10.5 | 52% | 1.92 | 48% | 2.09 | book |
+| PTS | 11.5 ★ | 48% | 2.09 | 52% | 1.92 | book |
+| PTS | 12.5 | 40% | 2.47 | 60% | 1.68 | est |
+| PTS | 13.5 | 34% | 2.98 | 66% | 1.51 | est |
 | PTS | 14.5 | 30% | 3.37 | 70% | 1.42 | book |
-| PTS | 15.5 | 23% | 4.36 | 77% | 1.30 | est |
+| PTS | 15.5 | 23% | 4.40 | 77% | 1.29 | est |
 | REB | 1.5 | 93% | 1.08 | 7% | 13.53 | est |
 | REB | 2.5 | 79% | 1.26 | 21% | 4.88 | book |
 | REB | 3.5 | 65% | 1.54 | 35% | 2.85 | book |
