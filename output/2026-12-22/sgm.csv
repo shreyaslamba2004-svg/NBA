@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ OKC,OKC -1.5 + Shai Gilgeous-Alexander 4+ ast,2,0.4439,0.3989,2.51,2.63,2.45,-0.0216,1.02,2.10-2.50
-DET @ OKC,Shai Gilgeous-Alexander 6+ ast + Jared McCain 15+ pra,2,0.5666,0.4241,2.36,2.48,2.29,-0.0288,1.01,2.10-2.50
-DET @ OKC,OKC -1.5 + Jared McCain 15+ pra,2,0.4441,0.4187,2.39,2.51,2.31,-0.032,1.025,2.10-2.50
-DET @ OKC,Shai Gilgeous-Alexander 6+ ast + Jared McCain 10+ pr,2,0.6178,0.4676,2.14,2.25,2.05,-0.0392,1.003,1.85-2.10
-DET @ OKC,Shai Gilgeous-Alexander 6+ ast + Duncan Robinson 10+ pra,2,0.6069,0.4596,2.18,2.28,2.09,-0.0408,1.001,1.85-2.10
-DET @ OKC,Shai Gilgeous-Alexander 6+ ast + Kevin Huerter 5+ pa,2,0.6286,0.4758,2.1,2.21,2.01,-0.0422,0.999,1.85-2.10
+DET @ OKC,Kevin Huerter 10+ pts + Shai Gilgeous-Alexander 4+ ast,2,0.5142,0.4116,2.43,2.55,2.44,0.0048,0.999,2.10-2.50
+DET @ OKC,Kevin Huerter 10+ pts + Ronald Holland II 5+ pa,2,0.4936,0.4132,2.42,2.54,2.42,-0.0002,1.009,2.10-2.50
+DET @ OKC,Kevin Huerter 10+ pts + Duncan Robinson 10+ pr,2,0.525,0.4411,2.27,2.38,2.27,-0.0009,1.01,2.10-2.50
+DET @ OKC,Kevin Huerter 10+ pts + Duncan Robinson 10+ pra,2,0.5558,0.4722,2.12,2.22,2.1,-0.0097,1.004,1.85-2.10
+DET @ OKC,Kevin Huerter 10+ pts + Jared McCain 10+ pr,2,0.5636,0.4786,2.09,2.19,2.06,-0.0119,1.002,1.85-2.10
+DET @ OKC,Kenrich Williams 10+ pts + Jared McCain 10+ pr,2,0.5652,0.4859,2.06,2.16,1.99,-0.0324,1.005,1.85-2.10
 DET @ OKC,Ausar Thompson ast under 5.5 + Jared McCain 10+ pr,2,0.6209,0.5097,1.96,2.06,1.82,-0.0704,1.0,1.65-1.85
 DET @ OKC,Ausar Thompson ast under 5.5 + Kevin Huerter 5+ pa,2,0.6319,0.5187,1.93,2.02,1.79,-0.0734,0.997,1.65-1.85
-DET @ OKC,Daniss Jenkins ra under 8.5 + Jared McCain 10+ pr,2,0.6264,0.5218,1.92,2.01,1.78,-0.0737,1.0,1.65-1.85
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pr + Jared McCain 15+ pra,3,0.7001,0.5443,1.84,1.93,1.63,-0.112,1.006,1.50-1.65
+DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pa + Jared McCain 15+ pra,3,0.6426,0.4999,2.0,2.1,1.78,-0.1124,1.006,1.65-1.85
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pr + Duncan Robinson 10+ pa,3,0.7072,0.5507,1.82,1.91,1.61,-0.1156,1.003,1.50-1.65
 DET @ OKC,Shai Gilgeous-Alexander 4+ ast + Ronald Holland II 5+ pr + Duncan Robinson 10+ pr,3,0.7078,0.5506,1.82,1.91,1.61,-0.1157,1.002,1.50-1.65
-DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4347,0.4777,2.09,2.2,2.02,-0.0358,1.024,1.85-2.10
-DAL @ GSW,DAL -3.5 + Caleb Martin 10+ pra,2,0.3557,0.415,2.41,2.53,2.31,-0.0433,1.025,2.10-2.50
+DAL @ GSW,DAL win + Caleb Martin 10+ pra,2,0.4347,0.4758,2.1,2.21,2.03,-0.0345,1.024,1.85-2.10
+DAL @ GSW,DAL -3.5 + Caleb Martin 10+ pra,2,0.3557,0.4133,2.42,2.54,2.32,-0.042,1.025,2.10-2.50
 DAL @ GSW,DAL win + Caleb Martin 5+ pa,2,0.4665,0.5169,1.93,2.03,1.84,-0.0506,1.011,1.65-1.85
+DAL @ GSW,Brandin Podziemski 28+ pra + Caleb Martin 10+ pra,2,0.5218,0.4199,2.38,2.5,2.25,-0.0564,1.005,2.10-2.50
 DAL @ GSW,DAL win + Caleb Martin 5+ pr,2,0.4699,0.5238,1.91,2.0,1.8,-0.0572,1.006,1.65-1.85
-DAL @ GSW,Brandin Podziemski 28+ pra + Caleb Martin 10+ pra,2,0.5218,0.4216,2.37,2.49,2.24,-0.0576,1.005,2.10-2.50
 DAL @ GSW,DAL -3.5 + Caleb Martin 5+ pa,2,0.3817,0.449,2.23,2.34,2.1,-0.058,1.012,1.85-2.10
+DAL @ GSW,Brandin Podziemski 23+ pa + Caleb Martin 10+ pra,2,0.4993,0.4035,2.48,2.6,2.33,-0.0602,1.004,2.10-2.50
 DAL @ GSW,DAL win + Zaccharie Risacher 10+ pra,2,0.4546,0.5154,1.94,2.04,1.82,-0.0603,1.008,1.65-1.85
-DAL @ GSW,Gui Santos 19+ pra + Caleb Martin 10+ pra,2,0.5162,0.4145,2.41,2.53,2.26,-0.0616,1.002,2.10-2.50
-DAL @ GSW,Zaccharie Risacher 6+ ra + Caleb Martin 10+ pra,2,0.5556,0.4506,2.22,2.33,2.08,-0.0618,1.003,1.85-2.10
+DAL @ GSW,Zaccharie Risacher 6+ ra + Caleb Martin 10+ pra,2,0.5556,0.4487,2.23,2.34,2.09,-0.0606,1.003,1.85-2.10
 DAL @ GSW,Caleb Martin 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.6391,0.5544,1.8,1.89,1.64,-0.0882,0.998,1.50-1.65
-DAL @ GSW,Caleb Martin 10+ pra + Daniel Gafford 4+ reb + Brandin Podziemski 4+ reb,3,0.6239,0.5375,1.86,1.95,1.59,-0.1436,1.003,1.50-1.65
-DAL @ GSW,Caleb Martin 10+ pra + Cooper Flagg 4+ reb + Brandin Podziemski 4+ reb,3,0.6201,0.5364,1.86,1.96,1.59,-0.1454,1.002,1.50-1.65
+DAL @ GSW,Caleb Martin 10+ pra + Zaccharie Risacher 10+ pra + Brandin Podziemski 4+ reb,3,0.6425,0.5449,1.84,1.93,1.58,-0.1416,1.0,1.50-1.65
+DAL @ GSW,Caleb Martin 10+ pra + Daniel Gafford 4+ reb + Brandin Podziemski 4+ reb,3,0.6239,0.5353,1.87,1.96,1.6,-0.1425,1.003,1.50-1.65
