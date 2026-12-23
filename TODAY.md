@@ -1,6 +1,6 @@
 # NBA model · Wed 23 Dec 2026 (US date)
 
-Updated **Thu 24 Dec, 08:45 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 24 Dec, 08:50 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -66,7 +66,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| NOP to win | OKC @ NOP | draftkings | 2.13 | 1.95 | 3.39 | 29.5% | 51.3% | 51.3% | +9.4% | -37.2% | 2.0% |
+| NOP to win | OKC @ NOP | draftkings | 2.18 | 1.95 | 3.39 | 29.5% | 51.3% | 51.3% | +11.9% | -35.7% | 2.0% |
 | Baba Miller PTS over 9.5 (10+) | GSW @ LAC | draftkings | 3.10 | 2.93 | 2.09 | 48.0% | 30.1% | 34.2% | +5.9% | +48.7% | 0.7% |
 | Scoot Henderson AST over 3.5 (4+) | POR @ BOS | draftkings | 2.99 | 2.82 | 2.01 | 49.7% | 31.3% | 35.4% | +5.9% | +48.6% | 0.8% |
 | Mikel Brown Jr. PA under 20.5 | SAS @ BKN | draftkings | 1.92 | 1.82 | 1.31 | 76.3% | 48.7% | 55.0% | +5.4% | +46.4% | 1.5% |
@@ -92,7 +92,7 @@ Game lines below assume every questionable player sits; each game's section show
 | OKC @ NOP | Thu 24 Dec 12:00 | 117.3–109.9 | OKC 71% | 1.42 / 3.39 | NOP +7.5 | 227.5 | NOP +2.5 covers 35%; o226.5 51% |
 | IND @ PHX | Thu 24 Dec 13:00 | 110.5–115.2 | IND 37% | 2.68 / 1.60 | PHX -4.5 | 225.5 | PHX -1.5 covers 60%; o223.5 54% |
 | DEN @ LAL | Thu 24 Dec 14:00 | 111.5–117.8 | DEN 33% | 3.04 / 1.49 | LAL -6.5 | 229.5 | LAL -3.5 covers 58%; o234.5 39% |
-| DAL @ SAC | Thu 24 Dec 14:00 | 116.9–111.0 | DAL 66% | 1.51 / 2.97 | SAC +6.5 | 227.5 | SAC +7.5 covers 54%; o228.5 49% |
+| DAL @ SAC | Thu 24 Dec 14:00 | 116.9–111.0 | DAL 66% | 1.51 / 2.97 | SAC +6.5 | 227.5 | SAC +6.5 covers 51%; o227.5 51% |
 | GSW @ LAC | Thu 24 Dec 14:30 | 110.8–109.8 | GSW 53% | 1.88 / 2.13 | LAC +1.5 | 220.5 | LAC +4.5 covers 59%; o228.5 33% |
 
 ### DET @ ATL
@@ -1355,9 +1355,9 @@ Out: Leaky Black (SAC), Jonathan Mogbo (SAC), Keegan Murray (SAC), Ben Simmons (
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 116.9–111.0 | DAL 66% | 1.51 / 2.97 | SAC +6.5 | 227.5 | SAC +7.5 covers 54%; o228.5 49% |
-| Expected (weighted by chance each plays) | 116.9–110.5 | DAL 68% | 1.48 / 3.09 | SAC +6.5 | 227.5 | SAC +7.5 covers 53%; o228.5 47% |
-| if Naji Marshall plays | 116.8–110.2 | DAL 68% | 1.47 / 3.11 | SAC +6.5 | 226.5 | SAC +7.5 covers 53%; o228.5 47% |
+| Confirmed players only | 116.9–111.0 | DAL 66% | 1.51 / 2.97 | SAC +6.5 | 227.5 | SAC +6.5 covers 51%; o227.5 51% |
+| Expected (weighted by chance each plays) | 116.9–110.5 | DAL 68% | 1.48 / 3.09 | SAC +6.5 | 227.5 | SAC +6.5 covers 50%; o227.5 50% |
+| if Naji Marshall plays | 116.8–110.2 | DAL 68% | 1.47 / 3.11 | SAC +6.5 | 226.5 | SAC +6.5 covers 50%; o227.5 49% |
 
 **Questionable players: chance to play, and their projection if they do**
 
