@@ -43,13 +43,12 @@ SAS @ BKN,Mikel Brown Jr. pa under 20.5 + SAS win,2,0.5553,0.4565,2.19,2.3,2.31,
 SAS @ BKN,Mikel Brown Jr. pra under 23.5 + SAS win,2,0.5582,0.4621,2.16,2.27,2.27,0.0496,1.029,2.10-2.50
 SAS @ BKN,Mikel Brown Jr. pts under 16.5 + SAS win,2,0.5514,0.46,2.17,2.28,2.27,0.0447,1.027,2.10-2.50
 SAS @ BKN,Danny Wolf 3pm under 1.5 + SAS win,2,0.5201,0.4846,2.06,2.17,2.06,-0.0012,1.028,1.85-2.10
-SAS @ BKN,Mikel Brown Jr. pa under 20.5 + Carter Bryant 5+ pr,2,0.6942,0.4787,2.09,2.19,2.08,-0.0033,1.0,1.85-2.10
-SAS @ BKN,Mikel Brown Jr. pra under 23.5 + Carter Bryant 5+ pr,2,0.699,0.4853,2.06,2.16,2.05,-0.0059,1.0,1.85-2.10
+SAS @ BKN,Mikel Brown Jr. pa under 20.5 + Day'Ron Sharpe 5+ pa,2,0.7261,0.5113,1.96,2.05,1.94,-0.0097,1.0,1.85-2.10
+SAS @ BKN,Mikel Brown Jr. pra under 23.5 + Day'Ron Sharpe 5+ pa,2,0.7305,0.518,1.93,2.03,1.91,-0.0131,1.0,1.85-2.10
 SAS @ BKN,Danny Wolf 3pm under 1.5 + Day'Ron Sharpe 5+ pa,2,0.6788,0.5418,1.85,1.94,1.73,-0.0633,0.996,1.65-1.85
 SAS @ BKN,SAS win + Tobias Harris 10+ pr + Stephon Castle 10+ pts,3,0.5342,0.5737,1.74,1.83,1.55,-0.1106,1.028,1.50-1.65
-SAS @ BKN,SAS win + Carter Bryant 5+ pr + Stephon Castle 10+ pts,3,0.5583,0.5879,1.7,1.79,1.51,-0.1114,1.021,1.50-1.65
-SAS @ BKN,SAS win + Carter Bryant 5+ pr + Tobias Harris 10+ pr,3,0.5642,0.5866,1.7,1.79,1.51,-0.1119,1.017,1.50-1.65
-SAS @ BKN,SAS win + Carter Bryant 5+ pr + Tobias Harris 10+ pr + Stephon Castle 10+ pts,4,0.4904,0.4999,2.0,2.1,1.71,-0.1475,1.038,1.65-1.85
+SAS @ BKN,SAS win + Devin Vassell 1+ 3pm + Stephon Castle 10+ pts,3,0.5255,0.5703,1.75,1.84,1.55,-0.1132,1.029,1.50-1.65
+SAS @ BKN,SAS win + Tobias Harris 10+ pr + Devin Vassell 1+ 3pm,3,0.5292,0.5671,1.76,1.85,1.56,-0.1168,1.02,1.50-1.65
 CHI @ MIA,Ryan Conwell 3pm under 1.5 + Pelle Larsson 10+ pra,2,0.6504,0.4654,2.15,2.26,2.1,-0.0214,0.998,2.10-2.50
 CHI @ MIA,Ryan Conwell 3pm under 1.5 + Bam Adebayo 20+ pr,2,0.648,0.463,2.16,2.27,2.11,-0.0226,0.996,2.10-2.50
 CHI @ MIA,Ryan Conwell 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6329,0.4629,2.16,2.27,2.1,-0.0266,0.999,2.10-2.50
@@ -77,27 +76,27 @@ UTA @ NYK,Josh Hart 10+ pa + Mikal Bridges 10+ pts + Lauri Markkanen 4+ reb,3,0.
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win,2,0.5837,0.4328,2.31,2.43,2.29,-0.01,1.018,2.10-2.50
 HOU @ PHI,HOU -5.5 + Kevin Durant 25+ pra,2,0.4962,0.4209,2.38,2.49,2.3,-0.0305,1.034,2.10-2.50
 HOU @ PHI,HOU -5.5 + Kevin Durant 1+ 3pm,2,0.4931,0.4162,2.4,2.52,2.28,-0.052,1.01,2.10-2.50
-HOU @ PHI,HOU -5.5 + Marcus Smart 5+ pr,2,0.5449,0.4529,2.21,2.32,2.09,-0.0524,1.005,1.85-2.10
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Marcus Smart 5+ pr,2,0.7385,0.5775,1.73,1.82,1.64,-0.0546,0.999,1.50-1.65
+HOU @ PHI,HOU -5.5 + Reed Sheppard 5+ pra,2,0.5627,0.4698,2.13,2.24,2.01,-0.0536,1.005,1.85-2.10
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Reed Sheppard 5+ pra,2,0.7632,0.5994,1.67,1.75,1.58,-0.0552,0.999,1.50-1.65
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 10+ pa,2,0.7632,0.5975,1.67,1.76,1.58,-0.056,0.998,1.50-1.65
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Tyrese Maxey 4+ ast,2,0.6558,0.5106,1.96,2.06,1.85,-0.0571,0.995,1.65-1.85
+HOU @ PHI,HOU -5.5 + Marcus Smart 5+ pr,2,0.5449,0.4606,2.17,2.28,2.05,-0.0573,1.005,1.85-2.10
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6659,0.5287,1.89,1.99,1.78,-0.0577,1.0,1.65-1.85
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7343,0.5844,1.71,1.8,1.61,-0.0582,1.0,1.50-1.65
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 1+ 3pm,2,0.6521,0.5126,1.95,2.05,1.84,-0.0587,0.996,1.65-1.85
-HOU @ PHI,Adem Bona pr under 11.5 + Marcus Smart 5+ pr,2,0.5985,0.4736,2.11,2.22,1.99,-0.0593,0.998,1.85-2.10
-HOU @ PHI,Adem Bona pr under 11.5 + VJ Edgecombe 10+ pa,2,0.6184,0.4899,2.04,2.14,1.92,-0.0609,0.997,1.85-2.10
-TOR @ MEM,Allen Graves 3pm under 1.5 + MEM win,2,0.5447,0.4553,2.2,2.31,2.18,-0.0059,1.012,2.10-2.50
-TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray stl under 1.5,2,0.612,0.4391,2.28,2.39,2.22,-0.0234,1.002,2.10-2.50
-TOR @ MEM,Allen Graves 3pm under 1.5 + Jerami Grant 1+ 3pm,2,0.6353,0.4825,2.07,2.18,1.98,-0.0433,1.0,1.85-2.10
-TOR @ MEM,Zach Edey pr under 17.5 + Jerami Grant 1+ 3pm,2,0.4997,0.3866,2.59,2.72,2.46,-0.047,1.003,2.10-2.50
-TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray 5+ pr,2,0.7457,0.5764,1.73,1.82,1.65,-0.0486,1.0,1.65-1.85
-TOR @ MEM,MEM win + Kris Murray stl under 1.5,2,0.497,0.4574,2.19,2.3,2.08,-0.05,1.001,1.85-2.10
-TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 10+ pts,2,0.7521,0.5818,1.72,1.8,1.63,-0.051,0.998,1.50-1.65
-TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 1+ 3pm,2,0.7566,0.5905,1.69,1.78,1.61,-0.0519,1.0,1.50-1.65
-TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 20+ pra,2,0.727,0.5665,1.77,1.85,1.67,-0.0536,0.997,1.65-1.85
-TOR @ MEM,Allen Graves 3pm under 1.5 + Cam Spencer 1+ 3pm,2,0.7213,0.5664,1.77,1.85,1.67,-0.0537,1.0,1.65-1.85
-TOR @ MEM,Allen Graves 3pm under 1.5 + Cameron Boozer 10+ pr,2,0.749,0.5904,1.69,1.78,1.6,-0.0542,1.0,1.50-1.65
-TOR @ MEM,Zach Edey pr under 17.5 + Immanuel Quickley 10+ pts,2,0.59,0.4649,2.15,2.26,2.03,-0.0573,0.998,1.85-2.10
+HOU @ PHI,Adem Bona pr under 11.5 + Reed Sheppard 5+ pra,2,0.6182,0.4914,2.03,2.14,1.91,-0.0602,0.999,1.85-2.10
+TOR @ MEM,Allen Graves 3pm under 1.5 + MEM win,2,0.5586,0.4528,2.21,2.32,2.18,-0.0114,1.018,2.10-2.50
+TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray stl under 1.5,2,0.5823,0.4316,2.32,2.43,2.22,-0.0401,0.997,2.10-2.50
+TOR @ MEM,MEM win + Kris Murray stl under 1.5,2,0.5323,0.4611,2.17,2.28,2.08,-0.0423,1.01,1.85-2.10
+TOR @ MEM,game over 218.5 + Allen Graves 10+ pr,2,0.4546,0.4082,2.45,2.57,2.34,-0.0468,1.039,2.10-2.50
+TOR @ MEM,Zach Edey pr under 17.5 + Immanuel Quickley 10+ pts,2,0.6053,0.4681,2.14,2.24,2.03,-0.0509,0.999,1.85-2.10
+TOR @ MEM,Zach Edey pr under 17.5 + Immanuel Quickley 20+ pra,2,0.5865,0.4552,2.2,2.31,2.08,-0.0545,0.996,1.85-2.10
+TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 10+ pts,2,0.7355,0.5789,1.73,1.81,1.63,-0.0558,1.0,1.50-1.65
+TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray 5+ pr,2,0.7114,0.5701,1.75,1.84,1.65,-0.0591,1.002,1.65-1.85
+TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 20+ pra,2,0.7126,0.5629,1.78,1.87,1.67,-0.0595,0.998,1.65-1.85
+TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 1+ 3pm,2,0.7327,0.5846,1.71,1.8,1.61,-0.0613,0.999,1.50-1.65
+TOR @ MEM,Allen Graves 3pm under 1.5 + Immanuel Quickley 4+ ast,2,0.7072,0.5635,1.77,1.86,1.66,-0.0628,0.997,1.65-1.85
+TOR @ MEM,Allen Graves 3pm under 1.5 + Cameron Boozer 10+ pr,2,0.7169,0.5823,1.72,1.8,1.6,-0.0672,0.998,1.50-1.65
 MIN @ MIL,AJ Green 3pm under 2.5 + MIN win,2,0.5729,0.4883,2.05,2.15,2.05,0.003,1.023,1.85-2.10
 MIN @ MIL,MIN win + Brayden Burries pra under 27.5,2,0.4682,0.4451,2.25,2.36,2.22,-0.0135,1.048,2.10-2.50
 MIN @ MIL,Brayden Burries pr under 23.5 + MIN win,2,0.4781,0.449,2.23,2.34,2.19,-0.0159,1.041,2.10-2.50
