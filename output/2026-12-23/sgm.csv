@@ -49,7 +49,7 @@ SAS @ BKN,Mikel Brown Jr. pra under 23.5 + SAS win,2,0.5582,0.4609,2.17,2.28,2.2
 SAS @ BKN,Mikel Brown Jr. pts under 16.5 + SAS win,2,0.5514,0.4574,2.19,2.3,2.26,0.0332,1.027,2.10-2.50
 SAS @ BKN,Mikel Brown Jr. pa under 20.5 + Day'Ron Sharpe 10+ pra,2,0.7141,0.5031,1.99,2.09,1.97,-0.0099,0.999,1.85-2.10
 SAS @ BKN,Danny Wolf 3pm under 1.5 + SAS win,2,0.5201,0.4846,2.06,2.17,2.03,-0.0147,1.028,1.85-2.10
-SAS @ BKN,Mikel Brown Jr. pr under 19.5 + Tobias Harris 10+ pr,2,0.6601,0.4707,2.12,2.23,2.09,-0.0152,0.998,1.85-2.10
+SAS @ BKN,Mikel Brown Jr. pra under 23.5 + Day'Ron Sharpe 10+ pra,2,0.7188,0.5131,1.95,2.05,1.92,-0.0155,0.999,1.85-2.10
 SAS @ BKN,Danny Wolf 3pm under 1.5 + Day'Ron Sharpe 10+ pra,2,0.6688,0.5388,1.86,1.95,1.73,-0.0656,0.996,1.65-1.85
 SAS @ BKN,SAS win + Tobias Harris 10+ pr + Stephon Castle 1+ 3pm,3,0.5271,0.5527,1.81,1.9,1.58,-0.1258,1.017,1.50-1.65
 SAS @ BKN,SAS win + Tobias Harris 10+ pr + Devin Vassell 1+ 3pm,3,0.5292,0.5631,1.78,1.86,1.55,-0.1269,1.02,1.50-1.65
@@ -78,18 +78,18 @@ UTA @ NYK,Karl-Anthony Towns 4+ ast + Mikal Bridges 15+ pra,2,0.6361,0.5111,1.96
 UTA @ NYK,Mikal Bridges 15+ pra + Jusuf Nurkic 10+ pr + OG Anunoby 15+ pa,3,0.652,0.5538,1.81,1.9,1.57,-0.1323,1.012,1.50-1.65
 UTA @ NYK,Mikal Bridges 10+ pts + Jusuf Nurkic 10+ pr + OG Anunoby 1+ 3pm,3,0.685,0.5751,1.74,1.83,1.5,-0.1346,1.005,1.50-1.65
 UTA @ NYK,Mikal Bridges 10+ pts + Jusuf Nurkic 10+ pr + Josh Hart 1+ 3pm,3,0.6172,0.5244,1.91,2.0,1.65,-0.1359,1.008,1.50-1.65
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win,2,0.5768,0.4351,2.3,2.41,2.35,0.0239,1.02,2.10-2.50
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win + Kevin Durant 20+ pra,3,0.5524,0.4016,2.49,2.61,2.43,-0.0254,1.027,2.10-2.50
-HOU @ PHI,HOU win + Adem Bona reb under 6.5,2,0.4849,0.3974,2.52,2.64,2.45,-0.026,1.001,2.10-2.50
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Kevin Durant 25+ pra,2,0.6764,0.5046,1.98,2.08,1.91,-0.0386,0.998,1.85-2.10
-HOU @ PHI,HOU win + Kevin Durant 25+ pra,2,0.6161,0.5579,1.79,1.88,1.72,-0.0391,1.021,1.65-1.85
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.6822,0.5128,1.95,2.05,1.87,-0.0391,1.0,1.85-2.10
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Jaylen Brown 1+ 3pm,2,0.6378,0.476,2.1,2.21,2.02,-0.04,0.996,1.85-2.10
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7456,0.5638,1.77,1.86,1.7,-0.0403,1.0,1.65-1.85
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Kevin Durant 20+ pr,2,0.6949,0.5289,1.89,1.99,1.81,-0.0438,0.998,1.65-1.85
-HOU @ PHI,HOU win + Kevin Durant 20+ pr,2,0.6289,0.5811,1.72,1.81,1.63,-0.0503,1.016,1.50-1.65
-HOU @ PHI,HOU win + Amen Thompson 20+ pra,2,0.6404,0.5961,1.68,1.76,1.59,-0.0542,1.014,1.50-1.65
-HOU @ PHI,HOU win + Amen Thompson 15+ pr,2,0.6685,0.6224,1.61,1.69,1.51,-0.0596,1.008,1.50-1.65
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win,2,0.5741,0.4336,2.31,2.42,2.35,0.0205,1.017,2.10-2.50
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win + Kevin Durant 20+ pra,3,0.5502,0.4,2.5,2.62,2.43,-0.0291,1.024,2.10-2.50
+HOU @ PHI,HOU win + Adem Bona reb under 6.5,2,0.4801,0.3936,2.54,2.67,2.45,-0.0353,0.992,2.10-2.50
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 10+ pa,2,0.7694,0.576,1.74,1.82,1.67,-0.0374,1.0,1.65-1.85
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Kevin Durant 1+ 3pm,2,0.685,0.5135,1.95,2.04,1.87,-0.0378,1.0,1.85-2.10
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Kevin Durant 25+ pra,2,0.677,0.5046,1.98,2.08,1.91,-0.0386,0.997,1.85-2.10
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Reed Sheppard 1+ 3pm,2,0.6832,0.5138,1.95,2.04,1.87,-0.0395,0.999,1.85-2.10
+HOU @ PHI,HOU win + Kevin Durant 25+ pra,2,0.6164,0.557,1.8,1.89,1.72,-0.0406,1.019,1.65-1.85
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7413,0.5621,1.78,1.87,1.7,-0.0432,0.998,1.65-1.85
+HOU @ PHI,HOU win + Kevin Durant 20+ pr,2,0.6305,0.582,1.72,1.8,1.63,-0.0499,1.016,1.50-1.65
+HOU @ PHI,HOU win + Amen Thompson 4+ reb,2,0.6623,0.6089,1.64,1.72,1.54,-0.063,1.001,1.50-1.65
+HOU @ PHI,HOU win + VJ Edgecombe 10+ pa,2,0.6821,0.6191,1.62,1.7,1.51,-0.0646,0.995,1.50-1.65
 TOR @ MEM,Allen Graves 3pm under 1.5 + MEM win,2,0.5447,0.4801,2.08,2.19,2.03,-0.0251,1.012,1.85-2.10
 TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray stl under 1.5,2,0.612,0.4613,2.17,2.28,2.08,-0.0412,1.002,1.85-2.10
 TOR @ MEM,Zach Edey pr under 17.5 + Ja'Kobe Walter 1+ 3pm,2,0.5627,0.4283,2.33,2.45,2.23,-0.0471,0.997,2.10-2.50
