@@ -1302,7 +1302,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,16.5,True,0.4418,0.4742,book,0.4669
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,17.5,False,0.3833,0.4146,est,0.4075
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,18.5,False,0.3281,0.3575,est,0.3509
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,19.5,False,0.2761,0.3179,book,0.3085
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,19.5,False,0.2761,0.303,est,0.2969
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,20.5,False,0.2305,0.2544,est,0.249
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pa,8.5,False,0.7731,0.7938,est,0.7891
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pa,9.5,False,0.7009,0.7088,book,0.707
