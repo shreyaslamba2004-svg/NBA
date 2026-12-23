@@ -21,17 +21,17 @@ CHA @ ORL,Jalen Suggs 1+ stl + Christian Anderson 5+ pr,2,0.6311,0.5797,1.73,1.8
 CHA @ ORL,Tristan da Silva 10+ pa + Anthony Black 15+ pra + Wendell Carter Jr. 15+ pra,3,0.6763,0.5563,1.8,1.89,1.58,-0.121,1.014,1.50-1.65
 CHA @ ORL,Tristan da Silva 10+ pa + Anthony Black 15+ pra + Naz Reid 1+ 3pm,3,0.6956,0.5632,1.78,1.86,1.56,-0.1239,1.006,1.50-1.65
 CLE @ WAS,Jarrett Allen 11+ ra + Trae Young 6+ ast,2,0.5256,0.3998,2.5,2.63,2.4,-0.0418,1.002,2.10-2.50
+CLE @ WAS,Bilal Coulibaly 9+ pr + Trae Young 6+ ast,2,0.5424,0.4203,2.38,2.5,2.28,-0.0437,1.007,2.10-2.50
 CLE @ WAS,Trae Young 9+ ast + Kyshawn George 1+ 3pm,2,0.5723,0.4341,2.3,2.42,2.2,-0.0439,1.002,2.10-2.50
-CLE @ WAS,Meleek Thomas pts under 10.5 + Trae Young 6+ ast,2,0.5616,0.4256,2.35,2.47,2.25,-0.0441,1.001,2.10-2.50
-CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pr,2,0.6084,0.4691,2.13,2.24,2.02,-0.0506,1.0,1.85-2.10
+CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pr,2,0.6084,0.4693,2.13,2.24,2.02,-0.0508,1.0,1.85-2.10
 CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pa,2,0.6016,0.4641,2.15,2.26,2.04,-0.0514,1.0,1.85-2.10
 CLE @ WAS,Trae Young 11+ ra + Kyshawn George 1+ 3pm,2,0.6193,0.4828,2.07,2.17,1.96,-0.0516,1.001,1.85-2.10
-CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pr,2,0.6589,0.5222,1.92,2.01,1.81,-0.0575,1.0,1.65-1.85
+CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pr,2,0.6589,0.5224,1.91,2.01,1.8,-0.0576,1.0,1.65-1.85
 CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pa,2,0.6512,0.5163,1.94,2.03,1.82,-0.0589,0.999,1.65-1.85
-CLE @ WAS,Jarrett Allen 23+ pra + Sam Merrill 5+ pr,2,0.6297,0.5084,1.97,2.07,1.84,-0.0634,1.002,1.65-1.85
+CLE @ WAS,Jarrett Allen 23+ pra + Sam Merrill 5+ pr,2,0.6297,0.5087,1.97,2.06,1.84,-0.0636,1.002,1.65-1.85
 CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pa,2,0.6961,0.5737,1.74,1.83,1.62,-0.0689,1.001,1.50-1.65
-CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pr,2,0.7033,0.5793,1.73,1.81,1.61,-0.0689,1.001,1.50-1.65
-CLE @ WAS,Trae Young 1+ 3pm + Jarrett Allen 6+ reb + Evan Mobley 6+ reb,3,0.7009,0.5766,1.73,1.82,1.51,-0.1292,1.005,1.50-1.65
+CLE @ WAS,Kyshawn George 2+ 3pm + Sam Merrill 5+ pr,2,0.7033,0.5796,1.73,1.81,1.61,-0.0691,1.001,1.50-1.65
+CLE @ WAS,Jarrett Allen 10+ pa + Kyshawn George 1+ 3pm + Evan Mobley 6+ reb,3,0.6868,0.5572,1.79,1.88,1.57,-0.1273,1.003,1.50-1.65
 POR @ BOS,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pa,2,0.6387,0.4603,2.17,2.28,2.14,-0.0163,1.005,2.10-2.50
 POR @ BOS,Scoot Henderson 3+ ast + Toumani Camara 15+ pra,2,0.5748,0.4261,2.35,2.46,2.3,-0.0198,1.01,2.10-2.50
 POR @ BOS,Scoot Henderson 3+ ast + Toumani Camara 10+ pa,2,0.6022,0.4479,2.23,2.34,2.18,-0.0229,1.008,2.10-2.50
@@ -66,30 +66,30 @@ CHI @ MIA,Nic Claxton pa under 12.5 + Josh Giddey 10+ pr,2,0.6575,0.5141,1.95,2.
 CHI @ MIA,MIA win + Matas Buzelis 15+ pr,2,0.6275,0.5829,1.72,1.8,1.56,-0.0893,0.987,1.50-1.65
 CHI @ MIA,Matas Buzelis 15+ pr + Isaac Okoro 10+ pra,2,0.6721,0.6038,1.66,1.74,1.5,-0.0925,1.006,1.50-1.65
 CHI @ MIA,MIA win + Josh Giddey 15+ pr,2,0.5866,0.5578,1.79,1.88,1.62,-0.0978,0.985,1.50-1.65
-UTA @ NYK,NYK -6.5 + Josh Hart 10+ pa,2,0.4909,0.4312,2.32,2.44,2.28,-0.0178,1.012,2.10-2.50
-UTA @ NYK,NYK -6.5 + Mikal Bridges 10+ pts,2,0.4601,0.419,2.39,2.51,2.34,-0.0178,1.024,2.10-2.50
-UTA @ NYK,Josh Hart 10+ pts + Mikal Bridges 10+ pts,2,0.5782,0.4333,2.31,2.42,2.25,-0.0241,1.014,2.10-2.50
-UTA @ NYK,Jusuf Nurkic ast under 5.5 + Josh Hart 10+ pa,2,0.6453,0.4669,2.14,2.25,2.08,-0.0308,0.997,1.85-2.10
-UTA @ NYK,Josh Hart 10+ pts + Mikal Bridges 10+ pr,2,0.6417,0.4881,2.05,2.15,1.97,-0.0361,1.006,1.85-2.10
-UTA @ NYK,NYK -6.5 + Mikal Bridges 10+ pr,2,0.5069,0.4685,2.13,2.24,2.05,-0.0372,1.009,1.85-2.10
-UTA @ NYK,Jusuf Nurkic ast under 5.5 + Ace Bailey 10+ pra,2,0.6665,0.5152,1.94,2.04,1.85,-0.0484,1.0,1.65-1.85
-UTA @ NYK,Josh Hart 15+ pa + Ace Bailey 10+ pra,2,0.6497,0.5153,1.94,2.04,1.83,-0.0547,1.002,1.65-1.85
-UTA @ NYK,Karl-Anthony Towns 4+ ast + Mikal Bridges 15+ pra,2,0.6361,0.5111,1.96,2.05,1.85,-0.0552,1.008,1.65-1.85
-UTA @ NYK,Mikal Bridges 15+ pra + Jusuf Nurkic 10+ pr + OG Anunoby 15+ pa,3,0.652,0.5538,1.81,1.9,1.57,-0.1323,1.012,1.50-1.65
-UTA @ NYK,Mikal Bridges 10+ pts + Jusuf Nurkic 10+ pr + OG Anunoby 1+ 3pm,3,0.685,0.5751,1.74,1.83,1.5,-0.1346,1.005,1.50-1.65
-UTA @ NYK,Mikal Bridges 10+ pts + Jusuf Nurkic 10+ pr + Josh Hart 1+ 3pm,3,0.6172,0.5244,1.91,2.0,1.65,-0.1359,1.008,1.50-1.65
+UTA @ NYK,Jusuf Nurkic ast under 5.5 + Josh Hart 10+ pa,2,0.6262,0.4642,2.15,2.26,2.08,-0.0365,0.999,1.85-2.10
+UTA @ NYK,Jaren Jackson Jr. pra under 19.5 + Josh Hart 10+ pa,2,0.5744,0.4324,2.31,2.43,2.22,-0.0413,1.0,2.10-2.50
+UTA @ NYK,game over 223.5 + Josh Hart 10+ pa,2,0.5449,0.4225,2.37,2.48,2.27,-0.042,1.023,2.10-2.50
+UTA @ NYK,Jusuf Nurkic ast under 5.5 + Jalen Brunson 4+ ast,2,0.6143,0.4698,2.13,2.23,2.04,-0.0436,1.002,1.85-2.10
+UTA @ NYK,Jaren Jackson Jr. pa under 15.5 + Josh Hart 10+ pa,2,0.5874,0.4482,2.23,2.34,2.13,-0.0458,1.001,2.10-2.50
+UTA @ NYK,Jusuf Nurkic ast under 5.5 + Jalen Brunson 1+ 3pm,2,0.6412,0.49,2.04,2.14,1.95,-0.046,0.999,1.85-2.10
+UTA @ NYK,Jusuf Nurkic ast under 5.5 + Ace Bailey 10+ pra,2,0.6637,0.5145,1.94,2.04,1.85,-0.0497,1.0,1.65-1.85
+UTA @ NYK,NYK win + Josh Hart 10+ pa,2,0.6557,0.5808,1.72,1.81,1.63,-0.0506,1.014,1.50-1.65
+UTA @ NYK,NYK win + Jalen Brunson 4+ ast,2,0.6402,0.585,1.71,1.79,1.6,-0.062,1.012,1.50-1.65
+UTA @ NYK,NYK win + Mikal Bridges 15+ pra,2,0.6447,0.5968,1.68,1.76,1.57,-0.0633,1.015,1.50-1.65
+UTA @ NYK,NYK win + Josh Hart 10+ pa + Mikal Bridges 15+ pra,3,0.587,0.5,2.0,2.1,1.82,-0.0887,1.03,1.65-1.85
+UTA @ NYK,NYK win + Josh Hart 10+ pa + Jalen Brunson 1+ 3pm,3,0.6052,0.5085,1.97,2.06,1.78,-0.0945,1.019,1.65-1.85
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win,2,0.5741,0.4547,2.2,2.31,2.2,0.0018,1.017,2.10-2.50
 HOU @ PHI,HOU win + Adem Bona reb under 6.5,2,0.4801,0.3936,2.54,2.67,2.45,-0.0353,0.992,2.10-2.50
+HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + HOU win + Amen Thompson 20+ pra,3,0.5216,0.4004,2.5,2.62,2.4,-0.0391,1.034,2.10-2.50
 HOU @ PHI,HOU win + Kevin Durant 25+ pra,2,0.6164,0.5547,1.8,1.89,1.73,-0.0394,1.019,1.65-1.85
-HOU @ PHI,Reed Sheppard 11+ pr + Kevin Durant 25+ pra,2,0.5574,0.4319,2.32,2.43,2.22,-0.0413,1.01,2.10-2.50
+HOU @ PHI,HOU win + Kevin Durant 20+ pr,2,0.6305,0.5803,1.72,1.81,1.64,-0.0491,1.016,1.50-1.65
 HOU @ PHI,HOU win + Reed Sheppard 1+ 3pm,2,0.617,0.5643,1.77,1.86,1.68,-0.0502,1.013,1.65-1.85
+HOU @ PHI,Reed Sheppard 9+ pts + Amen Thompson 20+ pra,2,0.5676,0.4545,2.2,2.31,2.09,-0.0506,1.011,1.85-2.10
+HOU @ PHI,HOU win + Amen Thompson 20+ pra,2,0.6441,0.5973,1.67,1.76,1.59,-0.0509,1.016,1.50-1.65
 HOU @ PHI,Kevin Durant 4+ ast + Reed Sheppard 1+ 3pm,2,0.6011,0.475,2.11,2.21,2.0,-0.0519,1.005,1.85-2.10
-HOU @ PHI,Kevin Durant 4+ ast + Tyrese Maxey 4+ ast,2,0.5784,0.4541,2.2,2.31,2.09,-0.0522,1.003,1.85-2.10
-HOU @ PHI,Adem Bona pr under 11.5 + VJ Edgecombe 10+ pa,2,0.6229,0.4813,2.08,2.18,1.97,-0.0525,0.997,1.85-2.10
+HOU @ PHI,Reed Sheppard 13+ pra + Kevin Durant 20+ pr,2,0.5889,0.4704,2.13,2.23,2.02,-0.0521,1.007,1.85-2.10
 HOU @ PHI,HOU win + Kevin Durant 1+ 3pm,2,0.6156,0.5622,1.78,1.87,1.68,-0.0537,1.008,1.65-1.85
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 10+ pa,2,0.7694,0.6041,1.66,1.74,1.56,-0.0551,1.0,1.50-1.65
 HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7413,0.589,1.7,1.78,1.6,-0.0604,0.998,1.50-1.65
-HOU @ PHI,Kentavious Caldwell-Pope 3pm under 1.5 + Anfernee Simons 5+ pr,2,0.7189,0.5719,1.75,1.84,1.64,-0.0605,0.998,1.50-1.65
 TOR @ MEM,Allen Graves 3pm under 1.5 + MEM win,2,0.5447,0.475,2.11,2.21,2.06,-0.0212,1.012,1.85-2.10
 TOR @ MEM,Allen Graves 3pm under 1.5 + Kris Murray stl under 1.5,2,0.612,0.4565,2.19,2.3,2.11,-0.0374,1.002,2.10-2.50
 TOR @ MEM,Zach Edey pr under 17.5 + Ja'Kobe Walter 1+ 3pm,2,0.5627,0.4375,2.29,2.4,2.16,-0.0544,0.997,2.10-2.50
