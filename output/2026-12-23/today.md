@@ -1,6 +1,6 @@
 # NBA model · Wed 23 Dec 2026 (US date)
 
-Updated **Thu 24 Dec, 08:30 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 24 Dec, 08:35 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -12,7 +12,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| SAC to win | DAL @ SAC | draftkings | 3.42 | 3.01 | 3.09 | 32.4% | 33.3% | 33.3% | +13.8% | +10.7% | 1.4% |
+| SAC to win | DAL @ SAC | draftkings | 3.21 | 3.01 | 3.09 | 32.4% | 33.3% | 33.3% | +6.8% | +3.9% | 0.8% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -95,7 +95,7 @@ Game lines below assume every questionable player sits; each game's section show
 | IND @ PHX | Thu 24 Dec 13:00 | 110.5–115.2 | IND 37% | 2.68 / 1.60 | PHX -4.5 | 225.5 | PHX -1.5 covers 60%; o223.5 54% |
 | DEN @ LAL | Thu 24 Dec 14:00 | 111.5–117.8 | DEN 33% | 3.04 / 1.49 | LAL -6.5 | 229.5 | LAL -3.5 covers 58%; o234.5 39% |
 | DAL @ SAC | Thu 24 Dec 14:00 | 116.9–111.0 | DAL 66% | 1.51 / 2.97 | SAC +6.5 | 227.5 | SAC +7.5 covers 54%; o228.5 49% |
-| GSW @ LAC | Thu 24 Dec 14:30 | 110.8–109.8 | GSW 53% | 1.88 / 2.13 | LAC +1.5 | 220.5 | LAC +4.5 covers 59%; o229.5 31% |
+| GSW @ LAC | Thu 24 Dec 14:30 | 110.8–109.8 | GSW 53% | 1.88 / 2.13 | LAC +1.5 | 220.5 | LAC +4.5 covers 59%; o228.5 33% |
 
 ### DET @ ATL
 Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), CJ McCollum (ATL), Asa Newell (ATL), Aaron Wiggins (ATL), Cade Cunningham (DET), Jalen Duren (DET), Taurean Prince (DET)
@@ -1442,10 +1442,10 @@ Out: Bradley Beal (LAC), Isaiah Jackson (LAC), Keaton Wagler (LAC), Jimmy Butler
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 110.8–109.8 | GSW 53% | 1.88 / 2.13 | LAC +1.5 | 220.5 | LAC +4.5 covers 59%; o229.5 31% |
-| Expected (weighted by chance each plays) | 113.2–111.2 | GSW 56% | 1.78 / 2.28 | LAC +2.5 | 224.5 | LAC +4.5 covers 56%; o229.5 39% |
-| if Stephen Curry plays | 113.8–111.7 | GSW 56% | 1.78 / 2.29 | LAC +2.5 | 225.5 | LAC +4.5 covers 56%; o229.5 41% |
-| if Draymond Green plays | 112.2–111.3 | GSW 53% | 1.90 / 2.11 | LAC +1.5 | 223.5 | LAC +4.5 covers 60%; o229.5 37% |
+| Confirmed players only | 110.8–109.8 | GSW 53% | 1.88 / 2.13 | LAC +1.5 | 220.5 | LAC +4.5 covers 59%; o228.5 33% |
+| Expected (weighted by chance each plays) | 113.2–111.2 | GSW 56% | 1.78 / 2.28 | LAC +2.5 | 224.5 | LAC +4.5 covers 56%; o228.5 41% |
+| if Stephen Curry plays | 113.8–111.7 | GSW 56% | 1.78 / 2.29 | LAC +2.5 | 225.5 | LAC +4.5 covers 56%; o228.5 44% |
+| if Draymond Green plays | 112.2–111.3 | GSW 53% | 1.90 / 2.11 | LAC +1.5 | 223.5 | LAC +4.5 covers 60%; o228.5 39% |
 
 **Questionable players: chance to play, and their projection if they do**
 

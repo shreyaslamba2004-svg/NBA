@@ -25,16 +25,16 @@ CHA @ ORL,Tristan da Silva 10+ pa + Naz Reid 15+ pr + Grayson Allen 10+ pts,3,0.
 CHA @ ORL,Tristan da Silva 10+ pa + Anthony Black 10+ pr + Grayson Allen 10+ pts,3,0.6476,0.5378,1.86,1.95,1.62,-0.1306,1.006,1.50-1.65
 CLE @ WAS,Jarrett Allen 23+ pra + CLE win,2,0.468,0.4073,2.46,2.58,2.43,-0.0089,1.031,2.10-2.50
 CLE @ WAS,Trae Young 9+ ast + Kyshawn George 1+ 3pm,2,0.5723,0.4343,2.3,2.42,2.21,-0.0398,1.002,2.10-2.50
-CLE @ WAS,Trae Young 9+ ast + Jarrett Allen 10+ pa,2,0.5355,0.403,2.48,2.61,2.38,-0.0399,0.999,2.10-2.50
-CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pr,2,0.6084,0.4711,2.12,2.23,2.02,-0.0477,1.0,1.85-2.10
-CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pa,2,0.6016,0.4661,2.15,2.25,2.04,-0.0485,1.0,1.85-2.10
-CLE @ WAS,CLE win + Jarrett Allen 10+ pa,2,0.6186,0.5819,1.72,1.8,1.63,-0.0491,1.018,1.50-1.65
+CLE @ WAS,Meleek Thomas pts under 10.5 + Trae Young 6+ ast,2,0.5616,0.421,2.38,2.49,2.28,-0.0402,1.001,2.10-2.50
+CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pr,2,0.6084,0.4713,2.12,2.23,2.02,-0.0478,1.0,1.85-2.10
+CLE @ WAS,Trae Young 9+ ast + Sam Merrill 5+ pa,2,0.6016,0.4652,2.15,2.26,2.05,-0.0479,1.0,1.85-2.10
 CLE @ WAS,Trae Young 9+ ast + Donovan Mitchell 1+ 3pm,2,0.5894,0.4561,2.19,2.3,2.08,-0.0494,0.998,1.85-2.10
-CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pr,2,0.6589,0.5227,1.91,2.01,1.8,-0.0578,1.0,1.65-1.85
-CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pa,2,0.6512,0.5169,1.93,2.03,1.82,-0.0591,0.999,1.65-1.85
-CLE @ WAS,Kyshawn George 2+ 3pm + Trae Young 6+ ast,2,0.64,0.5115,1.96,2.05,1.84,-0.0613,1.001,1.65-1.85
+CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pr,2,0.6589,0.5229,1.91,2.01,1.8,-0.0579,1.0,1.65-1.85
+CLE @ WAS,Trae Young 11+ ra + Sam Merrill 5+ pa,2,0.6512,0.5158,1.94,2.04,1.83,-0.0585,0.999,1.65-1.85
+CLE @ WAS,Jarrett Allen 23+ pra + Sam Merrill 5+ pr,2,0.6297,0.5085,1.97,2.06,1.84,-0.0617,1.002,1.65-1.85
 CLE @ WAS,CLE win + Jarrett Allen 6+ reb,2,0.6133,0.5887,1.7,1.78,1.58,-0.0693,1.003,1.50-1.65
-CLE @ WAS,Kyshawn George 2+ 3pm + Donovan Mitchell 1+ 3pm,2,0.6839,0.5685,1.76,1.85,1.63,-0.0722,1.002,1.50-1.65
+CLE @ WAS,CLE win + Kyshawn George 1+ 3pm,2,0.6454,0.6122,1.63,1.72,1.52,-0.0715,0.996,1.50-1.65
+CLE @ WAS,CLE win + Trae Young 6+ ast,2,0.618,0.5748,1.74,1.83,1.61,-0.0761,0.985,1.50-1.65
 POR @ BOS,Scoot Henderson 3+ ast + Sidy Cissoko 5+ pa,2,0.6387,0.4598,2.17,2.28,2.13,-0.0195,1.005,2.10-2.50
 POR @ BOS,Scoot Henderson 3+ ast + Toumani Camara 15+ pra,2,0.5748,0.427,2.34,2.46,2.29,-0.0239,1.01,2.10-2.50
 POR @ BOS,Scoot Henderson 3+ ast + Toumani Camara 10+ pa,2,0.6022,0.4474,2.23,2.35,2.18,-0.026,1.008,2.10-2.50
