@@ -47,15 +47,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pr,21.5,False,0.4867,0.4171,est,0.4328
 401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pr,22.5,False,0.4376,0.3699,est,0.3852
 401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pr,23.5,False,0.3902,0.3256,est,0.3402
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,8.5,False,0.8225,0.793,est,0.7997
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,9.5,False,0.7654,0.7296,est,0.7377
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,10.5,False,0.7018,0.6605,est,0.6698
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,11.5,False,0.6349,0.5898,est,0.6
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,12.5,True,0.5681,0.521,book,0.5316
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,13.5,False,0.5062,0.4588,est,0.4695
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,14.5,False,0.4406,0.3944,est,0.4048
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,15.5,False,0.3824,0.3386,est,0.3485
-401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,16.5,False,0.3258,0.2855,est,0.2946
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,8.5,False,0.8225,0.7937,est,0.8002
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,9.5,False,0.7654,0.7303,est,0.7383
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,10.5,False,0.7018,0.6614,est,0.6705
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,11.5,False,0.6349,0.5908,est,0.6008
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,12.5,True,0.5681,0.522,book,0.5324
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,13.5,False,0.5062,0.4598,est,0.4703
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,14.5,False,0.4406,0.3953,est,0.4056
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,15.5,False,0.3824,0.3395,est,0.3492
+401910171,DAL @ GSW,GSW,1629646,Charles Bassey,pa,16.5,False,0.3258,0.2863,est,0.2952
 401910171,DAL @ GSW,GSW,1629646,Charles Bassey,ra,7.5,False,0.8168,0.7793,est,0.7878
 401910171,DAL @ GSW,GSW,1629646,Charles Bassey,ra,8.5,False,0.7387,0.6913,est,0.702
 401910171,DAL @ GSW,GSW,1629646,Charles Bassey,ra,9.5,False,0.6571,0.6028,est,0.6151
@@ -605,12 +605,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,GSW,1630314,Brandon Williams,reb,4.5,False,0.2167,,model only,0.2167
 401910171,DAL @ GSW,GSW,1630314,Brandon Williams,reb,5.5,False,0.1133,,model only,0.1133
 401910171,DAL @ GSW,GSW,1630314,Brandon Williams,reb,6.5,False,0.0573,,model only,0.0573
-401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,0.5,False,0.9543,0.9421,est,0.9448
-401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,1.5,False,0.8408,0.8044,est,0.8126
-401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,2.5,False,0.673,0.6145,book,0.6277
-401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,3.5,True,0.4868,0.4248,book,0.4388
-401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,4.5,False,0.3263,0.2725,book,0.2847
-401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,5.5,False,0.2041,0.1628,book,0.1721
+401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,0.5,False,0.9543,0.9425,est,0.9451
+401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,1.5,False,0.8408,0.8056,est,0.8136
+401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,2.5,False,0.673,0.6156,book,0.6286
+401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,3.5,True,0.4868,0.4267,book,0.4403
+401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,4.5,False,0.3263,0.2741,book,0.2859
+401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,5.5,False,0.2041,0.1637,book,0.1728
 401910171,DAL @ GSW,GSW,1630314,Brandon Williams,ast,6.5,False,0.1161,0.0935,book,0.0986
 401910171,DAL @ GSW,GSW,1630314,Brandon Williams,fg3m,0.5,False,0.6579,,model only,0.6579
 401910171,DAL @ GSW,GSW,1630314,Brandon Williams,fg3m,1.5,False,0.303,,model only,0.303
@@ -953,17 +953,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,blk,0.5,False,0.7042,0.7387,book,0.7309
 401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,blk,1.5,True,0.3644,0.4248,book,0.4112
 401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,blk,2.5,False,0.1462,0.2014,book,0.1889
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,15.5,False,0.8146,0.7683,est,0.7787
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,16.5,False,0.7701,0.7166,est,0.7287
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,17.5,False,0.7218,0.662,est,0.6755
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,18.5,False,0.6765,0.6122,est,0.6267
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,19.5,False,0.6258,0.558,est,0.5733
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,20.5,True,0.5747,0.5049,book,0.5207
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,21.5,False,0.5227,0.4525,est,0.4684
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,22.5,False,0.4749,0.4057,est,0.4213
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,23.5,False,0.4266,0.3596,est,0.3748
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,24.5,False,0.3798,0.3161,est,0.3305
-401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,25.5,False,0.333,0.2737,est,0.2871
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,15.5,False,0.8146,0.7654,est,0.7765
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,16.5,False,0.7701,0.7133,est,0.7262
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,17.5,False,0.7218,0.6584,est,0.6727
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,18.5,False,0.6765,0.6084,est,0.6238
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,19.5,False,0.6258,0.554,est,0.5702
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,20.5,True,0.5747,0.5009,book,0.5176
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,21.5,False,0.5227,0.4486,est,0.4653
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,22.5,False,0.4749,0.4019,est,0.4184
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,23.5,False,0.4266,0.356,est,0.3719
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,24.5,False,0.3798,0.3126,est,0.3278
+401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pra,25.5,False,0.333,0.2705,est,0.2846
 401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pr,14.5,False,0.7831,0.7255,est,0.7385
 401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pr,15.5,False,0.7323,0.667,est,0.6818
 401910171,DAL @ GSW,DAL,1629655,Daniel Gafford,pr,16.5,False,0.6823,0.6113,est,0.6273
@@ -1081,9 +1081,9 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,fg3m,1.5,True,0.3114,0.4055,book,0.3842
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,fg3m,2.5,False,0.0899,0.1997,book,0.1749
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,fg3m,3.5,False,0.0176,0.0944,book,0.077
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,stl,0.5,False,0.7289,0.7683,book,0.7594
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,stl,1.5,False,0.398,0.4742,book,0.457
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,stl,2.5,False,0.1702,0.2354,book,0.2207
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,stl,0.5,False,0.7289,0.7662,book,0.7578
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,stl,1.5,False,0.398,0.4673,book,0.4516
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,stl,2.5,False,0.1702,0.2348,book,0.2202
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,blk,0.5,False,0.2954,,model only,0.2954
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,blk,1.5,False,0.0544,,model only,0.0544
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pra,9.5,False,0.8844,0.7848,book,0.8073
@@ -1097,15 +1097,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pra,17.5,False,0.3847,0.2982,est,0.3177
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pra,18.5,False,0.3257,0.2471,est,0.2649
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pra,19.5,False,0.2747,0.2209,book,0.233
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,6.5,False,0.9059,0.8616,est,0.8716
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,7.5,False,0.8549,0.7922,est,0.8063
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,8.5,False,0.7899,0.7086,est,0.727
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,9.5,False,0.7195,0.6239,est,0.6455
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,10.5,True,0.6387,0.5335,book,0.5573
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,11.5,False,0.5603,0.4518,est,0.4763
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,12.5,False,0.4801,0.374,est,0.398
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,13.5,False,0.4056,0.3062,est,0.3286
-401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,14.5,False,0.3399,0.2499,est,0.2702
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,7.5,False,0.8549,0.8008,est,0.813
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,8.5,False,0.7899,0.7195,est,0.7354
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,9.5,False,0.7195,0.6032,book,0.6295
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,10.5,False,0.6387,0.5467,est,0.5675
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,11.5,True,0.5603,0.465,book,0.4865
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,12.5,False,0.4801,0.3865,est,0.4077
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,13.5,False,0.4056,0.3176,est,0.3375
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,14.5,False,0.3399,0.2849,book,0.2973
+401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pr,15.5,False,0.2796,0.2094,est,0.2252
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pa,6.5,False,0.8745,0.8257,est,0.8367
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pa,7.5,False,0.8123,0.7463,est,0.7612
 401910171,DAL @ GSW,DAL,1628997,Caleb Martin,pa,8.5,False,0.7405,0.6598,est,0.678
@@ -1152,17 +1152,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,stl,2.5,False,0.1181,0.2179,book,0.1954
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,blk,0.5,False,0.4911,,model only,0.4911
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,blk,1.5,False,0.1526,,model only,0.1526
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,12.5,False,0.8248,0.7998,est,0.8055
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,13.5,False,0.775,0.7451,est,0.7518
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,14.5,False,0.7215,0.6713,book,0.6826
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,15.5,False,0.6658,0.6284,est,0.6368
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,16.5,False,0.604,0.5642,est,0.5732
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,17.5,True,0.5458,0.5049,book,0.5141
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,18.5,False,0.4867,0.4459,est,0.4551
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,12.5,False,0.8248,0.8004,est,0.8059
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,13.5,False,0.775,0.7458,est,0.7524
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,14.5,False,0.7215,0.6721,book,0.6833
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,15.5,False,0.6658,0.6292,est,0.6375
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,16.5,False,0.604,0.5651,est,0.5739
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,17.5,True,0.5458,0.5058,book,0.5148
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,18.5,False,0.4867,0.4468,est,0.4558
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,19.5,False,0.431,0.396,book,0.4039
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,20.5,False,0.3741,0.3366,est,0.3451
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,21.5,False,0.3249,0.29,est,0.2979
-401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,22.5,False,0.279,0.2472,est,0.2544
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,20.5,False,0.3741,0.3374,est,0.3457
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,21.5,False,0.3249,0.2908,est,0.2985
+401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pra,22.5,False,0.279,0.2479,est,0.2549
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,12.5,False,0.7526,0.7402,est,0.743
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,13.5,False,0.6928,0.6786,est,0.6818
 401910171,DAL @ GSW,DAL,905211175,Zaccharie Risacher,pr,14.5,False,0.6318,0.6164,est,0.6199
