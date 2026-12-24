@@ -1,25 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ LAL,Jamal Murray pra under 34.5 + Luka Doncic 1+ stl,2,0.5764,0.4078,2.45,2.57,2.41,-0.016,1.0,2.10-2.50
-DEN @ LAL,Nikola Jokic pra under 44.5 + Jake LaRavia 5+ pa,2,0.665,0.4713,2.12,2.23,2.09,-0.0165,1.0,1.85-2.10
-DEN @ LAL,Nikola Jokic pr under 35.5 + Jake LaRavia 5+ pa,2,0.6705,0.4766,2.1,2.2,2.06,-0.017,1.001,1.85-2.10
-DEN @ LAL,Jamal Murray pra under 34.5 + Jake LaRavia 5+ pa,2,0.6462,0.457,2.19,2.3,2.15,-0.0184,0.997,2.10-2.50
-DEN @ LAL,Nikola Jokic pr under 35.5 + Luka Doncic 1+ stl,2,0.5956,0.4235,2.36,2.48,2.32,-0.0187,0.999,2.10-2.50
-DEN @ LAL,Nikola Jokic pra under 44.5 + Ziaire Williams 5+ pra,2,0.6566,0.4711,2.12,2.23,2.08,-0.0209,0.999,1.85-2.10
-DEN @ LAL,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pa,2,0.7615,0.5613,1.78,1.87,1.72,-0.0327,1.0,1.65-1.85
-DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pa,2,0.7406,0.5481,1.82,1.92,1.76,-0.0332,1.0,1.65-1.85
-DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pr,2,0.7352,0.5463,1.83,1.92,1.77,-0.0343,1.0,1.65-1.85
-DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pra,2,0.7769,0.5833,1.71,1.8,1.65,-0.0376,1.0,1.50-1.65
-DEN @ LAL,Luka Doncic 1+ stl + Austin Reaves 4+ ast,2,0.6443,0.5731,1.74,1.83,1.58,-0.0964,0.998,1.50-1.65
-DEN @ LAL,Luka Doncic 1+ stl + Quentin Grimes 1+ 3pm,2,0.648,0.582,1.72,1.8,1.55,-0.0965,1.001,1.50-1.65
-DAL @ SAC,Caleb Martin 3pm under 1.5 + Domantas Sabonis 10+ reb,2,0.5465,0.391,2.56,2.69,2.49,-0.0283,0.997,2.10-2.50
-DAL @ SAC,Daniel Gafford 9+ ra + Domantas Sabonis 10+ reb,2,0.5322,0.3896,2.57,2.69,2.49,-0.0317,1.001,2.10-2.50
-DAL @ SAC,Daniel Gafford 7+ reb + Domantas Sabonis 10+ reb,2,0.5381,0.3964,2.52,2.65,2.44,-0.0323,1.001,2.10-2.50
-DAL @ SAC,Zaccharie Risacher 3pm under 1.5 + Domantas Sabonis 8+ reb,2,0.6046,0.4561,2.19,2.3,2.1,-0.0431,0.999,1.85-2.10
-DAL @ SAC,Domantas Sabonis 12+ reb + Daniel Gafford 10+ pr,2,0.608,0.4639,2.16,2.26,2.06,-0.0449,1.0,1.85-2.10
-DAL @ SAC,Domantas Sabonis 16+ ra + De'Andre Hunter 1+ 3pm,2,0.5949,0.4553,2.2,2.31,2.1,-0.0449,1.002,1.85-2.10
+DEN @ LAL,Nikola Jokic pts under 23.5 + Quentin Grimes 10+ pra,2,0.5936,0.4156,2.41,2.53,2.45,0.0177,0.997,2.10-2.50
+DEN @ LAL,Collin Sexton 8+ pts + Quentin Grimes 10+ pra,2,0.4159,0.4382,2.28,2.4,2.31,0.0128,1.009,2.10-2.50
+DEN @ LAL,Jamal Murray pts under 23.5 + Quentin Grimes 10+ pra,2,0.6152,0.4287,2.33,2.45,2.35,0.0076,1.0,2.10-2.50
+DEN @ LAL,Collin Sexton 8+ pts + Ziaire Williams 5+ pra,2,0.4203,0.4729,2.11,2.22,2.09,-0.012,1.005,1.85-2.10
+DEN @ LAL,Nikola Jokic pr under 35.5 + Jake LaRavia 5+ pa,2,0.6705,0.474,2.11,2.22,2.08,-0.0152,1.001,1.85-2.10
+DEN @ LAL,Jamal Murray pts under 23.5 + DeMar DeRozan 5+ pra,2,0.6427,0.4807,2.08,2.18,2.04,-0.017,0.998,1.85-2.10
+DEN @ LAL,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pa,2,0.7615,0.5582,1.79,1.88,1.74,-0.0309,1.0,1.65-1.85
+DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pa,2,0.7406,0.5497,1.82,1.91,1.76,-0.0341,1.0,1.65-1.85
+DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pr,2,0.7352,0.5471,1.83,1.92,1.76,-0.0348,1.0,1.65-1.85
+DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pra,2,0.7769,0.5838,1.71,1.8,1.65,-0.0378,1.0,1.50-1.65
+DEN @ LAL,Quentin Grimes 10+ pra + Luka Doncic 1+ stl,2,0.7091,0.5923,1.69,1.77,1.56,-0.0745,1.002,1.50-1.65
+DEN @ LAL,Quentin Grimes 10+ pra + Austin Reaves 4+ ast,2,0.7086,0.6006,1.66,1.75,1.54,-0.078,1.003,1.50-1.65
+DAL @ SAC,Morez Johnson Jr. pts under 11.5 + De'Andre Hunter 10+ pts,2,0.5136,0.4032,2.48,2.6,2.47,-0.0046,0.996,2.10-2.50
+DAL @ SAC,Morez Johnson Jr. pts under 11.5 + Daniel Gafford 15+ pr,2,0.522,0.4031,2.48,2.6,2.46,-0.0063,0.989,2.10-2.50
+DAL @ SAC,Morez Johnson Jr. pts under 11.5 + Domantas Sabonis 8+ reb,2,0.5589,0.4381,2.28,2.4,2.27,-0.0067,0.993,2.10-2.50
+DAL @ SAC,Morez Johnson Jr. pts under 11.5 + De'Andre Hunter 10+ pr,2,0.5975,0.4771,2.1,2.2,2.08,-0.0088,0.997,1.85-2.10
+DAL @ SAC,Morez Johnson Jr. pts under 11.5 + Caleb Martin 5+ pr,2,0.6009,0.4848,2.06,2.17,2.04,-0.0123,0.997,1.85-2.10
+DAL @ SAC,Daniel Gafford 12+ pts + De'Andre Hunter 10+ pr,2,0.587,0.4802,2.08,2.19,2.02,-0.0288,1.0,1.85-2.10
 DAL @ SAC,Caleb Martin 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.6648,0.515,1.94,2.04,1.84,-0.052,0.999,1.65-1.85
 DAL @ SAC,Daniel Gafford 9+ ra + De'Andre Hunter 10+ pr,2,0.6461,0.5123,1.95,2.05,1.84,-0.057,1.001,1.65-1.85
-DAL @ SAC,Domantas Sabonis 10+ reb + De'Andre Hunter 10+ pts,2,0.6541,0.5188,1.93,2.02,1.82,-0.0574,1.003,1.65-1.85
+DAL @ SAC,Daniel Gafford 7+ reb + De'Andre Hunter 10+ pr,2,0.6526,0.5206,1.92,2.02,1.81,-0.0587,1.0,1.65-1.85
+DAL @ SAC,Domantas Sabonis 8+ reb + De'Andre Hunter 10+ pts + Caleb Martin 5+ pr,3,0.7192,0.5728,1.75,1.83,1.53,-0.1223,1.003,1.50-1.65
+DAL @ SAC,Domantas Sabonis 8+ reb + De'Andre Hunter 10+ pts + Daniel Gafford 4+ reb,3,0.6959,0.5541,1.8,1.89,1.58,-0.1227,1.002,1.50-1.65
+DAL @ SAC,Domantas Sabonis 8+ reb + De'Andre Hunter 10+ pts + Daniel Gafford 10+ pr,3,0.7232,0.5766,1.73,1.82,1.52,-0.1241,1.001,1.50-1.65
 GSW @ LAC,Brook Lopez 17+ pra + Brandin Podziemski 20+ pra,2,0.5084,0.4095,2.44,2.56,2.31,-0.0526,1.01,2.10-2.50
 GSW @ LAC,Brook Lopez 11+ pts + Brandin Podziemski 20+ pra,2,0.4886,0.3974,2.52,2.64,2.38,-0.0543,1.01,2.10-2.50
 GSW @ LAC,Brook Lopez 17+ pra + Brandin Podziemski 15+ pa,2,0.5179,0.413,2.42,2.54,2.29,-0.0551,1.004,2.10-2.50
