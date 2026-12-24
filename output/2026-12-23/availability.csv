@@ -110,28 +110,28 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910175,BOS,905142621,Chris Cenac Jr.,,,1.0,,,
 401910175,BOS,201144,Mike Conley,,,1.0,,,
 401910175,BOS,1630568,Luka Garza,,,1.0,,,
-401910175,BOS,202331,Paul George,,,1.0,,,
+401910175,BOS,202331,Paul George,Starting,,1.0,,,1.0
 401910175,BOS,1642864,Hugo Gonzalez,,,1.0,,,
 401910175,BOS,1631199,Ron Harper Jr.,,,1.0,,,
 401910175,BOS,1630573,Sam Hauser,,,1.0,,,
 401910175,BOS,905106283,Dillon Mitchell,Available,GLeague-Two-Way,1.0,,,
 401910175,BOS,1630202,Payton Pritchard,,,1.0,,,
-401910175,BOS,1629674,Neemias Queta,Available,,1.0,,,
+401910175,BOS,1629674,Neemias Queta,Starting,,1.0,,,1.0
 401910175,BOS,1629011,Mitchell Robinson,,,1.0,,,
 401910175,BOS,1631248,Baylor Scheierman,,,1.0,,,
-401910175,BOS,1628369,Jayson Tatum,,,1.0,,,
-401910175,BOS,1641775,Jordan Walsh,,,1.0,,,
-401910175,BOS,1628401,Derrick White,,,1.0,,,
+401910175,BOS,1628369,Jayson Tatum,Starting,,1.0,,,1.0
+401910175,BOS,1641775,Jordan Walsh,Starting,,1.0,,,1.0
+401910175,BOS,1628401,Derrick White,Starting,,1.0,,,1.0
 401910175,BOS,1642873,Amari Williams,Out,,0.0,"Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",,
-401910175,POR,1630166,Deni Avdija,,,1.0,,,
-401910175,POR,1641739,Toumani Camara,,,1.0,,,
+401910175,POR,1630166,Deni Avdija,Starting,,1.0,,,1.0
+401910175,POR,1641739,Toumani Camara,Starting,,1.0,,,1.0
 401910175,POR,904592435,Branden Carlson,,,1.0,,,
 401910175,POR,1631321,Sidy Cissoko,,,1.0,,,
-401910175,POR,1642270,Donovan Clingan,,,1.0,,,
+401910175,POR,1642270,Donovan Clingan,Starting,,1.0,,,1.0
 401910175,POR,1642905,Yang Hansen,,,1.0,,,
-401910175,POR,1630703,Scoot Henderson,,,1.0,,,
+401910175,POR,1630703,Scoot Henderson,Starting,,1.0,,,1.0
 401910175,POR,201950,Jrue Holiday,,,1.0,,,
-401910175,POR,1643257,Jayson Kent,,,1.0,,,
+401910175,POR,1643257,Jayson Kent,Starting,,1.0,,,1.0
 401910175,POR,1630249,Vit Krejci,Out,Injury/Illness-LeftAnkleFracture,0.0,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,
 401910175,POR,203081,Damian Lillard,Out,,0.0,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,
 401910175,POR,1629630,Ja Morant,Out,Injury/Illness-NasalFracture,0.0,Morant (nose) is out for Wednesday's game against the Celtics.,,
@@ -246,39 +246,39 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910178,UTA,1641729,Brice Sensabaugh,,,1.0,,,
 401910178,UTA,1630560,Cam Thomas,,,1.0,,,
 401910179,PHI,1631230,Dominick Barlow,,,1.0,,,
-401910179,PHI,1641737,Adem Bona,,,1.0,,,
-401910179,PHI,1627759,Jaylen Brown,,,1.0,,,
+401910179,PHI,1641737,Adem Bona,Starting,,1.0,,,1.0
+401910179,PHI,1627759,Jaylen Brown,Starting,,1.0,,,1.0
 401910179,PHI,203484,Kentavious Caldwell-Pope,,,1.0,,,
-401910179,PHI,1642845,VJ Edgecombe,,,1.0,,,
+401910179,PHI,1642845,VJ Edgecombe,Starting,,1.0,,,1.0
 401910179,PHI,1642348,Justin Edwards,,,1.0,,,
 401910179,PHI,203954,Joel Embiid,Out,,0.0,"Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",,
 401910179,PHI,1629605,Tacko Fall,,,1.0,,,
 401910179,PHI,1630574,Ariel Hukporti,Out,Injury/Illness-RightAchillesTendon,0.0,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,
 401910179,PHI,2544,LeBron James,Out,,0.0,James (back) won't play in Wednesday's game against the Rockets.,,
 401910179,PHI,904433144,Caleb Love,,,1.0,,,
-401910179,PHI,1630178,Tyrese Maxey,,,1.0,,,
+401910179,PHI,1630178,Tyrese Maxey,Starting,,1.0,,,1.0
 401910179,PHI,904873090,Labaron Philon Jr.,,,1.0,,,
 401910179,PHI,1641712,Rayan Rupert,Available,PersonalReasons,1.0,,,
 401910179,PHI,1629014,Anfernee Simons,,,1.0,,,
-401910179,PHI,1629731,Dean Wade,,,1.0,,,
+401910179,PHI,1629731,Dean Wade,Starting,,1.0,,,1.0
 401910179,PHI,1631133,Jabari Walker,,,1.0,,,
 401910179,HOU,203500,Steven Adams,,,1.0,,,
 401910179,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
 401910179,HOU,203991,Clint Capela,,,1.0,,,
 401910179,HOU,904683860,Quadir Copeland,,,1.0,,,
 401910179,HOU,1642384,Isaiah Crawford,,,1.0,,,
-401910179,HOU,201142,Kevin Durant,,,1.0,,,
+401910179,HOU,201142,Kevin Durant,Starting,,1.0,,,1.0
 401910179,HOU,1631106,Tari Eason,Available,,1.0,,,
 401910179,HOU,1641763,Julian Phillips,,,1.0,,,
-401910179,HOU,1630578,Alperen Sengun,,,1.0,,,
+401910179,HOU,1630578,Alperen Sengun,Starting,,1.0,,,1.0
 401910179,HOU,1642263,Reed Sheppard,,,1.0,,,
-401910179,HOU,203935,Marcus Smart,Available,Injury/Illness-LowBackTightness,1.0,,,
+401910179,HOU,203935,Marcus Smart,Starting,Injury/Illness-LowBackTightness,1.0,,,1.0
 401910179,HOU,1631095,Jabari Smith Jr.,Out,Injury/Illness-RightAnkleSprain,0.0,"Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",,
 401910179,HOU,1630256,Jae'Sean Tate,,,1.0,,,
-401910179,HOU,1641708,Amen Thompson,,,1.0,,,
+401910179,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
 401910179,HOU,905105837,Bruce Thornton,,,1.0,,,
 401910179,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
-401910179,HOU,1627832,Fred VanVleet,,,1.0,,,
+401910179,HOU,1627832,Fred VanVleet,Starting,,1.0,,,1.0
 401910180,MEM,905041935,Cameron Boozer,,,1.0,,,
 401910180,MEM,1642907,Cedric Coward,Questionable,Injury/Illness-NeckSoreness,0.55,Coward (neck) is questionable for Wednesday's game against the Raptors.,,
 401910180,MEM,1641744,Zach Edey,,,1.0,,,
@@ -316,7 +316,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910180,TOR,1642347,Jamal Shead,,,1.0,,,
 401910180,TOR,1641869,Malachi Smith,,,1.0,,,
 401910180,TOR,1642266,Ja'Kobe Walter,,,1.0,,,
-401910181,MIL,905164559,Nate Ament,Questionable,Injury/Illness-LumbarSpineSpasm,0.55,Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.,,
+401910181,MIL,905164559,Nate Ament,Out,Injury/Illness-LumbarSpineSpasm,0.0,Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.,,
 401910181,MIL,905082206,Brayden Burries,,,1.0,,,
 401910181,MIL,1631172,Ousmane Dieng,,,1.0,,,
 401910181,MIL,1631260,AJ Green,,,1.0,,,
@@ -343,7 +343,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910181,MIN,1630162,Anthony Edwards,Out,,0.0,Edwards (knee) has been ruled out for Monday's game against the Suns.,,
 401910181,MIN,905061585,Isaiah Evans,Available,GLeague-OnAssignment,1.0,,,
 401910181,MIN,203497,Rudy Gobert,,,1.0,,,
-401910181,MIN,1630538,Bones Hyland,Questionable,Injury/Illness-RightAnkleSprain,0.55,Hyland (ankle) is questionable for Wednesday's game in Milwaukee.,,
+401910181,MIN,1630538,Bones Hyland,Available,Injury/Illness-RightAnkleSprain,1.0,Hyland (ankle) is questionable for Wednesday's game in Milwaukee.,,
 401910181,MIN,1630228,Jonathan Kuminga,,,1.0,,,
 401910181,MIN,1626168,Trey Lyles,,,1.0,,,
 401910181,MIN,1630183,Jaden McDaniels,,,1.0,,,
