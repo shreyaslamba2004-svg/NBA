@@ -33,18 +33,18 @@ OKC @ NOP,Shai Gilgeous-Alexander 4+ ast + Jared McCain 15+ pr,2,0.7083,0.5809,1
 OKC @ NOP,Shai Gilgeous-Alexander 4+ ast + Saddiq Bey 10+ pa,2,0.7395,0.61,1.64,1.72,1.52,-0.0726,0.999,1.50-1.65
 OKC @ NOP,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Kenrich Williams 1+ 3pm,3,0.6804,0.4998,2.0,2.1,1.8,-0.0985,1.003,1.65-1.85
 OKC @ NOP,Shai Gilgeous-Alexander 4+ ast + Bennett Stirtz 10+ pra + Saddiq Bey 1+ 3pm,3,0.699,0.5243,1.91,2.0,1.71,-0.1031,1.004,1.65-1.85
-IND @ PHX,Andrew Nembhard 25+ pra + Aaron Nesmith 10+ pts,2,0.5666,0.4112,2.43,2.55,2.4,-0.013,1.013,2.10-2.50
-IND @ PHX,Aaron Nesmith 21+ pra + Andrew Nembhard 20+ pra,2,0.5507,0.4041,2.47,2.6,2.43,-0.018,1.016,2.10-2.50
-IND @ PHX,Andrew Nembhard 22+ pa + Aaron Nesmith 10+ pts,2,0.564,0.4089,2.45,2.57,2.4,-0.0186,1.015,2.10-2.50
-IND @ PHX,Andrew Nembhard 25+ pra + Aaron Nesmith 10+ pr,2,0.6334,0.4824,2.07,2.18,2.0,-0.0376,1.004,1.85-2.10
-IND @ PHX,Jordan Goodwin ast under 3.5 + Aaron Nesmith 15+ pra,2,0.62,0.4639,2.16,2.26,2.07,-0.0411,0.999,1.85-2.10
-IND @ PHX,Devin Booker 5+ ast + Obi Toppin 10+ pra,2,0.6041,0.4603,2.17,2.28,2.08,-0.0411,1.005,1.85-2.10
-IND @ PHX,Jordan Goodwin ast under 3.5 + Aaron Nesmith 10+ pr,2,0.6682,0.5181,1.93,2.03,1.83,-0.0529,0.999,1.65-1.85
-IND @ PHX,Devin Booker 5+ ast + Aaron Nesmith 10+ pr,2,0.6553,0.5157,1.94,2.04,1.83,-0.0546,1.001,1.65-1.85
-IND @ PHX,Andrew Nembhard 6+ ast + Oso Ighodaro 10+ pra,2,0.6896,0.6015,1.66,1.75,1.51,-0.09,0.999,1.50-1.65
-IND @ PHX,Aaron Nesmith 10+ pts + Obi Toppin 10+ pra + Andrew Nembhard 1+ 3pm,3,0.6562,0.4885,2.05,2.15,1.84,-0.1007,1.004,1.65-1.85
-IND @ PHX,Andrew Nembhard 6+ ast + Aaron Nesmith 10+ pr + Oso Ighodaro 10+ pra,3,0.662,0.5365,1.86,1.96,1.63,-0.1269,1.003,1.50-1.65
-IND @ PHX,Andrew Nembhard 6+ ast + Aaron Nesmith 10+ pra + Oso Ighodaro 10+ pra,3,0.6788,0.5553,1.8,1.89,1.56,-0.1319,1.0,1.50-1.65
+IND @ PHX,IND +1.5 + Andrew Nembhard 20+ pra,2,0.417,0.3936,2.54,2.67,2.49,-0.0215,1.054,2.10-2.50
+IND @ PHX,Devin Booker 9+ ra + Aaron Nesmith 15+ pra,2,0.5267,0.3896,2.57,2.7,2.49,-0.0285,1.005,2.10-2.50
+IND @ PHX,Devin Booker 9+ ra + Oso Ighodaro 10+ pra,2,0.5284,0.3968,2.52,2.65,2.45,-0.0296,1.009,2.10-2.50
+IND @ PHX,Devin Booker 5+ ast + Aaron Nesmith 15+ pra,2,0.5837,0.4591,2.18,2.29,2.07,-0.0482,1.008,1.85-2.10
+IND @ PHX,Jordan Goodwin ast under 3.5 + Aaron Nesmith 15+ pra,2,0.5961,0.459,2.18,2.29,2.07,-0.0512,0.998,1.85-2.10
+IND @ PHX,Devin Booker 5+ ast + Oso Ighodaro 10+ pra,2,0.5829,0.4655,2.15,2.26,2.03,-0.0535,1.007,1.85-2.10
+IND @ PHX,Jordan Goodwin ast under 3.5 + Aaron Nesmith 10+ pr,2,0.6624,0.5174,1.93,2.03,1.83,-0.0542,0.999,1.65-1.85
+IND @ PHX,Devin Booker 5+ ast + Aaron Nesmith 10+ pr,2,0.6459,0.5154,1.94,2.04,1.83,-0.0551,1.005,1.65-1.85
+IND @ PHX,Aaron Nesmith 15+ pra + Andrew Nembhard 20+ pra,2,0.6808,0.5956,1.68,1.76,1.54,-0.0818,1.009,1.50-1.65
+IND @ PHX,Aaron Nesmith 15+ pra + Andrew Nembhard 6+ ast,2,0.679,0.5914,1.69,1.78,1.54,-0.0877,1.001,1.50-1.65
+IND @ PHX,Andrew Nembhard 6+ ast + Obi Toppin 10+ pra,2,0.6593,0.5876,1.7,1.79,1.55,-0.0893,1.007,1.50-1.65
+IND @ PHX,Aaron Nesmith 15+ pra + Andrew Nembhard 20+ pra + Oso Ighodaro 10+ pra,3,0.5795,0.4788,2.09,2.19,1.84,-0.1193,1.018,1.65-1.85
 DEN @ LAL,Jamal Murray pr under 27.5 + Quentin Grimes 10+ pra,2,0.6153,0.4143,2.41,2.53,2.41,-0.002,0.998,2.10-2.50
 DEN @ LAL,Nikola Jokic pr under 34.5 + Quentin Grimes 10+ pra,2,0.6191,0.4227,2.37,2.48,2.35,-0.0088,0.997,2.10-2.50
 DEN @ LAL,Nikola Jokic pra under 43.5 + Quentin Grimes 10+ pra,2,0.6187,0.4226,2.37,2.48,2.35,-0.0091,0.996,2.10-2.50
