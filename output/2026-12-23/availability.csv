@@ -74,14 +74,14 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910186,LAC,203078,Bradley Beal,Out,,0.0,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,
 401910186,LAC,1642353,Cam Christie,,,1.0,,,
 401910186,LAC,1641711,Gradey Dick,,,1.0,,,
-401910186,LAC,1629636,Darius Garland,,,1.0,,,
-401910186,LAC,203932,Aaron Gordon,,,1.0,,,
-401910186,LAC,1627742,Brandon Ingram,,,1.0,,,
+401910186,LAC,1629636,Darius Garland,Starting,,1.0,,,1.0
+401910186,LAC,203932,Aaron Gordon,Starting,,1.0,,,1.0
+401910186,LAC,1627742,Brandon Ingram,Starting,,1.0,,,1.0
 401910186,LAC,1630543,Isaiah Jackson,Out,Injury/Illness-Illness,0.0,"Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",,
 401910186,LAC,201572,Brook Lopez,,,1.0,,,
 401910186,LAC,905105832,Nick Martinelli,,,1.0,,,
-401910186,LAC,1641757,Baba Miller,,,1.0,,,
-401910186,LAC,905108024,Yanic Konan Niederhauser,,,1.0,,,
+401910186,LAC,1641757,Baba Miller,Starting,,1.0,,,1.0
+401910186,LAC,905108024,Yanic Konan Niederhauser,Starting,,1.0,,,1.0
 401910186,LAC,1630192,Zeke Nnaji,,,1.0,,,
 401910186,LAC,1629618,Jalen Pickett,,,1.0,,,
 401910186,LAC,1642920,Kobe Sanders,,,1.0,,,
@@ -90,18 +90,18 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910186,GSW,1629646,Charles Bassey,Available,Injury/Illness-Illness,1.0,Bassey (illness) is probable for Wednesday's game against the Clippers.,,
 401910186,GSW,202710,Jimmy Butler III,Out,,0.0,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,
 401910186,GSW,1643018,LJ Cryer,,,1.0,,,
-401910186,GSW,201939,Stephen Curry,Available,,1.0,Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.,,
-401910186,GSW,203110,Draymond Green,Available,,1.0,Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers,,
+401910186,GSW,201939,Stephen Curry,Starting,,1.0,Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.,,1.0
+401910186,GSW,203110,Draymond Green,Starting,,1.0,Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers,,1.0
 401910186,GSW,201143,Al Horford,,,1.0,,,
 401910186,GSW,904703396,Graham Ike,,,1.0,,,
-401910186,GSW,905175737,Yaxel Lendeborg,,,1.0,,,
+401910186,GSW,905175737,Yaxel Lendeborg,Starting,,1.0,,,1.0
 401910186,GSW,1642502,Malevy Leons,,,1.0,,,
 401910186,GSW,1629001,De'Anthony Melton,Out,,0.0,Melton (left knee injury management) is out for Wednesday's game against the Clippers.,,
 401910186,GSW,1630541,Moses Moody,Out,,0.0,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,
 401910186,GSW,1627777,Georges Niang,,,1.0,,,
 401910186,GSW,1627780,Gary Payton II,,,1.0,,,
-401910186,GSW,1641764,Brandin Podziemski,,,1.0,,,
+401910186,GSW,1641764,Brandin Podziemski,Starting,,1.0,,,1.0
 401910186,GSW,204001,Kristaps Porzingis,Out,NotWithTeam,0.0,Porzingis announced on his social media that he's stepping away from basketball.,,
 401910186,GSW,1642954,Will Richard,,,1.0,,,
-401910186,GSW,1630611,Gui Santos,,,1.0,,,
+401910186,GSW,1630611,Gui Santos,Starting,,1.0,,,1.0
 401910186,GSW,1630314,Brandon Williams,,,1.0,,,
