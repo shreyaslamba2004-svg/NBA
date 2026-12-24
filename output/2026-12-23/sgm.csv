@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ PHX,Devin Booker 5+ ast + Miles Bridges 15+ pa,2,0.5869,0.4401,2.27,2.39,2.21,-0.0283,1.005,2.10-2.50
-IND @ PHX,Devin Booker 5+ ast + Aaron Nesmith 15+ pra,2,0.6049,0.4544,2.2,2.31,2.13,-0.0302,1.004,2.10-2.50
-IND @ PHX,Devin Booker 5+ ast + Miles Bridges 4+ reb,2,0.6442,0.4847,2.06,2.17,2.0,-0.0329,1.001,1.85-2.10
-IND @ PHX,Obi Toppin 10+ pts + Aaron Nesmith 15+ pra,2,0.4334,0.3929,2.54,2.67,2.46,-0.0329,1.009,2.10-2.50
-IND @ PHX,Devin Booker 5+ ast + Miles Bridges 10+ pts,2,0.6501,0.4931,2.03,2.13,1.96,-0.0333,1.004,1.85-2.10
-IND @ PHX,Devin Booker 5+ ast + Jordan Goodwin 5+ pa,2,0.6826,0.5211,1.92,2.01,1.85,-0.0364,1.002,1.65-1.85
-IND @ PHX,Devin Booker 5+ ast + Ryan Dunn 5+ pra,2,0.67,0.5099,1.96,2.06,1.89,-0.037,1.001,1.85-2.10
-IND @ PHX,Miles Bridges 9+ ra + Jordan Goodwin 5+ pa,2,0.6337,0.5106,1.96,2.06,1.84,-0.0619,1.002,1.65-1.85
-IND @ PHX,Aaron Nesmith 15+ pra + Andrew Nembhard 20+ pra,2,0.6729,0.5941,1.68,1.77,1.54,-0.0867,1.007,1.50-1.65
-IND @ PHX,Miles Bridges 15+ pa + Aaron Nesmith 15+ pra,2,0.6822,0.5939,1.68,1.77,1.54,-0.0881,1.001,1.50-1.65
-IND @ PHX,Andrew Nembhard 20+ pra + Obi Toppin 10+ pra,2,0.6583,0.5887,1.7,1.78,1.55,-0.0895,1.008,1.50-1.65
-IND @ PHX,Aaron Nesmith 15+ pra + Miles Bridges 10+ pts + Andrew Nembhard 20+ pra,3,0.6079,0.5062,1.98,2.07,1.72,-0.1292,1.009,1.65-1.85
 DEN @ LAL,Jamal Murray pra under 34.5 + Luka Doncic 1+ stl,2,0.5764,0.4078,2.45,2.57,2.41,-0.016,1.0,2.10-2.50
 DEN @ LAL,Nikola Jokic pra under 44.5 + Jake LaRavia 5+ pa,2,0.665,0.4713,2.12,2.23,2.09,-0.0165,1.0,1.85-2.10
 DEN @ LAL,Nikola Jokic pr under 35.5 + Jake LaRavia 5+ pa,2,0.6705,0.4766,2.1,2.2,2.06,-0.017,1.001,1.85-2.10
@@ -23,27 +11,24 @@ DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pr,2,0.7352,0.5463,1
 DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pra,2,0.7769,0.5833,1.71,1.8,1.65,-0.0376,1.0,1.50-1.65
 DEN @ LAL,Luka Doncic 1+ stl + Austin Reaves 4+ ast,2,0.6443,0.5731,1.74,1.83,1.58,-0.0964,0.998,1.50-1.65
 DEN @ LAL,Luka Doncic 1+ stl + Quentin Grimes 1+ 3pm,2,0.648,0.582,1.72,1.8,1.55,-0.0965,1.001,1.50-1.65
-DAL @ SAC,Domantas Sabonis 12+ reb + Daniel Gafford 15+ pr,2,0.5322,0.3929,2.55,2.67,2.47,-0.0289,1.007,2.10-2.50
-DAL @ SAC,Domantas Sabonis 16+ ra + Daniel Gafford 15+ pr,2,0.5557,0.4106,2.44,2.56,2.36,-0.0321,1.004,2.10-2.50
-DAL @ SAC,Domantas Sabonis 16+ ra + De'Andre Hunter 10+ pts,2,0.5436,0.4108,2.43,2.56,2.34,-0.0379,1.005,2.10-2.50
-DAL @ SAC,Daniel Gafford 9+ ra + Domantas Sabonis 8+ reb,2,0.6077,0.4673,2.14,2.25,2.04,-0.0462,1.002,1.85-2.10
-DAL @ SAC,Domantas Sabonis 12+ reb + De'Andre Hunter 10+ pr,2,0.6004,0.4604,2.17,2.28,2.07,-0.0463,1.001,1.85-2.10
-DAL @ SAC,Domantas Sabonis 16+ ra + Daniel Gafford 4+ reb,2,0.6128,0.4713,2.12,2.23,2.02,-0.0467,1.002,1.85-2.10
-DAL @ SAC,Caleb Martin 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.6648,0.5161,1.94,2.03,1.84,-0.0527,0.999,1.65-1.85
-DAL @ SAC,Daniel Gafford 9+ ra + Caleb Martin 5+ pr,2,0.6495,0.5141,1.95,2.04,1.83,-0.0572,1.0,1.65-1.85
-DAL @ SAC,Daniel Gafford 7+ reb + De'Andre Hunter 10+ pr,2,0.6526,0.5201,1.92,2.02,1.8,-0.0622,1.0,1.65-1.85
-DAL @ SAC,Domantas Sabonis 8+ reb + De'Andre Hunter 10+ pts + Daniel Gafford 4+ reb,3,0.6959,0.5532,1.81,1.9,1.59,-0.1223,1.002,1.50-1.65
-DAL @ SAC,Domantas Sabonis 8+ reb + De'Andre Hunter 10+ pts + Caleb Martin 5+ pr,3,0.7192,0.5751,1.74,1.83,1.52,-0.1234,1.003,1.50-1.65
-DAL @ SAC,Domantas Sabonis 8+ reb + De'Andre Hunter 10+ pts + Daniel Gafford 10+ pr,3,0.7232,0.5789,1.73,1.81,1.51,-0.1253,1.001,1.50-1.65
-GSW @ LAC,Darius Garland 10+ ra + Max Strus 1+ 3pm,2,0.5231,0.4195,2.38,2.5,2.25,-0.0541,1.007,2.10-2.50
-GSW @ LAC,Brook Lopez 17+ pra + Brandin Podziemski 20+ pra,2,0.5084,0.4111,2.43,2.55,2.3,-0.0556,1.01,2.10-2.50
-GSW @ LAC,Brook Lopez 17+ pra + Brandin Podziemski 15+ pa,2,0.5179,0.4128,2.42,2.54,2.28,-0.0568,1.004,2.10-2.50
-GSW @ LAC,Darius Garland 10+ ra + Brandin Podziemski 10+ pa,2,0.5587,0.4479,2.23,2.34,2.1,-0.0594,1.001,1.85-2.10
-GSW @ LAC,Brook Lopez 17+ pra + Darius Garland 10+ pts,2,0.5923,0.4795,2.09,2.19,1.96,-0.0616,1.004,1.85-2.10
-GSW @ LAC,Brook Lopez 17+ pra + Darius Garland 1+ 3pm,2,0.5854,0.4701,2.13,2.23,2.0,-0.0616,1.001,1.85-2.10
-GSW @ LAC,Kobe Sanders 3pm under 1.5 + Gui Santos 5+ pa,2,0.6248,0.5067,1.97,2.07,1.84,-0.0661,1.0,1.65-1.85
-GSW @ LAC,Darius Garland 7+ ast + Gui Santos 5+ pa,2,0.6129,0.5225,1.91,2.01,1.77,-0.0777,1.001,1.65-1.85
-GSW @ LAC,Brandin Podziemski 4+ ast + Darius Garland 1+ 3pm,2,0.5966,0.5094,1.96,2.06,1.81,-0.079,1.0,1.65-1.85
-GSW @ LAC,Brandin Podziemski 15+ pa + Brook Lopez 1+ 3pm,2,0.6635,0.593,1.69,1.77,1.53,-0.0938,1.003,1.50-1.65
-GSW @ LAC,Brook Lopez 1+ 3pm + Brandin Podziemski 20+ pra,2,0.6479,0.5875,1.7,1.79,1.54,-0.0974,1.003,1.50-1.65
-GSW @ LAC,Brandin Podziemski 15+ pa + Brook Lopez 1+ 3pm + Gui Santos 5+ pa,3,0.6334,0.541,1.85,1.94,1.59,-0.1387,1.006,1.50-1.65
+DAL @ SAC,Caleb Martin 3pm under 1.5 + Domantas Sabonis 10+ reb,2,0.5465,0.391,2.56,2.69,2.49,-0.0283,0.997,2.10-2.50
+DAL @ SAC,Daniel Gafford 9+ ra + Domantas Sabonis 10+ reb,2,0.5322,0.3896,2.57,2.69,2.49,-0.0317,1.001,2.10-2.50
+DAL @ SAC,Daniel Gafford 7+ reb + Domantas Sabonis 10+ reb,2,0.5381,0.3964,2.52,2.65,2.44,-0.0323,1.001,2.10-2.50
+DAL @ SAC,Zaccharie Risacher 3pm under 1.5 + Domantas Sabonis 8+ reb,2,0.6046,0.4561,2.19,2.3,2.1,-0.0431,0.999,1.85-2.10
+DAL @ SAC,Domantas Sabonis 12+ reb + Daniel Gafford 10+ pr,2,0.608,0.4639,2.16,2.26,2.06,-0.0449,1.0,1.85-2.10
+DAL @ SAC,Domantas Sabonis 16+ ra + De'Andre Hunter 1+ 3pm,2,0.5949,0.4553,2.2,2.31,2.1,-0.0449,1.002,1.85-2.10
+DAL @ SAC,Caleb Martin 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.6648,0.515,1.94,2.04,1.84,-0.052,0.999,1.65-1.85
+DAL @ SAC,Daniel Gafford 9+ ra + De'Andre Hunter 10+ pr,2,0.6461,0.5123,1.95,2.05,1.84,-0.057,1.001,1.65-1.85
+DAL @ SAC,Domantas Sabonis 10+ reb + De'Andre Hunter 10+ pts,2,0.6541,0.5188,1.93,2.02,1.82,-0.0574,1.003,1.65-1.85
+GSW @ LAC,Brook Lopez 17+ pra + Brandin Podziemski 20+ pra,2,0.5084,0.4095,2.44,2.56,2.31,-0.0526,1.01,2.10-2.50
+GSW @ LAC,Brook Lopez 11+ pts + Brandin Podziemski 20+ pra,2,0.4886,0.3974,2.52,2.64,2.38,-0.0543,1.01,2.10-2.50
+GSW @ LAC,Brook Lopez 17+ pra + Brandin Podziemski 15+ pa,2,0.5179,0.413,2.42,2.54,2.29,-0.0551,1.004,2.10-2.50
+GSW @ LAC,Brook Lopez 17+ pra + Darius Garland 10+ pts,2,0.5923,0.4788,2.09,2.19,1.96,-0.0594,1.004,1.85-2.10
+GSW @ LAC,Brook Lopez 11+ pts + Darius Garland 10+ pts,2,0.5695,0.4648,2.15,2.26,2.02,-0.0607,1.004,1.85-2.10
+GSW @ LAC,Brook Lopez 11+ pts + Darius Garland 1+ 3pm,2,0.5638,0.4586,2.18,2.29,2.05,-0.0608,1.003,1.85-2.10
+GSW @ LAC,Yaxel Lendeborg 4+ ast + Darius Garland 10+ pts,2,0.5992,0.5069,1.97,2.07,1.82,-0.0751,1.002,1.65-1.85
+GSW @ LAC,Yaxel Lendeborg 4+ ast + Gui Santos 5+ pa,2,0.6117,0.5176,1.93,2.03,1.79,-0.0752,1.002,1.65-1.85
+GSW @ LAC,Yaxel Lendeborg 4+ ast + Darius Garland 1+ 3pm,2,0.5928,0.4998,2.0,2.1,1.85,-0.0757,1.0,1.65-1.85
+GSW @ LAC,Brandin Podziemski 15+ pa + Brook Lopez 1+ 3pm,2,0.6635,0.5915,1.69,1.78,1.53,-0.0931,1.003,1.50-1.65
+GSW @ LAC,Brook Lopez 1+ 3pm + Brandin Podziemski 20+ pra,2,0.6479,0.5835,1.71,1.8,1.55,-0.0955,1.003,1.50-1.65
+GSW @ LAC,Brandin Podziemski 15+ pa + Brook Lopez 1+ 3pm + Gui Santos 5+ pa,3,0.6334,0.5382,1.86,1.95,1.6,-0.1374,1.006,1.50-1.65
