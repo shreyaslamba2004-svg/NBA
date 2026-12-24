@@ -1,13 +1,11 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-GSW @ LAC,Aaron Gordon pts under 13.5 + Brook Lopez 10+ pra,2,0.6197,0.4398,2.27,2.39,2.29,0.0051,0.997,2.10-2.50
-GSW @ LAC,Stephen Curry pts under 26.5 + Brook Lopez 10+ pra,2,0.5738,0.4321,2.31,2.43,2.31,-0.0038,1.0,2.10-2.50
-GSW @ LAC,Draymond Green ast under 6.5 + Brook Lopez 10+ pra,2,0.6929,0.473,2.11,2.22,2.1,-0.0089,0.998,1.85-2.10
-GSW @ LAC,Baba Miller 11+ pa + Brook Lopez 10+ pra,2,0.6609,0.4591,2.18,2.29,2.16,-0.0092,1.003,2.10-2.50
-GSW @ LAC,Baba Miller 2+ ast + Brook Lopez 10+ pra,2,0.6955,0.4867,2.05,2.16,2.03,-0.0098,1.0,1.85-2.10
-GSW @ LAC,Aaron Gordon pts under 13.5 + Brook Lopez 5+ pr,2,0.6683,0.507,1.97,2.07,1.94,-0.0143,0.999,1.85-2.10
-GSW @ LAC,Draymond Green ast under 6.5 + Brook Lopez 5+ pr,2,0.7473,0.5455,1.83,1.92,1.78,-0.0279,1.0,1.65-1.85
-GSW @ LAC,Baba Miller 2+ ast + Brook Lopez 5+ pr,2,0.7477,0.5594,1.79,1.88,1.73,-0.032,0.999,1.65-1.85
-GSW @ LAC,Draymond Green ra under 11.5 + Brook Lopez 5+ pr,2,0.731,0.5425,1.84,1.94,1.78,-0.0331,1.001,1.65-1.85
-GSW @ LAC,Baba Miller 10+ pr + Kobe Sanders 5+ pr + Darius Garland 15+ pr,3,0.6527,0.5321,1.88,1.97,1.65,-0.1243,1.008,1.50-1.65
-GSW @ LAC,Baba Miller 10+ pr + Kobe Sanders 5+ pr + Max Strus 1+ 3pm,3,0.6891,0.5608,1.78,1.87,1.56,-0.1257,1.005,1.50-1.65
-GSW @ LAC,Baba Miller 10+ pr + Brook Lopez 5+ pr + Darius Garland 15+ pr,3,0.709,0.5781,1.73,1.82,1.51,-0.128,1.004,1.50-1.65
+GSW @ LAC,Kobe Sanders pts under 8.5 + Brook Lopez 10+ pra,2,0.5279,0.4241,2.36,2.48,2.36,-0.0002,0.996,2.10-2.50
+GSW @ LAC,Brook Lopez 14+ pr + Darius Garland 15+ pr,2,0.6031,0.4266,2.34,2.46,2.33,-0.0065,1.009,2.10-2.50
+GSW @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pr,2,0.6511,0.4534,2.21,2.32,2.19,-0.008,1.002,2.10-2.50
+GSW @ LAC,Brook Lopez 15+ pra + Kobe Sanders 5+ pr,2,0.6838,0.4799,2.08,2.19,2.06,-0.0104,1.003,1.85-2.10
+GSW @ LAC,Brook Lopez 14+ pr + Darius Garland 10+ pts,2,0.6641,0.4736,2.11,2.22,2.08,-0.0138,1.004,1.85-2.10
+GSW @ LAC,Brook Lopez 15+ pra + Max Strus 1+ 3pm,2,0.6672,0.4739,2.11,2.22,2.08,-0.0145,1.003,1.85-2.10
+GSW @ LAC,Charles Bassey 8+ pts + Brook Lopez 5+ pr,2,0.672,0.5158,1.94,2.04,1.85,-0.0465,0.999,1.65-1.85
+GSW @ LAC,Brandon Williams pts under 11.5 + Brook Lopez 5+ pr,2,0.6485,0.5114,1.96,2.05,1.85,-0.0546,1.001,1.65-1.85
+GSW @ LAC,Brandon Ingram pts under 20.5 + Brook Lopez 5+ pr,2,0.6349,0.508,1.97,2.07,1.85,-0.0609,0.999,1.65-1.85
+GSW @ LAC,Kobe Sanders 5+ pr + Max Strus 1+ 3pm + Darius Garland 15+ pr,3,0.7007,0.5775,1.73,1.82,1.51,-0.128,1.007,1.50-1.65
