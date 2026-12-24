@@ -1,24 +1,24 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ PHX,Devin Booker 9+ ra + Miles Bridges 15+ pa,2,0.5363,0.397,2.52,2.64,2.45,-0.0272,1.006,2.10-2.50
-IND @ PHX,Devin Booker 9+ ra + Aaron Nesmith 15+ pra,2,0.5532,0.4088,2.45,2.57,2.38,-0.0272,1.005,2.10-2.50
-IND @ PHX,Devin Booker 9+ ra + Aaron Nesmith 10+ pa,2,0.5935,0.436,2.29,2.41,2.23,-0.0277,1.003,2.10-2.50
-IND @ PHX,Devin Booker 9+ ra + Andrew Nembhard 15+ pra,2,0.623,0.464,2.16,2.26,2.08,-0.0342,1.0,1.85-2.10
-IND @ PHX,Miles Bridges 17+ pts + Aaron Nesmith 10+ pr,2,0.5308,0.4554,2.2,2.31,2.1,-0.0438,1.003,1.85-2.10
-IND @ PHX,Miles Bridges 17+ pts + Andrew Nembhard 15+ pra,2,0.5381,0.4606,2.17,2.28,2.07,-0.0458,1.0,1.85-2.10
-IND @ PHX,Devin Booker 5+ ast + Miles Bridges 15+ pr,2,0.6636,0.52,1.92,2.02,1.82,-0.0522,1.002,1.65-1.85
-IND @ PHX,Devin Booker 5+ ast + Andrew Nembhard 15+ pra,2,0.683,0.5351,1.87,1.96,1.77,-0.053,1.002,1.65-1.85
-IND @ PHX,Devin Booker 5+ ast + Aaron Nesmith 10+ pr,2,0.6722,0.5279,1.89,1.99,1.79,-0.0531,1.002,1.65-1.85
-IND @ PHX,Andrew Nembhard 6+ ast + Miles Bridges 15+ pa,2,0.6545,0.579,1.73,1.81,1.57,-0.0908,1.003,1.50-1.65
-IND @ PHX,Andrew Nembhard 6+ ast + Aaron Nesmith 15+ pra,2,0.6749,0.5959,1.68,1.76,1.53,-0.0912,1.002,1.50-1.65
-IND @ PHX,Aaron Nesmith 15+ pra + Miles Bridges 15+ pa,2,0.6822,0.6041,1.66,1.74,1.5,-0.093,1.001,1.50-1.65
+IND @ PHX,Ryan Dunn 10+ pr + Khaman Maluach 10+ pr,2,0.6194,0.4387,2.28,2.39,2.27,-0.0033,1.007,2.10-2.50
+IND @ PHX,Ryan Dunn 10+ pr + Khaman Maluach 5+ pa,2,0.6115,0.436,2.29,2.41,2.28,-0.0056,1.007,2.10-2.50
+IND @ PHX,Ryan Dunn 10+ pr + Khaman Maluach 10+ pra,2,0.6312,0.452,2.21,2.32,2.19,-0.0085,1.005,2.10-2.50
+IND @ PHX,Devin Booker 9+ ra + Oso Ighodaro 5+ pr,2,0.6301,0.4676,2.14,2.25,2.07,-0.032,1.002,1.85-2.10
+IND @ PHX,Devin Booker 5+ ast + Ryan Dunn 5+ pr,2,0.6906,0.5095,1.96,2.06,1.89,-0.0354,1.0,1.85-2.10
+IND @ PHX,Ryan Dunn 5+ reb + Oso Ighodaro 5+ pr,2,0.6251,0.468,2.14,2.24,2.05,-0.0402,1.0,1.85-2.10
+IND @ PHX,Devin Booker 5+ ast + Khaman Maluach 10+ pra,2,0.6799,0.5258,1.9,2.0,1.81,-0.0479,1.003,1.65-1.85
+IND @ PHX,Devin Booker 5+ ast + Oso Ighodaro 5+ pr,2,0.692,0.5389,1.86,1.95,1.76,-0.0514,1.001,1.65-1.85
+IND @ PHX,Devin Booker 5+ ast + Aaron Nesmith 10+ pr,2,0.6718,0.5251,1.9,2.0,1.8,-0.0525,1.001,1.65-1.85
+IND @ PHX,Andrew Nembhard 6+ ast + Aaron Nesmith 15+ pra,2,0.67,0.5968,1.68,1.76,1.53,-0.0897,1.006,1.50-1.65
+IND @ PHX,Miles Bridges 15+ pa + Aaron Nesmith 15+ pra,2,0.6768,0.6044,1.65,1.74,1.5,-0.0926,1.004,1.50-1.65
+IND @ PHX,Andrew Nembhard 6+ ast + Miles Bridges 15+ pa,2,0.6512,0.5775,1.73,1.82,1.57,-0.0931,1.001,1.50-1.65
 DEN @ LAL,Matisse Thybulle 3pm under 1.5 + Rui Hachimura 3pm under 2.5,2,0.6625,0.4342,2.3,2.42,2.32,0.0081,1.0,2.10-2.50
 DEN @ LAL,Nikola Jokic pr under 34.5 + Quentin Grimes 10+ pra,2,0.6237,0.4173,2.4,2.52,2.4,0.0009,0.998,2.10-2.50
 DEN @ LAL,Nikola Jokic pra under 43.5 + Quentin Grimes 10+ pra,2,0.6232,0.4171,2.4,2.52,2.4,0.0005,0.998,2.10-2.50
 DEN @ LAL,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 10+ pra,2,0.7392,0.5164,1.94,2.03,1.9,-0.0191,0.996,1.85-2.10
 DEN @ LAL,Jamal Murray pra under 34.5 + Jake LaRavia 5+ pa,2,0.6462,0.4679,2.14,2.24,2.08,-0.0276,0.997,1.85-2.10
-DEN @ LAL,Jamal Murray pts under 23.5 + DeMar DeRozan 5+ pra,2,0.6427,0.4683,2.14,2.24,2.07,-0.029,0.998,1.85-2.10
-DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pa,2,0.7406,0.5427,1.84,1.93,1.79,-0.0301,1.0,1.65-1.85
-DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pr,2,0.7352,0.5396,1.85,1.95,1.8,-0.0306,1.0,1.65-1.85
+DEN @ LAL,Jamal Murray pts under 23.5 + DeMar DeRozan 5+ pra,2,0.6427,0.4688,2.13,2.24,2.07,-0.0293,0.998,1.85-2.10
+DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pa,2,0.7406,0.5436,1.84,1.93,1.78,-0.0307,1.0,1.65-1.85
+DEN @ LAL,Matisse Thybulle 3pm under 1.5 + DeMar DeRozan 5+ pr,2,0.7352,0.5401,1.85,1.94,1.79,-0.0309,1.0,1.65-1.85
 DEN @ LAL,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pa,2,0.7615,0.563,1.78,1.86,1.72,-0.0335,1.0,1.65-1.85
 DEN @ LAL,Quentin Grimes 10+ pra + Luka Doncic 1+ stl,2,0.7091,0.5908,1.69,1.78,1.57,-0.0737,1.002,1.50-1.65
 DEN @ LAL,Luka Doncic 1+ stl + Quentin Grimes 1+ 3pm,2,0.648,0.5831,1.72,1.8,1.55,-0.097,1.001,1.50-1.65
