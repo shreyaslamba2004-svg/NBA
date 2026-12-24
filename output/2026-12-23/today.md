@@ -1,6 +1,6 @@
 # NBA model · Wed 23 Dec 2026 (US date)
 
-Updated **Thu 24 Dec, 12:44 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 24 Dec, 12:54 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-23/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -39,8 +39,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Daniel Gafford BLK over 3.5 (4+) | DAL @ SAC | draftkings | 13.80 | 12.71 | 8.58 | 11.7% | 6.8% | 7.9% | +8.7% | +60.8% | 0.2% |
 | Khaman Maluach BLK over 2.5 (3+) | IND @ PHX | draftkings | 8.00 | 7.37 | 5.00 | 20.0% | 11.7% | 13.6% | +8.5% | +60.1% | 0.3% |
 | Daniel Gafford REB over 11.5 (12+) | DAL @ SAC | draftkings | 9.00 | 8.33 | 5.68 | 17.6% | 10.4% | 12.0% | +8.1% | +58.3% | 0.2% |
-| Darius Garland AST over 11.5 (12+) | GSW @ LAC | draftkings | 11.20 | 10.36 | 7.08 | 14.1% | 8.3% | 9.7% | +8.1% | +58.1% | 0.2% |
 | Khaman Maluach REB over 11.5 (12+) | IND @ PHX | draftkings | 6.84 | 6.33 | 4.33 | 23.1% | 13.7% | 15.8% | +8.1% | +58.1% | 0.4% |
+| Darius Garland AST over 11.5 (12+) | GSW @ LAC | draftkings | 11.20 | 10.36 | 7.08 | 14.1% | 8.3% | 9.7% | +8.1% | +58.1% | 0.2% |
 | Daniel Gafford PTS over 24.5 (25+) | DAL @ SAC | draftkings | 24.00 | 22.42 | 15.59 | 6.4% | 3.9% | 4.5% | +7.1% | +53.9% | 0.1% |
 | Devin Booker PA over 44.5 (45+) | IND @ PHX | draftkings | 5.69 | 5.34 | 3.76 | 26.6% | 16.4% | 18.7% | +6.5% | +51.2% | 0.4% |
 
@@ -126,12 +126,6 @@ Out: Dillon Brooks (PHX), Collin Gillespie (PHX), Drew Timme (PHX), Mark William
 ### DEN @ LAL
 Out: Trevon Brazile (DEN), Cam Whitmore (DEN)
 
-**Best player props (main lines)**
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Quentin Grimes PRA over 14.5 (15+) | DEN @ LAL | draftkings | 1.99 | 1.99 | 1.64 | 60.9% | 47.3% | 50.4% | +0.2% | +21.1% | 0.1% |
-
 <details><summary>DEN players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
@@ -141,8 +135,8 @@ Out: Trevon Brazile (DEN), Cam Whitmore (DEN)
 | Christian Braun | 99% | 27.7<br><sub>29,32,33,33,19</sub> | 10.0<br><sub>19,9,6,9,4</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>2,7,3,5,4</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 2.4<br><sub>2,1,3,4,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.0<br><sub>3,1,0,2,0</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 1.0 | 0.3 | 1.0 | 16.0 |
 | Rui Hachimura | 99% | 26.0<br><sub>-,-,-,33,22</sub> | 11.5<br><sub>-,-,-,9,23</sub> | 13.5 · –<br><sub>o 44% · u 56%</sub> | 4.5<br><sub>-,-,-,6,4</sub> | 5.5<br><sub>o 40% · u 60%</sub> | 1.2<br><sub>-,-,-,0,2</sub> | 1.5<br><sub>o 39% · u 61%</sub> | 1.6<br><sub>-,-,-,1,4</sub> | 2.5<br><sub>o 34% · u 66%</sub> | 0.7 | 0.3 | 1.0 | 17.2 |
 | Cameron Johnson | 99% | 25.0<br><sub>23,26,27,29,20</sub> | 10.4<br><sub>13,9,8,14,12</sub> | 11.5 · –<br><sub>o 45% · u 55%</sub> | 3.1<br><sub>5,3,3,5,3</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 2.0<br><sub>8,2,1,0,1</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 1.6<br><sub>2,1,2,2,2</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.9 | 0.2 | 1.0 | 15.5 |
-| Derrick Jones Jr. | 99% | 20.6<br><sub>-,-,-,21,18</sub> | 7.5<br><sub>-,-,-,12,9</sub> | 7.5 · –<br><sub>o 46% · u 54%</sub> | 3.5<br><sub>-,-,-,3,11</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 0.8<br><sub>-,-,-,1,0</sub> |  | 0.8<br><sub>-,-,-,2,1</sub> | 0.5<br><sub>o 61% · u 39%</sub> | 0.8 | 0.6 | 0.9 | 11.8 |
-| DeMar DeRozan | 98% | 17.9<br><sub>21,22,21,13,17</sub> | 8.7<br><sub>9,17,12,4,9</sub> | 7.5 · –<br><sub>o 49% · u 51%</sub> | 1.9<br><sub>1,4,4,4,4</sub> |  | 2.2<br><sub>4,1,4,1,2</sub> |  | 0.2<br><sub>0,1,0,0,0</sub> |  | 0.6 | 0.2 | 1.0 | 12.8 |
+| Derrick Jones Jr. | 99% | 20.6<br><sub>-,-,-,21,18</sub> | 7.5<br><sub>-,-,-,12,9</sub> | 7.5 · –<br><sub>o 46% · u 54%</sub> | 3.5<br><sub>-,-,-,3,11</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 0.8<br><sub>-,-,-,1,0</sub> |  | 0.8<br><sub>-,-,-,2,1</sub> | 0.5<br><sub>o 62% · u 38%</sub> | 0.8 | 0.6 | 0.9 | 11.8 |
+| DeMar DeRozan | 98% | 17.9<br><sub>21,22,21,13,17</sub> | 8.7<br><sub>9,17,12,4,9</sub> | 7.5 · –<br><sub>o 50% · u 50%</sub> | 1.9<br><sub>1,4,4,4,4</sub> |  | 2.2<br><sub>4,1,4,1,2</sub> |  | 0.2<br><sub>0,1,0,0,0</sub> |  | 0.6 | 0.2 | 1.0 | 12.8 |
 | Kris Dunn | 99% | 17.2<br><sub>-,-,-,16,20</sub> | 4.5<br><sub>-,-,-,5,4</sub> |  | 2.5<br><sub>-,-,-,1,3</sub> |  | 2.7<br><sub>-,-,-,2,7</sub> |  | 0.4<br><sub>-,-,-,1,1</sub> |  | 1.3 | 0.2 | 1.0 | 9.6 |
 | Julian Strawther | 93% | 14.0<br><sub>16,16,22,9,17</sub> | 6.7<br><sub>17,10,10,0,13</sub> |  | 1.9<br><sub>5,1,1,2,3</sub> |  | 1.2<br><sub>1,4,2,1,1</sub> |  | 0.8<br><sub>2,0,2,0,1</sub> |  | 0.4 | 0.1 | 0.8 | 9.8 |
 | Marvin Bagley III | 99% | 14.0<br><sub>15,14,20,11,19</sub> | 7.0<br><sub>8,10,6,6,13</sub> |  | 3.8<br><sub>2,1,5,2,6</sub> |  | 0.6<br><sub>0,2,0,0,1</sub> |  | 0.3<br><sub>0,2,0,0,0</sub> |  | 0.4 | 0.4 | 0.7 | 11.4 |
@@ -164,7 +158,7 @@ Out: Trevon Brazile (DEN), Cam Whitmore (DEN)
 | Walker Kessler | 99% | 31.1<br><sub>34,34,30,35,34</sub> | 11.7<br><sub>10,7,12,12,17</sub> | 12.5 · –<br><sub>o 45% · u 55%</sub> | 11.5<br><sub>10,12,8,13,20</sub> | 11.5<br><sub>o 48% · u 52%</sub> | 2.1<br><sub>2,4,3,0,3</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.8 | 2.0 | 1.4 | 25.3 |
 | Jake LaRavia | 99% | 26.7<br><sub>29,28,34,37,33</sub> | 8.0<br><sub>15,6,11,13,9</sub> | 7.5 · –<br><sub>o 48% · u 52%</sub> | 4.2<br><sub>8,4,2,2,5</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 2.0<br><sub>3,4,3,1,1</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.9<br><sub>2,0,2,2,1</sub> | 0.5<br><sub>o 64% · u 36%</sub> | 1.3 | 0.5 | 0.9 | 14.2 |
 | Quentin Grimes | 99% | 26.4<br><sub>40,32,31,37,20</sub> | 11.1<br><sub>19,14,9,25,3</sub> | 8.5 · –<br><sub>o 55% · u 45%</sub> | 3.0<br><sub>8,4,2,3,3</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 2.8<br><sub>5,1,3,7,0</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.6<br><sub>5,3,3,2,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.7 | 0.2 | 1.3 | 16.9 |
-| Ziaire Williams | 99% | 19.0<br><sub>17,13,20,32,23</sub> | 7.2<br><sub>4,3,3,14,5</sub> | 6.5 · –<br><sub>o 47% · u 53%</sub> | 2.4<br><sub>3,3,1,6,3</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 1.1<br><sub>3,0,0,3,1</sub> |  | 1.1<br><sub>0,1,1,3,1</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.9 | 0.2 | 0.6 | 10.6 |
+| Ziaire Williams | 99% | 19.0<br><sub>17,13,20,32,23</sub> | 7.2<br><sub>4,3,3,14,5</sub> | 6.5 · –<br><sub>o 47% · u 53%</sub> | 2.4<br><sub>3,3,1,6,3</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 1.1<br><sub>3,0,0,3,1</sub> |  | 1.1<br><sub>0,1,1,3,1</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 0.2 | 0.6 | 10.6 |
 | Matisse Thybulle | 99% | 18.6<br><sub>27,25,6,-,23</sub> | 5.3<br><sub>9,0,0,-,3</sub> | 5.5 · –<br><sub>o 47% · u 53%</sub> | 2.1<br><sub>2,4,0,-,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.0<br><sub>0,2,0,-,3</sub> |  | 0.7<br><sub>1,0,0,-,1</sub> | 1.5<br><sub>o 33% · u 67%</sub> | 1.7 | 0.5 | 0.6 | 8.4 |
 | Collin Sexton | 99% | 14.3<br><sub>18,11,17,23,12</sub> | 7.9<br><sub>9,6,8,14,10</sub> |  | 1.6<br><sub>1,1,3,2,1</sub> |  | 1.8<br><sub>4,1,2,4,1</sub> |  | 0.8<br><sub>3,0,1,0,2</sub> |  | 0.5 | 0.1 | 1.1 | 11.3 |
 | Sandro Mamukelashvili | 99% | 13.8<br><sub>22,17,9,19,11</sub> | 6.1<br><sub>9,4,0,6,5</sub> |  | 2.9<br><sub>3,0,2,6,2</sub> |  | 1.0<br><sub>1,3,1,2,0</sub> |  | 0.7<br><sub>0,0,0,0,1</sub> |  | 0.5 | 0.3 | 0.5 | 10.0 |
