@@ -11,18 +11,18 @@ SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,2,0.6572,0.5958,1.68,1.76
 SAS @ NYK,Mikal Bridges 15+ pra + Carter Bryant 5+ pr + Jalen Brunson 4+ ast,3,0.6183,0.5076,1.97,2.07,1.72,-0.1273,1.007,1.65-1.85
 SAS @ NYK,Mikal Bridges 15+ pra + Carter Bryant 5+ pr + Josh Hart 1+ 3pm,3,0.5725,0.4716,2.12,2.23,1.85,-0.1278,1.007,1.65-1.85
 SAS @ NYK,Mikal Bridges 15+ pra + Jalen Brunson 4+ ast + Josh Hart 1+ 3pm,3,0.6038,0.5031,1.99,2.09,1.73,-0.1284,1.01,1.65-1.85
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4568,2.19,2.3,2.21,0.0107,1.0,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7312,0.4983,2.01,2.11,2.01,0.0002,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5041,1.98,2.08,1.98,-0.0001,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 4+ reb,2,0.7742,0.5378,1.86,1.95,1.85,-0.0036,1.0,1.85-2.10
-MIA @ BOS,BOS win + Giannis Antetokounmpo ast under 5.5,2,0.4497,0.4005,2.5,2.62,2.42,-0.03,1.035,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb + Bam Adebayo 20+ pra,3,0.6199,0.3915,2.55,2.68,2.46,-0.0376,1.004,2.10-2.50
-MIA @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5775,0.5512,1.81,1.9,1.69,-0.0709,1.013,1.65-1.85
-MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6351,0.5986,1.67,1.75,1.55,-0.0716,1.008,1.50-1.65
-MIA @ BOS,Klay Thompson pra under 17.5 + Bam Adebayo 4+ reb,2,0.5983,0.5002,2.0,2.1,1.85,-0.0765,0.999,1.65-1.85
-MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6238,0.5969,1.68,1.76,1.55,-0.0773,1.007,1.50-1.65
-MIA @ BOS,Klay Thompson pra under 17.5 + Giannis Antetokounmpo 25+ pra,2,0.594,0.4987,2.01,2.11,1.85,-0.0794,0.997,1.65-1.85
-MIA @ BOS,BOS win + Neemias Queta 4+ reb,2,0.6221,0.5928,1.69,1.77,1.55,-0.0819,1.001,1.50-1.65
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4492,2.23,2.34,2.26,0.0148,1.0,2.10-2.50
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5108,1.96,2.06,1.95,-0.0059,0.998,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6814,0.4789,2.09,2.19,2.08,-0.0063,1.003,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7312,0.5059,1.98,2.08,1.96,-0.0063,0.998,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 10+ pa,2,0.7723,0.5436,1.84,1.93,1.82,-0.0109,0.998,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Giannis Antetokounmpo 25+ pra,2,0.7691,0.5434,1.84,1.93,1.82,-0.0118,0.999,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 10+ pts,2,0.6377,0.4522,2.21,2.32,2.18,-0.0157,0.996,2.10-2.50
+MIA @ BOS,BOS win + Giannis Antetokounmpo ast under 5.5,2,0.4497,0.3965,2.52,2.65,2.45,-0.0268,1.035,2.10-2.50
+MIA @ BOS,BOS win + Derrick White 10+ pts,2,0.5513,0.5256,1.9,2.0,1.79,-0.0585,1.026,1.65-1.85
+MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6238,0.5894,1.7,1.78,1.57,-0.0737,1.007,1.50-1.65
+MIA @ BOS,BOS win + Giannis Antetokounmpo 8+ reb,2,0.5942,0.566,1.77,1.86,1.62,-0.0813,1.001,1.50-1.65
+MIA @ BOS,BOS win + Mitchell Robinson 4+ reb,2,0.5858,0.5553,1.8,1.89,1.65,-0.0848,0.996,1.50-1.65
 PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 6+ reb,2,0.6984,0.4924,2.03,2.13,2.01,-0.0094,1.001,1.85-2.10
 PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 1+ blk,2,0.6367,0.4512,2.22,2.33,2.19,-0.012,1.0,2.10-2.50
 PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 15+ pr,2,0.6654,0.4736,2.11,2.22,2.08,-0.0157,0.997,1.85-2.10
