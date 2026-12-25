@@ -32,18 +32,18 @@ PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.458,2
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5627,1.78,1.87,1.7,-0.0418,1.0,1.65-1.85
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 15+ pr,2,0.7077,0.544,1.84,1.93,1.76,-0.0444,1.001,1.65-1.85
 PHI @ LAL,Collin Sexton pr under 16.5 + Walker Kessler 6+ reb,2,0.6489,0.5111,1.96,2.05,1.84,-0.0584,0.996,1.65-1.85
-OKC @ MIN,Rudy Gobert 2+ ast + MIN win,2,0.3789,0.4263,2.35,2.46,2.36,0.0041,1.027,2.10-2.50
-OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4711,0.3993,2.5,2.63,2.46,-0.018,1.046,2.10-2.50
-OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5024,1.99,2.09,1.95,-0.0207,1.026,1.85-2.10
-OKC @ MIN,game over 223.5 + Kenrich Williams 10+ pr,2,0.4769,0.4053,2.47,2.59,2.38,-0.0337,1.03,2.10-2.50
-OKC @ MIN,Rudy Gobert 2+ ast + Kenrich Williams 10+ pr,2,0.6698,0.5112,1.96,2.05,1.88,-0.0411,1.004,1.85-2.10
-OKC @ MIN,MIN win + Trey Lyles 1+ 3pm,2,0.4066,0.5161,1.94,2.03,1.84,-0.049,1.016,1.65-1.85
-OKC @ MIN,Rudy Gobert 13+ pa + Ayo Dosunmu 1+ 3pm,2,0.5757,0.4606,2.17,2.28,2.06,-0.0501,1.007,1.85-2.10
-OKC @ MIN,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4396,0.5514,1.81,1.9,1.72,-0.0518,1.009,1.65-1.85
+OKC @ MIN,MIN win + Rudy Gobert 2+ ast,2,0.3789,0.4279,2.34,2.45,2.34,0.0025,1.027,2.10-2.50
+OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5016,1.99,2.09,1.95,-0.0201,1.026,1.85-2.10
+OKC @ MIN,MIN win + Rudy Gobert 2+ ast + LaMelo Ball 4+ ast,3,0.3576,0.3912,2.56,2.68,2.45,-0.0399,1.042,2.10-2.50
+OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5568,0.4296,2.33,2.44,2.23,-0.0426,1.004,2.10-2.50
+OKC @ MIN,MIN win + Trey Lyles 1+ 3pm,2,0.4066,0.5162,1.94,2.03,1.84,-0.0492,1.016,1.65-1.85
+OKC @ MIN,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4396,0.5543,1.8,1.89,1.71,-0.0533,1.009,1.65-1.85
+OKC @ MIN,Rudy Gobert 13+ pa + Ayo Dosunmu 1+ 3pm,2,0.5757,0.4618,2.17,2.27,2.05,-0.0542,1.007,1.85-2.10
+OKC @ MIN,Rudy Gobert 25+ pra + Jared McCain 10+ pr,2,0.5892,0.4712,2.12,2.23,2.0,-0.0554,1.002,1.85-2.10
 OKC @ MIN,MIN win + LaMelo Ball 4+ ast,2,0.4543,0.5846,1.71,1.8,1.61,-0.0565,1.012,1.50-1.65
-OKC @ MIN,Rudy Gobert 2+ ast + Ayo Dosunmu 1+ 3pm,2,0.6904,0.5519,1.81,1.9,1.71,-0.058,1.001,1.65-1.85
-OKC @ MIN,Rudy Gobert 2+ ast + Jared McCain 10+ pr,2,0.7266,0.5879,1.7,1.79,1.6,-0.0619,1.001,1.50-1.65
-OKC @ MIN,Rudy Gobert 2+ ast + LaMelo Ball 4+ ast,2,0.7119,0.5839,1.71,1.8,1.6,-0.0647,1.002,1.50-1.65
+OKC @ MIN,Rudy Gobert 2+ ast + Trey Lyles 1+ 3pm,2,0.6363,0.5167,1.94,2.03,1.82,-0.0603,1.004,1.65-1.85
+OKC @ MIN,Rudy Gobert 2+ ast + Jared McCain 10+ pr,2,0.7266,0.5893,1.7,1.78,1.59,-0.063,1.001,1.50-1.65
+OKC @ MIN,Rudy Gobert 2+ ast + LaMelo Ball 4+ ast,2,0.7119,0.5861,1.71,1.79,1.59,-0.0662,1.002,1.50-1.65
 DEN @ GSW,Gui Santos 12+ pa + Brandin Podziemski 15+ pa,2,0.5067,0.3996,2.5,2.63,2.41,-0.0367,1.021,2.10-2.50
 DEN @ GSW,Nikola Jokic pr under 35.5 + Brandin Podziemski 15+ pa,2,0.5555,0.4119,2.43,2.55,2.33,-0.042,0.995,2.10-2.50
 DEN @ GSW,Jamal Murray ast under 6.5 + Brandin Podziemski 15+ pa,2,0.5323,0.3954,2.53,2.66,2.42,-0.0423,0.995,2.10-2.50
