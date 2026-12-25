@@ -1,6 +1,6 @@
 # NBA model · Fri 25 Dec 2026 (US date)
 
-Updated **Sat 26 Dec, 08:49 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 26 Dec, 08:54 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -32,8 +32,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jaden McDaniels REB over 11.5 (12+) | OKC @ MIN | draftkings | 17.80 | 16.53 | 11.41 | 8.8% | 5.2% | 6.0% | +7.6% | +56.0% | 0.1% |
 | Jaden McDaniels REB over 9.5 (10+) | OKC @ MIN | draftkings | 7.20 | 6.70 | 4.64 | 21.6% | 13.0% | 14.9% | +7.4% | +55.2% | 0.3% |
 | VJ Edgecombe AST over 7.5 (8+) | PHI @ LAL | draftkings | 11.20 | 10.48 | 7.33 | 13.6% | 8.3% | 9.5% | +6.9% | +52.8% | 0.2% |
-| Jaden McDaniels PRA over 39.5 (40+) | OKC @ MIN | draftkings | 6.59 | 6.24 | 4.47 | 22.4% | 14.2% | 16.0% | +5.6% | +47.3% | 0.2% |
 | LaMelo Ball AST over 13.5 (14+) | OKC @ MIN | draftkings | 18.80 | 17.79 | 12.76 | 7.8% | 5.0% | 5.6% | +5.6% | +47.4% | 0.1% |
+| Jaden McDaniels PRA over 39.5 (40+) | OKC @ MIN | draftkings | 6.59 | 6.24 | 4.47 | 22.4% | 14.2% | 16.0% | +5.6% | +47.3% | 0.2% |
 | Ayo Dosunmu AST over 5.5 (6+) | OKC @ MIN | draftkings | 4.15 | 3.93 | 2.82 | 35.4% | 22.5% | 25.4% | +5.6% | +47.0% | 0.4% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ MIN | draftkings | 15.20 | 14.43 | 10.40 | 9.6% | 6.2% | 6.9% | +5.4% | +46.1% | 0.1% |
 
