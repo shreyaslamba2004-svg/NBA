@@ -1,12 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 6+ reb,2,0.6943,0.4915,2.03,2.14,2.01,-0.0124,0.999,1.85-2.10
+PHI @ LAL,Quentin Grimes pr under 21.5 + Ziaire Williams 5+ pa,2,0.6449,0.4502,2.22,2.33,2.2,-0.0118,0.996,2.10-2.50
 PHI @ LAL,Adem Bona pr under 10.5 + Walker Kessler 1+ blk,2,0.6217,0.4438,2.25,2.37,2.22,-0.0126,1.002,2.10-2.50
 PHI @ LAL,Quentin Grimes pr under 21.5 + VJ Edgecombe 1+ 3pm,2,0.5838,0.415,2.41,2.53,2.38,-0.0132,1.0,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4933,2.03,2.13,2.0,-0.0134,1.0,1.85-2.10
-PHI @ LAL,Adem Bona pr under 10.5 + Walker Kessler 6+ reb,2,0.6789,0.4813,2.08,2.18,2.05,-0.0139,0.999,1.85-2.10
-PHI @ LAL,Adem Bona pr under 10.5 + VJ Edgecombe 1+ 3pm,2,0.571,0.4065,2.46,2.58,2.42,-0.0144,0.999,2.10-2.50
-PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5338,1.87,1.97,1.83,-0.0227,1.0,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5606,1.78,1.87,1.71,-0.0403,1.0,1.65-1.85
+PHI @ LAL,Adem Bona pr under 10.5 + Ziaire Williams 5+ pra,2,0.6776,0.4806,2.08,2.18,2.05,-0.0142,0.999,1.85-2.10
+PHI @ LAL,Quentin Grimes pr under 21.5 + Ziaire Williams 5+ pra,2,0.6919,0.49,2.04,2.14,2.01,-0.0142,0.998,1.85-2.10
+PHI @ LAL,Quentin Grimes pts under 17.5 + Ziaire Williams 5+ pra,2,0.6911,0.4915,2.03,2.14,2.0,-0.0158,0.998,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 22.5 + Ziaire Williams 5+ pra,2,0.7328,0.5323,1.88,1.97,1.83,-0.0242,0.999,1.65-1.85
+PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Ziaire Williams 5+ pra,2,0.7378,0.5593,1.79,1.88,1.71,-0.0413,0.999,1.65-1.85
+PHI @ LAL,Jaylen Brown pr under 28.5 + Ziaire Williams 5+ pra,2,0.6548,0.5123,1.95,2.05,1.85,-0.0543,0.998,1.65-1.85
 OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5943,0.4365,2.29,2.41,2.23,-0.0281,1.004,2.10-2.50
 OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5807,0.4325,2.31,2.43,2.24,-0.0306,1.007,2.10-2.50
 OKC @ MIN,Rudy Gobert 2+ ast + Kenrich Williams 10+ pr,2,0.6896,0.5136,1.95,2.04,1.88,-0.0326,1.002,1.85-2.10
