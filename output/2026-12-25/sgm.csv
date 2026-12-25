@@ -11,45 +11,44 @@ SAS @ NYK,Dylan Harper reb under 5.5 + Karl-Anthony Towns 10+ pts,2,0.6422,0.530
 SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,2,0.6766,0.5944,1.68,1.77,1.53,-0.0889,1.003,1.50-1.65
 SAS @ NYK,Josh Hart 1+ 3pm + Tobias Harris 10+ pr,2,0.6696,0.5894,1.7,1.78,1.54,-0.0899,1.002,1.50-1.65
 SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 10+ reb,2,0.6604,0.5908,1.69,1.78,1.54,-0.0905,1.007,1.50-1.65
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4575,2.19,2.3,2.21,0.0112,1.0,2.10-2.50
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4573,2.19,2.3,2.21,0.0114,1.0,2.10-2.50
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6814,0.4698,2.13,2.23,2.13,0.0025,1.003,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5034,1.99,2.09,1.99,0.0015,0.998,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5039,1.98,2.08,1.99,0.0011,0.998,1.85-2.10
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Neemias Queta 10+ pra,2,0.7673,0.5302,1.89,1.98,1.88,-0.0013,0.999,1.85-2.10
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 10+ pr,2,0.7491,0.5153,1.94,2.04,1.94,-0.0014,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb + Bam Adebayo 10+ pts,3,0.6245,0.3979,2.51,2.64,2.41,-0.042,1.001,2.10-2.50
+MIA @ BOS,BOS win + Giannis Antetokounmpo ast under 5.5,2,0.4497,0.3943,2.54,2.66,2.46,-0.0294,1.035,2.10-2.50
 MIA @ BOS,BOS win + Neemias Queta 15+ pra,2,0.5467,0.5152,1.94,2.04,1.8,-0.0703,1.014,1.65-1.85
 MIA @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5775,0.544,1.84,1.93,1.71,-0.0715,1.013,1.65-1.85
-MIA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5771,0.5249,1.91,2.0,1.77,-0.0721,1.001,1.65-1.85
+MIA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5771,0.5247,1.91,2.0,1.77,-0.0718,1.001,1.65-1.85
 MIA @ BOS,BOS win + Jayson Tatum 4+ ast,2,0.6151,0.585,1.71,1.79,1.58,-0.0742,1.013,1.50-1.65
 MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6351,0.5969,1.68,1.76,1.55,-0.0749,1.008,1.50-1.65
 MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6238,0.594,1.68,1.77,1.55,-0.08,1.007,1.50-1.65
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4869,2.05,2.16,2.04,-0.0081,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4466,2.24,2.35,2.22,-0.009,1.001,2.10-2.50
-PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 6+ reb,2,0.6984,0.4929,2.03,2.13,2.01,-0.0102,1.001,1.85-2.10
-PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 1+ blk,2,0.6367,0.4514,2.22,2.33,2.19,-0.0126,1.0,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 15+ pr,2,0.6616,0.4692,2.13,2.24,2.1,-0.0142,0.997,2.10-2.50
-PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 6+ reb,2,0.6943,0.4931,2.03,2.13,2.0,-0.0144,0.999,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5158,1.94,2.04,1.92,-0.0082,1.0,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 1+ blk,2,0.6708,0.4727,2.12,2.22,2.09,-0.0097,1.0,1.85-2.10
+PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 6+ reb,2,0.7332,0.5167,1.94,2.03,1.92,-0.0104,1.0,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 22.5 + VJ Edgecombe 1+ 3pm,2,0.6169,0.436,2.29,2.41,2.26,-0.0144,0.996,2.10-2.50
+PHI @ LAL,Quentin Grimes pra under 26.5 + VJ Edgecombe 1+ 3pm,2,0.6159,0.4371,2.29,2.4,2.25,-0.0157,0.997,2.10-2.50
+PHI @ LAL,Quentin Grimes pts under 18.5 + VJ Edgecombe 1+ 3pm,2,0.6189,0.4403,2.27,2.38,2.23,-0.0163,0.997,2.10-2.50
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5621,1.78,1.87,1.71,-0.0415,1.0,1.65-1.85
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 15+ pr,2,0.7077,0.5434,1.84,1.93,1.76,-0.0441,1.001,1.65-1.85
-PHI @ LAL,Collin Sexton pa under 17.5 + Walker Kessler 6+ reb,2,0.6635,0.5163,1.94,2.03,1.83,-0.054,0.996,1.65-1.85
-OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5075,1.97,2.07,1.92,-0.0244,1.026,1.85-2.10
-OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5439,0.4196,2.38,2.5,2.29,-0.0385,1.006,2.10-2.50
-OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.4203,2.38,2.5,2.27,-0.0449,1.014,2.10-2.50
-OKC @ MIN,Ayo Dosunmu 23+ pa + Rudy Gobert 20+ pra,2,0.4973,0.3911,2.56,2.68,2.44,-0.0455,1.013,2.10-2.50
+OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5079,1.97,2.07,1.92,-0.0247,1.026,1.85-2.10
+OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5439,0.4203,2.38,2.5,2.29,-0.0371,1.006,2.10-2.50
+OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.421,2.38,2.49,2.27,-0.0435,1.014,2.10-2.50
+OKC @ MIN,Ayo Dosunmu 23+ pa + Rudy Gobert 20+ pra,2,0.4973,0.3914,2.55,2.68,2.44,-0.0457,1.013,2.10-2.50
 OKC @ MIN,MIN win + Trey Lyles 1+ 3pm,2,0.4066,0.5187,1.93,2.02,1.83,-0.051,1.016,1.65-1.85
 OKC @ MIN,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4396,0.5539,1.81,1.9,1.71,-0.0536,1.009,1.65-1.85
 OKC @ MIN,Ayo Dosunmu 4+ ast + Kenrich Williams 10+ pr,2,0.5719,0.4573,2.19,2.3,2.07,-0.0552,1.004,1.85-2.10
+OKC @ MIN,Rudy Gobert 25+ pra + LaMelo Ball 4+ ast,2,0.5776,0.471,2.12,2.23,2.0,-0.056,1.004,1.85-2.10
 OKC @ MIN,MIN win + LaMelo Ball 4+ ast,2,0.4543,0.5844,1.71,1.8,1.61,-0.0569,1.012,1.50-1.65
-OKC @ MIN,Rudy Gobert 25+ pra + LaMelo Ball 4+ ast,2,0.5776,0.4703,2.13,2.23,2.0,-0.0574,1.004,1.85-2.10
 OKC @ MIN,MIN win + Rudy Gobert 8+ reb,2,0.4265,0.5433,1.84,1.93,1.72,-0.0656,0.999,1.65-1.85
 OKC @ MIN,MIN win + Jared McCain 1+ 3pm,2,0.4401,0.5709,1.75,1.84,1.62,-0.0775,0.992,1.50-1.65
 OKC @ MIN,Kenrich Williams 1+ 3pm + Trey Lyles 4+ reb,2,0.6408,0.5929,1.69,1.77,1.51,-0.1045,1.002,1.50-1.65
-DEN @ GSW,Nikola Jokic pr under 35.5 + Brandin Podziemski 15+ pa,2,0.5555,0.4126,2.42,2.54,2.32,-0.0427,0.995,2.10-2.50
-DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 15+ pa,2,0.6293,0.4854,2.06,2.16,1.97,-0.0451,1.006,1.85-2.10
-DEN @ GSW,Jamal Murray ast under 6.5 + Brandin Podziemski 15+ pa,2,0.5323,0.3991,2.51,2.63,2.39,-0.0457,0.995,2.10-2.50
-DEN @ GSW,Nikola Jokic reb under 11.5 + Brandin Podziemski 15+ pa,2,0.5958,0.4499,2.22,2.33,2.12,-0.0468,0.997,2.10-2.50
-DEN @ GSW,Brandin Podziemski 26+ pra + Yaxel Lendeborg 10+ pts,2,0.5673,0.4609,2.17,2.28,2.05,-0.0546,1.009,1.85-2.10
-DEN @ GSW,Brandin Podziemski 20+ pa + Yaxel Lendeborg 10+ pts,2,0.6038,0.4881,2.05,2.15,1.94,-0.0548,1.009,1.85-2.10
-DEN @ GSW,Nikola Jokic reb under 11.5 + Brandin Podziemski 1+ 3pm,2,0.6407,0.5127,1.95,2.05,1.83,-0.0616,1.0,1.65-1.85
-DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.6707,0.5483,1.82,1.92,1.7,-0.0683,1.001,1.65-1.85
+DEN @ GSW,Nikola Jokic pr under 35.5 + Brandin Podziemski 15+ pa,2,0.5555,0.4149,2.41,2.53,2.3,-0.0445,0.995,2.10-2.50
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 15+ pa,2,0.6293,0.4881,2.05,2.15,1.95,-0.0469,1.006,1.85-2.10
+DEN @ GSW,Jamal Murray ast under 6.5 + Brandin Podziemski 15+ pa,2,0.5323,0.4013,2.49,2.62,2.37,-0.0475,0.995,2.10-2.50
+DEN @ GSW,Nikola Jokic reb under 11.5 + Brandin Podziemski 15+ pa,2,0.5958,0.4524,2.21,2.32,2.1,-0.0486,0.997,2.10-2.50
+DEN @ GSW,Brandin Podziemski 20+ pa + Yaxel Lendeborg 15+ pa,2,0.5863,0.4807,2.08,2.18,1.96,-0.056,1.011,1.85-2.10
+DEN @ GSW,Brandin Podziemski 16+ pts + Yaxel Lendeborg 15+ pa,2,0.5623,0.4683,2.14,2.24,2.02,-0.0562,1.013,1.85-2.10
+DEN @ GSW,Nikola Jokic reb under 11.5 + Brandin Podziemski 1+ 3pm,2,0.6407,0.514,1.95,2.04,1.82,-0.0623,1.0,1.65-1.85
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.6707,0.5497,1.82,1.91,1.69,-0.069,1.001,1.65-1.85
 DEN @ GSW,Nikola Jokic reb under 11.5 + Jamal Murray 1+ 3pm,2,0.6353,0.5182,1.93,2.03,1.8,-0.0694,0.998,1.65-1.85
