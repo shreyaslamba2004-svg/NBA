@@ -11,18 +11,18 @@ SAS @ NYK,Dylan Harper reb under 5.5 + Karl-Anthony Towns 8+ reb,2,0.6557,0.5196
 SAS @ NYK,Tobias Harris 10+ pr + Karl-Anthony Towns 1+ 3pm,2,0.695,0.5996,1.67,1.75,1.53,-0.0854,1.001,1.50-1.65
 SAS @ NYK,Tobias Harris 10+ pr + Josh Hart 1+ 3pm,2,0.6737,0.5918,1.69,1.77,1.54,-0.0889,1.003,1.50-1.65
 SAS @ NYK,Karl-Anthony Towns 1+ 3pm + Josh Hart 1+ 3pm,2,0.6619,0.5879,1.7,1.79,1.54,-0.0937,1.001,1.50-1.65
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6753,0.4584,2.18,2.29,2.18,-0.0005,1.0,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7288,0.5071,1.97,2.07,1.95,-0.0111,0.997,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6473,0.4636,2.16,2.27,2.12,-0.0166,1.0,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 10+ pr,2,0.7221,0.5176,1.93,2.03,1.9,-0.0166,1.0,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 1+ 3pm,2,0.7085,0.512,1.95,2.05,1.91,-0.02,0.999,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb + Bam Adebayo 10+ pts,3,0.6278,0.4021,2.49,2.61,2.36,-0.0502,0.999,2.10-2.50
-MIA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5887,0.5261,1.9,2.0,1.76,-0.0756,1.001,1.65-1.85
-MIA @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5727,0.54,1.85,1.94,1.71,-0.0769,1.016,1.65-1.85
-MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6343,0.5985,1.67,1.75,1.53,-0.0836,1.009,1.50-1.65
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6753,0.453,2.21,2.32,2.22,0.0046,1.0,2.10-2.50
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7288,0.5016,1.99,2.09,1.98,-0.0063,0.997,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 10+ pr,2,0.7221,0.5114,1.96,2.05,1.93,-0.0116,1.0,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 1+ 3pm,2,0.7085,0.5069,1.97,2.07,1.94,-0.0156,0.999,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb + Bam Adebayo 10+ pts,3,0.6278,0.397,2.52,2.64,2.41,-0.045,0.999,2.10-2.50
+MIA @ BOS,game over 226.5 + Jayson Tatum 6+ reb,2,0.5165,0.4073,2.46,2.58,2.33,-0.0517,1.019,2.10-2.50
+MIA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5887,0.5252,1.9,2.0,1.76,-0.0751,1.001,1.65-1.85
+MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6343,0.5974,1.67,1.76,1.53,-0.0832,1.009,1.50-1.65
 MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6216,0.5914,1.69,1.78,1.54,-0.088,1.007,1.50-1.65
-MIA @ BOS,BOS win + Bam Adebayo 10+ pts,2,0.6305,0.5776,1.73,1.82,1.57,-0.0924,0.99,1.50-1.65
-MIA @ BOS,BOS win + Klay Thompson 10+ pr,2,0.5413,0.5138,1.95,2.04,1.73,-0.1121,0.98,1.65-1.85
+MIA @ BOS,BOS win + Bam Adebayo 10+ pts,2,0.6305,0.5771,1.73,1.82,1.57,-0.0921,0.99,1.50-1.65
+MIA @ BOS,BOS win + Bam Adebayo 10+ pts + Derrick White 10+ pr,3,0.5841,0.5186,1.93,2.02,1.66,-0.1366,0.999,1.65-1.85
+MIA @ BOS,BOS win + Bam Adebayo 10+ pts + Derrick White 1+ 3pm,3,0.5729,0.5138,1.95,2.04,1.67,-0.1404,0.997,1.65-1.85
 PHI @ LAL,LAL win + Matisse Thybulle 5+ pr,2,0.571,0.5993,1.67,1.75,2.21,0.3224,1.01,2.10-2.50
 PHI @ LAL,LAL win + Austin Reaves 4+ ast,2,0.5712,0.6156,1.62,1.71,2.14,0.3194,1.016,2.10-2.50
 PHI @ LAL,LAL win + Walker Kessler 15+ pr,2,0.6076,0.6333,1.58,1.66,2.08,0.319,1.005,1.85-2.10
