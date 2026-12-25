@@ -17,18 +17,18 @@ PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 1+ blk,2,0.6333,0.4525,2
 PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 1+ blk,2,0.6679,0.4855,2.06,2.16,2.01,-0.024,0.998,1.85-2.10
 PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 1+ blk,2,0.6708,0.4917,2.03,2.14,1.98,-0.0256,1.0,1.85-2.10
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.676,0.5171,1.93,2.03,1.85,-0.0419,1.001,1.85-2.10
-OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4711,0.3948,2.53,2.66,2.49,-0.0177,1.046,2.10-2.50
-OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.4165,2.4,2.52,2.29,-0.0459,1.014,2.10-2.50
-OKC @ MIN,Rudy Gobert 13+ pa + Trey Lyles 1+ 3pm,2,0.5322,0.4303,2.32,2.44,2.22,-0.046,1.013,2.10-2.50
-OKC @ MIN,Rudy Gobert 13+ pa + Ayo Dosunmu 1+ 3pm,2,0.5757,0.462,2.16,2.27,2.06,-0.0494,1.007,1.85-2.10
-OKC @ MIN,Rudy Gobert 13+ pa + LaMelo Ball 4+ ast,2,0.591,0.4865,2.06,2.16,1.93,-0.0604,1.003,1.85-2.10
-OKC @ MIN,Rudy Gobert 25+ pra + LaMelo Ball 4+ ast,2,0.5776,0.4704,2.13,2.23,2.0,-0.0611,1.004,1.85-2.10
-OKC @ MIN,Rudy Gobert 2+ ast + Trey Lyles 1+ 3pm,2,0.6363,0.5164,1.94,2.03,1.82,-0.0626,1.004,1.65-1.85
-OKC @ MIN,Rudy Gobert 2+ ast + Ayo Dosunmu 1+ 3pm,2,0.6904,0.5561,1.8,1.89,1.68,-0.0631,1.001,1.65-1.85
-OKC @ MIN,Rudy Gobert 2+ ast + Kenrich Williams 1+ 3pm,2,0.6174,0.5061,1.98,2.07,1.84,-0.0676,1.002,1.65-1.85
-OKC @ MIN,Rudy Gobert 2+ ast + LaMelo Ball 4+ ast,2,0.7119,0.5882,1.7,1.79,1.58,-0.0697,1.002,1.50-1.65
-OKC @ MIN,Rudy Gobert 2+ ast + Jared McCain 1+ 3pm,2,0.702,0.5788,1.73,1.81,1.61,-0.0709,1.0,1.50-1.65
-OKC @ MIN,Ayo Dosunmu 1+ 3pm + Rudy Gobert 8+ reb + Kenrich Williams 1+ 3pm,3,0.646,0.562,1.78,1.87,1.52,-0.1448,1.005,1.50-1.65
+OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5884,0.4276,2.34,2.46,2.29,-0.0204,1.007,2.10-2.50
+OKC @ MIN,Rudy Gobert 13+ pa + Trey Lyles 1+ 3pm,2,0.5982,0.4414,2.27,2.38,2.22,-0.0215,1.006,2.10-2.50
+OKC @ MIN,Ayo Dosunmu 22+ pa + Rudy Gobert 20+ pra,2,0.5897,0.4324,2.31,2.43,2.26,-0.0243,1.008,2.10-2.50
+OKC @ MIN,Rudy Gobert 13+ pa + Ayo Dosunmu 1+ 3pm,2,0.613,0.4688,2.13,2.24,2.06,-0.0355,1.004,1.85-2.10
+OKC @ MIN,Rudy Gobert 25+ pra + LaMelo Ball 4+ ast,2,0.6275,0.4814,2.08,2.18,2.0,-0.0392,1.005,1.85-2.10
+OKC @ MIN,Rudy Gobert 2+ ast + Trey Lyles 1+ 3pm,2,0.6995,0.5284,1.89,1.99,1.82,-0.0408,1.003,1.65-1.85
+OKC @ MIN,Rudy Gobert 13+ pa + LaMelo Ball 4+ ast,2,0.6371,0.4963,2.02,2.12,1.93,-0.0415,1.003,1.85-2.10
+OKC @ MIN,Rudy Gobert 2+ ast + Ayo Dosunmu 1+ 3pm,2,0.7166,0.5611,1.78,1.87,1.68,-0.0547,1.0,1.65-1.85
+OKC @ MIN,Ayo Dosunmu 4+ ast + LaMelo Ball 4+ ast,2,0.6434,0.5141,1.95,2.04,1.84,-0.0554,1.002,1.65-1.85
+OKC @ MIN,Rudy Gobert 2+ ast + LaMelo Ball 4+ ast,2,0.7449,0.5941,1.68,1.77,1.58,-0.0603,1.0,1.50-1.65
+OKC @ MIN,Rudy Gobert 2+ ast + Jared McCain 1+ 3pm,2,0.722,0.5833,1.71,1.8,1.61,-0.0638,1.0,1.50-1.65
+OKC @ MIN,Trey Lyles 1+ 3pm + Rudy Gobert 15+ pra + Kenrich Williams 1+ 3pm,3,0.6997,0.5712,1.75,1.84,1.52,-0.1289,1.003,1.50-1.65
 DEN @ GSW,game over 236.5 + Christian Braun 10+ pr,2,0.362,0.4139,2.42,2.54,2.33,-0.0362,1.045,2.10-2.50
 DEN @ GSW,game over 236.5 + Derrick Jones Jr. 5+ pa,2,0.3802,0.433,2.31,2.42,2.2,-0.0489,1.03,2.10-2.50
 DEN @ GSW,game over 236.5 + Yaxel Lendeborg 20+ pra,2,0.3957,0.4584,2.18,2.29,2.07,-0.0499,1.034,1.85-2.10
