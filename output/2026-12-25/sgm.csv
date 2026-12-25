@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pa,2,0.6543,0.4859,2.06,2.16,1.98,-0.0358,1.0,1.85-2.10
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 15+ pra,2,0.6064,0.4476,2.23,2.35,2.15,-0.0367,0.997,2.10-2.50
-SAS @ NYK,Dylan Harper pr under 23.5 + Mikal Bridges 10+ pa,2,0.6116,0.454,2.2,2.31,2.12,-0.0368,0.998,2.10-2.50
-SAS @ NYK,Dylan Harper pa under 23.5 + Mikal Bridges 10+ pa,2,0.6167,0.4579,2.18,2.29,2.1,-0.0369,0.998,2.10-2.50
+SAS @ NYK,Dylan Harper pra under 28.5 + Mikal Bridges 10+ pa,2,0.6209,0.4491,2.23,2.34,2.17,-0.0253,0.999,2.10-2.50
+SAS @ NYK,Dylan Harper pra under 28.5 + Mikal Bridges 15+ pra,2,0.5754,0.4136,2.42,2.54,2.35,-0.0264,0.996,2.10-2.50
+SAS @ NYK,Dylan Harper pra under 28.5 + Karl-Anthony Towns 10+ pts,2,0.6397,0.4685,2.13,2.24,2.07,-0.0289,1.0,1.85-2.10
+SAS @ NYK,Dylan Harper pra under 28.5 + Mikal Bridges 10+ pr,2,0.6239,0.4534,2.21,2.32,2.14,-0.0299,0.996,2.10-2.50
+SAS @ NYK,Dylan Harper pra under 28.5 + OG Anunoby 10+ pr,2,0.652,0.4767,2.1,2.2,2.03,-0.0303,0.998,1.85-2.10
 SAS @ NYK,Dylan Harper pa under 23.5 + Karl-Anthony Towns 10+ pts,2,0.6372,0.4791,2.09,2.19,2.01,-0.0376,1.001,1.85-2.10
-SAS @ NYK,Dylan Harper pra under 29.5 + Karl-Anthony Towns 10+ pts,2,0.6739,0.5067,1.97,2.07,1.9,-0.0395,1.0,1.85-2.10
 SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pa,2,0.6324,0.5105,1.96,2.06,1.83,-0.066,0.999,1.65-1.85
 SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pr,2,0.6372,0.5168,1.94,2.03,1.8,-0.0678,0.999,1.65-1.85
 SAS @ NYK,Dylan Harper reb under 5.5 + OG Anunoby 10+ pr,2,0.6642,0.5419,1.85,1.94,1.71,-0.0707,0.997,1.65-1.85
