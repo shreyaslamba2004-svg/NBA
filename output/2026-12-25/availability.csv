@@ -2,34 +2,34 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401909099,LAL,905113969,Cameron Carr,,,1.0,,,
 401909099,LAL,905105817,Carson Cooper,,,1.0,,,
 401909099,LAL,1629029,Luka Doncic,Out,,0.0,Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.,,
-401909099,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
+401909099,LAL,1629656,Quentin Grimes,Starting,Injury/Illness-RightFingerSplint,1.0,,,1.0
 401909099,LAL,1630702,Jaden Hardy,,,1.0,,,
 401909099,LAL,904683774,Bronny James,,,1.0,,,
 401909099,LAL,904433599,Arthur Kaluma,,,1.0,,,
-401909099,LAL,1631117,Walker Kessler,,,1.0,,,
-401909099,LAL,1631222,Jake LaRavia,,,1.0,,,
+401909099,LAL,1631117,Walker Kessler,Starting,,1.0,,,1.0
+401909099,LAL,1631222,Jake LaRavia,Starting,,1.0,,,1.0
 401909099,LAL,1626172,Kevon Looney,,,1.0,,,
 401909099,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401909099,LAL,1643024,Chris Manon,,,1.0,,,
 401909099,LAL,905114350,AK Okereke,,,1.0,,,
-401909099,LAL,1630559,Austin Reaves,,,1.0,,,
+401909099,LAL,1630559,Austin Reaves,Starting,,1.0,,,1.0
 401909099,LAL,1629012,Collin Sexton,,,1.0,,,
 401909099,LAL,1642876,Adou Thiero,Available,Injury/Illness-FaceMask,1.0,,,
-401909099,LAL,1629680,Matisse Thybulle,,,1.0,,,
+401909099,LAL,1629680,Matisse Thybulle,Starting,,1.0,,,1.0
 401909099,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
 401909099,LAL,1630533,Ziaire Williams,,,1.0,,,
 401909099,PHI,1631230,Dominick Barlow,,,1.0,,,
-401909099,PHI,1641737,Adem Bona,Available,,1.0,,,
-401909099,PHI,1627759,Jaylen Brown,,,1.0,,,
+401909099,PHI,1641737,Adem Bona,Starting,,1.0,,,1.0
+401909099,PHI,1627759,Jaylen Brown,Starting,,1.0,,,1.0
 401909099,PHI,203484,Kentavious Caldwell-Pope,,,1.0,,,
-401909099,PHI,1642845,VJ Edgecombe,,,1.0,,,
+401909099,PHI,1642845,VJ Edgecombe,Starting,,1.0,,,1.0
 401909099,PHI,1642348,Justin Edwards,,,1.0,,,
 401909099,PHI,203954,Joel Embiid,Out,,0.0,"Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",,
 401909099,PHI,1629605,Tacko Fall,,,1.0,,,
 401909099,PHI,1630574,Ariel Hukporti,Out,,0.0,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,
-401909099,PHI,2544,LeBron James,Available,,1.0,,,
+401909099,PHI,2544,LeBron James,Starting,,1.0,,,1.0
 401909099,PHI,904433144,Caleb Love,,,1.0,,,
-401909099,PHI,1630178,Tyrese Maxey,,,1.0,,,
+401909099,PHI,1630178,Tyrese Maxey,Starting,,1.0,,,1.0
 401909099,PHI,904873090,Labaron Philon Jr.,,,1.0,,,
 401909099,PHI,1641712,Rayan Rupert,,,1.0,,,
 401909099,PHI,1629014,Anfernee Simons,,,1.0,,,

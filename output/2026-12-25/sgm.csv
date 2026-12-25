@@ -1,12 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ LAL,Jaylen Brown pts under 22.5 + Ziaire Williams 5+ pa,2,0.5999,0.466,2.15,2.25,2.18,0.0169,0.999,2.10-2.50
-PHI @ LAL,Jaylen Brown pts under 22.5 + Ziaire Williams 5+ pra,2,0.6429,0.5065,1.97,2.07,2.0,0.0136,1.0,1.85-2.10
-PHI @ LAL,Jaylen Brown pts under 22.5 + Walker Kessler 1+ blk,2,0.5867,0.4654,2.15,2.26,2.17,0.0096,0.999,2.10-2.50
-PHI @ LAL,Jaylen Brown pts under 22.5 + VJ Edgecombe 1+ 3pm,2,0.5396,0.4264,2.35,2.46,2.36,0.0048,0.993,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 17.5 + Ziaire Williams 5+ pra,2,0.6911,0.5119,1.95,2.05,1.95,-0.0026,0.998,1.85-2.10
-PHI @ LAL,Tyrese Maxey pts under 25.5 + Ziaire Williams 5+ pra,2,0.6666,0.509,1.96,2.06,1.95,-0.0082,0.999,1.85-2.10
-PHI @ LAL,Quentin Grimes pr under 21.5 + Ziaire Williams 5+ pra,2,0.6919,0.5206,1.92,2.02,1.84,-0.0396,0.998,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Ziaire Williams 5+ pra,2,0.7378,0.5596,1.79,1.88,1.71,-0.0414,0.999,1.65-1.85
+PHI @ LAL,Jaylen Brown pts under 22.5 + Ziaire Williams 5+ pa,2,0.6043,0.4685,2.13,2.24,2.17,0.0174,0.999,2.10-2.50
+PHI @ LAL,Jaylen Brown pts under 22.5 + Ziaire Williams 5+ pra,2,0.6487,0.5071,1.97,2.07,2.0,0.0136,0.997,1.85-2.10
+PHI @ LAL,Jaylen Brown pts under 22.5 + Matisse Thybulle 5+ pr,2,0.5901,0.4608,2.17,2.28,2.2,0.0136,0.997,2.10-2.50
+PHI @ LAL,Jaylen Brown pts under 22.5 + Austin Reaves 1+ 3pm,2,0.6268,0.495,2.02,2.12,2.04,0.0104,0.997,1.85-2.10
+PHI @ LAL,Jaylen Brown pts under 22.5 + VJ Edgecombe 1+ 3pm,2,0.54,0.4257,2.35,2.47,2.36,0.0031,0.99,2.10-2.50
+PHI @ LAL,LeBron James pts under 19.5 + Ziaire Williams 5+ pra,2,0.6546,0.4997,2.0,2.1,2.0,-0.0011,0.999,1.85-2.10
 OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5807,0.4314,2.32,2.43,2.25,-0.0297,1.007,2.10-2.50
 OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5943,0.4499,2.22,2.33,2.15,-0.0335,1.004,2.10-2.50
 OKC @ MIN,Rudy Gobert 14+ ra + Kenrich Williams 10+ pr,2,0.5716,0.4279,2.34,2.45,2.26,-0.034,1.006,2.10-2.50
