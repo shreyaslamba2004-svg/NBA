@@ -1,6 +1,6 @@
 # Line ladders · Fri 25 Dec 2026 (US date)
 
-Updated **Sat 26 Dec, 05:09 AM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Sat 26 Dec, 05:14 AM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -2511,9 +2511,9 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 4.5 | 59% | 1.69 | 41% | 2.45 | est |
 | PTS | 5.5 ★ | 47% | 2.12 | 53% | 1.89 | book |
 | PTS | 6.5 | 36% | 2.77 | 64% | 1.56 | est |
-| PTS | 7.5 | 30% | 3.28 | 70% | 1.44 | book |
+| PTS | 7.5 | 30% | 3.29 | 70% | 1.44 | book |
 | PTS | 8.5 | 20% | 5.12 | 80% | 1.24 | est |
-| PTS | 9.5 | 18% | 5.63 | 82% | 1.22 | book |
+| PTS | 9.5 | 18% | 5.64 | 82% | 1.22 | book |
 | REB | 1.5 | 94% | 1.07 | 6% | 15.58 | est |
 | REB | 2.5 | 82% | 1.22 | 18% | 5.53 | book |
 | REB | 3.5 | 68% | 1.46 | 32% | 3.15 | book |
@@ -2522,17 +2522,17 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | REB | 6.5 | 26% | 3.84 | 74% | 1.35 | book |
 | REB | 7.5 | 16% | 6.14 | 84% | 1.19 | book |
 | AST | 3.5 | 84% | 1.20 | 16% | 6.11 | book |
-| AST | 4.5 | 74% | 1.36 | 26% | 3.79 | book |
+| AST | 4.5 | 74% | 1.36 | 26% | 3.78 | book |
 | AST | 5.5 | 61% | 1.63 | 39% | 2.58 | book |
-| AST | 6.5 ★ | 48% | 2.08 | 52% | 1.93 | book |
+| AST | 6.5 ★ | 48% | 2.07 | 52% | 1.93 | book |
 | AST | 7.5 | 36% | 2.79 | 64% | 1.56 | book |
 | AST | 8.5 | 25% | 3.97 | 75% | 1.34 | book |
-| AST | 9.5 | 17% | 5.90 | 83% | 1.20 | book |
+| AST | 9.5 | 17% | 5.89 | 83% | 1.20 | book |
 | 3PM | 0.5 ★ | 56% | 1.80 | 44% | 2.26 | book |
 | 3PM | 1.5 | 22% | 4.56 | 78% | 1.28 | book |
-| 3PM | 2.5 | 7% | 13.44 | 93% | 1.08 | book |
+| 3PM | 2.5 | 7% | 13.55 | 93% | 1.08 | book |
 | STL | 0.5 | 59% | 1.70 | 41% | 2.43 | book |
-| STL | 1.5 | 25% | 4.04 | 75% | 1.33 | book |
+| STL | 1.5 | 25% | 4.05 | 75% | 1.33 | book |
 | STL | 2.5 | 9% | 11.26 | 91% | 1.10 | book |
 | PRA | 12.5 | 78% | 1.29 | 22% | 4.46 | est |
 | PRA | 13.5 | 72% | 1.39 | 28% | 3.58 | est |
@@ -2545,15 +2545,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PRA | 20.5 | 28% | 3.54 | 72% | 1.39 | est |
 | PRA | 21.5 | 24% | 4.21 | 76% | 1.31 | est |
 | PRA | 22.5 | 19% | 5.14 | 81% | 1.24 | est |
-| PR | 6.5 | 82% | 1.21 | 18% | 5.69 | est |
-| PR | 7.5 | 75% | 1.34 | 25% | 3.97 | est |
-| PR | 8.5 | 66% | 1.51 | 34% | 2.96 | est |
-| PR | 9.5 | 57% | 1.75 | 43% | 2.33 | est |
-| PR | 10.5 ★ | 48% | 2.09 | 52% | 1.92 | book |
-| PR | 11.5 | 39% | 2.53 | 61% | 1.65 | est |
-| PR | 12.5 | 32% | 3.13 | 68% | 1.47 | est |
-| PR | 13.5 | 26% | 3.88 | 74% | 1.35 | est |
-| PR | 14.5 | 20% | 4.95 | 80% | 1.25 | est |
+| PR | 6.5 | 83% | 1.21 | 17% | 5.72 | est |
+| PR | 7.5 | 75% | 1.33 | 25% | 3.99 | est |
+| PR | 8.5 | 66% | 1.51 | 34% | 2.98 | est |
+| PR | 9.5 | 57% | 1.75 | 43% | 2.34 | est |
+| PR | 10.5 ★ | 48% | 2.08 | 52% | 1.93 | book |
+| PR | 11.5 | 40% | 2.52 | 60% | 1.66 | est |
+| PR | 12.5 | 32% | 3.12 | 68% | 1.47 | est |
+| PR | 13.5 | 26% | 3.86 | 74% | 1.35 | est |
+| PR | 14.5 | 20% | 4.92 | 80% | 1.26 | est |
 | PA | 8.5 | 77% | 1.30 | 23% | 4.39 | est |
 | PA | 9.5 | 70% | 1.43 | 30% | 3.34 | est |
 | PA | 10.5 | 62% | 1.61 | 38% | 2.65 | est |
@@ -2659,13 +2659,13 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 17.5 | 43% | 2.33 | 57% | 1.75 | est |
 | PTS | 18.5 | 38% | 2.62 | 62% | 1.62 | est |
 | PTS | 19.5 | 34% | 2.94 | 66% | 1.52 | est |
-| REB | 2.5 | 86% | 1.17 | 14% | 6.99 | book |
-| REB | 3.5 | 74% | 1.35 | 26% | 3.87 | book |
-| REB | 4.5 | 59% | 1.68 | 41% | 2.46 | book |
+| REB | 2.5 | 85% | 1.17 | 15% | 6.87 | book |
+| REB | 3.5 | 74% | 1.35 | 26% | 3.85 | book |
+| REB | 4.5 | 59% | 1.69 | 41% | 2.46 | book |
 | REB | 5.5 ★ | 44% | 2.26 | 56% | 1.79 | book |
 | REB | 6.5 | 31% | 3.26 | 69% | 1.44 | book |
-| REB | 7.5 | 20% | 5.11 | 80% | 1.24 | book |
-| REB | 8.5 | 12% | 8.32 | 88% | 1.14 | book |
+| REB | 7.5 | 20% | 5.08 | 80% | 1.25 | book |
+| REB | 8.5 | 12% | 8.14 | 88% | 1.14 | book |
 | AST | 0.5 | 98% | 1.02 | 2% | 54.35 | est |
 | AST | 1.5 | 91% | 1.10 | 9% | 11.12 | est |
 | AST | 2.5 | 77% | 1.30 | 23% | 4.29 | book |
@@ -2691,15 +2691,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PRA | 28.5 | 39% | 2.56 | 61% | 1.64 | est |
 | PRA | 29.5 | 35% | 2.85 | 65% | 1.54 | est |
 | PRA | 30.5 | 32% | 3.16 | 68% | 1.46 | est |
-| PR | 17.5 | 71% | 1.40 | 29% | 3.48 | est |
+| PR | 17.5 | 71% | 1.40 | 29% | 3.47 | est |
 | PR | 18.5 | 66% | 1.52 | 34% | 2.92 | est |
-| PR | 19.5 | 61% | 1.64 | 39% | 2.55 | est |
+| PR | 19.5 | 61% | 1.65 | 39% | 2.55 | est |
 | PR | 20.5 | 56% | 1.80 | 44% | 2.25 | est |
-| PR | 21.5 ★ | 51% | 1.97 | 49% | 2.03 | book |
-| PR | 22.5 | 45% | 2.20 | 55% | 1.83 | est |
+| PR | 21.5 ★ | 51% | 1.98 | 49% | 2.02 | book |
+| PR | 22.5 | 45% | 2.21 | 55% | 1.83 | est |
 | PR | 23.5 | 41% | 2.44 | 59% | 1.69 | est |
 | PR | 24.5 | 37% | 2.72 | 63% | 1.58 | est |
-| PR | 25.5 | 33% | 3.06 | 67% | 1.49 | est |
+| PR | 25.5 | 33% | 3.07 | 67% | 1.48 | est |
 | PA | 15.5 | 77% | 1.30 | 23% | 4.31 | est |
 | PA | 16.5 | 71% | 1.41 | 29% | 3.46 | est |
 | PA | 17.5 | 66% | 1.52 | 34% | 2.93 | est |
@@ -2863,25 +2863,26 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 1.5 | 92% | 1.09 | 8% | 12.50 | est |
-| PTS | 2.5 | 83% | 1.20 | 17% | 6.02 | est |
-| PTS | 3.5 | 72% | 1.39 | 28% | 3.59 | est |
-| PTS | 4.5 | 60% | 1.66 | 40% | 2.51 | est |
-| PTS | 5.5 ★ | 48% | 2.08 | 52% | 1.92 | book |
-| PTS | 6.5 | 37% | 2.70 | 63% | 1.59 | est |
+| PTS | 1.5 | 92% | 1.09 | 8% | 12.42 | est |
+| PTS | 2.5 | 83% | 1.20 | 17% | 5.99 | est |
+| PTS | 3.5 | 72% | 1.39 | 28% | 3.58 | est |
+| PTS | 4.5 | 60% | 1.67 | 40% | 2.50 | est |
+| PTS | 5.5 ★ | 48% | 2.09 | 52% | 1.92 | book |
+| PTS | 6.5 | 37% | 2.72 | 63% | 1.58 | est |
 | PTS | 7.5 | 31% | 3.24 | 69% | 1.45 | book |
-| PTS | 8.5 | 20% | 5.01 | 80% | 1.25 | est |
-| PTS | 9.5 | 18% | 5.43 | 82% | 1.23 | book |
+| PTS | 8.5 | 20% | 5.04 | 80% | 1.25 | est |
+| PTS | 9.5 | 18% | 5.42 | 82% | 1.23 | book |
 | REB | 2.5 | 59% | 1.70 | 41% | 2.44 | book |
 | REB | 3.5 | 41% | 2.47 | 59% | 1.68 | book |
 | REB | 4.5 | 25% | 3.95 | 75% | 1.34 | book |
 | REB | 5.5 | 15% | 6.76 | 85% | 1.17 | book |
-| AST | 2.5 | 66% | 1.51 | 34% | 2.98 | book |
-| AST | 3.5 | 49% | 2.06 | 51% | 1.95 | book |
+| AST | 2.5 | 66% | 1.51 | 34% | 2.97 | book |
+| AST | 3.5 | 48% | 2.06 | 52% | 1.94 | book |
 | AST | 4.5 | 32% | 3.08 | 68% | 1.48 | book |
-| AST | 6.5 | 12% | 8.40 | 88% | 1.14 | book |
+| AST | 5.5 | 20% | 4.95 | 80% | 1.25 | book |
+| AST | 6.5 | 12% | 8.43 | 88% | 1.13 | book |
 | 3PM | 0.5 | 49% | 2.03 | 51% | 1.97 | book |
-| 3PM | 1.5 | 17% | 6.05 | 83% | 1.20 | book |
+| 3PM | 1.5 | 16% | 6.08 | 84% | 1.20 | book |
 | 3PM | 2.5 | 5% | 20.00 | 95% | 1.05 | book |
 | STL | 0.5 | 74% | 1.36 | 26% | 3.81 | book |
 | STL | 1.5 | 43% | 2.35 | 57% | 1.74 | book |
@@ -2897,7 +2898,7 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PRA | 15.5 | 29% | 3.49 | 71% | 1.40 | est |
 | PRA | 16.5 | 23% | 4.26 | 77% | 1.31 | est |
 | PRA | 17.5 | 19% | 5.35 | 81% | 1.23 | est |
-| PR | 4.5 | 81% | 1.23 | 19% | 5.34 | book |
+| PR | 4.5 | 81% | 1.23 | 19% | 5.37 | book |
 | PR | 9.5 | 43% | 2.33 | 57% | 1.75 | book |
 | PA | 4.5 | 84% | 1.19 | 16% | 6.21 | book |
 | PA | 9.5 | 47% | 2.15 | 53% | 1.87 | book |
@@ -3182,11 +3183,11 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | AST | 7.5 | 36% | 2.74 | 64% | 1.57 | book |
 | AST | 8.5 | 25% | 4.01 | 75% | 1.33 | book |
 | AST | 9.5 | 16% | 6.22 | 84% | 1.19 | book |
-| 3PM | 0.5 | 90% | 1.11 | 10% | 9.96 | book |
+| 3PM | 0.5 | 90% | 1.11 | 10% | 10.12 | book |
 | 3PM | 1.5 | 73% | 1.36 | 27% | 3.75 | book |
 | 3PM | 2.5 ★ | 51% | 1.95 | 49% | 2.06 | book |
 | 3PM | 3.5 | 31% | 3.27 | 69% | 1.44 | book |
-| 3PM | 4.5 | 16% | 6.10 | 84% | 1.20 | book |
+| 3PM | 4.5 | 16% | 6.09 | 84% | 1.20 | book |
 | STL | 0.5 | 68% | 1.46 | 32% | 3.15 | book |
 | STL | 1.5 ★ | 34% | 2.91 | 66% | 1.52 | book |
 | STL | 2.5 | 14% | 7.30 | 86% | 1.16 | book |
@@ -3241,20 +3242,20 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PTS | 11.5 | 39% | 2.59 | 61% | 1.63 | book |
 | REB | 2.5 | 51% | 1.95 | 49% | 2.05 | book |
 | REB | 3.5 | 33% | 3.07 | 67% | 1.48 | book |
-| REB | 4.5 | 19% | 5.27 | 81% | 1.23 | book |
+| REB | 4.5 | 19% | 5.25 | 81% | 1.24 | book |
 | REB | 5.5 | 11% | 9.45 | 89% | 1.12 | book |
-| AST | 1.5 | 56% | 1.78 | 44% | 2.29 | book |
-| AST | 2.5 | 34% | 2.99 | 66% | 1.50 | book |
+| AST | 1.5 | 56% | 1.78 | 44% | 2.28 | book |
+| AST | 2.5 | 34% | 2.98 | 66% | 1.51 | book |
 | AST | 3.5 | 18% | 5.64 | 82% | 1.22 | book |
 | AST | 4.5 | 9% | 11.25 | 91% | 1.10 | book |
 | 3PM | 0.5 | 75% | 1.34 | 25% | 3.95 | book |
-| 3PM | 1.5 | 45% | 2.21 | 55% | 1.82 | book |
-| 3PM | 2.5 | 23% | 4.28 | 77% | 1.30 | book |
+| 3PM | 1.5 | 45% | 2.20 | 55% | 1.83 | book |
+| 3PM | 2.5 | 23% | 4.28 | 77% | 1.31 | book |
 | 3PM | 3.5 | 11% | 9.35 | 89% | 1.12 | book |
-| PRA | 9.5 | 76% | 1.32 | 24% | 4.10 | book |
+| PRA | 9.5 | 76% | 1.32 | 24% | 4.11 | book |
 | PRA | 14.5 | 50% | 1.99 | 50% | 2.01 | book |
 | PR | 9.5 | 67% | 1.49 | 33% | 3.03 | book |
 | PR | 14.5 | 39% | 2.56 | 61% | 1.64 | book |
-| PA | 12.5 | 46% | 2.20 | 54% | 1.84 | book |
+| PA | 12.5 | 45% | 2.20 | 55% | 1.83 | book |
 
 </details>
