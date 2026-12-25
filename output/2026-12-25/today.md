@@ -1,6 +1,6 @@
 # NBA model · Fri 25 Dec 2026 (US date)
 
-Updated **Sat 26 Dec, 08:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 26 Dec, 08:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -30,13 +30,13 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Ayo Dosunmu AST over 7.5 (8+) | OKC @ MIN | draftkings | 12.80 | 11.64 | 7.69 | 13.0% | 7.3% | 8.6% | +10.0% | +66.5% | 0.2% |
 | Jaden McDaniels PRA over 44.5 (45+) | OKC @ MIN | draftkings | 13.80 | 12.61 | 8.42 | 11.9% | 6.8% | 7.9% | +9.4% | +63.9% | 0.2% |
 | Jaden McDaniels REB over 11.5 (12+) | OKC @ MIN | draftkings | 17.80 | 16.53 | 11.41 | 8.8% | 5.2% | 6.0% | +7.6% | +56.0% | 0.1% |
+| VJ Edgecombe AST over 7.5 (8+) | PHI @ LAL | draftkings | 11.20 | 10.42 | 7.19 | 13.9% | 8.3% | 9.6% | +7.5% | +55.7% | 0.2% |
 | Jaden McDaniels REB over 9.5 (10+) | OKC @ MIN | draftkings | 7.20 | 6.70 | 4.64 | 21.6% | 13.0% | 14.9% | +7.4% | +55.2% | 0.3% |
-| VJ Edgecombe AST over 7.5 (8+) | PHI @ LAL | draftkings | 11.20 | 10.52 | 7.41 | 13.5% | 8.3% | 9.5% | +6.5% | +51.2% | 0.2% |
 | LaMelo Ball AST over 13.5 (14+) | OKC @ MIN | draftkings | 18.80 | 17.79 | 12.76 | 7.8% | 5.0% | 5.6% | +5.6% | +47.4% | 0.1% |
 | Jaden McDaniels PRA over 39.5 (40+) | OKC @ MIN | draftkings | 6.59 | 6.24 | 4.47 | 22.4% | 14.2% | 16.0% | +5.6% | +47.3% | 0.2% |
 | Ayo Dosunmu AST over 5.5 (6+) | OKC @ MIN | draftkings | 4.15 | 3.93 | 2.82 | 35.4% | 22.5% | 25.4% | +5.6% | +47.0% | 0.4% |
-| Austin Reaves PA over 54.5 (55+) | PHI @ LAL | draftkings | 18.60 | 17.67 | 12.73 | 7.9% | 5.0% | 5.7% | +5.4% | +46.1% | 0.1% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ MIN | draftkings | 15.20 | 14.43 | 10.40 | 9.6% | 6.2% | 6.9% | +5.4% | +46.1% | 0.1% |
+| Austin Reaves PA over 54.5 (55+) | PHI @ LAL | draftkings | 18.60 | 17.67 | 12.73 | 7.9% | 5.0% | 5.7% | +5.4% | +46.1% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -71,21 +71,21 @@ Out: Luka Doncic (LAL), Joel Embiid (PHI), Ariel Hukporti (PHI)
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Tyrese Maxey | 98% | 34.1<br><sub>34,31,33,36,31</sub> | 21.8<br><sub>29,15,31,18,17</sub> | 25.5 · –<br><sub>o 44% · u 56%</sub> | 3.2<br><sub>1,3,2,1,6</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 5.4<br><sub>2,2,4,3,2</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 2.1<br><sub>0,1,5,1,0</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2 | 0.4 | 2.3 | 30.4 |
-| VJ Edgecombe | 99% | 33.0<br><sub>38,34,40,37,29</sub> | 13.2<br><sub>9,5,16,9,7</sub> | 12.5 · –<br><sub>o 49% · u 51%</sub> | 5.1<br><sub>5,3,5,7,1</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 4.8<br><sub>6,4,4,5,3</sub> | 3.5<br><sub>o 60% · u 40%</sub> | 1.6<br><sub>0,1,3,0,1</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.4 | 0.4 | 1.8 | 23.1 |
-| LeBron James | 92% | 32.3<br><sub>33,29,38,34,-</sub> | 17.1<br><sub>16,14,21,21,-</sub> | 19.5 · –<br><sub>o 46% · u 54%</sub> | 5.9<br><sub>4,1,7,5,-</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 6.1<br><sub>5,6,6,9,-</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>3,2,3,5,-</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.2 | 0.4 | 2.7 | 29.2 |
-| Jaylen Brown | 99% | 30.2<br><sub>-,-,25,32,31</sub> | 19.7<br><sub>-,-,6,25,20</sub> | 22.5 · –<br><sub>o 45% · u 55%</sub> | 5.1<br><sub>-,-,3,3,5</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 3.9<br><sub>-,-,2,2,6</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 1.5<br><sub>-,-,0,1,2</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.3 | 2.7 | 28.6 |
+| Tyrese Maxey | 98% | 34.1<br><sub>34,31,33,36,31</sub> | 21.7<br><sub>29,15,31,18,17</sub> | 25.5 · –<br><sub>o 44% · u 56%</sub> | 3.2<br><sub>1,3,2,1,6</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 5.4<br><sub>2,2,4,3,2</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 2.1<br><sub>0,1,5,1,0</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.2 | 0.4 | 2.3 | 30.4 |
+| VJ Edgecombe | 99% | 33.0<br><sub>38,34,40,37,29</sub> | 13.1<br><sub>9,5,16,9,7</sub> | 12.5 · –<br><sub>o 49% · u 51%</sub> | 5.1<br><sub>5,3,5,7,1</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 4.8<br><sub>6,4,4,5,3</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 1.6<br><sub>0,1,3,0,1</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.4 | 0.4 | 1.8 | 23.0 |
+| LeBron James | 99% | 32.3<br><sub>33,29,38,34,-</sub> | 17.1<br><sub>16,14,21,21,-</sub> | 19.5 · –<br><sub>o 45% · u 55%</sub> | 5.9<br><sub>4,1,7,5,-</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 6.1<br><sub>5,6,6,9,-</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>3,2,3,5,-</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.2 | 0.4 | 2.7 | 29.1 |
+| Jaylen Brown | 99% | 30.2<br><sub>-,-,25,32,31</sub> | 19.6<br><sub>-,-,6,25,20</sub> | 22.5 · –<br><sub>o 45% · u 55%</sub> | 5.1<br><sub>-,-,3,3,5</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 3.8<br><sub>-,-,2,2,6</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 1.5<br><sub>-,-,0,1,2</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.4 | 2.7 | 28.5 |
 | Dean Wade | 91% | 21.8<br><sub>-,-,23,21,23</sub> | 4.0<br><sub>-,-,3,6,6</sub> | 3.5 · –<br><sub>o 49% · u 51%</sub> | 3.5<br><sub>-,-,5,1,5</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 1.2<br><sub>-,-,4,1,2</sub> |  | 0.6<br><sub>-,-,1,2,2</sub> |  | 0.7 | 0.3 | 0.5 | 8.8 |
-| Kentavious Caldwell-Pope | 99% | 20.5<br><sub>30,25,16,22,20</sub> | 5.0<br><sub>11,6,0,3,5</sub> |  | 2.0<br><sub>2,2,1,3,4</sub> |  | 1.4<br><sub>2,1,2,1,1</sub> |  | 0.6<br><sub>3,0,0,1,1</sub> |  | 0.8 | 0.2 | 0.7 | 8.4 |
-| Anfernee Simons | 99% | 19.4<br><sub>24,20,12,14,26</sub> | 8.4<br><sub>9,8,2,5,12</sub> | 6.5 · –<br><sub>o 50% · u 50%</sub> | 1.6<br><sub>2,1,1,0,2</sub> |  | 1.3<br><sub>0,1,0,0,2</sub> |  | 1.3<br><sub>3,2,0,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.5 | 0.1 | 0.8 | 11.4 |
-| Dominick Barlow | 91% | 15.6<br><sub>14,14,18,14,13</sub> | 5.4<br><sub>6,6,2,4,4</sub> |  | 3.3<br><sub>2,2,4,2,1</sub> |  | 0.6<br><sub>1,0,0,0,0</sub> |  | 0.1<br><sub>0,1,0,0,0</sub> |  | 0.7 | 0.5 | 0.5 | 9.4 |
-| Adem Bona | 99% | 15.6<br><sub>8,14,4,25,19</sub> | 4.0<br><sub>2,2,0,4,8</sub> | 4.5 · –<br><sub>o 46% · u 54%</sub> | 4.2<br><sub>6,3,0,3,5</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 0.6<br><sub>0,1,0,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.5 | 0.7 | 0.8 | 8.8 |
+| Kentavious Caldwell-Pope | 99% | 20.5<br><sub>30,25,16,22,20</sub> | 5.0<br><sub>11,6,0,3,5</sub> |  | 2.1<br><sub>2,2,1,3,4</sub> |  | 1.4<br><sub>2,1,2,1,1</sub> |  | 0.6<br><sub>3,0,0,1,1</sub> |  | 0.8 | 0.2 | 0.7 | 8.4 |
+| Anfernee Simons | 99% | 19.4<br><sub>24,20,12,14,26</sub> | 8.4<br><sub>9,8,2,5,12</sub> | 6.5 · –<br><sub>o 50% · u 50%</sub> | 1.6<br><sub>2,1,1,0,2</sub> |  | 1.3<br><sub>0,1,0,0,2</sub> |  | 1.3<br><sub>3,2,0,1,2</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.5 | 0.1 | 0.9 | 11.4 |
+| Dominick Barlow | 91% | 15.6<br><sub>14,14,18,14,13</sub> | 5.4<br><sub>6,6,2,4,4</sub> |  | 3.3<br><sub>2,2,4,2,1</sub> |  | 0.6<br><sub>1,0,0,0,0</sub> |  | 0.1<br><sub>0,1,0,0,0</sub> |  | 0.7 | 0.5 | 0.5 | 9.3 |
+| Adem Bona | 99% | 15.6<br><sub>8,14,4,25,19</sub> | 4.0<br><sub>2,2,0,4,8</sub> | 4.5 · –<br><sub>o 46% · u 54%</sub> | 4.2<br><sub>6,3,0,3,5</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 0.6<br><sub>0,1,0,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.5 | 0.8 | 0.8 | 8.8 |
 | Jabari Walker | 98% | 12.7<br><sub>7,9,-,6,20</sub> | 4.6<br><sub>0,3,-,1,9</sub> |  | 3.2<br><sub>3,1,-,1,1</sub> |  | 0.6<br><sub>1,0,-,0,0</sub> |  | 0.3<br><sub>0,1,-,0,2</sub> |  | 0.4 | 0.1 | 0.5 | 8.4 |
-| Justin Edwards | 63% | 7.8<br><sub>9,12,-,-,7</sub> | 3.0<br><sub>0,6,-,-,5</sub> |  | 1.0<br><sub>0,0,-,-,2</sub> |  | 0.5<br><sub>1,1,-,-,1</sub> |  | 0.3<br><sub>0,2,-,-,1</sub> |  | 0.3 | 0.1 | 0.3 | 4.4 |
-| Rayan Rupert | 58% | 7.4<br><sub>-,-,-,-,5</sub> | 2.7<br><sub>-,-,-,-,2</sub> |  | 1.5<br><sub>-,-,-,-,1</sub> |  | 0.6<br><sub>-,-,-,-,1</sub> |  | 0.2<br><sub>-,-,-,-,0</sub> |  | 0.4 | 0.1 | 0.4 | 4.9 |
-| Labaron Philon Jr. | 63% | 6.7<br><sub>3,14,-,-,7</sub> | 3.0<br><sub>2,7,-,-,0</sub> |  | 0.8<br><sub>0,0,-,-,0</sub> |  | 0.9<br><sub>0,2,-,-,2</sub> |  | 0.1<br><sub>0,0,-,-,0</sub> |  | 0.3 | 0.1 | 0.5 | 4.7 |
+| Justin Edwards | 63% | 7.8<br><sub>9,12,-,-,7</sub> | 3.0<br><sub>0,6,-,-,5</sub> |  | 1.0<br><sub>0,0,-,-,2</sub> |  | 0.4<br><sub>1,1,-,-,1</sub> |  | 0.3<br><sub>0,2,-,-,1</sub> |  | 0.4 | 0.1 | 0.3 | 4.4 |
+| Rayan Rupert | 58% | 7.4<br><sub>-,-,-,-,5</sub> | 2.7<br><sub>-,-,-,-,2</sub> |  | 1.5<br><sub>-,-,-,-,1</sub> |  | 0.6<br><sub>-,-,-,-,1</sub> |  | 0.2<br><sub>-,-,-,-,0</sub> |  | 0.4 | 0.1 | 0.4 | 4.8 |
+| Labaron Philon Jr. | 63% | 6.7<br><sub>3,14,-,-,7</sub> | 2.9<br><sub>2,7,-,-,0</sub> |  | 0.8<br><sub>0,0,-,-,0</sub> |  | 0.9<br><sub>0,2,-,-,2</sub> |  | 0.1<br><sub>0,0,-,-,0</sub> |  | 0.3 | 0.1 | 0.4 | 4.6 |
 | Tacko Fall | 67% | 6.3<br><sub>5,2,-,-,8</sub> | 2.0<br><sub>2,0,-,-,2</sub> |  | 1.8<br><sub>2,0,-,-,0</sub> |  | 0.2<br><sub>0,0,-,-,0</sub> |  | 0.0<br><sub>0,0,-,-,0</sub> |  | 0.2 | 0.5 | 0.4 | 4.0 |
-| Caleb Love | 63% | 5.8<br><sub>-,9,-,-,-</sub> | 2.3<br><sub>-,3,-,-,-</sub> |  | 0.8<br><sub>-,0,-,-,-</sub> |  | 0.4<br><sub>-,1,-,-,-</sub> |  | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.2 | 0.1 | 0.4 | 3.5 |
+| Caleb Love | 63% | 5.8<br><sub>-,9,-,-,-</sub> | 2.3<br><sub>-,3,-,-,-</sub> |  | 0.7<br><sub>-,0,-,-,-</sub> |  | 0.4<br><sub>-,1,-,-,-</sub> |  | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.2 | 0.1 | 0.4 | 3.5 |
 
 </details>
 
