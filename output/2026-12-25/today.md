@@ -1,6 +1,6 @@
 # NBA model · Fri 25 Dec 2026 (US date)
 
-Updated **Fri 25 Dec, 06:09 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 25 Dec, 06:39 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -24,7 +24,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Shai Gilgeous-Alexander PA over 59.5 (60+) | OKC @ MIN | draftkings | 25.00 | 19.72 | 10.40 | 9.6% | 3.7% | 5.1% | +26.6% | +140.3% | 0.3% |
 | Shai Gilgeous-Alexander PTS over 54.5 (55+) | OKC @ MIN | draftkings | 31.00 | 24.57 | 12.98 | 7.7% | 3.0% | 4.1% | +26.3% | +138.9% | 0.2% |
+| Shai Gilgeous-Alexander PA over 54.5 (55+) | OKC @ MIN | draftkings | 14.60 | 11.78 | 6.39 | 15.6% | 6.4% | 8.5% | +23.9% | +128.4% | 0.4% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ MIN | draftkings | 15.80 | 13.76 | 8.41 | 11.9% | 5.9% | 7.3% | +14.8% | +87.9% | 0.2% |
+| Shai Gilgeous-Alexander PA over 49.5 (50+) | OKC @ MIN | draftkings | 7.30 | 6.52 | 4.17 | 24.0% | 12.8% | 15.3% | +11.9% | +74.9% | 0.5% |
 | Austin Reaves PA over 54.5 (55+) | PHI @ LAL | draftkings | 19.00 | 17.33 | 11.54 | 8.7% | 4.9% | 5.8% | +9.6% | +64.6% | 0.1% |
 | Shai Gilgeous-Alexander AST over 7.5 (8+) | OKC @ MIN | draftkings | 5.39 | 5.02 | 3.48 | 28.7% | 17.3% | 19.9% | +7.3% | +54.7% | 0.4% |
 | Jaden McDaniels REB over 9.5 (10+) | OKC @ MIN | draftkings | 7.60 | 7.12 | 4.99 | 20.0% | 12.3% | 14.1% | +6.8% | +52.3% | 0.3% |
@@ -228,12 +230,6 @@ Out: Luka Doncic (LAL), Joel Embiid (PHI), Ariel Hukporti (PHI)
 ### OKC @ MIN
 Out: Joan Beringer (MIN), Anthony Edwards (MIN), Bones Hyland (MIN), Terrence Shannon Jr. (MIN), Chet Holmgren (OKC), Ajay Mitchell (OKC), Cason Wallace (OKC), Jalen Williams (OKC), Jaylin Williams (OKC)
 
-**Best player props (main lines)**
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Shai Gilgeous-Alexander AST over 5.5 (6+) | OKC @ MIN | draftkings | 2.23 | 2.21 | 1.78 | 56.3% | 42.0% | 45.2% | +0.9% | +25.6% | 0.2% |
-
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
 | Confirmed players only | 113.7–113.2 | OKC 52% | 1.94 / 2.07 | MIN +1.5 | 226.5 | MIN -5.5 covers 34%; o223.5 57% |
@@ -252,7 +248,7 @@ Out: Joan Beringer (MIN), Anthony Edwards (MIN), Bones Hyland (MIN), Terrence Sh
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Shai Gilgeous-Alexander | 99% | 36.5<br><sub>36,30,35,38,36</sub> | 34.5<br><sub>32,27,20,34,31</sub> | 32.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>1,5,2,6,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>4,5,4,6,4</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>0,2,2,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.4 | 0.9 | 2.7 | 45.0 |
+| Shai Gilgeous-Alexander | 99% | 36.5<br><sub>36,30,35,38,36</sub> | 34.5<br><sub>32,27,20,34,31</sub> | 32.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>1,5,2,6,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>4,5,4,6,4</sub> | 4.5<br><sub>o 61% · u 39%</sub> | 1.8<br><sub>0,2,2,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.4 | 0.9 | 2.7 | 45.0 |
 | Jared McCain | 99% | 31.5<br><sub>30,29,31,30,31</sub> | 16.8<br><sub>17,16,23,25,15</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 3.1<br><sub>2,1,1,2,4</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 1.9<br><sub>3,1,5,1,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>4,2,4,5,2</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 0.8 | 0.2 | 1.4 | 21.8 |
 | Isaiah Hartenstein | 80% | 30.1<br><sub>-,-,30,30,34</sub> | 9.9<br><sub>-,-,11,10,19</sub> | 9.5 · –<br><sub>o 52% · u 48%</sub> | 10.6<br><sub>-,-,5,16,12</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 3.9<br><sub>-,-,4,3,2</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 0.1<br><sub>-,-,1,0,2</sub> |  | 1.1 | 0.9 | 2.0 | 24.5 |
 | Aday Mara | 88% | 27.6<br><sub>33,31,26,25,30</sub> | 12.3<br><sub>17,21,6,12,16</sub> | 13.5 · –<br><sub>o 46% · u 54%</sub> | 8.3<br><sub>12,8,4,7,7</sub> | 8.5<br><sub>o 48% · u 52%</sub> | 2.6<br><sub>4,2,1,2,6</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 1.9 | 1.9 | 23.1 |
@@ -301,7 +297,7 @@ Out: Joan Beringer (MIN), Anthony Edwards (MIN), Bones Hyland (MIN), Terrence Sh
 | Cody Williams (MIN) | 38% | 11.4<br><sub>2,-,-,-,-</sub> | 1.1<br><sub>0,-,-,-,-</sub> |  | 1.3<br><sub>0,-,-,-,-</sub> |  | 0.4<br><sub>0,-,-,-,-</sub> |  | 0.1<br><sub>0,-,-,-,-</sub> |  | 0.3 | 0.3 | 0.5 | 2.8 |
 | Isaiah Evans (MIN) | 35% | 9.7<br><sub>2,-,-,-,-</sub> | 9.1<br><sub>0,-,-,-,-</sub> |  | 2.1<br><sub>0,-,-,-,-</sub> |  | 0.6<br><sub>0,-,-,-,-</sub> |  | 0.6<br><sub>0,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 11.8 |
 | Rocco Zikarsky (MIN) | 23% | 8.4<br><sub>-,-,-,-,-</sub> | 2.6<br><sub>-,-,-,-,-</sub> |  | 2.4<br><sub>-,-,-,-,-</sub> |  | 0.4<br><sub>-,-,-,-,-</sub> |  | 0.0<br><sub>-,-,-,-,-</sub> |  | 0.1 | 0.7 | 0.4 | 5.4 |
-| Shai Gilgeous-Alexander (OKC) | 99% | 36.5<br><sub>36,30,35,38,36</sub> | 34.6<br><sub>32,27,20,34,31</sub> | 32.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>1,5,2,6,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>4,5,4,6,4</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>0,2,2,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.4 | 0.9 | 2.7 | 45.1 |
+| Shai Gilgeous-Alexander (OKC) | 99% | 36.5<br><sub>36,30,35,38,36</sub> | 34.6<br><sub>32,27,20,34,31</sub> | 32.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>1,5,2,6,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>4,5,4,6,4</sub> | 4.5<br><sub>o 61% · u 39%</sub> | 1.8<br><sub>0,2,2,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.4 | 0.9 | 2.7 | 45.1 |
 | Jared McCain (OKC) | 99% | 31.5<br><sub>30,29,31,30,31</sub> | 16.8<br><sub>17,16,23,25,15</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 3.1<br><sub>2,1,1,2,4</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 1.9<br><sub>3,1,5,1,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>4,2,4,5,2</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 0.8 | 0.2 | 1.4 | 21.7 |
 | Isaiah Hartenstein (OKC) | 80% | 30.1<br><sub>-,-,30,30,34</sub> | 10.0<br><sub>-,-,11,10,19</sub> | 9.5 · –<br><sub>o 52% · u 48%</sub> | 10.6<br><sub>-,-,5,16,12</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 3.9<br><sub>-,-,4,3,2</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 0.1<br><sub>-,-,1,0,2</sub> |  | 1.1 | 0.9 | 2.0 | 24.5 |
 | Aday Mara (OKC) | 88% | 27.5<br><sub>33,31,26,25,30</sub> | 12.2<br><sub>17,21,6,12,16</sub> | 13.5 · –<br><sub>o 46% · u 54%</sub> | 8.2<br><sub>12,8,4,7,7</sub> | 8.5<br><sub>o 48% · u 52%</sub> | 2.6<br><sub>4,2,1,2,6</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 1.9 | 1.9 | 23.0 |
@@ -332,7 +328,7 @@ Out: Joan Beringer (MIN), Anthony Edwards (MIN), Bones Hyland (MIN), Terrence Sh
 | Rocco Zikarsky (MIN) | 23% | 7.1<br><sub>-,-,-,-,-</sub> | 2.4<br><sub>-,-,-,-,-</sub> |  | 2.1<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.0<br><sub>-,-,-,-,-</sub> |  | 0.1 | 0.6 | 0.4 | 4.9 |
 | Johni Broome (MIN) | 72% | 7.0<br><sub>13,4,5,3,2</sub> | 2.5<br><sub>5,0,2,0,0</sub> |  | 1.9<br><sub>3,0,3,1,1</sub> |  | 0.4<br><sub>0,0,0,0,0</sub> |  | 0.1<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.2 | 0.4 | 4.8 |
 | Isaiah Evans (MIN) | 35% | 6.4<br><sub>2,-,-,-,-</sub> | 6.4<br><sub>0,-,-,-,-</sub> |  | 1.3<br><sub>0,-,-,-,-</sub> |  | 0.4<br><sub>0,-,-,-,-</sub> |  | 0.4<br><sub>0,-,-,-,-</sub> |  | 0.2 | 0.1 | 0.3 | 8.1 |
-| Shai Gilgeous-Alexander (OKC) | 99% | 36.5<br><sub>36,30,35,38,36</sub> | 34.5<br><sub>32,27,20,34,31</sub> | 32.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>1,5,2,6,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>4,5,4,6,4</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>0,2,2,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.4 | 0.9 | 2.7 | 45.1 |
+| Shai Gilgeous-Alexander (OKC) | 99% | 36.5<br><sub>36,30,35,38,36</sub> | 34.5<br><sub>32,27,20,34,31</sub> | 32.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>1,5,2,6,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>4,5,4,6,4</sub> | 4.5<br><sub>o 61% · u 39%</sub> | 1.8<br><sub>0,2,2,0,1</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.4 | 0.9 | 2.7 | 45.1 |
 | Jared McCain (OKC) | 99% | 31.4<br><sub>30,29,31,30,31</sub> | 16.7<br><sub>17,16,23,25,15</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 3.1<br><sub>2,1,1,2,4</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 1.9<br><sub>3,1,5,1,2</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>4,2,4,5,2</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 0.8 | 0.2 | 1.4 | 21.7 |
 | Isaiah Hartenstein (OKC) | 80% | 30.1<br><sub>-,-,30,30,34</sub> | 10.0<br><sub>-,-,11,10,19</sub> | 9.5 · –<br><sub>o 52% · u 48%</sub> | 10.7<br><sub>-,-,5,16,12</sub> | 11.5<br><sub>o 45% · u 55%</sub> | 3.9<br><sub>-,-,4,3,2</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 0.1<br><sub>-,-,1,0,2</sub> |  | 1.1 | 0.9 | 2.0 | 24.5 |
 | Aday Mara (OKC) | 88% | 27.5<br><sub>33,31,26,25,30</sub> | 12.2<br><sub>17,21,6,12,16</sub> | 13.5 · –<br><sub>o 46% · u 54%</sub> | 8.2<br><sub>12,8,4,7,7</sub> | 8.5<br><sub>o 48% · u 52%</sub> | 2.6<br><sub>4,2,1,2,6</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.7 | 1.9 | 1.9 | 23.0 |
