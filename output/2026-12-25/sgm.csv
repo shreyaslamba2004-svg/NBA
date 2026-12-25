@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 15+ pra,2,0.5396,0.4204,2.38,2.5,2.41,0.013,1.01,2.10-2.50
-SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 10+ pa,2,0.5792,0.4543,2.2,2.31,2.22,0.0085,1.007,2.10-2.50
-SAS @ NYK,Josh Hart 9+ pts + OG Anunoby 10+ pts,2,0.5254,0.4216,2.37,2.49,2.39,0.0071,1.013,2.10-2.50
-SAS @ NYK,Dylan Harper pts under 19.5 + Mikal Bridges 10+ pa,2,0.6491,0.4693,2.13,2.24,2.08,-0.0262,0.999,1.85-2.10
-SAS @ NYK,Dylan Harper pts under 19.5 + Mikal Bridges 10+ pr,2,0.6529,0.4748,2.11,2.21,2.04,-0.0301,0.996,1.85-2.10
-SAS @ NYK,Dylan Harper pts under 19.5 + Karl-Anthony Towns 8+ reb,2,0.6428,0.4733,2.11,2.22,2.04,-0.0347,0.995,1.85-2.10
-SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,2,0.6612,0.5964,1.68,1.76,1.52,-0.0961,1.003,1.50-1.65
-SAS @ NYK,Mikal Bridges 15+ pra + Jalen Brunson 4+ ast + OG Anunoby 10+ pts,3,0.6283,0.5272,1.9,1.99,1.66,-0.1244,1.017,1.65-1.85
-SAS @ NYK,Mikal Bridges 15+ pra + Josh Hart 1+ 3pm + OG Anunoby 10+ pts,3,0.5804,0.4888,2.05,2.15,1.79,-0.1269,1.015,1.65-1.85
-SAS @ NYK,Mikal Bridges 15+ pra + Jalen Brunson 4+ ast + Josh Hart 1+ 3pm,3,0.6079,0.5048,1.98,2.08,1.73,-0.1291,1.008,1.65-1.85
-SAS @ NYK,Mikal Bridges 10+ pa + Jalen Brunson 4+ ast + OG Anunoby 10+ pts,3,0.6726,0.5683,1.76,1.85,1.53,-0.1306,1.012,1.50-1.65
-SAS @ NYK,Mikal Bridges 10+ pa + Josh Hart 1+ 3pm + OG Anunoby 10+ pts,3,0.622,0.5274,1.9,1.99,1.65,-0.1322,1.011,1.50-1.65
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4562,2.19,2.3,2.21,0.0098,1.0,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6814,0.4768,2.1,2.2,2.09,-0.0046,1.003,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5096,1.96,2.06,1.95,-0.0049,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7312,0.5048,1.98,2.08,1.97,-0.0053,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Neemias Queta 15+ pra,2,0.6417,0.4452,2.25,2.36,2.23,-0.0058,0.999,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 4+ reb,2,0.7742,0.5435,1.84,1.93,1.82,-0.0082,1.0,1.65-1.85
+SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 15+ pra,2,0.5372,0.4199,2.38,2.5,2.41,0.0119,1.01,2.10-2.50
+SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 10+ pa,2,0.577,0.4535,2.21,2.32,2.22,0.0066,1.006,2.10-2.50
+SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 10+ pr,2,0.583,0.4596,2.18,2.28,2.19,0.0044,1.005,2.10-2.50
+SAS @ NYK,Dylan Harper pts under 19.5 + Mikal Bridges 10+ pr,2,0.6639,0.4788,2.09,2.19,2.04,-0.0219,1.001,1.85-2.10
+SAS @ NYK,Dylan Harper pts under 19.5 + Mikal Bridges 10+ pa,2,0.655,0.471,2.12,2.23,2.08,-0.0227,1.0,1.85-2.10
+SAS @ NYK,Dylan Harper pts under 19.5 + Karl-Anthony Towns 8+ reb,2,0.6512,0.476,2.1,2.21,2.04,-0.0291,0.998,1.85-2.10
+SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,2,0.6572,0.5942,1.68,1.77,1.52,-0.0994,1.0,1.50-1.65
+SAS @ NYK,Mikal Bridges 15+ pra + Jalen Brunson 4+ ast + Josh Hart 1+ 3pm,3,0.6038,0.5047,1.98,2.08,1.73,-0.1293,1.01,1.65-1.85
+SAS @ NYK,Mikal Bridges 15+ pra + Jalen Brunson 4+ ast + Karl-Anthony Towns 1+ 3pm,3,0.6091,0.5115,1.95,2.05,1.7,-0.1315,1.009,1.65-1.85
+SAS @ NYK,Mikal Bridges 10+ pa + Jalen Brunson 4+ ast + Josh Hart 1+ 3pm,3,0.6486,0.5451,1.83,1.93,1.59,-0.1337,1.007,1.50-1.65
+SAS @ NYK,Mikal Bridges 15+ pra + Jalen Brunson 4+ ast + Karl-Anthony Towns 8+ reb,3,0.68,0.5708,1.75,1.84,1.52,-0.1342,1.006,1.50-1.65
+SAS @ NYK,Mikal Bridges 15+ pra + Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,3,0.5612,0.473,2.11,2.22,1.83,-0.1363,1.005,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4568,2.19,2.3,2.21,0.0107,1.0,2.10-2.50
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7312,0.4983,2.01,2.11,2.01,0.0002,0.998,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5041,1.98,2.08,1.98,-0.0001,0.998,1.85-2.10
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 4+ reb,2,0.7742,0.5378,1.86,1.95,1.85,-0.0036,1.0,1.85-2.10
 MIA @ BOS,BOS win + Giannis Antetokounmpo ast under 5.5,2,0.4497,0.4005,2.5,2.62,2.42,-0.03,1.035,2.10-2.50
-MIA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5771,0.5162,1.94,2.03,1.82,-0.0628,1.001,1.65-1.85
-MIA @ BOS,BOS win + Neemias Queta 15+ pra,2,0.5467,0.5111,1.96,2.05,1.83,-0.0639,1.014,1.65-1.85
-MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6351,0.5992,1.67,1.75,1.55,-0.0719,1.008,1.50-1.65
-MIA @ BOS,BOS win + Neemias Queta 4+ reb,2,0.6221,0.5836,1.71,1.8,1.58,-0.0775,1.001,1.50-1.65
-MIA @ BOS,BOS win + Bam Adebayo 10+ pts,2,0.6134,0.5702,1.75,1.84,1.6,-0.0869,0.988,1.50-1.65
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb + Bam Adebayo 20+ pra,3,0.6199,0.3915,2.55,2.68,2.46,-0.0376,1.004,2.10-2.50
+MIA @ BOS,BOS win + Jayson Tatum 2+ 3pm,2,0.5775,0.5512,1.81,1.9,1.69,-0.0709,1.013,1.65-1.85
+MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6351,0.5986,1.67,1.75,1.55,-0.0716,1.008,1.50-1.65
+MIA @ BOS,Klay Thompson pra under 17.5 + Bam Adebayo 4+ reb,2,0.5983,0.5002,2.0,2.1,1.85,-0.0765,0.999,1.65-1.85
+MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6238,0.5969,1.68,1.76,1.55,-0.0773,1.007,1.50-1.65
+MIA @ BOS,Klay Thompson pra under 17.5 + Giannis Antetokounmpo 25+ pra,2,0.594,0.4987,2.01,2.11,1.85,-0.0794,0.997,1.65-1.85
+MIA @ BOS,BOS win + Neemias Queta 4+ reb,2,0.6221,0.5928,1.69,1.77,1.55,-0.0819,1.001,1.50-1.65
 PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 6+ reb,2,0.6984,0.4924,2.03,2.13,2.01,-0.0094,1.001,1.85-2.10
 PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 1+ blk,2,0.6367,0.4512,2.22,2.33,2.19,-0.012,1.0,2.10-2.50
 PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 15+ pr,2,0.6654,0.4736,2.11,2.22,2.08,-0.0157,0.997,1.85-2.10
