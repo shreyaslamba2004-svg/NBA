@@ -23,14 +23,15 @@ MIA @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.5771,0.5249,1.91,2.0,1.77,-0.0721,1.
 MIA @ BOS,BOS win + Jayson Tatum 4+ ast,2,0.6151,0.585,1.71,1.79,1.58,-0.0742,1.013,1.50-1.65
 MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6351,0.5969,1.68,1.76,1.55,-0.0749,1.008,1.50-1.65
 MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6238,0.594,1.68,1.77,1.55,-0.08,1.007,1.50-1.65
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4918,2.03,2.14,2.01,-0.0124,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 6+ reb,2,0.6984,0.496,2.02,2.12,1.99,-0.013,1.001,1.85-2.10
-PHI @ LAL,Quentin Grimes pra under 25.5 + Walker Kessler 6+ reb,2,0.6979,0.4954,2.02,2.12,1.99,-0.0143,0.999,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4527,2.21,2.32,2.18,-0.0145,1.001,2.10-2.50
-PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 1+ blk,2,0.6367,0.456,2.19,2.3,2.16,-0.0165,1.0,2.10-2.50
-PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 1+ blk,2,0.6333,0.4534,2.21,2.32,2.17,-0.0175,0.999,2.10-2.50
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5567,1.8,1.89,1.73,-0.0378,1.0,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 15+ pr,2,0.7077,0.5383,1.86,1.95,1.78,-0.0404,1.001,1.65-1.85
+PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4869,2.05,2.16,2.04,-0.0081,1.0,1.85-2.10
+PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4483,2.23,2.34,2.21,-0.0102,1.001,2.10-2.50
+PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 15+ pr,2,0.6616,0.4692,2.13,2.24,2.1,-0.0142,0.997,2.10-2.50
+PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 6+ reb,2,0.6943,0.4931,2.03,2.13,2.0,-0.0144,0.999,1.85-2.10
+PHI @ LAL,Quentin Grimes pts under 17.5 + VJ Edgecombe 1+ 3pm,2,0.5816,0.4111,2.43,2.55,2.39,-0.0156,0.995,2.10-2.50
+PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 6+ reb,2,0.7332,0.529,1.89,1.98,1.85,-0.0206,1.0,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5334,1.87,1.97,1.83,-0.0227,1.0,1.65-1.85
+PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5621,1.78,1.87,1.71,-0.0415,1.0,1.65-1.85
+PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.676,0.5178,1.93,2.03,1.85,-0.0429,1.001,1.65-1.85
 OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5075,1.97,2.07,1.92,-0.0244,1.026,1.85-2.10
 OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5439,0.4196,2.38,2.5,2.29,-0.0385,1.006,2.10-2.50
 OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.4203,2.38,2.5,2.27,-0.0449,1.014,2.10-2.50
