@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4732,0.4009,2.49,2.62,2.45,-0.0181,1.04,2.10-2.50
-OKC @ MIN,Ayo Dosunmu 28+ pra + Rudy Gobert 20+ pra,2,0.5254,0.3982,2.51,2.64,2.43,-0.0339,1.01,2.10-2.50
-OKC @ MIN,Ayo Dosunmu 23+ pa + Rudy Gobert 20+ pra,2,0.5499,0.4194,2.38,2.5,2.3,-0.0371,1.009,2.10-2.50
-OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 5+ pa,2,0.6402,0.4951,2.02,2.12,1.93,-0.0451,1.003,1.85-2.10
-OKC @ MIN,Rudy Gobert 25+ pra + Ayo Dosunmu 1+ 3pm,2,0.6012,0.4666,2.14,2.25,2.04,-0.048,1.001,1.85-2.10
-OKC @ MIN,Rudy Gobert 14+ ra + Trey Lyles 1+ 3pm,2,0.579,0.4546,2.2,2.31,2.09,-0.0489,1.006,1.85-2.10
-OKC @ MIN,Rudy Gobert 13+ pa + Trey Lyles 5+ pa,2,0.6504,0.5133,1.95,2.05,1.84,-0.0554,1.002,1.65-1.85
-OKC @ MIN,Ayo Dosunmu 4+ ast + Trey Lyles 5+ pa,2,0.656,0.5239,1.91,2.0,1.79,-0.0603,1.0,1.65-1.85
-OKC @ MIN,Kenrich Williams 14+ pr + Trey Lyles 5+ pa,2,0.6235,0.5069,1.97,2.07,1.84,-0.0673,1.0,1.65-1.85
-OKC @ MIN,LaMelo Ball 6+ ast + Kenrich Williams 1+ 3pm,2,0.6443,0.5835,1.71,1.8,1.54,-0.1004,1.0,1.50-1.65
-OKC @ MIN,Trey Lyles 1+ 3pm + Rudy Gobert 8+ reb + LaMelo Ball 6+ ast,3,0.6322,0.5344,1.87,1.96,1.61,-0.1371,1.005,1.50-1.65
-OKC @ MIN,Trey Lyles 1+ 3pm + LaMelo Ball 6+ ast + Ayo Dosunmu 1+ 3pm,3,0.644,0.5464,1.83,1.92,1.58,-0.1386,1.004,1.50-1.65
+OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4715,0.4008,2.5,2.62,2.46,-0.0146,1.05,2.10-2.50
+OKC @ MIN,game over 223.5 + Kenrich Williams 10+ pr,2,0.4768,0.4016,2.49,2.61,2.42,-0.0282,1.032,2.10-2.50
+OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5422,0.4217,2.37,2.49,2.27,-0.0435,1.007,2.10-2.50
+OKC @ MIN,Rudy Gobert 25+ pra + Ayo Dosunmu 1+ 3pm,2,0.557,0.458,2.18,2.29,2.04,-0.0648,1.002,1.85-2.10
+OKC @ MIN,Rudy Gobert 14+ ra + Ayo Dosunmu 1+ 3pm,2,0.561,0.4596,2.18,2.28,2.03,-0.0651,1.004,1.85-2.10
+OKC @ MIN,game over 223.5 + Jared McCain 1+ 3pm,2,0.4924,0.4455,2.24,2.36,2.1,-0.0657,1.015,1.85-2.10
+OKC @ MIN,Rudy Gobert 13+ pa + Trey Lyles 5+ pa,2,0.586,0.5009,2.0,2.1,1.85,-0.0753,1.003,1.65-1.85
+OKC @ MIN,Ayo Dosunmu 4+ ast + Jared McCain 1+ 3pm,2,0.5832,0.5034,1.99,2.09,1.84,-0.0762,1.004,1.65-1.85
+OKC @ MIN,Ayo Dosunmu 4+ ast + LaMelo Ball 4+ ast,2,0.5862,0.5102,1.96,2.06,1.81,-0.0781,1.005,1.65-1.85
+OKC @ MIN,Kenrich Williams 10+ pr + Rudy Gobert 8+ reb + Donte DiVincenzo 1+ 3pm,3,0.6534,0.5467,1.83,1.92,1.58,-0.1369,1.001,1.50-1.65
+OKC @ MIN,Kenrich Williams 10+ pr + Ayo Dosunmu 1+ 3pm + Donte DiVincenzo 1+ 3pm,3,0.6628,0.5562,1.8,1.89,1.55,-0.1374,1.001,1.50-1.65
+OKC @ MIN,Rudy Gobert 8+ reb + Ayo Dosunmu 1+ 3pm + Kenrich Williams 1+ 3pm,3,0.6452,0.561,1.78,1.87,1.52,-0.1446,1.005,1.50-1.65
 DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Charles Bassey 10+ pr,2,0.5765,0.4023,2.49,2.61,2.45,-0.0153,0.999,2.10-2.50
 DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Brandin Podziemski 15+ pa,2,0.5904,0.4148,2.41,2.53,2.37,-0.0174,0.999,2.10-2.50
 DEN @ GSW,Brandin Podziemski 20+ pa + Charles Bassey 10+ pr,2,0.5689,0.4249,2.35,2.47,2.3,-0.0245,1.013,2.10-2.50
