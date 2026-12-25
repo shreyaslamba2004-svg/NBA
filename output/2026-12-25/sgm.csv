@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ NYK,Josh Hart 14+ pa + Mikal Bridges 15+ pra,2,0.5677,0.4232,2.36,2.48,2.3,-0.0262,1.012,2.10-2.50
-SAS @ NYK,Josh Hart 14+ pa + OG Anunoby 15+ pr,2,0.5402,0.4112,2.43,2.55,2.37,-0.0266,1.019,2.10-2.50
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 15+ pra,2,0.6097,0.4425,2.26,2.37,2.19,-0.0303,0.998,2.10-2.50
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pa,2,0.6488,0.4775,2.09,2.2,2.02,-0.0341,0.998,1.85-2.10
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pr,2,0.6558,0.4845,2.06,2.17,1.99,-0.0346,0.999,1.85-2.10
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 1+ 3pm,2,0.623,0.4652,2.15,2.26,2.07,-0.0355,1.001,1.85-2.10
-SAS @ NYK,Karl-Anthony Towns 1+ 3pm + OG Anunoby 15+ pr,2,0.6845,0.6005,1.67,1.75,1.52,-0.0862,1.005,1.50-1.65
-SAS @ NYK,Karl-Anthony Towns 1+ 3pm + Josh Hart 1+ 3pm,2,0.6766,0.5918,1.69,1.77,1.54,-0.0877,1.003,1.50-1.65
-SAS @ NYK,OG Anunoby 15+ pr + Tobias Harris 10+ pr,2,0.6766,0.5986,1.67,1.75,1.52,-0.0901,1.004,1.50-1.65
-SAS @ NYK,Mikal Bridges 15+ pra + Karl-Anthony Towns 1+ 3pm + Josh Hart 1+ 3pm,3,0.5918,0.476,2.1,2.21,1.85,-0.1195,1.009,1.65-1.85
-SAS @ NYK,Mikal Bridges 10+ pa + Karl-Anthony Towns 1+ 3pm + OG Anunoby 15+ pr,3,0.6369,0.5211,1.92,2.02,1.69,-0.1217,1.012,1.65-1.85
-SAS @ NYK,Mikal Bridges 15+ pra + OG Anunoby 15+ pr + Tobias Harris 10+ pr,3,0.5911,0.4809,2.08,2.18,1.82,-0.123,1.009,1.65-1.85
+SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pa,2,0.6543,0.4793,2.09,2.19,2.02,-0.0305,1.0,1.85-2.10
+SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 15+ pra,2,0.6064,0.4419,2.26,2.38,2.19,-0.0316,0.997,2.10-2.50
+SAS @ NYK,Dylan Harper pa under 23.5 + Mikal Bridges 10+ pa,2,0.6167,0.4533,2.21,2.32,2.13,-0.0331,0.998,2.10-2.50
+SAS @ NYK,Dylan Harper pa under 23.5 + Mikal Bridges 15+ pra,2,0.5719,0.4181,2.39,2.51,2.31,-0.0336,0.996,2.10-2.50
+SAS @ NYK,Dylan Harper pa under 23.5 + Karl-Anthony Towns 10+ pts,2,0.6372,0.4746,2.11,2.21,2.04,-0.034,1.001,1.85-2.10
+SAS @ NYK,Dylan Harper pra under 29.5 + Karl-Anthony Towns 10+ pts,2,0.6739,0.5002,2.0,2.1,1.93,-0.0344,1.0,1.85-2.10
+SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pa,2,0.6324,0.5101,1.96,2.06,1.83,-0.0657,0.999,1.65-1.85
+SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pr,2,0.6372,0.5168,1.94,2.03,1.8,-0.0678,0.999,1.65-1.85
+SAS @ NYK,Dylan Harper reb under 5.5 + Karl-Anthony Towns 10+ pts,2,0.6502,0.5315,1.88,1.98,1.75,-0.0712,0.997,1.65-1.85
+SAS @ NYK,Mikal Bridges 15+ pra + Josh Hart 1+ 3pm,2,0.6926,0.6078,1.65,1.73,1.5,-0.0878,1.004,1.50-1.65
+SAS @ NYK,Josh Hart 1+ 3pm + OG Anunoby 15+ pr,2,0.6644,0.5892,1.7,1.78,1.54,-0.0901,1.004,1.50-1.65
+SAS @ NYK,OG Anunoby 15+ pr + Tobias Harris 10+ pr,2,0.6724,0.5977,1.67,1.76,1.52,-0.0916,1.004,1.50-1.65
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4573,2.19,2.3,2.21,0.0114,1.0,2.10-2.50
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6814,0.4698,2.13,2.23,2.13,0.0025,1.003,2.10-2.50
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5039,1.98,2.08,1.99,0.0011,0.998,1.85-2.10
@@ -31,18 +31,18 @@ PHI @ LAL,Quentin Grimes pra under 26.5 + VJ Edgecombe 1+ 3pm,2,0.6159,0.4371,2.
 PHI @ LAL,Quentin Grimes pts under 18.5 + VJ Edgecombe 1+ 3pm,2,0.6189,0.4403,2.27,2.38,2.23,-0.0163,0.997,2.10-2.50
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5621,1.78,1.87,1.71,-0.0415,1.0,1.65-1.85
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 15+ pr,2,0.7077,0.5434,1.84,1.93,1.76,-0.0441,1.001,1.65-1.85
-OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5056,1.98,2.08,1.92,-0.029,1.026,1.85-2.10
-OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5439,0.4203,2.38,2.5,2.29,-0.0371,1.006,2.10-2.50
-OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.421,2.38,2.49,2.27,-0.0435,1.014,2.10-2.50
-OKC @ MIN,Ayo Dosunmu 23+ pa + Rudy Gobert 20+ pra,2,0.4973,0.3914,2.55,2.68,2.44,-0.0457,1.013,2.10-2.50
-OKC @ MIN,Ayo Dosunmu 4+ ast + Kenrich Williams 10+ pr,2,0.5719,0.4573,2.19,2.3,2.07,-0.0552,1.004,1.85-2.10
-OKC @ MIN,MIN win + Trey Lyles 1+ 3pm,2,0.4066,0.5163,1.94,2.03,1.83,-0.0553,1.016,1.65-1.85
-OKC @ MIN,Rudy Gobert 25+ pra + LaMelo Ball 4+ ast,2,0.5776,0.471,2.12,2.23,2.0,-0.056,1.004,1.85-2.10
+OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5016,1.99,2.09,1.94,-0.0264,1.026,1.85-2.10
+OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5439,0.4177,2.39,2.51,2.29,-0.0429,1.006,2.10-2.50
+OKC @ MIN,Ayo Dosunmu 23+ pa + Rudy Gobert 20+ pra,2,0.4973,0.3883,2.58,2.7,2.46,-0.0431,1.013,2.10-2.50
+OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5568,0.4341,2.3,2.42,2.2,-0.0448,1.004,2.10-2.50
+OKC @ MIN,Ayo Dosunmu 4+ ast + Kenrich Williams 10+ pr,2,0.5719,0.4537,2.2,2.31,2.09,-0.051,1.004,1.85-2.10
+OKC @ MIN,MIN win + Trey Lyles 1+ 3pm,2,0.4066,0.5161,1.94,2.03,1.83,-0.0551,1.016,1.65-1.85
+OKC @ MIN,MIN win + LaMelo Ball 20+ pra,2,0.4676,0.5959,1.68,1.76,1.58,-0.0574,1.014,1.50-1.65
+OKC @ MIN,Shai Gilgeous-Alexander 5+ ast + Rudy Gobert 20+ pra,2,0.5675,0.4517,2.21,2.32,2.09,-0.0577,1.001,1.85-2.10
 OKC @ MIN,MIN win + Ayo Dosunmu 1+ 3pm,2,0.4396,0.5514,1.81,1.9,1.71,-0.0578,1.009,1.65-1.85
-OKC @ MIN,MIN win + LaMelo Ball 4+ ast,2,0.4543,0.5817,1.72,1.8,1.61,-0.0611,1.012,1.50-1.65
-OKC @ MIN,MIN win + Rudy Gobert 8+ reb,2,0.4265,0.5409,1.85,1.94,1.72,-0.0698,0.999,1.65-1.85
-OKC @ MIN,MIN win + Jared McCain 1+ 3pm,2,0.4401,0.5683,1.76,1.85,1.62,-0.0817,0.992,1.50-1.65
-OKC @ MIN,Kenrich Williams 1+ 3pm + Trey Lyles 4+ reb,2,0.6408,0.5929,1.69,1.77,1.51,-0.1045,1.002,1.50-1.65
+OKC @ MIN,Ayo Dosunmu 4+ ast + Jared McCain 10+ pr,2,0.6204,0.5135,1.95,2.04,1.82,-0.0665,1.001,1.65-1.85
+OKC @ MIN,MIN win + Jared McCain 10+ pr,2,0.4538,0.5745,1.74,1.83,1.6,-0.0787,0.989,1.50-1.65
+OKC @ MIN,Kenrich Williams 10+ pr + Ayo Dosunmu 1+ 3pm + Trey Lyles 1+ 3pm,3,0.6552,0.5398,1.85,1.95,1.61,-0.1313,1.003,1.50-1.65
 DEN @ GSW,Nikola Jokic pr under 35.5 + Brandin Podziemski 15+ pa,2,0.5555,0.4149,2.41,2.53,2.3,-0.0445,0.995,2.10-2.50
 DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 15+ pa,2,0.6293,0.4881,2.05,2.15,1.95,-0.0469,1.006,1.85-2.10
 DEN @ GSW,Jamal Murray ast under 6.5 + Brandin Podziemski 15+ pa,2,0.5323,0.4013,2.49,2.62,2.37,-0.0475,0.995,2.10-2.50
