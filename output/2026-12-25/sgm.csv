@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 15+ pra,2,0.5396,0.4173,2.4,2.52,2.43,0.0155,1.01,2.10-2.50
-SAS @ NYK,Josh Hart 9+ pts + Karl-Anthony Towns 25+ pra,2,0.5791,0.4473,2.24,2.35,2.26,0.0124,1.006,2.10-2.50
-SAS @ NYK,Josh Hart 9+ pts + OG Anunoby 15+ pr,2,0.5173,0.4079,2.45,2.57,2.48,0.0095,1.01,2.10-2.50
-SAS @ NYK,Dylan Harper pts under 19.5 + Mikal Bridges 10+ pr,2,0.6529,0.4736,2.11,2.22,2.05,-0.0294,0.996,1.85-2.10
-SAS @ NYK,Dylan Harper pts under 19.5 + Karl-Anthony Towns 8+ reb,2,0.6428,0.47,2.13,2.23,2.06,-0.0326,0.995,1.85-2.10
-SAS @ NYK,Dylan Harper pra under 28.5 + Karl-Anthony Towns 25+ pra,2,0.6207,0.459,2.18,2.29,2.1,-0.0367,0.998,1.85-2.10
-SAS @ NYK,Mikal Bridges 15+ pra + OG Anunoby 15+ pr,2,0.7051,0.6116,1.64,1.72,1.51,-0.0789,1.01,1.50-1.65
-SAS @ NYK,Mikal Bridges 15+ pra + Josh Hart 1+ 3pm,2,0.6926,0.6057,1.65,1.73,1.51,-0.0866,1.004,1.50-1.65
-SAS @ NYK,Carter Bryant 5+ pr + OG Anunoby 15+ pr,2,0.6785,0.5965,1.68,1.76,1.52,-0.0913,1.0,1.50-1.65
-SAS @ NYK,Karl-Anthony Towns 25+ pra + Mikal Bridges 15+ pra + OG Anunoby 15+ pr,3,0.6533,0.5222,1.91,2.01,1.7,-0.1101,1.018,1.65-1.85
-SAS @ NYK,Mikal Bridges 15+ pra + OG Anunoby 15+ pr + Jalen Brunson 4+ ast,3,0.6218,0.509,1.96,2.06,1.74,-0.1156,1.019,1.65-1.85
-SAS @ NYK,Karl-Anthony Towns 25+ pra + Mikal Bridges 15+ pra + Carter Bryant 5+ pr,3,0.6553,0.5207,1.92,2.02,1.7,-0.1174,1.008,1.65-1.85
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4456,2.24,2.36,2.29,0.0193,1.0,2.10-2.50
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5028,1.99,2.09,1.99,0.001,0.998,1.85-2.10
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7312,0.4975,2.01,2.11,2.01,0.001,0.998,1.85-2.10

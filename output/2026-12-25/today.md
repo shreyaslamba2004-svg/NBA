@@ -1,6 +1,6 @@
 # NBA model · Fri 25 Dec 2026 (US date)
 
-Updated **Sat 26 Dec, 04:10 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 26 Dec, 04:15 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -14,9 +14,7 @@ Updated **Sat 26 Dec, 04:10 AM** Sydney time. Decimal odds. Stakes are quarter-K
 
 DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Australian books are priced about 40 minutes before each tip. **A DraftKings bet is an early flag:** Aussie lines usually sit close, so check Sportsbet's line and price. **Min odds** is the break-even price on the Blend: any price at or above it is +EV, and the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) works out the stake at the price you actually find.
 
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Josh Hart PTS over 8.5 (9+) | SAS @ NYK | pointsbetau | 2.00 | 1.90 | 1.60 | 62.6% | 49.5% | 52.5% | +5.0% | +25.2% | 1.2% |
+_No bets clear the edge threshold right now._
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -29,15 +27,11 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Rudy Gobert AST over 5.5 (6+) | OKC @ MIN | draftkings | 20.80 | 18.62 | 11.94 | 8.4% | 4.5% | 5.4% | +11.7% | +74.2% | 0.1% |
 | Shai Gilgeous-Alexander PTS over 44.5 (45+) | OKC @ MIN | draftkings | 9.60 | 8.72 | 5.75 | 17.4% | 9.7% | 11.5% | +10.1% | +67.1% | 0.3% |
 | Ayo Dosunmu AST over 7.5 (8+) | OKC @ MIN | draftkings | 14.60 | 13.30 | 8.82 | 11.3% | 6.4% | 7.5% | +9.8% | +65.6% | 0.2% |
-| Karl-Anthony Towns PRA over 54.5 (55+) | SAS @ NYK | draftkings | 17.80 | 16.53 | 11.35 | 8.8% | 5.2% | 6.0% | +7.8% | +56.8% | 0.1% |
 | Shai Gilgeous-Alexander PR over 49.5 (50+) | OKC @ MIN | draftkings | 9.10 | 8.46 | 5.83 | 17.1% | 10.3% | 11.8% | +7.6% | +56.0% | 0.2% |
 | Austin Reaves PA over 54.5 (55+) | PHI @ LAL | draftkings | 19.80 | 18.42 | 12.73 | 7.9% | 4.7% | 5.4% | +7.5% | +55.6% | 0.1% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | OKC @ MIN | draftkings | 15.60 | 14.53 | 10.06 | 9.9% | 6.0% | 6.9% | +7.4% | +55.1% | 0.1% |
 | Rudy Gobert PRA over 39.5 (40+) | OKC @ MIN | draftkings | 19.20 | 17.95 | 12.55 | 8.0% | 4.9% | 5.6% | +6.9% | +53.0% | 0.1% |
-| Karl-Anthony Towns PRA over 49.5 (50+) | SAS @ NYK | draftkings | 9.40 | 8.86 | 6.28 | 15.9% | 9.9% | 11.3% | +6.2% | +49.6% | 0.2% |
-| Jalen Brunson AST over 9.5 (10+) | SAS @ NYK | draftkings | 8.60 | 8.11 | 5.77 | 17.3% | 10.9% | 12.3% | +6.0% | +49.0% | 0.2% |
 | Jaden McDaniels REB over 9.5 (10+) | OKC @ MIN | draftkings | 7.50 | 7.10 | 5.09 | 19.6% | 12.5% | 14.1% | +5.6% | +47.3% | 0.2% |
-| Jalen Brunson AST over 11.5 (12+) | SAS @ NYK | draftkings | 22.00 | 20.83 | 14.99 | 6.7% | 4.2% | 4.8% | +5.5% | +46.8% | 0.1% |
 | Shai Gilgeous-Alexander AST over 7.5 (8+) | OKC @ MIN | draftkings | 5.67 | 5.38 | 3.88 | 25.8% | 16.5% | 18.6% | +5.3% | +46.0% | 0.3% |
 | VJ Edgecombe AST over 7.5 (8+) | PHI @ LAL | draftkings | 11.00 | 10.46 | 7.57 | 13.2% | 8.5% | 9.6% | +5.2% | +45.3% | 0.1% |
 
@@ -63,77 +57,10 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| SAS @ NYK | Sat 26 Dec 04:00 | 111.2–107.1 | SAS 62% | 1.63 / 2.60 | NYK +4.5 | 218.5 | NYK +4.5 covers 50%; o211.5 64% |
 | MIA @ BOS | Sat 26 Dec 06:30 | 111.6–118.2 | MIA 32% | 3.16 / 1.46 | BOS -6.5 | 229.5 | BOS -6.5 covers 51%; o226.5 57% |
 | PHI @ LAL | Sat 26 Dec 09:00 | 107.7–113.8 | PHI 33% | 2.99 / 1.50 | LAL -6.5 | 221.5 | LAL -1.5 covers 64%; o219.5 54% |
 | OKC @ MIN | Sat 26 Dec 12:00 | 113.0–111.6 | OKC 54% | 1.85 / 2.18 | MIN +1.5 | 224.5 | MIN -4.5 covers 34%; o223.5 52% |
 | DEN @ GSW | Sat 26 Dec 14:30 | 117.7–114.9 | DEN 58% | 1.73 / 2.38 | GSW +3.5 | 232.5 | GSW +4.5 covers 54%; o235.5 44% |
-
-### SAS @ NYK
-Out: Mohamed Diawara (NYK), Miles McBride (NYK), Landry Shamet (NYK), De'Aaron Fox (SAS), Keldon Johnson (SAS)
-
-**Best player props (main lines)**
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Josh Hart PTS over 8.5 (9+) | SAS @ NYK | pointsbetau | 2.00 | 1.90 | 1.60 | 62.6% | 49.5% | 52.5% | +5.0% | +25.2% | 1.2% |
-| Dylan Harper PTS under 18.5 | SAS @ NYK | betright | 1.85 | 1.82 | 1.51 | 66.4% | 51.6% | 55.0% | +1.5% | +22.7% | 0.4% |
-| Victor Wembanyama PTS under 29.5 | SAS @ NYK | draftkings | 1.93 | 1.90 | 1.57 | 63.7% | 49.3% | 52.5% | +1.2% | +22.7% | 0.3% |
-| Jalen Brunson PTS under 25.5 | SAS @ NYK | betright | 1.95 | 1.93 | 1.81 | 55.1% | 50.7% | 51.7% | +1.0% | +7.6% | 0.2% |
-| Dylan Harper RA under 9.5 | SAS @ NYK | draftkings | 2.08 | 2.08 | 1.69 | 59.3% | 45.0% | 48.2% | +0.2% | +23.3% | 0.1% |
-
-| Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
-|---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 111.2–107.1 | SAS 62% | 1.63 / 2.60 | NYK +4.5 | 218.5 | NYK +4.5 covers 50%; o211.5 64% |
-| Expected (weighted by chance each plays) | 111.1–107.1 | SAS 61% | 1.63 / 2.58 | NYK +4.5 | 218.5 | NYK +4.5 covers 51%; o211.5 64% |
-
-**Questionable players: chance to play, and their projection if they do**
-
-| Player | Status | Chance | Min | PTS | REB | AST | 3PM | STL | BLK | TOV | PRA | Effect on others |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Maliq Brown (SAS) | Day-To-Day | 70% | 6.3 | 0.3 | 1.4 | 0.7 | 0.0 | 0.1 | 0.2 | 0.3 | 2.4 | small |
-
-<details><summary>SAS players (confirmed only)</summary>
-
-| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Victor Wembanyama | 99% | 32.8<br><sub>27,34,35,-,34</sub> | 27.1<br><sub>26,28,27,-,25</sub> | 29.5 · 29.5<br><sub>o 47% · u 53%</sub> | 11.8<br><sub>16,13,12,-,16</sub> | 12.5<br><sub>o 45% · u 55%</sub> | 2.9<br><sub>3,3,1,-,0</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 1.9<br><sub>2,3,0,-,1</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.1 | 3.1 | 2.4 | 41.8 |
-| Stephon Castle | 99% | 31.9<br><sub>28,36,32,31,33</sub> | 16.8<br><sub>21,15,16,25,14</sub> | 15.5 · 15.5<br><sub>o 51% · u 49%</sub> | 4.7<br><sub>2,4,4,3,1</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 6.9<br><sub>8,10,9,6,7</sub> | 7.5<br><sub>o 46% · u 54%</sub> | 1.9<br><sub>0,2,2,4,3</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 1.0 | 0.4 | 2.8 | 28.4 |
-| Devin Vassell | 99% | 31.2<br><sub>27,35,31,-,32</sub> | 12.0<br><sub>13,8,21,-,5</sub> | 11.5 · 11.5<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>2,3,6,-,2</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 2.7<br><sub>3,2,5,-,3</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 1.8<br><sub>2,0,3,-,1</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.1 | 0.4 | 0.9 | 18.4 |
-| Dylan Harper | 99% | 30.3<br><sub>32,32,34,32,35</sub> | 16.5<br><sub>17,25,13,30,21</sub> | 18.5 · 18.5<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>4,3,7,5,8</sub> | 5.5<br><sub>o 41% · u 59%</sub> | 4.5<br><sub>7,4,7,7,2</sub> | 4.5<br><sub>o 52% · u 48%</sub> | 1.1<br><sub>1,1,0,2,1</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.8 | 0.2 | 1.9 | 25.6 |
-| Julian Champagnie | 99% | 29.7<br><sub>31,31,33,35,32</sub> | 10.2<br><sub>6,14,24,8,11</sub> | 9.5 · 9.5<br><sub>o 51% · u 49%</sub> | 5.0<br><sub>7,5,9,7,7</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 1.6<br><sub>2,0,1,4,2</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 2.1<br><sub>2,4,4,2,2</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 0.8 | 0.5 | 0.8 | 16.8 |
-| Tobias Harris | 98% | 23.3<br><sub>-,23,-,26,23</sub> | 10.5<br><sub>-,10,-,16,5</sub> | 9.5 · 9.5<br><sub>o 49% · u 51%</sub> | 5.0<br><sub>-,12,-,3,8</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 1.5<br><sub>-,1,-,2,4</sub> |  | 1.0<br><sub>-,0,-,3,0</sub> |  | 0.9 | 0.4 | 1.0 | 17.1 |
-| Carter Bryant | 99% | 19.4<br><sub>28,20,30,27,17</sub> | 5.6<br><sub>10,3,5,19,8</sub> | 5.5 · –<br><sub>o 53% · u 47%</sub> | 3.1<br><sub>2,0,7,8,1</sub> |  | 1.0<br><sub>0,2,2,1,0</sub> |  | 0.8<br><sub>2,1,1,4,1</sub> |  | 0.6 | 0.4 | 0.7 | 9.7 |
-| Luke Kornet | 99% | 11.0<br><sub>-,12,13,22,4</sub> | 2.6<br><sub>-,4,0,6,0</sub> |  | 2.7<br><sub>-,4,3,5,1</sub> |  | 0.8<br><sub>-,0,0,3,0</sub> |  | 0.0<br><sub>-,0,0,0,0</sub> |  | 0.3 | 0.4 | 0.3 | 6.2 |
-| Harrison Barnes | 88% | 9.8<br><sub>14,-,20,6,3</sub> | 3.0<br><sub>0,-,3,0,0</sub> |  | 1.1<br><sub>0,-,1,0,1</sub> |  | 0.6<br><sub>0,-,1,0,0</sub> |  | 0.3<br><sub>0,-,1,0,0</sub> |  | 0.2 | 0.1 | 0.3 | 4.7 |
-| Ja'Kobi Gillespie | 88% | 9.5<br><sub>11,3,4,15,13</sub> | 2.8<br><sub>3,0,0,2,2</sub> |  | 0.8<br><sub>0,0,0,1,0</sub> |  | 0.8<br><sub>0,0,0,1,2</sub> |  | 0.3<br><sub>1,0,0,0,0</sub> |  | 0.4 | 0.1 | 0.3 | 4.3 |
-| Jordan McLaughlin | 91% | 9.1<br><sub>17,12,8,14,4</sub> | 2.2<br><sub>4,0,0,4,0</sub> |  | 1.2<br><sub>6,2,3,1,0</sub> |  | 1.1<br><sub>2,0,1,1,2</sub> |  | 0.1<br><sub>0,0,0,1,0</sub> |  | 0.5 | 0.1 | 0.4 | 4.6 |
-| Tarris Reed Jr. | 91% | 8.9<br><sub>20,2,1,21,10</sub> | 2.4<br><sub>6,0,0,6,3</sub> |  | 2.8<br><sub>8,0,1,9,1</sub> |  | 0.3<br><sub>0,0,0,2,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.4 | 0.5 | 5.5 |
-| David Jones Garcia | 63% | 6.4<br><sub>2,-,1,10,-</sub> | 2.5<br><sub>0,-,0,2,-</sub> |  | 1.3<br><sub>1,-,0,4,-</sub> |  | 0.9<br><sub>0,-,0,3,-</sub> |  | 0.1<br><sub>0,-,0,0,-</sub> |  | 0.3 | 0.1 | 0.4 | 4.8 |
-
-</details>
-
-<details><summary>NYK players (confirmed only)</summary>
-
-| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jalen Brunson | 99% | 37.7<br><sub>36,39,37,-,38</sub> | 25.7<br><sub>17,25,28,-,29</sub> | 25.5 · 25.5<br><sub>o 48% · u 52%</sub> | 3.1<br><sub>3,1,1,-,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 6.7<br><sub>3,12,4,-,7</sub> | 5.5<br><sub>o 57% · u 43%</sub> | 2.5<br><sub>1,1,2,-,2</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.2 | 2.6 | 35.5 |
-| Mikal Bridges | 99% | 36.1<br><sub>41,32,35,36,40</sub> | 14.7<br><sub>30,5,18,14,27</sub> | 12.5 · 12.5<br><sub>o 52% · u 48%</sub> | 3.9<br><sub>3,1,5,6,1</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 3.6<br><sub>3,3,4,5,4</sub> | 2.5<br><sub>o 61% · u 39%</sub> | 2.0<br><sub>6,1,4,2,7</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.2 | 0.5 | 1.2 | 22.1 |
-| Karl-Anthony Towns | 99% | 35.2<br><sub>28,36,33,36,38</sub> | 21.3<br><sub>17,16,23,22,22</sub> | 18.5 · 18.5<br><sub>o 49% · u 51%</sub> | 13.2<br><sub>13,11,15,19,15</sub> | 12.5<br><sub>o 48% · u 52%</sub> | 4.2<br><sub>2,4,4,6,3</sub> | 3.5<br><sub>o 50% · u 50%</sub> | 1.7<br><sub>0,1,2,2,0</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.7 | 2.7 | 38.8 |
-| Josh Hart | 99% | 35.1<br><sub>27,35,32,35,41</sub> | 10.6<br><sub>4,18,5,9,11</sub> | 8.5 · 8.5<br><sub>o 52% · u 48%</sub> | 7.4<br><sub>7,4,7,8,7</sub> | 7.5<br><sub>o 46% · u 54%</sub> | 5.2<br><sub>9,2,8,4,9</sub> | 4.5<br><sub>o 51% · u 49%</sub> | 1.5<br><sub>0,5,1,2,1</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 1.3 | 0.2 | 1.7 | 23.1 |
-| OG Anunoby | 99% | 34.7<br><sub>31,34,33,34,31</sub> | 15.7<br><sub>17,20,10,15,12</sub> | 14.5 · 14.5<br><sub>o 48% · u 52%</sub> | 5.5<br><sub>5,10,2,5,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 2.1<br><sub>3,2,2,3,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 2.2<br><sub>4,2,1,3,2</sub> | 1.5<br><sub>o 63% · u 37%</sub> | 1.2 | 0.7 | 1.4 | 23.3 |
-| Jose Alvarado | 88% | 16.1<br><sub>-,1,17,29,16</sub> | 5.7<br><sub>-,0,8,10,6</sub> | 5.5 · –<br><sub>o 47% · u 53%</sub> | 1.8<br><sub>-,0,1,3,1</sub> |  | 2.1<br><sub>-,0,1,5,0</sub> |  | 0.8<br><sub>-,0,2,2,2</sub> |  | 0.7 | 0.1 | 0.8 | 9.6 |
-| Tyler Kolek | 88% | 14.1<br><sub>12,9,17,20,10</sub> | 4.9<br><sub>3,2,6,13,0</sub> | 4.5 · –<br><sub>o 47% · u 53%</sub> | 1.8<br><sub>2,0,2,1,2</sub> |  | 3.1<br><sub>4,3,4,2,2</sub> |  | 0.5<br><sub>0,0,2,3,0</sub> |  | 0.4 | 0.1 | 0.7 | 9.8 |
-| Pacome Dadiet | 67% | 11.7<br><sub>2,-,4,14,17</sub> | 3.9<br><sub>0,-,0,12,2</sub> |  | 1.6<br><sub>0,-,0,0,1</sub> |  | 0.7<br><sub>0,-,0,1,1</sub> |  | 0.4<br><sub>0,-,0,3,0</sub> |  | 0.3 | 0.1 | 0.3 | 6.1 |
-| James Wiseman | 88% | 11.3<br><sub>17,12,15,12,8</sub> | 3.9<br><sub>6,4,4,2,5</sub> |  | 3.6<br><sub>6,6,8,2,2</sub> |  | 0.5<br><sub>2,0,1,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.4 | 0.7 | 8.0 |
-| Andre Drummond | 58% | 9.5<br><sub>-,-,-,-,2</sub> | 2.9<br><sub>-,-,-,-,0</sub> |  | 3.8<br><sub>-,-,-,-,0</sub> |  | 0.5<br><sub>-,-,-,-,0</sub> |  | 0.1<br><sub>-,-,-,-,0</sub> |  | 0.3 | 0.3 | 0.5 | 7.2 |
-| Dalton Knecht | 58% | 9.5<br><sub>4,12,17,17,-</sub> | 3.4<br><sub>0,7,3,3,-</sub> |  | 1.5<br><sub>0,1,3,3,-</sub> |  | 0.4<br><sub>1,0,0,0,-</sub> |  | 0.4<br><sub>0,1,1,1,-</sub> |  | 0.2 | 0.1 | 0.3 | 5.4 |
-| Jordan Clarkson | 71% | 9.4<br><sub>-,-,-,-,-</sub> | 4.1<br><sub>-,-,-,-,-</sub> |  | 1.2<br><sub>-,-,-,-,-</sub> |  | 0.7<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.1 | 0.5 | 6.0 |
-| Jaden Akins | 38% | 6.6<br><sub>-,-,-,6,-</sub> | 0.3<br><sub>-,-,-,0,-</sub> |  | 0.2<br><sub>-,-,-,0,-</sub> |  | 0.4<br><sub>-,-,-,0,-</sub> |  | 0.0<br><sub>-,-,-,0,-</sub> |  | 0.2 | 0.1 | 0.3 | 0.9 |
-| Tyler Nickel | 67% | 5.7<br><sub>-,1,-,-,-</sub> | 2.5<br><sub>-,0,-,-,-</sub> |  | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.4<br><sub>-,0,-,-,-</sub> |  | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.1 | 0.1 | 0.2 | 3.1 |
-
-</details>
-
 
 ### MIA @ BOS
 <details><summary>MIA players (confirmed only)</summary>
