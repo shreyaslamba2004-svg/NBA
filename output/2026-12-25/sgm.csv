@@ -1,12 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ LAL,Jaylen Brown pts under 22.5 + Ziaire Williams 5+ pa,2,0.5999,0.4673,2.14,2.25,2.17,0.016,0.999,2.10-2.50
-PHI @ LAL,Jaylen Brown pts under 22.5 + Ziaire Williams 5+ pra,2,0.6429,0.5071,1.97,2.07,2.0,0.0131,1.0,1.85-2.10
-PHI @ LAL,Jaylen Brown pts under 22.5 + Walker Kessler 1+ blk,2,0.5867,0.4669,2.14,2.25,2.16,0.0086,0.999,2.10-2.50
-PHI @ LAL,Jaylen Brown pts under 22.5 + VJ Edgecombe 1+ 3pm,2,0.5396,0.4255,2.35,2.47,2.36,0.0054,0.993,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 17.5 + Ziaire Williams 5+ pra,2,0.6911,0.5126,1.95,2.05,1.95,-0.003,0.998,1.85-2.10
-PHI @ LAL,Tyrese Maxey pts under 25.5 + Ziaire Williams 5+ pra,2,0.6666,0.5095,1.96,2.06,1.95,-0.0089,0.999,1.85-2.10
-PHI @ LAL,Quentin Grimes pa under 21.5 + Ziaire Williams 5+ pra,2,0.6955,0.521,1.92,2.02,1.85,-0.037,0.998,1.65-1.85
-PHI @ LAL,Adem Bona reb under 5.5 + Ziaire Williams 5+ pra,2,0.6765,0.5183,1.93,2.03,1.84,-0.0454,0.999,1.65-1.85
 OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5807,0.4314,2.32,2.43,2.25,-0.0297,1.007,2.10-2.50
 OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5943,0.4499,2.22,2.33,2.15,-0.0335,1.004,2.10-2.50
 OKC @ MIN,Rudy Gobert 14+ ra + Kenrich Williams 10+ pr,2,0.5716,0.4279,2.34,2.45,2.26,-0.034,1.006,2.10-2.50
@@ -19,14 +11,15 @@ OKC @ MIN,Shai Gilgeous-Alexander 5+ ast + Trey Lyles 5+ pa,2,0.6446,0.5355,1.87
 OKC @ MIN,Kenrich Williams 10+ pr + LaMelo Ball 6+ ast,2,0.6973,0.5946,1.68,1.77,1.55,-0.0812,1.001,1.50-1.65
 OKC @ MIN,LaMelo Ball 6+ ast + Kenrich Williams 1+ 3pm,2,0.6443,0.5848,1.71,1.8,1.54,-0.101,1.0,1.50-1.65
 OKC @ MIN,Kenrich Williams 10+ pr + Rudy Gobert 15+ pra + LaMelo Ball 6+ ast,3,0.6802,0.5448,1.84,1.93,1.61,-0.1244,1.002,1.50-1.65
-DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Brandin Podziemski 1+ 3pm,2,0.6371,0.4765,2.1,2.2,2.02,-0.0363,1.0,1.85-2.10
-DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Jamal Murray 1+ 3pm,2,0.6354,0.4797,2.08,2.19,2.0,-0.0419,0.997,1.85-2.10
-DEN @ GSW,game over 236.5 + Nikola Jokic 30+ pra,2,0.3817,0.4617,2.17,2.27,2.07,-0.0422,1.043,1.85-2.10
-DEN @ GSW,game over 236.5 + Jamal Murray 2+ 3pm,2,0.328,0.3959,2.53,2.65,2.42,-0.0435,1.041,2.10-2.50
-DEN @ GSW,game over 236.5 + Nikola Jokic 6+ ast,2,0.3626,0.44,2.27,2.39,2.16,-0.0497,1.036,2.10-2.50
-DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Nikola Jokic 6+ ast,2,0.5825,0.4458,2.24,2.36,2.13,-0.0501,0.992,2.10-2.50
-DEN @ GSW,Derrick Jones Jr. 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.6617,0.5394,1.85,1.95,1.73,-0.0658,1.002,1.65-1.85
-DEN @ GSW,Derrick Jones Jr. 3pm under 1.5 + Jamal Murray 1+ 3pm,2,0.6597,0.5429,1.84,1.93,1.71,-0.0715,0.999,1.65-1.85
-DEN @ GSW,Derrick Jones Jr. 3pm under 1.5 + Yaxel Lendeborg 10+ pts,2,0.6365,0.5287,1.89,1.99,1.76,-0.072,1.001,1.65-1.85
-DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.6747,0.5654,1.77,1.86,1.64,-0.0747,1.002,1.50-1.65
-DEN @ GSW,Yaxel Lendeborg 4+ ast + Cameron Johnson 10+ pra,2,0.6693,0.5699,1.75,1.84,1.62,-0.0789,1.002,1.50-1.65
+DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Charles Bassey 4+ reb,2,0.5835,0.4184,2.39,2.51,2.33,-0.0239,0.999,2.10-2.50
+DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Brandin Podziemski 1+ 3pm,2,0.6371,0.475,2.11,2.21,2.03,-0.0354,1.0,1.85-2.10
+DEN @ GSW,Derrick Jones Jr. pr under 16.5 + Charles Bassey 4+ reb,2,0.5955,0.4426,2.26,2.37,2.17,-0.0383,0.999,2.10-2.50
+DEN @ GSW,Brandin Podziemski 21+ pa + Charles Bassey 4+ reb,2,0.5303,0.4066,2.46,2.58,2.37,-0.0384,1.01,2.10-2.50
+DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Nikola Jokic 20+ pr,2,0.6393,0.4832,2.07,2.17,1.98,-0.042,0.997,1.85-2.10
+DEN @ GSW,game over 236.5 + Nikola Jokic 30+ pra,2,0.3817,0.4614,2.17,2.28,2.08,-0.0421,1.043,1.85-2.10
+DEN @ GSW,Derrick Jones Jr. pr under 16.5 + Nikola Jokic 20+ pr,2,0.6529,0.5115,1.95,2.05,1.85,-0.0555,0.997,1.65-1.85
+DEN @ GSW,Charles Bassey 14+ pr + Nikola Jokic 20+ pr,2,0.6262,0.5074,1.97,2.07,1.85,-0.0631,1.002,1.65-1.85
+DEN @ GSW,Derrick Jones Jr. 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.6617,0.5377,1.86,1.95,1.74,-0.0649,1.002,1.65-1.85
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.6747,0.5627,1.78,1.87,1.65,-0.0734,1.002,1.50-1.65
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Cameron Johnson 10+ pra,2,0.6693,0.5711,1.75,1.84,1.61,-0.0793,1.002,1.50-1.65
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Nikola Jokic 20+ pr,2,0.6771,0.5725,1.75,1.83,1.61,-0.0796,0.999,1.50-1.65
