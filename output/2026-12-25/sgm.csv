@@ -20,15 +20,15 @@ OKC @ MIN,Shai Gilgeous-Alexander 5+ ast + Trey Lyles 5+ pa,2,0.6446,0.5355,1.87
 OKC @ MIN,Kenrich Williams 10+ pr + LaMelo Ball 6+ ast,2,0.6973,0.5946,1.68,1.77,1.55,-0.0812,1.001,1.50-1.65
 OKC @ MIN,LaMelo Ball 6+ ast + Kenrich Williams 1+ 3pm,2,0.6443,0.5848,1.71,1.8,1.54,-0.101,1.0,1.50-1.65
 OKC @ MIN,Kenrich Williams 10+ pr + Rudy Gobert 15+ pra + LaMelo Ball 6+ ast,3,0.6802,0.5448,1.84,1.93,1.61,-0.1244,1.002,1.50-1.65
+DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Brandin Podziemski 1+ 3pm,2,0.6371,0.4722,2.12,2.22,2.05,-0.0336,1.0,1.85-2.10
 DEN @ GSW,game over 236.5 + Yaxel Lendeborg 15+ pa,2,0.3698,0.4486,2.23,2.34,2.14,-0.0415,1.044,2.10-2.50
-DEN @ GSW,game over 236.5 + Nikola Jokic 30+ pra,2,0.3817,0.4627,2.16,2.27,2.07,-0.0428,1.043,1.85-2.10
+DEN @ GSW,game over 236.5 + Nikola Jokic 30+ pra,2,0.3817,0.462,2.16,2.27,2.07,-0.0424,1.043,1.85-2.10
+DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Nikola Jokic 20+ pr,2,0.6393,0.4838,2.07,2.17,1.98,-0.0424,0.997,1.85-2.10
 DEN @ GSW,game over 236.5 + Jamal Murray 2+ 3pm,2,0.328,0.3975,2.52,2.64,2.4,-0.0448,1.041,2.10-2.50
-DEN @ GSW,Brandin Podziemski 21+ pa + Yaxel Lendeborg 15+ pa,2,0.5418,0.4442,2.25,2.36,2.15,-0.0466,1.016,2.10-2.50
-DEN @ GSW,Brandin Podziemski 21+ pa + Yaxel Lendeborg 15+ pr,2,0.5685,0.4646,2.15,2.26,2.04,-0.0523,1.009,1.85-2.10
-DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Brandin Podziemski 1+ 3pm,2,0.6371,0.4995,2.0,2.1,1.89,-0.0547,1.0,1.85-2.10
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 4+ ast,2,0.4868,0.386,2.59,2.72,2.47,-0.0456,1.012,2.10-2.50
+DEN @ GSW,Derrick Jones Jr. pr under 16.5 + Nikola Jokic 20+ pr,2,0.6529,0.5121,1.95,2.05,1.84,-0.0559,0.997,1.65-1.85
 DEN @ GSW,Derrick Jones Jr. 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.6617,0.5346,1.87,1.96,1.75,-0.0632,1.002,1.65-1.85
-DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Jamal Murray 1+ 3pm,2,0.6354,0.5088,1.97,2.06,1.84,-0.0635,0.997,1.65-1.85
-DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Cameron Johnson 10+ pra,2,0.6309,0.5081,1.97,2.07,1.84,-0.0637,0.998,1.65-1.85
+DEN @ GSW,Derrick Jones Jr. 3pm under 1.5 + Yaxel Lendeborg 15+ pr,2,0.6508,0.541,1.85,1.94,1.72,-0.072,1.001,1.65-1.85
 DEN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.6747,0.5635,1.77,1.86,1.64,-0.0741,1.002,1.50-1.65
 DEN @ GSW,Yaxel Lendeborg 4+ ast + Cameron Johnson 10+ pra,2,0.6693,0.5743,1.74,1.83,1.6,-0.0813,1.002,1.50-1.65
-DEN @ GSW,Yaxel Lendeborg 4+ ast + Nikola Jokic 30+ pra,2,0.6483,0.5585,1.79,1.88,1.64,-0.085,1.0,1.50-1.65
+DEN @ GSW,Yaxel Lendeborg 4+ ast + Nikola Jokic 20+ pr,2,0.6771,0.5774,1.73,1.82,1.59,-0.0823,0.999,1.50-1.65
