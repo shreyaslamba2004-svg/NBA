@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4615,2.17,2.28,2.17,0.0019,1.0,2.10-2.50
-MIA @ BOS,Ryan Conwell pts under 7.5 + Jayson Tatum 6+ reb,2,0.5431,0.413,2.42,2.54,2.4,-0.0078,0.998,2.10-2.50
-MIA @ BOS,Klay Thompson pts under 13.5 + Jayson Tatum 4+ reb,2,0.61,0.4748,2.11,2.21,2.07,-0.0192,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5293,1.89,1.98,1.85,-0.0213,0.998,1.65-1.85
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 20+ pra,2,0.7312,0.5251,1.9,2.0,1.86,-0.0222,0.998,1.85-2.10
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 4+ reb,2,0.7742,0.5627,1.78,1.87,1.74,-0.0236,1.0,1.65-1.85
-MIA @ BOS,Ryan Conwell 3pm under 1.5 + Jayson Tatum 6+ reb,2,0.6136,0.4384,2.28,2.4,2.22,-0.0255,0.998,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 4+ ast,2,0.7236,0.5293,1.89,1.98,1.84,-0.0257,1.0,1.65-1.85
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Mitchell Robinson 4+ reb,2,0.7003,0.5103,1.96,2.06,1.91,-0.0258,0.998,1.85-2.10
-MIA @ BOS,Bobby Portis 3pm under 1.5 + Bam Adebayo 4+ reb,2,0.7539,0.5998,1.67,1.75,1.57,-0.0581,1.0,1.50-1.65
-MIA @ BOS,Bobby Portis 3pm under 1.5 + Neemias Queta 4+ reb,2,0.7224,0.5777,1.73,1.82,1.63,-0.0586,1.001,1.50-1.65
-MIA @ BOS,Bobby Portis 3pm under 1.5 + Giannis Antetokounmpo 25+ pra,2,0.7501,0.6006,1.66,1.75,1.57,-0.0597,1.001,1.50-1.65
+MIA @ BOS,Sam Hauser 6+ pts + Davion Mitchell 10+ pr,2,0.4956,0.434,2.3,2.42,2.33,0.0103,1.002,2.10-2.50
+MIA @ BOS,Sam Hauser 6+ pts + Jayson Tatum 4+ reb,2,0.5507,0.4873,2.05,2.15,2.07,0.0067,1.001,1.85-2.10
+MIA @ BOS,Sam Hauser 6+ pts + Neemias Queta 4+ reb,2,0.5384,0.483,2.07,2.17,2.08,0.005,1.004,1.85-2.10
+MIA @ BOS,Sam Hauser 6+ pts + Davion Mitchell 15+ pra,2,0.5214,0.4652,2.15,2.26,2.16,0.005,1.002,2.10-2.50
+MIA @ BOS,Sam Hauser 6+ pts + Davion Mitchell 4+ ast,2,0.5319,0.4812,2.08,2.18,2.08,0.0006,1.002,1.85-2.10
+MIA @ BOS,Sam Hauser 6+ pts + Bam Adebayo 20+ pra,2,0.5108,0.4645,2.15,2.26,2.15,-0.0005,1.003,2.10-2.50
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 4+ reb,2,0.776,0.55,1.82,1.91,1.79,-0.0167,0.999,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Neemias Queta 4+ reb,2,0.7565,0.5436,1.84,1.93,1.8,-0.0211,0.999,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Davion Mitchell 4+ ast,2,0.749,0.5428,1.84,1.93,1.8,-0.0233,0.999,1.65-1.85
+MIA @ BOS,Bobby Portis 3pm under 1.5 + Jayson Tatum 4+ reb,2,0.7581,0.5859,1.71,1.79,1.62,-0.0519,0.998,1.50-1.65
+MIA @ BOS,Bobby Portis 3pm under 1.5 + Neemias Queta 4+ reb,2,0.7401,0.58,1.72,1.81,1.63,-0.0548,0.999,1.50-1.65
+MIA @ BOS,Bobby Portis 3pm under 1.5 + Davion Mitchell 4+ ast,2,0.7322,0.5787,1.73,1.81,1.63,-0.0577,0.999,1.50-1.65
 PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4931,2.03,2.13,2.0,-0.0132,1.0,1.85-2.10
 PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4535,2.2,2.32,2.17,-0.015,1.001,2.10-2.50
 PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5283,1.89,1.99,1.86,-0.0183,1.0,1.85-2.10
