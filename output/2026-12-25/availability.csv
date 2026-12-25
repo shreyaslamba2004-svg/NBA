@@ -19,7 +19,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401909099,LAL,1629020,Jarred Vanderbilt,,,1.0,,,
 401909099,LAL,1630533,Ziaire Williams,,,1.0,,,
 401909099,PHI,1631230,Dominick Barlow,,,1.0,,,
-401909099,PHI,1641737,Adem Bona,Probable,,0.93,Bona (hamstring) is probable for Friday's game against the Lakers.,,
+401909099,PHI,1641737,Adem Bona,Available,,1.0,Bona (hamstring) is probable for Friday's game against the Lakers.,,
 401909099,PHI,1627759,Jaylen Brown,,,1.0,,,
 401909099,PHI,203484,Kentavious Caldwell-Pope,,,1.0,,,
 401909099,PHI,1642845,VJ Edgecombe,,,1.0,,,

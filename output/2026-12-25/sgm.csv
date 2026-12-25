@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 6+ reb,2,0.6943,0.4915,2.03,2.14,2.01,-0.0124,0.999,1.85-2.10
+PHI @ LAL,Adem Bona pr under 10.5 + Walker Kessler 1+ blk,2,0.6217,0.4438,2.25,2.37,2.22,-0.0126,1.002,2.10-2.50
+PHI @ LAL,Quentin Grimes pr under 21.5 + VJ Edgecombe 1+ 3pm,2,0.5838,0.415,2.41,2.53,2.38,-0.0132,1.0,2.10-2.50
 PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4933,2.03,2.13,2.0,-0.0134,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pr under 21.5 + VJ Edgecombe 1+ 3pm,2,0.5845,0.4146,2.41,2.53,2.38,-0.014,0.998,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4535,2.2,2.32,2.17,-0.015,1.001,2.10-2.50
-PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 1+ blk,2,0.6333,0.4514,2.22,2.33,2.18,-0.0151,0.999,2.10-2.50
-PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 6+ reb,2,0.7332,0.528,1.89,1.99,1.86,-0.0194,1.0,1.85-2.10
+PHI @ LAL,Adem Bona pr under 10.5 + Walker Kessler 6+ reb,2,0.6789,0.4813,2.08,2.18,2.05,-0.0139,0.999,1.85-2.10
+PHI @ LAL,Adem Bona pr under 10.5 + VJ Edgecombe 1+ 3pm,2,0.571,0.4065,2.46,2.58,2.42,-0.0144,0.999,2.10-2.50
 PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5338,1.87,1.97,1.83,-0.0227,1.0,1.65-1.85
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5606,1.78,1.87,1.71,-0.0403,1.0,1.65-1.85
 OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5943,0.4365,2.29,2.41,2.23,-0.0281,1.004,2.10-2.50
