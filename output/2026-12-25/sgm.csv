@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ LAL,Quentin Grimes pra under 25.5 + Jake LaRavia 5+ pa,2,0.6827,0.4979,2.01,2.11,1.95,-0.0294,0.997,1.85-2.10
-PHI @ LAL,Quentin Grimes pra under 25.5 + Ziaire Williams 5+ pa,2,0.6489,0.473,2.11,2.22,2.05,-0.0295,0.996,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 16.5 + Jake LaRavia 5+ pa,2,0.6323,0.4606,2.17,2.28,2.11,-0.0301,0.996,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 16.5 + Ziaire Williams 5+ pa,2,0.6005,0.4373,2.29,2.4,2.22,-0.0308,0.995,2.10-2.50
-PHI @ LAL,Quentin Grimes pts under 16.5 + Walker Kessler 6+ reb,2,0.647,0.478,2.09,2.2,2.03,-0.0309,0.999,1.85-2.10
-PHI @ LAL,Quentin Grimes pra under 25.5 + VJ Edgecombe 1+ 3pm,2,0.5873,0.4359,2.29,2.41,2.22,-0.0311,1.0,2.10-2.50
-PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 6+ reb,2,0.6984,0.5222,1.91,2.01,1.85,-0.0342,1.001,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Jake LaRavia 5+ pa,2,0.7246,0.5417,1.85,1.94,1.78,-0.0375,0.999,1.65-1.85
-PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 6+ reb,2,0.6943,0.5221,1.92,2.01,1.84,-0.0378,0.999,1.65-1.85
+PHI @ LAL,Quentin Grimes pra under 25.5 + VJ Edgecombe 1+ 3pm,2,0.5873,0.4338,2.31,2.42,2.24,-0.0296,1.0,2.10-2.50
+PHI @ LAL,Quentin Grimes pra under 25.5 + Ziaire Williams 5+ pa,2,0.6489,0.4735,2.11,2.22,2.05,-0.0298,0.996,1.85-2.10
+PHI @ LAL,Quentin Grimes pts under 16.5 + Ziaire Williams 5+ pa,2,0.6005,0.4377,2.28,2.4,2.21,-0.0311,0.995,2.10-2.50
+PHI @ LAL,Quentin Grimes pts under 16.5 + VJ Edgecombe 1+ 3pm,2,0.5431,0.4007,2.5,2.62,2.42,-0.0316,0.998,2.10-2.50
+PHI @ LAL,Quentin Grimes pra under 25.5 + Ziaire Williams 5+ pra,2,0.6959,0.5151,1.94,2.04,1.88,-0.0326,0.998,1.85-2.10
+PHI @ LAL,Quentin Grimes pts under 16.5 + Ziaire Williams 5+ pra,2,0.6447,0.4767,2.1,2.2,2.03,-0.0329,0.997,1.85-2.10
+PHI @ LAL,Quentin Grimes pr under 21.5 + Ziaire Williams 5+ pra,2,0.6919,0.5208,1.92,2.02,1.84,-0.0397,0.998,1.65-1.85
+PHI @ LAL,Adem Bona pra under 11.5 + Ziaire Williams 5+ pra,2,0.6944,0.5243,1.91,2.0,1.83,-0.0401,0.999,1.65-1.85
+PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Ziaire Williams 5+ pra,2,0.7378,0.5598,1.79,1.88,1.71,-0.0416,0.999,1.65-1.85
 OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5807,0.4314,2.32,2.43,2.25,-0.0297,1.007,2.10-2.50
 OKC @ MIN,Ayo Dosunmu 4+ ast + Rudy Gobert 20+ pra,2,0.5943,0.4499,2.22,2.33,2.15,-0.0335,1.004,2.10-2.50
 OKC @ MIN,Rudy Gobert 14+ ra + Kenrich Williams 10+ pr,2,0.5716,0.4279,2.34,2.45,2.26,-0.034,1.006,2.10-2.50
