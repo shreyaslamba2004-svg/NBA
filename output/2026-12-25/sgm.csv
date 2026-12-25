@@ -1,25 +1,22 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ BOS,Sam Hauser 6+ pts + Davion Mitchell 10+ pr,2,0.4956,0.434,2.3,2.42,2.33,0.0103,1.002,2.10-2.50
-MIA @ BOS,Sam Hauser 6+ pts + Jayson Tatum 4+ reb,2,0.5507,0.4873,2.05,2.15,2.07,0.0067,1.001,1.85-2.10
-MIA @ BOS,Sam Hauser 6+ pts + Neemias Queta 4+ reb,2,0.5384,0.483,2.07,2.17,2.08,0.005,1.004,1.85-2.10
-MIA @ BOS,Sam Hauser 6+ pts + Davion Mitchell 15+ pra,2,0.5214,0.4652,2.15,2.26,2.16,0.005,1.002,2.10-2.50
-MIA @ BOS,Sam Hauser 6+ pts + Davion Mitchell 4+ ast,2,0.5319,0.4812,2.08,2.18,2.08,0.0006,1.002,1.85-2.10
-MIA @ BOS,Sam Hauser 6+ pts + Bam Adebayo 20+ pra,2,0.5108,0.4645,2.15,2.26,2.15,-0.0005,1.003,2.10-2.50
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 4+ reb,2,0.776,0.55,1.82,1.91,1.79,-0.0167,0.999,1.65-1.85
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Neemias Queta 4+ reb,2,0.7565,0.5436,1.84,1.93,1.8,-0.0211,0.999,1.65-1.85
-MIA @ BOS,Klay Thompson 3pm under 3.5 + Davion Mitchell 4+ ast,2,0.749,0.5428,1.84,1.93,1.8,-0.0233,0.999,1.65-1.85
-MIA @ BOS,Bobby Portis 3pm under 1.5 + Jayson Tatum 4+ reb,2,0.7581,0.5859,1.71,1.79,1.62,-0.0519,0.998,1.50-1.65
-MIA @ BOS,Bobby Portis 3pm under 1.5 + Neemias Queta 4+ reb,2,0.7401,0.58,1.72,1.81,1.63,-0.0548,0.999,1.50-1.65
-MIA @ BOS,Bobby Portis 3pm under 1.5 + Davion Mitchell 4+ ast,2,0.7322,0.5787,1.73,1.81,1.63,-0.0577,0.999,1.50-1.65
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4931,2.03,2.13,2.0,-0.0132,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4535,2.2,2.32,2.17,-0.015,1.001,2.10-2.50
-PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5283,1.89,1.99,1.86,-0.0183,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 6+ reb,2,0.7332,0.5278,1.89,1.99,1.86,-0.0192,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 17.5 + VJ Edgecombe 1+ 3pm,2,0.5816,0.4143,2.41,2.53,2.37,-0.0193,0.995,2.10-2.50
-PHI @ LAL,Quentin Grimes pa under 22.5 + VJ Edgecombe 1+ 3pm,2,0.6169,0.4445,2.25,2.36,2.2,-0.0231,0.996,2.10-2.50
-PHI @ LAL,Quentin Grimes pr under 22.5 + Walker Kessler 6+ reb,2,0.7318,0.5325,1.88,1.97,1.83,-0.0245,0.999,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5656,1.77,1.86,1.69,-0.0437,1.0,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.676,0.5207,1.92,2.02,1.83,-0.0448,1.001,1.65-1.85
+MIA @ BOS,Sam Hauser 6+ pts + Jayson Tatum 4+ reb,2,0.5507,0.4885,2.05,2.15,2.07,0.0091,1.001,1.85-2.10
+MIA @ BOS,Sam Hauser 6+ pts + Neemias Queta 4+ reb,2,0.5384,0.4835,2.07,2.17,2.08,0.0078,1.004,1.85-2.10
+MIA @ BOS,Sam Hauser 6+ pts + Derrick White 10+ pa,2,0.5483,0.5021,1.99,2.09,2.0,0.0026,1.005,1.85-2.10
+MIA @ BOS,Sam Hauser 6+ pts + Bam Adebayo 20+ pra,2,0.5108,0.4657,2.15,2.25,2.15,0.002,1.003,2.10-2.50
+MIA @ BOS,Sam Hauser 6+ pts + Jayson Tatum 4+ ast,2,0.5153,0.4713,2.12,2.23,2.12,-0.0006,1.001,2.10-2.50
+MIA @ BOS,Sam Hauser 6+ pts + Bam Adebayo 10+ pts,2,0.5153,0.4668,2.14,2.25,2.14,-0.0009,0.998,2.10-2.50
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Neemias Queta 4+ reb,2,0.7565,0.5363,1.86,1.96,1.84,-0.0156,0.999,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Derrick White 1+ 3pm,2,0.7407,0.5357,1.87,1.96,1.83,-0.0198,1.001,1.65-1.85
+MIA @ BOS,Klay Thompson 3pm under 3.5 + Davion Mitchell 4+ ast,2,0.749,0.5391,1.85,1.95,1.82,-0.0198,0.999,1.65-1.85
+MIA @ BOS,Bobby Portis 3pm under 1.5 + Neemias Queta 4+ reb,2,0.7401,0.5777,1.73,1.82,1.64,-0.0535,0.999,1.50-1.65
+MIA @ BOS,Bobby Portis 3pm under 1.5 + Davion Mitchell 4+ ast,2,0.7322,0.5802,1.72,1.81,1.62,-0.0583,0.999,1.50-1.65
+MIA @ BOS,Bobby Portis 3pm under 1.5 + Bam Adebayo 4+ reb,2,0.754,0.5988,1.67,1.75,1.57,-0.0586,0.999,1.50-1.65
+PHI @ LAL,Quentin Grimes pr under 21.5 + VJ Edgecombe 1+ 3pm,2,0.5845,0.4146,2.41,2.53,2.38,-0.014,0.998,2.10-2.50
+PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4547,2.2,2.31,2.16,-0.0157,1.001,2.10-2.50
+PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 1+ blk,2,0.6333,0.4525,2.21,2.32,2.17,-0.0159,0.999,2.10-2.50
+PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 1+ blk,2,0.6679,0.4855,2.06,2.16,2.01,-0.024,0.998,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 1+ blk,2,0.6708,0.4917,2.03,2.14,1.98,-0.0256,1.0,1.85-2.10
+PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.676,0.5171,1.93,2.03,1.85,-0.0419,1.001,1.85-2.10
 OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4711,0.3948,2.53,2.66,2.49,-0.0177,1.046,2.10-2.50
 OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.4165,2.4,2.52,2.29,-0.0459,1.014,2.10-2.50
 OKC @ MIN,Rudy Gobert 13+ pa + Trey Lyles 1+ 3pm,2,0.5322,0.4303,2.32,2.44,2.22,-0.046,1.013,2.10-2.50
