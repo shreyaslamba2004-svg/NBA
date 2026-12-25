@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ NYK,Josh Hart 14+ pa + Mikal Bridges 15+ pra,2,0.5677,0.4221,2.37,2.49,2.3,-0.0274,1.012,2.10-2.50
-SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 15+ pra,2,0.5685,0.4232,2.36,2.48,2.29,-0.0291,1.009,2.10-2.50
-SAS @ NYK,Dylan Harper pa under 23.5 + Mikal Bridges 15+ pra,2,0.5766,0.4191,2.39,2.51,2.31,-0.0301,0.998,2.10-2.50
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pa,2,0.6488,0.4813,2.08,2.18,2.0,-0.0374,0.998,1.85-2.10
-SAS @ NYK,Josh Hart 9+ pts + Mikal Bridges 10+ pr,2,0.6087,0.4613,2.17,2.28,2.09,-0.0379,1.006,1.85-2.10
-SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pr,2,0.6558,0.489,2.04,2.15,1.97,-0.0383,0.999,1.85-2.10
-SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pa,2,0.6289,0.5078,1.97,2.07,1.84,-0.067,0.998,1.65-1.85
-SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pr,2,0.6342,0.5148,1.94,2.04,1.81,-0.0699,0.997,1.65-1.85
-SAS @ NYK,Dylan Harper reb under 5.5 + Karl-Anthony Towns 10+ pts,2,0.6422,0.5295,1.89,1.98,1.75,-0.073,0.999,1.65-1.85
-SAS @ NYK,Mikal Bridges 15+ pra + Josh Hart 1+ 3pm,2,0.7103,0.611,1.64,1.72,1.5,-0.0823,1.003,1.50-1.65
+SAS @ NYK,Josh Hart 14+ pa + Mikal Bridges 15+ pra,2,0.5677,0.4234,2.36,2.48,2.29,-0.0284,1.012,2.10-2.50
+SAS @ NYK,Dylan Harper pr under 23.5 + Mikal Bridges 15+ pra,2,0.573,0.4155,2.41,2.53,2.34,-0.029,0.998,2.10-2.50
+SAS @ NYK,Dylan Harper pa under 23.5 + Mikal Bridges 15+ pra,2,0.5766,0.4204,2.38,2.5,2.31,-0.0311,0.998,2.10-2.50
+SAS @ NYK,Dylan Harper pa under 23.5 + Mikal Bridges 10+ pr,2,0.62,0.4598,2.18,2.28,2.1,-0.0355,0.999,1.85-2.10
+SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pa,2,0.6488,0.4821,2.07,2.18,2.0,-0.0378,0.998,1.85-2.10
+SAS @ NYK,Dylan Harper pra under 29.5 + Mikal Bridges 10+ pr,2,0.6558,0.4901,2.04,2.14,1.96,-0.039,0.999,1.85-2.10
+SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pa,2,0.6289,0.5087,1.97,2.06,1.83,-0.0675,0.998,1.65-1.85
+SAS @ NYK,Dylan Harper reb under 5.5 + Mikal Bridges 10+ pr,2,0.6342,0.516,1.94,2.03,1.8,-0.0706,0.997,1.65-1.85
+SAS @ NYK,Dylan Harper reb under 5.5 + Karl-Anthony Towns 10+ pts,2,0.6422,0.5302,1.89,1.98,1.75,-0.0734,0.999,1.65-1.85
 SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,2,0.6766,0.5944,1.68,1.77,1.53,-0.0889,1.003,1.50-1.65
-SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 10+ reb,2,0.6604,0.588,1.7,1.79,1.55,-0.0891,1.007,1.50-1.65
+SAS @ NYK,Josh Hart 1+ 3pm + Tobias Harris 10+ pr,2,0.6696,0.5894,1.7,1.78,1.54,-0.0899,1.002,1.50-1.65
+SAS @ NYK,Josh Hart 1+ 3pm + Karl-Anthony Towns 10+ reb,2,0.6604,0.5908,1.69,1.78,1.54,-0.0905,1.007,1.50-1.65
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 6+ reb,2,0.6872,0.4575,2.19,2.3,2.21,0.0112,1.0,2.10-2.50
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Jayson Tatum 2+ 3pm,2,0.6814,0.4698,2.13,2.23,2.13,0.0025,1.003,2.10-2.50
 MIA @ BOS,Klay Thompson 3pm under 3.5 + Bam Adebayo 10+ pts,2,0.7388,0.5034,1.99,2.09,1.99,0.0015,0.998,1.85-2.10
@@ -24,14 +24,14 @@ MIA @ BOS,BOS win + Jayson Tatum 4+ ast,2,0.6151,0.585,1.71,1.79,1.58,-0.0742,1.
 MIA @ BOS,BOS win + Derrick White 10+ pr,2,0.6351,0.5969,1.68,1.76,1.55,-0.0749,1.008,1.50-1.65
 MIA @ BOS,BOS win + Derrick White 1+ 3pm,2,0.6238,0.594,1.68,1.77,1.55,-0.08,1.007,1.50-1.65
 PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 6+ reb,2,0.694,0.4869,2.05,2.16,2.04,-0.0081,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4483,2.23,2.34,2.21,-0.0102,1.001,2.10-2.50
+PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 1+ blk,2,0.6336,0.4466,2.24,2.35,2.22,-0.009,1.001,2.10-2.50
+PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 6+ reb,2,0.6984,0.4929,2.03,2.13,2.01,-0.0102,1.001,1.85-2.10
+PHI @ LAL,Quentin Grimes pa under 21.5 + Walker Kessler 1+ blk,2,0.6367,0.4514,2.22,2.33,2.19,-0.0126,1.0,2.10-2.50
 PHI @ LAL,Quentin Grimes pts under 17.5 + Walker Kessler 15+ pr,2,0.6616,0.4692,2.13,2.24,2.1,-0.0142,0.997,2.10-2.50
 PHI @ LAL,Quentin Grimes pr under 21.5 + Walker Kessler 6+ reb,2,0.6943,0.4931,2.03,2.13,2.0,-0.0144,0.999,1.85-2.10
-PHI @ LAL,Quentin Grimes pts under 17.5 + VJ Edgecombe 1+ 3pm,2,0.5816,0.4111,2.43,2.55,2.39,-0.0156,0.995,2.10-2.50
-PHI @ LAL,Quentin Grimes pra under 26.5 + Walker Kessler 6+ reb,2,0.7332,0.529,1.89,1.98,1.85,-0.0206,1.0,1.85-2.10
-PHI @ LAL,Quentin Grimes pa under 22.5 + Walker Kessler 6+ reb,2,0.7352,0.5334,1.87,1.97,1.83,-0.0227,1.0,1.65-1.85
 PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 6+ reb,2,0.7398,0.5621,1.78,1.87,1.71,-0.0415,1.0,1.65-1.85
-PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 1+ blk,2,0.676,0.5178,1.93,2.03,1.85,-0.0429,1.001,1.65-1.85
+PHI @ LAL,Matisse Thybulle 3pm under 1.5 + Walker Kessler 15+ pr,2,0.7077,0.5434,1.84,1.93,1.76,-0.0441,1.001,1.65-1.85
+PHI @ LAL,Collin Sexton pa under 17.5 + Walker Kessler 6+ reb,2,0.6635,0.5163,1.94,2.03,1.83,-0.054,0.996,1.65-1.85
 OKC @ MIN,MIN win + Rudy Gobert 20+ pra,2,0.4207,0.5075,1.97,2.07,1.92,-0.0244,1.026,1.85-2.10
 OKC @ MIN,Rudy Gobert 25+ pra + Kenrich Williams 10+ pr,2,0.5439,0.4196,2.38,2.5,2.29,-0.0385,1.006,2.10-2.50
 OKC @ MIN,Rudy Gobert 25+ pra + Trey Lyles 1+ 3pm,2,0.5206,0.4203,2.38,2.5,2.27,-0.0449,1.014,2.10-2.50
