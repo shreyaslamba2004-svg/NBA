@@ -1,14 +1,14 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHA @ ATL,Naz Reid 3+ ast + Grant Williams 10+ pr,2,0.5449,0.4086,2.45,2.57,2.37,-0.0315,1.006,2.10-2.50
-CHA @ ATL,ATL -5.5 + Onyeka Okongwu 20+ pra,2,0.4075,0.398,2.51,2.64,2.42,-0.0361,1.031,2.10-2.50
-CHA @ ATL,ATL -5.5 + Onyeka Okongwu 10+ pts,2,0.4236,0.4145,2.41,2.53,2.32,-0.039,1.028,2.10-2.50
-CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 20+ pra,2,0.5647,0.4542,2.2,2.31,2.08,-0.054,1.006,1.85-2.10
-CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 10+ pts,2,0.5873,0.4732,2.11,2.22,1.99,-0.0566,1.003,1.85-2.10
-CHA @ ATL,Grant Williams 13+ pr + Dyson Daniels 15+ pra,2,0.5692,0.4571,2.19,2.3,2.06,-0.0586,1.004,1.85-2.10
-CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.6121,0.5062,1.98,2.07,1.85,-0.0659,1.002,1.65-1.85
-CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 4+ reb,2,0.628,0.5277,1.89,1.99,1.77,-0.068,1.005,1.65-1.85
-CHA @ ATL,Naz Reid 3+ ast + Brandon Miller 1+ 3pm,2,0.6434,0.5403,1.85,1.94,1.72,-0.072,1.0,1.65-1.85
-CHA @ ATL,Corey Kispert 10+ pa + Onyeka Okongwu 1+ 3pm + Grant Williams 1+ 3pm,3,0.635,0.5527,1.81,1.9,1.54,-0.1476,1.001,1.50-1.65
+CHA @ ATL,Zuby Ejiofor 4+ reb + Grant Williams 10+ pr,2,0.5468,0.3967,2.52,2.65,2.44,-0.0301,1.0,2.10-2.50
+CHA @ ATL,ATL -5.5 + Onyeka Okongwu 20+ pra,2,0.4075,0.3953,2.53,2.66,2.44,-0.0339,1.031,2.10-2.50
+CHA @ ATL,Naz Reid 3+ ast + Grant Williams 10+ pr,2,0.5449,0.4089,2.45,2.57,2.36,-0.0343,1.006,2.10-2.50
+CHA @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 10+ pts,2,0.5916,0.4586,2.18,2.29,2.07,-0.0499,1.002,1.85-2.10
+CHA @ ATL,Corey Kispert 5+ ra + Onyeka Okongwu 20+ pra,2,0.57,0.4543,2.2,2.31,2.09,-0.0502,1.009,1.85-2.10
+CHA @ ATL,Corey Kispert 5+ ra + Onyeka Okongwu 10+ pts,2,0.5922,0.4748,2.11,2.21,1.99,-0.0548,1.006,1.85-2.10
+CHA @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 4+ reb,2,0.6309,0.5113,1.96,2.05,1.83,-0.0647,1.0,1.65-1.85
+CHA @ ATL,Zuby Ejiofor 4+ reb + Brandon Miller 1+ 3pm,2,0.6495,0.527,1.9,1.99,1.77,-0.0649,1.001,1.65-1.85
+CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.6121,0.5052,1.98,2.08,1.85,-0.0677,1.002,1.65-1.85
+CHA @ ATL,Onyeka Okongwu 1+ 3pm + Naz Reid 6+ reb + Dyson Daniels 20+ pra,3,0.6078,0.5414,1.85,1.94,1.58,-0.1466,1.01,1.50-1.65
 IND @ UTA,UTA +2.5 + Ace Bailey 10+ pts,2,0.3411,0.3857,2.59,2.72,2.48,-0.0428,1.038,2.10-2.50
 IND @ UTA,Ivica Zubac pts under 13.5 + Ace Bailey 10+ pts,2,0.5208,0.4152,2.41,2.53,2.27,-0.0589,1.002,2.10-2.50
 IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pts,2,0.4886,0.3892,2.57,2.7,2.41,-0.0603,1.001,2.10-2.50
