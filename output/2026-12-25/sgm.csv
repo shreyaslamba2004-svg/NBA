@@ -1,14 +1,14 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4715,0.3971,2.52,2.64,2.49,-0.0114,1.05,2.10-2.50
+OKC @ MIN,game over 223.5 + Rudy Gobert 20+ pra,2,0.4715,0.3993,2.5,2.63,2.47,-0.0133,1.05,2.10-2.50
 OKC @ MIN,game over 223.5 + Kenrich Williams 10+ pr,2,0.4768,0.4026,2.48,2.61,2.41,-0.029,1.032,2.10-2.50
 OKC @ MIN,game over 223.5 + LaMelo Ball 25+ pra,2,0.4771,0.4279,2.34,2.45,2.25,-0.0363,1.044,2.10-2.50
 OKC @ MIN,Rudy Gobert 14+ ra + LaMelo Ball 20+ pra,2,0.5977,0.4808,2.08,2.18,1.96,-0.0559,1.006,1.85-2.10
 OKC @ MIN,Rudy Gobert 14+ ra + Ayo Dosunmu 1+ 3pm,2,0.561,0.4503,2.22,2.33,2.09,-0.0568,1.004,1.85-2.10
-OKC @ MIN,Rudy Gobert 14+ ra + LaMelo Ball 15+ pa,2,0.6043,0.4882,2.05,2.15,1.93,-0.0597,1.003,1.85-2.10
-OKC @ MIN,Rudy Gobert 13+ pa + LaMelo Ball 15+ pa,2,0.6096,0.5072,1.97,2.07,1.83,-0.0705,1.004,1.65-1.85
+OKC @ MIN,Rudy Gobert 13+ pa + LaMelo Ball 25+ pra,2,0.5481,0.4588,2.18,2.29,2.05,-0.0595,1.016,1.85-2.10
+OKC @ MIN,Rudy Gobert 13+ pa + LaMelo Ball 15+ pa,2,0.6096,0.5079,1.97,2.07,1.83,-0.0692,1.004,1.65-1.85
 OKC @ MIN,Ayo Dosunmu 4+ ast + LaMelo Ball 15+ pa,2,0.6173,0.5172,1.93,2.03,1.79,-0.0742,1.003,1.65-1.85
 OKC @ MIN,Kenrich Williams 16+ pra + LaMelo Ball 15+ pa,2,0.6185,0.5069,1.97,2.07,1.83,-0.0742,1.0,1.65-1.85
-OKC @ MIN,Kenrich Williams 10+ pr + Rudy Gobert 8+ reb + Ayo Dosunmu 1+ 3pm,3,0.6977,0.5671,1.76,1.85,1.54,-0.1288,1.001,1.50-1.65
+OKC @ MIN,Kenrich Williams 10+ pr + Rudy Gobert 8+ reb + Ayo Dosunmu 1+ 3pm,3,0.6977,0.5664,1.77,1.85,1.54,-0.1286,1.001,1.50-1.65
 DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Charles Bassey 4+ reb,2,0.5835,0.4187,2.39,2.51,2.33,-0.0242,0.999,2.10-2.50
 DEN @ GSW,Derrick Jones Jr. pr under 16.5 + Charles Bassey 4+ reb,2,0.5955,0.4396,2.27,2.39,2.19,-0.0356,0.999,2.10-2.50
 DEN @ GSW,Derrick Jones Jr. pra under 17.5 + Brandin Podziemski 1+ 3pm,2,0.6371,0.4756,2.1,2.21,2.03,-0.0357,1.0,1.85-2.10
