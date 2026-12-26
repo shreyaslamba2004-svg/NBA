@@ -1,12 +1,12 @@
 game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,market_source,p_over_blend
-401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,3.5,False,0.8899,0.8731,est,0.8769
-401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,4.5,False,0.8275,0.8032,est,0.8087
+401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,3.5,False,0.8899,0.8699,est,0.8744
+401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,4.5,False,0.8275,0.7986,est,0.8051
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,5.5,False,0.748,0.6918,book,0.7045
-401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,6.5,False,0.6639,0.627,est,0.6353
-401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,7.5,True,0.5724,0.5326,book,0.5416
-401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,8.5,False,0.4873,0.4472,est,0.4563
+401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,6.5,False,0.6639,0.6202,est,0.6301
+401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,7.5,True,0.5724,0.5254,book,0.536
+401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,8.5,False,0.4873,0.4592,book,0.4656
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,9.5,False,0.4078,0.3846,book,0.3898
-401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,10.5,False,0.3376,0.3026,est,0.3105
+401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,10.5,False,0.3376,0.2965,est,0.3058
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,pts,11.5,False,0.2775,0.2603,book,0.2642
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,reb,2.5,False,0.917,0.8592,book,0.8723
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,reb,3.5,False,0.8432,0.77,book,0.7865
@@ -63,15 +63,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,ra,8.5,False,0.4416,0.3596,est,0.3781
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,ra,9.5,False,0.3511,0.2775,est,0.2941
 401909101,DEN @ GSW,GSW,1629646,Charles Bassey,ra,10.5,False,0.2736,0.211,est,0.2251
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,23.5,False,0.5247,0.6349,est,0.61
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,24.5,False,0.4847,0.597,est,0.5716
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,25.5,False,0.4481,0.5612,est,0.5356
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,26.5,False,0.4097,0.5223,est,0.4969
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,27.5,True,0.3754,0.4863,book,0.4612
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,28.5,False,0.3417,0.4499,est,0.4254
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,29.5,False,0.3094,0.4137,est,0.3901
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,30.5,False,0.2811,0.3812,est,0.3586
-401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,31.5,False,0.2529,0.3478,est,0.3263
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,22.5,False,0.5637,0.6596,est,0.6379
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,23.5,False,0.5247,0.6235,est,0.6012
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,24.5,False,0.4847,0.5852,est,0.5625
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,25.5,False,0.4481,0.5491,est,0.5263
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,26.5,True,0.4097,0.5101,book,0.4874
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,27.5,False,0.3754,0.4863,book,0.4612
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,28.5,False,0.3417,0.4378,est,0.4161
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,29.5,False,0.3094,0.4019,est,0.381
+401909101,DEN @ GSW,GSW,201939,Stephen Curry,pts,30.5,False,0.2811,0.3697,est,0.3497
 401909101,DEN @ GSW,GSW,201939,Stephen Curry,reb,0.5,False,0.976,0.9709,est,0.9721
 401909101,DEN @ GSW,GSW,201939,Stephen Curry,reb,1.5,False,0.8982,0.8788,est,0.8832
 401909101,DEN @ GSW,GSW,201939,Stephen Curry,reb,2.5,False,0.7545,0.7105,book,0.7204
@@ -131,14 +131,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,201939,Stephen Curry,ra,8.5,False,0.5156,0.444,est,0.4602
 401909101,DEN @ GSW,GSW,201939,Stephen Curry,ra,9.5,False,0.4047,0.3378,est,0.3529
 401909101,DEN @ GSW,GSW,201939,Stephen Curry,ra,10.5,False,0.3065,0.249,est,0.262
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,1.5,False,0.9426,0.9362,est,0.9377
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,2.5,False,0.8632,0.8494,est,0.8525
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,3.5,False,0.7491,0.7274,est,0.7323
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,4.5,False,0.6214,0.5946,est,0.6007
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,5.5,True,0.4941,0.4661,book,0.4724
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,6.5,False,0.3777,0.3517,est,0.3575
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,1.5,False,0.9426,0.9382,est,0.9392
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,2.5,False,0.8632,0.8537,est,0.8559
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,3.5,False,0.7491,0.7342,est,0.7375
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,4.5,False,0.6214,0.5504,book,0.5664
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,5.5,True,0.4941,0.4747,book,0.4791
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,6.5,False,0.3777,0.4562,book,0.4385
 401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,7.5,False,0.2784,0.3044,book,0.2985
-401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,8.5,False,0.1969,0.1798,est,0.1837
+401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,8.5,False,0.1969,0.1849,est,0.1876
 401909101,DEN @ GSW,GSW,203110,Draymond Green,pts,9.5,False,0.1368,0.1825,book,0.1722
 401909101,DEN @ GSW,GSW,203110,Draymond Green,reb,1.5,False,0.9289,0.937,est,0.9352
 401909101,DEN @ GSW,GSW,203110,Draymond Green,reb,2.5,False,0.8194,0.8163,book,0.817
@@ -197,15 +197,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,203110,Draymond Green,ra,12.5,False,0.3014,0.381,est,0.363
 401909101,DEN @ GSW,GSW,203110,Draymond Green,ra,13.5,False,0.2286,0.2972,est,0.2817
 401909101,DEN @ GSW,GSW,203110,Draymond Green,ra,14.5,False,0.1695,0.2255,est,0.2128
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,1.5,False,0.871,,model only,0.871
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,2.5,False,0.759,,model only,0.759
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,3.5,False,0.6332,,model only,0.6332
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,4.5,False,0.507,,model only,0.507
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,5.5,False,0.3958,,model only,0.3958
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,6.5,False,0.2987,,model only,0.2987
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,7.5,False,0.2229,,model only,0.2229
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,8.5,False,0.1618,,model only,0.1618
-401909101,DEN @ GSW,GSW,201143,Al Horford,pts,9.5,False,0.1149,,model only,0.1149
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,0.5,False,0.9524,0.9472,est,0.9484
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,1.5,False,0.871,0.8583,est,0.8612
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,2.5,False,0.759,0.7384,est,0.7431
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,3.5,False,0.6332,0.6075,est,0.6133
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,4.5,True,0.507,0.4797,book,0.4859
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,5.5,False,0.3958,0.37,est,0.3758
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,6.5,False,0.2987,0.2763,est,0.2813
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,7.5,False,0.2229,0.2045,est,0.2087
+401909101,DEN @ GSW,GSW,201143,Al Horford,pts,8.5,False,0.1618,0.1476,est,0.1508
 401909101,DEN @ GSW,GSW,201143,Al Horford,reb,0.5,False,0.907,,model only,0.907
 401909101,DEN @ GSW,GSW,201143,Al Horford,reb,1.5,False,0.7506,,model only,0.7506
 401909101,DEN @ GSW,GSW,201143,Al Horford,reb,2.5,False,0.569,,model only,0.569
@@ -267,7 +267,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,16.5,False,0.5483,0.6187,est,0.6028
 401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,17.5,False,0.4939,0.5637,book,0.5479
 401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,18.5,True,0.4395,0.5117,book,0.4954
-401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,19.5,False,0.3887,0.4604,book,0.4442
+401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,19.5,False,0.3887,0.4736,book,0.4544
 401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,20.5,False,0.3414,0.4092,est,0.3939
 401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,21.5,False,0.2964,0.3602,est,0.3458
 401909101,DEN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,22.5,False,0.2578,0.317,est,0.3036
@@ -393,15 +393,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1627777,Georges Niang,ra,4.5,False,0.2758,,model only,0.2758
 401909101,DEN @ GSW,GSW,1627777,Georges Niang,ra,5.5,False,0.1705,,model only,0.1705
 401909101,DEN @ GSW,GSW,1627777,Georges Niang,ra,6.5,False,0.0976,,model only,0.0976
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,1.5,False,0.8986,,model only,0.8986
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,2.5,False,0.8103,,model only,0.8103
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,3.5,False,0.7009,,model only,0.7009
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,4.5,False,0.5939,,model only,0.5939
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,5.5,False,0.4871,,model only,0.4871
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,6.5,False,0.3921,,model only,0.3921
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,7.5,False,0.306,,model only,0.306
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,8.5,False,0.239,,model only,0.239
-401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,9.5,False,0.1813,,model only,0.1813
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,1.5,False,0.8986,0.9142,est,0.9107
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,2.5,False,0.8103,0.8371,est,0.831
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,3.5,False,0.7009,0.7381,est,0.7297
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,4.5,False,0.5939,0.6375,est,0.6277
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,5.5,True,0.4871,0.5331,book,0.5227
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,6.5,False,0.3921,0.4368,est,0.4267
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,7.5,False,0.306,0.3465,est,0.3374
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,8.5,False,0.239,0.2741,est,0.2662
+401909101,DEN @ GSW,GSW,1627780,Gary Payton II,pts,9.5,False,0.1813,0.2103,est,0.2037
 401909101,DEN @ GSW,GSW,1627780,Gary Payton II,reb,0.5,False,0.8856,,model only,0.8856
 401909101,DEN @ GSW,GSW,1627780,Gary Payton II,reb,1.5,False,0.697,,model only,0.697
 401909101,DEN @ GSW,GSW,1627780,Gary Payton II,reb,2.5,False,0.498,,model only,0.498
@@ -457,15 +457,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1627780,Gary Payton II,ra,5.5,False,0.282,,model only,0.282
 401909101,DEN @ GSW,GSW,1627780,Gary Payton II,ra,6.5,False,0.1904,,model only,0.1904
 401909101,DEN @ GSW,GSW,1627780,Gary Payton II,ra,7.5,False,0.12,,model only,0.12
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,11.5,False,0.8158,0.7328,est,0.7515
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,12.5,False,0.7633,0.6662,est,0.6881
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,13.5,False,0.7099,0.6023,est,0.6266
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,14.5,False,0.6543,0.5395,est,0.5654
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,15.5,True,0.5984,0.4798,book,0.5066
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,16.5,False,0.5424,0.4233,est,0.4502
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,17.5,False,0.4875,0.3707,est,0.3971
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,18.5,False,0.4318,0.32,est,0.3453
-401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,19.5,False,0.3832,0.2778,est,0.3016
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,11.5,False,0.8158,0.7444,est,0.7605
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,12.5,False,0.7633,0.6794,est,0.6984
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,13.5,False,0.7099,0.6166,est,0.6377
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,14.5,False,0.6543,0.5544,est,0.577
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,15.5,True,0.5984,0.4948,book,0.5182
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,16.5,False,0.5424,0.438,est,0.4616
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,17.5,False,0.4875,0.3848,est,0.408
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,18.5,False,0.4318,0.3332,est,0.3555
+401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,pts,19.5,False,0.3832,0.29,est,0.3111
 401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,reb,2.5,False,0.8768,0.8456,book,0.8527
 401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,reb,3.5,False,0.7531,0.7314,book,0.7363
 401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,reb,4.5,False,0.6002,0.5845,book,0.588
@@ -525,15 +525,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,ra,10.5,False,0.3959,0.3674,est,0.3739
 401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,ra,11.5,False,0.2975,0.2729,est,0.2785
 401909101,DEN @ GSW,GSW,1641764,Brandin Podziemski,ra,12.5,False,0.2176,0.1978,est,0.2023
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,0.5,False,0.9472,,model only,0.9472
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,1.5,False,0.8503,,model only,0.8503
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,2.5,False,0.7284,,model only,0.7284
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,3.5,False,0.5966,,model only,0.5966
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,4.5,False,0.4674,,model only,0.4674
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,5.5,False,0.3511,,model only,0.3511
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,6.5,False,0.2634,,model only,0.2634
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,7.5,False,0.1906,,model only,0.1906
-401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,8.5,False,0.1345,,model only,0.1345
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,0.5,False,0.9472,0.9471,est,0.9472
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,1.5,False,0.8503,0.8501,est,0.8502
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,2.5,False,0.7284,0.728,est,0.7281
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,3.5,False,0.5966,0.5962,est,0.5963
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,4.5,True,0.4674,0.4669,book,0.467
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,5.5,False,0.3511,0.3506,est,0.3507
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,6.5,False,0.2634,0.2631,est,0.2632
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,7.5,False,0.1906,0.1903,est,0.1904
+401909101,DEN @ GSW,GSW,1642954,Will Richard,pts,8.5,False,0.1345,0.1343,est,0.1344
 401909101,DEN @ GSW,GSW,1642954,Will Richard,reb,0.5,False,0.8025,,model only,0.8025
 401909101,DEN @ GSW,GSW,1642954,Will Richard,reb,1.5,False,0.5462,,model only,0.5462
 401909101,DEN @ GSW,GSW,1642954,Will Richard,reb,2.5,False,0.3217,,model only,0.3217
@@ -589,14 +589,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1642954,Will Richard,ra,5.5,False,0.1186,,model only,0.1186
 401909101,DEN @ GSW,GSW,1642954,Will Richard,ra,6.5,False,0.0614,,model only,0.0614
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,5.5,False,0.7787,0.7458,book,0.7532
-401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,6.5,False,0.7004,0.7191,est,0.7148
+401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,6.5,False,0.7004,0.7254,est,0.7198
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,7.5,False,0.612,0.6078,book,0.6088
-401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,8.5,False,0.5267,0.5492,est,0.5441
-401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,9.5,True,0.4448,0.4673,book,0.4622
-401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,10.5,False,0.3673,0.3886,est,0.3838
+401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,8.5,False,0.5267,0.5283,book,0.5279
+401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,9.5,True,0.4448,0.4752,book,0.4683
+401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,10.5,False,0.3673,0.3962,est,0.3896
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,11.5,False,0.3027,0.3411,book,0.3324
-401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,12.5,False,0.2445,0.2616,est,0.2578
-401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,13.5,False,0.1939,0.2085,est,0.2052
+401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,12.5,False,0.2445,0.2678,est,0.2625
+401909101,DEN @ GSW,GSW,1630611,Gui Santos,pts,13.5,False,0.1939,0.2138,est,0.2093
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,reb,0.5,False,0.9643,0.9665,est,0.966
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,reb,1.5,False,0.8672,0.8746,est,0.8729
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,reb,2.5,False,0.7116,0.7217,book,0.7194
@@ -654,14 +654,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,ra,8.5,False,0.2431,0.2503,est,0.2486
 401909101,DEN @ GSW,GSW,1630611,Gui Santos,ra,9.5,False,0.1646,0.1699,est,0.1687
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,5.5,False,0.7827,0.7513,book,0.7584
-401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,6.5,False,0.7126,0.7139,est,0.7136
+401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,6.5,False,0.7126,0.7161,est,0.7153
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,7.5,False,0.6421,0.6292,book,0.6321
-401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,8.5,False,0.5712,0.5728,est,0.5724
-401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,9.5,True,0.5013,0.5029,book,0.5025
-401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,10.5,False,0.4348,0.4363,est,0.436
+401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,8.5,False,0.5712,0.5754,est,0.5745
+401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,9.5,True,0.5013,0.5056,book,0.5046
+401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,10.5,False,0.4348,0.439,est,0.438
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,11.5,False,0.3731,0.3799,book,0.3784
-401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,12.5,False,0.3177,0.3191,est,0.3188
-401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,13.5,False,0.2701,0.2713,est,0.2711
+401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,12.5,False,0.3177,0.3215,est,0.3206
+401909101,DEN @ GSW,GSW,1630314,Brandon Williams,pts,13.5,False,0.2701,0.2735,est,0.2727
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,reb,0.5,False,0.8239,,model only,0.8239
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,reb,1.5,False,0.5707,0.5723,book,0.5719
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,reb,2.5,False,0.3364,,model only,0.3364
@@ -717,15 +717,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,ra,5.5,False,0.3031,0.3002,est,0.3009
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,ra,6.5,False,0.2033,0.2011,est,0.2016
 401909101,DEN @ GSW,GSW,1630314,Brandon Williams,ra,7.5,False,0.1289,0.1274,est,0.1277
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,3.5,False,0.7948,,model only,0.7948
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,4.5,False,0.707,,model only,0.707
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,5.5,False,0.614,,model only,0.614
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,6.5,False,0.5212,,model only,0.5212
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,7.5,False,0.4362,,model only,0.4362
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,8.5,False,0.3587,,model only,0.3587
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,9.5,False,0.2893,,model only,0.2893
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,10.5,False,0.2306,,model only,0.2306
-401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,11.5,False,0.1828,,model only,0.1828
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,2.5,False,0.878,0.8654,est,0.8682
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,3.5,False,0.7948,0.7758,est,0.7801
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,4.5,False,0.707,0.6831,est,0.6885
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,5.5,False,0.614,0.5869,est,0.593
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,6.5,True,0.5212,0.4929,book,0.4993
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,7.5,False,0.4362,0.4086,est,0.4148
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,8.5,False,0.3587,0.3331,est,0.3389
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,9.5,False,0.2893,0.2666,est,0.2717
+401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,pts,10.5,False,0.2306,0.2111,est,0.2155
 401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,reb,1.5,False,0.8467,,model only,0.8467
 401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,reb,2.5,False,0.704,,model only,0.704
 401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,reb,3.5,False,0.5521,,model only,0.5521
@@ -782,14 +782,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,ra,7.5,False,0.2046,,model only,0.2046
 401909101,DEN @ GSW,DEN,1628963,Marvin Bagley III,ra,8.5,False,0.1383,,model only,0.1383
 401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,7.5,False,0.7839,0.7353,book,0.7463
-401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,8.5,False,0.7137,0.6991,est,0.7024
+401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,8.5,False,0.7137,0.7183,est,0.7173
 401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,9.5,False,0.6383,0.6067,book,0.6138
-401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,10.5,False,0.5631,0.5457,est,0.5496
-401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,11.5,True,0.4872,0.4696,book,0.4736
-401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,12.5,False,0.4163,0.3993,est,0.4032
-401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,13.5,False,0.3479,0.3321,est,0.3357
+401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,10.5,False,0.5631,0.5182,book,0.5283
+401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,11.5,True,0.4872,0.4929,book,0.4916
+401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,12.5,False,0.4163,0.4219,est,0.4207
+401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,13.5,False,0.3479,0.3532,est,0.352
 401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,14.5,False,0.2887,0.2858,book,0.2864
-401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,15.5,False,0.2369,0.2244,est,0.2273
+401909101,DEN @ GSW,DEN,1631128,Christian Braun,pts,15.5,False,0.2369,0.2411,est,0.2402
 401909101,DEN @ GSW,DEN,1631128,Christian Braun,reb,1.5,False,0.9055,0.9064,est,0.9062
 401909101,DEN @ GSW,DEN,1631128,Christian Braun,reb,2.5,False,0.7709,0.7559,book,0.7593
 401909101,DEN @ GSW,DEN,1631128,Christian Braun,reb,3.5,False,0.599,0.5884,book,0.5908
@@ -914,15 +914,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,DEN,1627739,Kris Dunn,ra,7.5,False,0.2974,0.3868,est,0.3666
 401909101,DEN @ GSW,DEN,1627739,Kris Dunn,ra,8.5,False,0.2069,0.2798,est,0.2633
 401909101,DEN @ GSW,DEN,1627739,Kris Dunn,ra,9.5,False,0.1396,0.1946,est,0.1822
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,9.5,False,0.7029,0.7362,est,0.7287
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,10.5,False,0.6341,0.6715,est,0.6631
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,11.5,False,0.5644,0.6045,est,0.5955
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,12.5,False,0.4936,0.5349,est,0.5256
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,13.5,True,0.4287,0.4696,book,0.4604
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,14.5,False,0.3669,0.406,est,0.3972
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,15.5,False,0.3118,0.3483,est,0.34
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,16.5,False,0.2608,0.2939,est,0.2864
-401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,17.5,False,0.2163,0.2456,est,0.239
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,9.5,False,0.7029,0.7472,est,0.7372
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,10.5,False,0.6341,0.6842,est,0.6728
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,11.5,False,0.5644,0.6182,est,0.6061
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,12.5,False,0.4936,0.5427,book,0.5316
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,13.5,True,0.4287,0.484,book,0.4715
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,14.5,False,0.3669,0.42,est,0.408
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,15.5,False,0.3118,0.3615,est,0.3503
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,16.5,False,0.2608,0.3061,est,0.2958
+401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,pts,17.5,False,0.2163,0.2565,est,0.2474
 401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,reb,0.5,False,0.9625,0.9688,est,0.9674
 401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,reb,1.5,False,0.8428,0.8667,est,0.8613
 401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,reb,2.5,False,0.6618,0.6918,book,0.685
@@ -980,15 +980,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,ra,6.5,False,0.3927,0.4087,est,0.4051
 401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,ra,7.5,False,0.2768,0.2903,est,0.2873
 401909101,DEN @ GSW,DEN,1629661,Cameron Johnson,ra,8.5,False,0.1824,0.1926,est,0.1903
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,20.5,False,0.6272,0.656,est,0.6495
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,21.5,False,0.5839,0.6139,est,0.6071
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,22.5,False,0.5412,0.572,est,0.565
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,23.5,False,0.4961,0.5273,est,0.5202
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,24.5,True,0.4552,0.4863,book,0.4793
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,25.5,False,0.4153,0.4459,est,0.439
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,26.5,False,0.3748,0.4045,est,0.3978
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,27.5,False,0.3392,0.3677,est,0.3613
-401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,28.5,False,0.3025,0.3295,est,0.3234
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,20.5,False,0.6272,0.658,est,0.651
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,21.5,False,0.5839,0.616,est,0.6088
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,22.5,False,0.5412,0.5742,est,0.5667
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,23.5,False,0.4961,0.5295,est,0.5219
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,24.5,True,0.4552,0.4885,book,0.481
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,25.5,False,0.4153,0.4481,est,0.4407
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,26.5,False,0.3748,0.4067,est,0.3995
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,27.5,False,0.3392,0.3698,est,0.3629
+401909101,DEN @ GSW,DEN,203999,Nikola Jokic,pts,28.5,False,0.3025,0.3315,est,0.3249
 401909101,DEN @ GSW,DEN,203999,Nikola Jokic,reb,7.5,False,0.7819,0.8083,book,0.8023
 401909101,DEN @ GSW,DEN,203999,Nikola Jokic,reb,8.5,False,0.6873,0.7255,book,0.7169
 401909101,DEN @ GSW,DEN,203999,Nikola Jokic,reb,9.5,False,0.5813,0.6311,book,0.6198
@@ -1048,15 +1048,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,DEN,203999,Nikola Jokic,ra,20.5,False,0.4527,0.4652,est,0.4624
 401909101,DEN @ GSW,DEN,203999,Nikola Jokic,ra,21.5,False,0.3869,0.3988,est,0.3961
 401909101,DEN @ GSW,DEN,203999,Nikola Jokic,ra,22.5,False,0.323,0.3341,est,0.3316
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,6.5,False,0.7345,0.813,est,0.7952
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,7.5,False,0.6485,0.7435,est,0.722
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,8.5,False,0.5671,0.673,est,0.6491
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,9.5,False,0.486,0.5976,est,0.5724
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,10.5,True,0.4056,0.5173,book,0.4921
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,11.5,False,0.3345,0.4412,est,0.417
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,12.5,False,0.2701,0.3675,est,0.3455
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,13.5,False,0.2166,0.3028,est,0.2833
-401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,14.5,False,0.1713,0.2451,est,0.2285
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,7.5,False,0.6485,0.777,est,0.7479
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,8.5,False,0.5671,0.7121,est,0.6794
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,9.5,False,0.486,0.641,est,0.606
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,10.5,False,0.4056,0.5173,book,0.4921
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,11.5,True,0.3345,0.4869,book,0.4525
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,12.5,False,0.2701,0.4113,est,0.3794
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,13.5,False,0.2166,0.343,est,0.3144
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,14.5,False,0.1713,0.2808,est,0.256
+401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,pts,15.5,False,0.1354,0.2282,est,0.2072
 401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,reb,1.5,False,0.8866,0.9171,est,0.9102
 401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,reb,2.5,False,0.7484,0.7981,book,0.7869
 401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,reb,3.5,False,0.5753,0.6556,book,0.6375
@@ -1113,15 +1113,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,ra,6.5,False,0.3092,0.4115,est,0.3883
 401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,ra,7.5,False,0.2081,0.291,est,0.2723
 401909101,DEN @ GSW,DEN,1627884,Derrick Jones Jr.,ra,8.5,False,0.1308,0.1903,est,0.1769
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,20.5,False,0.6412,0.6686,est,0.6624
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,21.5,False,0.5983,0.6271,est,0.6206
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,22.5,False,0.5582,0.5878,est,0.5811
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,23.5,False,0.5164,0.5466,est,0.5398
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,24.5,True,0.4746,0.5049,book,0.4981
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,25.5,False,0.436,0.466,est,0.4593
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,26.5,False,0.397,0.4263,est,0.4197
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,27.5,False,0.3583,0.3866,est,0.3802
-401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,28.5,False,0.3244,0.3515,est,0.3454
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,20.5,False,0.6412,0.6668,est,0.661
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,21.5,False,0.5983,0.6252,est,0.6191
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,22.5,False,0.5582,0.5859,est,0.5796
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,23.5,False,0.5164,0.5283,book,0.5256
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,24.5,True,0.4746,0.5029,book,0.4965
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,25.5,False,0.436,0.4837,book,0.4729
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,26.5,False,0.397,0.4244,est,0.4182
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,27.5,False,0.3583,0.3847,est,0.3787
+401909101,DEN @ GSW,DEN,1627750,Jamal Murray,pts,28.5,False,0.3244,0.3497,est,0.344
 401909101,DEN @ GSW,DEN,1627750,Jamal Murray,reb,1.5,False,0.9196,0.9224,est,0.9217
 401909101,DEN @ GSW,DEN,1627750,Jamal Murray,reb,2.5,False,0.7903,0.7838,book,0.7853
 401909101,DEN @ GSW,DEN,1627750,Jamal Murray,reb,3.5,False,0.6195,0.6231,book,0.6223
@@ -1181,15 +1181,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401909101,DEN @ GSW,DEN,1627750,Jamal Murray,ra,11.5,False,0.3721,0.3858,est,0.3827
 401909101,DEN @ GSW,DEN,1627750,Jamal Murray,ra,12.5,False,0.2864,0.2985,est,0.2957
 401909101,DEN @ GSW,DEN,1627750,Jamal Murray,ra,13.5,False,0.2069,0.2167,est,0.2145
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,6.5,False,0.6648,0.7677,est,0.7444
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,7.5,False,0.5838,0.7003,est,0.674
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,8.5,False,0.5047,0.6293,est,0.6011
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,9.5,False,0.4299,0.5568,est,0.5281
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,10.5,True,0.3574,0.4809,book,0.453
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,11.5,False,0.2937,0.4092,est,0.3831
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,12.5,False,0.2422,0.3474,est,0.3236
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,13.5,False,0.195,0.2875,est,0.2666
-401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,14.5,False,0.1555,0.2347,est,0.2168
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,6.5,False,0.6648,0.7709,est,0.7469
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,7.5,False,0.5838,0.7041,est,0.6769
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,8.5,False,0.5047,0.6334,est,0.6044
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,9.5,False,0.4299,0.5612,est,0.5316
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,10.5,True,0.3574,0.4854,book,0.4565
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,11.5,False,0.2937,0.4136,est,0.3865
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,12.5,False,0.2422,0.3515,est,0.3268
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,13.5,False,0.195,0.2912,est,0.2695
+401909101,DEN @ GSW,DEN,1631124,Julian Strawther,pts,14.5,False,0.1555,0.2379,est,0.2193
 401909101,DEN @ GSW,DEN,1631124,Julian Strawther,reb,0.5,False,0.8798,0.9212,est,0.9118
 401909101,DEN @ GSW,DEN,1631124,Julian Strawther,reb,1.5,False,0.6687,0.7632,est,0.7418
 401909101,DEN @ GSW,DEN,1631124,Julian Strawther,reb,2.5,True,0.4436,0.56,book,0.5337
