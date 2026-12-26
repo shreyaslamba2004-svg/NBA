@@ -5,24 +5,24 @@ POR @ WAS,Alex Sarr 12+ pa + Trae Young 20+ pa,2,0.584,0.4124,2.42,2.55,2.41,-0.
 POR @ WAS,Scoot Henderson 18+ pra + Sidy Cissoko 5+ pr,2,0.6308,0.4689,2.13,2.24,2.07,-0.0293,1.006,1.85-2.10
 POR @ WAS,Scoot Henderson 15+ pa + Sidy Cissoko 5+ pr,2,0.6246,0.4628,2.16,2.27,2.09,-0.0305,1.005,1.85-2.10
 POR @ WAS,Trae Young 10+ ra + Scoot Henderson 1+ 3pm,2,0.6329,0.4633,2.16,2.27,2.09,-0.0312,0.999,1.85-2.10
-POR @ WAS,Trae Young 15+ pr + Toumani Camara 15+ pra,2,0.6824,0.5909,1.69,1.78,1.55,-0.0837,1.004,1.50-1.65
+POR @ WAS,Trae Young 15+ pr + Toumani Camara 15+ pra,2,0.6824,0.5916,1.69,1.77,1.55,-0.0841,1.004,1.50-1.65
 POR @ WAS,Trae Young 6+ ast + Scoot Henderson 10+ pa + Sidy Cissoko 5+ pr,3,0.7293,0.5213,1.92,2.01,1.74,-0.0915,1.001,1.65-1.85
 POR @ WAS,Trae Young 6+ ast + Scoot Henderson 10+ pa + Toumani Camara 10+ pa,3,0.6903,0.498,2.01,2.11,1.82,-0.0916,1.004,1.65-1.85
 POR @ WAS,Scoot Henderson 10+ pa + Trae Young 20+ pa + Sidy Cissoko 5+ pr,3,0.7111,0.5173,1.93,2.03,1.75,-0.0935,1.005,1.65-1.85
 POR @ WAS,Scoot Henderson 1+ 3pm + Sidy Cissoko 5+ pr + Toumani Camara 10+ pa,3,0.7013,0.5525,1.81,1.9,1.6,-0.1181,1.004,1.50-1.65
 POR @ WAS,Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa + Trae Young 1+ 3pm,3,0.6894,0.5512,1.81,1.9,1.59,-0.1225,1.004,1.50-1.65
-CHA @ ATL,Nickeil Alexander-Walker 3+ ast + ATL win,2,0.4197,0.4095,2.44,2.56,2.34,-0.043,1.027,2.10-2.50
-CHA @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.5188,0.5346,1.87,1.96,1.75,-0.0645,1.024,1.65-1.85
-CHA @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 10+ pts,2,0.4703,0.4022,2.49,2.61,2.31,-0.0692,1.016,2.10-2.50
-CHA @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 10+ pts,2,0.4733,0.3934,2.54,2.67,2.36,-0.0715,1.003,2.10-2.50
-CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Onyeka Okongwu 10+ pts,2,0.597,0.5036,1.99,2.09,1.84,-0.0727,1.005,1.65-1.85
+CHA @ ATL,Nickeil Alexander-Walker 3+ ast + ATL win,2,0.4197,0.406,2.46,2.59,2.36,-0.0411,1.027,2.10-2.50
+CHA @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.5188,0.5361,1.87,1.96,1.74,-0.0654,1.024,1.65-1.85
+CHA @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 10+ pts,2,0.4703,0.4034,2.48,2.6,2.31,-0.07,1.016,2.10-2.50
+CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Onyeka Okongwu 10+ pts,2,0.597,0.5007,2.0,2.1,1.85,-0.0717,1.005,1.85-2.10
+CHA @ ATL,Corey Kispert 4+ reb + Onyeka Okongwu 10+ pts,2,0.4733,0.396,2.53,2.65,2.34,-0.0735,1.003,2.10-2.50
 CHA @ ATL,ATL win + Nickeil Alexander-Walker 20+ pra,2,0.5349,0.5659,1.77,1.86,1.64,-0.074,1.022,1.50-1.65
-CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.627,0.5377,1.86,1.95,1.71,-0.0786,1.004,1.65-1.85
-CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Corey Kispert 10+ pra,2,0.6549,0.562,1.78,1.87,1.64,-0.0804,1.002,1.50-1.65
-CHA @ ATL,Corey Kispert 4+ reb + Dyson Daniels 15+ pra,2,0.5192,0.443,2.26,2.37,2.07,-0.0808,1.001,1.85-2.10
-CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Brandon Miller 1+ 3pm,2,0.658,0.568,1.76,1.85,1.62,-0.0815,1.002,1.50-1.65
-CHA @ ATL,Nickeil Alexander-Walker 7+ ra + Onyeka Okongwu 1+ 3pm,2,0.5116,0.4438,2.25,2.37,2.07,-0.0822,1.005,1.85-2.10
-CHA @ ATL,Ryan Kalkbrenner pts under 7.5 + Dyson Daniels 15+ pra,2,0.5164,0.4401,2.27,2.39,2.09,-0.0822,0.999,1.85-2.10
+CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.627,0.5325,1.88,1.97,1.73,-0.0765,1.004,1.65-1.85
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Onyeka Okongwu 10+ pts,2,0.5481,0.4609,2.17,2.28,2.0,-0.0784,1.0,1.85-2.10
+CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Corey Kispert 1+ 3pm,2,0.6225,0.5305,1.89,1.98,1.74,-0.0785,1.002,1.65-1.85
+CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Brandon Miller 1+ 3pm,2,0.658,0.5631,1.78,1.86,1.63,-0.0796,1.002,1.50-1.65
+CHA @ ATL,Ryan Kalkbrenner pa under 9.5 + Corey Kispert 10+ pra,2,0.5183,0.4395,2.28,2.39,2.09,-0.0798,1.0,1.85-2.10
+CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Dyson Daniels 15+ pra,2,0.6543,0.5612,1.78,1.87,1.64,-0.081,1.002,1.50-1.65
 IND @ UTA,UTA +3.5 + Keyonte George 15+ pts,2,0.3532,0.4139,2.42,2.54,2.29,-0.0538,1.054,2.10-2.50
 IND @ UTA,game over 232.5 + Aaron Nesmith 10+ pts,2,0.4952,0.4077,2.45,2.58,2.32,-0.0544,1.041,2.10-2.50
 IND @ UTA,game over 232.5 + Keyonte George 15+ pts,2,0.4703,0.4043,2.47,2.6,2.33,-0.0567,1.052,2.10-2.50
@@ -33,18 +33,39 @@ IND @ UTA,IND win + Aaron Nesmith 1+ 3pm,2,0.591,0.5086,1.97,2.06,1.8,-0.0865,1.
 IND @ UTA,Ace Bailey 2+ 3pm + Keyonte George 1+ 3pm,2,0.572,0.5104,1.96,2.06,1.78,-0.0912,1.005,1.65-1.85
 IND @ UTA,Ace Bailey 2+ 3pm + Brice Sensabaugh 1+ 3pm,2,0.5499,0.4959,2.02,2.12,1.83,-0.0935,1.006,1.65-1.85
 IND @ UTA,Aaron Nesmith 10+ pts + Ace Bailey 10+ pts + Brice Sensabaugh 1+ 3pm,3,0.5944,0.5243,1.91,2.0,1.63,-0.1455,1.008,1.50-1.65
-DET @ CHI,game over 226.5 + Norman Powell 15+ pts,2,0.425,0.4352,2.3,2.41,2.13,-0.075,1.063,2.10-2.50
-DET @ CHI,game over 226.5 + Josh Giddey 1+ 3pm,2,0.4143,0.3807,2.63,2.76,2.41,-0.082,1.023,2.10-2.50
-DET @ CHI,CHI +3.5 + Josh Giddey 1+ 3pm,2,0.4532,0.3709,2.7,2.83,2.46,-0.0867,1.018,2.10-2.50
-DET @ CHI,game over 226.5 + Matas Buzelis 1+ 3pm,2,0.4818,0.4496,2.22,2.34,2.01,-0.0947,1.014,1.85-2.10
-DET @ CHI,CHI +3.5 + Matas Buzelis 1+ 3pm,2,0.5295,0.4403,2.27,2.38,2.06,-0.0949,1.014,1.85-2.10
-DET @ CHI,DET win + Josh Giddey 1+ 3pm,2,0.3591,0.423,2.36,2.48,2.1,-0.1133,0.982,1.85-2.10
-DET @ CHI,DET win + Matas Buzelis 1+ 3pm,2,0.4213,0.5041,1.98,2.08,1.75,-0.1178,0.982,1.65-1.85
-DET @ CHI,Josh Giddey 1+ 3pm + Isaac Okoro 1+ 3pm,2,0.4932,0.4908,2.04,2.14,1.79,-0.1206,1.005,1.65-1.85
-DET @ CHI,Josh Giddey 1+ 3pm + Matas Buzelis 2+ 3pm,2,0.4491,0.4746,2.11,2.21,1.81,-0.1389,1.001,1.65-1.85
-DET @ CHI,Matas Buzelis 1+ 3pm + Josh Giddey 10+ pts,2,0.5159,0.5515,1.81,1.9,1.56,-0.1397,1.004,1.50-1.65
-DET @ CHI,Isaac Okoro 1+ 3pm + Norman Powell 15+ pts,2,0.4888,0.5421,1.84,1.94,1.58,-0.1438,1.009,1.50-1.65
-DET @ CHI,Josh Giddey 10+ pts + Norman Powell 15+ pts,2,0.4411,0.5173,1.93,2.03,1.65,-0.148,1.02,1.50-1.65
+NOP @ BKN,BKN win + Trey Murphy III 15+ pts,2,0.3586,0.3775,2.65,2.78,2.48,-0.0639,1.08,2.10-2.50
+NOP @ BKN,game over 225.5 + Mikel Brown Jr. 10+ pts,2,0.4009,0.4461,2.24,2.35,2.06,-0.0799,1.047,1.85-2.10
+NOP @ BKN,game over 225.5 + Trey Murphy III 10+ pts,2,0.4093,0.4419,2.26,2.38,2.07,-0.0833,1.034,1.85-2.10
+NOP @ BKN,BKN -2.5 + Trey Murphy III 10+ pts,2,0.4587,0.4356,2.3,2.41,2.1,-0.0841,1.035,2.10-2.50
+NOP @ BKN,BKN win + Mikel Brown Jr. 10+ pts,2,0.4918,0.4797,2.08,2.19,1.9,-0.087,1.033,1.85-2.10
+NOP @ BKN,game over 225.5 + Egor Demin 1+ 3pm,2,0.4026,0.422,2.37,2.49,2.16,-0.087,1.021,2.10-2.50
+NOP @ BKN,BKN win + Mikel Brown Jr. 1+ 3pm,2,0.5442,0.5008,2.0,2.1,1.82,-0.0894,1.013,1.65-1.85
+NOP @ BKN,Egor Demin 10+ pts + Mikel Brown Jr. 1+ 3pm,2,0.4963,0.4843,2.06,2.17,1.83,-0.1134,1.008,1.65-1.85
+NOP @ BKN,Mikel Brown Jr. 1+ 3pm + Day'Ron Sharpe 10+ pts,2,0.4487,0.477,2.1,2.2,1.81,-0.1355,1.007,1.65-1.85
+NOP @ BKN,Mikel Brown Jr. 1+ 3pm + Egor Demin 2+ 3pm,2,0.4945,0.528,1.89,1.99,1.62,-0.1454,0.996,1.50-1.65
+TOR @ ORL,Tristan da Silva 10+ pts + game over 215.5,2,0.4505,0.384,2.6,2.73,2.5,-0.0408,1.043,2.10-2.50
+TOR @ ORL,Tristan da Silva 10+ pts + ORL win,2,0.468,0.4464,2.24,2.35,2.13,-0.0475,1.03,2.10-2.50
+TOR @ ORL,game over 215.5 + Desmond Bane 15+ pts,2,0.4459,0.404,2.48,2.6,2.35,-0.0519,1.051,2.10-2.50
+TOR @ ORL,ORL win + Desmond Bane 15+ pts,2,0.4657,0.472,2.12,2.22,2.01,-0.0536,1.044,1.85-2.10
+TOR @ ORL,Tristan da Silva 10+ pts + Anthony Black 1+ 3pm,2,0.6288,0.5333,1.87,1.97,1.73,-0.0791,1.002,1.65-1.85
+TOR @ ORL,Tristan da Silva 10+ pts + Wendell Carter Jr. 1+ 3pm,2,0.5207,0.4433,2.26,2.37,2.07,-0.0809,1.001,1.85-2.10
+TOR @ ORL,Tristan da Silva 10+ pts + Desmond Bane 3+ 3pm,2,0.5641,0.4916,2.03,2.14,1.87,-0.0811,1.008,1.85-2.10
+TOR @ ORL,ORL win + Tristan da Silva 1+ 3pm,2,0.5296,0.5416,1.85,1.94,1.68,-0.0916,1.005,1.65-1.85
+TOR @ ORL,ORL win + Jalen Suggs 1+ 3pm,2,0.5037,0.517,1.93,2.03,1.75,-0.0931,1.004,1.65-1.85
+TOR @ ORL,Wendell Carter Jr. 1+ 3pm + Tristan da Silva 1+ 3pm,2,0.6032,0.5507,1.82,1.91,1.63,-0.1026,1.0,1.50-1.65
+TOR @ ORL,Desmond Bane 3+ 3pm + Jalen Suggs 1+ 3pm,2,0.6199,0.5813,1.72,1.81,1.54,-0.1066,1.003,1.50-1.65
+DET @ CHI,game over 227.5 + Duncan Robinson 10+ pts,2,0.4198,0.3836,2.61,2.74,2.47,-0.0524,1.054,2.10-2.50
+DET @ CHI,game over 227.5 + John Collins 10+ pts,2,0.4016,0.3899,2.56,2.69,2.41,-0.0622,1.062,2.10-2.50
+DET @ CHI,DET win + Duncan Robinson 10+ pts,2,0.3891,0.4561,2.19,2.3,2.06,-0.0623,1.037,1.85-2.10
+DET @ CHI,DET -3.5 + Duncan Robinson 10+ pts,2,0.3172,0.3879,2.58,2.71,2.42,-0.063,1.043,2.10-2.50
+DET @ CHI,DET win + John Collins 10+ pts,2,0.373,0.4646,2.15,2.26,2.0,-0.0699,1.047,1.85-2.10
+DET @ CHI,DET win + Daniss Jenkins 10+ pts,2,0.4067,0.4916,2.03,2.14,1.87,-0.0783,1.029,1.85-2.10
+DET @ CHI,DET win + Daniss Jenkins 1+ 3pm,2,0.4375,0.5183,1.93,2.03,1.77,-0.0825,1.018,1.65-1.85
+DET @ CHI,DET win + Isaiah Joe 1+ 3pm,2,0.4503,0.5332,1.88,1.97,1.71,-0.0902,1.01,1.65-1.85
+DET @ CHI,Duncan Robinson 10+ pts + Josh Giddey 1+ 3pm,2,0.5654,0.5432,1.84,1.93,1.63,-0.1135,1.003,1.50-1.65
+DET @ CHI,DET win + Matas Buzelis 1+ 3pm,2,0.4213,0.5023,1.99,2.09,1.76,-0.1169,0.982,1.65-1.85
+DET @ CHI,Duncan Robinson 10+ pts + John Collins 10+ pts,2,0.5555,0.5643,1.77,1.86,1.56,-0.1203,1.011,1.50-1.65
+DET @ CHI,Matas Buzelis 10+ pts + Isaac Okoro 1+ 3pm,2,0.5412,0.5494,1.82,1.91,1.59,-0.1275,1.003,1.50-1.65
 PHX @ DAL,Khaman Maluach pr under 15.5 + Daniel Gafford 10+ pa,2,0.5265,0.4158,2.41,2.53,2.26,-0.0594,0.997,2.10-2.50
 PHX @ DAL,Khaman Maluach pr under 15.5 + Daniel Gafford 6+ reb,2,0.5071,0.4001,2.5,2.62,2.35,-0.0597,0.996,2.10-2.50
 PHX @ DAL,Cooper Flagg ast under 8.5 + Miles Bridges 15+ pra,2,0.5381,0.4293,2.33,2.45,2.19,-0.0611,0.998,2.10-2.50
@@ -61,7 +82,8 @@ MEM @ LAC,LAC +8.5 + Brandon Ingram 10+ pts,2,0.4286,0.4486,2.23,2.34,2.05,-0.08
 MEM @ LAC,game over 220.5 + Brook Lopez 1+ 3pm,2,0.512,0.3962,2.52,2.65,2.31,-0.0832,1.013,2.10-2.50
 MEM @ LAC,Aaron Gordon 10+ pts + Brook Lopez 1+ 3pm,2,0.6232,0.553,1.81,1.9,1.65,-0.088,1.007,1.50-1.65
 MEM @ LAC,MEM win + Brook Lopez 1+ 3pm,2,0.6186,0.5841,1.71,1.8,1.54,-0.0982,0.99,1.50-1.65
+MEM @ LAC,game over 220.5 + Cam Spencer 1+ 3pm,2,0.5382,0.4414,2.27,2.38,2.04,-0.0986,1.013,1.85-2.10
 MEM @ LAC,Aaron Gordon 10+ pts + Brandon Ingram 15+ pts,2,0.5168,0.4888,2.05,2.15,1.84,-0.0991,1.014,1.65-1.85
-MEM @ LAC,Brook Lopez 2+ 3pm + Brandon Ingram 10+ pts,2,0.4823,0.4505,2.22,2.33,1.99,-0.1038,1.005,1.85-2.10
 MEM @ LAC,MEM win + Aaron Gordon 10+ pts,2,0.5449,0.5028,1.99,2.09,1.78,-0.1053,0.975,1.65-1.85
-MEM @ LAC,Aaron Gordon 10+ pts + Brook Lopez 1+ 3pm + Brandon Ingram 10+ pts,3,0.5674,0.4925,2.03,2.13,1.75,-0.1357,1.014,1.65-1.85
+MEM @ LAC,MEM win + Jaylen Wells 1+ 3pm,2,0.5607,0.5916,1.69,1.77,1.51,-0.1056,1.014,1.50-1.65
+MEM @ LAC,MEM win + Cam Spencer 2+ 3pm,2,0.4753,0.5238,1.91,2.0,1.69,-0.1127,1.017,1.65-1.85
