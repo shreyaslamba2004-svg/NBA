@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Onyeka Okongwu 20+ pra,2,0.479,0.3981,2.51,2.64,2.46,-0.0218,0.994,2.10-2.50
-CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Onyeka Okongwu 10+ pts,2,0.497,0.4168,2.4,2.52,2.34,-0.0235,0.995,2.10-2.50
-CHA @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 10+ pts,2,0.479,0.4064,2.46,2.58,2.4,-0.0245,1.006,2.10-2.50
-CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Dennis Schroder 10+ pra,2,0.5602,0.4794,2.09,2.19,2.02,-0.0294,0.996,1.85-2.10
-CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Christian Anderson 10+ pra,2,0.5502,0.4748,2.11,2.21,2.04,-0.0327,0.995,1.85-2.10
-CHA @ ATL,Dyson Daniels 10+ pts + Dennis Schroder 10+ pra,2,0.5369,0.4648,2.15,2.26,2.07,-0.036,1.001,1.85-2.10
-CHA @ ATL,Zuby Ejiofor 4+ reb + Christian Anderson 10+ pra,2,0.6345,0.5122,1.95,2.05,1.83,-0.0607,1.002,1.65-1.85
-CHA @ ATL,Grant Williams 8+ pts + Christian Anderson 10+ pra,2,0.6159,0.5062,1.98,2.07,1.83,-0.0717,1.002,1.65-1.85
-CHA @ ATL,Onyeka Okongwu 20+ pra + Dennis Schroder 10+ pr,2,0.6973,0.5987,1.67,1.75,1.53,-0.0824,1.002,1.50-1.65
-CHA @ ATL,Onyeka Okongwu 20+ pra + Dennis Schroder 15+ pra,2,0.672,0.5799,1.72,1.81,1.58,-0.0836,1.003,1.50-1.65
-CHA @ ATL,Onyeka Okongwu 20+ pra + Brandon Miller 2+ 3pm,2,0.6714,0.5835,1.71,1.8,1.57,-0.0857,1.003,1.50-1.65
-CHA @ ATL,Onyeka Okongwu 10+ pts + Dennis Schroder 10+ pr + Brandon Miller 2+ 3pm,3,0.5892,0.4813,2.08,2.18,1.82,-0.1242,1.009,1.65-1.85
+CHA @ ATL,Grant Williams 9+ pts + Onyeka Okongwu 10+ pts,2,0.4811,0.4122,2.43,2.55,2.42,-0.0019,1.002,2.10-2.50
+CHA @ ATL,Grant Williams 9+ pts + Dennis Schroder 10+ pra,2,0.5433,0.4712,2.12,2.23,2.11,-0.0037,1.004,2.10-2.50
+CHA @ ATL,Grant Williams 9+ pts + Onyeka Okongwu 15+ pra,2,0.5393,0.4664,2.14,2.25,2.14,-0.0039,1.003,2.10-2.50
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Dennis Schroder 10+ pra,2,0.5602,0.4784,2.09,2.19,2.03,-0.0271,0.996,1.85-2.10
+CHA @ ATL,Dyson Daniels 10+ pts + Dennis Schroder 10+ pra,2,0.5369,0.4632,2.16,2.27,2.08,-0.035,1.001,1.85-2.10
+CHA @ ATL,Kingston Flemings pts under 11.5 + Dennis Schroder 10+ pra,2,0.5023,0.459,2.18,2.29,2.08,-0.0437,0.998,1.85-2.10
+CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.606,0.5066,1.97,2.07,1.83,-0.0718,1.002,1.65-1.85
+CHA @ ATL,Dennis Schroder 10+ pr + Onyeka Okongwu 20+ pra,2,0.6973,0.5937,1.68,1.77,1.55,-0.08,1.002,1.50-1.65
+CHA @ ATL,Onyeka Okongwu 20+ pra + Dennis Schroder 15+ pra,2,0.672,0.5748,1.74,1.83,1.6,-0.0809,1.003,1.50-1.65
+CHA @ ATL,Dennis Schroder 10+ pr + Brandon Miller 2+ 3pm,2,0.6854,0.5972,1.67,1.76,1.53,-0.0853,1.004,1.50-1.65
+CHA @ ATL,Dennis Schroder 10+ pr + Onyeka Okongwu 10+ pts + Brandon Miller 2+ 3pm,3,0.5892,0.4799,2.08,2.19,1.83,-0.1234,1.009,1.65-1.85
+CHA @ ATL,Dennis Schroder 10+ pr + Onyeka Okongwu 10+ pts + Ryan Kalkbrenner 6+ reb,3,0.5894,0.4773,2.1,2.2,1.83,-0.1249,1.005,1.65-1.85
 IND @ UTA,UTA +2.5 + Ace Bailey 10+ pts,2,0.3411,0.3857,2.59,2.72,2.48,-0.0428,1.038,2.10-2.50
 IND @ UTA,Ivica Zubac pts under 13.5 + Ace Bailey 10+ pts,2,0.5208,0.4152,2.41,2.53,2.27,-0.0589,1.002,2.10-2.50
 IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pts,2,0.4886,0.3892,2.57,2.7,2.41,-0.0603,1.001,2.10-2.50
