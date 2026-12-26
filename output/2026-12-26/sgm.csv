@@ -67,15 +67,15 @@ PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pra,2,0.6548,0.5396,1.85,1.9
 PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5741,1.74,1.83,1.6,-0.0789,0.999,1.50-1.65
 PHX @ DAL,Caleb Martin ast under 3.5 + Zaccharie Risacher 10+ pra,2,0.6734,0.564,1.77,1.86,1.63,-0.079,0.997,1.50-1.65
 PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.5872,1.7,1.79,1.55,-0.0896,1.0,1.50-1.65
-MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4871,2.05,2.16,1.98,-0.0349,1.005,1.85-2.10
-MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4711,2.12,2.23,2.04,-0.0368,1.006,1.85-2.10
-MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4993,2.0,2.1,1.93,-0.0384,1.007,1.85-2.10
-MEM @ LAC,Brook Lopez 12+ pa + Aaron Gordon 4+ reb,2,0.5224,0.4046,2.47,2.6,2.37,-0.0418,1.007,2.10-2.50
-MEM @ LAC,Brook Lopez 16+ pra + Aaron Gordon 4+ reb,2,0.5425,0.4172,2.4,2.52,2.29,-0.0426,1.003,2.10-2.50
-MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 1+ 3pm,2,0.5397,0.4216,2.37,2.49,2.27,-0.0439,1.007,2.10-2.50
-MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5785,1.73,1.81,1.57,-0.0896,1.001,1.50-1.65
-MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5819,1.72,1.8,1.56,-0.095,1.0,1.50-1.65
-MEM @ LAC,Aaron Gordon 4+ reb + Kobe Sanders 1+ 3pm,2,0.6235,0.5752,1.74,1.83,1.56,-0.1028,1.003,1.50-1.65
-MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 5+ pa + Aaron Gordon 4+ reb,3,0.6213,0.5099,1.96,2.06,1.71,-0.1296,1.004,1.65-1.85
-MEM @ LAC,Brook Lopez 1+ 3pm + Jaylen Wells 5+ pa + Aaron Gordon 4+ reb,3,0.5938,0.4934,2.03,2.13,1.76,-0.1332,1.004,1.65-1.85
-MEM @ LAC,Brook Lopez 1+ 3pm + Jaylen Wells 5+ pa + Kobe Sanders 1+ 3pm,3,0.5876,0.4959,2.02,2.12,1.74,-0.1391,1.001,1.65-1.85
+MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4864,2.06,2.16,1.99,-0.0334,1.005,1.85-2.10
+MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4705,2.13,2.23,2.05,-0.0377,1.006,1.85-2.10
+MEM @ LAC,Brook Lopez 16+ pra + Jaylen Wells 5+ pa,2,0.6144,0.466,2.15,2.25,2.06,-0.0386,1.002,1.85-2.10
+MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 1+ 3pm,2,0.5397,0.4171,2.4,2.52,2.3,-0.0396,1.007,2.10-2.50
+MEM @ LAC,Brook Lopez 16+ pra + Aaron Gordon 4+ reb,2,0.5425,0.4165,2.4,2.52,2.3,-0.0409,1.003,2.10-2.50
+MEM @ LAC,Brook Lopez 12+ pa + Aaron Gordon 4+ reb,2,0.5224,0.404,2.48,2.6,2.37,-0.0425,1.007,2.10-2.50
+MEM @ LAC,Cameron Boozer 3pm under 1.5 + Kobe Sanders 5+ pa,2,0.68,0.5546,1.8,1.89,1.68,-0.0682,1.0,1.65-1.85
+MEM @ LAC,Cameron Boozer 3pm under 1.5 + Jaylen Wells 5+ pa,2,0.6488,0.5321,1.88,1.97,1.74,-0.0717,0.998,1.65-1.85
+MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5829,1.72,1.8,1.56,-0.0917,1.001,1.50-1.65
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.581,1.72,1.81,1.56,-0.0946,1.0,1.50-1.65
+MEM @ LAC,Aaron Gordon 4+ reb + Kobe Sanders 1+ 3pm,2,0.6235,0.5805,1.72,1.81,1.54,-0.1052,1.003,1.50-1.65
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 5+ pa + Aaron Gordon 4+ reb,3,0.6213,0.5186,1.93,2.02,1.67,-0.1342,1.004,1.65-1.85
