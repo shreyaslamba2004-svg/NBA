@@ -7,13 +7,13 @@ NOP @ BKN,Mikel Brown Jr. pts under 17.5 + Julius Randle 4+ reb,2,0.5672,0.4487,
 NOP @ BKN,Derik Queen pts under 9.5 + Danny Wolf 5+ pa,2,0.519,0.4363,2.29,2.41,2.21,-0.0356,0.998,2.10-2.50
 TOR @ ORL,Tristan da Silva 15+ pa + Desmond Bane 15+ pts,2,0.5119,0.404,2.48,2.6,2.37,-0.0412,1.017,2.10-2.50
 TOR @ ORL,Anthony Black 21+ pra + Tristan da Silva 10+ pa,2,0.578,0.4455,2.24,2.36,2.15,-0.0426,1.007,2.10-2.50
-TOR @ ORL,Anthony Black 21+ pra + Wendell Carter Jr. 15+ pr,2,0.5372,0.427,2.34,2.46,2.24,-0.0441,1.015,2.10-2.50
+TOR @ ORL,Anthony Black 17+ pr + Tristan da Silva 10+ pa,2,0.5579,0.4305,2.32,2.44,2.22,-0.0436,1.006,2.10-2.50
 TOR @ ORL,Anthony Black 21+ pra + Wendell Carter Jr. 15+ pra,2,0.5775,0.4564,2.19,2.3,2.09,-0.0479,1.01,1.85-2.10
-TOR @ ORL,Allen Graves 3pm under 1.5 + Tristan da Silva 15+ pr,2,0.5908,0.4522,2.21,2.32,2.09,-0.0535,0.995,1.85-2.10
-TOR @ ORL,Anthony Black 21+ pra + Tristan da Silva 10+ pr,2,0.614,0.4868,2.05,2.16,1.94,-0.0548,1.003,1.85-2.10
+TOR @ ORL,Anthony Black 17+ pr + Tristan da Silva 10+ pr,2,0.5938,0.472,2.12,2.22,2.0,-0.0542,1.005,1.85-2.10
+TOR @ ORL,Allen Graves 3pm under 1.5 + Tristan da Silva 15+ pr,2,0.5908,0.4537,2.2,2.31,2.08,-0.0546,0.995,1.85-2.10
 TOR @ ORL,Allen Graves 3pm under 1.5 + Tristan da Silva 10+ pa,2,0.6944,0.5454,1.83,1.93,1.73,-0.0591,0.998,1.65-1.85
+TOR @ ORL,Tristan da Silva 15+ pr + Desmond Bane 15+ pts,2,0.6157,0.5085,1.97,2.07,1.84,-0.0624,1.011,1.65-1.85
 TOR @ ORL,Allen Graves 3pm under 1.5 + Wendell Carter Jr. 15+ pra,2,0.6903,0.5559,1.8,1.89,1.67,-0.069,0.995,1.65-1.85
-TOR @ ORL,Allen Graves 3pm under 1.5 + Wendell Carter Jr. 6+ reb,2,0.6328,0.5143,1.94,2.04,1.81,-0.07,0.997,1.65-1.85
 TOR @ ORL,Allen Graves 3pm under 1.5 + Immanuel Quickley 4+ ast,2,0.6867,0.5631,1.78,1.86,1.65,-0.0716,0.999,1.50-1.65
 TOR @ ORL,Allen Graves 3pm under 1.5 + Desmond Bane 2+ 3pm,2,0.6852,0.5685,1.76,1.85,1.63,-0.0741,1.0,1.50-1.65
 TOR @ ORL,Wendell Carter Jr. 15+ pr + Desmond Bane 15+ pts,2,0.6654,0.5796,1.73,1.81,1.59,-0.0783,1.012,1.50-1.65
@@ -35,8 +35,8 @@ PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pr,2,0.5634,0.4368,2.29
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4661,2.15,2.25,2.02,-0.0586,1.001,1.85-2.10
 PHX @ DAL,Daniel Gafford 8+ reb + Ryan Dunn 5+ pra,2,0.564,0.4518,2.21,2.32,2.08,-0.0587,1.002,1.85-2.10
 PHX @ DAL,Zaccharie Risacher 6+ ra + Ryan Dunn 5+ pra,2,0.5512,0.4494,2.23,2.34,2.08,-0.0636,1.003,1.85-2.10
-PHX @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.5035,0.512,1.95,2.05,1.82,-0.069,1.009,1.65-1.85
-PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5217,1.92,2.01,1.78,-0.0697,1.01,1.65-1.85
+PHX @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.5035,0.5127,1.95,2.05,1.82,-0.0679,1.009,1.65-1.85
+PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5223,1.91,2.01,1.78,-0.0686,1.01,1.65-1.85
 PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pa,2,0.6119,0.5038,1.98,2.08,1.84,-0.0721,0.998,1.65-1.85
 PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7209,0.6059,1.65,1.73,1.52,-0.0779,1.001,1.50-1.65
 PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.5876,1.7,1.79,1.55,-0.0899,1.0,1.50-1.65

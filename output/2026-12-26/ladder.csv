@@ -1480,15 +1480,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910191,TOR @ ORL,ORL,1641710,Anthony Black,pra,23.5,False,0.488,0.3669,est,0.3943
 401910191,TOR @ ORL,ORL,1641710,Anthony Black,pra,24.5,False,0.4371,0.3207,est,0.347
 401910191,TOR @ ORL,ORL,1641710,Anthony Black,pra,25.5,False,0.3826,0.2737,est,0.2983
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,12.5,False,0.8356,0.7589,est,0.7762
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,13.5,False,0.7849,0.6932,est,0.714
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,14.5,False,0.7328,0.6295,est,0.6528
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,15.5,False,0.68,0.5683,est,0.5935
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,16.5,True,0.6221,0.5049,book,0.5314
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,17.5,False,0.5588,0.4396,est,0.4665
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,18.5,False,0.501,0.3835,est,0.41
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,19.5,False,0.4434,0.3304,est,0.3559
-401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,20.5,False,0.385,0.2794,est,0.3032
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,12.5,False,0.8356,0.7604,est,0.7774
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,13.5,False,0.7849,0.6949,est,0.7153
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,14.5,False,0.7328,0.6313,est,0.6543
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,15.5,False,0.68,0.5703,est,0.5951
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,16.5,True,0.6221,0.5069,book,0.5329
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,17.5,False,0.5588,0.4416,est,0.4681
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,18.5,False,0.501,0.3854,est,0.4115
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,19.5,False,0.4434,0.3322,est,0.3573
+401910191,TOR @ ORL,ORL,1641710,Anthony Black,pr,20.5,False,0.385,0.281,est,0.3045
 401910191,TOR @ ORL,ORL,1641710,Anthony Black,pa,12.5,False,0.8378,0.7638,est,0.7805
 401910191,TOR @ ORL,ORL,1641710,Anthony Black,pa,13.5,False,0.7923,0.7048,est,0.7245
 401910191,TOR @ ORL,ORL,1641710,Anthony Black,pa,14.5,False,0.7396,0.64,est,0.6625
@@ -1678,12 +1678,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pra,22.5,False,0.4341,0.3129,est,0.3403
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pra,23.5,False,0.3802,0.267,est,0.2925
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,13.5,False,0.8094,0.7296,est,0.7476
-401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,14.5,False,0.7606,0.6407,book,0.6678
+401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,14.5,False,0.7606,0.6434,book,0.6699
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,15.5,False,0.7043,0.6021,est,0.6252
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,16.5,False,0.6476,0.5386,est,0.5632
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,17.5,True,0.5878,0.4753,book,0.5007
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,18.5,False,0.5346,0.4219,est,0.4474
-401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,19.5,False,0.4783,0.3679,book,0.3929
+401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,19.5,False,0.4783,0.3723,book,0.3963
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,20.5,False,0.4231,0.3179,est,0.3417
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pr,21.5,False,0.3715,0.273,est,0.2952
 401910191,TOR @ ORL,ORL,1641783,Tristan da Silva,pa,10.5,False,0.8477,0.7667,est,0.785
@@ -2329,15 +2329,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pra,24.5,False,0.3415,,model only,0.3415
 401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pra,25.5,False,0.2992,,model only,0.2992
 401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pra,26.5,False,0.2588,,model only,0.2588
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,17.5,False,0.5537,0.6878,est,0.6575
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,18.5,False,0.4975,0.6374,est,0.6058
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,19.5,False,0.4415,0.584,est,0.5518
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,20.5,False,0.3896,0.5313,est,0.4993
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,21.5,True,0.3428,0.4809,book,0.4497
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,22.5,False,0.3005,0.4327,est,0.4029
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,23.5,False,0.2586,0.3825,est,0.3545
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,24.5,False,0.2205,0.3343,est,0.3086
-401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,25.5,False,0.1888,0.2925,est,0.2691
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,17.5,False,0.5537,0.6869,est,0.6568
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,18.5,False,0.4975,0.6364,est,0.605
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,19.5,False,0.4415,0.5829,est,0.5509
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,20.5,False,0.3896,0.5302,est,0.4984
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,21.5,True,0.3428,0.4798,book,0.4488
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,22.5,False,0.3005,0.4317,est,0.402
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,23.5,False,0.2586,0.3815,est,0.3537
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,24.5,False,0.2205,0.3334,est,0.3079
+401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pr,25.5,False,0.1888,0.2916,est,0.2684
 401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pa,11.5,False,0.7247,,model only,0.7247
 401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pa,12.5,False,0.6616,,model only,0.6616
 401910191,TOR @ ORL,TOR,1642867,Collin Murray-Boyles,pa,13.5,False,0.5981,,model only,0.5981
