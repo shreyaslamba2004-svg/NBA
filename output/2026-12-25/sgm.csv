@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ GSW,Julian Strawther pts under 10.5 + Brandin Podziemski 20+ pra,2,0.5389,0.4093,2.44,2.57,2.49,0.0175,1.001,2.10-2.50
-DEN @ GSW,Julian Strawther pts under 10.5 + Brandin Podziemski 15+ pa,2,0.5467,0.4165,2.4,2.52,2.44,0.0161,1.0,2.10-2.50
-DEN @ GSW,Julian Strawther pts under 10.5 + Charles Bassey 4+ reb,2,0.5413,0.4246,2.36,2.47,2.37,0.0053,0.999,2.10-2.50
-DEN @ GSW,Julian Strawther pts under 10.5 + Brandin Podziemski 1+ 3pm,2,0.6014,0.4844,2.06,2.17,2.06,-0.004,0.998,1.85-2.10
-DEN @ GSW,Julian Strawther pts under 10.5 + Jamal Murray 1+ 3pm,2,0.6038,0.4922,2.03,2.13,2.02,-0.007,0.999,1.85-2.10
-DEN @ GSW,Julian Strawther pts under 10.5 + Yaxel Lendeborg 4+ reb,2,0.5774,0.472,2.12,2.22,2.1,-0.0108,0.996,1.85-2.10
-DEN @ GSW,DEN win + Jamal Murray 1+ 3pm,2,0.4699,0.5748,1.74,1.83,1.68,-0.0372,1.006,1.65-1.85
-DEN @ GSW,DEN win + Brandin Podziemski 10+ pa,2,0.4806,0.5733,1.74,1.83,1.67,-0.0425,0.993,1.65-1.85
-DEN @ GSW,DEN win + Brandin Podziemski 15+ pra,2,0.4719,0.5587,1.79,1.88,1.71,-0.0433,0.989,1.65-1.85
-DEN @ GSW,Brandin Podziemski 20+ pra + Charles Bassey 4+ reb,2,0.7102,0.5991,1.67,1.75,1.54,-0.0749,1.005,1.50-1.65
-DEN @ GSW,Brandin Podziemski 20+ pra + Yaxel Lendeborg 1+ 3pm,2,0.6767,0.5898,1.7,1.78,1.55,-0.0861,1.003,1.50-1.65
-DEN @ GSW,Brandin Podziemski 20+ pra + Charles Bassey 4+ reb + Jamal Murray 1+ 3pm,3,0.6681,0.5467,1.83,1.92,1.6,-0.1278,1.005,1.50-1.65
+DEN @ GSW,Julian Strawther pts under 10.5 + Brandin Podziemski 15+ pa,2,0.5232,0.4115,2.43,2.55,2.44,0.0028,0.997,2.10-2.50
+DEN @ GSW,Julian Strawther pts under 10.5 + Brandin Podziemski 15+ pra,2,0.6097,0.485,2.06,2.17,2.06,0.0001,0.998,1.85-2.10
+DEN @ GSW,Julian Strawther pts under 10.5 + Charles Bassey 4+ reb,2,0.5261,0.4198,2.38,2.5,2.38,-0.0014,0.997,2.10-2.50
+DEN @ GSW,Julian Strawther pts under 10.5 + Jamal Murray 1+ 3pm,2,0.6065,0.4895,2.04,2.14,2.03,-0.006,0.996,1.85-2.10
+DEN @ GSW,Julian Strawther pts under 10.5 + Cameron Johnson 1+ 3pm,2,0.568,0.4615,2.17,2.28,2.15,-0.006,0.998,2.10-2.50
+DEN @ GSW,Julian Strawther pts under 10.5 + Brandin Podziemski 1+ 3pm,2,0.5958,0.4818,2.08,2.18,2.06,-0.0064,0.996,1.85-2.10
+DEN @ GSW,DEN win + Cameron Johnson 1+ 3pm,2,0.4421,0.5419,1.85,1.94,1.81,-0.019,1.013,1.65-1.85
+DEN @ GSW,DEN win + Cameron Johnson 10+ pra,2,0.47,0.5754,1.74,1.82,1.7,-0.0207,1.011,1.65-1.85
+DEN @ GSW,DEN win + Jamal Murray 1+ 3pm,2,0.4711,0.5736,1.74,1.83,1.71,-0.0211,1.009,1.65-1.85
+DEN @ GSW,Brandin Podziemski 15+ pa + Charles Bassey 4+ reb,2,0.6614,0.5938,1.68,1.77,1.52,-0.097,1.001,1.50-1.65
+DEN @ GSW,Brandin Podziemski 15+ pa + Charles Bassey 4+ reb + Jamal Murray 1+ 3pm,3,0.6235,0.5405,1.85,1.94,1.58,-0.1453,1.003,1.50-1.65
+DEN @ GSW,Brandin Podziemski 15+ pa + Charles Bassey 4+ reb + Cameron Johnson 10+ pra,3,0.6202,0.5406,1.85,1.94,1.58,-0.1475,1.002,1.50-1.65
