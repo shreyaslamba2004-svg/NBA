@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ WAS,Alex Sarr 12+ pa + Trae Young 6+ ast,2,0.5979,0.4055,2.47,2.59,2.48,0.007,1.007,2.10-2.50
-POR @ WAS,Alex Sarr 18+ pra + Trae Young 6+ ast,2,0.5946,0.4109,2.43,2.56,2.43,-0.0018,1.01,2.10-2.50
 POR @ WAS,Trae Young 8+ ast + Scoot Henderson 10+ pa,2,0.6245,0.4234,2.36,2.48,2.36,-0.0025,1.001,2.10-2.50
-POR @ WAS,Alex Sarr 12+ pa + Trae Young 15+ pa,2,0.6598,0.4746,2.11,2.21,2.08,-0.0144,1.005,1.85-2.10
-POR @ WAS,Alex Sarr 12+ pa + Trae Young 10+ pr,2,0.6595,0.4803,2.08,2.19,2.04,-0.0195,1.003,1.85-2.10
-POR @ WAS,Alex Sarr 10+ pts + Sidy Cissoko 5+ pr,2,0.6363,0.469,2.13,2.24,2.08,-0.0252,1.003,1.85-2.10
+POR @ WAS,Alex Sarr 12+ pa + Trae Young 6+ ast,2,0.5979,0.4149,2.41,2.53,2.4,-0.0048,1.007,2.10-2.50
+POR @ WAS,Alex Sarr 12+ pa + Trae Young 20+ pa,2,0.584,0.4124,2.42,2.55,2.41,-0.0052,1.012,2.10-2.50
+POR @ WAS,Scoot Henderson 18+ pra + Sidy Cissoko 5+ pr,2,0.6308,0.4689,2.13,2.24,2.07,-0.0293,1.006,1.85-2.10
+POR @ WAS,Scoot Henderson 15+ pa + Sidy Cissoko 5+ pr,2,0.6246,0.4628,2.16,2.27,2.09,-0.0305,1.005,1.85-2.10
+POR @ WAS,Trae Young 10+ ra + Scoot Henderson 1+ 3pm,2,0.6329,0.4633,2.16,2.27,2.09,-0.0312,0.999,1.85-2.10
+POR @ WAS,Trae Young 15+ pr + Toumani Camara 15+ pra,2,0.6824,0.5909,1.69,1.78,1.55,-0.0837,1.004,1.50-1.65
 POR @ WAS,Trae Young 6+ ast + Scoot Henderson 10+ pa + Sidy Cissoko 5+ pr,3,0.7293,0.5213,1.92,2.01,1.74,-0.0915,1.001,1.65-1.85
 POR @ WAS,Trae Young 6+ ast + Scoot Henderson 10+ pa + Toumani Camara 10+ pa,3,0.6903,0.498,2.01,2.11,1.82,-0.0916,1.004,1.65-1.85
-POR @ WAS,Scoot Henderson 10+ pa + Sidy Cissoko 5+ pr + Toumani Camara 15+ pra,3,0.7058,0.5381,1.86,1.95,1.67,-0.103,1.01,1.65-1.85
+POR @ WAS,Scoot Henderson 10+ pa + Trae Young 20+ pa + Sidy Cissoko 5+ pr,3,0.7111,0.5173,1.93,2.03,1.75,-0.0935,1.005,1.65-1.85
 POR @ WAS,Scoot Henderson 1+ 3pm + Sidy Cissoko 5+ pr + Toumani Camara 10+ pa,3,0.7013,0.5525,1.81,1.9,1.6,-0.1181,1.004,1.50-1.65
-POR @ WAS,Scoot Henderson 1+ 3pm + Toumani Camara 15+ pra + Trae Young 1+ 3pm,3,0.662,0.533,1.88,1.97,1.64,-0.1238,1.004,1.50-1.65
-POR @ WAS,Sidy Cissoko 5+ pr + Toumani Camara 15+ pra + Trae Young 1+ 3pm,3,0.6984,0.5685,1.76,1.85,1.53,-0.1274,1.004,1.50-1.65
+POR @ WAS,Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa + Trae Young 1+ 3pm,3,0.6894,0.5512,1.81,1.9,1.59,-0.1225,1.004,1.50-1.65
 CHA @ ATL,Nickeil Alexander-Walker 3+ ast + ATL win,2,0.4197,0.4095,2.44,2.56,2.34,-0.043,1.027,2.10-2.50
 CHA @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.5188,0.5346,1.87,1.96,1.75,-0.0645,1.024,1.65-1.85
 CHA @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 10+ pts,2,0.4703,0.4022,2.49,2.61,2.31,-0.0692,1.016,2.10-2.50
@@ -23,14 +23,45 @@ CHA @ ATL,Corey Kispert 4+ reb + Dyson Daniels 15+ pra,2,0.5192,0.443,2.26,2.37,
 CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Brandon Miller 1+ 3pm,2,0.658,0.568,1.76,1.85,1.62,-0.0815,1.002,1.50-1.65
 CHA @ ATL,Nickeil Alexander-Walker 7+ ra + Onyeka Okongwu 1+ 3pm,2,0.5116,0.4438,2.25,2.37,2.07,-0.0822,1.005,1.85-2.10
 CHA @ ATL,Ryan Kalkbrenner pts under 7.5 + Dyson Daniels 15+ pra,2,0.5164,0.4401,2.27,2.39,2.09,-0.0822,0.999,1.85-2.10
-PHX @ DAL,Khaman Maluach pr under 15.5 + Zaccharie Risacher 10+ pra,2,0.5834,0.4603,2.17,2.28,2.05,-0.0555,1.001,1.85-2.10
+IND @ UTA,UTA +3.5 + Keyonte George 15+ pts,2,0.3532,0.4139,2.42,2.54,2.29,-0.0538,1.054,2.10-2.50
+IND @ UTA,game over 232.5 + Aaron Nesmith 10+ pts,2,0.4952,0.4077,2.45,2.58,2.32,-0.0544,1.041,2.10-2.50
+IND @ UTA,game over 232.5 + Keyonte George 15+ pts,2,0.4703,0.4043,2.47,2.6,2.33,-0.0567,1.052,2.10-2.50
+IND @ UTA,IND win + Aaron Nesmith 10+ pts,2,0.549,0.4578,2.18,2.29,2.03,-0.0724,1.015,1.85-2.10
+IND @ UTA,Ace Bailey 2+ 3pm + Aaron Nesmith 10+ pts,2,0.5146,0.4453,2.25,2.36,2.05,-0.0858,1.001,1.85-2.10
+IND @ UTA,IND win + Obi Toppin 1+ 3pm,2,0.5391,0.468,2.14,2.24,1.95,-0.0862,1.012,1.85-2.10
+IND @ UTA,IND win + Aaron Nesmith 1+ 3pm,2,0.591,0.5086,1.97,2.06,1.8,-0.0865,1.009,1.65-1.85
+IND @ UTA,Ace Bailey 2+ 3pm + Keyonte George 1+ 3pm,2,0.572,0.5104,1.96,2.06,1.78,-0.0912,1.005,1.65-1.85
+IND @ UTA,Ace Bailey 2+ 3pm + Brice Sensabaugh 1+ 3pm,2,0.5499,0.4959,2.02,2.12,1.83,-0.0935,1.006,1.65-1.85
+IND @ UTA,Aaron Nesmith 10+ pts + Ace Bailey 10+ pts + Brice Sensabaugh 1+ 3pm,3,0.5944,0.5243,1.91,2.0,1.63,-0.1455,1.008,1.50-1.65
+DET @ CHI,game over 226.5 + Norman Powell 15+ pts,2,0.425,0.4352,2.3,2.41,2.13,-0.075,1.063,2.10-2.50
+DET @ CHI,game over 226.5 + Josh Giddey 1+ 3pm,2,0.4143,0.3807,2.63,2.76,2.41,-0.082,1.023,2.10-2.50
+DET @ CHI,CHI +3.5 + Josh Giddey 1+ 3pm,2,0.4532,0.3709,2.7,2.83,2.46,-0.0867,1.018,2.10-2.50
+DET @ CHI,game over 226.5 + Matas Buzelis 1+ 3pm,2,0.4818,0.4496,2.22,2.34,2.01,-0.0947,1.014,1.85-2.10
+DET @ CHI,CHI +3.5 + Matas Buzelis 1+ 3pm,2,0.5295,0.4403,2.27,2.38,2.06,-0.0949,1.014,1.85-2.10
+DET @ CHI,DET win + Josh Giddey 1+ 3pm,2,0.3591,0.423,2.36,2.48,2.1,-0.1133,0.982,1.85-2.10
+DET @ CHI,DET win + Matas Buzelis 1+ 3pm,2,0.4213,0.5041,1.98,2.08,1.75,-0.1178,0.982,1.65-1.85
+DET @ CHI,Josh Giddey 1+ 3pm + Isaac Okoro 1+ 3pm,2,0.4932,0.4908,2.04,2.14,1.79,-0.1206,1.005,1.65-1.85
+DET @ CHI,Josh Giddey 1+ 3pm + Matas Buzelis 2+ 3pm,2,0.4491,0.4746,2.11,2.21,1.81,-0.1389,1.001,1.65-1.85
+DET @ CHI,Matas Buzelis 1+ 3pm + Josh Giddey 10+ pts,2,0.5159,0.5515,1.81,1.9,1.56,-0.1397,1.004,1.50-1.65
+DET @ CHI,Isaac Okoro 1+ 3pm + Norman Powell 15+ pts,2,0.4888,0.5421,1.84,1.94,1.58,-0.1438,1.009,1.50-1.65
+DET @ CHI,Josh Giddey 10+ pts + Norman Powell 15+ pts,2,0.4411,0.5173,1.93,2.03,1.65,-0.148,1.02,1.50-1.65
+PHX @ DAL,Khaman Maluach pr under 15.5 + Daniel Gafford 10+ pa,2,0.5265,0.4158,2.41,2.53,2.26,-0.0594,0.997,2.10-2.50
 PHX @ DAL,Khaman Maluach pr under 15.5 + Daniel Gafford 6+ reb,2,0.5071,0.4001,2.5,2.62,2.35,-0.0597,0.996,2.10-2.50
-PHX @ DAL,Cooper Flagg ast under 8.5 + Zaccharie Risacher 10+ pra,2,0.5475,0.4339,2.3,2.42,2.17,-0.0607,0.997,2.10-2.50
 PHX @ DAL,Cooper Flagg ast under 8.5 + Miles Bridges 15+ pra,2,0.5381,0.4293,2.33,2.45,2.19,-0.0611,0.998,2.10-2.50
 PHX @ DAL,Khaman Maluach pr under 15.5 + Cooper Flagg 4+ reb,2,0.5665,0.4512,2.22,2.33,2.08,-0.0619,0.997,1.85-2.10
-PHX @ DAL,Khaman Maluach pts under 8.5 + Zaccharie Risacher 10+ pra,2,0.6027,0.4877,2.05,2.15,1.92,-0.0638,1.001,1.85-2.10
+PHX @ DAL,Khaman Maluach pr under 15.5 + Miles Bridges 15+ pra,2,0.5662,0.4497,2.22,2.33,2.07,-0.0678,0.99,1.85-2.10
+PHX @ DAL,Devin Booker 9+ ra + Miles Bridges 15+ pra,2,0.5351,0.4453,2.25,2.36,2.09,-0.0682,1.005,1.85-2.10
 PHX @ DAL,Devin Booker 5+ ast + Daniel Gafford 4+ reb,2,0.6144,0.5061,1.98,2.07,1.83,-0.0756,1.0,1.65-1.85
 PHX @ DAL,Caleb Martin ast under 3.5 + Devin Booker 1+ 3pm,2,0.6366,0.5325,1.88,1.97,1.74,-0.0758,1.0,1.65-1.85
 PHX @ DAL,Caleb Martin ast under 3.5 + Cooper Flagg 4+ reb,2,0.6424,0.539,1.86,1.95,1.71,-0.0761,1.0,1.65-1.85
+MEM @ LAC,LAC +8.5 + Brook Lopez 1+ 3pm,2,0.3945,0.4023,2.49,2.61,2.3,-0.0733,1.024,2.10-2.50
 MEM @ LAC,MEM win + game under 220.5,2,0.2972,0.3803,2.63,2.76,2.43,-0.0748,1.008,2.10-2.50
-MEM @ LAC,MEM win + game over 220.5,2,0.4542,0.3654,2.74,2.87,2.5,-0.0876,0.995,2.10-2.50
+MEM @ LAC,game over 220.5 + Brandon Ingram 10+ pts,2,0.5623,0.4467,2.24,2.35,2.06,-0.0805,1.024,1.85-2.10
+MEM @ LAC,LAC +8.5 + Brandon Ingram 10+ pts,2,0.4286,0.4486,2.23,2.34,2.05,-0.0806,1.024,1.85-2.10
+MEM @ LAC,game over 220.5 + Brook Lopez 1+ 3pm,2,0.512,0.3962,2.52,2.65,2.31,-0.0832,1.013,2.10-2.50
+MEM @ LAC,Aaron Gordon 10+ pts + Brook Lopez 1+ 3pm,2,0.6232,0.553,1.81,1.9,1.65,-0.088,1.007,1.50-1.65
+MEM @ LAC,MEM win + Brook Lopez 1+ 3pm,2,0.6186,0.5841,1.71,1.8,1.54,-0.0982,0.99,1.50-1.65
+MEM @ LAC,Aaron Gordon 10+ pts + Brandon Ingram 15+ pts,2,0.5168,0.4888,2.05,2.15,1.84,-0.0991,1.014,1.65-1.85
+MEM @ LAC,Brook Lopez 2+ 3pm + Brandon Ingram 10+ pts,2,0.4823,0.4505,2.22,2.33,1.99,-0.1038,1.005,1.85-2.10
+MEM @ LAC,MEM win + Aaron Gordon 10+ pts,2,0.5449,0.5028,1.99,2.09,1.78,-0.1053,0.975,1.65-1.85
+MEM @ LAC,Aaron Gordon 10+ pts + Brook Lopez 1+ 3pm + Brandon Ingram 10+ pts,3,0.5674,0.4925,2.03,2.13,1.75,-0.1357,1.014,1.65-1.85
