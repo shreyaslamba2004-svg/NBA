@@ -24,7 +24,7 @@ CHA @ ATL,ATL win + Dyson Daniels 15+ pra,2,0.5635,0.5964,1.68,1.76,1.56,-0.0723
 CHA @ ATL,ATL win + Corey Kispert 1+ 3pm,2,0.5321,0.563,1.78,1.86,1.64,-0.0787,1.005,1.50-1.65
 CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Dyson Daniels 15+ pra,2,0.6543,0.5592,1.79,1.88,1.65,-0.079,1.002,1.50-1.65
 IND @ UTA,game over 232.5 + Ace Bailey 10+ pts,2,0.4885,0.4033,2.48,2.6,2.39,-0.0374,1.041,2.10-2.50
-IND @ UTA,game over 232.5 + Keyonte George 15+ pr,2,0.5301,0.4533,2.21,2.32,2.07,-0.0614,1.027,1.85-2.10
+IND @ UTA,game over 232.5 + Keyonte George 15+ pr,2,0.5301,0.4511,2.22,2.33,2.08,-0.06,1.027,1.85-2.10
 IND @ UTA,Ivica Zubac pts under 12.5 + Ace Bailey 10+ pts,2,0.472,0.3791,2.64,2.77,2.47,-0.0618,1.002,2.10-2.50
 IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pts,2,0.4886,0.3925,2.55,2.68,2.39,-0.063,1.001,2.10-2.50
 IND @ UTA,game over 232.5 + Aaron Nesmith 10+ pa,2,0.5358,0.4546,2.2,2.31,2.06,-0.0638,1.022,1.85-2.10
@@ -56,15 +56,15 @@ TOR @ ORL,Allen Graves 3pm under 1.5 + Jalen Suggs 1+ stl,2,0.6273,0.516,1.94,2.
 TOR @ ORL,Allen Graves 3pm under 1.5 + Desmond Bane 2+ 3pm,2,0.6816,0.566,1.77,1.86,1.64,-0.0742,1.0,1.50-1.65
 TOR @ ORL,Allen Graves 3pm under 1.5 + Immanuel Quickley 4+ ast,2,0.6849,0.563,1.78,1.87,1.64,-0.0744,0.996,1.50-1.65
 TOR @ ORL,Wendell Carter Jr. 15+ pr + Jalen Suggs 1+ stl,2,0.661,0.5849,1.71,1.8,1.56,-0.0897,1.004,1.50-1.65
-DET @ CHI,Isaiah Joe pra under 20.5 + Kevin Huerter 5+ pr,2,0.6111,0.4801,2.08,2.19,1.97,-0.0558,0.999,1.85-2.10
-DET @ CHI,Isaiah Joe 3pm under 2.5 + Isaac Okoro 5+ pr,2,0.5639,0.4438,2.25,2.37,2.12,-0.0575,0.999,2.10-2.50
-DET @ CHI,Isaiah Joe pra under 20.5 + Isaac Okoro 5+ pr,2,0.5892,0.4583,2.18,2.29,2.06,-0.0576,0.994,1.85-2.10
-DET @ CHI,DET win + Kevin Huerter 10+ pra,2,0.4424,0.5078,1.97,2.07,1.85,-0.0583,1.022,1.85-2.10
-DET @ CHI,Isaiah Joe pra under 20.5 + Ausar Thompson 1+ stl,2,0.5158,0.4071,2.46,2.58,2.31,-0.0597,0.996,2.10-2.50
-DET @ CHI,CHI +3.5 + Isaac Okoro 5+ pa,2,0.5398,0.4257,2.35,2.47,2.21,-0.0601,1.013,2.10-2.50
-DET @ CHI,DET win + Daniss Jenkins 1+ 3pm,2,0.4375,0.5129,1.95,2.05,1.82,-0.0676,1.018,1.65-1.85
-DET @ CHI,DET win + Kevin Huerter 5+ pr,2,0.4804,0.5503,1.82,1.91,1.69,-0.0709,1.008,1.65-1.85
-DET @ CHI,Nic Claxton reb under 6.5 + Kevin Huerter 5+ pr,2,0.6266,0.5204,1.92,2.02,1.78,-0.0737,1.0,1.65-1.85
+DET @ CHI,Isaiah Joe pa under 18.5 + Isaac Okoro 5+ pr,2,0.6263,0.4784,2.09,2.2,1.99,-0.0493,0.996,1.85-2.10
+DET @ CHI,Isaiah Joe pr under 18.5 + Kevin Huerter 5+ pr,2,0.6591,0.5104,1.96,2.06,1.86,-0.0496,1.0,1.85-2.10
+DET @ CHI,Isaiah Joe pra under 21.5 + Isaac Okoro 5+ pr,2,0.6318,0.4831,2.07,2.17,1.96,-0.0508,0.995,1.85-2.10
+DET @ CHI,Isaiah Joe 3pm under 2.5 + Isaac Okoro 5+ pr,2,0.5639,0.4428,2.26,2.37,2.13,-0.0567,0.999,2.10-2.50
+DET @ CHI,Isaiah Joe pr under 18.5 + Ausar Thompson 1+ stl,2,0.5562,0.438,2.28,2.4,2.15,-0.0572,0.997,2.10-2.50
+DET @ CHI,Isaiah Joe pts under 15.5 + Ausar Thompson 1+ stl,2,0.5476,0.4326,2.31,2.43,2.18,-0.0583,0.997,2.10-2.50
+DET @ CHI,DET win + Kevin Huerter 5+ pr,2,0.4804,0.5497,1.82,1.91,1.69,-0.0706,1.008,1.65-1.85
+DET @ CHI,Nic Claxton reb under 6.5 + Kevin Huerter 5+ pr,2,0.6266,0.5199,1.92,2.02,1.78,-0.0734,1.0,1.65-1.85
+DET @ CHI,DET win + Duncan Robinson 10+ pra,2,0.4633,0.5401,1.85,1.94,1.71,-0.0737,1.01,1.65-1.85
 PHX @ DAL,Caleb Martin 3pm under 1.5 + Ryan Dunn 5+ pr,2,0.5653,0.4428,2.26,2.37,2.14,-0.0545,1.001,2.10-2.50
 PHX @ DAL,Devin Booker 9+ ra + Jordan Goodwin 10+ pra,2,0.4806,0.3901,2.56,2.69,2.41,-0.0581,1.008,2.10-2.50
 PHX @ DAL,Zaccharie Risacher 6+ ra + Jordan Goodwin 10+ pra,2,0.5099,0.4083,2.45,2.57,2.31,-0.0586,1.003,2.10-2.50
