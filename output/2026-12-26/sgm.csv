@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ WAS,Trae Young 8+ ast + Toumani Camara 10+ pa,2,0.5977,0.4347,2.3,2.42,2.25,-0.0225,1.003,2.10-2.50
-POR @ WAS,Trae Young 8+ ast + Toumani Camara 15+ pra,2,0.5741,0.4192,2.39,2.5,2.33,-0.0226,1.004,2.10-2.50
-POR @ WAS,Trae Young 8+ ast + Scoot Henderson 1+ 3pm,2,0.5972,0.4297,2.33,2.44,2.27,-0.0234,0.998,2.10-2.50
-POR @ WAS,POR win + Toumani Camara 15+ pra,2,0.5845,0.5271,1.9,1.99,1.82,-0.0386,1.021,1.65-1.85
-POR @ WAS,POR win + Toumani Camara 10+ pa,2,0.6082,0.5464,1.83,1.92,1.76,-0.0389,1.02,1.65-1.85
-POR @ WAS,POR win + Scoot Henderson 1+ 3pm,2,0.6035,0.5364,1.86,1.96,1.78,-0.0464,1.008,1.65-1.85
-POR @ WAS,Alex Sarr 17+ pr + Trae Young 10+ pts,2,0.5794,0.4657,2.15,2.25,2.04,-0.051,1.008,1.85-2.10
-POR @ WAS,Alex Sarr 17+ pr + Trae Young 1+ 3pm,2,0.5734,0.459,2.18,2.29,2.07,-0.0511,1.006,1.85-2.10
-POR @ WAS,POR win + Trae Young 6+ ast,2,0.5874,0.4977,2.01,2.11,1.9,-0.0538,0.985,1.85-2.10
-POR @ WAS,POR win + Trae Young 15+ pa,2,0.6558,0.5927,1.69,1.77,1.58,-0.0647,0.994,1.50-1.65
-POR @ WAS,Trae Young 15+ pr + Toumani Camara 15+ pra,2,0.6824,0.6017,1.66,1.75,1.51,-0.0891,1.004,1.50-1.65
-POR @ WAS,Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa + Trae Young 1+ 3pm,3,0.6894,0.5611,1.78,1.87,1.56,-0.1274,1.004,1.50-1.65
+POR @ WAS,Alex Sarr 19+ pra + Trae Young 20+ pa,2,0.5362,0.396,2.53,2.65,2.49,-0.0144,1.017,2.10-2.50
+POR @ WAS,Trae Young 8+ ast + Toumani Camara 15+ pra,2,0.5741,0.4108,2.43,2.56,2.39,-0.0164,1.004,2.10-2.50
+POR @ WAS,Trae Young 8+ ast + Toumani Camara 10+ pa,2,0.5977,0.4268,2.34,2.46,2.3,-0.0169,1.003,2.10-2.50
+POR @ WAS,POR win + Toumani Camara 15+ pra,2,0.5845,0.5274,1.9,1.99,1.82,-0.0388,1.021,1.65-1.85
+POR @ WAS,Trae Young 10+ ra + Scoot Henderson 1+ 3pm,2,0.6329,0.4768,2.1,2.2,2.01,-0.0397,0.999,1.85-2.10
+POR @ WAS,POR win + Toumani Camara 10+ pa,2,0.6082,0.5478,1.83,1.92,1.75,-0.0397,1.02,1.65-1.85
+POR @ WAS,Trae Young 10+ ra + Toumani Camara 15+ pra,2,0.6073,0.4635,2.16,2.27,2.07,-0.0403,1.003,1.85-2.10
+POR @ WAS,Trae Young 10+ ra + Toumani Camara 10+ pa,2,0.6321,0.4815,2.08,2.18,1.99,-0.041,1.002,1.85-2.10
+POR @ WAS,POR win + Scoot Henderson 1+ 3pm,2,0.6035,0.5375,1.86,1.95,1.77,-0.0471,1.008,1.65-1.85
+POR @ WAS,POR win + Trae Young 15+ pa,2,0.6558,0.5912,1.69,1.78,1.58,-0.0639,0.994,1.50-1.65
+POR @ WAS,Trae Young 15+ pr + Toumani Camara 15+ pra,2,0.6824,0.5998,1.67,1.75,1.52,-0.0882,1.004,1.50-1.65
+POR @ WAS,Scoot Henderson 1+ 3pm + Trae Young 15+ pa + Toumani Camara 15+ pra,3,0.7031,0.5754,1.74,1.82,1.52,-0.1278,1.005,1.50-1.65
 CHA @ ATL,ATL win + Nickeil Alexander-Walker 3+ ast,2,0.4197,0.4112,2.43,2.55,2.35,-0.0327,1.027,2.10-2.50
 CHA @ ATL,ATL win + Onyeka Okongwu 2+ 3pm,2,0.4116,0.4201,2.38,2.5,2.28,-0.0417,1.027,2.10-2.50
 CHA @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.5188,0.5328,1.88,1.97,1.78,-0.0522,1.024,1.65-1.85
@@ -65,18 +65,18 @@ DET @ CHI,Isaiah Joe pra under 21.5 + Matas Buzelis 10+ pts,2,0.5522,0.425,2.35,
 DET @ CHI,DET win + Kevin Huerter 10+ pra,2,0.4424,0.5123,1.95,2.05,1.83,-0.0608,1.022,1.65-1.85
 DET @ CHI,DET win + Duncan Robinson 10+ pra,2,0.4633,0.5386,1.86,1.95,1.72,-0.073,1.01,1.65-1.85
 DET @ CHI,John Collins reb under 6.5 + Isaac Okoro 5+ pr,2,0.6217,0.5135,1.95,2.04,1.8,-0.0744,0.998,1.65-1.85
-PHX @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.4546,0.4873,2.05,2.15,1.96,-0.0466,1.026,1.85-2.10
-PHX @ DAL,Zaccharie Risacher 6+ ra + Jordan Goodwin 10+ pra,2,0.5099,0.4028,2.48,2.61,2.35,-0.0534,1.003,2.10-2.50
-PHX @ DAL,Zaccharie Risacher 6+ ra + Daniel Gafford 6+ reb,2,0.5077,0.4066,2.46,2.58,2.32,-0.0554,1.005,2.10-2.50
-PHX @ DAL,Zaccharie Risacher 5+ reb + Ryan Dunn 5+ pr,2,0.4889,0.3846,2.6,2.73,2.45,-0.0568,1.001,2.10-2.50
-PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5791,0.4588,2.18,2.29,2.05,-0.0598,1.0,1.85-2.10
+PHX @ DAL,DAL win + Santi Aldama 10+ pr,2,0.4317,0.4624,2.16,2.27,2.05,-0.0532,1.019,1.85-2.10
+PHX @ DAL,Zaccharie Risacher 6+ ra + Jordan Goodwin 10+ pra,2,0.5099,0.403,2.48,2.61,2.35,-0.0536,1.003,2.10-2.50
+PHX @ DAL,Zaccharie Risacher 6+ ra + Daniel Gafford 6+ reb,2,0.5077,0.4064,2.46,2.58,2.32,-0.0552,1.005,2.10-2.50
+PHX @ DAL,Daniel Gafford 8+ reb + Jordan Goodwin 10+ pra,2,0.5028,0.4005,2.5,2.62,2.36,-0.0559,1.002,2.10-2.50
+PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5791,0.459,2.18,2.29,2.05,-0.06,1.0,1.85-2.10
 PHX @ DAL,DAL win + Ryan Dunn 5+ pr,2,0.4505,0.4617,2.17,2.27,2.04,-0.0604,0.997,1.85-2.10
 PHX @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.4951,0.5333,1.87,1.97,1.76,-0.0605,1.013,1.65-1.85
+PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.5013,0.5408,1.85,1.94,1.73,-0.0628,1.011,1.65-1.85
 PHX @ DAL,DAL win + Jordan Goodwin 5+ pra,2,0.5085,0.538,1.86,1.95,1.73,-0.0696,0.998,1.65-1.85
-PHX @ DAL,DAL win + Cooper Flagg 4+ reb,2,0.4775,0.5155,1.94,2.04,1.8,-0.0712,1.002,1.65-1.85
-PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7184,0.5991,1.67,1.75,1.55,-0.0725,1.004,1.50-1.65
-PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6772,0.5686,1.76,1.85,1.62,-0.0764,1.002,1.50-1.65
-PHX @ DAL,Ryan Dunn 5+ pr + Daniel Gafford 6+ reb,2,0.71,0.6002,1.67,1.75,1.53,-0.0812,0.999,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7184,0.5993,1.67,1.75,1.55,-0.0727,1.004,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6772,0.5686,1.76,1.85,1.62,-0.0765,1.002,1.50-1.65
+PHX @ DAL,Ryan Dunn 5+ pr + Daniel Gafford 6+ reb,2,0.71,0.6,1.67,1.75,1.53,-0.081,0.999,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4807,2.08,2.18,2.01,-0.0316,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4642,2.15,2.26,2.08,-0.0333,1.006,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4938,2.03,2.13,1.96,-0.0345,1.007,1.85-2.10
