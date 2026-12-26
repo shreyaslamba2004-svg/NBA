@@ -1,6 +1,6 @@
 # NBA model · Sat 26 Dec 2026 (US date)
 
-Updated **Sun 27 Dec, 08:44 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-26/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 27 Dec, 08:49 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-26/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -12,7 +12,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Ace Bailey PTS over 14.5 (15+) | IND @ UTA | draftkings | 2.24 | 2.05 | 2.01 | 49.8% | 48.5% | 48.8% | +9.3% | +11.6% | 1.9% |
+| Ace Bailey PTS over 14.5 (15+) | IND @ UTA | draftkings | 2.27 | 2.05 | 2.01 | 49.8% | 48.5% | 48.8% | +10.7% | +13.1% | 2.0% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -22,8 +22,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Andrew Nembhard AST over 13.5 (14+) | IND @ UTA | draftkings | 15.60 | 12.72 | 7.02 | 14.3% | 6.0% | 7.9% | +22.6% | +122.4% | 0.4% |
 | Baba Miller AST over 5.5 (6+) | MEM @ LAC | draftkings | 19.80 | 16.31 | 9.13 | 10.9% | 4.7% | 6.1% | +21.3% | +116.9% | 0.3% |
+| Andrew Nembhard AST over 15.5 (16+) | IND @ UTA | draftkings | 30.00 | 25.64 | 15.19 | 6.6% | 3.1% | 3.9% | +17.0% | +97.5% | 0.1% |
 | T.J. McConnell AST over 9.5 (10+) | IND @ UTA | draftkings | 12.40 | 10.94 | 6.84 | 14.6% | 7.5% | 9.1% | +13.3% | +81.4% | 0.3% |
-| Andrew Nembhard AST over 11.5 (12+) | IND @ UTA | draftkings | 6.58 | 5.81 | 3.63 | 27.5% | 14.2% | 17.2% | +13.3% | +81.2% | 0.6% |
+| Andrew Nembhard AST over 11.5 (12+) | IND @ UTA | draftkings | 6.51 | 5.77 | 3.63 | 27.5% | 14.4% | 17.3% | +12.9% | +79.3% | 0.6% |
 | Kevin Porter Jr. AST over 5.5 (6+) | TOR @ ORL | draftkings | 9.40 | 8.39 | 5.35 | 18.7% | 9.9% | 11.9% | +12.1% | +75.8% | 0.4% |
 | T.J. McConnell AST over 11.5 (12+) | IND @ UTA | draftkings | 27.00 | 24.10 | 15.37 | 6.5% | 3.5% | 4.2% | +12.0% | +75.7% | 0.1% |
 | Pascal Siakam AST over 7.5 (8+) | IND @ UTA | draftkings | 23.00 | 20.88 | 13.74 | 7.3% | 4.1% | 4.8% | +10.2% | +67.4% | 0.1% |
@@ -34,10 +35,11 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Baba Miller PTS over 19.5 (20+) | MEM @ LAC | draftkings | 18.60 | 17.18 | 11.71 | 8.5% | 5.0% | 5.8% | +8.2% | +58.8% | 0.1% |
 | Desmond Bane AST over 5.5 (6+) | TOR @ ORL | draftkings | 8.30 | 7.67 | 5.23 | 19.1% | 11.3% | 13.0% | +8.2% | +58.7% | 0.3% |
 | Kevin Porter Jr. AST over 7.5 (8+) | TOR @ ORL | draftkings | 27.00 | 25.00 | 17.14 | 5.8% | 3.5% | 4.0% | +7.9% | +57.5% | 0.1% |
-| T.J. McConnell AST over 7.5 (8+) | IND @ UTA | draftkings | 5.22 | 4.84 | 3.33 | 30.1% | 17.9% | 20.6% | +7.8% | +57.0% | 0.5% |
+| T.J. McConnell AST over 7.5 (8+) | IND @ UTA | draftkings | 5.20 | 4.83 | 3.33 | 30.1% | 18.0% | 20.7% | +7.7% | +56.4% | 0.5% |
 | Desmond Bane PR over 39.5 (40+) | TOR @ ORL | draftkings | 17.60 | 16.45 | 11.47 | 8.7% | 5.3% | 6.1% | +7.0% | +53.5% | 0.1% |
 | Daniel Gafford REB over 13.5 (14+) | PHX @ DAL | draftkings | 14.40 | 13.50 | 9.48 | 10.5% | 6.5% | 7.4% | +6.7% | +51.9% | 0.1% |
 | Brook Lopez PTS over 19.5 (20+) | MEM @ LAC | draftkings | 11.40 | 10.83 | 7.83 | 12.8% | 8.2% | 9.2% | +5.3% | +45.7% | 0.1% |
+| Lauri Markkanen PRA over 39.5 (40+) | IND @ UTA | draftkings | 9.80 | 9.32 | 6.74 | 14.8% | 9.5% | 10.7% | +5.2% | +45.4% | 0.1% |
 | Desmond Bane PR over 34.5 (35+) | TOR @ ORL | draftkings | 8.40 | 7.99 | 5.80 | 17.2% | 11.1% | 12.5% | +5.1% | +44.9% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
@@ -55,7 +57,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | IND @ UTA | Sun 27 Dec 09:00 | 118.9–114.0 | IND 63% | 1.58 / 2.73 | UTA +5.5 | 232.5 | UTA +2.5 covers 43%; o232.5 50% |
-| NOP @ BKN | Sun 27 Dec 10:00 | 110.6–113.6 | NOP 41% | 2.43 / 1.70 | BKN -3.5 | 224.5 | BKN -1.5 covers 56%; o223.5 51% |
+| NOP @ BKN | Sun 27 Dec 10:00 | 110.6–113.6 | NOP 41% | 2.43 / 1.70 | BKN -3.5 | 224.5 | BKN -1.5 covers 56%; o222.5 54% |
 | TOR @ ORL | Sun 27 Dec 11:00 | 107.2–110.0 | TOR 42% | 2.38 / 1.73 | ORL -3.5 | 217.5 | ORL -3.5 covers 49%; o216.5 51% |
 | DET @ CHI | Sun 27 Dec 12:00 | 112.8–115.3 | DET 43% | 2.32 / 1.76 | CHI -2.5 | 227.5 | CHI +4.5 covers 68%; o225.5 56% |
 | PHX @ DAL | Sun 27 Dec 12:00 | 111.7–113.0 | PHX 46% | 2.16 / 1.86 | DAL -1.5 | 224.5 | DAL -2.5 covers 48%; o220.5 59% |
@@ -68,11 +70,11 @@ Out: Josh Green (UTA), Jusuf Nurkic (UTA), Darryn Peterson (UTA), Kobe Brown (IN
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Ace Bailey PTS over 14.5 (15+) | IND @ UTA | draftkings | 2.24 | 2.05 | 2.01 | 49.8% | 48.5% | 48.8% | +9.3% | +11.6% | 1.9% |
+| Ace Bailey PTS over 14.5 (15+) | IND @ UTA | draftkings | 2.27 | 2.05 | 2.01 | 49.8% | 48.5% | 48.8% | +10.7% | +13.1% | 2.0% |
+| Ace Bailey PTS over 13.5 (14+) | IND @ UTA | draftkings | 1.99 | 1.96 | 1.78 | 56.1% | 49.7% | 51.1% | +1.8% | +11.6% | 0.4% |
 | Ivica Zubac PTS under 13.5 | IND @ UTA | tab | 1.90 | 1.87 | 1.60 | 62.4% | 50.7% | 53.3% | +1.4% | +18.6% | 0.4% |
 | Kelly Oubre Jr. PTS over 13.5 (14+) | IND @ UTA | pointsbetau | 2.05 | 2.03 | 1.84 | 54.4% | 47.9% | 49.3% | +1.2% | +11.5% | 0.3% |
 | Pascal Siakam AST over 3.5 (4+) | IND @ UTA | draftkings | 2.27 | 2.25 | 1.81 | 55.4% | 41.3% | 44.5% | +0.9% | +25.7% | 0.2% |
-| Ace Bailey PTS over 13.5 (14+) | IND @ UTA | draftkings | 1.97 | 1.96 | 1.78 | 56.1% | 49.7% | 51.1% | +0.8% | +10.5% | 0.2% |
 
 <details><summary>IND players (confirmed only)</summary>
 
@@ -98,11 +100,11 @@ Out: Josh Green (UTA), Jusuf Nurkic (UTA), Darryn Peterson (UTA), Kobe Brown (IN
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Keyonte George | 100% | 35.0<br><sub>38,28,27,36,37</sub> | 20.3<br><sub>25,17,9,21,17</sub> | 18.5 · 18.5<br><sub>o 50% · u 50%</sub> | 3.9<br><sub>2,2,1,6,6</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 7.5<br><sub>8,2,5,12,17</sub> | 7.5<br><sub>o 51% · u 49%</sub> | 2.5<br><sub>3,4,0,2,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.0 | 0.2 | 3.3 | 31.6 |
-| Lauri Markkanen | 100% | 34.2<br><sub>35,26,27,35,40</sub> | 20.6<br><sub>19,11,13,20,30</sub> | 18.5 · 19.5<br><sub>o 50% · u 50%</sub> | 7.0<br><sub>5,6,4,9,5</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 2.0<br><sub>0,2,3,2,1</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 3.0<br><sub>4,3,3,3,7</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 0.9 | 0.6 | 1.6 | 29.6 |
+| Keyonte George | 100% | 35.0<br><sub>38,28,27,36,37</sub> | 20.3<br><sub>25,17,9,21,17</sub> | 18.5 · 18.5<br><sub>o 50% · u 50%</sub> | 3.9<br><sub>2,2,1,6,6</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 7.5<br><sub>8,2,5,12,17</sub> | 7.5<br><sub>o 52% · u 48%</sub> | 2.5<br><sub>3,4,0,2,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.0 | 0.2 | 3.3 | 31.6 |
+| Lauri Markkanen | 100% | 34.2<br><sub>35,26,27,35,40</sub> | 20.6<br><sub>19,11,13,20,30</sub> | 18.5 · 19.5<br><sub>o 50% · u 50%</sub> | 7.0<br><sub>5,6,4,9,5</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 2.0<br><sub>0,2,3,2,1</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 3.0<br><sub>4,3,3,3,7</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 0.9 | 0.6 | 1.6 | 29.6 |
 | Ace Bailey | 100% | 31.7<br><sub>33,30,30,34,31</sub> | 15.3<br><sub>17,14,18,24,22</sub> | 13.5 · 13.5<br><sub>o 51% · u 49%</sub> | 4.8<br><sub>3,1,3,4,3</sub> | 4.5<br><sub>o 52% · u 48%</sub> | 2.0<br><sub>2,1,5,0,1</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 2.0<br><sub>3,1,3,5,2</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.0 | 0.8 | 1.7 | 22.1 |
 | Brice Sensabaugh | 100% | 26.9<br><sub>22,25,21,19,24</sub> | 14.4<br><sub>6,13,20,9,8</sub> | 12.5 · 12.5<br><sub>o 51% · u 49%</sub> | 4.5<br><sub>6,13,1,2,2</sub> | 3.5<br><sub>o 56% · u 44%</sub> | 2.0<br><sub>0,0,3,0,0</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 2.3<br><sub>1,1,3,1,2</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 0.8 | 0.2 | 1.7 | 20.9 |
-| Jaren Jackson Jr. | 100% | 23.1<br><sub>17,16,17,21,19</sub> | 14.1<br><sub>13,12,17,10,8</sub> | 13.5 · 13.5<br><sub>o 48% · u 52%</sub> | 4.8<br><sub>4,1,2,7,5</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>2,1,0,2,1</sub> |  | 1.1<br><sub>1,1,1,0,0</sub> |  | 1.0 | 1.0 | 1.8 | 20.6 |
+| Jaren Jackson Jr. | 100% | 23.1<br><sub>17,16,17,21,19</sub> | 14.1<br><sub>13,12,17,10,8</sub> | 13.5 · 13.5<br><sub>o 49% · u 51%</sub> | 4.8<br><sub>4,1,2,7,5</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 1.8<br><sub>2,1,0,2,1</sub> |  | 1.1<br><sub>1,1,1,0,0</sub> |  | 1.0 | 1.0 | 1.8 | 20.6 |
 | Jaxson Hayes | 98% | 22.2<br><sub>21,16,18,28,20</sub> | 8.6<br><sub>16,2,1,19,11</sub> | – · 8.5<br><sub>o 48% · u 52%</sub> | 6.2<br><sub>3,2,5,7,6</sub> |  | 1.6<br><sub>2,1,0,5,1</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.6 | 1.0 | 1.1 | 16.4 |
 | Svi Mykhailiuk | 88% | 21.0<br><sub>25,21,18,22,22</sub> | 7.4<br><sub>6,3,6,3,6</sub> |  | 2.3<br><sub>1,1,0,3,1</sub> |  | 1.8<br><sub>2,2,0,3,3</sub> |  | 1.3<br><sub>0,1,2,1,2</sub> |  | 0.5 | 0.1 | 0.9 | 11.5 |
 | Josh Okogie | 99% | 15.3<br><sub>6,11,13,14,17</sub> | 3.8<br><sub>0,5,9,0,3</sub> |  | 2.6<br><sub>1,2,4,4,3</sub> |  | 0.9<br><sub>2,0,0,0,1</sub> |  | 0.4<br><sub>0,1,1,0,1</sub> |  | 0.8 | 0.3 | 0.6 | 7.3 |
