@@ -53,18 +53,18 @@ DET @ CHI,Isaiah Joe pra under 21.5 + Isaac Okoro 5+ pr,2,0.6087,0.46,2.17,2.28,
 DET @ CHI,John Collins reb under 6.5 + Duncan Robinson 10+ pra,2,0.6193,0.5098,1.96,2.06,1.82,-0.0725,0.998,1.65-1.85
 DET @ CHI,John Collins reb under 6.5 + Isaac Okoro 5+ pra,2,0.6252,0.5243,1.91,2.0,1.76,-0.0766,1.0,1.65-1.85
 DET @ CHI,John Collins reb under 6.5 + Isaac Okoro 5+ pr,2,0.5982,0.5007,2.0,2.1,1.84,-0.0767,0.999,1.65-1.85
-PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.3857,2.59,2.72,2.47,-0.0467,1.017,2.10-2.50
-PHX @ DAL,Khaman Maluach pr under 15.5 + Daniel Gafford 6+ reb,2,0.5177,0.4026,2.48,2.61,2.36,-0.0507,1.003,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Jordan Goodwin 10+ pra,2,0.5078,0.3905,2.56,2.69,2.43,-0.0522,0.997,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4706,2.13,2.23,1.99,-0.0614,1.001,1.85-2.10
-PHX @ DAL,Khaman Maluach pr under 15.5 + Jordan Goodwin 5+ pra,2,0.6107,0.4883,2.05,2.15,1.92,-0.063,0.999,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.4746,2.11,2.21,1.97,-0.0634,0.998,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pr,2,0.6269,0.5067,1.97,2.07,1.84,-0.0679,0.998,1.65-1.85
+PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.3851,2.6,2.73,2.48,-0.0461,1.017,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Jordan Goodwin 10+ pra,2,0.5078,0.3898,2.57,2.69,2.43,-0.0516,0.997,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pr,2,0.5634,0.4412,2.27,2.38,2.15,-0.053,1.002,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4686,2.13,2.24,2.01,-0.0602,1.001,1.85-2.10
+PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.4739,2.11,2.22,1.98,-0.0628,0.998,1.85-2.10
+PHX @ DAL,Morez Johnson Jr. reb under 7.5 + Ryan Dunn 5+ pr,2,0.5641,0.4537,2.2,2.31,2.06,-0.0655,0.999,1.85-2.10
+PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pr,2,0.6269,0.5069,1.97,2.07,1.84,-0.0681,0.998,1.65-1.85
 PHX @ DAL,DAL win + Zaccharie Risacher 10+ pra,2,0.5035,0.5122,1.95,2.05,1.82,-0.0691,1.009,1.65-1.85
-PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5205,1.92,2.02,1.79,-0.0691,1.01,1.65-1.85
+PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5217,1.92,2.01,1.78,-0.0697,1.01,1.65-1.85
 PHX @ DAL,Caleb Martin ast under 3.5 + Zaccharie Risacher 10+ pra,2,0.6734,0.563,1.78,1.86,1.64,-0.0785,0.997,1.50-1.65
-PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5762,1.74,1.82,1.6,-0.0801,0.999,1.50-1.65
-PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.593,1.69,1.77,1.53,-0.0925,1.0,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5733,1.74,1.83,1.61,-0.0786,0.999,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.5888,1.7,1.78,1.54,-0.0905,1.0,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4852,2.06,2.16,1.99,-0.035,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4703,2.13,2.23,2.05,-0.038,1.006,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4995,2.0,2.1,1.92,-0.0385,1.007,1.85-2.10
