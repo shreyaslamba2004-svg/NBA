@@ -22,8 +22,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909101,DEN @ GSW,prop_reb,over,Charles Bassey,1629646.0,9.5,draftkings,433.0,5.33,0.266,3.76,0.1753,0.1753,0.0906,,0.4176,0.1958,0.0437,0.0025,False,True,False,Stephen Curry,0.3234,0.2255
 401909100,OKC @ MIN,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,10.5,draftkings,2300.0,24.0,0.0587,17.02,0.0389,0.0389,0.0198,,0.4097,0.0434,0.042,0.0005,False,False,False,,,
 401909100,OKC @ MIN,prop_ast,over,Ayo Dosunmu,1630245.0,7.5,draftkings,1260.0,13.6,0.1037,9.65,0.0687,0.0687,0.035,,0.41,0.0766,0.042,0.0008,False,True,False,,,
-401909100,OKC @ MIN,prop_pr,over,Jaden McDaniels,1630183.0,39.5,draftkings,1240.0,13.4,0.1037,9.65,0.0697,0.0697,0.0339,,0.3893,0.0774,0.0373,0.0008,False,True,False,,,
 401909101,DEN @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,9.5,draftkings,2500.0,26.0,0.0534,18.72,0.0359,0.0359,0.0175,,0.389,0.0399,0.0373,0.0004,False,True,False,,,
+401909100,OKC @ MIN,prop_pr,over,Jaden McDaniels,1630183.0,39.5,draftkings,1240.0,13.4,0.1037,9.65,0.0697,0.0697,0.0339,,0.3893,0.0774,0.0373,0.0008,False,True,False,,,
 401909101,DEN @ GSW,prop_ast,over,Brandin Podziemski,1641764.0,7.5,draftkings,930.0,10.3,0.1347,7.42,0.0907,0.0907,0.044,,0.3877,0.1007,0.037,0.001,False,True,False,Stephen Curry,0.1852,0.0954
 401909101,DEN @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,5.5,draftkings,244.0,3.44,0.4031,2.48,0.2717,0.2717,0.1314,,0.3867,0.3014,0.0368,0.0038,False,True,False,Stephen Curry,0.4405,0.3695
 401909100,OKC @ MIN,prop_ast,over,Ayo Dosunmu,1630245.0,6.5,draftkings,660.0,7.6,0.182,5.5,0.123,0.123,0.059,,0.3829,0.1363,0.0359,0.0014,False,False,False,,,
@@ -38,8 +38,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909100,OKC @ MIN,prop_reb,over,Jaden McDaniels,1630183.0,11.5,draftkings,1600.0,17.0,0.0785,12.74,0.055,0.055,0.0235,,0.334,0.0603,0.0248,0.0004,False,True,False,,,
 401909100,OKC @ MIN,prop_ast,over,Aday Mara,905174983.0,4.5,draftkings,600.0,7.0,0.189,5.29,0.1335,0.1335,0.0555,,0.3229,0.146,0.0223,0.0009,False,False,False,,,
 401909101,DEN @ GSW,prop_ast,over,Brandin Podziemski,1641764.0,6.5,draftkings,496.0,5.96,0.2209,4.53,0.1568,0.1568,0.064,,0.3163,0.1713,0.0208,0.0011,False,False,False,Stephen Curry,0.2852,0.1731
-401909101,DEN @ GSW,prop_pts,over,Nikola Jokic,203999.0,39.5,draftkings,1560.0,16.6,0.0793,12.62,0.0563,0.0563,0.023,,0.3157,0.0615,0.0207,0.0003,False,True,False,,,
 401909101,DEN @ GSW,prop_pts,over,Charles Bassey,1629646.0,14.5,draftkings,640.0,7.4,0.1778,5.63,0.1263,0.1263,0.0515,,0.3155,0.1379,0.0207,0.0008,False,True,False,Stephen Curry,0.2236,0.1388
+401909101,DEN @ GSW,prop_pts,over,Nikola Jokic,203999.0,39.5,draftkings,1560.0,16.6,0.0793,12.62,0.0563,0.0563,0.023,,0.3157,0.0615,0.0207,0.0003,False,True,False,,,
 401909100,OKC @ MIN,prop_ast,over,Ayo Dosunmu,1630245.0,5.5,draftkings,331.0,4.31,0.3031,3.3,0.2168,0.2168,0.0863,,0.3065,0.2363,0.0186,0.0014,False,True,False,,,
 401909101,DEN @ GSW,prop_pra,under,Derrick Jones Jr.,1627884.0,17.5,draftkings,-108.0,1.93,0.6771,1.48,0.4853,0.4853,0.1918,,0.304,0.5286,0.0181,0.0049,True,True,True,,,
 401909100,OKC @ MIN,prop_ast,over,Shai Gilgeous-Alexander,1628983.0,6.5,draftkings,241.0,3.41,0.3818,2.62,0.2741,0.2741,0.1077,,0.3019,0.2984,0.0176,0.0018,False,False,False,,,
@@ -51,8 +51,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909101,DEN @ GSW,prop_reb,over,Charles Bassey,1629646.0,7.5,draftkings,180.0,2.8,0.4564,2.19,0.3338,0.3338,0.1226,,0.2779,0.3615,0.0122,0.0017,False,True,False,Stephen Curry,0.5243,0.404
 401909100,OKC @ MIN,prop_ast,over,Ayo Dosunmu,1630245.0,8.5,draftkings,2200.0,23.0,0.0555,18.01,0.0406,0.0406,0.0149,,0.2769,0.044,0.0119,0.0001,False,False,False,,,
 401909100,OKC @ MIN,prop_reb,over,Jaden McDaniels,1630183.0,7.5,draftkings,216.0,3.16,0.4024,2.49,0.2958,0.2958,0.1066,,0.2715,0.3199,0.0107,0.0012,False,True,False,,,
-401909101,DEN @ GSW,moneyline,GSW,,,,unibet,170.0,2.7,0.4686,2.13,0.3556,0.3739,0.0948,4.14,0.2654,0.3739,0.0095,0.0014,False,True,True,Stephen Curry,0.4176,0.5036
 401909101,DEN @ GSW,moneyline,GSW,,,,tabtouch,170.0,2.7,0.4686,2.13,0.3518,0.3739,0.0948,5.29,0.2654,0.3739,0.0095,0.0014,False,True,True,Stephen Curry,0.4176,0.5036
+401909101,DEN @ GSW,moneyline,GSW,,,,unibet,170.0,2.7,0.4686,2.13,0.3556,0.3739,0.0948,4.14,0.2654,0.3739,0.0095,0.0014,False,True,True,Stephen Curry,0.4176,0.5036
 401909101,DEN @ GSW,prop_reb,over,Stephen Curry,201939.0,6.5,draftkings,750.0,8.5,0.1488,6.72,0.11,0.11,0.0389,,0.265,0.1187,0.0092,0.0003,False,False,False,Stephen Curry,0.0,0.1485
 401909100,OKC @ MIN,prop_reb,over,Rudy Gobert,203497.0,19.5,draftkings,1920.0,20.2,0.0624,16.02,0.0463,0.0463,0.0162,,0.2609,0.0499,0.0083,0.0001,False,True,False,,,
 401909101,DEN @ GSW,prop_pts,over,Charles Bassey,1629646.0,17.5,draftkings,1320.0,14.2,0.0887,11.28,0.0658,0.0658,0.0228,,0.2589,0.071,0.0079,0.0001,False,False,False,Stephen Curry,0.1165,0.0645
@@ -60,8 +60,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401909101,DEN @ GSW,prop_pr,under,Derrick Jones Jr.,1627884.0,16.5,draftkings,-123.0,1.81,0.6913,1.45,0.5155,0.5155,0.1758,,0.2533,0.5552,0.0066,0.002,True,True,True,,,
 401909101,DEN @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,4.5,draftkings,122.0,2.22,0.5614,1.78,0.421,0.421,0.1404,,0.2463,0.4527,0.005,0.001,False,True,True,Stephen Curry,0.5983,0.5245
 401909101,DEN @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,4.5,draftkings,122.0,2.22,0.5614,1.78,0.421,0.421,0.1404,,0.2463,0.4527,0.005,0.001,False,True,True,Stephen Curry,0.5983,0.5245
-401909101,DEN @ GSW,prop_ast,over,Stephen Curry,201939.0,7.5,draftkings,780.0,8.8,0.1415,7.06,0.1062,0.1062,0.0353,,0.2456,0.1142,0.0049,0.0002,False,True,False,Stephen Curry,0.0,0.1403
 401909100,OKC @ MIN,prop_reb,over,Rudy Gobert,203497.0,14.5,draftkings,309.0,4.09,0.3045,3.28,0.2285,0.2285,0.076,,0.2455,0.2457,0.0049,0.0004,False,False,False,,,
+401909101,DEN @ GSW,prop_ast,over,Stephen Curry,201939.0,7.5,draftkings,780.0,8.8,0.1415,7.06,0.1062,0.1062,0.0353,,0.2456,0.1142,0.0049,0.0002,False,True,False,Stephen Curry,0.0,0.1403
 401909100,OKC @ MIN,prop_ra,under,Alex Caruso,1627936.0,6.5,draftkings,-145.0,1.69,0.7336,1.36,0.5541,0.5541,0.1795,6.8,0.2395,0.5947,0.0048,0.0018,True,False,True,,,
 401909101,DEN @ GSW,prop_reb,over,Stephen Curry,201939.0,5.5,draftkings,384.0,4.84,0.2566,3.9,0.1931,0.1931,0.0635,,0.2421,0.2075,0.0041,0.0003,False,True,False,Stephen Curry,0.0,0.253
 401909100,OKC @ MIN,prop_pra,under,Alex Caruso,1627936.0,14.5,draftkings,-115.0,1.87,0.6634,1.51,0.4999,0.4999,0.1635,,0.2403,0.5369,0.0037,0.0011,True,False,True,,,
