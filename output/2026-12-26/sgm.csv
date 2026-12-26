@@ -1,14 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHA @ ATL,Zuby Ejiofor 4+ reb + Grant Williams 10+ pr,2,0.5468,0.3967,2.52,2.65,2.44,-0.0301,1.0,2.10-2.50
-CHA @ ATL,ATL -5.5 + Onyeka Okongwu 20+ pra,2,0.4075,0.3953,2.53,2.66,2.44,-0.0339,1.031,2.10-2.50
-CHA @ ATL,Naz Reid 3+ ast + Grant Williams 10+ pr,2,0.5449,0.4089,2.45,2.57,2.36,-0.0343,1.006,2.10-2.50
-CHA @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 10+ pts,2,0.5916,0.4586,2.18,2.29,2.07,-0.0499,1.002,1.85-2.10
-CHA @ ATL,Corey Kispert 5+ ra + Onyeka Okongwu 20+ pra,2,0.57,0.4543,2.2,2.31,2.09,-0.0502,1.009,1.85-2.10
-CHA @ ATL,Corey Kispert 5+ ra + Onyeka Okongwu 10+ pts,2,0.5922,0.4748,2.11,2.21,1.99,-0.0548,1.006,1.85-2.10
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Onyeka Okongwu 10+ pts,2,0.5228,0.424,2.36,2.48,2.34,-0.0087,0.999,2.10-2.50
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Onyeka Okongwu 20+ pra,2,0.5005,0.4036,2.48,2.6,2.46,-0.009,0.997,2.10-2.50
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Grant Williams 5+ pr,2,0.5916,0.485,2.06,2.16,2.03,-0.0136,0.997,1.85-2.10
+CHA @ ATL,Dyson Daniels 10+ pts + Onyeka Okongwu 10+ pts,2,0.4763,0.4092,2.44,2.57,2.4,-0.0198,1.015,2.10-2.50
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Dyson Daniels 15+ pra,2,0.5706,0.4826,2.07,2.18,2.03,-0.0216,0.999,1.85-2.10
+CHA @ ATL,Ryan Kalkbrenner pts under 8.5 + Onyeka Okongwu 4+ reb,2,0.5572,0.4724,2.12,2.22,2.06,-0.0246,0.997,1.85-2.10
 CHA @ ATL,Zuby Ejiofor 4+ reb + Onyeka Okongwu 4+ reb,2,0.6309,0.5113,1.96,2.05,1.83,-0.0647,1.0,1.65-1.85
 CHA @ ATL,Zuby Ejiofor 4+ reb + Brandon Miller 1+ 3pm,2,0.6495,0.527,1.9,1.99,1.77,-0.0649,1.001,1.65-1.85
 CHA @ ATL,Naz Reid 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.6121,0.5052,1.98,2.08,1.85,-0.0677,1.002,1.65-1.85
-CHA @ ATL,Onyeka Okongwu 1+ 3pm + Naz Reid 6+ reb + Dyson Daniels 20+ pra,3,0.6078,0.5414,1.85,1.94,1.58,-0.1466,1.01,1.50-1.65
+CHA @ ATL,Onyeka Okongwu 20+ pra + Dyson Daniels 20+ pra,2,0.6504,0.5787,1.73,1.81,1.58,-0.0846,1.011,1.50-1.65
+CHA @ ATL,Onyeka Okongwu 20+ pra + Grant Williams 5+ pr + Dyson Daniels 20+ pra,3,0.6387,0.531,1.88,1.98,1.65,-0.1251,1.013,1.50-1.65
+CHA @ ATL,Onyeka Okongwu 20+ pra + Brandon Miller 1+ 3pm + Dyson Daniels 20+ pra,3,0.6191,0.533,1.88,1.97,1.62,-0.1353,1.012,1.50-1.65
 IND @ UTA,UTA +2.5 + Ace Bailey 10+ pts,2,0.3411,0.3857,2.59,2.72,2.48,-0.0428,1.038,2.10-2.50
 IND @ UTA,Ivica Zubac pts under 13.5 + Ace Bailey 10+ pts,2,0.5208,0.4152,2.41,2.53,2.27,-0.0589,1.002,2.10-2.50
 IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pts,2,0.4886,0.3892,2.57,2.7,2.41,-0.0603,1.001,2.10-2.50
@@ -52,17 +54,17 @@ DET @ CHI,DET win + Duncan Robinson 1+ 3pm,2,0.4052,0.5717,1.75,1.84,1.62,-0.072
 DET @ CHI,DET win + Isaac Okoro 5+ pra,2,0.4021,0.5647,1.77,1.86,1.62,-0.0874,0.994,1.50-1.65
 DET @ CHI,Duncan Robinson 10+ pr + Ausar Thompson 1+ stl + Isaac Okoro 5+ pr,3,0.6554,0.5688,1.76,1.85,1.5,-0.1447,1.004,1.50-1.65
 PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.383,2.61,2.74,2.49,-0.0445,1.017,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Jordan Goodwin 10+ pra,2,0.5078,0.3877,2.58,2.71,2.45,-0.05,0.997,2.10-2.50
+PHX @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.4641,0.4754,2.1,2.21,2.0,-0.0487,1.034,1.85-2.10
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pr,2,0.5634,0.4411,2.27,2.38,2.15,-0.053,1.002,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4683,2.14,2.24,2.01,-0.06,1.001,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.47,2.13,2.23,2.0,-0.0602,0.998,1.85-2.10
-PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Caleb Martin 5+ pr,2,0.5977,0.4782,2.09,2.2,1.96,-0.0635,0.998,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pr,2,0.6269,0.5053,1.98,2.08,1.85,-0.067,0.998,1.65-1.85
-PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pr,2,0.627,0.5105,1.96,2.06,1.83,-0.0681,0.999,1.65-1.85
-PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5209,1.92,2.02,1.79,-0.0693,1.01,1.65-1.85
-PHX @ DAL,Caleb Martin ast under 3.5 + Zaccharie Risacher 10+ pra,2,0.6734,0.5623,1.78,1.87,1.64,-0.078,0.997,1.50-1.65
+PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Jordan Goodwin 10+ pra,2,0.5307,0.4069,2.46,2.58,2.33,-0.0539,0.995,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4699,2.13,2.23,2.0,-0.061,1.001,1.85-2.10
+PHX @ DAL,Morez Johnson Jr. pts under 11.5 + Jordan Goodwin 5+ pra,2,0.5765,0.4635,2.16,2.27,2.02,-0.0642,0.999,1.85-2.10
+PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5217,1.92,2.01,1.78,-0.0697,1.01,1.65-1.85
+PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pa,2,0.6119,0.5038,1.98,2.08,1.84,-0.0721,0.998,1.65-1.85
+PHX @ DAL,DAL win + Jordan Goodwin 5+ pra,2,0.5193,0.5187,1.93,2.02,1.78,-0.0759,0.996,1.65-1.85
 PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5724,1.75,1.83,1.61,-0.0781,0.999,1.50-1.65
 PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7209,0.6102,1.64,1.72,1.51,-0.08,1.001,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.586,1.71,1.79,1.55,-0.0891,1.0,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4815,2.08,2.18,2.01,-0.0317,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4676,2.14,2.25,2.06,-0.0355,1.006,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4975,2.01,2.11,1.94,-0.0367,1.007,1.85-2.10

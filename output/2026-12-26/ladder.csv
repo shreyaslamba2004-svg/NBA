@@ -1,13 +1,13 @@
 game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,market_source,p_over_blend
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,18.5,False,0.7097,0.6585,est,0.67
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,19.5,False,0.6671,0.6125,est,0.6248
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,20.5,False,0.6261,0.569,est,0.5819
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,21.5,False,0.5842,0.5256,est,0.5389
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,22.5,True,0.5402,0.4809,book,0.4943
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,23.5,False,0.497,0.4379,est,0.4512
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,24.5,False,0.4536,0.3957,est,0.4088
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,25.5,False,0.4156,0.3593,est,0.372
-401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,26.5,False,0.3784,0.3243,est,0.3365
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,17.5,False,0.7489,0.6872,est,0.7011
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,18.5,False,0.7097,0.643,est,0.658
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,19.5,False,0.6671,0.5962,est,0.6122
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,20.5,False,0.6261,0.5522,est,0.5689
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,21.5,True,0.5842,0.5086,book,0.5257
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,22.5,False,0.5402,0.4869,book,0.4989
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,23.5,False,0.497,0.4212,est,0.4383
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,24.5,False,0.4536,0.3795,est,0.3962
+401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,25.5,False,0.4156,0.3437,est,0.36
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,reb,0.5,False,0.963,0.96,est,0.9607
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,reb,1.5,False,0.8512,0.8405,est,0.843
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,reb,2.5,False,0.6643,0.6398,book,0.6453
@@ -67,15 +67,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,ra,7.5,False,0.4288,0.3473,est,0.3657
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,ra,8.5,False,0.308,0.2398,est,0.2552
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,ra,9.5,False,0.2104,0.1589,est,0.1705
+401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,4.5,False,0.9188,0.8717,est,0.8824
 401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,5.5,False,0.8629,0.7855,book,0.803
-401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,6.5,False,0.7934,0.7542,est,0.763
+401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,6.5,False,0.7934,0.6976,est,0.7193
 401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,7.5,False,0.7115,0.6425,book,0.6581
-401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,8.5,False,0.6282,0.5745,est,0.5866
-401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,9.5,True,0.5423,0.4863,book,0.499
-401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,10.5,False,0.4602,0.4052,est,0.4176
+401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,8.5,True,0.6282,0.5038,book,0.5319
+401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,9.5,False,0.5423,0.4929,book,0.5041
+401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,10.5,False,0.4602,0.4669,book,0.4654
 401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,11.5,False,0.3841,0.3411,book,0.3508
-401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,12.5,False,0.315,0.2687,est,0.2792
-401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,13.5,False,0.254,0.2139,est,0.223
+401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,pts,12.5,False,0.315,0.2165,est,0.2387
 401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,reb,4.5,False,0.8706,0.8567,book,0.8598
 401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,reb,5.5,False,0.7787,0.7806,book,0.7802
 401910188,CHA @ ATL,ATL,1630700,Dyson Daniels,reb,6.5,False,0.6627,0.6757,book,0.6728
@@ -199,14 +199,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,1642484,RayJ Dennis,ra,6.5,False,0.2255,,model only,0.2255
 401910188,CHA @ ATL,ATL,1642484,RayJ Dennis,ra,7.5,False,0.1523,,model only,0.1523
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,7.5,False,0.8182,0.7415,book,0.7588
-401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,8.5,False,0.7524,0.7194,est,0.7269
+401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,8.5,False,0.7524,0.727,est,0.7327
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,9.5,False,0.6774,0.6188,book,0.632
-401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,10.5,False,0.6053,0.5642,est,0.5734
-401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,11.5,True,0.5339,0.4916,book,0.5012
-401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,12.5,False,0.4651,0.4233,est,0.4327
-401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,13.5,False,0.3978,0.358,est,0.367
+401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,10.5,False,0.6053,0.5734,est,0.5806
+401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,11.5,True,0.5339,0.501,book,0.5084
+401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,12.5,False,0.4651,0.4325,est,0.4399
+401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,13.5,False,0.3978,0.3667,est,0.3737
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,14.5,False,0.334,0.3126,book,0.3174
-401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,15.5,False,0.2801,0.2472,est,0.2546
+401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,pts,15.5,False,0.2801,0.2543,est,0.2601
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,reb,1.5,False,0.9018,0.9054,est,0.9046
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,reb,2.5,False,0.7657,0.7542,book,0.7568
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,reb,3.5,False,0.5947,0.5935,book,0.5938
@@ -264,15 +264,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,ra,6.5,False,0.3935,0.4023,est,0.4003
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,ra,7.5,False,0.2698,0.277,est,0.2754
 401910188,CHA @ ATL,ATL,1629652,Luguentz Dort,ra,8.5,False,0.175,0.1803,est,0.1791
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,2.5,False,0.9433,0.9119,est,0.919
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,3.5,False,0.8899,0.8342,est,0.8468
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,4.5,False,0.8161,0.7341,est,0.7526
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,5.5,False,0.7308,0.6282,est,0.6514
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,6.5,True,0.6411,0.5265,book,0.5524
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,7.5,False,0.5549,0.4369,est,0.4636
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,8.5,False,0.4643,0.3504,est,0.3762
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,9.5,False,0.3842,0.2797,est,0.3033
-401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,10.5,False,0.3121,0.2202,est,0.241
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,2.5,False,0.9433,0.9085,est,0.9164
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,3.5,False,0.8899,0.8284,est,0.8423
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,4.5,False,0.8161,0.726,est,0.7463
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,5.5,False,0.7308,0.6185,est,0.6439
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,6.5,True,0.6411,0.5162,book,0.5444
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,7.5,False,0.5549,0.4268,est,0.4557
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,8.5,False,0.4643,0.3411,est,0.3689
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,9.5,False,0.3842,0.2714,est,0.2969
+401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,pts,10.5,False,0.3121,0.2132,est,0.2356
 401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,reb,0.5,False,0.9808,0.9654,est,0.9689
 401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,reb,1.5,False,0.924,0.8691,est,0.8815
 401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,reb,2.5,False,0.8229,0.7044,book,0.7312
@@ -329,15 +329,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,ra,7.5,False,0.329,,model only,0.329
 401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,ra,8.5,False,0.2321,,model only,0.2321
 401910188,CHA @ ATL,ATL,905106262,Zuby Ejiofor,ra,9.5,False,0.1584,,model only,0.1584
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,7.5,False,0.7842,0.748,book,0.7562
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,8.5,False,0.7118,0.7098,est,0.7102
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,8.5,False,0.7118,0.7848,est,0.7683
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,9.5,False,0.636,0.6145,book,0.6194
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,10.5,False,0.555,0.5526,est,0.5531
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,11.5,True,0.4789,0.4764,book,0.477
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,12.5,False,0.4037,0.4013,est,0.4019
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,13.5,False,0.3358,0.3336,est,0.3341
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,10.5,False,0.555,0.6482,est,0.6271
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,11.5,False,0.4789,0.501,book,0.496
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,12.5,True,0.4037,0.5,book,0.4782
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,13.5,False,0.3358,0.4275,est,0.4067
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,14.5,False,0.2742,0.2867,book,0.2839
-401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,15.5,False,0.2239,0.2222,est,0.2225
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,15.5,False,0.2239,0.2988,est,0.2818
+401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,pts,16.5,False,0.18,0.2449,est,0.2302
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,reb,0.5,False,0.9724,0.9715,est,0.9717
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,reb,1.5,False,0.8842,0.8809,est,0.8816
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,reb,2.5,False,0.7204,0.6956,book,0.7012
@@ -396,15 +396,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,ra,10.5,False,0.4299,0.4099,est,0.4144
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,ra,11.5,False,0.336,0.318,est,0.3221
 401910188,CHA @ ATL,ATL,905149077,Kingston Flemings,ra,12.5,False,0.2515,0.2364,est,0.2399
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,9.5,False,0.7432,0.7391,est,0.74
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,10.5,False,0.678,0.6733,est,0.6744
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,11.5,False,0.6135,0.6084,est,0.6095
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,12.5,False,0.5482,0.5428,est,0.544
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,13.5,True,0.4819,0.4765,book,0.4777
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,14.5,False,0.4193,0.4141,est,0.4153
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,15.5,False,0.3615,0.3565,est,0.3576
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,16.5,False,0.3095,0.3049,est,0.306
-401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,17.5,False,0.2606,0.2565,est,0.2574
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,9.5,False,0.7432,0.7379,est,0.7391
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,10.5,False,0.678,0.672,est,0.6733
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,11.5,False,0.6135,0.6069,est,0.6084
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,12.5,False,0.5482,0.5331,book,0.5365
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,13.5,True,0.4819,0.475,book,0.4766
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,14.5,False,0.4193,0.4126,est,0.4141
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,15.5,False,0.3615,0.3552,est,0.3566
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,16.5,False,0.3095,0.3037,est,0.305
+401910188,CHA @ ATL,ATL,1630557,Corey Kispert,pts,17.5,False,0.2606,0.2553,est,0.2565
 401910188,CHA @ ATL,ATL,1630557,Corey Kispert,reb,0.5,False,0.971,0.9549,est,0.9586
 401910188,CHA @ ATL,ATL,1630557,Corey Kispert,reb,1.5,False,0.8817,0.825,est,0.8378
 401910188,CHA @ ATL,ATL,1630557,Corey Kispert,reb,2.5,False,0.7296,0.6188,book,0.6438
@@ -462,15 +462,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,1630557,Corey Kispert,ra,5.5,False,0.5375,0.4136,est,0.4416
 401910188,CHA @ ATL,ATL,1630557,Corey Kispert,ra,6.5,False,0.3989,0.2871,est,0.3124
 401910188,CHA @ ATL,ATL,1630557,Corey Kispert,ra,7.5,False,0.2794,0.1905,est,0.2106
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,3.5,False,0.853,,model only,0.853
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,4.5,False,0.7699,,model only,0.7699
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,5.5,False,0.6782,,model only,0.6782
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,6.5,False,0.5819,,model only,0.5819
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,7.5,False,0.4896,,model only,0.4896
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,8.5,False,0.3994,,model only,0.3994
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,9.5,False,0.3234,,model only,0.3234
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,10.5,False,0.2578,,model only,0.2578
-401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,11.5,False,0.2042,,model only,0.2042
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,3.5,False,0.853,0.8412,est,0.8438
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,4.5,False,0.7699,0.7534,est,0.7571
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,5.5,False,0.6782,0.658,est,0.6626
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,6.5,False,0.5819,0.5596,est,0.5646
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,7.5,True,0.4896,0.4669,book,0.472
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,8.5,False,0.3994,0.3777,est,0.3826
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,9.5,False,0.3234,0.3038,est,0.3082
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,10.5,False,0.2578,0.2408,est,0.2446
+401910188,CHA @ ATL,ATL,1629111,Jock Landale,pts,11.5,False,0.2042,0.1898,est,0.193
 401910188,CHA @ ATL,ATL,1629111,Jock Landale,reb,1.5,False,0.8947,,model only,0.8947
 401910188,CHA @ ATL,ATL,1629111,Jock Landale,reb,2.5,False,0.7715,,model only,0.7715
 401910188,CHA @ ATL,ATL,1629111,Jock Landale,reb,3.5,False,0.6278,,model only,0.6278
@@ -527,15 +527,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,1629111,Jock Landale,ra,7.5,False,0.3271,,model only,0.3271
 401910188,CHA @ ATL,ATL,1629111,Jock Landale,ra,8.5,False,0.2345,,model only,0.2345
 401910188,CHA @ ATL,ATL,1629111,Jock Landale,ra,9.5,False,0.1621,,model only,0.1621
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,10.5,False,0.8169,0.7601,est,0.7729
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,10.5,False,0.8169,0.7589,est,0.772
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,11.5,False,0.7651,0.6785,book,0.6981
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,12.5,False,0.7102,0.6351,est,0.652
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,13.5,False,0.6518,0.5707,est,0.589
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,14.5,True,0.5933,0.5088,book,0.5279
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,15.5,False,0.5323,0.447,est,0.4663
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,16.5,False,0.4732,0.3894,est,0.4084
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,12.5,False,0.7102,0.6335,est,0.6508
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,13.5,False,0.6518,0.569,est,0.5877
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,14.5,True,0.5933,0.5071,book,0.5266
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,15.5,False,0.5323,0.4798,book,0.4917
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,16.5,False,0.4732,0.3878,est,0.4071
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,17.5,False,0.4158,0.3374,book,0.3551
-401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,18.5,False,0.3647,0.2896,est,0.3066
+401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,pts,18.5,False,0.3647,0.2882,est,0.3055
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,reb,4.5,False,0.8481,0.8132,book,0.8211
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,reb,5.5,False,0.7456,0.7162,book,0.7229
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,reb,6.5,False,0.6273,0.5922,book,0.6001
@@ -595,15 +595,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,ra,10.5,False,0.4954,0.4337,est,0.4477
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,ra,11.5,False,0.3956,0.3381,est,0.3511
 401910188,CHA @ ATL,ATL,1630168,Onyeka Okongwu,ra,12.5,False,0.3043,0.2544,est,0.2657
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,7.5,False,0.7454,,model only,0.7454
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,8.5,False,0.6685,,model only,0.6685
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,9.5,False,0.5902,,model only,0.5902
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,10.5,False,0.512,,model only,0.512
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,11.5,False,0.4373,,model only,0.4373
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,12.5,False,0.3686,,model only,0.3686
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,13.5,False,0.3082,,model only,0.3082
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,14.5,False,0.2508,,model only,0.2508
-401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,15.5,False,0.2045,,model only,0.2045
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,5.5,False,0.8772,0.8282,est,0.8393
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,6.5,False,0.8151,0.7485,est,0.7635
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,7.5,False,0.7454,0.664,est,0.6824
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,8.5,False,0.6685,0.5765,est,0.5973
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,9.5,True,0.5902,0.4929,book,0.5149
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,10.5,False,0.512,0.5331,book,0.5283
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,11.5,False,0.4373,0.344,est,0.3651
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,12.5,False,0.3686,0.2827,est,0.3021
+401910188,CHA @ ATL,CHA,905060701,Christian Anderson,pts,13.5,False,0.3082,0.2312,est,0.2486
 401910188,CHA @ ATL,CHA,905060701,Christian Anderson,reb,0.5,False,0.9448,,model only,0.9448
 401910188,CHA @ ATL,CHA,905060701,Christian Anderson,reb,1.5,False,0.8021,,model only,0.8021
 401910188,CHA @ ATL,CHA,905060701,Christian Anderson,reb,2.5,False,0.6033,,model only,0.6033
@@ -664,15 +664,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,905060701,Christian Anderson,ra,8.5,False,0.3208,,model only,0.3208
 401910188,CHA @ ATL,CHA,905060701,Christian Anderson,ra,9.5,False,0.2271,,model only,0.2271
 401910188,CHA @ ATL,CHA,905060701,Christian Anderson,ra,10.5,False,0.1528,,model only,0.1528
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,1.5,False,0.9082,,model only,0.9082
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,2.5,False,0.81,,model only,0.81
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,3.5,False,0.6787,,model only,0.6787
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,4.5,False,0.5509,,model only,0.5509
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,5.5,False,0.434,,model only,0.434
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,6.5,False,0.3291,,model only,0.3291
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,7.5,False,0.2376,,model only,0.2376
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,8.5,False,0.1686,,model only,0.1686
-401910188,CHA @ ATL,CHA,1642883,Sion James,pts,9.5,False,0.1173,,model only,0.1173
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,1.5,False,0.9082,0.9261,est,0.9221
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,2.5,False,0.81,0.8438,est,0.8362
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,3.5,False,0.6787,0.728,est,0.7169
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,4.5,False,0.5509,0.6086,est,0.5956
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,5.5,True,0.434,0.4929,book,0.4796
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,6.5,False,0.3291,0.3833,est,0.3711
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,7.5,False,0.2376,0.2832,est,0.2729
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,8.5,False,0.1686,0.2044,est,0.1963
+401910188,CHA @ ATL,CHA,1642883,Sion James,pts,9.5,False,0.1173,0.1441,est,0.138
 401910188,CHA @ ATL,CHA,1642883,Sion James,reb,0.5,False,0.9329,,model only,0.9329
 401910188,CHA @ ATL,CHA,1642883,Sion James,reb,1.5,False,0.7834,,model only,0.7834
 401910188,CHA @ ATL,CHA,1642883,Sion James,reb,2.5,False,0.5884,,model only,0.5884
@@ -729,15 +729,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1642883,Sion James,ra,6.5,False,0.2923,,model only,0.2923
 401910188,CHA @ ATL,CHA,1642883,Sion James,ra,7.5,False,0.1974,,model only,0.1974
 401910188,CHA @ ATL,CHA,1642883,Sion James,ra,8.5,False,0.1222,,model only,0.1222
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,4.5,False,0.7906,0.8439,est,0.8318
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,5.5,False,0.6905,0.7616,est,0.7455
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,6.5,False,0.5869,0.6704,est,0.6515
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,7.5,False,0.4871,0.5763,est,0.5561
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,8.5,True,0.3949,0.4831,book,0.4632
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,9.5,False,0.3094,0.3908,est,0.3724
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,10.5,False,0.2391,0.3103,est,0.2942
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,11.5,False,0.1823,0.2419,est,0.2284
-401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,12.5,False,0.1338,0.1811,est,0.1704
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,4.5,False,0.7906,0.8474,est,0.8346
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,5.5,False,0.6905,0.7665,est,0.7493
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,6.5,False,0.5869,0.6764,est,0.6562
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,7.5,False,0.4871,0.5829,est,0.5613
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,8.5,True,0.3949,0.4899,book,0.4684
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,9.5,False,0.3094,0.3973,est,0.3775
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,10.5,False,0.2391,0.3162,est,0.2988
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,11.5,False,0.1823,0.247,est,0.2323
+401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,pts,12.5,False,0.1338,0.1852,est,0.1736
 401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,reb,5.5,False,0.7541,0.7821,book,0.7758
 401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,reb,6.5,False,0.6425,0.684,book,0.6746
 401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,reb,7.5,False,0.5287,0.5737,book,0.5635
@@ -794,15 +794,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,ra,11.5,False,0.3426,0.3746,est,0.3674
 401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,ra,12.5,False,0.2636,0.2915,est,0.2852
 401910188,CHA @ ATL,CHA,1641750,Ryan Kalkbrenner,ra,13.5,False,0.1978,0.2208,est,0.2156
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,1.5,False,0.8826,,model only,0.8826
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,2.5,False,0.7833,,model only,0.7833
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,3.5,False,0.6726,,model only,0.6726
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,4.5,False,0.5617,,model only,0.5617
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,5.5,False,0.4556,,model only,0.4556
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,6.5,False,0.3546,,model only,0.3546
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,7.5,False,0.269,,model only,0.269
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,8.5,False,0.2061,,model only,0.2061
-401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,9.5,False,0.1547,,model only,0.1547
+401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,0.5,False,0.9561,0.7753,est,0.8161
+401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,1.5,True,0.8826,0.5438,book,0.6204
+401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,2.5,False,0.7833,0.3643,est,0.459
+401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,3.5,False,0.6726,0.2457,est,0.3422
+401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,4.5,False,0.5617,0.1689,est,0.2577
+401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,pts,5.5,False,0.4556,0.1172,est,0.1936
 401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,reb,0.5,False,0.8746,,model only,0.8746
 401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,reb,1.5,False,0.6741,,model only,0.6741
 401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,reb,2.5,False,0.4676,,model only,0.4676
@@ -857,15 +854,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,ra,4.5,False,0.3348,,model only,0.3348
 401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,ra,5.5,False,0.2201,,model only,0.2201
 401910188,CHA @ ATL,CHA,1642862,Liam McNeeley,ra,6.5,False,0.1378,,model only,0.1378
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,18.5,False,0.6946,0.6777,est,0.6815
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,19.5,False,0.6517,0.6337,est,0.6378
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,20.5,False,0.6075,0.5886,est,0.5929
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,21.5,False,0.5626,0.5432,est,0.5476
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,22.5,True,0.5175,0.4979,book,0.5023
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,23.5,False,0.4752,0.4557,est,0.4601
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,24.5,False,0.4324,0.4132,est,0.4176
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,25.5,False,0.3945,0.3759,est,0.3801
-401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,26.5,False,0.3577,0.3398,est,0.3439
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,18.5,False,0.6946,0.6848,est,0.6871
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,19.5,False,0.6517,0.6413,est,0.6436
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,20.5,False,0.6075,0.5965,est,0.599
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,21.5,False,0.5626,0.5513,est,0.5538
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,22.5,True,0.5175,0.5061,book,0.5087
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,23.5,False,0.4752,0.4797,book,0.4787
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,24.5,False,0.4324,0.4212,est,0.4237
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,25.5,False,0.3945,0.3836,est,0.3861
+401910188,CHA @ ATL,CHA,1641706,Brandon Miller,pts,26.5,False,0.3577,0.3472,est,0.3496
 401910188,CHA @ ATL,CHA,1641706,Brandon Miller,reb,1.5,False,0.9562,0.9458,est,0.9481
 401910188,CHA @ ATL,CHA,1641706,Brandon Miller,reb,2.5,False,0.8722,0.8192,book,0.8312
 401910188,CHA @ ATL,CHA,1641706,Brandon Miller,reb,3.5,False,0.739,0.6873,book,0.699
@@ -926,15 +923,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1641706,Brandon Miller,ra,9.5,False,0.4529,0.3599,est,0.3809
 401910188,CHA @ ATL,CHA,1641706,Brandon Miller,ra,10.5,False,0.3469,0.2651,est,0.2836
 401910188,CHA @ ATL,CHA,1641706,Brandon Miller,ra,11.5,False,0.2553,0.1889,est,0.2039
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,1.5,False,0.8734,,model only,0.8734
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,2.5,False,0.7634,,model only,0.7634
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,3.5,False,0.6447,,model only,0.6447
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,4.5,False,0.5105,,model only,0.5105
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,5.5,False,0.3871,,model only,0.3871
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,6.5,False,0.2966,,model only,0.2966
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,7.5,False,0.2175,,model only,0.2175
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,8.5,False,0.1573,,model only,0.1573
-401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,9.5,False,0.1075,,model only,0.1075
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,0.5,False,0.957,0.8702,est,0.8898
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,1.5,False,0.8734,0.6752,est,0.72
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,2.5,True,0.7634,0.4929,book,0.554
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,3.5,False,0.6447,0.3534,est,0.4192
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,4.5,False,0.5105,0.239,est,0.3004
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,5.5,False,0.3871,0.1598,est,0.2112
+401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,pts,6.5,False,0.2966,0.1127,est,0.1542
 401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,reb,0.5,False,0.9014,,model only,0.9014
 401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,reb,1.5,False,0.7182,,model only,0.7182
 401910188,CHA @ ATL,CHA,1626220,Royce O'Neale,reb,2.5,False,0.4991,,model only,0.4991
@@ -995,7 +990,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,16.5,False,0.6573,0.6112,est,0.6216
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,17.5,False,0.6055,0.5571,est,0.5681
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,18.5,True,0.5554,0.5059,book,0.5171
-401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,19.5,False,0.5061,0.4564,est,0.4676
+401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,19.5,False,0.5061,0.4938,book,0.4966
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,20.5,False,0.4599,0.411,est,0.422
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,21.5,False,0.4125,0.3652,est,0.3759
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,pts,22.5,False,0.3704,0.3253,est,0.3354
@@ -1058,15 +1053,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,ra,12.5,False,0.5071,0.4404,est,0.4555
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,ra,13.5,False,0.4148,0.3516,est,0.3659
 401910188,CHA @ ATL,CHA,1629675,Naz Reid,ra,14.5,False,0.33,0.2736,est,0.2864
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,3.5,False,0.8244,,model only,0.8244
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,4.5,False,0.7325,,model only,0.7325
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,5.5,False,0.6279,,model only,0.6279
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,6.5,False,0.5255,,model only,0.5255
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,7.5,False,0.4322,,model only,0.4322
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,8.5,False,0.3462,,model only,0.3462
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,9.5,False,0.2735,,model only,0.2735
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,10.5,False,0.2134,,model only,0.2134
-401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,11.5,False,0.163,,model only,0.163
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,1.5,False,0.956,0.9363,est,0.9408
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,2.5,False,0.8997,0.8585,est,0.8678
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,3.5,False,0.8244,0.7606,est,0.775
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,4.5,False,0.7325,0.6495,est,0.6682
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,5.5,True,0.6279,0.5331,book,0.5545
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,6.5,False,0.5255,0.4284,est,0.4504
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,7.5,False,0.4322,0.34,est,0.3608
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,8.5,False,0.3462,0.2638,est,0.2824
+401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,pts,9.5,False,0.2735,0.2031,est,0.219
 401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,reb,1.5,False,0.8736,,model only,0.8736
 401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,reb,2.5,False,0.7336,,model only,0.7336
 401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,reb,3.5,False,0.5689,,model only,0.5689
@@ -1124,14 +1119,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,ra,7.5,False,0.1908,,model only,0.1908
 401910188,CHA @ ATL,CHA,1642275,Tidjane Salaun,ra,8.5,False,0.1226,,model only,0.1226
 401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,7.5,False,0.7727,0.7399,book,0.7473
-401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,8.5,False,0.7017,0.7144,est,0.7115
+401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,8.5,False,0.7017,0.7152,est,0.7121
 401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,9.5,False,0.6272,0.6199,book,0.6216
-401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,10.5,False,0.5495,0.5646,est,0.5612
-401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,11.5,True,0.4731,0.4885,book,0.485
-401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,12.5,False,0.4068,0.4218,est,0.4184
-401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,13.5,False,0.3477,0.3618,est,0.3586
+401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,10.5,False,0.5495,0.5217,book,0.528
+401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,11.5,True,0.4731,0.4895,book,0.4858
+401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,12.5,False,0.4068,0.4227,est,0.4191
+401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,13.5,False,0.3477,0.3627,est,0.3593
 401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,14.5,False,0.2914,0.319,book,0.3128
-401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,15.5,False,0.2405,0.2519,est,0.2494
+401910188,CHA @ ATL,CHA,203471,Dennis Schroder,pts,15.5,False,0.2405,0.2527,est,0.2499
 401910188,CHA @ ATL,CHA,203471,Dennis Schroder,reb,0.5,False,0.9439,0.9426,est,0.9429
 401910188,CHA @ ATL,CHA,203471,Dennis Schroder,reb,1.5,False,0.7951,0.7911,est,0.792
 401910188,CHA @ ATL,CHA,203471,Dennis Schroder,reb,2.5,True,0.593,0.5871,book,0.5884
@@ -1254,15 +1249,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910188,CHA @ ATL,CHA,905281370,Hannes Steinbach,ra,7.5,False,0.3605,,model only,0.3605
 401910188,CHA @ ATL,CHA,905281370,Hannes Steinbach,ra,8.5,False,0.2652,,model only,0.2652
 401910188,CHA @ ATL,CHA,905281370,Hannes Steinbach,ra,9.5,False,0.1892,,model only,0.1892
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,4.5,False,0.9065,0.8513,est,0.8637
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,5.5,False,0.8487,0.7681,est,0.7863
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,6.5,False,0.7811,0.6782,est,0.7014
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,7.5,False,0.6991,0.5783,est,0.6056
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,8.5,True,0.6169,0.4874,book,0.5167
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,9.5,False,0.535,0.4045,est,0.434
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,10.5,False,0.4543,0.3296,est,0.3577
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,11.5,False,0.3826,0.2679,est,0.2938
-401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,12.5,False,0.3163,0.2145,est,0.2375
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,4.5,False,0.9065,0.8578,est,0.8688
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,5.5,False,0.8487,0.7773,est,0.7934
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,6.5,False,0.7811,0.6895,est,0.7102
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,7.5,False,0.6991,0.591,est,0.6155
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,8.5,True,0.6169,0.5005,book,0.5268
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,9.5,False,0.535,0.4172,est,0.4438
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,10.5,False,0.4543,0.3412,est,0.3668
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,11.5,False,0.3826,0.2783,est,0.3018
+401910188,CHA @ ATL,CHA,1629684,Grant Williams,pts,12.5,False,0.3163,0.2235,est,0.2444
 401910188,CHA @ ATL,CHA,1629684,Grant Williams,reb,0.5,False,0.9714,0.9628,est,0.9647
 401910188,CHA @ ATL,CHA,1629684,Grant Williams,reb,1.5,False,0.8811,0.8493,est,0.8565
 401910188,CHA @ ATL,CHA,1629684,Grant Williams,reb,2.5,False,0.7293,0.6621,book,0.6773
@@ -6521,72 +6516,72 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910192,DET @ CHI,DET,1641709,Ausar Thompson,ra,14.5,False,0.4089,0.4329,est,0.4275
 401910192,DET @ CHI,DET,1641709,Ausar Thompson,ra,15.5,False,0.3331,0.3554,est,0.3503
 401910192,DET @ CHI,DET,1641709,Ausar Thompson,ra,16.5,False,0.2654,0.2851,est,0.2807
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,5.5,False,0.7968,0.7499,book,0.7605
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,6.5,False,0.7179,0.7208,est,0.7201
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,7.5,False,0.6335,0.6089,book,0.6145
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,8.5,False,0.5466,0.5502,est,0.5494
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,9.5,True,0.466,0.4696,book,0.4688
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,10.5,False,0.3907,0.3942,est,0.3934
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,11.5,False,0.3237,0.3398,book,0.3362
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,12.5,False,0.2643,0.2671,est,0.2665
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,13.5,False,0.2123,0.2147,est,0.2142
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,5.5,False,0.7968,0.752,book,0.7621
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,6.5,False,0.7179,0.7245,est,0.723
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,7.5,False,0.6335,0.6134,book,0.6179
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,8.5,False,0.5466,0.5547,est,0.5529
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,9.5,True,0.466,0.4742,book,0.4723
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,10.5,False,0.3907,0.3986,est,0.3968
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,11.5,False,0.3237,0.3411,book,0.3372
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,12.5,False,0.2643,0.2707,est,0.2693
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pts,13.5,False,0.2123,0.2179,est,0.2166
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,1.5,False,0.931,0.9144,est,0.9182
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,2.5,False,0.8345,0.7841,book,0.7955
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,3.5,False,0.7042,0.6452,book,0.6585
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,2.5,False,0.8345,0.7846,book,0.7959
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,3.5,False,0.7042,0.6488,book,0.6613
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,4.5,True,0.5541,0.4958,book,0.509
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,5.5,False,0.409,0.354,book,0.3664
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,6.5,False,0.2834,0.2348,book,0.2458
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,7.5,False,0.1845,0.1465,book,0.1551
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,0.5,False,0.8255,0.8658,est,0.8567
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,1.5,False,0.5457,0.6209,est,0.6039
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,2.5,True,0.31,0.3799,book,0.3641
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,3.5,False,0.1485,0.2027,book,0.1904
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,5.5,False,0.409,0.35,book,0.3633
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,6.5,False,0.2834,0.2319,book,0.2435
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,reb,7.5,False,0.1845,0.1447,book,0.1537
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,0.5,False,0.8255,0.8677,est,0.8582
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,1.5,False,0.5457,0.6248,est,0.6069
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,2.5,True,0.31,0.3838,book,0.3671
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,3.5,False,0.1485,0.201,book,0.1891
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,4.5,False,0.063,0.1016,book,0.0929
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,5.5,False,0.0241,0.0519,book,0.0456
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,0.5,False,0.6779,0.6637,book,0.6669
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,1.5,True,0.3128,0.3399,book,0.3338
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,2.5,False,0.1017,0.1418,book,0.1327
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,3.5,False,0.0266,0.0592,book,0.0518
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ast,5.5,False,0.0241,0.0514,book,0.0452
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,0.5,False,0.6779,0.6691,book,0.6711
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,1.5,True,0.3128,0.3417,book,0.3352
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,2.5,False,0.1017,0.1463,book,0.1362
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,fg3m,3.5,False,0.0266,0.0607,book,0.053
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,stl,0.5,False,0.4961,,model only,0.4961
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,stl,1.5,False,0.1644,,model only,0.1644
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,blk,0.5,False,0.3565,,model only,0.3565
 401910193,PHX @ DAL,DAL,1630583,Santi Aldama,blk,1.5,False,0.0767,,model only,0.0767
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,11.5,False,0.7756,0.7734,est,0.7739
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,12.5,False,0.7205,0.718,est,0.7186
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,13.5,False,0.6633,0.6606,est,0.6612
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,14.5,False,0.602,0.599,est,0.5997
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,15.5,False,0.5409,0.5379,est,0.5385
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,16.5,True,0.4783,0.4753,book,0.476
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,17.5,False,0.4231,0.4202,est,0.4208
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,18.5,False,0.3698,0.367,est,0.3676
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,19.5,False,0.3197,0.3171,est,0.3177
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,20.5,False,0.2723,0.2699,est,0.2704
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,21.5,False,0.2338,0.2317,est,0.2322
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,9.5,False,0.8005,0.7801,est,0.7847
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,10.5,False,0.7438,0.7196,est,0.7251
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,11.5,False,0.6797,0.6522,est,0.6584
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,12.5,False,0.6163,0.5867,est,0.5934
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,13.5,True,0.5499,0.5192,book,0.5261
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,14.5,False,0.4846,0.4538,est,0.4607
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,15.5,False,0.4219,0.3921,est,0.3988
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,16.5,False,0.363,0.3349,est,0.3412
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,17.5,False,0.3102,0.2844,est,0.2903
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,7.5,False,0.7621,0.7817,est,0.7772
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,8.5,False,0.689,0.7123,est,0.707
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,9.5,False,0.616,0.6419,est,0.6361
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,10.5,False,0.54,0.5675,est,0.5613
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,11.5,True,0.4639,0.4917,book,0.4854
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,12.5,False,0.3947,0.4215,est,0.4155
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,13.5,False,0.3329,0.358,est,0.3524
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,14.5,False,0.2777,0.3005,est,0.2954
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,15.5,False,0.2301,0.2504,est,0.2458
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,3.5,False,0.8636,0.8562,est,0.8579
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,4.5,False,0.7678,0.7566,est,0.7592
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,5.5,False,0.6557,0.6417,est,0.6448
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,6.5,True,0.5296,0.5142,book,0.5177
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,7.5,False,0.4137,0.3989,est,0.4022
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,8.5,False,0.3074,0.2945,est,0.2974
-401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,9.5,False,0.2196,0.2093,est,0.2116
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,11.5,False,0.7756,0.7758,est,0.7758
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,12.5,False,0.7205,0.7208,est,0.7207
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,13.5,False,0.6633,0.6636,est,0.6635
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,14.5,False,0.602,0.6023,est,0.6022
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,15.5,False,0.5409,0.5412,est,0.5412
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,16.5,True,0.4783,0.4787,book,0.4786
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,17.5,False,0.4231,0.4235,est,0.4234
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,18.5,False,0.3698,0.3702,est,0.3701
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,19.5,False,0.3197,0.3201,est,0.32
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,20.5,False,0.2723,0.2725,est,0.2725
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pra,21.5,False,0.2338,0.2341,est,0.234
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,9.5,False,0.8005,0.7826,est,0.7867
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,10.5,False,0.7438,0.7226,est,0.7274
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,11.5,False,0.6797,0.6555,est,0.661
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,12.5,False,0.6163,0.5903,est,0.5962
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,13.5,True,0.5499,0.5229,book,0.529
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,14.5,False,0.4846,0.4575,est,0.4636
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,15.5,False,0.4219,0.3956,est,0.4016
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,16.5,False,0.363,0.3382,est,0.3438
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pr,17.5,False,0.3102,0.2875,est,0.2926
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,7.5,False,0.7621,0.783,est,0.7783
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,8.5,False,0.689,0.7139,est,0.7083
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,9.5,False,0.616,0.6438,est,0.6375
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,10.5,False,0.54,0.5694,est,0.5628
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,11.5,True,0.4639,0.4937,book,0.487
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,12.5,False,0.3947,0.4235,est,0.417
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,13.5,False,0.3329,0.3599,est,0.3538
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,14.5,False,0.2777,0.3022,est,0.2967
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,pa,15.5,False,0.2301,0.2519,est,0.247
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,3.5,False,0.8636,0.8547,est,0.8568
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,4.5,False,0.7678,0.7544,est,0.7574
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,5.5,False,0.6557,0.6389,est,0.6427
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,6.5,True,0.5296,0.5112,book,0.5153
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,7.5,False,0.4137,0.396,est,0.4
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,8.5,False,0.3074,0.292,est,0.2955
+401910193,PHX @ DAL,DAL,1630583,Santi Aldama,ra,9.5,False,0.2196,0.2073,est,0.2101
 401910193,PHX @ DAL,DAL,1631108,Max Christie,pts,4.5,False,0.8262,,model only,0.8262
 401910193,PHX @ DAL,DAL,1631108,Max Christie,pts,5.5,False,0.743,,model only,0.743
 401910193,PHX @ DAL,DAL,1631108,Max Christie,pts,6.5,False,0.6569,,model only,0.6569
@@ -6716,22 +6711,22 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,904896372,Walter Clayton Jr.,ra,6.5,False,0.2602,,model only,0.2602
 401910193,PHX @ DAL,DAL,904896372,Walter Clayton Jr.,ra,7.5,False,0.1725,,model only,0.1725
 401910193,PHX @ DAL,DAL,904896372,Walter Clayton Jr.,ra,8.5,False,0.1102,,model only,0.1102
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,26.5,False,0.5776,0.6279,est,0.6165
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,27.5,False,0.5403,0.5919,est,0.5803
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,28.5,False,0.5037,0.556,est,0.5442
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,29.5,False,0.4667,0.5192,est,0.5074
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,30.5,True,0.4321,0.4842,book,0.4724
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,31.5,False,0.401,0.4524,est,0.4408
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,32.5,False,0.3695,0.4196,est,0.4083
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,33.5,False,0.3403,0.3889,est,0.3779
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,34.5,False,0.3113,0.358,est,0.3474
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,3.5,False,0.9148,0.8731,book,0.8825
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,4.5,False,0.8356,0.7938,book,0.8033
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,5.5,False,0.7227,0.6827,book,0.6917
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,6.5,True,0.5936,0.5547,book,0.5635
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,7.5,False,0.4611,0.4267,book,0.4345
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,8.5,False,0.3395,0.3115,book,0.3178
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,9.5,False,0.2428,0.2153,book,0.2215
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,26.5,False,0.5776,0.6289,est,0.6173
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,27.5,False,0.5403,0.593,est,0.5811
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,28.5,False,0.5037,0.5571,est,0.545
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,29.5,False,0.4667,0.5203,est,0.5082
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,30.5,True,0.4321,0.4853,book,0.4733
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,31.5,False,0.401,0.4535,est,0.4416
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,32.5,False,0.3695,0.4207,est,0.4091
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,33.5,False,0.3403,0.39,est,0.3787
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pts,34.5,False,0.3113,0.359,est,0.3482
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,3.5,False,0.9148,0.8776,book,0.886
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,4.5,False,0.8356,0.7965,book,0.8053
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,5.5,False,0.7227,0.6854,book,0.6938
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,6.5,True,0.5936,0.5554,book,0.564
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,7.5,False,0.4611,0.4248,book,0.433
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,8.5,False,0.3395,0.3074,book,0.3146
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,reb,9.5,False,0.2428,0.2129,book,0.2196
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ast,5.5,False,0.7757,0.8233,book,0.8125
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ast,6.5,False,0.6655,0.7319,book,0.7169
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ast,7.5,False,0.5503,0.6178,book,0.6025
@@ -6739,45 +6734,45 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ast,9.5,False,0.319,0.3709,book,0.3592
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ast,10.5,False,0.2251,0.2618,book,0.2535
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ast,11.5,False,0.1545,0.1747,book,0.1701
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,0.5,False,0.807,0.8029,book,0.8038
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,1.5,True,0.4982,0.5386,book,0.5295
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,2.5,False,0.241,0.2995,book,0.2863
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,3.5,False,0.0962,0.1479,book,0.1362
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,stl,0.5,False,0.8134,0.7723,book,0.7816
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,stl,1.5,True,0.518,0.4684,book,0.4796
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,stl,2.5,False,0.269,0.2348,book,0.2425
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,0.5,False,0.807,0.81,book,0.8093
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,1.5,True,0.4982,0.5411,book,0.5314
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,2.5,False,0.241,0.3034,book,0.2893
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,fg3m,3.5,False,0.0962,0.1488,book,0.1369
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,stl,0.5,False,0.8134,0.7683,book,0.7785
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,stl,1.5,True,0.518,0.4661,book,0.4778
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,stl,2.5,False,0.269,0.2291,book,0.2381
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,blk,0.5,False,0.6604,0.5972,book,0.6115
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,blk,1.5,False,0.3048,0.2618,book,0.2715
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,blk,2.5,False,0.1071,0.0974,book,0.0996
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,41.5,False,0.5881,0.6452,est,0.6323
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,42.5,False,0.5568,0.6154,est,0.6022
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,43.5,False,0.5242,0.5839,est,0.5704
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,44.5,False,0.4937,0.5539,est,0.5403
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,45.5,False,0.4648,0.5251,est,0.5115
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,46.5,True,0.4316,0.4916,book,0.478
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,47.5,False,0.4061,0.4655,est,0.4521
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,48.5,False,0.3777,0.436,est,0.4228
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,49.5,False,0.3501,0.4069,est,0.394
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,50.5,False,0.3241,0.3791,est,0.3667
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,51.5,False,0.2992,0.3522,est,0.3402
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,33.5,False,0.5885,0.6304,est,0.621
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,34.5,False,0.5544,0.5974,est,0.5877
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,35.5,False,0.5211,0.5648,est,0.5549
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,36.5,False,0.4885,0.5324,est,0.5225
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,37.5,True,0.454,0.4979,book,0.488
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,38.5,False,0.4219,0.4653,est,0.4555
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,39.5,False,0.3923,0.435,est,0.4254
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,40.5,False,0.3648,0.4065,est,0.397
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,41.5,False,0.3356,0.376,est,0.3668
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,34.5,False,0.5767,0.6484,est,0.6322
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,35.5,False,0.5425,0.6161,est,0.5995
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,36.5,False,0.5083,0.5832,est,0.5663
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,37.5,False,0.4761,0.5516,est,0.5345
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,38.5,True,0.4437,0.5192,book,0.5021
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,39.5,False,0.4144,0.4892,est,0.4723
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,40.5,False,0.3838,0.4574,est,0.4408
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,41.5,False,0.3532,0.425,est,0.4088
-401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,42.5,False,0.3273,0.3971,est,0.3813
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,41.5,False,0.5881,0.6443,est,0.6316
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,42.5,False,0.5568,0.6145,est,0.6014
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,43.5,False,0.5242,0.5829,est,0.5696
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,44.5,False,0.4937,0.5529,est,0.5395
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,45.5,False,0.4648,0.5241,est,0.5107
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,46.5,True,0.4316,0.4906,book,0.4773
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,47.5,False,0.4061,0.4645,est,0.4513
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,48.5,False,0.3777,0.435,est,0.4221
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,49.5,False,0.3501,0.4059,est,0.3933
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,50.5,False,0.3241,0.3782,est,0.3659
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pra,51.5,False,0.2992,0.3513,est,0.3395
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,33.5,False,0.5885,0.6314,est,0.6217
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,34.5,False,0.5544,0.5984,est,0.5885
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,35.5,False,0.5211,0.5658,est,0.5557
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,36.5,False,0.4885,0.5334,est,0.5233
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,37.5,True,0.454,0.4989,book,0.4888
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,38.5,False,0.4219,0.4663,est,0.4563
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,39.5,False,0.3923,0.436,est,0.4261
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,40.5,False,0.3648,0.4074,est,0.3978
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pr,41.5,False,0.3356,0.3769,est,0.3676
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,35.5,False,0.5425,0.6103,est,0.595
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,36.5,False,0.5083,0.5772,est,0.5617
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,37.5,False,0.4761,0.5455,est,0.5298
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,38.5,False,0.4437,0.5131,est,0.4974
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,39.5,True,0.4144,0.4831,book,0.4676
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,40.5,False,0.3838,0.4513,est,0.4361
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,41.5,False,0.3532,0.419,est,0.4042
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,42.5,False,0.3273,0.3912,est,0.3768
+401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,pa,43.5,False,0.3016,0.3632,est,0.3493
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ra,12.5,False,0.7318,0.7515,est,0.7471
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ra,13.5,False,0.6518,0.6748,est,0.6696
 401910193,PHX @ DAL,DAL,1642843,Cooper Flagg,ra,14.5,False,0.5685,0.5935,est,0.5878
@@ -6801,18 +6796,18 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,reb,8.5,False,0.5055,0.396,book,0.4207
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,reb,9.5,False,0.3953,0.293,book,0.3161
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,reb,10.5,False,0.2985,0.2072,book,0.2278
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,0.5,False,0.8894,0.8966,est,0.895
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,1.5,False,0.6596,0.6764,est,0.6727
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,2.5,True,0.4112,0.4297,book,0.4255
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,3.5,False,0.2175,0.2403,book,0.2351
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,4.5,False,0.1035,0.1214,book,0.1174
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,5.5,False,0.0439,0.0599,book,0.0563
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,0.5,False,0.8894,0.8996,est,0.8973
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,1.5,False,0.6596,0.6835,est,0.6781
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,2.5,True,0.4112,0.4377,book,0.4317
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,3.5,False,0.2175,0.2434,book,0.2375
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,4.5,False,0.1035,0.123,book,0.1186
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ast,5.5,False,0.0439,0.0607,book,0.0569
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,fg3m,0.5,False,0.2919,,model only,0.2919
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,fg3m,1.5,False,0.0502,,model only,0.0502
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,fg3m,2.5,False,0.0055,,model only,0.0055
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,stl,0.5,False,0.6389,0.6771,book,0.6685
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,stl,1.5,False,0.2861,0.3436,book,0.3306
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,stl,2.5,False,0.0996,0.1429,book,0.1331
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,stl,0.5,False,0.6389,0.6785,book,0.6696
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,stl,1.5,False,0.2861,0.3423,book,0.3296
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,stl,2.5,False,0.0996,0.1397,book,0.1306
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,blk,0.5,False,0.7526,0.6728,book,0.6908
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,blk,1.5,True,0.4238,0.3417,book,0.3602
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,blk,2.5,False,0.1868,0.1418,book,0.152
@@ -6827,15 +6822,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pra,25.5,False,0.4297,0.3748,est,0.3872
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pra,26.5,False,0.3839,0.3314,est,0.3433
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pra,27.5,False,0.3401,0.2908,est,0.3019
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,16.5,False,0.7708,0.72,est,0.7315
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,17.5,False,0.7239,0.6671,est,0.6799
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,18.5,False,0.6727,0.6111,est,0.625
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,19.5,False,0.6185,0.5534,est,0.5681
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,20.5,True,0.5626,0.4958,book,0.5109
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,21.5,False,0.5095,0.4426,est,0.4577
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,22.5,False,0.4577,0.3922,est,0.407
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,23.5,False,0.4066,0.3438,est,0.358
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,24.5,False,0.3604,0.3011,est,0.3145
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,16.5,False,0.7708,0.7166,est,0.7289
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,17.5,False,0.7239,0.6634,est,0.677
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,18.5,False,0.6727,0.6071,est,0.622
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,19.5,False,0.6185,0.5493,est,0.5649
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,20.5,True,0.5626,0.4916,book,0.5076
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,21.5,False,0.5095,0.4385,est,0.4545
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,22.5,False,0.4577,0.3882,est,0.4039
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,23.5,False,0.4066,0.34,est,0.3551
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pr,24.5,False,0.3604,0.2975,est,0.3117
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pa,10.5,False,0.7909,0.7806,est,0.7829
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pa,11.5,False,0.7347,0.7225,est,0.7253
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pa,12.5,False,0.6723,0.6586,est,0.6617
@@ -6845,13 +6840,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pa,16.5,False,0.4215,0.4066,est,0.41
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pa,17.5,False,0.3672,0.353,est,0.3562
 401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,pa,18.5,False,0.317,0.3038,est,0.3068
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,6.5,False,0.8817,0.8396,est,0.8491
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,7.5,False,0.8112,0.751,est,0.7646
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,8.5,False,0.7295,0.6543,est,0.6713
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,9.5,True,0.6349,0.5497,book,0.569
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,10.5,False,0.5386,0.4504,est,0.4703
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,11.5,False,0.441,0.3564,est,0.3755
-401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,12.5,False,0.3492,0.2736,est,0.2907
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,7.5,False,0.8112,0.7509,est,0.7645
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,8.5,False,0.7295,0.6542,est,0.6712
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,9.5,False,0.6349,0.5496,est,0.5689
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,10.5,True,0.5386,0.4503,book,0.4703
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,11.5,False,0.441,0.3563,est,0.3754
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,12.5,False,0.3492,0.2735,est,0.2907
+401910193,PHX @ DAL,DAL,1629655,Daniel Gafford,ra,13.5,False,0.2698,0.2059,est,0.2203
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pts,7.5,False,0.7238,0.7759,book,0.7641
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pts,8.5,False,0.6462,0.7348,est,0.7148
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pts,9.5,False,0.563,0.6505,book,0.6307
@@ -6861,47 +6856,47 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pts,13.5,False,0.2834,0.375,est,0.3543
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pts,14.5,False,0.2289,0.3179,book,0.2978
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pts,15.5,False,0.1837,0.2545,est,0.2385
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,4.5,False,0.7445,0.8029,book,0.7897
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,5.5,False,0.6139,0.7038,book,0.6835
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,6.5,False,0.4747,0.5884,book,0.5627
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,7.5,True,0.3517,0.465,book,0.4394
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,8.5,False,0.2489,0.354,book,0.3303
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,9.5,False,0.1651,0.2547,book,0.2345
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,10.5,False,0.1059,0.1767,book,0.1607
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,0.5,False,0.8913,0.8952,est,0.8943
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,1.5,False,0.665,0.674,est,0.672
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,2.5,True,0.4188,0.4287,book,0.4265
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,3.5,False,0.2325,0.236,book,0.2352
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,4.5,False,0.1086,0.1183,book,0.1161
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,5.5,False,0.0485,0.057,book,0.0551
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,fg3m,0.5,False,0.2692,0.3994,book,0.37
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,fg3m,1.5,False,0.0385,0.1214,book,0.1027
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,4.5,False,0.7445,0.7969,book,0.7851
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,5.5,False,0.6139,0.6956,book,0.6771
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,6.5,False,0.4747,0.5806,book,0.5567
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,7.5,True,0.3517,0.4638,book,0.4385
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,8.5,False,0.2489,0.35,book,0.3272
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,9.5,False,0.1651,0.2533,book,0.2334
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,reb,10.5,False,0.1059,0.1787,book,0.1622
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,0.5,False,0.8913,0.8948,est,0.894
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,1.5,False,0.665,0.6731,est,0.6713
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,2.5,True,0.4188,0.4277,book,0.4257
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,3.5,False,0.2325,0.2354,book,0.2348
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,4.5,False,0.1086,0.114,book,0.1128
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,ast,5.5,False,0.0485,0.0577,book,0.0556
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,fg3m,0.5,False,0.2692,0.396,book,0.3673
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,fg3m,1.5,False,0.0385,0.1154,book,0.098
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,fg3m,2.5,False,0.0038,0.0389,book,0.031
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,stl,0.5,False,0.5702,0.6496,book,0.6316
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,stl,1.5,False,0.2226,0.3084,book,0.289
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,stl,2.5,False,0.0659,0.123,book,0.1101
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,blk,0.5,False,0.3996,,model only,0.3996
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,blk,1.5,False,0.0919,,model only,0.0919
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,16.5,False,0.6627,0.7674,est,0.7438
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,17.5,False,0.6051,0.7202,est,0.6942
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,18.5,False,0.5498,0.6723,est,0.6446
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,19.5,False,0.495,0.6222,est,0.5934
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,20.5,False,0.4397,0.5686,est,0.5394
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,21.5,True,0.3842,0.5117,book,0.4829
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,22.5,False,0.3321,0.4551,est,0.4273
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,23.5,False,0.2848,0.4008,est,0.3746
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,24.5,False,0.2453,0.3531,est,0.3288
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,25.5,False,0.2089,0.3073,est,0.2851
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,26.5,False,0.1772,0.2657,est,0.2457
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,15.5,False,0.5898,0.7122,est,0.6845
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,16.5,False,0.529,0.6591,est,0.6297
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,17.5,False,0.4695,0.6038,est,0.5734
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,18.5,False,0.4102,0.5449,est,0.5144
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,19.5,True,0.3548,0.4863,book,0.4566
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,20.5,False,0.3019,0.4267,est,0.3985
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,21.5,False,0.2563,0.3723,est,0.3461
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,22.5,False,0.216,0.3216,est,0.2978
-401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,23.5,False,0.1806,0.275,est,0.2537
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,16.5,False,0.6627,0.7604,est,0.7383
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,17.5,False,0.6051,0.7123,est,0.6881
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,18.5,False,0.5498,0.6636,est,0.6378
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,19.5,False,0.495,0.6129,est,0.5863
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,20.5,False,0.4397,0.5589,est,0.532
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,21.5,True,0.3842,0.5019,book,0.4753
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,22.5,False,0.3321,0.4453,est,0.4197
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,23.5,False,0.2848,0.3914,est,0.3673
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,24.5,False,0.2453,0.3442,est,0.3219
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,25.5,False,0.2089,0.299,est,0.2787
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pra,26.5,False,0.1772,0.2581,est,0.2398
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,15.5,False,0.5898,0.7105,est,0.6832
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,16.5,False,0.529,0.6573,est,0.6283
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,17.5,False,0.4695,0.6017,est,0.5719
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,18.5,False,0.4102,0.5428,est,0.5128
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,19.5,True,0.3548,0.4842,book,0.455
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,20.5,False,0.3019,0.4247,est,0.3969
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,21.5,False,0.2563,0.3703,est,0.3446
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,22.5,False,0.216,0.3198,est,0.2963
+401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pr,23.5,False,0.1806,0.2733,est,0.2524
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pa,10.5,False,0.6601,0.7441,est,0.7251
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pa,11.5,False,0.5859,0.6794,est,0.6583
 401910193,PHX @ DAL,DAL,1642358,Morez Johnson Jr.,pa,12.5,False,0.5158,0.6146,est,0.5923
@@ -7001,13 +6996,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,reb,4.5,False,0.3896,0.3878,book,0.3882
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,reb,5.5,False,0.2474,0.2479,book,0.2478
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,reb,6.5,False,0.1451,0.1495,book,0.1485
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,0.5,False,0.9131,0.9474,est,0.9396
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,1.5,False,0.7136,0.8101,est,0.7883
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,2.5,False,0.4773,0.6043,book,0.5756
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,3.5,True,0.2789,0.3985,book,0.3715
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,4.5,False,0.1445,0.2313,book,0.2117
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,5.5,False,0.0669,0.1263,book,0.1129
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,6.5,False,0.0281,0.0668,book,0.0581
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,0.5,False,0.9131,0.9447,est,0.9375
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,1.5,False,0.7136,0.8018,est,0.7818
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,2.5,True,0.4773,0.5972,book,0.5701
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,3.5,False,0.2789,0.3977,book,0.3709
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,4.5,False,0.1445,0.2372,book,0.2162
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ast,5.5,False,0.0669,0.128,book,0.1142
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,fg3m,0.5,False,0.7343,0.7403,book,0.7389
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,fg3m,1.5,True,0.3493,0.4317,book,0.4131
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,fg3m,2.5,False,0.1094,0.2023,book,0.1813
@@ -7028,24 +7022,24 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pra,18.5,False,0.3046,0.3272,est,0.3221
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pra,19.5,False,0.2533,0.2736,est,0.2691
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pra,20.5,False,0.2072,0.2249,est,0.2209
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,8.5,False,0.8103,0.8046,est,0.8059
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,8.5,False,0.8103,0.8053,est,0.8064
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,9.5,False,0.7439,0.7015,book,0.7111
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,10.5,False,0.6678,0.6597,est,0.6616
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,11.5,False,0.5928,0.584,est,0.586
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,12.5,True,0.5159,0.5068,book,0.5089
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,13.5,False,0.4422,0.4333,est,0.4353
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,14.5,False,0.3728,0.3799,book,0.3783
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,15.5,False,0.31,0.3023,est,0.304
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,16.5,False,0.2527,0.2459,est,0.2474
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,7.5,False,0.7984,0.8209,est,0.8159
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,8.5,False,0.7193,0.7479,est,0.7414
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,9.5,False,0.6383,0.6581,book,0.6536
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,10.5,False,0.5606,0.5963,est,0.5882
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,11.5,True,0.4808,0.5173,book,0.509
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,12.5,False,0.4031,0.4387,est,0.4306
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,13.5,False,0.3322,0.3653,est,0.3578
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,14.5,False,0.2706,0.3245,book,0.3123
-401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,15.5,False,0.2178,0.2437,est,0.2378
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,10.5,False,0.6678,0.6606,est,0.6623
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,11.5,False,0.5928,0.5849,est,0.5867
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,12.5,True,0.5159,0.5078,book,0.5096
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,13.5,False,0.4422,0.4343,est,0.4361
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,14.5,False,0.3728,0.3815,book,0.3795
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,15.5,False,0.31,0.3031,est,0.3047
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pr,16.5,False,0.2527,0.2466,est,0.248
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,7.5,False,0.7984,0.8193,est,0.8146
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,8.5,False,0.7193,0.7458,est,0.7398
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,9.5,False,0.6383,0.6564,book,0.6523
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,10.5,False,0.5606,0.5936,est,0.5861
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,11.5,True,0.4808,0.5145,book,0.5069
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,12.5,False,0.4031,0.4359,est,0.4285
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,13.5,False,0.3322,0.3627,est,0.3558
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,14.5,False,0.2706,0.3256,book,0.3132
+401910193,PHX @ DAL,DAL,1628997,Caleb Martin,pa,15.5,False,0.2178,0.2416,est,0.2362
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ra,4.5,False,0.7563,0.8086,est,0.7968
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ra,5.5,False,0.6273,0.6961,est,0.6805
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ra,6.5,False,0.4937,0.5703,est,0.553
@@ -7053,27 +7047,27 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ra,8.5,False,0.2613,0.325,est,0.3106
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ra,9.5,False,0.179,0.2288,est,0.2176
 401910193,PHX @ DAL,DAL,1628997,Caleb Martin,ra,10.5,False,0.1161,0.1516,est,0.1436
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,8.5,False,0.7224,0.764,est,0.7546
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,9.5,False,0.6505,0.6735,book,0.6683
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,10.5,False,0.5754,0.6278,est,0.6159
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,11.5,False,0.4998,0.5468,book,0.5362
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,12.5,True,0.4268,0.4809,book,0.4687
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,13.5,False,0.3614,0.4132,est,0.4015
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,14.5,False,0.3001,0.354,book,0.3418
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,15.5,False,0.2479,0.2909,est,0.2812
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,16.5,False,0.2025,0.2401,est,0.2316
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,1.5,False,0.947,0.9272,est,0.9317
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,2.5,False,0.8539,0.7888,book,0.8035
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,3.5,False,0.7134,0.6379,book,0.655
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,4.5,True,0.5528,0.4685,book,0.4876
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,5.5,False,0.4005,0.3212,book,0.3391
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,6.5,False,0.2669,0.2027,book,0.2172
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,8.5,False,0.7224,0.7592,est,0.7508
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,9.5,False,0.6505,0.666,book,0.6625
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,10.5,False,0.5754,0.6215,est,0.6111
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,11.5,False,0.4998,0.5386,book,0.5298
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,12.5,True,0.4268,0.4742,book,0.4635
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,13.5,False,0.3614,0.4067,est,0.3964
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,14.5,False,0.3001,0.3461,book,0.3357
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,15.5,False,0.2479,0.2854,est,0.2769
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pts,16.5,False,0.2025,0.2353,est,0.2279
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,1.5,False,0.947,0.9275,est,0.9319
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,2.5,False,0.8539,0.785,book,0.8006
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,3.5,False,0.7134,0.635,book,0.6527
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,4.5,True,0.5528,0.4696,book,0.4884
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,5.5,False,0.4005,0.3223,book,0.34
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,6.5,False,0.2669,0.1993,book,0.2146
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,reb,7.5,False,0.1675,0.1214,book,0.1318
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,0.5,False,0.7445,0.7039,est,0.7131
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,1.5,True,0.4075,0.3595,book,0.3704
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,2.5,False,0.179,0.1498,book,0.1564
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,3.5,False,0.0651,0.0607,book,0.0617
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,4.5,False,0.0191,0.0312,book,0.0285
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,0.5,False,0.7445,0.7077,est,0.716
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,1.5,True,0.4075,0.3637,book,0.3736
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,2.5,False,0.179,0.1537,book,0.1594
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,3.5,False,0.0651,0.0631,book,0.0636
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ast,4.5,False,0.0191,0.0159,est,0.0166
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,fg3m,0.5,False,0.7229,0.7357,book,0.7328
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,fg3m,1.5,True,0.3622,0.4267,book,0.4121
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,fg3m,2.5,False,0.1274,0.1943,book,0.1792
@@ -7084,35 +7078,35 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,blk,0.5,False,0.5965,0.6621,book,0.6473
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,blk,1.5,False,0.2449,0.3279,book,0.3091
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,blk,2.5,False,0.0754,0.1345,book,0.1211
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,13.5,False,0.7711,0.7757,est,0.7746
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,14.5,False,0.7156,0.6962,book,0.7006
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,15.5,False,0.6551,0.6609,est,0.6596
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,16.5,False,0.5926,0.5989,est,0.5975
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,17.5,False,0.5313,0.5378,est,0.5363
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,18.5,True,0.4722,0.4787,book,0.4772
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,19.5,False,0.4139,0.4229,book,0.4209
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,20.5,False,0.3604,0.3664,est,0.3651
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,21.5,False,0.3111,0.3167,est,0.3155
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,22.5,False,0.2634,0.2684,est,0.2673
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,23.5,False,0.2237,0.2282,est,0.2272
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,12.5,False,0.7568,0.7631,est,0.7617
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,13.5,False,0.6979,0.7051,est,0.7035
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,14.5,False,0.6362,0.6441,est,0.6423
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,15.5,False,0.5721,0.5805,est,0.5786
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,16.5,True,0.5078,0.5164,book,0.5145
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,17.5,False,0.4458,0.4543,est,0.4524
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,18.5,False,0.3872,0.3953,est,0.3935
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,19.5,False,0.3314,0.3391,est,0.3374
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,20.5,False,0.2827,0.2897,est,0.2881
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,9.5,False,0.7411,0.7454,book,0.7444
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,10.5,False,0.6728,0.7091,est,0.7009
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,11.5,False,0.6039,0.6438,est,0.6348
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,12.5,False,0.5315,0.5735,est,0.564
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,13.5,True,0.4604,0.5029,book,0.4933
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,14.5,False,0.392,0.4408,book,0.4298
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,15.5,False,0.3331,0.3719,est,0.3631
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,16.5,False,0.2789,0.3144,est,0.3064
-401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,17.5,False,0.2289,0.2603,est,0.2532
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,12.5,False,0.8208,0.8179,est,0.8185
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,13.5,False,0.7711,0.7677,est,0.7685
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,14.5,False,0.7156,0.7117,est,0.7126
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,15.5,False,0.6551,0.6507,est,0.6517
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,16.5,False,0.5926,0.588,est,0.589
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,17.5,True,0.5313,0.5265,book,0.5276
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,18.5,False,0.4722,0.4674,est,0.4685
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,19.5,False,0.4139,0.4092,est,0.4103
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,20.5,False,0.3604,0.356,est,0.357
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,21.5,False,0.3111,0.307,est,0.3079
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pra,22.5,False,0.2634,0.2596,est,0.2605
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,12.5,False,0.7568,0.7617,est,0.7606
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,13.5,False,0.6979,0.7035,est,0.7023
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,14.5,False,0.6362,0.6423,est,0.6409
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,15.5,False,0.5721,0.5786,est,0.5771
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,16.5,True,0.5078,0.5145,book,0.513
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,17.5,False,0.4458,0.4524,est,0.4509
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,18.5,False,0.3872,0.3935,est,0.3921
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,19.5,False,0.3314,0.3374,est,0.3361
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pr,20.5,False,0.2827,0.2881,est,0.2869
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,9.5,False,0.7411,0.7399,book,0.7402
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,10.5,False,0.6728,0.7015,est,0.695
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,11.5,False,0.6039,0.6353,est,0.6282
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,12.5,False,0.5315,0.5645,est,0.557
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,13.5,True,0.4604,0.4937,book,0.4862
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,14.5,False,0.392,0.4287,book,0.4204
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,15.5,False,0.3331,0.3633,est,0.3565
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,16.5,False,0.2789,0.3065,est,0.3003
+401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,pa,17.5,False,0.2289,0.2533,est,0.2478
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ra,2.5,False,0.9343,0.9077,est,0.9137
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ra,3.5,False,0.8559,0.8042,est,0.8159
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ra,4.5,False,0.7409,0.6641,est,0.6815
@@ -7120,68 +7114,68 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ra,6.5,False,0.4657,0.376,est,0.3963
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ra,7.5,False,0.3382,0.2611,est,0.2785
 401910193,PHX @ DAL,DAL,905211175,Zaccharie Risacher,ra,8.5,False,0.2342,0.1746,est,0.1881
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,25.5,False,0.5991,0.6248,est,0.619
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,26.5,False,0.5627,0.589,est,0.5831
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,27.5,False,0.5261,0.5529,est,0.5469
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,28.5,False,0.4886,0.5155,est,0.5094
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,29.5,True,0.453,0.4798,book,0.4737
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,30.5,False,0.4203,0.4468,est,0.4408
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,31.5,False,0.3884,0.4143,est,0.4085
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,32.5,False,0.3548,0.3799,est,0.3742
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,33.5,False,0.3235,0.3476,est,0.3422
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,0.5,False,0.9701,0.9687,est,0.969
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,1.5,False,0.8669,0.8613,est,0.8626
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,2.5,False,0.6898,0.6683,book,0.6732
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,3.5,True,0.4905,0.4787,book,0.4814
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,4.5,False,0.3083,0.3044,book,0.3053
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,5.5,False,0.177,0.1797,book,0.1791
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,6.5,False,0.0904,0.1027,book,0.0999
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,1.5,False,0.9677,0.9541,est,0.9572
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,2.5,False,0.905,0.8272,book,0.8448
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,3.5,False,0.7949,0.7066,book,0.7266
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,4.5,True,0.6477,0.5607,book,0.5804
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,5.5,False,0.4981,0.4154,book,0.4341
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,6.5,False,0.3607,0.2841,book,0.3014
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,7.5,False,0.2411,0.1811,book,0.1947
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,0.5,False,0.9057,0.8762,book,0.8829
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,1.5,False,0.6902,0.6899,book,0.69
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,2.5,True,0.4442,0.4627,book,0.4585
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,3.5,False,0.2409,0.2655,book,0.2599
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,4.5,False,0.1124,0.1385,book,0.1326
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,25.5,False,0.5991,0.6237,est,0.6182
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,26.5,False,0.5627,0.5879,est,0.5822
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,27.5,False,0.5261,0.5519,est,0.546
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,28.5,False,0.4886,0.5144,est,0.5086
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,29.5,True,0.453,0.4787,book,0.4729
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,30.5,False,0.4203,0.4457,est,0.4399
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,31.5,False,0.3884,0.4133,est,0.4077
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,32.5,False,0.3548,0.3789,est,0.3734
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pts,33.5,False,0.3235,0.3466,est,0.3414
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,0.5,False,0.9701,0.9684,est,0.9688
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,1.5,False,0.8669,0.8602,est,0.8617
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,2.5,False,0.6898,0.6597,book,0.6665
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,3.5,True,0.4905,0.4764,book,0.4796
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,4.5,False,0.3083,0.3025,book,0.3038
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,5.5,False,0.177,0.1777,book,0.1775
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,reb,6.5,False,0.0904,0.0994,book,0.0974
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,1.5,False,0.9677,0.9545,est,0.9575
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,2.5,False,0.905,0.8296,book,0.8467
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,3.5,False,0.7949,0.7094,book,0.7287
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,4.5,True,0.6477,0.563,book,0.5822
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,5.5,False,0.4981,0.4191,book,0.437
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,6.5,False,0.3607,0.2876,book,0.3041
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,ast,7.5,False,0.2411,0.1829,book,0.1961
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,0.5,False,0.9057,0.8723,book,0.8798
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,1.5,False,0.6902,0.6893,book,0.6895
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,2.5,True,0.4442,0.4593,book,0.4559
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,3.5,False,0.2409,0.2663,book,0.2606
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,fg3m,4.5,False,0.1124,0.1425,book,0.1357
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,stl,0.5,False,0.6116,0.621,book,0.6189
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,stl,1.5,False,0.2601,0.2798,book,0.2754
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,stl,2.5,False,0.0843,0.1087,book,0.1032
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,blk,0.5,False,0.2133,,model only,0.2133
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,blk,1.5,False,0.024,,model only,0.024
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,33.5,False,0.6411,0.6482,est,0.6466
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,34.5,False,0.6086,0.616,est,0.6143
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,35.5,False,0.574,0.5816,est,0.5799
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,36.5,False,0.5404,0.5481,est,0.5463
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,37.5,False,0.5082,0.5159,est,0.5142
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,38.5,True,0.4754,0.4831,book,0.4814
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,39.5,False,0.4434,0.451,est,0.4493
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,40.5,False,0.4117,0.4193,est,0.4176
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,41.5,False,0.3789,0.3862,est,0.3845
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,42.5,False,0.3481,0.3551,est,0.3535
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,43.5,False,0.3205,0.3273,est,0.3258
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,28.5,False,0.622,0.6505,est,0.644
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,29.5,False,0.5849,0.6145,est,0.6078
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,30.5,False,0.5495,0.5798,est,0.573
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,31.5,False,0.513,0.5437,est,0.5368
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,32.5,True,0.4799,0.5107,book,0.5037
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,33.5,False,0.4472,0.4778,est,0.4709
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,34.5,False,0.4143,0.4445,est,0.4376
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,35.5,False,0.38,0.4094,est,0.4027
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,36.5,False,0.3464,0.3748,est,0.3683
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,30.5,False,0.6208,0.6322,est,0.6296
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,31.5,False,0.5862,0.5979,est,0.5952
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,32.5,False,0.5543,0.5662,est,0.5635
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,33.5,False,0.5184,0.5304,est,0.5277
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,34.5,True,0.4827,0.4948,book,0.4921
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,35.5,False,0.4494,0.4614,est,0.4587
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,36.5,False,0.4173,0.4291,est,0.4264
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,37.5,False,0.3867,0.3982,est,0.3956
-401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,38.5,False,0.3564,0.3676,est,0.3651
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,32.5,False,0.6737,0.6792,est,0.678
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,33.5,False,0.6411,0.6469,est,0.6456
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,34.5,False,0.6086,0.6146,est,0.6133
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,35.5,False,0.574,0.5802,est,0.5788
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,36.5,False,0.5404,0.5467,est,0.5453
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,37.5,True,0.5082,0.5145,book,0.5131
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,38.5,False,0.4754,0.4817,est,0.4803
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,39.5,False,0.4434,0.4497,est,0.4482
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,40.5,False,0.4117,0.4179,est,0.4165
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,41.5,False,0.3789,0.3848,est,0.3835
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pra,42.5,False,0.3481,0.3539,est,0.3525
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,28.5,False,0.622,0.6478,est,0.642
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,29.5,False,0.5849,0.6118,est,0.6057
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,30.5,False,0.5495,0.577,est,0.5708
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,31.5,False,0.513,0.5409,est,0.5346
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,32.5,True,0.4799,0.5078,book,0.5015
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,33.5,False,0.4472,0.4749,est,0.4686
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,34.5,False,0.4143,0.4416,est,0.4354
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,35.5,False,0.38,0.4066,est,0.4006
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pr,36.5,False,0.3464,0.3721,est,0.3662
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,30.5,False,0.6208,0.6311,est,0.6288
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,31.5,False,0.5862,0.5968,est,0.5944
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,32.5,False,0.5543,0.5651,est,0.5627
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,33.5,False,0.5184,0.5293,est,0.5269
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,34.5,True,0.4827,0.4937,book,0.4912
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,35.5,False,0.4494,0.4603,est,0.4578
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,36.5,False,0.4173,0.428,est,0.4256
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,37.5,False,0.3867,0.3972,est,0.3948
+401910193,PHX @ DAL,PHX,1626164,Devin Booker,pa,38.5,False,0.3564,0.3666,est,0.3643
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,ra,5.5,False,0.8754,0.8374,est,0.846
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,ra,6.5,False,0.7917,0.736,est,0.7486
 401910193,PHX @ DAL,PHX,1626164,Devin Booker,ra,7.5,False,0.6871,0.6169,est,0.6328
@@ -7262,13 +7256,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pts,18.5,False,0.3575,0.3716,est,0.3685
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pts,19.5,False,0.3105,0.3237,est,0.3208
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pts,20.5,False,0.2673,0.2794,est,0.2767
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,2.5,False,0.9123,0.8921,book,0.8967
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,3.5,False,0.8173,0.81,book,0.8117
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,4.5,False,0.6868,0.6956,book,0.6936
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,5.5,True,0.543,0.5592,book,0.5555
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,6.5,False,0.4008,0.4191,book,0.415
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,7.5,False,0.2779,0.2976,book,0.2931
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,8.5,False,0.1846,0.1976,book,0.1947
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,2.5,False,0.9123,0.8896,book,0.8947
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,3.5,False,0.8173,0.8048,book,0.8076
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,4.5,False,0.6868,0.6906,book,0.6897
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,5.5,True,0.543,0.5577,book,0.5544
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,6.5,False,0.4008,0.4172,book,0.4135
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,7.5,False,0.2779,0.2948,book,0.291
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,reb,8.5,False,0.1846,0.1963,book,0.1937
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,ast,0.5,False,0.9297,0.9046,est,0.9102
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,ast,1.5,False,0.755,0.6884,est,0.7035
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,ast,2.5,True,0.5301,0.4472,book,0.4659
@@ -7285,34 +7279,34 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,blk,0.5,False,0.3554,,model only,0.3554
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,blk,1.5,False,0.0782,,model only,0.0782
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,19.5,False,0.7503,0.7423,book,0.7441
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,20.5,False,0.7041,0.6999,est,0.7009
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,21.5,False,0.6579,0.6535,est,0.6545
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,22.5,False,0.6121,0.6074,est,0.6085
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,23.5,False,0.5632,0.5583,est,0.5594
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,24.5,True,0.5166,0.5117,book,0.5128
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,25.5,False,0.4693,0.4644,est,0.4655
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,26.5,False,0.4229,0.4181,est,0.4192
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,27.5,False,0.3777,0.373,est,0.3741
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,28.5,False,0.3373,0.3329,est,0.3339
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,29.5,False,0.2969,0.2921,book,0.2932
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,18.5,False,0.6755,0.6881,est,0.6852
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,19.5,False,0.6218,0.6353,est,0.6322
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,20.5,False,0.5711,0.5853,est,0.5821
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,21.5,False,0.523,0.5374,est,0.5342
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,22.5,True,0.474,0.4885,book,0.4852
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,23.5,False,0.4242,0.4384,est,0.4352
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,24.5,False,0.3777,0.3914,est,0.3883
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,25.5,False,0.333,0.346,est,0.343
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,26.5,False,0.2927,0.3048,est,0.3021
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,14.5,False,0.7298,0.7249,est,0.726
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,15.5,False,0.6764,0.6709,est,0.6721
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,16.5,False,0.6232,0.6174,est,0.6187
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,17.5,False,0.5686,0.5625,est,0.5639
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,18.5,True,0.514,0.5078,book,0.5092
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,19.5,False,0.4614,0.4552,est,0.4566
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,20.5,False,0.4092,0.4032,est,0.4046
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,21.5,False,0.3583,0.3526,est,0.3539
-401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,22.5,False,0.3143,0.309,est,0.3102
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,20.5,False,0.7041,0.6991,est,0.7002
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,21.5,False,0.6579,0.6526,est,0.6538
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,22.5,False,0.6121,0.6065,est,0.6077
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,23.5,False,0.5632,0.5574,est,0.5587
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,24.5,True,0.5166,0.5107,book,0.512
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,25.5,False,0.4693,0.4634,est,0.4647
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,26.5,False,0.4229,0.4171,est,0.4184
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,27.5,False,0.3777,0.3721,est,0.3733
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,28.5,False,0.3373,0.332,est,0.3332
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pra,29.5,False,0.2969,0.293,book,0.2939
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,18.5,False,0.6755,0.6908,est,0.6874
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,19.5,False,0.6218,0.6383,est,0.6345
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,20.5,False,0.5711,0.5884,est,0.5845
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,21.5,False,0.523,0.5406,est,0.5366
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,22.5,True,0.474,0.4917,book,0.4877
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,23.5,False,0.4242,0.4416,est,0.4377
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,24.5,False,0.3777,0.3944,est,0.3906
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,25.5,False,0.333,0.3489,est,0.3453
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pr,26.5,False,0.2927,0.3076,est,0.3042
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,14.5,False,0.7298,0.7233,est,0.7248
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,15.5,False,0.6764,0.6692,est,0.6708
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,16.5,False,0.6232,0.6156,est,0.6173
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,17.5,False,0.5686,0.5606,est,0.5624
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,18.5,True,0.514,0.5059,book,0.5077
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,19.5,False,0.4614,0.4533,est,0.4552
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,20.5,False,0.4092,0.4014,est,0.4032
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,21.5,False,0.3583,0.3508,est,0.3525
+401910193,PHX @ DAL,PHX,1628970,Miles Bridges,pa,22.5,False,0.3143,0.3074,est,0.3089
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,ra,5.5,False,0.8336,0.8159,est,0.8199
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,ra,6.5,False,0.741,0.7168,est,0.7223
 401910193,PHX @ DAL,PHX,1628970,Miles Bridges,ra,7.5,False,0.6292,0.6002,est,0.6067
@@ -7324,11 +7318,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,2.5,False,0.7867,,model only,0.7867
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,3.5,False,0.6595,,model only,0.6595
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,4.5,False,0.5243,,model only,0.5243
-401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,5.5,False,0.4045,0.3044,book,0.327
+401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,5.5,False,0.4045,0.3115,book,0.3325
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,6.5,False,0.2974,,model only,0.2974
-401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,7.5,False,0.2139,0.175,book,0.1838
+401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,7.5,False,0.2139,0.1777,book,0.1859
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,8.5,False,0.1477,,model only,0.1477
-401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,9.5,False,0.1001,0.0954,book,0.0965
+401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pts,9.5,False,0.1001,0.0963,book,0.0972
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,reb,1.5,False,0.8749,0.8874,est,0.8846
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,reb,2.5,False,0.7334,0.7517,book,0.7476
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,reb,3.5,False,0.5751,0.5996,book,0.5941
@@ -7353,12 +7347,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,6.5,False,0.7912,,model only,0.7912
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,7.5,False,0.7166,,model only,0.7166
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,8.5,False,0.6346,,model only,0.6346
-401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,9.5,False,0.5512,0.4853,book,0.5002
+401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,9.5,False,0.5512,0.4895,book,0.5035
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,10.5,False,0.4722,,model only,0.4722
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,11.5,False,0.3953,,model only,0.3953
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,12.5,False,0.3247,,model only,0.3247
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,13.5,False,0.2643,,model only,0.2643
-401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,14.5,False,0.2062,0.1865,book,0.191
+401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,14.5,False,0.2062,0.1854,book,0.1901
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pra,15.5,False,0.1628,,model only,0.1628
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pr,5.5,False,0.7999,,model only,0.7999
 401910193,PHX @ DAL,PHX,1642346,Ryan Dunn,pr,6.5,False,0.7173,,model only,0.7173
@@ -7447,47 +7441,47 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1642853,Rasheer Fleming,ra,4.5,False,0.2612,,model only,0.2612
 401910193,PHX @ DAL,PHX,1642853,Rasheer Fleming,ra,5.5,False,0.161,,model only,0.161
 401910193,PHX @ DAL,PHX,1642853,Rasheer Fleming,ra,6.5,False,0.0929,,model only,0.0929
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,3.5,False,0.8887,0.8663,est,0.8713
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,4.5,False,0.8144,0.7807,est,0.7883
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,5.5,False,0.7288,0.6302,book,0.6525
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,6.5,False,0.6359,0.5863,est,0.5975
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,7.5,True,0.5449,0.4927,book,0.5045
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,8.5,False,0.4562,0.405,est,0.4166
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,9.5,False,0.3731,0.3461,book,0.3522
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,10.5,False,0.3013,0.2592,est,0.2687
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,11.5,False,0.2386,0.2403,book,0.2399
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,1.5,False,0.8994,0.9044,est,0.9032
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,2.5,False,0.7739,0.7555,book,0.7597
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,3.5,False,0.6113,0.6145,book,0.6138
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,4.5,True,0.4555,0.4696,book,0.4664
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,5.5,False,0.3109,0.3338,book,0.3286
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,6.5,False,0.1997,0.2268,book,0.2207
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,7.5,False,0.1236,0.1456,book,0.1406
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,3.5,False,0.8887,0.8653,est,0.8706
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,4.5,False,0.8144,0.7793,est,0.7872
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,5.5,False,0.7288,0.6282,book,0.6509
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,6.5,False,0.6359,0.5843,est,0.5959
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,7.5,True,0.5449,0.4906,book,0.5029
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,8.5,False,0.4562,0.403,est,0.415
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,9.5,False,0.3731,0.3527,book,0.3573
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,10.5,False,0.3013,0.2575,est,0.2674
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pts,11.5,False,0.2386,0.2486,book,0.2463
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,1.5,False,0.8994,0.906,est,0.9045
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,2.5,False,0.7739,0.7596,book,0.7628
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,3.5,False,0.6113,0.6188,book,0.6171
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,4.5,True,0.4555,0.4742,book,0.47
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,5.5,False,0.3109,0.3398,book,0.3333
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,6.5,False,0.1997,0.2296,book,0.2228
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,reb,7.5,False,0.1236,0.1522,book,0.1457
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,ast,0.5,False,0.8887,,model only,0.8887
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,ast,1.5,False,0.6725,,model only,0.6725
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,ast,2.5,False,0.4439,,model only,0.4439
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,ast,3.5,False,0.2568,,model only,0.2568
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,ast,4.5,False,0.131,,model only,0.131
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,ast,5.5,False,0.0598,,model only,0.0598
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,0.5,False,0.763,0.7695,book,0.768
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,1.5,True,0.3996,0.5019,book,0.4788
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,2.5,False,0.1526,0.2757,book,0.2479
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,3.5,False,0.0439,0.141,book,0.1191
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,stl,0.5,False,0.6956,0.688,book,0.6897
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,0.5,False,0.763,0.7689,book,0.7676
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,1.5,True,0.3996,0.4999,book,0.4772
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,2.5,False,0.1526,0.2815,book,0.2524
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,fg3m,3.5,False,0.0439,0.1465,book,0.1233
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,stl,0.5,False,0.6956,0.6893,book,0.6907
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,stl,1.5,True,0.3639,0.3738,book,0.3716
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,stl,2.5,False,0.1555,0.169,book,0.166
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,stl,2.5,False,0.1555,0.1715,book,0.1679
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,blk,0.5,False,0.2097,,model only,0.2097
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,blk,1.5,False,0.0248,,model only,0.0248
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,10.5,False,0.7762,,model only,0.7762
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,11.5,False,0.7197,,model only,0.7197
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,12.5,False,0.6577,,model only,0.6577
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,13.5,False,0.5966,,model only,0.5966
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,14.5,False,0.5324,0.4696,book,0.4838
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,14.5,False,0.5324,0.4742,book,0.4873
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,15.5,False,0.4717,,model only,0.4717
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,16.5,False,0.4114,,model only,0.4114
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,17.5,False,0.3543,,model only,0.3543
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,18.5,False,0.3,,model only,0.3
-401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,19.5,False,0.2537,0.2396,book,0.2428
+401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,19.5,False,0.2537,0.2453,book,0.2472
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pra,20.5,False,0.2111,,model only,0.2111
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pr,7.5,False,0.837,0.8102,est,0.8163
 401910193,PHX @ DAL,PHX,1630692,Jordan Goodwin,pr,8.5,False,0.7797,0.7463,est,0.7539
@@ -7675,17 +7669,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,blk,0.5,False,0.6618,0.7009,book,0.6921
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,blk,1.5,False,0.3129,0.3753,book,0.3612
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,blk,2.5,False,0.118,0.1666,book,0.1556
-401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,9.5,False,0.7915,0.854,book,0.8399
+401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,9.5,False,0.7915,0.8511,book,0.8376
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,10.5,False,0.7358,,model only,0.7358
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,11.5,False,0.6747,,model only,0.6747
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,12.5,False,0.6083,,model only,0.6083
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,13.5,False,0.5449,,model only,0.5449
-401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,14.5,False,0.4833,0.6145,book,0.5849
+401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,14.5,False,0.4833,0.6134,book,0.584
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,15.5,False,0.4218,,model only,0.4218
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,16.5,False,0.3651,0.4979,book,0.4679
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,17.5,False,0.3132,,model only,0.3132
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,18.5,False,0.2655,,model only,0.2655
-401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,19.5,False,0.2222,0.3302,book,0.3058
+401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pra,19.5,False,0.2222,0.3314,book,0.3067
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pr,11.5,False,0.6301,0.7322,est,0.7092
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pr,12.5,False,0.5633,0.6743,est,0.6492
 401910193,PHX @ DAL,PHX,1642863,Khaman Maluach,pr,13.5,False,0.4964,0.6127,est,0.5864
@@ -7720,13 +7714,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pts,16.5,False,0.2918,0.387,est,0.3655
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pts,17.5,False,0.2461,0.335,book,0.3149
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pts,18.5,False,0.2066,0.2852,est,0.2674
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,1.5,False,0.8858,0.9003,est,0.897
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,2.5,False,0.7375,0.7562,book,0.752
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,1.5,False,0.8858,0.9006,est,0.8973
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,2.5,False,0.7375,0.7538,book,0.7501
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,3.5,False,0.5578,0.5884,book,0.5815
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,4.5,True,0.3826,0.4191,book,0.4109
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,5.5,False,0.2437,0.2701,book,0.2641
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,6.5,False,0.1429,0.1645,book,0.1596
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,7.5,False,0.0804,0.0963,book,0.0927
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,4.5,True,0.3826,0.4201,book,0.4116
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,5.5,False,0.2437,0.2765,book,0.2691
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,6.5,False,0.1429,0.1693,book,0.1633
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,reb,7.5,False,0.0804,0.0974,book,0.0936
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,ast,0.5,False,0.976,0.9724,est,0.9732
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,ast,1.5,False,0.9011,0.8875,est,0.8906
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,ast,2.5,False,0.772,0.748,book,0.7534
@@ -7738,9 +7732,9 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,fg3m,1.5,True,0.3425,0.3784,book,0.3703
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,fg3m,2.5,False,0.1278,0.1836,book,0.171
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,fg3m,3.5,False,0.0367,0.085,book,0.0741
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,stl,0.5,False,0.6915,0.6713,book,0.6759
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,stl,1.5,False,0.3463,0.335,book,0.3376
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,stl,2.5,False,0.1381,0.1376,book,0.1377
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,stl,0.5,False,0.6915,0.6621,book,0.6687
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,stl,1.5,False,0.3463,0.3268,book,0.3312
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,stl,2.5,False,0.1381,0.1335,book,0.1345
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,blk,0.5,False,0.2366,,model only,0.2366
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,blk,1.5,False,0.0336,,model only,0.0336
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pra,18.5,False,0.6379,0.7101,est,0.6938
@@ -7754,7 +7748,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pra,26.5,False,0.2719,0.3418,est,0.326
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pra,27.5,False,0.2386,0.3035,est,0.2888
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pra,28.5,False,0.2061,0.2652,est,0.2519
-401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pr,14.5,False,0.6331,0.7202,book,0.7005
+401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pr,14.5,False,0.6331,0.7142,book,0.6959
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pr,15.5,False,0.5756,0.6726,est,0.6507
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pr,16.5,False,0.5166,0.6181,est,0.5952
 401910193,PHX @ DAL,PHX,1627749,Dejounte Murray,pr,17.5,False,0.4602,0.5636,est,0.5402
