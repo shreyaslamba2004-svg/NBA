@@ -1,6 +1,6 @@
 # NBA model · Fri 25 Dec 2026 (US date)
 
-Updated **Sat 26 Dec, 01:54 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 26 Dec, 01:59 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-25/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -21,9 +21,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Yaxel Lendeborg AST over 7.5 (8+) | DEN @ GSW | draftkings | 11.00 | 10.13 | 6.85 | 14.6% | 8.5% | 9.9% | +8.6% | +60.5% | 0.2% |
-| Charles Bassey REB over 11.5 (12+) | DEN @ GSW | draftkings | 13.00 | 12.15 | 8.48 | 11.8% | 7.2% | 8.2% | +7.0% | +53.3% | 0.1% |
-| Brandin Podziemski PA over 34.5 (35+) | DEN @ GSW | draftkings | 17.80 | 16.72 | 11.79 | 8.5% | 5.2% | 6.0% | +6.5% | +51.0% | 0.1% |
-| Brandin Podziemski PA over 29.5 (30+) | DEN @ GSW | draftkings | 7.70 | 7.28 | 5.22 | 19.2% | 12.1% | 13.7% | +5.7% | +47.6% | 0.2% |
+| Charles Bassey REB over 11.5 (12+) | DEN @ GSW | draftkings | 12.80 | 12.02 | 8.48 | 11.8% | 7.3% | 8.3% | +6.5% | +51.0% | 0.1% |
+| Brandin Podziemski PA over 29.5 (30+) | DEN @ GSW | draftkings | 7.80 | 7.35 | 5.22 | 19.2% | 12.0% | 13.6% | +6.1% | +49.5% | 0.2% |
+| Brandin Podziemski PRA over 39.5 (40+) | DEN @ GSW | draftkings | 13.80 | 13.07 | 9.37 | 10.7% | 6.8% | 7.6% | +5.6% | +47.2% | 0.1% |
+| Brandin Podziemski PA over 34.5 (35+) | DEN @ GSW | draftkings | 17.20 | 16.34 | 11.79 | 8.5% | 5.4% | 6.1% | +5.3% | +45.9% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -65,7 +66,7 @@ Out: Jimmy Butler III (GSW), De'Anthony Melton (GSW), Moses Moody (GSW), Kristap
 | Cameron Johnson | 99% | 27.7<br><sub>26,27,29,20,20</sub> | 13.2<br><sub>9,8,14,12,11</sub> | 13.5 · 13.5<br><sub>o 47% · u 53%</sub> | 3.6<br><sub>3,3,5,3,5</sub> | 3.5<br><sub>o 50% · u 50%</sub> | 2.4<br><sub>2,1,0,1,4</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 2.0<br><sub>1,2,2,2,1</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 1.0 | 0.3 | 1.0 | 19.2 |
 | Derrick Jones Jr. | 99% | 25.3<br><sub>-,-,21,18,23</sub> | 10.0<br><sub>-,-,12,9,12</sub> | 10.5 · 11.5<br><sub>o 45% · u 55%</sub> | 4.2<br><sub>-,-,3,11,4</sub> | 4.5<br><sub>o 48% · u 52%</sub> | 1.1<br><sub>-,-,1,0,1</sub> | 1.5<br><sub>o 39% · u 61%</sub> | 1.1<br><sub>-,-,2,1,1</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 1.0 | 0.7 | 0.9 | 15.4 |
 | Kris Dunn | 99% | 20.5<br><sub>-,-,16,20,20</sub> | 5.7<br><sub>-,-,5,4,11</sub> | 6.5 · 6.5<br><sub>o 45% · u 55%</sub> | 2.9<br><sub>-,-,1,3,2</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 3.2<br><sub>-,-,2,7,5</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 0.8<br><sub>-,-,1,1,3</sub> | 0.5<br><sub>o 57% · u 43%</sub> | 1.7 | 0.3 | 0.9 | 11.8 |
-| Julian Strawther | 96% | 18.0<br><sub>16,22,9,17,21</sub> | 9.3<br><sub>10,10,0,13,15</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 2.5<br><sub>1,1,2,3,6</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.5<br><sub>4,2,1,1,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.3<br><sub>0,2,0,1,3</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.6 | 0.1 | 0.9 | 13.3 |
+| Julian Strawther | 96% | 18.0<br><sub>16,22,9,17,21</sub> | 9.3<br><sub>10,10,0,13,15</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 2.5<br><sub>1,1,2,3,6</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.5<br><sub>4,2,1,1,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.3<br><sub>0,2,0,1,3</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.6 | 0.1 | 0.9 | 13.3 |
 | Marvin Bagley III | 99% | 16.1<br><sub>14,20,11,19,14</sub> | 7.5<br><sub>10,6,6,13,2</sub> |  | 4.2<br><sub>1,5,2,6,3</sub> |  | 0.9<br><sub>2,0,0,1,1</sub> |  | 0.4<br><sub>2,0,0,0,0</sub> |  | 0.5 | 0.5 | 0.7 | 12.6 |
 | Bryce Hopkins | 52% | 11.1<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.8<br><sub>-,-,-,-,-</sub> |  | 0.4<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.4 | 0.2 | 0.5 | 5.8 |
 | Ryan Nembhard | 80% | 11.1<br><sub>15,9,-,9,5</sub> | 3.7<br><sub>5,0,-,2,1</sub> |  | 1.3<br><sub>2,2,-,0,1</sub> |  | 2.2<br><sub>3,2,-,4,0</sub> |  | 0.2<br><sub>1,0,-,0,0</sub> |  | 0.5 | 0.1 | 0.7 | 7.2 |
