@@ -1,1323 +1,4 @@
 game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,market_source,p_over_blend
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,3.5,False,0.7157,0.8514,est,0.8207
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,4.5,False,0.5995,0.773,est,0.7338
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,5.5,False,0.4867,0.6833,est,0.6389
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,6.5,False,0.387,0.5896,est,0.5438
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,7.5,True,0.2994,0.4929,book,0.4492
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,8.5,False,0.2276,0.4014,est,0.3621
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,9.5,False,0.1687,0.3158,est,0.2826
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,10.5,False,0.1211,0.2386,est,0.2121
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pts,11.5,False,0.0878,0.1796,est,0.1589
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,2.5,False,0.8468,,model only,0.8468
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,3.5,False,0.7355,,model only,0.7355
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,4.5,False,0.6119,,model only,0.6119
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,5.5,False,0.488,,model only,0.488
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,6.5,False,0.3728,,model only,0.3728
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,7.5,False,0.2749,,model only,0.2749
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,reb,8.5,False,0.1904,,model only,0.1904
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ast,0.5,False,0.5238,,model only,0.5238
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ast,1.5,False,0.1896,,model only,0.1896
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ast,2.5,False,0.0558,,model only,0.0558
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ast,3.5,False,0.0123,,model only,0.0123
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ast,4.5,False,0.0022,,model only,0.0022
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,fg3m,0.5,False,0.004,,model only,0.004
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,fg3m,1.5,False,0.0,,model only,0.0
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,fg3m,2.5,False,0.0,,model only,0.0
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,stl,0.5,False,0.2945,,model only,0.2945
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,stl,1.5,False,0.0586,,model only,0.0586
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,blk,0.5,False,0.4458,,model only,0.4458
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,blk,1.5,False,0.1394,,model only,0.1394
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,7.5,False,0.7861,,model only,0.7861
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,8.5,False,0.7262,,model only,0.7262
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,9.5,False,0.6605,,model only,0.6605
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,10.5,False,0.5959,,model only,0.5959
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,11.5,False,0.5304,,model only,0.5304
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,12.5,False,0.4654,,model only,0.4654
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,13.5,False,0.3977,,model only,0.3977
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,14.5,False,0.3408,,model only,0.3408
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,15.5,False,0.2877,,model only,0.2877
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,16.5,False,0.2406,,model only,0.2406
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pra,17.5,False,0.1997,,model only,0.1997
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,7.5,False,0.7479,,model only,0.7479
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,8.5,False,0.6874,,model only,0.6874
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,9.5,False,0.616,,model only,0.616
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,10.5,False,0.5459,,model only,0.5459
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,11.5,False,0.477,,model only,0.477
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,12.5,False,0.4111,,model only,0.4111
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,13.5,False,0.3483,,model only,0.3483
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,14.5,False,0.2907,,model only,0.2907
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pr,15.5,False,0.2393,,model only,0.2393
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,2.5,False,0.8641,,model only,0.8641
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,3.5,False,0.7784,,model only,0.7784
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,4.5,False,0.6778,,model only,0.6778
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,5.5,False,0.5657,,model only,0.5657
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,6.5,False,0.464,,model only,0.464
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,7.5,False,0.3778,,model only,0.3778
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,8.5,False,0.297,,model only,0.297
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,9.5,False,0.2279,,model only,0.2279
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,pa,10.5,False,0.1704,,model only,0.1704
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,3.5,False,0.7939,,model only,0.7939
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,4.5,False,0.6935,,model only,0.6935
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,5.5,False,0.5791,,model only,0.5791
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,6.5,False,0.4617,,model only,0.4617
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,7.5,False,0.3601,,model only,0.3601
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,8.5,False,0.2703,,model only,0.2703
-401910187,POR @ WAS,WAS,1629028,Deandre Ayton,ra,9.5,False,0.1957,,model only,0.1957
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,2.5,False,0.8377,,model only,0.8377
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,3.5,False,0.7364,,model only,0.7364
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,4.5,False,0.6316,,model only,0.6316
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,5.5,False,0.5242,,model only,0.5242
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,6.5,False,0.4225,,model only,0.4225
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,7.5,False,0.328,,model only,0.328
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,8.5,False,0.2499,,model only,0.2499
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,9.5,False,0.1888,,model only,0.1888
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pts,10.5,False,0.1393,,model only,0.1393
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,reb,0.5,False,0.8207,,model only,0.8207
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,reb,1.5,False,0.5604,,model only,0.5604
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,reb,2.5,False,0.3307,,model only,0.3307
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,reb,3.5,False,0.1662,,model only,0.1662
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,reb,4.5,False,0.0752,,model only,0.0752
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,reb,5.5,False,0.0294,,model only,0.0294
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ast,0.5,False,0.8198,,model only,0.8198
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ast,1.5,False,0.5613,,model only,0.5613
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ast,2.5,False,0.3232,,model only,0.3232
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ast,3.5,False,0.1665,,model only,0.1665
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ast,4.5,False,0.0762,,model only,0.0762
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ast,5.5,False,0.0304,,model only,0.0304
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,fg3m,0.5,False,0.5919,,model only,0.5919
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,fg3m,1.5,False,0.2149,,model only,0.2149
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,fg3m,2.5,False,0.0565,,model only,0.0565
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,fg3m,3.5,False,0.0112,,model only,0.0112
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,stl,0.5,False,0.358,,model only,0.358
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,stl,1.5,False,0.0856,,model only,0.0856
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,blk,0.5,False,0.1428,,model only,0.1428
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,blk,1.5,False,0.013,,model only,0.013
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,5.5,False,0.8124,,model only,0.8124
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,6.5,False,0.7457,,model only,0.7457
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,7.5,False,0.6712,,model only,0.6712
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,8.5,False,0.5922,,model only,0.5922
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,9.5,False,0.5133,,model only,0.5133
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,10.5,False,0.4415,,model only,0.4415
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,11.5,False,0.3717,,model only,0.3717
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,12.5,False,0.3078,,model only,0.3078
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,13.5,False,0.2472,,model only,0.2472
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,14.5,False,0.1999,,model only,0.1999
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pra,15.5,False,0.1602,,model only,0.1602
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,4.5,False,0.7885,,model only,0.7885
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,5.5,False,0.6999,,model only,0.6999
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,6.5,False,0.6111,,model only,0.6111
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,7.5,False,0.5196,,model only,0.5196
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,8.5,False,0.428,,model only,0.428
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,9.5,False,0.3508,,model only,0.3508
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,10.5,False,0.2817,,model only,0.2817
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,11.5,False,0.22,,model only,0.22
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pr,12.5,False,0.1713,,model only,0.1713
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,4.5,False,0.783,,model only,0.783
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,5.5,False,0.6987,,model only,0.6987
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,6.5,False,0.6068,,model only,0.6068
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,7.5,False,0.5197,,model only,0.5197
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,8.5,False,0.4327,,model only,0.4327
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,9.5,False,0.3529,,model only,0.3529
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,10.5,False,0.2814,,model only,0.2814
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,11.5,False,0.22,,model only,0.22
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,pa,12.5,False,0.1709,,model only,0.1709
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,1.5,False,0.842,,model only,0.842
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,2.5,False,0.6913,,model only,0.6913
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,3.5,False,0.5324,,model only,0.5324
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,4.5,False,0.378,,model only,0.378
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,5.5,False,0.2503,,model only,0.2503
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,6.5,False,0.1557,,model only,0.1557
-401910187,POR @ WAS,WAS,1642267,Bub Carrington,ra,7.5,False,0.0931,,model only,0.0931
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,6.5,False,0.7142,0.8156,est,0.7927
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,7.5,False,0.6298,0.7507,est,0.7234
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,8.5,False,0.5408,0.6758,est,0.6453
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,9.5,False,0.451,0.4669,book,0.4633
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,10.5,True,0.3709,0.5107,book,0.4791
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,11.5,False,0.3002,0.4316,est,0.4019
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,12.5,False,0.2417,0.3607,est,0.3338
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,13.5,False,0.1894,0.2926,est,0.2693
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pts,14.5,False,0.1478,0.2349,est,0.2152
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,1.5,False,0.8923,0.9308,est,0.9221
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,2.5,False,0.746,0.8029,book,0.79
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,3.5,False,0.5682,0.6645,book,0.6427
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,4.5,True,0.396,0.5155,book,0.4885
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,5.5,False,0.2526,0.3651,book,0.3397
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,6.5,False,0.1499,0.2421,book,0.2213
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,reb,7.5,False,0.0832,0.1532,book,0.1374
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ast,0.5,False,0.7674,,model only,0.7674
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ast,1.5,False,0.4445,0.3581,book,0.3776
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ast,2.5,False,0.2072,,model only,0.2072
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ast,3.5,False,0.0802,,model only,0.0802
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ast,4.5,False,0.0256,0.0312,book,0.0299
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,fg3m,0.5,False,0.6293,0.6613,book,0.6541
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,fg3m,1.5,True,0.2448,0.3374,book,0.3165
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,fg3m,2.5,False,0.064,0.1436,book,0.1256
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,fg3m,3.5,False,0.0116,0.0584,book,0.0478
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,stl,0.5,False,0.706,,model only,0.706
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,stl,1.5,False,0.3641,,model only,0.3641
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,stl,2.5,False,0.1475,,model only,0.1475
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,blk,0.5,False,0.5756,,model only,0.5756
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,blk,1.5,False,0.2205,,model only,0.2205
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,blk,2.5,False,0.0653,,model only,0.0653
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,11.5,False,0.7164,0.8179,est,0.7949
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,12.5,False,0.6506,0.768,est,0.7415
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,13.5,False,0.5822,0.7125,est,0.683
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,14.5,False,0.5109,0.65,est,0.6186
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,15.5,False,0.4435,0.5862,est,0.554
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,16.5,True,0.3779,0.5192,book,0.4873
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,17.5,False,0.32,0.4555,est,0.4249
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,18.5,False,0.2691,0.3956,est,0.367
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,19.5,False,0.2202,0.3343,est,0.3085
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,20.5,False,0.1812,0.2824,est,0.2595
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pra,21.5,False,0.1466,0.234,est,0.2142
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,11.5,False,0.622,0.762,est,0.7304
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,12.5,False,0.5467,0.7013,est,0.6664
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,13.5,False,0.4729,0.6359,est,0.5991
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,14.5,False,0.4032,0.568,est,0.5308
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,15.5,True,0.3411,0.5019,book,0.4656
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,16.5,False,0.2797,0.4305,est,0.3964
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,17.5,False,0.2293,0.3667,est,0.3356
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,18.5,False,0.1855,0.3072,est,0.2797
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pr,19.5,False,0.1492,0.2545,est,0.2307
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,6.5,False,0.8156,,model only,0.8156
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,7.5,False,0.742,,model only,0.742
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,8.5,False,0.6637,,model only,0.6637
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,9.5,False,0.5808,,model only,0.5808
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,10.5,False,0.4985,,model only,0.4985
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,11.5,False,0.418,,model only,0.418
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,12.5,False,0.3461,,model only,0.3461
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,13.5,False,0.2843,,model only,0.2843
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,pa,14.5,False,0.2294,,model only,0.2294
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,2.5,False,0.8867,,model only,0.8867
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,3.5,False,0.7748,,model only,0.7748
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,4.5,False,0.6355,,model only,0.6355
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,5.5,False,0.4885,,model only,0.4885
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,6.5,False,0.3499,,model only,0.3499
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,7.5,False,0.2362,,model only,0.2362
-401910187,POR @ WAS,WAS,1641731,Bilal Coulibaly,ra,8.5,False,0.1502,,model only,0.1502
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,16.5,False,0.6689,0.6935,est,0.6879
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,17.5,False,0.62,0.5131,book,0.5373
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,18.5,False,0.5714,0.5989,est,0.5927
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,19.5,False,0.5227,0.4783,book,0.4883
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,20.5,True,0.4742,0.5025,book,0.4961
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,21.5,False,0.4269,0.5071,book,0.489
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,22.5,False,0.382,0.409,est,0.4029
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,23.5,False,0.3402,0.366,est,0.3602
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pts,24.5,False,0.2996,0.3239,est,0.3184
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,4.5,False,0.841,0.7908,book,0.8022
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,5.5,False,0.7369,0.6867,book,0.6981
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,6.5,False,0.6126,0.5637,book,0.5747
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,7.5,True,0.4807,0.4429,book,0.4514
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,8.5,False,0.3622,0.3279,book,0.3357
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,9.5,False,0.2582,0.2319,book,0.2379
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,reb,10.5,False,0.1754,0.1558,book,0.1602
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,0.5,False,0.9779,0.9628,est,0.9662
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,1.5,False,0.9002,0.8403,est,0.8538
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,2.5,False,0.761,0.6416,book,0.6686
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,3.5,True,0.5788,0.445,book,0.4752
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,4.5,False,0.3992,0.279,book,0.3062
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,5.5,False,0.2511,0.155,book,0.1767
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ast,6.5,False,0.1469,0.0834,book,0.0977
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,fg3m,0.5,False,0.734,0.6873,book,0.6979
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,fg3m,1.5,True,0.3971,0.3595,book,0.368
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,fg3m,2.5,False,0.1613,0.151,book,0.1533
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,fg3m,3.5,False,0.0529,0.0599,book,0.0583
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,stl,0.5,False,0.6819,0.6785,book,0.6793
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,stl,1.5,False,0.3238,0.3449,book,0.3401
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,stl,2.5,False,0.1235,0.1425,book,0.1382
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,blk,0.5,False,0.4297,,model only,0.4297
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,blk,1.5,False,0.1157,,model only,0.1157
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,26.5,False,0.7189,0.71,est,0.712
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,27.5,False,0.6769,0.6672,est,0.6694
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,28.5,False,0.6335,0.6232,est,0.6256
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,29.5,False,0.5947,0.5841,est,0.5865
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,30.5,False,0.5552,0.5443,est,0.5468
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,31.5,True,0.5129,0.5019,book,0.5044
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,32.5,False,0.4718,0.4608,est,0.4633
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,33.5,False,0.4307,0.42,est,0.4224
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,34.5,False,0.3932,0.3828,est,0.3851
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,35.5,False,0.355,0.345,est,0.3472
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pra,36.5,False,0.3202,0.3107,est,0.3128
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,24.5,False,0.6383,0.6549,est,0.6512
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,25.5,False,0.5931,0.6105,est,0.6066
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,26.5,False,0.5509,0.5688,est,0.5648
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,27.5,False,0.5046,0.5228,est,0.5187
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,28.5,True,0.4628,0.4809,book,0.4768
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,29.5,False,0.4204,0.4382,est,0.4342
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,30.5,False,0.3799,0.3972,est,0.3933
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,31.5,False,0.3416,0.3581,est,0.3544
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pr,32.5,False,0.3048,0.3204,est,0.3169
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,20.5,False,0.6669,0.6711,est,0.6701
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,21.5,False,0.6194,0.6239,est,0.6229
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,22.5,False,0.5728,0.5774,est,0.5763
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,23.5,False,0.5285,0.5332,est,0.5321
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,24.5,True,0.4838,0.4885,book,0.4874
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,25.5,False,0.4385,0.4432,est,0.4421
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,26.5,False,0.3948,0.3993,est,0.3983
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,27.5,False,0.3549,0.3593,est,0.3583
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,pa,28.5,False,0.3176,0.3217,est,0.3208
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,7.5,False,0.8639,0.8055,est,0.8187
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,8.5,False,0.7882,0.7082,est,0.7263
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,9.5,False,0.7001,0.6036,est,0.6254
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,10.5,True,0.6003,0.4949,book,0.5187
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,11.5,False,0.4992,0.3941,est,0.4178
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,12.5,False,0.4029,0.3057,est,0.3276
-401910187,POR @ WAS,WAS,905142718,AJ Dybantsa,ra,13.5,False,0.3159,0.2315,est,0.2506
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,0.5,False,0.9357,0.9358,est,0.9358
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,1.5,False,0.8419,0.8421,est,0.8421
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,2.5,False,0.7251,0.7253,est,0.7253
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,3.5,False,0.5999,0.6002,est,0.6002
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,4.5,True,0.4794,0.4797,book,0.4796
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,5.5,False,0.3589,0.3591,est,0.3591
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,6.5,False,0.2648,0.265,est,0.2649
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,7.5,False,0.1873,0.1875,est,0.1874
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pts,8.5,False,0.1368,0.137,est,0.1369
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,reb,0.5,False,0.8472,,model only,0.8472
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,reb,1.5,False,0.6282,,model only,0.6282
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,reb,2.5,False,0.4105,,model only,0.4105
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,reb,3.5,False,0.2475,,model only,0.2475
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,reb,4.5,False,0.1316,,model only,0.1316
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,reb,5.5,False,0.0627,,model only,0.0627
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ast,0.5,False,0.5824,,model only,0.5824
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ast,1.5,False,0.2598,,model only,0.2598
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ast,2.5,False,0.0938,,model only,0.0938
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ast,3.5,False,0.0249,,model only,0.0249
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ast,4.5,False,0.0095,,model only,0.0095
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,fg3m,0.5,False,0.1753,,model only,0.1753
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,fg3m,1.5,False,0.0145,,model only,0.0145
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,fg3m,2.5,False,0.0012,,model only,0.0012
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,stl,0.5,False,0.3865,,model only,0.3865
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,stl,1.5,False,0.1015,,model only,0.1015
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,blk,0.5,False,0.2715,,model only,0.2715
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,blk,1.5,False,0.0461,,model only,0.0461
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,3.5,False,0.8287,,model only,0.8287
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,4.5,False,0.7586,,model only,0.7586
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,5.5,False,0.6863,,model only,0.6863
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,6.5,False,0.6009,,model only,0.6009
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,7.5,False,0.5074,,model only,0.5074
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,8.5,False,0.4323,,model only,0.4323
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,9.5,False,0.3607,,model only,0.3607
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,10.5,False,0.2891,,model only,0.2891
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,11.5,False,0.226,,model only,0.226
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,12.5,False,0.1694,,model only,0.1694
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pra,13.5,False,0.131,,model only,0.131
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,3.5,False,0.7872,,model only,0.7872
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,4.5,False,0.7051,,model only,0.7051
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,5.5,False,0.6181,,model only,0.6181
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,6.5,False,0.5132,,model only,0.5132
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,7.5,False,0.4271,,model only,0.4271
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,8.5,False,0.3432,,model only,0.3432
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,9.5,False,0.2718,,model only,0.2718
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,10.5,False,0.2048,,model only,0.2048
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pr,11.5,False,0.1541,,model only,0.1541
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,1.5,False,0.8838,,model only,0.8838
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,2.5,False,0.794,,model only,0.794
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,3.5,False,0.6977,,model only,0.6977
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,4.5,False,0.5839,,model only,0.5839
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,5.5,False,0.4769,,model only,0.4769
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,6.5,False,0.3718,,model only,0.3718
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,7.5,False,0.2884,,model only,0.2884
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,8.5,False,0.2109,,model only,0.2109
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,pa,9.5,False,0.1525,,model only,0.1525
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,0.5,False,0.9084,,model only,0.9084
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,1.5,False,0.7654,,model only,0.7654
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,2.5,False,0.5849,,model only,0.5849
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,3.5,False,0.4176,,model only,0.4176
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,4.5,False,0.2835,,model only,0.2835
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,5.5,False,0.1817,,model only,0.1817
-401910187,POR @ WAS,WAS,1630264,Anthony Gill,ra,6.5,False,0.0999,,model only,0.0999
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,7.5,False,0.6883,0.7951,est,0.771
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,8.5,False,0.6046,0.7287,est,0.7007
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,9.5,False,0.5245,0.6596,est,0.6291
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,10.5,False,0.4477,0.5875,est,0.5559
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,11.5,True,0.3817,0.5203,book,0.489
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,12.5,False,0.3159,0.4479,est,0.4181
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,13.5,False,0.2582,0.3795,est,0.3521
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,14.5,False,0.2118,0.3207,est,0.2961
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pts,15.5,False,0.1707,0.2657,est,0.2442
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,reb,0.5,False,0.8939,,model only,0.8939
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,reb,1.5,False,0.6776,,model only,0.6776
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,reb,2.5,False,0.4402,,model only,0.4402
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,reb,3.5,False,0.2478,,model only,0.2478
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,reb,4.5,False,0.1263,,model only,0.1263
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,reb,5.5,False,0.058,,model only,0.058
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ast,0.5,False,0.7284,,model only,0.7284
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ast,1.5,False,0.3951,,model only,0.3951
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ast,2.5,False,0.1709,,model only,0.1709
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ast,3.5,False,0.0643,,model only,0.0643
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ast,4.5,False,0.0205,,model only,0.0205
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,fg3m,0.5,False,0.8001,0.8581,est,0.845
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,fg3m,1.5,True,0.4678,0.5705,book,0.5473
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,fg3m,2.5,False,0.2037,0.2787,est,0.2618
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,fg3m,3.5,False,0.07,0.1021,est,0.0949
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,stl,0.5,False,0.4925,,model only,0.4925
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,stl,1.5,False,0.1644,,model only,0.1644
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,blk,0.5,False,0.1348,,model only,0.1348
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,blk,1.5,False,0.0099,,model only,0.0099
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,9.5,False,0.7777,,model only,0.7777
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,10.5,False,0.7135,,model only,0.7135
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,11.5,False,0.6462,,model only,0.6462
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,12.5,False,0.5801,,model only,0.5801
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,13.5,False,0.5163,,model only,0.5163
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,14.5,False,0.4502,,model only,0.4502
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,15.5,False,0.3884,,model only,0.3884
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,16.5,False,0.334,,model only,0.334
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,17.5,False,0.2839,,model only,0.2839
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,18.5,False,0.2386,,model only,0.2386
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pra,19.5,False,0.1996,,model only,0.1996
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,8.5,False,0.7691,,model only,0.7691
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,9.5,False,0.7012,,model only,0.7012
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,10.5,False,0.6294,,model only,0.6294
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,11.5,False,0.5577,,model only,0.5577
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,12.5,False,0.4878,,model only,0.4878
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,13.5,False,0.4216,,model only,0.4216
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,14.5,False,0.3619,,model only,0.3619
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,15.5,False,0.3051,,model only,0.3051
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pr,16.5,False,0.2552,,model only,0.2552
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,7.5,False,0.7745,,model only,0.7745
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,8.5,False,0.7051,,model only,0.7051
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,9.5,False,0.627,,model only,0.627
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,10.5,False,0.552,,model only,0.552
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,11.5,False,0.4791,,model only,0.4791
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,12.5,False,0.4134,,model only,0.4134
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,13.5,False,0.3473,,model only,0.3473
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,14.5,False,0.2908,,model only,0.2908
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,pa,15.5,False,0.2414,,model only,0.2414
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,1.5,False,0.8638,,model only,0.8638
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,2.5,False,0.7004,,model only,0.7004
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,3.5,False,0.5155,,model only,0.5155
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,4.5,False,0.3493,,model only,0.3493
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,5.5,False,0.2196,,model only,0.2196
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,6.5,False,0.1271,,model only,0.1271
-401910187,POR @ WAS,WAS,905238230,Tre Johnson,ra,7.5,False,0.0678,,model only,0.0678
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,1.5,False,0.9573,0.9423,est,0.9457
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,2.5,False,0.9005,0.8683,est,0.8756
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,3.5,False,0.819,0.7673,est,0.779
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,4.5,False,0.7172,0.6488,est,0.6643
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,5.5,True,0.6104,0.5331,book,0.5506
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,6.5,False,0.5084,0.4297,est,0.4475
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,7.5,False,0.4127,0.3386,est,0.3554
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,8.5,False,0.3285,0.2628,est,0.2777
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pts,9.5,False,0.2539,0.1987,est,0.2112
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,0.5,False,0.9339,,model only,0.9339
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,1.5,False,0.7788,,model only,0.7788
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,2.5,False,0.5845,,model only,0.5845
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,3.5,False,0.3895,,model only,0.3895
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,4.5,False,0.2333,,model only,0.2333
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,5.5,False,0.128,,model only,0.128
-401910187,POR @ WAS,WAS,203114,Khris Middleton,reb,6.5,False,0.0666,,model only,0.0666
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ast,0.5,False,0.8139,,model only,0.8139
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ast,1.5,False,0.5333,,model only,0.5333
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ast,2.5,False,0.2876,,model only,0.2876
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ast,3.5,False,0.1371,,model only,0.1371
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ast,4.5,False,0.0564,,model only,0.0564
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ast,5.5,False,0.023,,model only,0.023
-401910187,POR @ WAS,WAS,203114,Khris Middleton,fg3m,0.5,False,0.5386,,model only,0.5386
-401910187,POR @ WAS,WAS,203114,Khris Middleton,fg3m,1.5,False,0.1672,,model only,0.1672
-401910187,POR @ WAS,WAS,203114,Khris Middleton,fg3m,2.5,False,0.0355,,model only,0.0355
-401910187,POR @ WAS,WAS,203114,Khris Middleton,fg3m,3.5,False,0.0058,,model only,0.0058
-401910187,POR @ WAS,WAS,203114,Khris Middleton,stl,0.5,False,0.5876,,model only,0.5876
-401910187,POR @ WAS,WAS,203114,Khris Middleton,stl,1.5,False,0.2417,,model only,0.2417
-401910187,POR @ WAS,WAS,203114,Khris Middleton,stl,2.5,False,0.0786,,model only,0.0786
-401910187,POR @ WAS,WAS,203114,Khris Middleton,blk,0.5,False,0.1734,,model only,0.1734
-401910187,POR @ WAS,WAS,203114,Khris Middleton,blk,1.5,False,0.0158,,model only,0.0158
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,7.5,False,0.798,,model only,0.798
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,8.5,False,0.7307,,model only,0.7307
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,9.5,False,0.6571,,model only,0.6571
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,10.5,False,0.5815,,model only,0.5815
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,11.5,False,0.509,,model only,0.509
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,12.5,False,0.4366,,model only,0.4366
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,13.5,False,0.3705,,model only,0.3705
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,14.5,False,0.3104,,model only,0.3104
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,15.5,False,0.2564,,model only,0.2564
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,16.5,False,0.208,,model only,0.208
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pra,17.5,False,0.1663,,model only,0.1663
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,6.5,False,0.7693,,model only,0.7693
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,7.5,False,0.6881,,model only,0.6881
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,8.5,False,0.6059,,model only,0.6059
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,9.5,False,0.522,,model only,0.522
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,10.5,False,0.4405,,model only,0.4405
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,11.5,False,0.3659,,model only,0.3659
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,12.5,False,0.3001,,model only,0.3001
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,13.5,False,0.2432,,model only,0.2432
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pr,14.5,False,0.1908,,model only,0.1908
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,4.5,False,0.8434,,model only,0.8434
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,5.5,False,0.7636,,model only,0.7636
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,6.5,False,0.6758,,model only,0.6758
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,7.5,False,0.5833,,model only,0.5833
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,8.5,False,0.4975,,model only,0.4975
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,9.5,False,0.4112,,model only,0.4112
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,10.5,False,0.3359,,model only,0.3359
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,11.5,False,0.2693,,model only,0.2693
-401910187,POR @ WAS,WAS,203114,Khris Middleton,pa,12.5,False,0.2117,,model only,0.2117
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,2.5,False,0.8193,,model only,0.8193
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,3.5,False,0.6823,,model only,0.6823
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,4.5,False,0.5363,,model only,0.5363
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,5.5,False,0.3942,,model only,0.3942
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,6.5,False,0.2712,,model only,0.2712
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,7.5,False,0.1768,,model only,0.1768
-401910187,POR @ WAS,WAS,203114,Khris Middleton,ra,8.5,False,0.1098,,model only,0.1098
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,7.5,False,0.7648,0.7572,book,0.7589
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,8.5,False,0.6939,0.7268,est,0.7194
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,9.5,False,0.6185,0.5658,book,0.5777
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,10.5,False,0.5434,0.5827,est,0.5738
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,11.5,True,0.4689,0.5088,book,0.4998
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,12.5,False,0.3969,0.4357,est,0.4269
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,13.5,False,0.3347,0.3711,est,0.3629
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,14.5,False,0.2787,0.3326,book,0.3204
-401910187,POR @ WAS,WAS,1642860,Will Riley,pts,15.5,False,0.2313,0.261,est,0.2543
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,0.5,False,0.9449,0.9633,est,0.9592
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,1.5,False,0.7981,0.8581,est,0.8445
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,2.5,False,0.5965,0.684,book,0.6642
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,3.5,True,0.3913,0.4958,book,0.4722
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,4.5,False,0.2343,0.3314,book,0.3095
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,5.5,False,0.1244,0.2059,book,0.1875
-401910187,POR @ WAS,WAS,1642860,Will Riley,reb,6.5,False,0.0604,0.1198,book,0.1064
-401910187,POR @ WAS,WAS,1642860,Will Riley,ast,0.5,False,0.8091,0.8805,est,0.8644
-401910187,POR @ WAS,WAS,1642860,Will Riley,ast,1.5,False,0.519,0.6523,est,0.6221
-401910187,POR @ WAS,WAS,1642860,Will Riley,ast,2.5,True,0.2677,0.3886,book,0.3613
-401910187,POR @ WAS,WAS,1642860,Will Riley,ast,3.5,False,0.1162,0.201,book,0.1818
-401910187,POR @ WAS,WAS,1642860,Will Riley,ast,4.5,False,0.0458,0.0963,book,0.0849
-401910187,POR @ WAS,WAS,1642860,Will Riley,ast,5.5,False,0.0154,0.0492,book,0.0416
-401910187,POR @ WAS,WAS,1642860,Will Riley,fg3m,0.5,False,0.7008,0.7044,book,0.7036
-401910187,POR @ WAS,WAS,1642860,Will Riley,fg3m,1.5,True,0.3387,0.3846,book,0.3742
-401910187,POR @ WAS,WAS,1642860,Will Riley,fg3m,2.5,False,0.1204,0.1705,book,0.1592
-401910187,POR @ WAS,WAS,1642860,Will Riley,fg3m,3.5,False,0.032,0.0687,book,0.0604
-401910187,POR @ WAS,WAS,1642860,Will Riley,stl,0.5,False,0.6696,,model only,0.6696
-401910187,POR @ WAS,WAS,1642860,Will Riley,stl,1.5,False,0.3299,,model only,0.3299
-401910187,POR @ WAS,WAS,1642860,Will Riley,stl,2.5,False,0.1276,,model only,0.1276
-401910187,POR @ WAS,WAS,1642860,Will Riley,blk,0.5,False,0.2223,,model only,0.2223
-401910187,POR @ WAS,WAS,1642860,Will Riley,blk,1.5,False,0.03,,model only,0.03
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,12.5,False,0.7229,0.7907,est,0.7754
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,13.5,False,0.6645,0.7415,est,0.7241
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,14.5,False,0.6035,0.6879,est,0.6688
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,15.5,False,0.5387,0.6284,est,0.6082
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,16.5,False,0.4766,0.5687,est,0.5479
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,17.5,True,0.4151,0.5068,book,0.4861
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,18.5,False,0.3604,0.4493,est,0.4292
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,19.5,False,0.3099,0.3941,est,0.3751
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,20.5,False,0.2642,0.3421,est,0.3245
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,21.5,False,0.2192,0.2891,est,0.2733
-401910187,POR @ WAS,WAS,1642860,Will Riley,pra,22.5,False,0.1841,0.2462,est,0.2322
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,11.5,False,0.6877,0.7461,est,0.7329
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,12.5,False,0.6245,0.6894,est,0.6747
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,13.5,False,0.5559,0.6256,est,0.6098
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,14.5,False,0.4894,0.5612,est,0.5449
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,15.5,True,0.4233,0.4948,book,0.4786
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,16.5,False,0.3656,0.4348,est,0.4191
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,17.5,False,0.3108,0.3757,est,0.361
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,18.5,False,0.2609,0.3202,est,0.3068
-401910187,POR @ WAS,WAS,1642860,Will Riley,pr,19.5,False,0.2162,0.269,est,0.2571
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,9.5,False,0.7353,0.7843,est,0.7732
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,10.5,False,0.6657,0.7226,est,0.7097
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,11.5,False,0.5939,0.6567,est,0.6425
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,12.5,False,0.5247,0.5909,est,0.5759
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,13.5,True,0.4558,0.5229,book,0.5077
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,14.5,False,0.3926,0.4581,est,0.4433
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,15.5,False,0.3294,0.3913,est,0.3773
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,16.5,False,0.2798,0.3369,est,0.324
-401910187,POR @ WAS,WAS,1642860,Will Riley,pa,17.5,False,0.2331,0.2845,est,0.2729
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,2.5,False,0.8375,0.9025,est,0.8878
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,3.5,False,0.6968,0.805,est,0.7806
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,4.5,False,0.5363,0.6751,est,0.6437
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,5.5,True,0.3812,0.5253,book,0.4927
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,6.5,False,0.2522,0.3773,est,0.349
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,7.5,False,0.1575,0.2514,est,0.2302
-401910187,POR @ WAS,WAS,1642860,Will Riley,ra,8.5,False,0.0913,0.1529,est,0.139
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,6.5,False,0.9295,0.8129,est,0.8392
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,7.5,False,0.8927,0.7326,est,0.7688
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,8.5,False,0.8506,0.6523,est,0.6971
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,9.5,False,0.7988,0.5667,est,0.6191
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,10.5,True,0.7446,0.4899,book,0.5475
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,11.5,False,0.6818,0.5108,book,0.5495
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,12.5,False,0.6192,0.5203,book,0.5427
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,13.5,False,0.5564,0.4696,book,0.4892
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pts,14.5,False,0.4952,0.2443,est,0.301
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,4.5,False,0.7828,0.8116,book,0.8051
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,5.5,False,0.6646,0.7147,book,0.7034
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,6.5,False,0.5356,0.602,book,0.587
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,7.5,True,0.4066,0.4753,book,0.4598
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,8.5,False,0.2975,0.354,book,0.3412
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,9.5,False,0.205,0.2568,book,0.2451
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,reb,10.5,False,0.1386,0.1784,book,0.1694
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ast,0.5,False,0.884,0.8421,est,0.8515
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ast,1.5,True,0.6487,0.5637,book,0.5829
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ast,2.5,False,0.394,0.3223,book,0.3385
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ast,3.5,False,0.2072,0.1589,book,0.1698
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ast,4.5,False,0.0948,0.0754,book,0.0798
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,fg3m,0.5,False,0.8231,0.7495,book,0.7661
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,fg3m,1.5,True,0.5189,0.4809,book,0.4895
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,fg3m,2.5,False,0.2508,0.2663,book,0.2628
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,fg3m,3.5,False,0.098,0.1316,book,0.124
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,stl,0.5,False,0.6146,0.622,book,0.6203
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,stl,1.5,False,0.2686,0.2893,book,0.2846
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,stl,2.5,False,0.0885,0.1154,book,0.1093
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,blk,0.5,False,0.8068,0.8148,book,0.813
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,blk,1.5,True,0.5105,0.5516,book,0.5423
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,blk,2.5,False,0.2566,0.3095,book,0.2975
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,17.5,False,0.7986,0.7635,est,0.7714
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,18.5,False,0.7563,0.7165,est,0.7255
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,19.5,False,0.7109,0.6496,book,0.6635
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,20.5,False,0.6636,0.6163,est,0.627
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,21.5,False,0.6154,0.5659,est,0.5771
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,22.5,True,0.5636,0.5126,book,0.5241
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,23.5,False,0.5162,0.4649,est,0.4765
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,24.5,False,0.4684,0.4172,book,0.4288
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,25.5,False,0.4231,0.3739,est,0.385
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,26.5,False,0.3801,0.3331,est,0.3437
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pra,27.5,False,0.3379,0.2936,est,0.3036
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,16.5,False,0.7582,0.7262,est,0.7334
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,17.5,False,0.7101,0.6744,est,0.6825
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,18.5,False,0.6582,0.6195,est,0.6283
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,19.5,False,0.6045,0.5622,book,0.5718
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,20.5,True,0.5543,0.5126,book,0.522
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,21.5,False,0.5004,0.4586,est,0.468
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,22.5,False,0.4516,0.4105,est,0.4198
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,23.5,False,0.4079,0.3681,est,0.3771
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pr,24.5,False,0.3598,0.3234,book,0.3316
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,11.5,False,0.798,0.7353,est,0.7495
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,12.5,False,0.7437,0.6711,est,0.6875
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,13.5,False,0.6856,0.6053,est,0.6234
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,14.5,False,0.6293,0.5441,est,0.5634
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,15.5,True,0.5707,0.4831,book,0.5029
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,16.5,False,0.5106,0.4232,est,0.443
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,17.5,False,0.4564,0.3712,est,0.3905
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,18.5,False,0.403,0.3219,est,0.3402
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,pa,19.5,False,0.3554,0.2794,est,0.2965
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,6.5,False,0.769,0.7841,est,0.7807
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,7.5,False,0.6688,0.6878,est,0.6835
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,8.5,False,0.5611,0.5824,est,0.5776
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,9.5,True,0.451,0.4727,book,0.4678
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,10.5,False,0.3466,0.3666,est,0.3621
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,11.5,False,0.2604,0.2776,est,0.2737
-401910187,POR @ WAS,WAS,1642259,Alex Sarr,ra,12.5,False,0.1894,0.2032,est,0.2001
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,13.5,False,0.8184,0.7254,est,0.7465
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,14.5,False,0.7772,0.7241,book,0.7361
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,15.5,False,0.7338,0.6176,est,0.6439
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,16.5,False,0.6851,0.5605,est,0.5886
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,17.5,True,0.6372,0.5073,book,0.5367
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,18.5,False,0.5882,0.5104,book,0.528
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,19.5,False,0.5372,0.4917,book,0.502
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,20.5,False,0.4906,0.3608,est,0.3901
-401910187,POR @ WAS,WAS,1629027,Trae Young,pts,21.5,False,0.4429,0.3179,est,0.3461
-401910187,POR @ WAS,WAS,1629027,Trae Young,reb,0.5,False,0.9319,0.9188,est,0.9218
-401910187,POR @ WAS,WAS,1629027,Trae Young,reb,1.5,False,0.7579,0.7214,est,0.7296
-401910187,POR @ WAS,WAS,1629027,Trae Young,reb,2.5,True,0.5283,0.4809,book,0.4916
-401910187,POR @ WAS,WAS,1629027,Trae Young,reb,3.5,False,0.3199,0.2824,book,0.2909
-401910187,POR @ WAS,WAS,1629027,Trae Young,reb,4.5,False,0.1692,0.1505,book,0.1547
-401910187,POR @ WAS,WAS,1629027,Trae Young,reb,5.5,False,0.0795,0.0792,book,0.0793
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,5.5,False,0.8916,0.822,book,0.8377
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,6.5,False,0.8193,0.7296,book,0.7499
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,7.5,False,0.7251,0.622,book,0.6453
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,8.5,True,0.6203,0.4999,book,0.5271
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,9.5,False,0.514,0.3846,book,0.4138
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,10.5,False,0.4105,0.2807,book,0.31
-401910187,POR @ WAS,WAS,1629027,Trae Young,ast,11.5,False,0.3171,0.1923,book,0.2205
-401910187,POR @ WAS,WAS,1629027,Trae Young,fg3m,0.5,False,0.9122,0.8402,book,0.8565
-401910187,POR @ WAS,WAS,1629027,Trae Young,fg3m,1.5,False,0.7107,0.6261,book,0.6452
-401910187,POR @ WAS,WAS,1629027,Trae Young,fg3m,2.5,True,0.4611,0.3952,book,0.4101
-401910187,POR @ WAS,WAS,1629027,Trae Young,fg3m,3.5,False,0.2473,0.2204,book,0.2265
-401910187,POR @ WAS,WAS,1629027,Trae Young,fg3m,4.5,False,0.1119,0.114,book,0.1135
-401910187,POR @ WAS,WAS,1629027,Trae Young,stl,0.5,False,0.7247,0.6589,book,0.6738
-401910187,POR @ WAS,WAS,1629027,Trae Young,stl,1.5,False,0.3869,0.3256,book,0.3395
-401910187,POR @ WAS,WAS,1629027,Trae Young,stl,2.5,False,0.1605,0.1316,book,0.1381
-401910187,POR @ WAS,WAS,1629027,Trae Young,blk,0.5,False,0.2204,,model only,0.2204
-401910187,POR @ WAS,WAS,1629027,Trae Young,blk,1.5,False,0.0279,,model only,0.0279
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,25.5,False,0.7921,0.7269,est,0.7417
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,26.5,False,0.7569,0.6851,est,0.7014
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,27.5,False,0.7209,0.6434,est,0.6609
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,28.5,False,0.6848,0.6029,est,0.6214
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,29.5,False,0.642,0.5562,est,0.5756
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,30.5,True,0.6018,0.5136,book,0.5335
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,31.5,False,0.563,0.4738,est,0.494
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,32.5,False,0.5234,0.4342,est,0.4543
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,33.5,False,0.4855,0.3973,est,0.4172
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,34.5,False,0.4474,0.3613,est,0.3808
-401910187,POR @ WAS,WAS,1629027,Trae Young,pra,35.5,False,0.4097,0.3266,est,0.3454
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,17.5,False,0.7618,0.7201,est,0.7295
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,18.5,False,0.7179,0.6719,est,0.6823
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,19.5,False,0.6721,0.6226,est,0.6338
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,20.5,False,0.6246,0.5724,est,0.5842
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,21.5,True,0.5748,0.521,book,0.5332
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,22.5,False,0.5279,0.4737,est,0.4859
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,23.5,False,0.4813,0.4275,est,0.4397
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,24.5,False,0.4376,0.385,est,0.3969
-401910187,POR @ WAS,WAS,1629027,Trae Young,pr,25.5,False,0.3954,0.3448,est,0.3562
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,24.5,False,0.7343,0.663,est,0.6791
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,25.5,False,0.6959,0.6197,est,0.6369
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,26.5,False,0.6552,0.5749,est,0.5931
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,27.5,False,0.6131,0.5301,est,0.5489
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,28.5,True,0.5708,0.4863,book,0.5054
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,29.5,False,0.5301,0.4454,est,0.4645
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,30.5,False,0.4905,0.4066,est,0.4255
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,31.5,False,0.4521,0.37,est,0.3886
-401910187,POR @ WAS,WAS,1629027,Trae Young,pa,32.5,False,0.4125,0.3333,est,0.3512
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,8.5,False,0.8402,0.7532,est,0.7729
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,9.5,False,0.7671,0.6567,est,0.6816
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,10.5,False,0.6793,0.5516,est,0.5805
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,11.5,True,0.589,0.4542,book,0.4847
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,12.5,False,0.4947,0.3625,est,0.3924
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,13.5,False,0.4083,0.2861,est,0.3137
-401910187,POR @ WAS,WAS,1629027,Trae Young,ra,14.5,False,0.3253,0.2188,est,0.2428
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,19.5,False,0.6916,0.7066,book,0.7032
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,20.5,False,0.6471,0.6381,est,0.6401
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,21.5,False,0.6066,0.5971,est,0.5993
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,22.5,False,0.5629,0.5531,est,0.5553
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,23.5,True,0.5229,0.5131,book,0.5153
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,24.5,False,0.4822,0.4809,book,0.4812
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,25.5,False,0.4433,0.4336,est,0.4358
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,26.5,False,0.4046,0.3952,est,0.3973
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pts,27.5,False,0.3711,0.3619,est,0.364
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,4.5,False,0.8071,0.8307,book,0.8254
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,5.5,False,0.6892,0.7407,book,0.7291
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,6.5,False,0.5546,0.6272,book,0.6108
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,7.5,True,0.4259,0.5098,book,0.4908
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,8.5,False,0.306,0.3943,book,0.3743
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,9.5,False,0.2138,0.2893,book,0.2722
-401910187,POR @ WAS,POR,1630166,Deni Avdija,reb,10.5,False,0.142,0.2054,book,0.1911
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,3.5,False,0.8627,0.8362,book,0.8422
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,4.5,False,0.7474,0.7353,book,0.738
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,5.5,False,0.6103,0.6101,book,0.6101
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,6.5,True,0.47,0.4708,book,0.4706
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,7.5,False,0.3444,0.3461,book,0.3457
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,8.5,False,0.2384,0.244,book,0.2427
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ast,9.5,False,0.1553,0.1669,book,0.1643
-401910187,POR @ WAS,POR,1630166,Deni Avdija,fg3m,0.5,False,0.8691,0.8233,book,0.8336
-401910187,POR @ WAS,POR,1630166,Deni Avdija,fg3m,1.5,True,0.6168,0.5659,book,0.5774
-401910187,POR @ WAS,POR,1630166,Deni Avdija,fg3m,2.5,False,0.3624,0.319,book,0.3288
-401910187,POR @ WAS,POR,1630166,Deni Avdija,fg3m,3.5,False,0.1764,0.1532,book,0.1584
-401910187,POR @ WAS,POR,1630166,Deni Avdija,stl,0.5,False,0.6199,0.6407,book,0.636
-401910187,POR @ WAS,POR,1630166,Deni Avdija,stl,1.5,False,0.2671,0.3034,book,0.2952
-401910187,POR @ WAS,POR,1630166,Deni Avdija,stl,2.5,False,0.0879,0.1183,book,0.1114
-401910187,POR @ WAS,POR,1630166,Deni Avdija,blk,0.5,False,0.3841,,model only,0.3841
-401910187,POR @ WAS,POR,1630166,Deni Avdija,blk,1.5,False,0.0913,,model only,0.0913
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,33.5,False,0.6541,0.6787,est,0.6732
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,34.5,False,0.6196,0.6454,est,0.6396
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,35.5,False,0.5861,0.6128,est,0.6068
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,36.5,False,0.551,0.5783,est,0.5721
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,37.5,False,0.5143,0.542,est,0.5358
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,38.5,True,0.48,0.5078,book,0.5015
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,39.5,False,0.4459,0.4735,est,0.4673
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,40.5,False,0.4146,0.4418,est,0.4357
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,41.5,False,0.3834,0.4099,est,0.4039
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,42.5,False,0.352,0.3777,est,0.3719
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pra,43.5,False,0.3219,0.3466,est,0.341
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,28.5,False,0.6061,0.6278,est,0.6229
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,29.5,False,0.5678,0.5901,est,0.5851
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,30.5,False,0.5306,0.5533,est,0.5482
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,31.5,False,0.4957,0.5186,est,0.5134
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,32.5,True,0.4581,0.4809,book,0.4757
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,33.5,False,0.4215,0.444,est,0.4389
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,34.5,False,0.3892,0.4112,est,0.4063
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,35.5,False,0.3557,0.3769,est,0.3721
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pr,36.5,False,0.3247,0.3451,est,0.3405
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,26.5,False,0.6611,0.6674,est,0.666
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,27.5,False,0.624,0.6306,est,0.6291
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,28.5,False,0.5834,0.5903,est,0.5888
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,29.5,False,0.5423,0.5562,book,0.5531
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,30.5,True,0.5055,0.5126,book,0.511
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,31.5,False,0.4684,0.4755,est,0.4739
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,32.5,False,0.4324,0.4394,est,0.4378
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,33.5,False,0.398,0.4049,est,0.4033
-401910187,POR @ WAS,POR,1630166,Deni Avdija,pa,34.5,False,0.364,0.3386,book,0.3443
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,11.5,False,0.6742,0.724,est,0.7127
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,12.5,False,0.5844,0.6406,est,0.6279
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,13.5,False,0.4921,0.5512,est,0.5378
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,14.5,True,0.4055,0.4637,book,0.4506
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,15.5,False,0.3244,0.3784,est,0.3662
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,16.5,False,0.2535,0.3009,est,0.2902
-401910187,POR @ WAS,POR,1630166,Deni Avdija,ra,17.5,False,0.1941,0.2339,est,0.2249
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,9.5,False,0.7543,0.7278,book,0.7338
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,10.5,False,0.6857,0.7092,est,0.7039
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,11.5,False,0.6142,0.6167,book,0.6161
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,12.5,False,0.5445,0.572,est,0.5658
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,13.5,True,0.476,0.5039,book,0.4976
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,14.5,False,0.4106,0.4429,book,0.4356
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,15.5,False,0.3516,0.3774,est,0.3715
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,16.5,False,0.2985,0.3223,est,0.3169
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pts,17.5,False,0.2511,0.2876,book,0.2794
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,1.5,False,0.9397,0.9505,est,0.9481
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,2.5,False,0.8393,0.8411,book,0.8407
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,3.5,False,0.69,0.7222,book,0.7149
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,4.5,True,0.5215,0.573,book,0.5614
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,5.5,False,0.3559,0.4191,book,0.4048
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,6.5,False,0.2308,0.2832,book,0.2714
-401910187,POR @ WAS,POR,1641739,Toumani Camara,reb,7.5,False,0.1389,0.1815,book,0.1719
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ast,0.5,False,0.8392,0.8309,est,0.8328
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ast,1.5,True,0.556,0.5411,book,0.5445
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ast,2.5,False,0.3021,0.2967,book,0.2979
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ast,3.5,False,0.1377,0.1389,book,0.1386
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ast,4.5,False,0.0518,0.0649,book,0.0619
-401910187,POR @ WAS,POR,1641739,Toumani Camara,fg3m,0.5,False,0.9364,0.9063,book,0.9131
-401910187,POR @ WAS,POR,1641739,Toumani Camara,fg3m,1.5,False,0.7555,0.7674,book,0.7647
-401910187,POR @ WAS,POR,1641739,Toumani Camara,fg3m,2.5,True,0.4836,0.563,book,0.5451
-401910187,POR @ WAS,POR,1641739,Toumani Camara,fg3m,3.5,False,0.2421,0.3622,book,0.3351
-401910187,POR @ WAS,POR,1641739,Toumani Camara,fg3m,4.5,False,0.0975,0.2063,book,0.1817
-401910187,POR @ WAS,POR,1641739,Toumani Camara,stl,0.5,False,0.6902,0.711,book,0.7063
-401910187,POR @ WAS,POR,1641739,Toumani Camara,stl,1.5,False,0.343,0.3943,book,0.3827
-401910187,POR @ WAS,POR,1641739,Toumani Camara,stl,2.5,False,0.1328,0.1737,book,0.1644
-401910187,POR @ WAS,POR,1641739,Toumani Camara,blk,0.5,False,0.3716,,model only,0.3716
-401910187,POR @ WAS,POR,1641739,Toumani Camara,blk,1.5,False,0.0821,,model only,0.0821
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,15.5,False,0.758,0.7869,est,0.7804
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,16.5,False,0.7002,0.7336,est,0.726
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,17.5,False,0.642,0.6789,est,0.6705
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,18.5,False,0.5842,0.6235,est,0.6146
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,19.5,False,0.5261,0.5637,book,0.5552
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,20.5,True,0.4716,0.5126,book,0.5033
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,21.5,False,0.415,0.4554,est,0.4463
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,22.5,False,0.3632,0.402,est,0.3932
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,23.5,False,0.315,0.3515,est,0.3432
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,24.5,False,0.2708,0.319,book,0.3081
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pra,25.5,False,0.2309,0.2614,est,0.2545
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,14.5,False,0.7168,0.7212,book,0.7202
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,15.5,False,0.6551,0.6954,est,0.6863
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,16.5,False,0.5945,0.638,est,0.6282
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,17.5,False,0.5341,0.5795,est,0.5692
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,18.5,True,0.4723,0.5183,book,0.5079
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,19.5,False,0.4159,0.465,book,0.4539
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,20.5,False,0.3604,0.4038,est,0.394
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,21.5,False,0.3115,0.3523,est,0.3431
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pr,22.5,False,0.2669,0.3044,est,0.2959
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,11.5,False,0.7367,0.7597,est,0.7545
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,12.5,False,0.6697,0.6962,est,0.6902
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,13.5,False,0.6032,0.6321,est,0.6256
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,14.5,False,0.5382,0.5562,book,0.5521
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,15.5,True,0.4703,0.5009,book,0.494
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,16.5,False,0.4108,0.4407,est,0.4339
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,17.5,False,0.3554,0.3839,est,0.3775
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,18.5,False,0.3024,0.3289,est,0.3229
-401910187,POR @ WAS,POR,1641739,Toumani Camara,pa,19.5,False,0.2576,0.2911,book,0.2835
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,3.5,False,0.8802,0.8977,est,0.8937
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,4.5,False,0.7792,0.8082,est,0.8017
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,5.5,False,0.6459,0.6854,est,0.6764
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,6.5,True,0.5035,0.5477,book,0.5377
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,7.5,False,0.3677,0.4098,est,0.4003
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,8.5,False,0.2563,0.2916,est,0.2836
-401910187,POR @ WAS,POR,1641739,Toumani Camara,ra,9.5,False,0.1686,0.195,est,0.189
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,1.5,False,0.9671,0.9376,est,0.9443
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,2.5,False,0.9158,0.8475,est,0.863
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,3.5,False,0.8464,0.7379,est,0.7624
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,4.5,False,0.7539,0.5386,book,0.5873
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,5.5,True,0.652,0.4892,book,0.526
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,6.5,False,0.5467,0.4797,book,0.4948
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,7.5,False,0.4443,0.2901,est,0.325
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,8.5,False,0.3509,0.2165,est,0.2468
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pts,9.5,False,0.2744,0.162,est,0.1874
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,reb,0.5,False,0.9366,0.9157,est,0.9204
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,reb,1.5,False,0.7838,0.727,est,0.7398
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,reb,2.5,True,0.5812,0.5049,book,0.5221
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,reb,3.5,False,0.3865,0.3168,book,0.3325
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,reb,4.5,False,0.2299,0.184,book,0.1944
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,reb,5.5,False,0.1242,0.1016,book,0.1067
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ast,0.5,False,0.8268,,model only,0.8268
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ast,1.5,False,0.5454,,model only,0.5454
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ast,2.5,False,0.298,,model only,0.298
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ast,3.5,False,0.1388,,model only,0.1388
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ast,4.5,False,0.0586,,model only,0.0586
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ast,5.5,False,0.021,,model only,0.021
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,fg3m,0.5,False,0.6124,,model only,0.6124
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,fg3m,1.5,False,0.2263,,model only,0.2263
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,fg3m,2.5,False,0.0523,,model only,0.0523
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,fg3m,3.5,False,0.0101,,model only,0.0101
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,stl,0.5,False,0.5765,,model only,0.5765
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,stl,1.5,False,0.2336,,model only,0.2336
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,stl,2.5,False,0.0735,,model only,0.0735
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,blk,0.5,False,0.2895,,model only,0.2895
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,blk,1.5,False,0.0499,,model only,0.0499
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,7.5,False,0.8275,,model only,0.8275
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,8.5,False,0.7635,,model only,0.7635
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,9.5,False,0.6904,,model only,0.6904
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,10.5,False,0.6123,,model only,0.6123
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,11.5,False,0.5358,,model only,0.5358
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,12.5,False,0.4607,,model only,0.4607
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,13.5,False,0.3895,,model only,0.3895
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,14.5,False,0.3268,,model only,0.3268
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,15.5,False,0.2697,,model only,0.2697
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,16.5,False,0.2168,,model only,0.2168
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pra,17.5,False,0.1736,,model only,0.1736
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,3.5,False,0.9557,0.8963,est,0.9097
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,4.5,False,0.9168,0.8151,est,0.8381
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,5.5,False,0.8655,0.7204,est,0.7532
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,6.5,False,0.7985,0.6135,est,0.6553
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,7.5,True,0.722,0.5098,book,0.5578
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,8.5,False,0.6398,0.4157,est,0.4663
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,9.5,False,0.5511,0.3296,est,0.3796
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,10.5,False,0.4664,0.2592,est,0.3061
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pr,11.5,False,0.387,0.2018,est,0.2437
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,5.5,False,0.7994,,model only,0.7994
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,6.5,False,0.7142,,model only,0.7142
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,7.5,False,0.6205,,model only,0.6205
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,8.5,False,0.5316,,model only,0.5316
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,9.5,False,0.4401,,model only,0.4401
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,10.5,False,0.3595,,model only,0.3595
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,11.5,False,0.29,,model only,0.29
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,12.5,False,0.2278,,model only,0.2278
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,pa,13.5,False,0.1749,,model only,0.1749
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,2.5,False,0.8297,,model only,0.8297
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,3.5,False,0.697,,model only,0.697
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,4.5,False,0.5427,,model only,0.5427
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,5.5,False,0.3983,,model only,0.3983
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,6.5,False,0.2664,,model only,0.2664
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,7.5,False,0.1698,,model only,0.1698
-401910187,POR @ WAS,POR,1631321,Sidy Cissoko,ra,8.5,False,0.1017,,model only,0.1017
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,6.5,False,0.8451,0.8006,est,0.8106
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,7.5,False,0.7824,0.7257,est,0.7385
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,8.5,False,0.7116,0.6449,est,0.6599
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,9.5,False,0.6406,0.5674,est,0.584
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,10.5,True,0.5632,0.4869,book,0.5041
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,11.5,False,0.4924,0.4166,est,0.4337
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,12.5,False,0.4211,0.3486,est,0.365
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,13.5,False,0.3559,0.2891,est,0.3042
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pts,14.5,False,0.2953,0.2357,est,0.2492
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,7.5,False,0.8078,0.7834,book,0.7889
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,8.5,False,0.7278,0.7061,book,0.711
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,9.5,False,0.6399,0.6145,book,0.6203
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,10.5,True,0.5483,0.5219,book,0.5279
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,11.5,False,0.4545,0.4248,book,0.4315
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,12.5,False,0.3675,0.3398,book,0.3461
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,reb,13.5,False,0.2928,0.2618,book,0.2688
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ast,0.5,False,0.8819,0.8608,est,0.8655
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ast,1.5,True,0.6462,0.602,book,0.612
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ast,2.5,False,0.3962,0.3521,est,0.362
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ast,3.5,False,0.2131,0.1832,est,0.1899
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ast,4.5,False,0.101,0.0852,est,0.0887
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,fg3m,0.5,False,0.505,,model only,0.505
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,fg3m,1.5,False,0.163,,model only,0.163
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,fg3m,2.5,False,0.0358,,model only,0.0358
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,fg3m,3.5,False,0.0058,,model only,0.0058
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,stl,0.5,False,0.5111,0.5562,book,0.546
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,stl,1.5,False,0.1731,0.2209,book,0.2101
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,stl,2.5,False,0.0433,0.0766,book,0.0691
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,blk,0.5,False,0.8071,0.8048,book,0.8053
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,blk,1.5,True,0.5096,0.5317,book,0.5267
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,blk,2.5,False,0.2585,0.2841,book,0.2783
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,18.5,False,0.8026,0.7543,est,0.7652
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,19.5,False,0.7608,0.7059,est,0.7183
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,20.5,False,0.7178,0.6576,est,0.6712
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,21.5,False,0.6728,0.6082,est,0.6228
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,22.5,False,0.6259,0.558,est,0.5734
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,23.5,True,0.5737,0.5039,book,0.5197
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,24.5,False,0.5263,0.4561,est,0.472
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,25.5,False,0.4797,0.4103,est,0.426
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,26.5,False,0.4332,0.3658,est,0.3811
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,27.5,False,0.3891,0.3247,est,0.3392
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pra,28.5,False,0.3468,0.2861,est,0.2998
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,17.5,False,0.7624,0.7135,est,0.7246
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,18.5,False,0.7169,0.6629,est,0.6751
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,19.5,False,0.6673,0.609,est,0.6222
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,20.5,False,0.6166,0.5553,est,0.5691
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,21.5,True,0.5628,0.4999,book,0.5141
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,22.5,False,0.5103,0.4473,est,0.4615
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,23.5,False,0.4618,0.3999,est,0.4139
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,24.5,False,0.4129,0.3532,est,0.3667
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pr,25.5,False,0.368,0.3114,est,0.3242
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,8.5,False,0.8351,0.7875,est,0.7983
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,9.5,False,0.778,0.7194,est,0.7326
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,10.5,False,0.7176,0.6503,est,0.6655
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,11.5,False,0.6507,0.5768,est,0.5935
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,12.5,True,0.5803,0.5029,book,0.5204
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,13.5,False,0.512,0.4343,est,0.4518
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,14.5,False,0.4451,0.3698,est,0.3869
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,15.5,False,0.3814,0.3108,est,0.3268
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,pa,16.5,False,0.3244,0.2599,est,0.2745
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,9.5,False,0.7955,0.7704,est,0.7761
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,10.5,False,0.7257,0.6953,est,0.7022
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,11.5,False,0.6462,0.6117,est,0.6195
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,12.5,True,0.566,0.5294,book,0.5377
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,13.5,False,0.4867,0.45,est,0.4583
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,14.5,False,0.4047,0.3696,est,0.3776
-401910187,POR @ WAS,POR,1642270,Donovan Clingan,ra,15.5,False,0.3318,0.2999,est,0.3071
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,8.5,False,0.8158,0.7704,est,0.7806
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,9.5,False,0.7569,0.7023,est,0.7147
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,10.5,False,0.696,0.6343,est,0.6482
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,11.5,False,0.6282,0.5614,est,0.5765
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,12.5,True,0.5638,0.4948,book,0.5104
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,13.5,False,0.4967,0.4278,est,0.4434
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,14.5,False,0.4342,0.3677,est,0.3827
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,15.5,False,0.3772,0.3145,est,0.3287
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pts,16.5,False,0.3238,0.2662,est,0.2792
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,reb,0.5,False,0.9493,0.9297,est,0.9341
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,reb,1.5,False,0.8121,0.7531,est,0.7664
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,reb,2.5,True,0.6142,0.5291,book,0.5483
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,reb,3.5,False,0.4056,0.3279,book,0.3455
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,reb,4.5,False,0.2437,0.1884,book,0.2009
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,reb,5.5,False,0.1289,0.1027,book,0.1086
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ast,0.5,False,0.951,0.9262,est,0.9318
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ast,1.5,False,0.8106,0.7346,est,0.7518
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ast,2.5,True,0.6081,0.5009,book,0.5251
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ast,3.5,False,0.4123,0.3234,book,0.3435
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ast,4.5,False,0.243,0.1915,book,0.2031
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ast,5.5,False,0.136,0.11,book,0.1159
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,fg3m,0.5,False,0.8576,0.7899,book,0.8052
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,fg3m,1.5,True,0.5827,0.5435,book,0.5524
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,fg3m,2.5,False,0.3094,0.3223,book,0.3194
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,fg3m,3.5,False,0.1294,0.1696,book,0.1605
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,stl,0.5,False,0.5974,0.5922,book,0.5934
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,stl,1.5,False,0.2488,0.2526,book,0.2517
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,stl,2.5,False,0.0778,0.0974,book,0.093
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,blk,0.5,False,0.1959,,model only,0.1959
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,blk,1.5,False,0.0217,,model only,0.0217
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,13.5,False,0.8381,0.7839,est,0.7962
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,14.5,False,0.7935,0.7291,est,0.7437
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,15.5,False,0.7432,0.6697,est,0.6863
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,16.5,False,0.6918,0.6113,est,0.6295
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,17.5,False,0.6397,0.5543,est,0.5736
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,18.5,True,0.585,0.4968,book,0.5167
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,19.5,False,0.5307,0.442,est,0.4621
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,20.5,False,0.4764,0.3892,est,0.4089
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,21.5,False,0.4234,0.3396,est,0.3585
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,22.5,False,0.3737,0.2948,est,0.3126
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pra,23.5,False,0.3267,0.2537,est,0.2702
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,11.5,False,0.8014,0.7521,est,0.7633
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,12.5,False,0.7499,0.6928,est,0.7057
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,13.5,False,0.6962,0.6329,est,0.6472
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,14.5,False,0.6357,0.5676,est,0.583
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,15.5,True,0.5755,0.5049,book,0.5209
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,16.5,False,0.5165,0.4455,est,0.4615
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,17.5,False,0.4589,0.3895,est,0.4052
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,18.5,False,0.3998,0.3338,est,0.3487
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pr,19.5,False,0.3486,0.287,est,0.3009
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,11.5,False,0.8044,0.7564,est,0.7672
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,12.5,False,0.752,0.6959,est,0.7086
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,13.5,False,0.6946,0.632,est,0.6461
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,14.5,False,0.6354,0.5681,est,0.5833
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,15.5,True,0.5736,0.5039,book,0.5197
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,16.5,False,0.5148,0.4448,est,0.4606
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,17.5,False,0.4557,0.3873,est,0.4028
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,18.5,False,0.4007,0.3355,est,0.3502
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,pa,19.5,False,0.3495,0.2886,est,0.3024
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,2.5,False,0.9331,0.8936,est,0.9026
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,3.5,False,0.8514,0.7754,est,0.7926
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,4.5,False,0.7389,0.6305,est,0.655
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,5.5,True,0.6066,0.4817,book,0.5099
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,6.5,False,0.4685,0.3469,est,0.3744
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,7.5,False,0.3453,0.2413,est,0.2648
-401910187,POR @ WAS,POR,1630703,Scoot Henderson,ra,8.5,False,0.242,0.1614,est,0.1796
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,9.5,False,0.7444,0.7534,est,0.7514
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,10.5,False,0.6804,0.6908,est,0.6885
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,11.5,False,0.6119,0.6232,est,0.6207
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,12.5,False,0.5463,0.521,book,0.5267
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,13.5,True,0.4863,0.4983,book,0.4956
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,14.5,False,0.4274,0.4392,est,0.4365
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,15.5,False,0.3677,0.3789,est,0.3764
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,16.5,False,0.3143,0.3247,est,0.3224
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pts,17.5,False,0.2636,0.2731,est,0.2709
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,0.5,False,0.9782,0.9698,est,0.9717
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,1.5,False,0.9063,0.8741,est,0.8814
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,2.5,False,0.7698,0.6918,book,0.7094
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,3.5,True,0.5972,0.5155,book,0.534
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,4.5,False,0.4202,0.3449,book,0.3619
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,5.5,False,0.2704,0.2148,book,0.2274
-401910187,POR @ WAS,POR,201950,Jrue Holiday,reb,6.5,False,0.1636,0.1263,book,0.1347
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,1.5,False,0.9514,0.9168,est,0.9246
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,2.5,False,0.8721,0.7798,book,0.8007
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,3.5,False,0.7497,0.6282,book,0.6557
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,4.5,True,0.6002,0.4581,book,0.4902
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,5.5,False,0.4491,0.3054,book,0.3379
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,6.5,False,0.3177,0.1903,book,0.2191
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ast,7.5,False,0.2095,0.1126,book,0.1345
-401910187,POR @ WAS,POR,201950,Jrue Holiday,fg3m,0.5,False,0.8793,0.8259,book,0.838
-401910187,POR @ WAS,POR,201950,Jrue Holiday,fg3m,1.5,True,0.6166,0.5845,book,0.5918
-401910187,POR @ WAS,POR,201950,Jrue Holiday,fg3m,2.5,False,0.3408,0.3487,book,0.3469
-401910187,POR @ WAS,POR,201950,Jrue Holiday,fg3m,3.5,False,0.1511,0.1784,book,0.1722
-401910187,POR @ WAS,POR,201950,Jrue Holiday,stl,0.5,False,0.6911,0.6597,book,0.6668
-401910187,POR @ WAS,POR,201950,Jrue Holiday,stl,1.5,False,0.351,0.3223,book,0.3288
-401910187,POR @ WAS,POR,201950,Jrue Holiday,stl,2.5,False,0.1389,0.1298,book,0.1318
-401910187,POR @ WAS,POR,201950,Jrue Holiday,blk,0.5,False,0.1887,,model only,0.1887
-401910187,POR @ WAS,POR,201950,Jrue Holiday,blk,1.5,False,0.0185,,model only,0.0185
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,16.5,False,0.8099,0.7499,est,0.7635
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,17.5,False,0.7651,0.6963,est,0.7118
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,18.5,False,0.7188,0.6428,est,0.66
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,19.5,False,0.6738,0.5926,est,0.6109
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,20.5,False,0.6261,0.5411,est,0.5603
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,21.5,True,0.5757,0.4885,book,0.5082
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,22.5,False,0.5264,0.439,est,0.4587
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,23.5,False,0.4777,0.3917,est,0.4111
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,24.5,False,0.4297,0.3465,est,0.3653
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,25.5,False,0.3815,0.3028,est,0.3206
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pra,26.5,False,0.3408,0.2668,est,0.2836
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,12.5,False,0.7841,0.7499,est,0.7576
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,13.5,False,0.7323,0.6932,est,0.702
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,14.5,False,0.6757,0.6325,est,0.6423
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,15.5,False,0.6173,0.5712,est,0.5816
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,16.5,True,0.5612,0.5136,book,0.5243
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,17.5,False,0.5039,0.4561,est,0.4669
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,18.5,False,0.4493,0.4025,est,0.4131
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,19.5,False,0.3955,0.3507,est,0.3609
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pr,20.5,False,0.344,0.3022,est,0.3117
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,13.5,False,0.7814,0.7302,est,0.7418
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,14.5,False,0.7305,0.6724,est,0.6855
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,15.5,False,0.6787,0.6152,est,0.6296
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,16.5,False,0.6199,0.5525,est,0.5677
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,17.5,True,0.566,0.4968,book,0.5124
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,18.5,False,0.5118,0.4425,est,0.4582
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,19.5,False,0.4555,0.3878,est,0.4031
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,20.5,False,0.4066,0.3415,est,0.3562
-401910187,POR @ WAS,POR,201950,Jrue Holiday,pa,21.5,False,0.3614,0.2999,est,0.3138
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,5.5,False,0.877,0.7967,est,0.8148
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,6.5,False,0.7964,0.6825,est,0.7082
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,7.5,False,0.7015,0.5636,est,0.5948
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,8.5,True,0.5942,0.4459,book,0.4794
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,9.5,False,0.4894,0.345,est,0.3776
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,10.5,False,0.3881,0.2585,est,0.2878
-401910187,POR @ WAS,POR,201950,Jrue Holiday,ra,11.5,False,0.2985,0.1895,est,0.2142
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,1.5,False,0.8772,,model only,0.8772
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,2.5,False,0.7734,,model only,0.7734
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,3.5,False,0.6507,,model only,0.6507
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,4.5,False,0.5328,,model only,0.5328
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,5.5,False,0.4202,,model only,0.4202
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,6.5,False,0.3251,,model only,0.3251
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,7.5,False,0.2438,,model only,0.2438
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,8.5,False,0.1789,,model only,0.1789
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pts,9.5,False,0.1275,,model only,0.1275
-401910187,POR @ WAS,POR,1643257,Jayson Kent,reb,0.5,False,0.8522,,model only,0.8522
-401910187,POR @ WAS,POR,1643257,Jayson Kent,reb,1.5,False,0.6241,,model only,0.6241
-401910187,POR @ WAS,POR,1643257,Jayson Kent,reb,2.5,False,0.4034,,model only,0.4034
-401910187,POR @ WAS,POR,1643257,Jayson Kent,reb,3.5,False,0.232,,model only,0.232
-401910187,POR @ WAS,POR,1643257,Jayson Kent,reb,4.5,False,0.1224,,model only,0.1224
-401910187,POR @ WAS,POR,1643257,Jayson Kent,reb,5.5,False,0.0567,,model only,0.0567
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ast,0.5,False,0.4379,,model only,0.4379
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ast,1.5,False,0.1339,,model only,0.1339
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ast,2.5,False,0.0317,,model only,0.0317
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ast,3.5,False,0.0066,,model only,0.0066
-401910187,POR @ WAS,POR,1643257,Jayson Kent,fg3m,0.5,False,0.5539,,model only,0.5539
-401910187,POR @ WAS,POR,1643257,Jayson Kent,fg3m,1.5,False,0.1878,,model only,0.1878
-401910187,POR @ WAS,POR,1643257,Jayson Kent,fg3m,2.5,False,0.0467,,model only,0.0467
-401910187,POR @ WAS,POR,1643257,Jayson Kent,fg3m,3.5,False,0.0094,,model only,0.0094
-401910187,POR @ WAS,POR,1643257,Jayson Kent,stl,0.5,False,0.4023,,model only,0.4023
-401910187,POR @ WAS,POR,1643257,Jayson Kent,stl,1.5,False,0.1125,,model only,0.1125
-401910187,POR @ WAS,POR,1643257,Jayson Kent,blk,0.5,False,0.0641,,model only,0.0641
-401910187,POR @ WAS,POR,1643257,Jayson Kent,blk,1.5,False,0.0025,,model only,0.0025
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,3.5,False,0.8507,,model only,0.8507
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,4.5,False,0.778,,model only,0.778
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,5.5,False,0.6961,,model only,0.6961
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,6.5,False,0.6046,,model only,0.6046
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,7.5,False,0.5185,,model only,0.5185
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,8.5,False,0.4384,,model only,0.4384
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,9.5,False,0.3579,,model only,0.3579
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,10.5,False,0.2889,,model only,0.2889
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,11.5,False,0.2286,,model only,0.2286
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,12.5,False,0.179,,model only,0.179
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pra,13.5,False,0.1385,,model only,0.1385
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,3.5,False,0.8248,,model only,0.8248
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,4.5,False,0.7417,,model only,0.7417
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,5.5,False,0.6506,,model only,0.6506
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,6.5,False,0.5522,,model only,0.5522
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,7.5,False,0.4657,,model only,0.4657
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,8.5,False,0.383,,model only,0.383
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,9.5,False,0.3036,,model only,0.3036
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,10.5,False,0.2423,,model only,0.2423
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pr,11.5,False,0.1876,,model only,0.1876
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,1.5,False,0.9033,,model only,0.9033
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,2.5,False,0.8162,,model only,0.8162
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,3.5,False,0.7109,,model only,0.7109
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,4.5,False,0.6006,,model only,0.6006
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,5.5,False,0.4882,,model only,0.4882
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,6.5,False,0.3891,,model only,0.3891
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,7.5,False,0.304,,model only,0.304
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,8.5,False,0.2289,,model only,0.2289
-401910187,POR @ WAS,POR,1643257,Jayson Kent,pa,9.5,False,0.1683,,model only,0.1683
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,0.5,False,0.8972,,model only,0.8972
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,1.5,False,0.7209,,model only,0.7209
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,2.5,False,0.5291,,model only,0.5291
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,3.5,False,0.3505,,model only,0.3505
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,4.5,False,0.2124,,model only,0.2124
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,5.5,False,0.1177,,model only,0.1177
-401910187,POR @ WAS,POR,1643257,Jayson Kent,ra,6.5,False,0.0609,,model only,0.0609
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,15.5,False,0.6448,0.6927,est,0.6819
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,16.5,False,0.5935,0.6446,est,0.633
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,17.5,False,0.5426,0.5806,book,0.572
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,18.5,False,0.4926,0.5466,est,0.5344
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,19.5,True,0.4461,0.5,book,0.4878
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,20.5,False,0.4007,0.4537,est,0.4417
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,21.5,False,0.3568,0.4079,est,0.3963
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,22.5,False,0.3166,0.3652,est,0.3542
-401910187,POR @ WAS,POR,1629630,Ja Morant,pts,23.5,False,0.2801,0.3258,est,0.3155
-401910187,POR @ WAS,POR,1629630,Ja Morant,reb,0.5,False,0.9576,0.9437,est,0.9469
-401910187,POR @ WAS,POR,1629630,Ja Morant,reb,1.5,False,0.8341,0.7885,est,0.7988
-401910187,POR @ WAS,POR,1629630,Ja Morant,reb,2.5,True,0.6498,0.5792,book,0.5952
-401910187,POR @ WAS,POR,1629630,Ja Morant,reb,3.5,False,0.4488,0.3738,book,0.3907
-401910187,POR @ WAS,POR,1629630,Ja Morant,reb,4.5,False,0.285,0.2209,book,0.2354
-401910187,POR @ WAS,POR,1629630,Ja Morant,reb,5.5,False,0.1597,0.1214,book,0.1301
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,2.5,False,0.9277,0.8956,book,0.9029
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,3.5,False,0.8451,0.8132,book,0.8204
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,4.5,False,0.7266,0.6937,book,0.7011
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,5.5,True,0.5944,0.5476,book,0.5582
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,6.5,False,0.4589,0.3994,book,0.4129
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,7.5,False,0.338,0.2733,book,0.2879
-401910187,POR @ WAS,POR,1629630,Ja Morant,ast,8.5,False,0.2389,0.1731,book,0.188
-401910187,POR @ WAS,POR,1629630,Ja Morant,fg3m,0.5,False,0.7528,0.7506,book,0.7511
-401910187,POR @ WAS,POR,1629630,Ja Morant,fg3m,1.5,True,0.4202,0.445,book,0.4394
-401910187,POR @ WAS,POR,1629630,Ja Morant,fg3m,2.5,False,0.1778,0.2139,book,0.2057
-401910187,POR @ WAS,POR,1629630,Ja Morant,fg3m,3.5,False,0.0628,0.0916,book,0.0851
-401910187,POR @ WAS,POR,1629630,Ja Morant,stl,0.5,False,0.6359,0.7009,book,0.6862
-401910187,POR @ WAS,POR,1629630,Ja Morant,stl,1.5,False,0.2844,0.3709,book,0.3513
-401910187,POR @ WAS,POR,1629630,Ja Morant,stl,2.5,False,0.1051,0.156,book,0.1445
-401910187,POR @ WAS,POR,1629630,Ja Morant,blk,0.5,False,0.2281,,model only,0.2281
-401910187,POR @ WAS,POR,1629630,Ja Morant,blk,1.5,False,0.0317,,model only,0.0317
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,23.5,False,0.6992,0.6925,est,0.694
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,24.5,False,0.6578,0.6507,est,0.6523
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,25.5,False,0.6177,0.6102,est,0.6119
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,26.5,False,0.5768,0.5691,est,0.5708
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,27.5,False,0.5384,0.5306,est,0.5324
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,28.5,True,0.4973,0.4895,book,0.4913
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,29.5,False,0.4575,0.4497,est,0.4514
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,30.5,False,0.42,0.4124,est,0.4141
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,31.5,False,0.382,0.3746,est,0.3763
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,32.5,False,0.3435,0.3365,est,0.338
-401910187,POR @ WAS,POR,1629630,Ja Morant,pra,33.5,False,0.3113,0.3046,est,0.3061
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,18.5,False,0.6549,0.6665,est,0.6639
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,19.5,False,0.61,0.6321,book,0.6271
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,20.5,False,0.5657,0.5784,est,0.5755
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,21.5,False,0.5186,0.5314,est,0.5285
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,22.5,True,0.4713,0.4842,book,0.4813
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,23.5,False,0.4281,0.4408,est,0.4379
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,24.5,False,0.3879,0.3862,book,0.3866
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,25.5,False,0.3489,0.3608,est,0.3581
-401910187,POR @ WAS,POR,1629630,Ja Morant,pr,26.5,False,0.3111,0.3223,est,0.3197
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,21.5,False,0.6483,0.6573,est,0.6553
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,22.5,False,0.6061,0.6156,est,0.6134
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,23.5,False,0.5622,0.572,est,0.5698
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,24.5,False,0.5198,0.5298,est,0.5275
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,25.5,True,0.4763,0.4863,book,0.484
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,26.5,False,0.4356,0.4454,est,0.4432
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,27.5,False,0.3929,0.4024,est,0.4003
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,28.5,False,0.3533,0.3625,est,0.3604
-401910187,POR @ WAS,POR,1629630,Ja Morant,pa,29.5,False,0.3182,0.327,est,0.325
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,5.5,False,0.8852,0.8471,est,0.8557
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,6.5,False,0.8112,0.7553,est,0.7679
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,7.5,False,0.7205,0.6494,est,0.6655
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,8.5,True,0.6195,0.5391,book,0.5573
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,9.5,False,0.5139,0.4316,est,0.4502
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,10.5,False,0.4123,0.3351,est,0.3525
-401910187,POR @ WAS,POR,1629630,Ja Morant,ra,11.5,False,0.3232,0.2554,est,0.2707
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,2.5,False,0.8348,,model only,0.8348
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,3.5,False,0.7441,,model only,0.7441
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,4.5,False,0.6464,,model only,0.6464
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,5.5,False,0.548,,model only,0.548
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,6.5,False,0.4593,,model only,0.4593
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,7.5,False,0.377,,model only,0.377
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,8.5,False,0.3017,,model only,0.3017
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,9.5,False,0.2398,,model only,0.2398
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pts,10.5,False,0.1873,,model only,0.1873
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,reb,0.5,False,0.6553,,model only,0.6553
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,reb,1.5,False,0.3312,,model only,0.3312
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,reb,2.5,False,0.1405,,model only,0.1405
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,reb,3.5,False,0.0491,,model only,0.0491
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,reb,4.5,False,0.017,,model only,0.017
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ast,0.5,False,0.5399,,model only,0.5399
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ast,1.5,False,0.214,,model only,0.214
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ast,2.5,False,0.0645,,model only,0.0645
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ast,3.5,False,0.0185,,model only,0.0185
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ast,4.5,False,0.0047,,model only,0.0047
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,fg3m,0.5,False,0.6497,,model only,0.6497
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,fg3m,1.5,False,0.2943,,model only,0.2943
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,fg3m,2.5,False,0.1053,,model only,0.1053
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,fg3m,3.5,False,0.0305,,model only,0.0305
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,stl,0.5,False,0.3872,,model only,0.3872
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,stl,1.5,False,0.1134,,model only,0.1134
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,blk,0.5,False,0.0635,,model only,0.0635
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,blk,1.5,False,0.0031,,model only,0.0031
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,3.5,False,0.8493,,model only,0.8493
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,4.5,False,0.7795,,model only,0.7795
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,5.5,False,0.7044,,model only,0.7044
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,6.5,False,0.6212,,model only,0.6212
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,7.5,False,0.5406,,model only,0.5406
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,8.5,False,0.467,,model only,0.467
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,9.5,False,0.3985,,model only,0.3985
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,10.5,False,0.3345,,model only,0.3345
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,11.5,False,0.2777,,model only,0.2777
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,12.5,False,0.2275,,model only,0.2275
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pra,13.5,False,0.1825,,model only,0.1825
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,3.5,False,0.8157,,model only,0.8157
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,4.5,False,0.7332,,model only,0.7332
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,5.5,False,0.646,,model only,0.646
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,6.5,False,0.5598,,model only,0.5598
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,7.5,False,0.4766,,model only,0.4766
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,8.5,False,0.4021,,model only,0.4021
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,9.5,False,0.3332,,model only,0.3332
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,10.5,False,0.2732,,model only,0.2732
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pr,11.5,False,0.2194,,model only,0.2194
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,3.5,False,0.7955,,model only,0.7955
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,4.5,False,0.7108,,model only,0.7108
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,5.5,False,0.619,,model only,0.619
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,6.5,False,0.5312,,model only,0.5312
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,7.5,False,0.4496,,model only,0.4496
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,8.5,False,0.3732,,model only,0.3732
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,9.5,False,0.3052,,model only,0.3052
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,10.5,False,0.247,,model only,0.247
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,pa,11.5,False,0.1967,,model only,0.1967
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ra,0.5,False,0.813,,model only,0.813
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ra,1.5,False,0.5611,,model only,0.5611
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ra,2.5,False,0.3354,,model only,0.3354
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ra,3.5,False,0.1812,,model only,0.1812
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ra,4.5,False,0.087,,model only,0.087
-401910187,POR @ WAS,POR,1629018,Gary Trent Jr.,ra,5.5,False,0.0385,,model only,0.0385
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,2.5,False,0.8328,0.8741,est,0.8648
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,3.5,False,0.7263,0.7872,est,0.7734
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,4.5,False,0.6163,0.6913,est,0.6743
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,5.5,False,0.5083,0.5903,est,0.5717
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,6.5,True,0.4108,0.4929,book,0.4744
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,7.5,False,0.3242,0.4007,est,0.3834
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,8.5,False,0.2473,0.3141,est,0.299
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,9.5,False,0.1878,0.2437,est,0.2311
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pts,10.5,False,0.139,0.1837,est,0.1736
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,4.5,False,0.7138,,model only,0.7138
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,5.5,False,0.6094,,model only,0.6094
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,6.5,False,0.5018,,model only,0.5018
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,7.5,False,0.4013,,model only,0.4013
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,8.5,False,0.3114,,model only,0.3114
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,9.5,False,0.2355,,model only,0.2355
-401910187,POR @ WAS,POR,1629057,Robert Williams III,reb,10.5,False,0.1725,,model only,0.1725
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ast,0.5,False,0.6112,,model only,0.6112
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ast,1.5,False,0.2786,,model only,0.2786
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ast,2.5,False,0.1026,,model only,0.1026
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ast,3.5,False,0.0325,,model only,0.0325
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ast,4.5,False,0.0083,,model only,0.0083
-401910187,POR @ WAS,POR,1629057,Robert Williams III,fg3m,0.5,False,0.0446,,model only,0.0446
-401910187,POR @ WAS,POR,1629057,Robert Williams III,fg3m,1.5,False,0.0008,,model only,0.0008
-401910187,POR @ WAS,POR,1629057,Robert Williams III,fg3m,2.5,False,0.0001,,model only,0.0001
-401910187,POR @ WAS,POR,1629057,Robert Williams III,stl,0.5,False,0.434,,model only,0.434
-401910187,POR @ WAS,POR,1629057,Robert Williams III,stl,1.5,False,0.1333,,model only,0.1333
-401910187,POR @ WAS,POR,1629057,Robert Williams III,blk,0.5,False,0.6414,,model only,0.6414
-401910187,POR @ WAS,POR,1629057,Robert Williams III,blk,1.5,False,0.3146,,model only,0.3146
-401910187,POR @ WAS,POR,1629057,Robert Williams III,blk,2.5,False,0.1309,,model only,0.1309
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,9.5,False,0.7338,,model only,0.7338
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,10.5,False,0.6803,,model only,0.6803
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,11.5,False,0.6232,,model only,0.6232
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,12.5,False,0.5662,,model only,0.5662
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,13.5,False,0.5069,,model only,0.5069
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,14.5,False,0.4449,,model only,0.4449
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,15.5,False,0.3916,,model only,0.3916
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,16.5,False,0.3419,,model only,0.3419
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,17.5,False,0.2924,,model only,0.2924
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,18.5,False,0.2499,,model only,0.2499
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pra,19.5,False,0.2088,,model only,0.2088
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,9.5,False,0.6882,,model only,0.6882
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,10.5,False,0.6295,,model only,0.6295
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,11.5,False,0.5659,,model only,0.5659
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,12.5,False,0.5024,,model only,0.5024
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,13.5,False,0.4418,,model only,0.4418
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,14.5,False,0.3833,,model only,0.3833
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,15.5,False,0.3303,,model only,0.3303
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,16.5,False,0.2808,,model only,0.2808
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pr,17.5,False,0.2349,,model only,0.2349
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,3.5,False,0.8027,,model only,0.8027
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,4.5,False,0.7104,,model only,0.7104
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,5.5,False,0.6091,,model only,0.6091
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,6.5,False,0.5117,,model only,0.5117
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,7.5,False,0.4215,,model only,0.4215
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,8.5,False,0.3372,,model only,0.3372
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,9.5,False,0.2667,,model only,0.2667
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,10.5,False,0.2075,,model only,0.2075
-401910187,POR @ WAS,POR,1629057,Robert Williams III,pa,11.5,False,0.1584,,model only,0.1584
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,5.5,False,0.6942,,model only,0.6942
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,6.5,False,0.6028,,model only,0.6028
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,7.5,False,0.5044,,model only,0.5044
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,8.5,False,0.4094,,model only,0.4094
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,9.5,False,0.3308,,model only,0.3308
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,10.5,False,0.2583,,model only,0.2583
-401910187,POR @ WAS,POR,1629057,Robert Williams III,ra,11.5,False,0.1956,,model only,0.1956
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,18.5,False,0.6999,0.6586,est,0.668
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,19.5,False,0.6585,0.6147,est,0.6246
 401910188,CHA @ ATL,ATL,1629638,Nickeil Alexander-Walker,pts,20.5,False,0.6143,0.5685,est,0.5789
@@ -9311,10 +7992,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,ast,4.5,False,0.3995,0.35,book,0.3612
 401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,ast,5.5,False,0.2515,0.2139,book,0.2224
 401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,ast,6.5,False,0.1469,0.1214,book,0.1272
-401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,0.5,False,0.7582,0.7599,book,0.7595
-401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,1.5,True,0.4301,0.4615,book,0.4544
-401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,2.5,False,0.1853,0.2313,book,0.2209
-401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,3.5,False,0.0629,0.1027,book,0.0937
+401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,0.5,False,0.7582,0.7589,book,0.7587
+401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,1.5,True,0.4301,0.4638,book,0.4562
+401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,2.5,False,0.1853,0.2336,book,0.2227
+401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,fg3m,3.5,False,0.0629,0.105,book,0.0955
 401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,stl,0.5,False,0.5741,0.5935,book,0.5891
 401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,stl,1.5,False,0.2217,0.2568,book,0.2489
 401910194,MEM @ LAC,LAC,1627742,Brandon Ingram,stl,2.5,False,0.0668,0.0907,book,0.0853
@@ -9367,10 +8048,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,pts,12.5,False,0.4501,0.2993,est,0.3334
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,pts,13.5,False,0.3852,0.2465,est,0.2778
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,1.5,False,0.9269,0.8934,est,0.901
-401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,2.5,False,0.8247,0.7442,book,0.7624
+401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,2.5,False,0.8247,0.7427,book,0.7612
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,3.5,False,0.684,0.5819,book,0.605
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,4.5,True,0.523,0.42,book,0.4433
-401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,5.5,False,0.3721,0.2824,book,0.3027
+401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,5.5,False,0.3721,0.2832,book,0.3033
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,6.5,False,0.2453,0.1777,book,0.193
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,reb,7.5,False,0.1518,0.1113,book,0.1205
 401910194,MEM @ LAC,LAC,201572,Brook Lopez,ast,0.5,False,0.8418,,model only,0.8418
@@ -9622,15 +8303,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,LAC,1629618,Jalen Pickett,ra,6.5,False,0.3306,,model only,0.3306
 401910194,MEM @ LAC,LAC,1629618,Jalen Pickett,ra,7.5,False,0.2282,,model only,0.2282
 401910194,MEM @ LAC,LAC,1629618,Jalen Pickett,ra,8.5,False,0.1486,,model only,0.1486
-401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,4.5,False,0.8658,0.8251,est,0.8343
+401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,4.5,False,0.8658,0.8277,est,0.8364
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,5.5,False,0.7949,0.6873,book,0.7116
-401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,6.5,False,0.713,0.6449,est,0.6603
+401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,6.5,False,0.713,0.6491,est,0.6636
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,7.5,False,0.6266,0.5435,book,0.5623
-401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,8.5,True,0.5386,0.4604,book,0.4781
+401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,8.5,True,0.5386,0.465,book,0.4816
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,9.5,False,0.4533,0.3977,book,0.4103
-401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,10.5,False,0.3753,0.3052,est,0.321
+401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,10.5,False,0.3753,0.3091,est,0.3241
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,11.5,False,0.3073,0.2725,book,0.2804
-401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,12.5,False,0.2482,0.1944,est,0.2066
+401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,pts,12.5,False,0.2482,0.1973,est,0.2088
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,reb,0.5,False,0.9198,0.9082,est,0.9108
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,reb,1.5,False,0.7413,0.7122,est,0.7188
 401910194,MEM @ LAC,LAC,1642920,Kobe Sanders,reb,2.5,True,0.522,0.4853,book,0.4936
@@ -9767,12 +8448,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,pts,18.5,False,0.2082,0.3084,est,0.2857
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,pts,19.5,False,0.1752,0.2647,est,0.2445
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,1.5,False,0.8683,0.9006,est,0.8933
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,2.5,False,0.7081,0.7502,book,0.7407
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,3.5,False,0.5187,0.591,book,0.5747
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,2.5,False,0.7081,0.7562,book,0.7453
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,3.5,False,0.5187,0.5935,book,0.5766
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,4.5,True,0.3469,0.4219,book,0.405
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,5.5,False,0.2092,0.2798,book,0.2638
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,6.5,False,0.1208,0.175,book,0.1627
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,7.5,False,0.0631,0.1038,book,0.0946
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,5.5,False,0.2092,0.2824,book,0.2658
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,6.5,False,0.1208,0.1757,book,0.1633
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,reb,7.5,False,0.0631,0.1062,book,0.0965
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,ast,0.5,False,0.9395,0.9428,est,0.9421
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,ast,1.5,False,0.7875,0.7975,est,0.7952
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,ast,2.5,True,0.5744,0.5891,book,0.5858
@@ -9783,9 +8464,9 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,fg3m,1.5,True,0.434,0.5317,book,0.5096
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,fg3m,2.5,False,0.1829,0.2893,book,0.2653
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,fg3m,3.5,False,0.0613,0.1372,book,0.12
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,stl,0.5,False,0.5558,0.6713,book,0.6452
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,stl,1.5,True,0.2183,0.3411,book,0.3133
-401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,stl,2.5,False,0.0671,0.1447,book,0.1272
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,stl,0.5,False,0.5558,0.6691,book,0.6435
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,stl,1.5,True,0.2183,0.3398,book,0.3123
+401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,stl,2.5,False,0.0671,0.1412,book,0.1244
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,blk,0.5,False,0.1518,,model only,0.1518
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,blk,1.5,False,0.014,,model only,0.014
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,pra,17.5,False,0.6263,0.7412,est,0.7153
@@ -9824,15 +8505,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,ra,8.5,False,0.2898,0.3432,est,0.3311
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,ra,9.5,False,0.2,0.2425,est,0.2329
 401910194,MEM @ LAC,LAC,905254165,Keaton Wagler,ra,10.5,False,0.1324,0.1634,est,0.1564
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,9.5,False,0.5928,0.7197,book,0.691
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,10.5,False,0.5225,0.6713,est,0.6377
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,11.5,False,0.4526,0.6043,book,0.57
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,12.5,False,0.3904,0.5446,est,0.5097
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,13.5,True,0.3288,0.4776,book,0.444
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,14.5,False,0.275,0.4191,book,0.3865
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,15.5,False,0.2262,0.3531,est,0.3244
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,16.5,False,0.1883,0.3022,est,0.2765
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,17.5,False,0.1566,0.2568,book,0.2342
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,8.5,False,0.6691,0.7665,est,0.7445
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,9.5,False,0.5928,0.7027,est,0.6779
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,10.5,False,0.5225,0.6398,est,0.6133
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,11.5,False,0.4526,0.5731,est,0.5459
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,12.5,True,0.3904,0.5098,book,0.4828
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,13.5,False,0.3288,0.443,est,0.4172
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,14.5,False,0.275,0.3811,est,0.3571
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,15.5,False,0.2262,0.3219,est,0.3003
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pts,16.5,False,0.1883,0.2737,est,0.2544
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,reb,3.5,False,0.8098,0.8296,book,0.8251
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,reb,4.5,False,0.6884,0.7255,book,0.7171
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,reb,5.5,False,0.5564,0.5972,book,0.588
@@ -9840,12 +8521,12 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,reb,7.5,False,0.3182,0.3386,book,0.334
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,reb,8.5,False,0.2223,0.2348,book,0.232
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,reb,9.5,False,0.1489,0.1581,book,0.156
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,0.5,False,0.9612,0.9466,est,0.9499
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,1.5,False,0.8545,0.8078,est,0.8183
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,2.5,False,0.6991,0.635,book,0.6495
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,3.5,True,0.5201,0.4367,book,0.4555
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,4.5,False,0.3553,0.2709,book,0.29
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,5.5,False,0.227,0.1573,book,0.1731
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,0.5,False,0.9612,0.9469,est,0.9501
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,1.5,False,0.8545,0.8085,est,0.8189
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,2.5,False,0.6991,0.636,book,0.6503
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,3.5,True,0.5201,0.4378,book,0.4564
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,4.5,False,0.3553,0.2725,book,0.2912
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,5.5,False,0.227,0.1565,book,0.1724
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ast,6.5,False,0.1379,0.0873,book,0.0987
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,fg3m,0.5,False,0.638,0.7162,book,0.6985
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,fg3m,1.5,True,0.2762,0.4002,book,0.3722
@@ -9855,35 +8536,35 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,stl,1.5,False,0.1157,,model only,0.1157
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,blk,0.5,False,0.3721,,model only,0.3721
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,blk,1.5,False,0.0855,,model only,0.0855
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,18.5,False,0.6257,0.7088,est,0.69
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,19.5,False,0.5754,0.6636,est,0.6437
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,20.5,False,0.5254,0.6171,est,0.5964
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,21.5,False,0.4789,0.5723,est,0.5512
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,22.5,False,0.433,0.5264,est,0.5053
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,23.5,True,0.39,0.482,book,0.4612
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,24.5,False,0.3457,0.4348,est,0.4146
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,25.5,False,0.306,0.3909,est,0.3717
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,26.5,False,0.2694,0.3493,est,0.3312
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,27.5,False,0.2339,0.3077,est,0.291
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,28.5,False,0.2027,0.2702,est,0.2549
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,15.5,False,0.5896,0.7131,est,0.6852
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,16.5,False,0.5364,0.6668,est,0.6373
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,17.5,False,0.4793,0.6141,est,0.5837
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,18.5,False,0.427,0.563,est,0.5323
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,19.5,True,0.3755,0.5098,book,0.4795
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,20.5,False,0.33,0.46,est,0.4306
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,21.5,False,0.288,0.4116,est,0.3836
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,22.5,False,0.246,0.3607,est,0.3348
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,23.5,False,0.2112,0.3165,est,0.2927
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,12.5,False,0.6386,0.7342,est,0.7126
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,13.5,False,0.5797,0.6831,est,0.6598
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,14.5,False,0.5189,0.6277,est,0.6031
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,15.5,False,0.4564,0.5676,est,0.5425
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,16.5,True,0.4004,0.5107,book,0.4858
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,17.5,False,0.3477,0.4545,est,0.4303
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,18.5,False,0.2975,0.3983,est,0.3755
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,19.5,False,0.2543,0.3478,est,0.3266
-401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,20.5,False,0.2173,0.3026,est,0.2834
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,17.5,False,0.6732,0.7357,est,0.7216
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,18.5,False,0.6257,0.6931,est,0.6779
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,19.5,False,0.5754,0.6468,est,0.6307
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,20.5,False,0.5254,0.5993,est,0.5826
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,21.5,False,0.4789,0.5539,est,0.537
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,22.5,True,0.433,0.5078,book,0.4909
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,23.5,False,0.39,0.4634,est,0.4468
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,24.5,False,0.3457,0.4166,est,0.4005
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,25.5,False,0.306,0.3733,est,0.3581
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,26.5,False,0.2694,0.3325,est,0.3183
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pra,27.5,False,0.2339,0.292,est,0.2789
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,15.5,False,0.5896,0.6907,est,0.6679
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,16.5,False,0.5364,0.6427,est,0.6186
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,17.5,False,0.4793,0.5885,est,0.5638
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,18.5,False,0.427,0.5366,est,0.5118
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,19.5,True,0.3755,0.4831,book,0.4588
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,20.5,False,0.33,0.4336,est,0.4102
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,21.5,False,0.288,0.386,est,0.3638
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,22.5,False,0.246,0.3364,est,0.316
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pr,23.5,False,0.2112,0.2938,est,0.2751
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,12.5,False,0.6386,0.7121,est,0.6955
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,13.5,False,0.5797,0.6588,est,0.6409
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,14.5,False,0.5189,0.6016,est,0.5829
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,15.5,False,0.4564,0.5403,est,0.5213
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,16.5,True,0.4004,0.4831,book,0.4644
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,17.5,False,0.3477,0.4273,est,0.4093
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,18.5,False,0.2975,0.3722,est,0.3553
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,19.5,False,0.2543,0.3231,est,0.3076
+401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,pa,20.5,False,0.2173,0.2799,est,0.2657
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ra,6.5,False,0.7942,0.7817,est,0.7845
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ra,7.5,False,0.712,0.6964,est,0.7
 401910194,MEM @ LAC,MEM,905041935,Cameron Boozer,ra,8.5,False,0.6215,0.6037,est,0.6077
@@ -9924,26 +8605,26 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,stl,2.5,False,0.083,0.1335,book,0.1221
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,blk,0.5,False,0.3458,,model only,0.3458
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,blk,1.5,False,0.073,,model only,0.073
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,25.5,False,0.6314,0.6982,est,0.6831
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,26.5,False,0.588,0.6585,est,0.6425
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,27.5,False,0.5468,0.6197,est,0.6032
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,28.5,False,0.5048,0.5793,est,0.5625
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,25.5,False,0.6314,0.7024,est,0.6863
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,26.5,False,0.588,0.6629,est,0.646
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,27.5,False,0.5468,0.6244,est,0.6069
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,28.5,False,0.5048,0.5842,est,0.5662
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,29.5,False,0.464,0.5452,book,0.5269
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,30.5,True,0.4243,0.4989,book,0.4821
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,31.5,False,0.3873,0.4605,est,0.444
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,32.5,False,0.3518,0.4229,est,0.4069
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,33.5,False,0.3177,0.3861,est,0.3706
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,30.5,True,0.4243,0.5039,book,0.4859
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,31.5,False,0.3873,0.4655,est,0.4478
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,32.5,False,0.3518,0.4278,est,0.4106
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,33.5,False,0.3177,0.3909,est,0.3743
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,34.5,False,0.2858,0.3411,book,0.3286
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,35.5,False,0.2555,0.3167,est,0.3029
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,23.5,False,0.5666,0.655,est,0.6351
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,24.5,False,0.5223,0.6135,est,0.5929
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,25.5,False,0.477,0.5698,est,0.5489
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,26.5,False,0.4328,0.5256,est,0.5046
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,27.5,True,0.3916,0.4831,book,0.4624
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,28.5,False,0.3517,0.4407,est,0.4206
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,29.5,False,0.3167,0.4023,est,0.3829
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,30.5,False,0.2825,0.3637,est,0.3454
-401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,31.5,False,0.2515,0.3279,est,0.3107
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pra,35.5,False,0.2555,0.3211,est,0.3063
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,23.5,False,0.5666,0.6608,est,0.6395
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,24.5,False,0.5223,0.6196,est,0.5976
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,25.5,False,0.477,0.5761,est,0.5537
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,26.5,False,0.4328,0.532,est,0.5096
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,27.5,True,0.3916,0.4895,book,0.4674
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,28.5,False,0.3517,0.447,est,0.4255
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,29.5,False,0.3167,0.4084,est,0.3877
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,30.5,False,0.2825,0.3697,est,0.35
+401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pr,31.5,False,0.2515,0.3336,est,0.315
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pa,19.5,False,0.5921,0.6648,est,0.6484
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pa,20.5,False,0.5425,0.6183,est,0.6011
 401910194,MEM @ LAC,MEM,1642907,Cedric Coward,pa,21.5,False,0.4952,0.5727,est,0.5552
@@ -10000,15 +8681,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,pra,20.5,False,0.3058,,model only,0.3058
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,pra,21.5,False,0.2662,,model only,0.2662
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,pra,22.5,False,0.229,,model only,0.229
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,13.5,False,0.6181,0.6989,est,0.6806
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,14.5,False,0.5562,0.6426,est,0.6231
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,15.5,False,0.4986,0.5879,est,0.5677
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,16.5,False,0.442,0.5319,est,0.5116
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,17.5,True,0.3882,0.4765,book,0.4565
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,18.5,False,0.3391,0.4239,est,0.4047
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,19.5,False,0.2942,0.3742,est,0.3561
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,20.5,False,0.2528,0.3267,est,0.31
-401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,21.5,False,0.2152,0.2822,est,0.2671
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,13.5,False,0.6181,0.7063,est,0.6863
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,14.5,False,0.5562,0.6506,est,0.6293
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,15.5,False,0.4986,0.5964,est,0.5743
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,16.5,False,0.442,0.5407,est,0.5184
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,17.5,True,0.3882,0.4853,book,0.4634
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,18.5,False,0.3391,0.4325,est,0.4114
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,19.5,False,0.2942,0.3825,est,0.3626
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,20.5,False,0.2528,0.3345,est,0.316
+401910194,MEM @ LAC,MEM,1641744,Zach Edey,pr,21.5,False,0.2152,0.2894,est,0.2727
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,pa,5.5,False,0.8083,,model only,0.8083
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,pa,6.5,False,0.7353,,model only,0.7353
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,pa,7.5,False,0.6565,,model only,0.6565
@@ -10025,15 +8706,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,ra,9.5,False,0.3446,,model only,0.3446
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,ra,10.5,False,0.2634,,model only,0.2634
 401910194,MEM @ LAC,MEM,1641744,Zach Edey,ra,11.5,False,0.1964,,model only,0.1964
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,7.5,False,0.7027,0.7353,book,0.7279
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,8.5,False,0.625,0.6964,est,0.6802
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,9.5,False,0.5456,0.6112,book,0.5964
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,10.5,False,0.472,0.5516,est,0.5336
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,11.5,True,0.4045,0.4831,book,0.4653
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,12.5,False,0.3434,0.4185,est,0.4015
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,13.5,False,0.2867,0.3561,est,0.3404
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,14.5,False,0.2369,0.3054,book,0.2899
-401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,15.5,False,0.1969,0.2522,est,0.2397
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,7.5,False,0.7027,0.7411,book,0.7324
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,8.5,False,0.625,0.7,est,0.683
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,9.5,False,0.5456,0.6188,book,0.6023
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,10.5,False,0.472,0.5559,est,0.5369
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,11.5,True,0.4045,0.4874,book,0.4687
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,12.5,False,0.3434,0.4227,est,0.4048
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,13.5,False,0.2867,0.36,est,0.3434
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,14.5,False,0.2369,0.3115,book,0.2946
+401910194,MEM @ LAC,MEM,203924,Jerami Grant,pts,15.5,False,0.1969,0.2555,est,0.2422
 401910194,MEM @ LAC,MEM,203924,Jerami Grant,reb,0.5,False,0.8686,,model only,0.8686
 401910194,MEM @ LAC,MEM,203924,Jerami Grant,reb,1.5,False,0.6273,0.6112,book,0.6148
 401910194,MEM @ LAC,MEM,203924,Jerami Grant,reb,2.5,False,0.3808,0.3679,book,0.3708
@@ -10164,11 +8845,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,pts,9.5,False,0.0813,0.2139,book,0.1839
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,0.5,False,0.9507,0.9656,est,0.9622
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,1.5,False,0.8263,0.8737,est,0.863
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,2.5,False,0.6492,0.7115,book,0.6974
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,2.5,False,0.6492,0.711,book,0.697
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,3.5,True,0.4605,0.5539,book,0.5328
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,4.5,False,0.2985,0.4011,book,0.3779
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,5.5,False,0.1815,0.2686,book,0.2489
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,6.5,False,0.1002,0.1715,book,0.1554
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,5.5,False,0.1815,0.2693,book,0.2494
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,reb,6.5,False,0.1002,0.1718,book,0.1556
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,ast,0.5,False,0.7861,,model only,0.7861
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,ast,1.5,False,0.4899,0.5737,book,0.5548
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,ast,2.5,False,0.2517,0.3302,book,0.3125
@@ -10182,17 +8863,17 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,stl,2.5,False,0.0719,0.1087,book,0.1004
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,blk,0.5,False,0.3076,,model only,0.3076
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,blk,1.5,False,0.0585,,model only,0.0585
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,6.5,False,0.777,0.8693,est,0.8485
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,7.5,False,0.6943,0.8127,est,0.7859
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,8.5,False,0.6091,0.7485,est,0.717
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,9.5,False,0.5206,0.6747,est,0.6399
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,10.5,False,0.4341,0.5943,est,0.5581
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,11.5,True,0.356,0.5136,book,0.478
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,12.5,False,0.2843,0.4314,est,0.3981
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,13.5,False,0.2242,0.3557,est,0.326
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,14.5,False,0.1756,0.2891,est,0.2634
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,15.5,False,0.1325,0.2259,est,0.2048
-401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,16.5,False,0.0972,0.1706,est,0.154
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,6.5,False,0.777,0.871,est,0.8498
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,7.5,False,0.6943,0.8149,est,0.7877
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,8.5,False,0.6091,0.7513,est,0.7191
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,9.5,False,0.5206,0.6779,est,0.6424
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,10.5,False,0.4341,0.5978,est,0.5608
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,11.5,True,0.356,0.5173,book,0.4809
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,12.5,False,0.2843,0.435,est,0.4009
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,13.5,False,0.2242,0.3591,est,0.3286
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,14.5,False,0.1756,0.2922,est,0.2658
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,15.5,False,0.1325,0.2285,est,0.2068
+401910194,MEM @ LAC,MEM,1631200,Kris Murray,pra,16.5,False,0.0972,0.1727,est,0.1557
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,pr,5.5,False,0.7493,0.847,est,0.8249
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,pr,6.5,False,0.6534,0.7774,est,0.7494
 401910194,MEM @ LAC,MEM,1631200,Kris Murray,pr,7.5,False,0.5528,0.696,est,0.6636
@@ -10383,26 +9064,26 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1642285,Cam Spencer,stl,2.5,False,0.1219,0.1337,book,0.131
 401910194,MEM @ LAC,MEM,1642285,Cam Spencer,blk,0.5,False,0.1778,,model only,0.1778
 401910194,MEM @ LAC,MEM,1642285,Cam Spencer,blk,1.5,False,0.0175,,model only,0.0175
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,21.5,False,0.6354,0.7274,est,0.7066
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,22.5,False,0.588,0.686,est,0.6638
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,23.5,False,0.5402,0.6426,est,0.6195
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,24.5,False,0.4916,0.596,book,0.5724
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,25.5,False,0.4465,0.5525,est,0.5285
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,26.5,True,0.4018,0.5069,book,0.4831
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,27.5,False,0.3601,0.4628,est,0.4395
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,28.5,False,0.3216,0.4205,est,0.3982
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,29.5,False,0.2848,0.3709,book,0.3514
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,30.5,False,0.2498,0.3376,est,0.3178
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,31.5,False,0.2187,0.3,est,0.2816
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,15.5,False,0.6205,0.7165,est,0.6948
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,16.5,False,0.5641,0.6668,est,0.6436
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,17.5,False,0.5061,0.613,est,0.5888
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,18.5,False,0.4514,0.5599,est,0.5354
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,19.5,True,0.4002,0.5078,book,0.4835
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,20.5,False,0.3494,0.4537,est,0.4301
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,21.5,False,0.3033,0.4023,est,0.3799
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,22.5,False,0.2634,0.356,est,0.335
-401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,23.5,False,0.2254,0.3102,est,0.2911
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,21.5,False,0.6354,0.7289,est,0.7078
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,22.5,False,0.588,0.6876,est,0.6651
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,23.5,False,0.5402,0.6444,est,0.6208
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,24.5,False,0.4916,0.602,book,0.577
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,25.5,False,0.4465,0.5544,est,0.53
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,26.5,True,0.4018,0.5088,book,0.4846
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,27.5,False,0.3601,0.4646,est,0.441
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,28.5,False,0.3216,0.4224,est,0.3996
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,29.5,False,0.2848,0.3753,book,0.3548
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,30.5,False,0.2498,0.3393,est,0.3191
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pra,31.5,False,0.2187,0.3016,est,0.2829
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,15.5,False,0.6205,0.7189,est,0.6966
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,16.5,False,0.5641,0.6693,est,0.6456
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,17.5,False,0.5061,0.6158,est,0.591
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,18.5,False,0.4514,0.5627,est,0.5376
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,19.5,True,0.4002,0.5107,book,0.4857
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,20.5,False,0.3494,0.4566,est,0.4323
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,21.5,False,0.3033,0.4051,est,0.3821
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,22.5,False,0.2634,0.3586,est,0.3371
+401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pr,23.5,False,0.2254,0.3127,est,0.293
 401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pa,18.5,False,0.6281,0.7121,est,0.6931
 401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pa,19.5,False,0.5747,0.666,book,0.6454
 401910194,MEM @ LAC,MEM,1642285,Cam Spencer,pa,20.5,False,0.5202,0.6136,est,0.5925
@@ -10503,10 +9184,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,ast,2.5,False,0.1519,0.1728,book,0.1681
 401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,ast,3.5,False,0.0545,0.0708,book,0.0671
 401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,ast,4.5,False,0.0163,0.0346,book,0.0305
-401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,0.5,False,0.7362,0.7407,book,0.7397
-401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,1.5,True,0.3715,0.4307,book,0.4173
-401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,2.5,False,0.1365,0.2045,book,0.1891
-401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,3.5,False,0.0411,0.089,book,0.0782
+401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,0.5,False,0.7362,0.7374,book,0.7371
+401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,1.5,True,0.3715,0.4317,book,0.4181
+401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,2.5,False,0.1365,0.2014,book,0.1867
+401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,fg3m,3.5,False,0.0411,0.085,book,0.0751
 401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,stl,0.5,False,0.458,,model only,0.458
 401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,stl,1.5,False,0.142,,model only,0.142
 401910194,MEM @ LAC,MEM,1642377,Jaylen Wells,blk,0.5,False,0.1119,,model only,0.1119

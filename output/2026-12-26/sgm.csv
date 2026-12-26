@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ WAS,Will Riley 10+ pts + Alex Sarr 1+ 3pm,2,0.5139,0.4468,2.24,2.35,2.37,0.0591,1.01,2.10-2.50
-POR @ WAS,Will Riley 10+ pts + Alex Sarr 15+ pr,2,0.5268,0.4651,2.15,2.26,2.27,0.0544,1.01,2.10-2.50
-POR @ WAS,Will Riley 10+ pts + Alex Sarr 15+ pra,2,0.5617,0.4963,2.02,2.12,2.12,0.053,1.009,2.10-2.50
-POR @ WAS,Will Riley 10+ pts + Trae Young 10+ pts,2,0.5865,0.5216,1.92,2.01,2.01,0.0471,1.005,1.85-2.10
-POR @ WAS,Will Riley 10+ pts + AJ Dybantsa 4+ reb,2,0.5702,0.5088,1.97,2.06,2.05,0.0415,1.001,1.85-2.10
-POR @ WAS,Will Riley 10+ pts + Trae Young 10+ pts + Alex Sarr 10+ pr,3,0.571,0.4854,2.06,2.16,2.05,-0.0038,1.009,1.85-2.10
-POR @ WAS,Sidy Cissoko 5+ pts + Trae Young 10+ pts,2,0.7128,0.5286,1.89,1.99,1.83,-0.0312,1.002,1.65-1.85
-POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Trae Young 6+ ast,3,0.6322,0.5191,1.93,2.02,1.68,-0.1293,1.004,1.65-1.85
-POR @ WAS,Alex Sarr 1+ 3pm + Trae Young 1+ 3pm + Scoot Henderson 1+ 3pm,3,0.6445,0.5289,1.89,1.99,1.64,-0.1321,1.001,1.50-1.65
-POR @ WAS,Scoot Henderson 1+ 3pm + Trae Young 6+ ast + Alex Sarr 15+ pra,3,0.6912,0.5766,1.73,1.82,1.5,-0.1341,1.004,1.50-1.65
-POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Trae Young 10+ pts,3,0.6679,0.5557,1.8,1.89,1.56,-0.1341,1.003,1.50-1.65
-POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Deni Avdija 1+ 3pm,3,0.6128,0.5137,1.95,2.04,1.67,-0.1397,0.999,1.65-1.85
 CHA @ ATL,ATL win + Nickeil Alexander-Walker 3+ ast,2,0.4197,0.4136,2.42,2.54,2.35,-0.0269,1.027,2.10-2.50
 CHA @ ATL,ATL -5.5 + Onyeka Okongwu 10+ pts,2,0.3869,0.4121,2.43,2.55,2.33,-0.0402,1.028,2.10-2.50
 CHA @ ATL,ATL -5.5 + Corey Kispert 10+ pa,2,0.3796,0.4133,2.42,2.54,2.32,-0.0408,1.034,2.10-2.50
