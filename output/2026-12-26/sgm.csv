@@ -56,18 +56,18 @@ DET @ CHI,DET win + Kevin Huerter 10+ pra,2,0.39,0.5452,1.83,1.93,1.72,-0.0605,1
 DET @ CHI,DET win + Duncan Robinson 1+ 3pm,2,0.4052,0.5717,1.75,1.84,1.62,-0.0725,1.012,1.50-1.65
 DET @ CHI,DET win + Isaac Okoro 5+ pra,2,0.4021,0.5647,1.77,1.86,1.62,-0.0874,0.994,1.50-1.65
 DET @ CHI,Duncan Robinson 10+ pr + Ausar Thompson 1+ stl + Isaac Okoro 5+ pr,3,0.6554,0.5688,1.76,1.85,1.5,-0.1447,1.004,1.50-1.65
-PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.3849,2.6,2.73,2.48,-0.046,1.017,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Jordan Goodwin 10+ pra,2,0.5078,0.3897,2.57,2.69,2.43,-0.0515,0.997,2.10-2.50
+PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.383,2.61,2.74,2.49,-0.0445,1.017,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Jordan Goodwin 10+ pra,2,0.5078,0.3877,2.58,2.71,2.45,-0.05,0.997,2.10-2.50
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pr,2,0.5634,0.4411,2.27,2.38,2.15,-0.053,1.002,2.10-2.50
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4683,2.14,2.24,2.01,-0.06,1.001,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.4737,2.11,2.22,1.98,-0.0627,0.998,1.85-2.10
-PHX @ DAL,Daniel Gafford 8+ reb + Ryan Dunn 5+ pra,2,0.564,0.463,2.16,2.27,2.02,-0.0636,1.002,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pr,2,0.6269,0.5068,1.97,2.07,1.84,-0.068,0.998,1.65-1.85
-PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pa,2,0.6119,0.5031,1.99,2.09,1.85,-0.0717,0.998,1.65-1.85
-PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pra,2,0.6548,0.5396,1.85,1.95,1.72,-0.0723,0.999,1.65-1.85
-PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5741,1.74,1.83,1.6,-0.0789,0.999,1.50-1.65
-PHX @ DAL,Caleb Martin ast under 3.5 + Zaccharie Risacher 10+ pra,2,0.6734,0.564,1.77,1.86,1.63,-0.079,0.997,1.50-1.65
-PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.5872,1.7,1.79,1.55,-0.0896,1.0,1.50-1.65
+PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.47,2.13,2.23,2.0,-0.0602,0.998,1.85-2.10
+PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Caleb Martin 5+ pr,2,0.5977,0.4782,2.09,2.2,1.96,-0.0635,0.998,1.85-2.10
+PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pr,2,0.6269,0.5053,1.98,2.08,1.85,-0.067,0.998,1.65-1.85
+PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pr,2,0.627,0.5105,1.96,2.06,1.83,-0.0681,0.999,1.65-1.85
+PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5209,1.92,2.02,1.79,-0.0693,1.01,1.65-1.85
+PHX @ DAL,Caleb Martin ast under 3.5 + Zaccharie Risacher 10+ pra,2,0.6734,0.5623,1.78,1.87,1.64,-0.078,0.997,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5724,1.75,1.83,1.61,-0.0781,0.999,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7209,0.6102,1.64,1.72,1.51,-0.08,1.001,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4864,2.06,2.16,1.99,-0.0334,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4705,2.13,2.23,2.05,-0.0377,1.006,1.85-2.10
 MEM @ LAC,Brook Lopez 16+ pra + Jaylen Wells 5+ pa,2,0.6144,0.466,2.15,2.25,2.06,-0.0386,1.002,1.85-2.10
