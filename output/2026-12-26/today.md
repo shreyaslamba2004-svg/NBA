@@ -1,6 +1,6 @@
 # NBA model · Sat 26 Dec 2026 (US date)
 
-Updated **Sun 27 Dec, 12:15 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-26/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 27 Dec, 12:17 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-26/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -68,8 +68,8 @@ Game lines below assume every questionable player sits; each game's section show
 |---|--:|--:|--:|--:|--:|--:|--:|
 | POR @ WAS | Sun 27 Dec 05:00 | 116.8–106.9 | POR 76% | 1.32 / 4.11 | WAS +10.5 | 223.5 | WAS +5.5 covers 38%; o223.5 50% |
 | CHA @ ATL | Sun 27 Dec 07:30 | 106.8–111.3 | CHA 38% | 2.63 / 1.61 | ATL -4.5 | 217.5 | ATL -5.5 covers 48%; o215.5 55% |
-| IND @ UTA | Sun 27 Dec 09:00 | 121.7–113.6 | IND 72% | 1.40 / 3.52 | UTA +8.5 | 235.5 | UTA +3.5 covers 37%; o232.5 56% |
-| NOP @ BKN | Sun 27 Dec 10:00 | 110.4–113.3 | NOP 41% | 2.41 / 1.71 | BKN -3.5 | 223.5 | BKN -2.5 covers 53%; o225.5 46% |
+| IND @ UTA | Sun 27 Dec 09:00 | 121.7–113.6 | IND 72% | 1.40 / 3.52 | UTA +8.5 | 235.5 | UTA +2.5 covers 34%; o232.5 56% |
+| NOP @ BKN | Sun 27 Dec 10:00 | 110.4–113.3 | NOP 41% | 2.41 / 1.71 | BKN -3.5 | 223.5 | BKN -2.5 covers 53%; o224.5 48% |
 | TOR @ ORL | Sun 27 Dec 11:00 | 107.2–110.0 | TOR 42% | 2.38 / 1.73 | ORL -3.5 | 217.5 | ORL -3.5 covers 49%; o216.5 51% |
 | DET @ CHI | Sun 27 Dec 12:00 | 114.6–114.5 | DET 50% | 1.98 / 2.02 | CHI +0.5 | 228.5 | CHI +3.5 covers 59%; o225.5 57% |
 | PHX @ DAL | Sun 27 Dec 12:00 | 111.4–111.7 | PHX 49% | 2.04 / 1.96 | DAL +0.5 | 222.5 | DAL -3.5 covers 42%; o221.5 53% |
@@ -295,10 +295,10 @@ Out: Josh Green (UTA), Darryn Peterson (UTA), Tyrese Haliburton (IND), Quenton J
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 121.7–113.6 | IND 72% | 1.40 / 3.52 | UTA +8.5 | 235.5 | UTA +3.5 covers 37%; o232.5 56% |
-| Expected (weighted by chance each plays) | 121.0–115.2 | IND 66% | 1.53 / 2.90 | UTA +5.5 | 235.5 | UTA +3.5 covers 43%; o232.5 58% |
-| if Jusuf Nurkic plays | 121.3–114.5 | IND 68% | 1.47 / 3.15 | UTA +6.5 | 235.5 | UTA +3.5 covers 40%; o232.5 57% |
-| if Lauri Markkanen plays | 120.8–115.3 | IND 65% | 1.54 / 2.85 | UTA +5.5 | 235.5 | UTA +3.5 covers 44%; o232.5 57% |
+| Confirmed players only | 121.7–113.6 | IND 72% | 1.40 / 3.52 | UTA +8.5 | 235.5 | UTA +2.5 covers 34%; o232.5 56% |
+| Expected (weighted by chance each plays) | 121.0–115.2 | IND 66% | 1.53 / 2.90 | UTA +5.5 | 235.5 | UTA +2.5 covers 40%; o232.5 58% |
+| if Jusuf Nurkic plays | 121.3–114.5 | IND 68% | 1.47 / 3.15 | UTA +6.5 | 235.5 | UTA +2.5 covers 38%; o232.5 57% |
+| if Lauri Markkanen plays | 120.8–115.3 | IND 65% | 1.54 / 2.85 | UTA +5.5 | 235.5 | UTA +2.5 covers 41%; o232.5 57% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -421,8 +421,8 @@ Out: Chaney Johnson (BKN), Drake Powell (BKN), Ben Saraf (BKN), Nolan Traore (BK
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 110.4–113.3 | NOP 41% | 2.41 / 1.71 | BKN -3.5 | 223.5 | BKN -2.5 covers 53%; o225.5 46% |
-| Expected (weighted by chance each plays) | 110.4–113.4 | NOP 41% | 2.42 / 1.71 | BKN -3.5 | 224.5 | BKN -2.5 covers 53%; o225.5 47% |
+| Confirmed players only | 110.4–113.3 | NOP 41% | 2.41 / 1.71 | BKN -3.5 | 223.5 | BKN -2.5 covers 53%; o224.5 48% |
+| Expected (weighted by chance each plays) | 110.4–113.4 | NOP 41% | 2.42 / 1.71 | BKN -3.5 | 224.5 | BKN -2.5 covers 53%; o224.5 49% |
 
 **Questionable players: chance to play, and their projection if they do**
 
