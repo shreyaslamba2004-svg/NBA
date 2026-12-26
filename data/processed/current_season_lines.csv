@@ -475,3 +475,8 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910184,2026-12-23,LAL,DEN,Draft Kings,-2.5,232.5,-110.0,-110.0,-148,125,-118.0,-103.0,-4.5,236.5,"Tre Maddox, Scott Twardoski, Justin Van Duyne"
 401910185,2026-12-23,SAC,DAL,Draft Kings,7.5,228.5,-107.0,-113.0,228,-279,-116.0,-105.0,5.5,223.5,"Jason Goldenberg, Jacyn Goble, Rodney Mott"
 401910186,2026-12-23,LAC,GSW,Draft Kings,5.5,230.5,-105.0,-115.0,180,-217,-105.0,-115.0,4.5,225.5,"Derrick Collins, Kevin Cutler, Robert Hussey"
+401909097,2026-12-25,NYK,SAS,DraftKings,4.5,211.5,-113.0,-107.0,155,-185,-109.0,-111.0,-1.5,229.5,"James Capers, Karl Lane, Sha'Rae Mitchell"
+401909098,2026-12-25,BOS,MIA,DraftKings,-6.5,226.5,-105.0,-115.0,-230,191,-110.0,-110.0,-5.5,229.5,"Marat Kogut, Josh Tiven, Nate Green"
+401909099,2026-12-25,LAL,PHI,DraftKings,-2.5,218.5,-106.0,-114.0,-131,111,-107.0,-113.0,-1.5,234.5,"Tony Brothers, Natalie Sago, Robert Hussey"
+401909100,2026-12-25,MIN,OKC,DraftKings,-3.5,223.5,-112.0,-108.0,-173,145,-114.0,-106.0,3.5,231.5,"Marc Davis, Ray Acosta, John Butler"
+401909101,2026-12-25,GSW,DEN,DraftKings,3.5,236.5,-105.0,-115.0,131,-156,-115.0,-105.0,2.5,233.5,"Ed Malloy, Sean Wright, Jason Goldenberg"
