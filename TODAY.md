@@ -1,6 +1,6 @@
 # NBA model · Sat 26 Dec 2026 (US date)
 
-Updated **Sun 27 Dec, 03:24 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-26/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 27 Dec, 03:29 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-26/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -429,12 +429,6 @@ Out: Josh Green (UTA), Darryn Peterson (UTA), Tyrese Haliburton (IND), Quenton J
 ### NOP @ BKN
 Out: Chaney Johnson (BKN), Drake Powell (BKN), Ben Saraf (BKN), Nolan Traore (BKN), Jaron Pierre Jr. (NOP)
 
-**Best player props (main lines)**
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Michael Porter Jr. PR under 25.5 | NOP @ BKN | draftkings | 1.93 | 1.93 | 1.58 | 63.3% | 48.3% | 51.7% | +0.0% | +22.5% | 0.0% |
-
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
 | Confirmed players only | 110.4–113.3 | NOP 41% | 2.41 / 1.71 | BKN -3.5 | 223.5 | BKN -2.5 covers 53%; o225.5 46% |
@@ -535,7 +529,7 @@ Out: Paolo Banchero (ORL), Goga Bitadze (ORL), Jonathan Isaac (ORL), Noah Penda 
 | Anthony Black | 99% | 33.2<br><sub>31,33,26,28,34</sub> | 14.7<br><sub>7,9,4,11,19</sub> | 12.5 · –<br><sub>o 53% · u 47%</sub> | 4.6<br><sub>3,5,5,5,3</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 4.7<br><sub>1,5,4,4,3</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 1.6<br><sub>0,1,0,1,3</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.6 | 0.8 | 2.5 | 24.0 |
 | Jalen Suggs | 99% | 32.7<br><sub>26,36,32,25,35</sub> | 17.2<br><sub>11,45,21,22,15</sub> | 16.5 · –<br><sub>o 51% · u 49%</sub> | 5.2<br><sub>3,7,9,2,7</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 5.8<br><sub>7,7,3,11,9</sub> | 5.5<br><sub>o 49% · u 51%</sub> | 2.2<br><sub>1,3,2,2,3</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 1.8 | 0.5 | 3.4 | 28.2 |
 | Nikola Vucevic | 96% | 24.4<br><sub>12,33,31,26,25</sub> | 9.8<br><sub>13,6,3,18,16</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 7.0<br><sub>6,11,9,7,8</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.3<br><sub>2,2,6,3,1</sub> |  | 1.1<br><sub>1,0,1,2,3</sub> |  | 0.5 | 0.6 | 1.0 | 19.1 |
-| Kevin Porter Jr. | 91% | 21.5<br><sub>21,18,23,19,15</sub> | 11.2<br><sub>15,4,13,12,10</sub> | 10.5 · –<br><sub>o 47% · u 53%</sub> | 3.4<br><sub>4,1,4,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.6<br><sub>6,1,1,2,3</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,0,0,1,0</sub> |  | 1.1 | 0.2 | 2.1 | 18.2 |
+| Kevin Porter Jr. | 91% | 21.5<br><sub>21,18,23,19,15</sub> | 11.2<br><sub>15,4,13,12,10</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 3.4<br><sub>4,1,4,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.6<br><sub>6,1,1,2,3</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,0,0,1,0</sub> |  | 1.1 | 0.2 | 2.1 | 18.2 |
 | Jevon Carter | 86% | 13.4<br><sub>19,17,-,17,4</sub> | 4.4<br><sub>9,2,-,0,0</sub> |  | 1.3<br><sub>0,0,-,4,0</sub> |  | 1.4<br><sub>3,1,-,1,2</sub> |  | 0.6<br><sub>2,0,-,0,0</sub> |  | 0.6 | 0.2 | 0.5 | 7.1 |
 | Colin Castleton | 58% | 12.5<br><sub>3,-,-,17,12</sub> | 3.7<br><sub>3,-,-,2,6</sub> |  | 3.6<br><sub>1,-,-,3,6</sub> |  | 0.7<br><sub>0,-,-,1,1</sub> |  | 0.0<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.4 | 0.7 | 8.1 |
 | Jamal Cain | 64% | 11.9<br><sub>7,-,-,6,1</sub> | 4.4<br><sub>1,-,-,5,0</sub> |  | 2.3<br><sub>0,-,-,5,1</sub> |  | 0.5<br><sub>0,-,-,0,0</sub> |  | 0.4<br><sub>0,-,-,1,0</sub> |  | 0.3 | 0.2 | 0.5 | 7.2 |
@@ -553,7 +547,7 @@ Out: Paolo Banchero (ORL), Goga Bitadze (ORL), Jonathan Isaac (ORL), Noah Penda 
 | Anthony Black (ORL) | 99% | 33.2<br><sub>31,33,26,28,34</sub> | 14.6<br><sub>7,9,4,11,19</sub> | 12.5 · –<br><sub>o 53% · u 47%</sub> | 4.5<br><sub>3,5,5,5,3</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 4.7<br><sub>1,5,4,4,3</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>0,1,0,1,3</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.6 | 0.7 | 2.5 | 23.8 |
 | Jalen Suggs (ORL) | 99% | 32.7<br><sub>26,36,32,25,35</sub> | 17.0<br><sub>11,45,21,22,15</sub> | 16.5 · –<br><sub>o 51% · u 49%</sub> | 5.2<br><sub>3,7,9,2,7</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 5.8<br><sub>7,7,3,11,9</sub> | 5.5<br><sub>o 49% · u 51%</sub> | 2.2<br><sub>1,3,2,2,3</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 1.8 | 0.5 | 3.4 | 28.0 |
 | Nikola Vucevic (ORL) | 96% | 24.4<br><sub>12,33,31,26,25</sub> | 9.7<br><sub>13,6,3,18,16</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 6.9<br><sub>6,11,9,7,8</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.3<br><sub>2,2,6,3,1</sub> |  | 1.1<br><sub>1,0,1,2,3</sub> |  | 0.5 | 0.6 | 1.1 | 18.9 |
-| Kevin Porter Jr. (ORL) | 91% | 21.5<br><sub>21,18,23,19,15</sub> | 11.1<br><sub>15,4,13,12,10</sub> | 10.5 · –<br><sub>o 47% · u 53%</sub> | 3.4<br><sub>4,1,4,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.6<br><sub>6,1,1,2,3</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,0,0,1,0</sub> |  | 1.1 | 0.2 | 2.1 | 18.1 |
+| Kevin Porter Jr. (ORL) | 91% | 21.5<br><sub>21,18,23,19,15</sub> | 11.1<br><sub>15,4,13,12,10</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 3.4<br><sub>4,1,4,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.6<br><sub>6,1,1,2,3</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,0,0,1,0</sub> |  | 1.1 | 0.2 | 2.1 | 18.1 |
 | Jevon Carter (ORL) | 86% | 13.4<br><sub>19,17,-,17,4</sub> | 4.4<br><sub>9,2,-,0,0</sub> |  | 1.3<br><sub>0,0,-,4,0</sub> |  | 1.4<br><sub>3,1,-,1,2</sub> |  | 0.6<br><sub>2,0,-,0,0</sub> |  | 0.6 | 0.2 | 0.5 | 7.1 |
 | Colin Castleton (ORL) | 58% | 12.5<br><sub>3,-,-,17,12</sub> | 3.7<br><sub>3,-,-,2,6</sub> |  | 3.7<br><sub>1,-,-,3,6</sub> |  | 0.8<br><sub>0,-,-,1,1</sub> |  | 0.0<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.4 | 0.7 | 8.1 |
 | Jamal Cain (ORL) | 64% | 11.9<br><sub>7,-,-,6,1</sub> | 4.4<br><sub>1,-,-,5,0</sub> |  | 2.3<br><sub>0,-,-,5,1</sub> |  | 0.5<br><sub>0,-,-,0,0</sub> |  | 0.4<br><sub>0,-,-,1,0</sub> |  | 0.3 | 0.2 | 0.5 | 7.2 |
@@ -583,7 +577,7 @@ Out: Paolo Banchero (ORL), Goga Bitadze (ORL), Jonathan Isaac (ORL), Noah Penda 
 | Anthony Black (ORL) | 99% | 33.1<br><sub>31,33,26,28,34</sub> | 14.7<br><sub>7,9,4,11,19</sub> | 12.5 · –<br><sub>o 53% · u 47%</sub> | 4.6<br><sub>3,5,5,5,3</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 4.7<br><sub>1,5,4,4,3</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>0,1,0,1,3</sub> | 1.5<br><sub>o 41% · u 59%</sub> | 1.6 | 0.7 | 2.5 | 23.9 |
 | Jalen Suggs (ORL) | 99% | 32.6<br><sub>26,36,32,25,35</sub> | 17.1<br><sub>11,45,21,22,15</sub> | 16.5 · –<br><sub>o 51% · u 49%</sub> | 5.2<br><sub>3,7,9,2,7</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 5.8<br><sub>7,7,3,11,9</sub> | 5.5<br><sub>o 49% · u 51%</sub> | 2.2<br><sub>1,3,2,2,3</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 1.7 | 0.5 | 3.4 | 28.1 |
 | Nikola Vucevic (ORL) | 96% | 24.4<br><sub>12,33,31,26,25</sub> | 9.7<br><sub>13,6,3,18,16</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 7.0<br><sub>6,11,9,7,8</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.3<br><sub>2,2,6,3,1</sub> |  | 1.1<br><sub>1,0,1,2,3</sub> |  | 0.5 | 0.6 | 1.1 | 19.0 |
-| Kevin Porter Jr. (ORL) | 91% | 21.4<br><sub>21,18,23,19,15</sub> | 11.2<br><sub>15,4,13,12,10</sub> | 10.5 · –<br><sub>o 47% · u 53%</sub> | 3.4<br><sub>4,1,4,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.6<br><sub>6,1,1,2,3</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,0,0,1,0</sub> |  | 1.1 | 0.2 | 2.1 | 18.2 |
+| Kevin Porter Jr. (ORL) | 91% | 21.4<br><sub>21,18,23,19,15</sub> | 11.2<br><sub>15,4,13,12,10</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 3.4<br><sub>4,1,4,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.6<br><sub>6,1,1,2,3</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,0,0,1,0</sub> |  | 1.1 | 0.2 | 2.1 | 18.2 |
 | Jevon Carter (ORL) | 86% | 13.4<br><sub>19,17,-,17,4</sub> | 4.4<br><sub>9,2,-,0,0</sub> |  | 1.3<br><sub>0,0,-,4,0</sub> |  | 1.4<br><sub>3,1,-,1,2</sub> |  | 0.6<br><sub>2,0,-,0,0</sub> |  | 0.6 | 0.2 | 0.5 | 7.2 |
 | Colin Castleton (ORL) | 58% | 12.4<br><sub>3,-,-,17,12</sub> | 3.7<br><sub>3,-,-,2,6</sub> |  | 3.6<br><sub>1,-,-,3,6</sub> |  | 0.7<br><sub>0,-,-,1,1</sub> |  | 0.0<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.4 | 0.7 | 8.0 |
 | Jamal Cain (ORL) | 64% | 11.8<br><sub>7,-,-,6,1</sub> | 4.3<br><sub>1,-,-,5,0</sub> |  | 2.3<br><sub>0,-,-,5,1</sub> |  | 0.5<br><sub>0,-,-,0,0</sub> |  | 0.4<br><sub>0,-,-,1,0</sub> |  | 0.3 | 0.2 | 0.5 | 7.1 |
