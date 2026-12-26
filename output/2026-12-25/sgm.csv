@@ -1,10 +1,10 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ GSW,Charles Bassey 14+ pr + Brandin Podziemski 15+ pa,2,0.5815,0.4214,2.37,2.49,2.34,-0.0121,1.009,2.10-2.50
-DEN @ GSW,Charles Bassey 14+ pr + Brandin Podziemski 20+ pra,2,0.5729,0.4152,2.41,2.53,2.38,-0.0121,1.009,2.10-2.50
-DEN @ GSW,Brandin Podziemski 20+ pa + Charles Bassey 10+ pra,2,0.5886,0.43,2.33,2.44,2.28,-0.0184,1.01,2.10-2.50
-DEN @ GSW,Charles Bassey 14+ pr + Brandon Williams 5+ pa,2,0.6219,0.4815,2.08,2.18,2.01,-0.0342,1.008,1.85-2.10
-DEN @ GSW,Brandin Podziemski 20+ pa + Brandon Williams 5+ pa,2,0.6201,0.4791,2.09,2.19,2.01,-0.0391,1.006,1.85-2.10
-DEN @ GSW,Charles Bassey 14+ pr + Yaxel Lendeborg 20+ pra,2,0.5997,0.4756,2.1,2.21,2.02,-0.0405,1.009,1.85-2.10
-DEN @ GSW,Charles Bassey 6+ reb + Jamal Murray 1+ 3pm,2,0.6347,0.5158,1.94,2.04,1.82,-0.0629,1.002,1.65-1.85
-DEN @ GSW,Brandin Podziemski 15+ pa + Charles Bassey 10+ pra + Brandon Williams 5+ pa + Yaxel Lendeborg 20+ pra,4,0.6621,0.4898,2.04,2.14,1.74,-0.1459,1.019,1.65-1.85
-DEN @ GSW,Brandin Podziemski 20+ pra + Charles Bassey 10+ pra + Brandon Williams 5+ pa + Yaxel Lendeborg 20+ pra,4,0.6516,0.4821,2.07,2.18,1.77,-0.147,1.018,1.65-1.85
+DEN @ GSW,Brandin Podziemski 20+ pa + Charles Bassey 10+ pra,2,0.5886,0.4266,2.34,2.46,2.3,-0.0191,1.01,2.10-2.50
+DEN @ GSW,Charles Bassey 14+ pr + Brandin Podziemski 15+ pa,2,0.5815,0.4214,2.37,2.49,2.32,-0.0203,1.009,2.10-2.50
+DEN @ GSW,Charles Bassey 14+ pr + Brandin Podziemski 20+ pra,2,0.5729,0.416,2.4,2.52,2.35,-0.0211,1.009,2.10-2.50
+DEN @ GSW,DEN win + Charles Bassey 4+ reb,2,0.4593,0.4913,2.04,2.14,1.99,-0.0227,1.002,1.85-2.10
+DEN @ GSW,DEN win + Charles Bassey 10+ pra,2,0.4679,0.4974,2.01,2.11,1.96,-0.027,0.996,1.85-2.10
+DEN @ GSW,DEN win + Jamal Murray 2+ 3pm,2,0.4223,0.4831,2.07,2.17,2.01,-0.0277,1.018,1.85-2.10
+DEN @ GSW,DEN win + Brandin Podziemski 15+ pra,2,0.5104,0.5607,1.78,1.87,1.71,-0.0393,0.994,1.65-1.85
+DEN @ GSW,DEN win + Brandin Podziemski 1+ 3pm,2,0.4959,0.5556,1.8,1.89,1.71,-0.0473,0.992,1.65-1.85
+DEN @ GSW,Charles Bassey 6+ reb + Jamal Murray 1+ 3pm,2,0.6347,0.5127,1.95,2.05,1.83,-0.0624,1.002,1.65-1.85
