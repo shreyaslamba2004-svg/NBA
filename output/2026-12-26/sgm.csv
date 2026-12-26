@@ -11,18 +11,17 @@ CHA @ ATL,ATL win + Onyeka Okongwu 1+ 3pm,2,0.5388,0.5677,1.76,1.85,1.64,-0.0684
 CHA @ ATL,ATL win + Dyson Daniels 15+ pra,2,0.564,0.6027,1.66,1.74,1.55,-0.0688,1.01,1.50-1.65
 CHA @ ATL,Nickeil Alexander-Walker 3+ ast + Onyeka Okongwu 1+ 3pm,2,0.6272,0.5309,1.88,1.98,1.74,-0.0738,1.003,1.65-1.85
 CHA @ ATL,ATL win + Corey Kispert 1+ 3pm,2,0.5303,0.5667,1.76,1.85,1.63,-0.0758,1.002,1.50-1.65
-IND @ UTA,UTA +2.5 + Ace Bailey 10+ pts,2,0.3411,0.3874,2.58,2.71,2.47,-0.0442,1.038,2.10-2.50
-IND @ UTA,Ivica Zubac pts under 13.5 + Ace Bailey 10+ pts,2,0.5208,0.4115,2.43,2.55,2.3,-0.0556,1.002,2.10-2.50
-IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pts,2,0.4886,0.3858,2.59,2.72,2.44,-0.0571,1.001,2.10-2.50
-IND @ UTA,IND win + Aaron Nesmith 10+ pts,2,0.549,0.4568,2.19,2.3,2.05,-0.0633,1.015,1.85-2.10
-IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pr,2,0.5713,0.4588,2.18,2.29,2.04,-0.0635,0.999,1.85-2.10
-IND @ UTA,Ivica Zubac pts under 13.5 + Ace Bailey 10+ pr,2,0.6078,0.4885,2.05,2.15,1.92,-0.0638,0.999,1.85-2.10
-IND @ UTA,IND win + Obi Toppin 5+ pa,2,0.6177,0.5154,1.94,2.04,1.81,-0.0694,1.009,1.65-1.85
-IND @ UTA,Brice Sensabaugh ast under 2.5 + Ace Bailey 10+ pr,2,0.6927,0.5668,1.76,1.85,1.64,-0.0708,0.998,1.50-1.65
-IND @ UTA,Brice Sensabaugh ast under 2.5 + Keyonte George 1+ 3pm,2,0.6662,0.55,1.82,1.91,1.69,-0.0712,1.0,1.65-1.85
-IND @ UTA,Brice Sensabaugh ast under 2.5 + Ace Bailey 1+ 3pm,2,0.6363,0.5197,1.92,2.02,1.79,-0.0719,0.996,1.65-1.85
-IND @ UTA,Brice Sensabaugh ast under 2.5 + Aaron Nesmith 10+ pr,2,0.6799,0.5634,1.78,1.86,1.64,-0.0745,0.998,1.50-1.65
-IND @ UTA,Ace Bailey 15+ pra + Aaron Nesmith 10+ pts + Keyonte George 1+ 3pm,3,0.6424,0.5663,1.77,1.85,1.51,-0.1473,1.006,1.50-1.65
+IND @ UTA,UTA +2.5 + Ace Bailey 10+ pts,2,0.3411,0.3862,2.59,2.72,2.48,-0.0432,1.038,2.10-2.50
+IND @ UTA,Ivica Zubac pts under 13.5 + Ace Bailey 10+ pts,2,0.5208,0.4158,2.41,2.53,2.26,-0.0593,1.002,2.10-2.50
+IND @ UTA,Ivica Zubac pr under 23.5 + Ace Bailey 10+ pts,2,0.4886,0.3897,2.57,2.69,2.41,-0.0607,1.001,2.10-2.50
+IND @ UTA,IND win + Aaron Nesmith 10+ pts,2,0.549,0.4559,2.19,2.3,2.06,-0.0628,1.015,1.85-2.10
+IND @ UTA,Brice Sensabaugh ast under 2.5 + Ace Bailey 10+ pts,2,0.5887,0.467,2.14,2.25,2.0,-0.0657,0.993,1.85-2.10
+IND @ UTA,IND win + Aaron Nesmith 10+ pa,2,0.6024,0.5,2.0,2.1,1.87,-0.0664,1.011,1.85-2.10
+IND @ UTA,Brice Sensabaugh ast under 2.5 + Keyonte George 1+ 3pm,2,0.6662,0.544,1.84,1.93,1.71,-0.0675,1.0,1.65-1.85
+IND @ UTA,Brice Sensabaugh ast under 2.5 + Ace Bailey 1+ 3pm,2,0.6363,0.514,1.95,2.04,1.81,-0.0682,0.996,1.65-1.85
+IND @ UTA,Brice Sensabaugh ast under 2.5 + Aaron Nesmith 10+ pa,2,0.6611,0.5372,1.86,1.95,1.73,-0.0686,0.998,1.65-1.85
+IND @ UTA,Ace Bailey 1+ 3pm + Aaron Nesmith 10+ pts + Obi Toppin 1+ 3pm,3,0.5893,0.5168,1.93,2.03,1.65,-0.1489,1.002,1.50-1.65
+IND @ UTA,Aaron Nesmith 10+ pts + Keyonte George 15+ pr + Obi Toppin 1+ 3pm,3,0.6043,0.5375,1.86,1.95,1.58,-0.1495,1.006,1.50-1.65
 NOP @ BKN,Jalen Green ra under 8.5 + Saddiq Bey 5+ pa,2,0.7461,0.5455,1.83,1.92,1.79,-0.026,0.998,1.65-1.85
 NOP @ BKN,Michael Porter Jr. pr under 25.5 + Saddiq Bey 5+ pa,2,0.6631,0.4818,2.08,2.18,2.02,-0.0276,0.997,1.85-2.10
 NOP @ BKN,Jalen Green ra under 8.5 + Saddiq Bey 10+ pr,2,0.6229,0.453,2.21,2.32,2.15,-0.0283,0.995,2.10-2.50
