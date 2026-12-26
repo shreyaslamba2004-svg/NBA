@@ -20,15 +20,15 @@ TOR @ ORL,Wendell Carter Jr. 15+ pr + Jalen Suggs 1+ stl,2,0.6669,0.5914,1.69,1.
 DET @ CHI,Nic Claxton pra under 16.5 + Duncan Robinson 10+ pr,2,0.5795,0.4276,2.34,2.46,2.25,-0.0371,0.995,2.10-2.50
 DET @ CHI,Isaiah Joe pa under 18.5 + Duncan Robinson 10+ pa,2,0.5814,0.4284,2.33,2.45,2.25,-0.0374,0.995,2.10-2.50
 DET @ CHI,Isaiah Joe pra under 21.5 + Duncan Robinson 10+ pa,2,0.5881,0.4322,2.31,2.43,2.23,-0.0377,0.993,2.10-2.50
-DET @ CHI,Isaiah Joe pr under 18.5 + Isaac Okoro 5+ pr,2,0.6106,0.4635,2.16,2.27,2.07,-0.0424,0.999,1.85-2.10
+DET @ CHI,Isaiah Joe pr under 18.5 + Isaac Okoro 5+ pr,2,0.6106,0.4628,2.16,2.27,2.07,-0.042,0.999,1.85-2.10
 DET @ CHI,Isaiah Joe pra under 21.5 + Isaac Okoro 5+ pra,2,0.6297,0.4778,2.09,2.2,2.0,-0.0429,0.998,1.85-2.10
 DET @ CHI,Nic Claxton pra under 16.5 + Isaac Okoro 5+ pra,2,0.6217,0.4734,2.11,2.22,2.02,-0.0431,0.999,1.85-2.10
-DET @ CHI,Nic Claxton reb under 6.5 + Isaac Okoro 5+ pra,2,0.6648,0.5276,1.9,1.99,1.79,-0.0565,1.001,1.65-1.85
-DET @ CHI,Nic Claxton reb under 6.5 + Matas Buzelis 10+ pr,2,0.6535,0.5234,1.91,2.01,1.79,-0.0609,0.999,1.65-1.85
-DET @ CHI,Nic Claxton reb under 6.5 + Duncan Robinson 1+ 3pm,2,0.6565,0.525,1.9,2.0,1.79,-0.0612,0.999,1.65-1.85
-DET @ CHI,Duncan Robinson 10+ pr + Ausar Thompson 1+ stl + Isaac Okoro 5+ pr,3,0.6554,0.5656,1.77,1.86,1.51,-0.1432,1.004,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pa + Ausar Thompson 1+ stl + Isaac Okoro 5+ pr,3,0.656,0.5658,1.77,1.86,1.51,-0.1448,1.002,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pr + John Collins 1+ 3pm,3,0.6161,0.542,1.85,1.94,1.58,-0.1449,1.008,1.50-1.65
+DET @ CHI,Nic Claxton reb under 6.5 + Isaac Okoro 5+ pra,2,0.6648,0.5322,1.88,1.97,1.77,-0.0594,1.001,1.65-1.85
+DET @ CHI,Nic Claxton reb under 6.5 + Matas Buzelis 10+ pr,2,0.6535,0.5279,1.89,1.99,1.77,-0.0639,0.999,1.65-1.85
+DET @ CHI,Nic Claxton reb under 6.5 + Duncan Robinson 1+ 3pm,2,0.6565,0.5295,1.89,1.98,1.77,-0.0642,0.999,1.65-1.85
+DET @ CHI,Duncan Robinson 10+ pr + Ausar Thompson 1+ stl + Isaac Okoro 5+ pr,3,0.6554,0.5649,1.77,1.86,1.52,-0.1428,1.004,1.50-1.65
+DET @ CHI,Duncan Robinson 10+ pa + Ausar Thompson 1+ stl + Isaac Okoro 5+ pr,3,0.656,0.565,1.77,1.86,1.51,-0.1444,1.002,1.50-1.65
+DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pr + John Collins 1+ 3pm,3,0.6161,0.5412,1.85,1.94,1.58,-0.1446,1.008,1.50-1.65
 PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.383,2.61,2.74,2.49,-0.0445,1.017,2.10-2.50
 PHX @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.4641,0.4754,2.1,2.21,2.0,-0.0487,1.034,1.85-2.10
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pr,2,0.5634,0.4411,2.27,2.38,2.15,-0.053,1.002,2.10-2.50
