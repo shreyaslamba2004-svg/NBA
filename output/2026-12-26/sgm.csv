@@ -1,15 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ WAS,Alex Sarr 12+ pts + Trae Young 1+ 3pm,2,0.6245,0.4886,2.05,2.15,2.08,0.0162,1.004,1.85-2.10
-POR @ WAS,Alex Sarr 12+ pts + Trae Young 6+ ast,2,0.6095,0.476,2.1,2.21,2.13,0.0152,1.003,2.10-2.50
-POR @ WAS,Alex Sarr 12+ pts + Scoot Henderson 1+ 3pm,2,0.584,0.457,2.19,2.3,2.21,0.0106,0.999,2.10-2.50
-POR @ WAS,Alex Sarr 12+ pts + Toumani Camara 10+ pa,2,0.5816,0.462,2.16,2.27,2.18,0.0089,1.002,2.10-2.50
-POR @ WAS,Alex Sarr 12+ pts + Toumani Camara 10+ pr,2,0.6402,0.512,1.95,2.05,1.96,0.0061,1.001,1.85-2.10
-POR @ WAS,Trae Young 18+ pts + Toumani Camara 10+ pr,2,0.5985,0.4737,2.11,2.22,2.0,-0.0536,1.001,1.85-2.10
-POR @ WAS,Alex Sarr 10+ pa + Trae Young 6+ ast + Scoot Henderson 1+ 3pm,3,0.679,0.5435,1.84,1.93,1.62,-0.1222,1.004,1.50-1.65
-POR @ WAS,Alex Sarr 10+ pa + Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa,3,0.6462,0.5262,1.9,2.0,1.65,-0.1299,1.001,1.65-1.85
-POR @ WAS,Trae Young 6+ ast + Alex Sarr 15+ pr + Scoot Henderson 1+ 3pm,3,0.6466,0.5335,1.87,1.97,1.63,-0.1322,1.003,1.50-1.65
-POR @ WAS,Alex Sarr 10+ pa + Scoot Henderson 1+ 3pm + Deni Avdija 1+ 3pm,3,0.6579,0.5363,1.86,1.96,1.62,-0.1323,0.998,1.50-1.65
-POR @ WAS,Alex Sarr 15+ pr + Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa,3,0.6176,0.5183,1.93,2.03,1.67,-0.1368,1.003,1.65-1.85
+POR @ WAS,Bilal Coulibaly 10+ pts + Trae Young 6+ ast,2,0.4064,0.451,2.22,2.33,2.27,0.0255,1.011,2.10-2.50
+POR @ WAS,Bilal Coulibaly 10+ pts + Alex Sarr 1+ 3pm,2,0.3724,0.4089,2.45,2.57,2.5,0.0212,1.003,2.10-2.50
+POR @ WAS,Bilal Coulibaly 10+ pts + Alex Sarr 15+ pr,2,0.3836,0.4286,2.33,2.45,2.38,0.0212,1.009,2.10-2.50
+POR @ WAS,Alex Sarr 11+ pts + Trae Young 10+ pts,2,0.705,0.4948,2.02,2.12,2.01,-0.0057,1.004,1.85-2.10
+POR @ WAS,Bilal Coulibaly pts under 11.5 + Trae Young 10+ pts,2,0.6584,0.4717,2.12,2.23,2.07,-0.0214,0.997,1.85-2.10
+POR @ WAS,Bilal Coulibaly pts under 11.5 + Alex Sarr 10+ pr,2,0.6769,0.4852,2.06,2.16,2.02,-0.0214,0.998,1.85-2.10
+POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Trae Young 6+ ast,3,0.6322,0.5185,1.93,2.02,1.68,-0.129,1.004,1.65-1.85
+POR @ WAS,Alex Sarr 1+ 3pm + Trae Young 6+ ast + Toumani Camara 10+ pa,3,0.6291,0.5244,1.91,2.0,1.66,-0.1313,1.007,1.65-1.85
+POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Trae Young 1+ 3pm,3,0.6445,0.5287,1.89,1.99,1.64,-0.1321,1.001,1.50-1.65
+POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Trae Young 10+ pts,3,0.6679,0.5565,1.8,1.89,1.56,-0.1345,1.003,1.50-1.65
+POR @ WAS,Scoot Henderson 1+ 3pm + Trae Young 6+ ast + Toumani Camara 10+ pa,3,0.6551,0.5514,1.81,1.9,1.57,-0.1346,1.006,1.50-1.65
+POR @ WAS,Alex Sarr 1+ 3pm + Scoot Henderson 1+ 3pm + Toumani Camara 10+ pa,3,0.6012,0.5007,2.0,2.1,1.72,-0.1369,1.0,1.65-1.85
 CHA @ ATL,game over 211.5 + Onyeka Okongwu 20+ pra,2,0.5544,0.3974,2.52,2.64,2.43,-0.0355,1.042,2.10-2.50
 CHA @ ATL,ATL win + Nickeil Alexander-Walker 3+ ast,2,0.4197,0.4156,2.41,2.53,2.31,-0.0386,1.027,2.10-2.50
 CHA @ ATL,ATL win + Onyeka Okongwu 20+ pra,2,0.4998,0.5151,1.94,2.04,1.85,-0.0469,1.028,1.85-2.10
@@ -67,18 +68,18 @@ DET @ CHI,DET win + Kevin Huerter 10+ pra,2,0.4001,0.5411,1.85,1.94,1.74,-0.0576
 DET @ CHI,DET win + Duncan Robinson 1+ 3pm,2,0.4175,0.5686,1.76,1.85,1.62,-0.0763,1.008,1.50-1.65
 DET @ CHI,Duncan Robinson 10+ pr + Ausar Thompson 1+ stl + Kevin Huerter 10+ pra,3,0.6175,0.544,1.84,1.93,1.56,-0.1487,1.004,1.50-1.65
 DET @ CHI,Duncan Robinson 10+ pa + Ausar Thompson 1+ stl + Kevin Huerter 10+ pra,3,0.6189,0.5488,1.82,1.91,1.55,-0.1495,1.005,1.50-1.65
-PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.3845,2.6,2.73,2.48,-0.0458,1.017,2.10-2.50
-PHX @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.4641,0.4738,2.11,2.22,2.01,-0.0477,1.034,1.85-2.10
-PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pr,2,0.5634,0.4394,2.28,2.39,2.16,-0.0519,1.002,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pra under 21.5 + Ryan Dunn 5+ pr,2,0.5368,0.4185,2.39,2.51,2.26,-0.0533,1.001,2.10-2.50
-PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Ryan Dunn 5+ pra,2,0.5868,0.4685,2.13,2.24,2.01,-0.0602,1.001,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.4711,2.12,2.23,1.99,-0.0609,0.998,1.85-2.10
-PHX @ DAL,Caleb Martin ast under 3.5 + Ryan Dunn 5+ pra,2,0.6548,0.536,1.87,1.96,1.74,-0.0701,0.999,1.65-1.85
-PHX @ DAL,Caleb Martin ast under 3.5 + Cooper Flagg 4+ reb,2,0.6593,0.5494,1.82,1.91,1.68,-0.0751,0.999,1.65-1.85
-PHX @ DAL,DAL win + Jordan Goodwin 5+ pra,2,0.5193,0.5201,1.92,2.02,1.78,-0.0767,0.996,1.65-1.85
-PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5736,1.74,1.83,1.61,-0.0787,0.999,1.50-1.65
-PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7209,0.6087,1.64,1.72,1.51,-0.0792,1.001,1.50-1.65
-PHX @ DAL,Jordan Goodwin 10+ pra + Santi Aldama 10+ pr,2,0.6622,0.5818,1.72,1.8,1.56,-0.091,1.0,1.50-1.65
+PHX @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.4641,0.4702,2.13,2.23,2.03,-0.0456,1.034,1.85-2.10
+PHX @ DAL,PHX +2.5 + Jordan Goodwin 10+ pra,2,0.4443,0.3854,2.59,2.72,2.47,-0.0464,1.017,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. pr under 18.5 + Ryan Dunn 5+ pr,2,0.5152,0.4042,2.47,2.6,2.34,-0.0535,1.003,2.10-2.50
+PHX @ DAL,Daniel Gafford 8+ reb + Ryan Dunn 5+ pr,2,0.5419,0.4339,2.3,2.42,2.18,-0.054,1.004,2.10-2.50
+PHX @ DAL,Morez Johnson Jr. reb under 7.5 + Ryan Dunn 5+ pr,2,0.5641,0.4496,2.22,2.34,2.08,-0.0627,0.999,1.85-2.10
+PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 10+ pra,2,0.5953,0.4743,2.11,2.21,1.98,-0.0631,0.998,1.85-2.10
+PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pr,2,0.627,0.5095,1.96,2.06,1.83,-0.0676,0.999,1.65-1.85
+PHX @ DAL,DAL win + Caleb Martin 5+ pa,2,0.511,0.5201,1.92,2.02,1.79,-0.0689,1.01,1.65-1.85
+PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pa,2,0.6119,0.5023,1.99,2.09,1.85,-0.0713,0.998,1.65-1.85
+PHX @ DAL,Jordan Goodwin 10+ pra + Ryan Dunn 5+ pr,2,0.7209,0.6086,1.64,1.73,1.51,-0.0792,1.001,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Daniel Gafford 6+ reb,2,0.6828,0.5757,1.74,1.82,1.6,-0.0798,0.999,1.50-1.65
+PHX @ DAL,Jordan Goodwin 10+ pra + Cooper Flagg 1+ stl,2,0.6724,0.5925,1.69,1.77,1.53,-0.0923,1.0,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4807,2.08,2.18,2.01,-0.0316,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4642,2.15,2.26,2.08,-0.0333,1.006,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4938,2.03,2.13,1.96,-0.0345,1.007,1.85-2.10
