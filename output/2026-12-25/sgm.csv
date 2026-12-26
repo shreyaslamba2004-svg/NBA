@@ -1,13 +1,12 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DEN @ GSW,Brandin Podziemski 26+ pra + Charles Bassey 10+ pr,2,0.5316,0.3995,2.5,2.63,2.44,-0.0261,1.012,2.10-2.50
-DEN @ GSW,Brandin Podziemski 16+ pts + Charles Bassey 10+ pr,2,0.5449,0.4098,2.44,2.56,2.38,-0.0261,1.011,2.10-2.50
-DEN @ GSW,Brandin Podziemski 20+ pa + Charles Bassey 10+ pr,2,0.5689,0.4283,2.33,2.45,2.26,-0.0307,1.013,2.10-2.50
-DEN @ GSW,Brandin Podziemski 20+ pa + Charles Bassey 5+ pa,2,0.5946,0.4604,2.17,2.28,2.08,-0.0444,1.008,1.85-2.10
-DEN @ GSW,Brandin Podziemski 21+ pr + Charles Bassey 5+ pa,2,0.575,0.4539,2.2,2.31,2.1,-0.0478,1.006,1.85-2.10
-DEN @ GSW,Julian Strawther pra under 15.5 + Charles Bassey 5+ pa,2,0.5968,0.4565,2.19,2.3,2.08,-0.0492,0.998,1.85-2.10
-DEN @ GSW,Julian Strawther pa under 12.5 + Jamal Murray 1+ 3pm,2,0.6203,0.5058,1.98,2.08,1.84,-0.068,0.998,1.65-1.85
+DEN @ GSW,Brandin Podziemski 26+ pra + Charles Bassey 10+ pr,2,0.5316,0.4006,2.5,2.62,2.43,-0.027,1.012,2.10-2.50
+DEN @ GSW,Brandin Podziemski 16+ pts + Charles Bassey 10+ pr,2,0.5449,0.411,2.43,2.55,2.37,-0.027,1.011,2.10-2.50
+DEN @ GSW,Brandin Podziemski 20+ pa + Charles Bassey 10+ pr,2,0.5689,0.4296,2.33,2.44,2.25,-0.0316,1.013,2.10-2.50
+DEN @ GSW,Derrick Jones Jr. pra under 16.5 + Brandin Podziemski 1+ 3pm,2,0.5867,0.4545,2.2,2.31,2.09,-0.0499,1.0,1.85-2.10
+DEN @ GSW,Julian Strawther 3pm under 1.5 + Brandin Podziemski 1+ 3pm,2,0.6022,0.4734,2.11,2.22,2.0,-0.0541,1.001,1.85-2.10
+DEN @ GSW,Derrick Jones Jr. pr under 15.5 + Brandin Podziemski 1+ 3pm,2,0.599,0.4725,2.12,2.22,2.0,-0.0559,1.001,1.85-2.10
 DEN @ GSW,Brandin Podziemski 20+ pa + Jamal Murray 1+ 3pm,2,0.6193,0.5039,1.98,2.08,1.85,-0.0683,0.998,1.65-1.85
-DEN @ GSW,Derrick Jones Jr. pa under 12.5 + Jamal Murray 1+ 3pm,2,0.6185,0.5085,1.97,2.07,1.83,-0.0694,0.998,1.65-1.85
-DEN @ GSW,Charles Bassey 5+ pa + Brandin Podziemski 10+ pa + Brandon Williams 10+ pra,3,0.7034,0.5805,1.72,1.81,1.5,-0.1273,1.008,1.50-1.65
-DEN @ GSW,Charles Bassey 5+ pa + Brandon Williams 10+ pra + Brandin Podziemski 1+ 3pm,3,0.6775,0.5648,1.77,1.86,1.54,-0.1301,1.008,1.50-1.65
-DEN @ GSW,Charles Bassey 4+ reb + Brandon Williams 10+ pra + Brandin Podziemski 1+ 3pm,3,0.6523,0.5517,1.81,1.9,1.57,-0.1349,1.007,1.50-1.65
+DEN @ GSW,Brandon Williams 10+ pra + Jamal Murray 2+ 3pm,2,0.6225,0.5754,1.74,1.82,1.55,-0.1055,1.0,1.50-1.65
+DEN @ GSW,Charles Bassey 10+ pr + Brandon Williams 10+ pra + Brandin Podziemski 1+ 3pm,3,0.6453,0.5251,1.9,2.0,1.67,-0.1227,1.009,1.65-1.85
+DEN @ GSW,Charles Bassey 4+ reb + Brandin Podziemski 10+ pa + Brandon Williams 10+ pra,3,0.6773,0.5678,1.76,1.85,1.53,-0.1323,1.008,1.50-1.65
+DEN @ GSW,Charles Bassey 4+ reb + Brandon Williams 10+ pra + Brandin Podziemski 1+ 3pm,3,0.6523,0.5523,1.81,1.9,1.57,-0.1352,1.007,1.50-1.65
