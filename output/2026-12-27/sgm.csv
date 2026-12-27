@@ -26,14 +26,14 @@ CHA @ MIA,Grayson Allen 15+ pa + Ryan Kalkbrenner 5+ pa,2,0.7646,0.6227,1.61,1.6
 BKN @ NYK,Julius Randle pra under 31.5 + NYK win,2,0.4708,0.4335,2.31,2.42,2.3,-0.0031,1.048,2.10-2.50
 BKN @ NYK,Julius Randle pa under 24.5 + NYK win,2,0.4693,0.4418,2.26,2.38,2.26,-0.0034,1.056,2.10-2.50
 BKN @ NYK,Julius Randle pts under 19.5 + NYK win,2,0.4334,0.4066,2.46,2.58,2.44,-0.0066,1.051,2.10-2.50
-BKN @ NYK,Karl-Anthony Towns 3pm under 1.5 + Day'Ron Sharpe 5+ pa,2,0.5812,0.4703,2.13,2.23,1.99,-0.0636,1.001,1.85-2.10
-BKN @ NYK,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 5+ pa,2,0.5765,0.466,2.15,2.25,2.0,-0.0679,0.996,1.85-2.10
-BKN @ NYK,Karl-Anthony Towns 3pm under 1.5 + Day'Ron Sharpe 10+ pra,2,0.5751,0.4696,2.13,2.24,1.98,-0.0685,0.999,1.85-2.10
-BKN @ NYK,OG Anunoby reb under 5.5 + Day'Ron Sharpe 5+ pa,2,0.6252,0.5228,1.91,2.01,1.77,-0.0748,1.001,1.65-1.85
-BKN @ NYK,Egor Demin pts under 10.5 + Day'Ron Sharpe 10+ pra,2,0.5938,0.4987,2.01,2.11,1.85,-0.0779,0.999,1.65-1.85
+BKN @ NYK,Karl-Anthony Towns 3pm under 1.5 + Day'Ron Sharpe 5+ pa,2,0.5812,0.4697,2.13,2.24,1.99,-0.0633,1.001,1.85-2.10
+BKN @ NYK,Egor Demin pra under 15.5 + Josh Hart 10+ pr,2,0.5585,0.4505,2.22,2.33,2.07,-0.0666,0.997,1.85-2.10
+BKN @ NYK,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 5+ pa,2,0.5765,0.4655,2.15,2.26,2.0,-0.0677,0.996,1.85-2.10
+BKN @ NYK,OG Anunoby reb under 5.5 + Day'Ron Sharpe 5+ pa,2,0.6252,0.5221,1.92,2.01,1.77,-0.0746,1.001,1.65-1.85
 BKN @ NYK,OG Anunoby reb under 5.5 + Day'Ron Sharpe 10+ pra,2,0.6188,0.5222,1.92,2.01,1.76,-0.0794,0.999,1.65-1.85
+BKN @ NYK,OG Anunoby reb under 5.5 + Trey Murphy III 1+ 3pm,2,0.6011,0.5094,1.96,2.06,1.8,-0.0831,0.996,1.65-1.85
 BKN @ NYK,NYK win + Josh Hart 10+ pr + Jalen Brunson 4+ ast,3,0.5366,0.5447,1.84,1.93,1.62,-0.1196,1.024,1.50-1.65
-BKN @ NYK,NYK win + Josh Hart 15+ pra + Day'Ron Sharpe 5+ pa,3,0.5513,0.5572,1.79,1.88,1.56,-0.1334,1.007,1.50-1.65
+BKN @ NYK,NYK win + Josh Hart 15+ pra + Day'Ron Sharpe 5+ pa,3,0.5513,0.5566,1.8,1.89,1.56,-0.1332,1.007,1.50-1.65
 BKN @ NYK,NYK win + Josh Hart 15+ pra + Trey Murphy III 1+ 3pm,3,0.5343,0.5474,1.83,1.92,1.58,-0.1342,1.01,1.50-1.65
 MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 4+ ast,2,0.6307,0.4193,2.38,2.5,2.4,0.0064,1.002,2.10-2.50
 MIL @ ORL,Brayden Burries 21+ pra + Ryan Rollins 4+ ast,2,0.5985,0.408,2.45,2.57,2.46,0.0025,1.007,2.10-2.50
@@ -95,15 +95,15 @@ IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Ivica Zubac 6+ reb,2,0.6388,0.535,1.
 IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Kelly Oubre Jr. 1+ 3pm,2,0.5991,0.5044,1.98,2.08,1.83,-0.0771,1.0,1.65-1.85
 IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6583,0.6005,1.67,1.75,1.54,-0.0773,0.987,1.50-1.65
 IND @ DEN,Christian Braun stl under 1.5 + Ivica Zubac 6+ reb,2,0.6727,0.5741,1.74,1.83,1.6,-0.0815,1.001,1.50-1.65
-MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4109,2.43,2.56,2.4,-0.0138,1.047,2.10-2.50
-MIN @ GSW,game over 229.5 + LaMelo Ball 20+ pr,2,0.4055,0.4193,2.39,2.5,2.34,-0.0197,1.054,2.10-2.50
-MIN @ GSW,MIN -1.5 + LaMelo Ball 15+ pts,2,0.3198,0.4122,2.43,2.55,2.37,-0.0243,1.042,2.10-2.50
+MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4137,2.42,2.54,2.38,-0.016,1.047,2.10-2.50
+MIN @ GSW,game over 229.5 + LaMelo Ball 20+ pr,2,0.4055,0.419,2.39,2.51,2.34,-0.0196,1.054,2.10-2.50
+MIN @ GSW,MIN -1.5 + LaMelo Ball 15+ pts,2,0.3198,0.4117,2.43,2.55,2.37,-0.024,1.042,2.10-2.50
 MIN @ GSW,game over 229.5 + Ayo Dosunmu 15+ pa,2,0.4415,0.4563,2.19,2.3,2.1,-0.0426,1.029,1.85-2.10
-MIN @ GSW,game over 229.5 + Jaden McDaniels 15+ pr,2,0.4521,0.4658,2.15,2.25,2.05,-0.0465,1.024,1.85-2.10
-MIN @ GSW,Jaden McDaniels 10+ ra + Ayo Dosunmu 20+ pra,2,0.5767,0.4579,2.18,2.29,2.07,-0.051,1.007,1.85-2.10
-MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 20+ pr,3,0.628,0.5074,1.97,2.07,1.76,-0.1081,1.024,1.65-1.85
-MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 15+ pts,3,0.6412,0.5173,1.93,2.03,1.72,-0.1087,1.022,1.65-1.85
-MIN @ GSW,Rudy Gobert 20+ pra + Jaden McDaniels 4+ reb + LaMelo Ball 20+ pr,3,0.6164,0.4972,2.01,2.11,1.77,-0.1187,1.011,1.65-1.85
+MIN @ GSW,game over 229.5 + Jaden McDaniels 15+ pr,2,0.4521,0.4652,2.15,2.26,2.05,-0.0461,1.024,1.85-2.10
+MIN @ GSW,Jaden McDaniels 10+ ra + Ayo Dosunmu 20+ pra,2,0.5767,0.4592,2.18,2.29,2.06,-0.0518,1.007,1.85-2.10
+MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 15+ pts,3,0.6412,0.5218,1.92,2.01,1.7,-0.1111,1.022,1.65-1.85
+MIN @ GSW,Rudy Gobert 20+ pra + Jaden McDaniels 4+ reb + LaMelo Ball 15+ pts,3,0.6297,0.5117,1.95,2.05,1.72,-0.1214,1.01,1.65-1.85
+MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + Jaden McDaniels 15+ pr + LaMelo Ball 15+ pts,4,0.609,0.4672,2.14,2.25,1.82,-0.1488,1.029,1.65-1.85
 PHI @ LAC,Brook Lopez 6+ ra + PHI win,2,0.4775,0.4274,2.34,2.46,2.26,-0.0342,0.99,2.10-2.50
 PHI @ LAC,Brook Lopez 18+ pra + Max Strus 1+ 3pm,2,0.5926,0.4449,2.25,2.36,2.17,-0.0349,1.002,2.10-2.50
 PHI @ LAC,Brook Lopez 18+ pra + Jaylen Brown 1+ 3pm,2,0.5118,0.3894,2.57,2.7,2.46,-0.0407,1.0,2.10-2.50
