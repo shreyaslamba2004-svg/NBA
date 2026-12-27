@@ -1,6 +1,6 @@
 # NBA model · Sun 27 Dec 2026 (US date)
 
-Updated **Mon 28 Dec, 10:43 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-27/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 28 Dec, 10:48 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-27/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -19,7 +19,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Andrew Nembhard AST over 15.5 (16+) | IND @ DEN | draftkings | 30.00 | 26.53 | 16.67 | 6.0% | 3.1% | 3.8% | +13.0% | +80.0% | 0.1% |
-| IND to win | IND @ DEN | draftkings | 4.96 | 4.51 | 4.43 | 22.6% | 22.1% | 22.1% | +9.9% | +11.9% | 0.6% |
+| IND to win | IND @ DEN | draftkings | 5.07 | 4.51 | 4.43 | 22.6% | 22.1% | 22.1% | +12.3% | +14.4% | 0.8% |
 | Stephen Curry PRA over 54.5 (55+) | MIN @ GSW | draftkings | 16.60 | 15.36 | 10.50 | 9.5% | 5.6% | 6.5% | +8.1% | +58.1% | 0.1% |
 | Stephen Curry PRA over 59.5 (60+) | MIN @ GSW | draftkings | 27.00 | 25.19 | 17.55 | 5.7% | 3.5% | 4.0% | +7.1% | +53.8% | 0.1% |
 | Stephen Curry PRA over 49.5 (50+) | MIN @ GSW | draftkings | 9.30 | 8.76 | 6.20 | 16.1% | 10.1% | 11.4% | +6.2% | +49.9% | 0.2% |
@@ -70,7 +70,7 @@ Out: John Collins (DET), Cade Cunningham (DET), Jalen Duren (DET), Taurean Princ
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Toumani Camara PTS under 13.5 | POR @ DET | tab | 1.95 | 1.89 | 1.71 | 58.4% | 51.3% | 52.9% | +3.3% | +14.0% | 0.9% |
-| Deni Avdija PTS under 22.5 | POR @ DET | draftkings | 1.98 | 1.92 | 1.69 | 59.3% | 50.0% | 52.1% | +3.2% | +17.4% | 0.8% |
+| Deni Avdija PTS under 22.5 | POR @ DET | betright | 1.98 | 1.92 | 1.69 | 59.3% | 50.0% | 52.1% | +3.2% | +17.4% | 0.8% |
 | Donovan Clingan PTS under 10.5 | POR @ DET | pointsbetau | 2.05 | 2.03 | 1.91 | 52.3% | 48.3% | 49.2% | +0.8% | +7.2% | 0.2% |
 | Kevin Huerter PTS over 10.5 (11+) | POR @ DET | sportsbet | 2.05 | 2.03 | 1.91 | 52.3% | 48.3% | 49.2% | +0.8% | +7.2% | 0.2% |
 | Duncan Robinson PTS over 13.5 (14+) | POR @ DET | tab | 1.95 | 1.94 | 1.75 | 57.1% | 49.9% | 51.5% | +0.6% | +11.4% | 0.1% |
