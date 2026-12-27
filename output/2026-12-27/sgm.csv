@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4823,0.4382,2.28,2.4,2.28,0.0009,1.016,2.10-2.50
-OKC @ HOU,Kevin Durant 4+ ast + Amen Thompson 20+ pra,2,0.5439,0.3966,2.52,2.65,2.48,-0.0147,1.009,2.10-2.50
-OKC @ HOU,Kevin Durant 4+ ast + Amen Thompson 10+ pts,2,0.5664,0.4119,2.43,2.55,2.39,-0.0168,1.006,2.10-2.50
+OKC @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4823,0.4375,2.29,2.4,2.3,0.004,1.016,2.10-2.50
+OKC @ HOU,Kevin Durant 4+ ast + Amen Thompson 20+ pra,2,0.5439,0.3971,2.52,2.64,2.49,-0.0126,1.009,2.10-2.50
+OKC @ HOU,Kevin Durant 4+ ast + Amen Thompson 10+ pts,2,0.5664,0.4112,2.43,2.55,2.4,-0.0137,1.006,2.10-2.50
 OKC @ HOU,Amen Thompson 19+ pa + HOU win,2,0.4573,0.4687,2.13,2.24,2.09,-0.0205,1.044,1.85-2.10
-OKC @ HOU,Kevin Durant 30+ pra + HOU win,2,0.4506,0.4713,2.12,2.23,2.07,-0.0231,1.046,1.85-2.10
-OKC @ HOU,Kevin Durant 8+ ra + HOU win,2,0.5434,0.5155,1.94,2.04,1.89,-0.0259,1.008,1.85-2.10
-OKC @ HOU,Bennett Stirtz 3pm under 2.5 + Kevin Durant 20+ pra,2,0.5932,0.4992,2.0,2.1,1.85,-0.0781,1.0,1.65-1.85
-OKC @ HOU,Marcus Smart ast under 3.5 + Amen Thompson 10+ pts,2,0.6138,0.5063,1.98,2.07,1.82,-0.0782,0.994,1.65-1.85
-OKC @ HOU,Marcus Smart 3pm under 1.5 + Amen Thompson 15+ pra,2,0.6561,0.5551,1.8,1.89,1.66,-0.0793,1.001,1.65-1.85
-OKC @ HOU,Marcus Smart ast under 3.5 + Amen Thompson 15+ pra,2,0.6759,0.5687,1.76,1.85,1.62,-0.0793,0.999,1.50-1.65
-OKC @ HOU,Marcus Smart ast under 3.5 + Kevin Durant 15+ pa,2,0.6544,0.56,1.79,1.88,1.63,-0.0848,0.998,1.50-1.65
-OKC @ HOU,HOU win + Amen Thompson 10+ pts + Kevin Durant 20+ pa,3,0.5322,0.5668,1.76,1.85,1.59,-0.0973,1.045,1.50-1.65
+OKC @ HOU,Kevin Durant 30+ pra + HOU win,2,0.4506,0.4727,2.12,2.22,2.06,-0.028,1.046,1.85-2.10
+OKC @ HOU,Kevin Durant 8+ ra + HOU win,2,0.5434,0.5198,1.92,2.02,1.87,-0.029,1.008,1.85-2.10
+OKC @ HOU,Jared McCain 3pm under 3.5 + HOU win,2,0.4964,0.52,1.92,2.02,1.83,-0.0467,1.025,1.65-1.85
+OKC @ HOU,Kevin Durant 8+ ra + Jared McCain 15+ pr,2,0.659,0.5155,1.94,2.04,1.84,-0.0496,1.001,1.65-1.85
+OKC @ HOU,Kevin Durant 8+ ra + Bennett Stirtz 10+ pra,2,0.6902,0.5395,1.85,1.95,1.76,-0.0496,1.001,1.65-1.85
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Kenrich Williams 1+ 3pm,3,0.5251,0.5583,1.79,1.88,1.56,-0.13,1.007,1.50-1.65
+OKC @ HOU,HOU win + Amen Thompson 10+ pts + Kenrich Williams 1+ 3pm,3,0.5453,0.5765,1.73,1.82,1.5,-0.1334,1.001,1.50-1.65
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Marcus Smart 5+ pr + Kevin Durant 20+ pra,4,0.5383,0.5415,1.85,1.94,1.57,-0.148,1.038,1.50-1.65
 WAS @ CLE,CLE win + game over 228.5,2,0.3588,0.4022,2.49,2.61,2.28,-0.0819,1.001,2.10-2.50
 WAS @ CLE,CLE win + game under 228.5,2,0.3705,0.4013,2.49,2.62,2.28,-0.0839,0.999,2.10-2.50
 CHA @ MIA,MIA win + game over 218.5,2,0.3884,0.3892,2.57,2.7,2.36,-0.0796,1.003,2.10-2.50
@@ -19,4 +19,13 @@ BKN @ NYK,NYK win + game under 213.5,2,0.263,0.4155,2.41,2.53,2.23,-0.0745,1.009
 BKN @ NYK,NYK win + game over 213.5,2,0.4196,0.3923,2.55,2.68,2.33,-0.0873,0.995,2.10-2.50
 IND @ DEN,DEN win + game under 232.5,2,0.2903,0.3958,2.53,2.65,2.35,-0.0692,1.015,2.10-2.50
 IND @ DEN,DEN win + game over 232.5,2,0.3244,0.3752,2.67,2.8,2.41,-0.0946,0.987,2.10-2.50
+MIN @ GSW,Brandin Podziemski 4+ ast + Jaden McDaniels 4+ reb,2,0.492,0.3997,2.5,2.63,2.35,-0.0591,1.006,2.10-2.50
+MIN @ GSW,LaMelo Ball 8+ ast + Jaden McDaniels 4+ reb,2,0.4819,0.3926,2.55,2.67,2.39,-0.0622,1.004,2.10-2.50
+MIN @ GSW,Brandin Podziemski 4+ ast + Jaden McDaniels 1+ 3pm,2,0.4633,0.3841,2.6,2.73,2.44,-0.0633,1.008,2.10-2.50
+MIN @ GSW,Gui Santos reb under 4.5 + Yaxel Lendeborg 10+ pts,2,0.5468,0.4539,2.2,2.31,2.04,-0.0729,1.0,1.85-2.10
+MIN @ GSW,Gui Santos reb under 4.5 + Rudy Gobert 6+ reb,2,0.5804,0.4839,2.07,2.17,1.91,-0.0738,1.001,1.85-2.10
+MIN @ GSW,Jaden McDaniels 4+ ast + Yaxel Lendeborg 10+ pts,2,0.5506,0.4639,2.16,2.26,2.0,-0.0742,1.003,1.85-2.10
+MIN @ GSW,Yaxel Lendeborg 4+ ast + Ayo Dosunmu 1+ 3pm,2,0.5886,0.5148,1.94,2.04,1.78,-0.0857,1.001,1.65-1.85
+MIN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.5983,0.5203,1.92,2.02,1.76,-0.086,0.999,1.65-1.85
+MIN @ GSW,Yaxel Lendeborg 4+ ast + LaMelo Ball 2+ 3pm,2,0.5873,0.515,1.94,2.04,1.77,-0.0865,1.001,1.65-1.85
 PHI @ LAC,PHI win + game under 221.5,2,0.3069,0.3774,2.65,2.78,2.43,-0.0838,0.999,2.10-2.50
