@@ -1,6 +1,6 @@
 # NBA model · Sun 27 Dec 2026 (US date)
 
-Updated **Sun 27 Dec, 05:14 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-27/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 27 Dec, 05:44 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-27/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -40,6 +40,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant PR over 39.5 (40+) | OKC @ HOU | draftkings | 12.00 | 11.27 | 7.95 | 12.6% | 7.8% | 8.9% | +6.4% | +50.9% | 0.1% |
 | Nikola Topic PTS over 14.5 (15+) | OKC @ HOU | draftkings | 5.11 | 4.81 | 3.41 | 29.3% | 18.3% | 20.8% | +6.2% | +49.8% | 0.4% |
 | Stephen Curry PRA over 49.5 (50+) | MIN @ GSW | draftkings | 9.70 | 9.15 | 6.50 | 15.4% | 9.6% | 10.9% | +6.0% | +49.2% | 0.2% |
+| Jalen Brunson PTS over 39.5 (40+) | BKN @ NYK | draftkings | 16.60 | 15.65 | 11.14 | 9.0% | 5.6% | 6.4% | +6.0% | +49.0% | 0.1% |
 | Amen Thompson PRA over 39.5 (40+) | OKC @ HOU | draftkings | 14.80 | 14.04 | 10.15 | 9.9% | 6.3% | 7.1% | +5.3% | +45.9% | 0.1% |
 | Brandin Podziemski AST over 7.5 (8+) | MIN @ GSW | draftkings | 19.40 | 18.48 | 13.42 | 7.4% | 4.8% | 5.4% | +5.0% | +44.6% | 0.1% |
 
@@ -62,7 +63,7 @@ Game lines below assume every questionable player sits; each game's section show
 | CHA @ MIA | Mon 28 Dec 10:00 | 109.0–115.2 | CHA 33% | 3.06 / 1.49 | MIA -6.5 | 224.5 | MIA -9.5 covers 41%; o218.5 62% |
 | BKN @ NYK | Mon 28 Dec 10:00 | 106.5–112.3 | BKN 34% | 2.97 / 1.51 | NYK -6.5 | 218.5 | NYK -11.5 covers 34%; o213.5 61% |
 | MIL @ ORL | Mon 28 Dec 10:00 | 103.7–113.1 | MIL 25% | 3.95 / 1.34 | ORL -9.5 | 216.5 | ORL -7.5 covers 56%; o220.5 42% |
-| UTA @ SAC | Mon 28 Dec 10:00 | 120.6–116.5 | UTA 61% | 1.63 / 2.59 | SAC +4.5 | 237.5 | SAC +2.5 covers 44%; o233.5 58% |
+| UTA @ SAC | Mon 28 Dec 10:00 | 120.6–116.5 | UTA 61% | 1.63 / 2.59 | SAC +4.5 | 237.5 | SAC +2.5 covers 44%; o234.5 55% |
 | POR @ DET | Mon 28 Dec 11:00 | 109.3–112.0 | POR 42% | 2.36 / 1.73 | DET -2.5 | 221.5 | DET -3.5 covers 49%; o217.5 58% |
 | ATL @ SAS | Mon 28 Dec 11:00 | 108.0–111.5 | ATL 40% | 2.52 / 1.66 | SAS -3.5 | 219.5 | SAS -5.5 covers 45%; o219.5 49% |
 | IND @ DEN | Mon 28 Dec 12:00 | 115.4–118.8 | IND 40% | 2.50 / 1.66 | DEN -3.5 | 234.5 | DEN -9.5 covers 33%; o232.5 53% |
@@ -459,11 +460,11 @@ Out: Mohamed Diawara (NYK), Miles McBride (NYK), Nolan Traore (BKN)
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jalen Brunson | 99% | 35.3<br><sub>39,37,-,38,38</sub> | 26.5<br><sub>25,28,-,29,32</sub> |  | 2.9<br><sub>1,1,-,2,7</sub> |  | 6.7<br><sub>12,4,-,7,5</sub> |  | 2.4<br><sub>1,2,-,2,1</sub> |  | 0.9 | 0.2 | 2.6 | 36.1 |
-| Mikal Bridges | 99% | 33.9<br><sub>32,35,36,40,38</sub> | 13.9<br><sub>5,18,14,27,0</sub> |  | 3.7<br><sub>1,5,6,1,6</sub> |  | 3.8<br><sub>3,4,5,4,5</sub> |  | 1.9<br><sub>1,4,2,7,0</sub> |  | 1.2 | 0.6 | 1.2 | 21.5 |
-| Karl-Anthony Towns | 99% | 32.9<br><sub>36,33,36,38,35</sub> | 20.1<br><sub>16,23,22,22,15</sub> |  | 12.7<br><sub>11,15,19,15,11</sub> |  | 4.0<br><sub>4,4,6,3,2</sub> |  | 1.4<br><sub>1,2,2,0,1</sub> |  | 1.0 | 0.8 | 2.7 | 36.7 |
-| OG Anunoby | 99% | 32.7<br><sub>34,33,34,31,36</sub> | 16.2<br><sub>20,10,15,12,8</sub> |  | 5.0<br><sub>10,2,5,4,6</sub> |  | 2.2<br><sub>2,2,3,3,3</sub> |  | 2.2<br><sub>2,1,3,2,0</sub> |  | 1.4 | 0.8 | 1.5 | 23.4 |
-| Josh Hart | 99% | 32.5<br><sub>35,32,35,41,33</sub> | 10.5<br><sub>18,5,9,11,17</sub> |  | 6.7<br><sub>4,7,8,7,10</sub> |  | 5.3<br><sub>2,8,4,9,3</sub> |  | 1.4<br><sub>5,1,2,1,3</sub> |  | 1.3 | 0.3 | 1.5 | 22.6 |
+| Jalen Brunson | 99% | 35.3<br><sub>39,37,-,38,38</sub> | 26.5<br><sub>25,28,-,29,32</sub> | 24.5 · –<br><sub>o 48% · u 52%</sub> | 2.9<br><sub>1,1,-,2,7</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 6.7<br><sub>12,4,-,7,5</sub> |  | 2.4<br><sub>1,2,-,2,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.2 | 2.6 | 36.1 |
+| Mikal Bridges | 99% | 33.9<br><sub>32,35,36,40,38</sub> | 13.9<br><sub>5,18,14,27,0</sub> | 13.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>1,5,6,1,6</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 3.8<br><sub>3,4,5,4,5</sub> |  | 1.9<br><sub>1,4,2,7,0</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 1.2 | 0.6 | 1.2 | 21.5 |
+| Karl-Anthony Towns | 99% | 32.9<br><sub>36,33,36,38,35</sub> | 20.1<br><sub>16,23,22,22,15</sub> | 20.5 · –<br><sub>o 48% · u 52%</sub> | 12.7<br><sub>11,15,19,15,11</sub> | 12.5<br><sub>o 48% · u 52%</sub> | 4.0<br><sub>4,4,6,3,2</sub> |  | 1.4<br><sub>1,2,2,0,1</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 1.0 | 0.8 | 2.7 | 36.7 |
+| OG Anunoby | 99% | 32.7<br><sub>34,33,34,31,36</sub> | 16.2<br><sub>20,10,15,12,8</sub> | 16.5 · –<br><sub>o 46% · u 54%</sub> | 5.0<br><sub>10,2,5,4,6</sub> | 5.5<br><sub>o 41% · u 59%</sub> | 2.2<br><sub>2,2,3,3,3</sub> |  | 2.2<br><sub>2,1,3,2,0</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.4 | 0.8 | 1.5 | 23.4 |
+| Josh Hart | 99% | 32.5<br><sub>35,32,35,41,33</sub> | 10.5<br><sub>18,5,9,11,17</sub> | 8.5 · –<br><sub>o 52% · u 48%</sub> | 6.7<br><sub>4,7,8,7,10</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 5.3<br><sub>2,8,4,9,3</sub> |  | 1.4<br><sub>5,1,2,1,3</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.3 | 0.3 | 1.5 | 22.6 |
 | Jose Alvarado | 91% | 19.5<br><sub>1,17,29,16,24</sub> | 7.4<br><sub>0,8,10,6,9</sub> |  | 2.0<br><sub>0,1,3,1,3</sub> |  | 2.7<br><sub>0,1,5,0,1</sub> |  | 1.1<br><sub>0,2,2,2,1</sub> |  | 0.9 | 0.2 | 1.0 | 12.2 |
 | Jordan Clarkson | 80% | 15.2<br><sub>-,-,-,-,15</sub> | 7.1<br><sub>-,-,-,-,4</sub> |  | 1.9<br><sub>-,-,-,-,2</sub> |  | 1.1<br><sub>-,-,-,-,0</sub> |  | 0.6<br><sub>-,-,-,-,0</sub> |  | 0.5 | 0.1 | 0.8 | 10.1 |
 | Tyler Kolek | 88% | 12.8<br><sub>9,17,20,10,2</sub> | 4.5<br><sub>2,6,13,0,0</sub> |  | 1.6<br><sub>0,2,1,2,1</sub> |  | 3.3<br><sub>3,4,2,2,1</sub> |  | 0.5<br><sub>0,2,3,0,0</sub> |  | 0.5 | 0.1 | 0.7 | 9.4 |
@@ -497,11 +498,11 @@ Out: Mohamed Diawara (NYK), Miles McBride (NYK), Nolan Traore (BKN)
 | Drake Powell (BKN) | 48% | 6.8<br><sub>-,-,-,-,-</sub> | 2.0<br><sub>-,-,-,-,-</sub> |  | 0.6<br><sub>-,-,-,-,-</sub> |  | 0.5<br><sub>-,-,-,-,-</sub> |  | 0.1<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.1 | 0.3 | 3.1 |
 | Josh Minott (BKN) | 26% | 6.6<br><sub>-,-,-,-,-</sub> | 3.5<br><sub>-,-,-,-,-</sub> |  | 1.1<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.4<br><sub>-,-,-,-,-</sub> |  | 0.4 | 0.2 | 0.3 | 4.9 |
 | Chaney Johnson (BKN) | 52% | 6.2<br><sub>-,-,-,-,-</sub> | 2.0<br><sub>-,-,-,-,-</sub> |  | 1.0<br><sub>-,-,-,-,-</sub> |  | 0.4<br><sub>-,-,-,-,-</sub> |  | 0.1<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.2 | 0.3 | 3.4 |
-| Jalen Brunson (NYK) | 99% | 32.3<br><sub>39,37,-,38,38</sub> | 24.1<br><sub>25,28,-,29,32</sub> |  | 2.8<br><sub>1,1,-,2,7</sub> |  | 6.3<br><sub>12,4,-,7,5</sub> |  | 2.2<br><sub>1,2,-,2,1</sub> |  | 0.9 | 0.2 | 2.3 | 33.3 |
-| Mikal Bridges (NYK) | 99% | 30.5<br><sub>32,35,36,40,38</sub> | 12.7<br><sub>5,18,14,27,0</sub> |  | 3.5<br><sub>1,5,6,1,6</sub> |  | 3.6<br><sub>3,4,5,4,5</sub> |  | 1.7<br><sub>1,4,2,7,0</sub> |  | 1.2 | 0.5 | 1.1 | 19.8 |
-| Karl-Anthony Towns (NYK) | 99% | 29.6<br><sub>36,33,36,38,35</sub> | 18.7<br><sub>16,23,22,22,15</sub> |  | 11.6<br><sub>11,15,19,15,11</sub> |  | 3.6<br><sub>4,4,6,3,2</sub> |  | 1.3<br><sub>1,2,2,0,1</sub> |  | 0.9 | 0.7 | 2.4 | 34.0 |
-| OG Anunoby (NYK) | 99% | 29.4<br><sub>34,33,34,31,36</sub> | 15.2<br><sub>20,10,15,12,8</sub> |  | 4.5<br><sub>10,2,5,4,6</sub> |  | 2.1<br><sub>2,2,3,3,3</sub> |  | 2.0<br><sub>2,1,3,2,0</sub> |  | 1.3 | 0.7 | 1.3 | 21.8 |
-| Josh Hart (NYK) | 99% | 29.0<br><sub>35,32,35,41,33</sub> | 9.4<br><sub>18,5,9,11,17</sub> |  | 6.2<br><sub>4,7,8,7,10</sub> |  | 4.8<br><sub>2,8,4,9,3</sub> |  | 1.3<br><sub>5,1,2,1,3</sub> |  | 1.2 | 0.2 | 1.3 | 20.4 |
+| Jalen Brunson (NYK) | 99% | 32.3<br><sub>39,37,-,38,38</sub> | 24.1<br><sub>25,28,-,29,32</sub> | 24.5 · –<br><sub>o 48% · u 52%</sub> | 2.8<br><sub>1,1,-,2,7</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 6.3<br><sub>12,4,-,7,5</sub> |  | 2.2<br><sub>1,2,-,2,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.2 | 2.3 | 33.3 |
+| Mikal Bridges (NYK) | 99% | 30.5<br><sub>32,35,36,40,38</sub> | 12.7<br><sub>5,18,14,27,0</sub> | 13.5 · –<br><sub>o 48% · u 52%</sub> | 3.5<br><sub>1,5,6,1,6</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 3.6<br><sub>3,4,5,4,5</sub> |  | 1.7<br><sub>1,4,2,7,0</sub> | 2.5<br><sub>o 36% · u 64%</sub> | 1.2 | 0.5 | 1.1 | 19.8 |
+| Karl-Anthony Towns (NYK) | 99% | 29.6<br><sub>36,33,36,38,35</sub> | 18.7<br><sub>16,23,22,22,15</sub> | 20.5 · –<br><sub>o 48% · u 52%</sub> | 11.6<br><sub>11,15,19,15,11</sub> | 12.5<br><sub>o 48% · u 52%</sub> | 3.6<br><sub>4,4,6,3,2</sub> |  | 1.3<br><sub>1,2,2,0,1</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.7 | 2.4 | 34.0 |
+| OG Anunoby (NYK) | 99% | 29.4<br><sub>34,33,34,31,36</sub> | 15.2<br><sub>20,10,15,12,8</sub> | 16.5 · –<br><sub>o 46% · u 54%</sub> | 4.5<br><sub>10,2,5,4,6</sub> | 5.5<br><sub>o 41% · u 59%</sub> | 2.1<br><sub>2,2,3,3,3</sub> |  | 2.0<br><sub>2,1,3,2,0</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.3 | 0.7 | 1.3 | 21.8 |
+| Josh Hart (NYK) | 99% | 29.0<br><sub>35,32,35,41,33</sub> | 9.4<br><sub>18,5,9,11,17</sub> | 8.5 · –<br><sub>o 52% · u 48%</sub> | 6.2<br><sub>4,7,8,7,10</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 4.8<br><sub>2,8,4,9,3</sub> |  | 1.3<br><sub>5,1,2,1,3</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 1.2 | 0.2 | 1.3 | 20.4 |
 | Landry Shamet (NYK) | 100% | 23.6<br><sub>29,-,-,-,-</sub> | 9.7<br><sub>17,-,-,-,-</sub> |  | 2.0<br><sub>3,-,-,-,-</sub> |  | 1.6<br><sub>1,-,-,-,-</sub> |  | 1.7<br><sub>4,-,-,-,-</sub> |  | 0.7 | 0.1 | 0.7 | 13.2 |
 | Jose Alvarado (NYK) | 91% | 17.3<br><sub>1,17,29,16,24</sub> | 6.8<br><sub>0,8,10,6,9</sub> |  | 1.9<br><sub>0,1,3,1,3</sub> |  | 2.6<br><sub>0,1,5,0,1</sub> |  | 1.0<br><sub>0,2,2,2,1</sub> |  | 0.8 | 0.2 | 0.9 | 11.3 |
 | Jordan Clarkson (NYK) | 80% | 13.1<br><sub>-,-,-,-,15</sub> | 6.4<br><sub>-,-,-,-,4</sub> |  | 1.8<br><sub>-,-,-,-,2</sub> |  | 1.0<br><sub>-,-,-,-,0</sub> |  | 0.5<br><sub>-,-,-,-,0</sub> |  | 0.4 | 0.1 | 0.7 | 9.1 |

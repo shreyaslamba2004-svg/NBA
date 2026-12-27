@@ -3874,33 +3874,33 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1630631,Jose Alvarado,ra,5.5,False,0.3372,,model only,0.3372
 401910198,BKN @ NYK,NYK,1630631,Jose Alvarado,ra,6.5,False,0.2288,,model only,0.2288
 401910198,BKN @ NYK,NYK,1630631,Jose Alvarado,ra,7.5,False,0.1469,,model only,0.1469
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,11.5,False,0.6955,,model only,0.6955
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,12.5,False,0.6325,,model only,0.6325
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,13.5,False,0.575,,model only,0.575
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,14.5,False,0.5131,,model only,0.5131
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,15.5,False,0.4554,,model only,0.4554
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,16.5,False,0.3978,,model only,0.3978
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,17.5,False,0.3492,,model only,0.3492
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,18.5,False,0.3014,,model only,0.3014
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,19.5,False,0.2604,,model only,0.2604
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,1.5,False,0.9265,,model only,0.9265
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,2.5,False,0.8165,,model only,0.8165
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,3.5,False,0.6587,,model only,0.6587
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,4.5,False,0.4905,,model only,0.4905
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,5.5,False,0.3346,,model only,0.3346
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,6.5,False,0.2118,,model only,0.2118
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,7.5,False,0.1243,,model only,0.1243
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,12.5,False,0.6325,0.7052,est,0.6888
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,13.5,False,0.575,0.6529,est,0.6353
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,14.5,False,0.5131,0.5884,book,0.5714
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,15.5,False,0.4554,0.5376,est,0.519
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,16.5,True,0.3978,0.4787,book,0.4604
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,17.5,False,0.3492,0.4248,book,0.4077
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,18.5,False,0.3014,0.3749,est,0.3583
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,19.5,False,0.2604,0.3234,book,0.3092
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,pts,20.5,False,0.22,0.2816,est,0.2677
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,2.5,False,0.8165,0.87,est,0.8579
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,3.5,False,0.6587,0.7292,book,0.7133
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,4.5,False,0.4905,0.5915,est,0.5687
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,5.5,True,0.3346,0.4307,book,0.409
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,6.5,False,0.2118,0.2879,est,0.2707
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,7.5,False,0.1243,0.176,est,0.1643
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,reb,8.5,False,0.0696,0.1011,est,0.094
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ast,0.5,False,0.8676,,model only,0.8676
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ast,1.5,False,0.616,,model only,0.616
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ast,2.5,False,0.362,,model only,0.362
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ast,3.5,False,0.1818,,model only,0.1818
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ast,4.5,False,0.0785,,model only,0.0785
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ast,5.5,False,0.0309,,model only,0.0309
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,0.5,False,0.873,,model only,0.873
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,1.5,False,0.6174,,model only,0.6174
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,2.5,False,0.3439,,model only,0.3439
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,3.5,False,0.1557,,model only,0.1557
-401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,4.5,False,0.0591,,model only,0.0591
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,0.5,False,0.873,0.8648,book,0.8666
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,1.5,False,0.6174,0.6589,book,0.6495
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,2.5,True,0.3439,0.421,book,0.4036
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,3.5,False,0.1557,0.2296,book,0.2129
+401910198,BKN @ NYK,NYK,1628384,OG Anunoby,fg3m,4.5,False,0.0591,0.114,book,0.1016
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,stl,0.5,False,0.712,,model only,0.712
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,stl,1.5,False,0.3725,,model only,0.3725
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,stl,2.5,False,0.1542,,model only,0.1542
@@ -3943,22 +3943,22 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ra,8.5,False,0.2692,,model only,0.2692
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ra,9.5,False,0.181,,model only,0.181
 401910198,BKN @ NYK,NYK,1628384,OG Anunoby,ra,10.5,False,0.1142,,model only,0.1142
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,8.5,False,0.7771,,model only,0.7771
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,9.5,False,0.7079,,model only,0.7079
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,10.5,False,0.637,,model only,0.637
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,11.5,False,0.5665,,model only,0.5665
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,12.5,False,0.497,,model only,0.497
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,13.5,False,0.4322,,model only,0.4322
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,14.5,False,0.3693,,model only,0.3693
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,15.5,False,0.3126,,model only,0.3126
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,16.5,False,0.2611,,model only,0.2611
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,0.5,False,0.9612,,model only,0.9612
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,1.5,False,0.852,,model only,0.852
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,2.5,False,0.6778,,model only,0.6778
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,3.5,False,0.4817,,model only,0.4817
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,4.5,False,0.3102,,model only,0.3102
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,5.5,False,0.1802,,model only,0.1802
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,6.5,False,0.0939,,model only,0.0939
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,9.5,False,0.7079,0.7579,est,0.7466
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,10.5,False,0.637,0.6939,est,0.6811
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,11.5,False,0.5665,0.628,est,0.6141
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,12.5,False,0.497,0.5608,est,0.5464
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,13.5,True,0.4322,0.4958,book,0.4814
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,14.5,False,0.3693,0.4307,est,0.4168
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,15.5,False,0.3126,0.37,est,0.3571
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,16.5,False,0.2611,0.3135,est,0.3016
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,pts,17.5,False,0.2152,0.2615,est,0.2511
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,0.5,False,0.9612,0.9659,est,0.9649
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,1.5,False,0.852,0.8683,est,0.8646
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,2.5,False,0.6778,0.7066,est,0.7001
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,3.5,True,0.4817,0.5155,book,0.5079
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,4.5,False,0.3102,0.3398,est,0.3331
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,5.5,False,0.1802,0.2045,book,0.199
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,reb,6.5,False,0.0939,0.1168,book,0.1116
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ast,0.5,False,0.9656,,model only,0.9656
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ast,1.5,False,0.8568,,model only,0.8568
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ast,2.5,False,0.6832,,model only,0.6832
@@ -3966,11 +3966,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ast,4.5,False,0.3123,,model only,0.3123
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ast,5.5,False,0.1815,,model only,0.1815
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ast,6.5,False,0.0998,,model only,0.0998
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,0.5,False,0.8465,,model only,0.8465
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,1.5,False,0.5505,,model only,0.5505
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,2.5,False,0.2676,,model only,0.2676
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,3.5,False,0.0992,,model only,0.0992
-401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,4.5,False,0.0302,,model only,0.0302
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,0.5,False,0.8465,0.8567,book,0.8544
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,1.5,False,0.5505,0.636,book,0.6167
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,2.5,True,0.2676,0.3894,book,0.3619
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,3.5,False,0.0992,0.2019,book,0.1787
+401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,fg3m,4.5,False,0.0302,0.0984,book,0.083
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,stl,0.5,False,0.6788,,model only,0.6788
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,stl,1.5,False,0.3309,,model only,0.3309
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,stl,2.5,False,0.1207,,model only,0.1207
@@ -4012,22 +4012,21 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ra,8.5,False,0.3258,,model only,0.3258
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ra,9.5,False,0.2274,,model only,0.2274
 401910198,BKN @ NYK,NYK,1628969,Mikal Bridges,ra,10.5,False,0.1517,,model only,0.1517
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,20.5,False,0.6458,,model only,0.6458
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,21.5,False,0.6032,,model only,0.6032
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,22.5,False,0.557,,model only,0.557
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,23.5,False,0.5144,,model only,0.5144
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,24.5,False,0.475,,model only,0.475
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,25.5,False,0.4352,,model only,0.4352
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,26.5,False,0.3955,,model only,0.3955
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,27.5,False,0.3609,,model only,0.3609
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,28.5,False,0.3273,,model only,0.3273
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,0.5,False,0.9292,,model only,0.9292
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,1.5,False,0.7554,,model only,0.7554
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,2.5,False,0.5256,,model only,0.5256
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,3.5,False,0.3205,,model only,0.3205
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,4.5,False,0.1698,,model only,0.1698
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,5.5,False,0.08,,model only,0.08
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,6.5,False,0.034,,model only,0.034
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,20.5,False,0.6458,0.6502,est,0.6492
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,21.5,False,0.6032,0.6078,est,0.6067
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,22.5,False,0.557,0.5618,est,0.5607
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,23.5,False,0.5144,0.5192,est,0.5182
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,24.5,True,0.475,0.4798,book,0.4787
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,25.5,False,0.4352,0.4399,est,0.4389
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,26.5,False,0.3955,0.4002,est,0.3991
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,27.5,False,0.3609,0.3654,est,0.3644
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,pts,28.5,False,0.3273,0.3316,est,0.3306
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,0.5,False,0.9292,0.9437,est,0.9404
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,1.5,False,0.7554,0.7976,est,0.7881
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,2.5,True,0.5256,0.5857,book,0.5721
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,3.5,False,0.3205,0.383,book,0.3689
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,4.5,False,0.1698,0.207,est,0.1986
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,reb,5.5,False,0.08,0.0999,est,0.0954
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,ast,3.5,False,0.8529,,model only,0.8529
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,ast,4.5,False,0.7349,,model only,0.7349
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,ast,5.5,False,0.6007,,model only,0.6007
@@ -4035,11 +4034,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,ast,7.5,False,0.331,,model only,0.331
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,ast,8.5,False,0.2301,,model only,0.2301
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,ast,9.5,False,0.1514,,model only,0.1514
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,0.5,False,0.8856,,model only,0.8856
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,1.5,False,0.6589,,model only,0.6589
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,2.5,False,0.4014,,model only,0.4014
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,3.5,False,0.2012,,model only,0.2012
-401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,4.5,False,0.0894,,model only,0.0894
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,0.5,False,0.8856,0.8965,est,0.894
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,1.5,False,0.6589,0.6676,book,0.6656
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,2.5,True,0.4014,0.4287,book,0.4225
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,3.5,False,0.2012,0.2199,est,0.2157
+401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,fg3m,4.5,False,0.0894,0.099,est,0.0968
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,stl,0.5,False,0.5947,,model only,0.5947
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,stl,1.5,False,0.243,,model only,0.243
 401910198,BKN @ NYK,NYK,1628973,Jalen Brunson,stl,2.5,False,0.0754,,model only,0.0754
@@ -4144,22 +4143,22 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,203903,Jordan Clarkson,ra,4.5,False,0.2042,,model only,0.2042
 401910198,BKN @ NYK,NYK,203903,Jordan Clarkson,ra,5.5,False,0.1168,,model only,0.1168
 401910198,BKN @ NYK,NYK,203903,Jordan Clarkson,ra,6.5,False,0.0633,,model only,0.0633
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,5.5,False,0.8255,,model only,0.8255
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,6.5,False,0.7437,,model only,0.7437
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,7.5,False,0.6606,,model only,0.6606
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,8.5,False,0.5718,,model only,0.5718
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,9.5,False,0.4877,,model only,0.4877
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,10.5,False,0.4052,,model only,0.4052
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,11.5,False,0.3294,,model only,0.3294
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,12.5,False,0.2649,,model only,0.2649
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,13.5,False,0.2067,,model only,0.2067
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,3.5,False,0.8426,,model only,0.8426
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,4.5,False,0.7277,,model only,0.7277
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,5.5,False,0.5939,,model only,0.5939
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,6.5,False,0.4534,,model only,0.4534
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,7.5,False,0.327,,model only,0.327
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,8.5,False,0.2225,,model only,0.2225
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,9.5,False,0.1426,,model only,0.1426
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,4.5,False,0.8897,0.8613,est,0.8677
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,5.5,False,0.8255,0.7241,book,0.747
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,6.5,False,0.7437,0.6908,est,0.7027
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,7.5,False,0.6606,0.5859,book,0.6028
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,8.5,True,0.5718,0.5069,book,0.5216
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,9.5,False,0.4877,0.4367,book,0.4482
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,10.5,False,0.4052,0.344,est,0.3578
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,11.5,False,0.3294,0.3025,book,0.3086
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,pts,12.5,False,0.2649,0.2172,est,0.228
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,3.5,False,0.8426,0.8731,book,0.8662
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,4.5,False,0.7277,0.7932,book,0.7784
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,5.5,False,0.5939,0.6873,book,0.6662
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,6.5,True,0.4534,0.5585,book,0.5348
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,7.5,False,0.327,0.4307,book,0.4073
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,8.5,False,0.2225,0.3168,book,0.2955
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,reb,9.5,False,0.1426,0.222,book,0.2041
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,ast,2.5,False,0.8484,,model only,0.8484
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,ast,3.5,False,0.7098,,model only,0.7098
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,ast,4.5,False,0.5506,,model only,0.5506
@@ -4167,10 +4166,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,ast,6.5,False,0.2672,,model only,0.2672
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,ast,7.5,False,0.1691,,model only,0.1691
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,ast,8.5,False,0.1016,,model only,0.1016
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,0.5,False,0.7662,,model only,0.7662
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,1.5,False,0.394,,model only,0.394
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,2.5,False,0.138,,model only,0.138
-401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,3.5,False,0.035,,model only,0.035
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,0.5,False,0.7662,0.7881,book,0.7831
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,1.5,True,0.394,0.5009,book,0.4767
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,2.5,False,0.138,0.1981,est,0.1846
+401910198,BKN @ NYK,NYK,1628404,Josh Hart,fg3m,3.5,False,0.035,0.1168,book,0.0983
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,stl,0.5,False,0.6891,,model only,0.6891
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,stl,1.5,False,0.3424,,model only,0.3424
 401910198,BKN @ NYK,NYK,1628404,Josh Hart,stl,2.5,False,0.1345,,model only,0.1345
@@ -4276,22 +4275,22 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1642278,Tyler Kolek,ra,5.5,False,0.3453,,model only,0.3453
 401910198,BKN @ NYK,NYK,1642278,Tyler Kolek,ra,6.5,False,0.2532,,model only,0.2532
 401910198,BKN @ NYK,NYK,1642278,Tyler Kolek,ra,7.5,False,0.1789,,model only,0.1789
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,14.5,False,0.6977,,model only,0.6977
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,15.5,False,0.6457,,model only,0.6457
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,16.5,False,0.593,,model only,0.593
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,17.5,False,0.5411,,model only,0.5411
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,18.5,False,0.4904,,model only,0.4904
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,19.5,False,0.4412,,model only,0.4412
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,20.5,False,0.394,,model only,0.394
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,21.5,False,0.3503,,model only,0.3503
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,22.5,False,0.3109,,model only,0.3109
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,9.5,False,0.7017,,model only,0.7017
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,10.5,False,0.6119,,model only,0.6119
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,11.5,False,0.5222,,model only,0.5222
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,12.5,False,0.4342,,model only,0.4342
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,13.5,False,0.3471,,model only,0.3471
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,14.5,False,0.2727,,model only,0.2727
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,15.5,False,0.2097,,model only,0.2097
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,16.5,False,0.593,0.6948,est,0.6718
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,17.5,False,0.5411,0.6514,book,0.6265
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,18.5,False,0.4904,0.6006,est,0.5757
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,19.5,False,0.4412,0.5547,book,0.529
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,20.5,True,0.394,0.5039,book,0.4791
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,21.5,False,0.3503,0.4572,est,0.433
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,22.5,False,0.3109,0.4135,est,0.3903
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,23.5,False,0.2736,0.3705,est,0.3486
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,pts,24.5,False,0.2398,0.3105,book,0.2945
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,9.5,False,0.7017,0.7442,book,0.7346
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,10.5,False,0.6119,0.6691,book,0.6562
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,11.5,False,0.5222,0.5819,book,0.5684
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,12.5,True,0.4342,0.4895,book,0.477
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,13.5,False,0.3471,0.3994,book,0.3876
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,14.5,False,0.2727,0.3157,book,0.306
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,reb,15.5,False,0.2097,0.2453,book,0.2373
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,ast,1.5,False,0.8652,,model only,0.8652
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,ast,2.5,False,0.7004,,model only,0.7004
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,ast,3.5,False,0.5072,,model only,0.5072
@@ -4299,10 +4298,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,ast,5.5,False,0.1983,,model only,0.1983
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,ast,6.5,False,0.1086,,model only,0.1086
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,ast,7.5,False,0.0554,,model only,0.0554
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,0.5,False,0.7395,,model only,0.7395
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,1.5,False,0.396,,model only,0.396
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,2.5,False,0.1654,,model only,0.1654
-401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,3.5,False,0.0556,,model only,0.0556
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,0.5,False,0.7395,0.7925,book,0.7805
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,1.5,True,0.396,0.5136,book,0.487
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,2.5,False,0.1654,0.2709,book,0.2471
+401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,fg3m,3.5,False,0.0556,0.1246,book,0.109
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,stl,0.5,False,0.5962,,model only,0.5962
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,stl,1.5,False,0.2444,,model only,0.2444
 401910198,BKN @ NYK,NYK,1626157,Karl-Anthony Towns,stl,2.5,False,0.0781,,model only,0.0781

@@ -1,6 +1,6 @@
 # Line ladders · Sun 27 Dec 2026 (US date)
 
-Updated **Sun 27 Dec, 05:14 PM** Sydney time. Back to [TODAY.md](TODAY.md).
+Updated **Sun 27 Dec, 05:44 PM** Sydney time. Back to [TODAY.md](TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -801,6 +801,145 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | RA | 9.5 | 37% | 2.67 | 63% | 1.60 | est |
 | RA | 10.5 | 28% | 3.64 | 72% | 1.38 | est |
 | RA | 11.5 | 19% | 5.16 | 81% | 1.24 | est |
+
+</details>
+
+## BKN @ NYK
+
+<details><summary>OG Anunoby (NYK)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 12.5 | 69% | 1.45 | 31% | 3.21 | est |
+| PTS | 13.5 | 64% | 1.57 | 36% | 2.74 | est |
+| PTS | 14.5 | 57% | 1.75 | 43% | 2.33 | book |
+| PTS | 15.5 | 52% | 1.93 | 48% | 2.08 | est |
+| PTS | 16.5 ★ | 46% | 2.17 | 54% | 1.85 | book |
+| PTS | 17.5 | 41% | 2.45 | 59% | 1.69 | book |
+| PTS | 18.5 | 36% | 2.79 | 64% | 1.56 | est |
+| PTS | 19.5 | 31% | 3.23 | 69% | 1.45 | book |
+| PTS | 20.5 | 27% | 3.74 | 73% | 1.37 | est |
+| REB | 2.5 | 86% | 1.17 | 14% | 7.04 | est |
+| REB | 3.5 | 71% | 1.40 | 29% | 3.49 | book |
+| REB | 4.5 | 57% | 1.76 | 43% | 2.32 | est |
+| REB | 5.5 ★ | 41% | 2.44 | 59% | 1.69 | book |
+| REB | 6.5 | 27% | 3.69 | 73% | 1.37 | est |
+| REB | 7.5 | 16% | 6.09 | 84% | 1.20 | est |
+| REB | 8.5 | 9% | 10.64 | 91% | 1.10 | est |
+| 3PM | 0.5 | 87% | 1.15 | 13% | 7.50 | book |
+| 3PM | 1.5 | 65% | 1.54 | 35% | 2.85 | book |
+| 3PM | 2.5 ★ | 40% | 2.48 | 60% | 1.68 | book |
+| 3PM | 3.5 | 21% | 4.70 | 79% | 1.27 | book |
+| 3PM | 4.5 | 10% | 9.84 | 90% | 1.11 | book |
+
+</details>
+
+<details><summary>Mikal Bridges (NYK)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 9.5 | 75% | 1.34 | 25% | 3.95 | est |
+| PTS | 10.5 | 68% | 1.47 | 32% | 3.14 | est |
+| PTS | 11.5 | 61% | 1.63 | 39% | 2.59 | est |
+| PTS | 12.5 | 55% | 1.83 | 45% | 2.20 | est |
+| PTS | 13.5 ★ | 48% | 2.08 | 52% | 1.93 | book |
+| PTS | 14.5 | 42% | 2.40 | 58% | 1.71 | est |
+| PTS | 15.5 | 36% | 2.80 | 64% | 1.56 | est |
+| PTS | 16.5 | 30% | 3.32 | 70% | 1.43 | est |
+| PTS | 17.5 | 25% | 3.98 | 75% | 1.34 | est |
+| REB | 0.5 | 96% | 1.04 | 4% | 28.49 | est |
+| REB | 1.5 | 86% | 1.16 | 14% | 7.39 | est |
+| REB | 2.5 | 70% | 1.43 | 30% | 3.33 | est |
+| REB | 3.5 ★ | 51% | 1.97 | 49% | 2.03 | book |
+| REB | 4.5 | 33% | 3.00 | 67% | 1.50 | est |
+| REB | 5.5 | 20% | 5.03 | 80% | 1.25 | book |
+| REB | 6.5 | 11% | 8.96 | 89% | 1.13 | book |
+| 3PM | 0.5 | 85% | 1.17 | 15% | 6.87 | book |
+| 3PM | 1.5 | 62% | 1.62 | 38% | 2.61 | book |
+| 3PM | 2.5 ★ | 36% | 2.76 | 64% | 1.57 | book |
+| 3PM | 3.5 | 18% | 5.60 | 82% | 1.22 | book |
+| 3PM | 4.5 | 8% | 12.05 | 92% | 1.09 | book |
+
+</details>
+
+<details><summary>Jalen Brunson (NYK)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 20.5 | 65% | 1.54 | 35% | 2.85 | est |
+| PTS | 21.5 | 61% | 1.65 | 39% | 2.54 | est |
+| PTS | 22.5 | 56% | 1.78 | 44% | 2.28 | est |
+| PTS | 23.5 | 52% | 1.93 | 48% | 2.08 | est |
+| PTS | 24.5 ★ | 48% | 2.09 | 52% | 1.92 | book |
+| PTS | 25.5 | 44% | 2.28 | 56% | 1.78 | est |
+| PTS | 26.5 | 40% | 2.51 | 60% | 1.66 | est |
+| PTS | 27.5 | 36% | 2.74 | 64% | 1.57 | est |
+| PTS | 28.5 | 33% | 3.02 | 67% | 1.49 | est |
+| REB | 0.5 | 94% | 1.06 | 6% | 16.78 | est |
+| REB | 1.5 | 79% | 1.27 | 21% | 4.72 | est |
+| REB | 2.5 ★ | 57% | 1.75 | 43% | 2.34 | book |
+| REB | 3.5 | 37% | 2.71 | 63% | 1.58 | book |
+| REB | 4.5 | 20% | 5.04 | 80% | 1.25 | est |
+| REB | 5.5 | 10% | 10.48 | 90% | 1.11 | est |
+| 3PM | 0.5 | 89% | 1.12 | 11% | 9.43 | est |
+| 3PM | 1.5 | 67% | 1.50 | 33% | 2.99 | book |
+| 3PM | 2.5 ★ | 42% | 2.37 | 58% | 1.73 | book |
+| 3PM | 3.5 | 22% | 4.64 | 78% | 1.28 | est |
+| 3PM | 4.5 | 10% | 10.33 | 90% | 1.11 | est |
+
+</details>
+
+<details><summary>Josh Hart (NYK)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 4.5 | 87% | 1.15 | 13% | 7.56 | est |
+| PTS | 5.5 | 75% | 1.34 | 25% | 3.95 | book |
+| PTS | 6.5 | 70% | 1.42 | 30% | 3.36 | est |
+| PTS | 7.5 | 60% | 1.66 | 40% | 2.52 | book |
+| PTS | 8.5 ★ | 52% | 1.92 | 48% | 2.09 | book |
+| PTS | 9.5 | 45% | 2.23 | 55% | 1.81 | book |
+| PTS | 10.5 | 36% | 2.79 | 64% | 1.56 | est |
+| PTS | 11.5 | 31% | 3.24 | 69% | 1.45 | book |
+| PTS | 12.5 | 23% | 4.39 | 77% | 1.30 | est |
+| REB | 3.5 | 87% | 1.15 | 13% | 7.47 | book |
+| REB | 4.5 | 78% | 1.28 | 22% | 4.51 | book |
+| REB | 5.5 | 67% | 1.50 | 33% | 3.00 | book |
+| REB | 6.5 ★ | 53% | 1.87 | 47% | 2.15 | book |
+| REB | 7.5 | 41% | 2.46 | 59% | 1.69 | book |
+| REB | 8.5 | 30% | 3.38 | 70% | 1.42 | book |
+| REB | 9.5 | 20% | 4.90 | 80% | 1.26 | book |
+| 3PM | 0.5 | 78% | 1.28 | 22% | 4.61 | book |
+| 3PM | 1.5 ★ | 48% | 2.10 | 52% | 1.91 | book |
+| 3PM | 2.5 | 18% | 5.42 | 82% | 1.23 | est |
+| 3PM | 3.5 | 10% | 10.17 | 90% | 1.11 | book |
+
+</details>
+
+<details><summary>Karl-Anthony Towns (NYK)</summary>
+
+| Stat | Line | Over | Min odds over | Under | Min odds under | Market |
+|---|--:|--:|--:|--:|--:|--:|
+| PTS | 16.5 | 67% | 1.49 | 33% | 3.05 | est |
+| PTS | 17.5 | 63% | 1.60 | 37% | 2.68 | book |
+| PTS | 18.5 | 58% | 1.74 | 42% | 2.36 | est |
+| PTS | 19.5 | 53% | 1.89 | 47% | 2.12 | book |
+| PTS | 20.5 ★ | 48% | 2.09 | 52% | 1.92 | book |
+| PTS | 21.5 | 43% | 2.31 | 57% | 1.76 | est |
+| PTS | 22.5 | 39% | 2.56 | 61% | 1.64 | est |
+| PTS | 23.5 | 35% | 2.87 | 65% | 1.54 | est |
+| PTS | 24.5 | 29% | 3.40 | 71% | 1.42 | book |
+| REB | 9.5 | 73% | 1.36 | 27% | 3.77 | book |
+| REB | 10.5 | 66% | 1.52 | 34% | 2.91 | book |
+| REB | 11.5 | 57% | 1.76 | 43% | 2.32 | book |
+| REB | 12.5 ★ | 48% | 2.10 | 52% | 1.91 | book |
+| REB | 13.5 | 39% | 2.58 | 61% | 1.63 | book |
+| REB | 14.5 | 31% | 3.27 | 69% | 1.44 | book |
+| REB | 15.5 | 24% | 4.21 | 76% | 1.31 | book |
+| 3PM | 0.5 | 78% | 1.28 | 22% | 4.56 | book |
+| 3PM | 1.5 ★ | 49% | 2.05 | 51% | 1.95 | book |
+| 3PM | 2.5 | 25% | 4.05 | 75% | 1.33 | book |
+| 3PM | 3.5 | 11% | 9.17 | 89% | 1.12 | book |
 
 </details>
 
