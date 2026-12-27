@@ -23,18 +23,18 @@ CHA @ MIA,Klay Thompson 3pm under 3.5 + Grayson Allen 1+ 3pm,2,0.7729,0.5526,1.8
 CHA @ MIA,Grayson Allen 20+ pra + Brandon Miller 15+ pr,2,0.7137,0.5741,1.74,1.83,1.64,-0.0605,1.003,1.50-1.65
 CHA @ MIA,Grayson Allen 20+ pra + Bam Adebayo 15+ pr,2,0.7069,0.574,1.74,1.83,1.63,-0.0649,1.001,1.50-1.65
 CHA @ MIA,Grayson Allen 15+ pa + Ryan Kalkbrenner 5+ pa,2,0.7646,0.6227,1.61,1.69,1.5,-0.0654,1.002,1.50-1.65
-BKN @ NYK,Trey Murphy III pa under 19.5 + NYK win,2,0.4784,0.4214,2.37,2.49,2.41,0.0153,1.049,2.10-2.50
-BKN @ NYK,Trey Murphy III pra under 24.5 + NYK win,2,0.492,0.4297,2.33,2.44,2.35,0.0084,1.039,2.10-2.50
-BKN @ NYK,Trey Murphy III pr under 21.5 + NYK win,2,0.4775,0.4198,2.38,2.5,2.4,0.007,1.04,2.10-2.50
-BKN @ NYK,Mikel Brown Jr. ast under 4.5 + NYK win,2,0.5073,0.474,2.11,2.22,2.04,-0.0307,1.024,1.85-2.10
-BKN @ NYK,Trey Murphy III pra under 24.5 + Day'Ron Sharpe 5+ pa,2,0.6241,0.482,2.07,2.18,1.97,-0.0511,0.997,1.85-2.10
-BKN @ NYK,Trey Murphy III pts under 17.5 + Josh Hart 10+ pr,2,0.5803,0.4525,2.21,2.32,2.1,-0.0519,1.0,1.85-2.10
-BKN @ NYK,Mikel Brown Jr. ast under 4.5 + Day'Ron Sharpe 5+ pa,2,0.6532,0.5397,1.85,1.95,1.72,-0.0742,0.998,1.65-1.85
-BKN @ NYK,Mikel Brown Jr. ast under 4.5 + Day'Ron Sharpe 10+ pra,2,0.6492,0.5437,1.84,1.93,1.7,-0.076,1.0,1.65-1.85
-BKN @ NYK,Mikel Brown Jr. ast under 4.5 + Day'Ron Sharpe 10+ pr,2,0.5993,0.5019,1.99,2.09,1.84,-0.0782,0.997,1.65-1.85
-BKN @ NYK,NYK win + Josh Hart 10+ pr + Jalen Brunson 4+ ast,3,0.5366,0.5432,1.84,1.93,1.62,-0.1188,1.024,1.50-1.65
-BKN @ NYK,NYK win + Josh Hart 15+ pra + Day'Ron Sharpe 5+ pa,3,0.5513,0.5564,1.8,1.89,1.56,-0.1331,1.007,1.50-1.65
-BKN @ NYK,NYK win + Josh Hart 15+ pra + Day'Ron Sharpe 10+ pra,3,0.5475,0.5601,1.79,1.87,1.54,-0.1355,1.008,1.50-1.65
+BKN @ NYK,Julius Randle pra under 31.5 + NYK win,2,0.4708,0.4335,2.31,2.42,2.3,-0.0031,1.048,2.10-2.50
+BKN @ NYK,Julius Randle pa under 24.5 + NYK win,2,0.4693,0.4418,2.26,2.38,2.26,-0.0034,1.056,2.10-2.50
+BKN @ NYK,Julius Randle pts under 19.5 + NYK win,2,0.4334,0.4066,2.46,2.58,2.44,-0.0066,1.051,2.10-2.50
+BKN @ NYK,Karl-Anthony Towns 3pm under 1.5 + Day'Ron Sharpe 5+ pa,2,0.5812,0.4703,2.13,2.23,1.99,-0.0636,1.001,1.85-2.10
+BKN @ NYK,Mikel Brown Jr. 3pm under 2.5 + Day'Ron Sharpe 5+ pa,2,0.5765,0.466,2.15,2.25,2.0,-0.0679,0.996,1.85-2.10
+BKN @ NYK,Karl-Anthony Towns 3pm under 1.5 + Day'Ron Sharpe 10+ pra,2,0.5751,0.4696,2.13,2.24,1.98,-0.0685,0.999,1.85-2.10
+BKN @ NYK,OG Anunoby reb under 5.5 + Day'Ron Sharpe 5+ pa,2,0.6252,0.5228,1.91,2.01,1.77,-0.0748,1.001,1.65-1.85
+BKN @ NYK,Egor Demin pts under 10.5 + Day'Ron Sharpe 10+ pra,2,0.5938,0.4987,2.01,2.11,1.85,-0.0779,0.999,1.65-1.85
+BKN @ NYK,OG Anunoby reb under 5.5 + Day'Ron Sharpe 10+ pra,2,0.6188,0.5222,1.92,2.01,1.76,-0.0794,0.999,1.65-1.85
+BKN @ NYK,NYK win + Josh Hart 10+ pr + Jalen Brunson 4+ ast,3,0.5366,0.5447,1.84,1.93,1.62,-0.1196,1.024,1.50-1.65
+BKN @ NYK,NYK win + Josh Hart 15+ pra + Day'Ron Sharpe 5+ pa,3,0.5513,0.5572,1.79,1.88,1.56,-0.1334,1.007,1.50-1.65
+BKN @ NYK,NYK win + Josh Hart 15+ pra + Trey Murphy III 1+ 3pm,3,0.5343,0.5474,1.83,1.92,1.58,-0.1342,1.01,1.50-1.65
 MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 4+ ast,2,0.6307,0.4193,2.38,2.5,2.4,0.0064,1.002,2.10-2.50
 MIL @ ORL,Brayden Burries 21+ pra + Ryan Rollins 4+ ast,2,0.5985,0.408,2.45,2.57,2.46,0.0025,1.007,2.10-2.50
 MIL @ ORL,Brayden Burries 3+ ast + Ryan Rollins 4+ ast,2,0.6144,0.4172,2.4,2.52,2.39,-0.0048,1.005,2.10-2.50
