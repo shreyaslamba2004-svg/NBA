@@ -19,13 +19,13 @@ BKN @ NYK,NYK win + game under 213.5,2,0.263,0.4155,2.41,2.53,2.23,-0.0745,1.009
 BKN @ NYK,NYK win + game over 213.5,2,0.4196,0.3923,2.55,2.68,2.33,-0.0873,0.995,2.10-2.50
 IND @ DEN,DEN win + game under 232.5,2,0.2903,0.3958,2.53,2.65,2.35,-0.0692,1.015,2.10-2.50
 IND @ DEN,DEN win + game over 232.5,2,0.3244,0.3752,2.67,2.8,2.41,-0.0946,0.987,2.10-2.50
-MIN @ GSW,Brandin Podziemski 4+ ast + Jaden McDaniels 4+ reb,2,0.492,0.3997,2.5,2.63,2.35,-0.0591,1.006,2.10-2.50
-MIN @ GSW,LaMelo Ball 8+ ast + Jaden McDaniels 4+ reb,2,0.4819,0.3926,2.55,2.67,2.39,-0.0622,1.004,2.10-2.50
-MIN @ GSW,Brandin Podziemski 4+ ast + Jaden McDaniels 1+ 3pm,2,0.4633,0.3841,2.6,2.73,2.44,-0.0633,1.008,2.10-2.50
-MIN @ GSW,Gui Santos reb under 4.5 + Yaxel Lendeborg 10+ pts,2,0.5468,0.4539,2.2,2.31,2.04,-0.0729,1.0,1.85-2.10
-MIN @ GSW,Gui Santos reb under 4.5 + Rudy Gobert 6+ reb,2,0.5804,0.4839,2.07,2.17,1.91,-0.0738,1.001,1.85-2.10
-MIN @ GSW,Jaden McDaniels 4+ ast + Yaxel Lendeborg 10+ pts,2,0.5506,0.4639,2.16,2.26,2.0,-0.0742,1.003,1.85-2.10
-MIN @ GSW,Yaxel Lendeborg 4+ ast + Ayo Dosunmu 1+ 3pm,2,0.5886,0.5148,1.94,2.04,1.78,-0.0857,1.001,1.65-1.85
-MIN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 1+ 3pm,2,0.5983,0.5203,1.92,2.02,1.76,-0.086,0.999,1.65-1.85
-MIN @ GSW,Yaxel Lendeborg 4+ ast + LaMelo Ball 2+ 3pm,2,0.5873,0.515,1.94,2.04,1.77,-0.0865,1.001,1.65-1.85
-PHI @ LAC,PHI win + game under 221.5,2,0.3069,0.3774,2.65,2.78,2.43,-0.0838,0.999,2.10-2.50
+MIN @ GSW,Ayo Dosunmu 24+ pa + Rudy Gobert 20+ pra,2,0.4863,0.3949,2.53,2.66,2.39,-0.0548,1.018,2.10-2.50
+MIN @ GSW,Brandin Podziemski 4+ ast + LaMelo Ball 25+ pra,2,0.5008,0.4014,2.49,2.62,2.35,-0.055,1.003,2.10-2.50
+MIN @ GSW,Brandin Podziemski 4+ ast + Jaden McDaniels 15+ pr,2,0.5315,0.4267,2.34,2.46,2.21,-0.0555,1.003,2.10-2.50
+MIN @ GSW,Jaden McDaniels 4+ ast + LaMelo Ball 20+ pa,2,0.5559,0.4526,2.21,2.32,2.07,-0.0617,1.007,1.85-2.10
+MIN @ GSW,Jaden McDaniels 4+ ast + Ayo Dosunmu 15+ pa,2,0.5669,0.4639,2.16,2.26,2.02,-0.0629,1.007,1.85-2.10
+MIN @ GSW,Jaden McDaniels 10+ ra + LaMelo Ball 25+ pra,2,0.547,0.4533,2.21,2.32,2.06,-0.0641,1.008,1.85-2.10
+MIN @ GSW,Yaxel Lendeborg 4+ ast + Jaden McDaniels 15+ pr,2,0.6197,0.5288,1.89,1.99,1.75,-0.0744,1.004,1.65-1.85
+MIN @ GSW,Yaxel Lendeborg 4+ ast + LaMelo Ball 20+ pa,2,0.5946,0.5073,1.97,2.07,1.82,-0.0764,1.002,1.65-1.85
+MIN @ GSW,Yaxel Lendeborg 4+ ast + Brandin Podziemski 10+ pa,2,0.6331,0.541,1.85,1.94,1.71,-0.0768,1.002,1.65-1.85
+PHI @ LAC,PHI win + game under 221.5,2,0.2874,0.3806,2.63,2.76,2.41,-0.084,0.998,2.10-2.50
