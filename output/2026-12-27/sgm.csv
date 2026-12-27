@@ -23,30 +23,30 @@ WAS @ CLE,CLE win + Peyton Watson 10+ pr + James Harden 15+ pr,3,0.6221,0.567,1.
 WAS @ CLE,CLE win + Anthony Davis 8+ reb + James Harden 15+ pr,3,0.6103,0.5492,1.82,1.91,1.68,-0.0751,1.011,1.65-1.85
 WAS @ CLE,CLE win + Peyton Watson 10+ pr + Donovan Mitchell 1+ 3pm,3,0.6364,0.5778,1.73,1.82,1.6,-0.077,1.011,1.50-1.65
 WAS @ CLE,CLE win + Anthony Davis 8+ reb + Jarrett Allen 6+ reb,3,0.5791,0.5104,1.96,2.06,1.81,-0.0787,1.0,1.65-1.85
-CHA @ MIA,Klay Thompson 3pm under 3.5 + MIA win,2,0.5826,0.46,2.17,2.28,2.17,-0.0016,0.986,2.10-2.50
-CHA @ MIA,Klay Thompson 3pm under 3.5 + Brandon Miller 2+ 3pm,2,0.6894,0.4749,2.11,2.21,2.09,-0.0059,0.999,1.85-2.10
-CHA @ MIA,Klay Thompson 3pm under 3.5 + Ryan Kalkbrenner 10+ pr,2,0.7477,0.5182,1.93,2.03,1.92,-0.0072,0.999,1.85-2.10
-CHA @ MIA,Klay Thompson 3pm under 3.5 + Ryan Kalkbrenner 5+ pa,2,0.7713,0.5397,1.85,1.95,1.84,-0.0097,1.0,1.65-1.85
-CHA @ MIA,Klay Thompson 3pm under 3.5 + Ryan Kalkbrenner 4+ reb,2,0.7744,0.5446,1.84,1.93,1.82,-0.0101,1.001,1.65-1.85
-CHA @ MIA,Klay Thompson 3pm under 3.5 + Brandon Miller 15+ pr,2,0.8006,0.5623,1.78,1.87,1.76,-0.0101,1.0,1.65-1.85
-CHA @ MIA,Klay Thompson 3pm under 3.5 + Brandon Miller 15+ pts,2,0.7284,0.5186,1.93,2.02,1.9,-0.0154,0.999,1.85-2.10
-CHA @ MIA,game over 219.5 + Bam Adebayo 20+ pr,2,0.5443,0.417,2.4,2.52,2.31,-0.0378,1.045,2.10-2.50
-CHA @ MIA,MIA win + Ryan Conwell 6+ pts,2,0.4285,0.4156,2.41,2.53,2.3,-0.0426,1.024,2.10-2.50
-CHA @ MIA,MIA win + Brandon Miller 2+ 3pm,2,0.5873,0.5895,1.7,1.78,1.55,-0.0885,0.985,1.50-1.65
-CHA @ MIA,MIA win + Ryan Kalkbrenner 4+ reb + Bam Adebayo 20+ pr,3,0.561,0.5571,1.8,1.88,1.59,-0.1162,1.019,1.50-1.65
-CHA @ MIA,MIA win + Brandon Miller 15+ pr + Bam Adebayo 20+ pr,3,0.5777,0.5728,1.75,1.83,1.54,-0.1197,1.015,1.50-1.65
-BKN @ NYK,Mikel Brown Jr. pa under 21.5 + NYK win,2,0.5116,0.444,2.25,2.36,2.35,0.0444,1.039,2.10-2.50
-BKN @ NYK,Julius Randle pa under 25.5 + NYK win,2,0.4925,0.4427,2.26,2.37,2.34,0.0368,1.046,2.10-2.50
-BKN @ NYK,Mikel Brown Jr. pra under 24.5 + NYK win,2,0.5153,0.4513,2.22,2.33,2.29,0.0351,1.034,2.10-2.50
-BKN @ NYK,Mikel Brown Jr. ra under 7.5 + NYK win,2,0.5093,0.4809,2.08,2.18,2.07,-0.0032,1.023,1.85-2.10
-BKN @ NYK,Mikel Brown Jr. pa under 21.5 + Day'Ron Sharpe 5+ pa,2,0.6561,0.4878,2.05,2.15,1.98,-0.0345,0.998,1.85-2.10
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Grayson Allen 15+ pra,2,0.751,0.4748,2.11,2.21,2.16,0.0238,0.999,2.10-2.50
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Grayson Allen 10+ pa,2,0.7918,0.5215,1.92,2.01,1.94,0.01,1.0,1.85-2.10
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Grayson Allen 10+ pr,2,0.7871,0.5264,1.9,1.99,1.91,0.0049,1.0,1.85-2.10
+CHA @ MIA,Klay Thompson 3pm under 3.5 + MIA win,2,0.5779,0.4596,2.18,2.28,2.17,-0.0024,0.985,2.10-2.50
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Ryan Kalkbrenner 10+ pr,2,0.7456,0.5181,1.93,2.03,1.92,-0.0073,1.0,1.85-2.10
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Ryan Kalkbrenner 5+ pa,2,0.7677,0.5394,1.85,1.95,1.84,-0.0102,1.001,1.65-1.85
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Ryan Kalkbrenner 4+ reb,2,0.775,0.5445,1.84,1.93,1.82,-0.0103,1.001,1.65-1.85
+CHA @ MIA,Klay Thompson 3pm under 3.5 + Grayson Allen 1+ 3pm,2,0.7729,0.5452,1.83,1.93,1.81,-0.0122,1.0,1.65-1.85
+CHA @ MIA,Grayson Allen 20+ pra + Brandon Miller 2+ 3pm,2,0.6186,0.4407,2.27,2.38,2.24,-0.0133,1.005,2.10-2.50
+CHA @ MIA,MIA win + Brandon Miller 2+ 3pm,2,0.5826,0.5896,1.7,1.78,1.55,-0.0883,0.985,1.50-1.65
+CHA @ MIA,MIA win + Grayson Allen 10+ pa + Ryan Kalkbrenner 4+ reb,3,0.6373,0.584,1.71,1.8,1.52,-0.1142,0.993,1.50-1.65
+CHA @ MIA,MIA win + Grayson Allen 10+ pa + Ryan Kalkbrenner 10+ pr,3,0.6099,0.5527,1.81,1.9,1.6,-0.1163,0.987,1.50-1.65
+BKN @ NYK,Julius Randle pa under 25.5 + NYK win,2,0.4925,0.4371,2.29,2.4,2.38,0.0421,1.046,2.10-2.50
+BKN @ NYK,Julius Randle pra under 32.5 + NYK win,2,0.4933,0.4375,2.29,2.4,2.37,0.0382,1.042,2.10-2.50
+BKN @ NYK,Mikel Brown Jr. pa under 20.5 + NYK win,2,0.4812,0.4337,2.31,2.42,2.38,0.0339,1.045,2.10-2.50
 BKN @ NYK,NYK win + Josh Hart 10+ pa,2,0.6018,0.6206,1.61,1.69,1.55,-0.0372,1.021,1.50-1.65
-BKN @ NYK,Trey Murphy III pa under 20.5 + Josh Hart 10+ pr,2,0.6143,0.4599,2.17,2.28,2.09,-0.0377,1.0,1.85-2.10
-BKN @ NYK,Mikel Brown Jr. ast under 4.5 + Day'Ron Sharpe 5+ pa,2,0.6585,0.5248,1.91,2.0,1.79,-0.06,0.999,1.65-1.85
-BKN @ NYK,Mikel Brown Jr. ra under 7.5 + Day'Ron Sharpe 5+ pa,2,0.665,0.5378,1.86,1.95,1.74,-0.062,1.001,1.65-1.85
-BKN @ NYK,NYK win + Josh Hart 10+ pa + Jalen Brunson 4+ ast,3,0.5217,0.5233,1.91,2.01,1.77,-0.0739,1.042,1.65-1.85
-BKN @ NYK,NYK win + Josh Hart 10+ pa + Day'Ron Sharpe 5+ pa,3,0.567,0.5654,1.77,1.86,1.6,-0.0946,1.017,1.50-1.65
-BKN @ NYK,NYK win + Josh Hart 10+ pr + Jalen Brunson 4+ ast,3,0.5496,0.572,1.75,1.84,1.58,-0.0969,1.029,1.50-1.65
+BKN @ NYK,Julius Randle pra under 32.5 + Day'Ron Sharpe 5+ pa,2,0.6297,0.4794,2.09,2.19,1.99,-0.0453,0.996,1.85-2.10
+BKN @ NYK,Julius Randle pa under 25.5 + Day'Ron Sharpe 5+ pa,2,0.6262,0.477,2.1,2.2,2.0,-0.0456,0.996,1.85-2.10
+BKN @ NYK,Trey Murphy III pa under 20.5 + Josh Hart 10+ pr,2,0.6143,0.4702,2.13,2.23,2.03,-0.0458,1.0,1.85-2.10
+BKN @ NYK,Trey Murphy III pr under 22.5 + Day'Ron Sharpe 5+ pa,2,0.6485,0.5101,1.96,2.06,1.85,-0.0582,0.996,1.65-1.85
+BKN @ NYK,NYK win + Josh Hart 10+ pa + Jalen Brunson 4+ ast,3,0.5217,0.5247,1.91,2.0,1.76,-0.0746,1.042,1.65-1.85
+BKN @ NYK,NYK win + Josh Hart 15+ pra + Jalen Brunson 4+ ast,3,0.5245,0.5508,1.82,1.91,1.65,-0.0928,1.036,1.50-1.65
+BKN @ NYK,NYK win + Josh Hart 10+ pa + Day'Ron Sharpe 5+ pa,3,0.567,0.5666,1.76,1.85,1.6,-0.0952,1.017,1.50-1.65
+BKN @ NYK,NYK win + Josh Hart 10+ pa + Day'Ron Sharpe 5+ pa + Jalen Brunson 4+ ast,4,0.4914,0.4789,2.09,2.19,1.82,-0.1305,1.038,1.65-1.85
 MIL @ ORL,Brayden Burries 21+ pra + Ryan Rollins 20+ pra,2,0.6127,0.4109,2.43,2.56,2.48,0.0173,1.01,2.10-2.50
 MIL @ ORL,Brayden Burries 21+ pra + Ryan Rollins 15+ pa,2,0.6377,0.4294,2.33,2.45,2.36,0.0141,1.008,2.10-2.50
 MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 4+ ast,2,0.6307,0.4163,2.4,2.52,2.43,0.0109,1.002,2.10-2.50
@@ -71,27 +71,30 @@ UTA @ SAC,Zach LaVine 2+ 3pm + De'Andre Hunter 1+ 3pm,2,0.7086,0.5697,1.76,1.84,
 UTA @ SAC,Zach LaVine 2+ 3pm + De'Andre Hunter 10+ pts,2,0.6473,0.5243,1.91,2.0,1.79,-0.0614,1.005,1.65-1.85
 UTA @ SAC,De'Andre Hunter 15+ pra + Domantas Sabonis 10+ reb,2,0.6947,0.5965,1.68,1.76,1.54,-0.0829,1.002,1.50-1.65
 UTA @ SAC,Domantas Sabonis 10+ reb + De'Andre Hunter 10+ pts,2,0.653,0.5779,1.73,1.82,1.57,-0.091,1.003,1.50-1.65
-POR @ DET,DET win + Duncan Robinson 10+ pa,2,0.5635,0.4875,2.05,2.15,2.0,-0.0234,1.021,1.85-2.10
-POR @ DET,DET win + Duncan Robinson 10+ pr,2,0.5584,0.483,2.07,2.17,2.01,-0.0288,1.015,1.85-2.10
-POR @ DET,DET win + Duncan Robinson 10+ pra,2,0.5996,0.5219,1.92,2.01,1.85,-0.0363,1.009,1.65-1.85
-POR @ DET,DET win + Ausar Thompson 1+ stl,2,0.5293,0.4619,2.16,2.27,2.06,-0.0488,0.997,1.85-2.10
-POR @ DET,Toumani Camara 3pm under 2.5 + Ausar Thompson 1+ stl,2,0.5155,0.4194,2.38,2.5,2.23,-0.0638,1.003,2.10-2.50
-POR @ DET,Isaiah Joe ra under 5.5 + Duncan Robinson 10+ pra,2,0.5536,0.4444,2.25,2.36,2.1,-0.0647,0.997,2.10-2.50
-POR @ DET,Deni Avdija pa under 28.5 + Duncan Robinson 10+ pa,2,0.5317,0.4288,2.33,2.45,2.18,-0.0649,0.999,2.10-2.50
-POR @ DET,Donovan Clingan reb under 11.5 + Duncan Robinson 10+ pra,2,0.6268,0.5111,1.96,2.05,1.82,-0.0679,0.999,1.65-1.85
-POR @ DET,Deni Avdija ast under 6.5 + Duncan Robinson 10+ pra,2,0.6307,0.5298,1.89,1.98,1.74,-0.076,1.001,1.65-1.85
-ATL @ SAS,SAS win + Luguentz Dort 3pm under 2.5,2,0.5127,0.4313,2.32,2.43,2.37,0.0219,1.03,2.10-2.50
-ATL @ SAS,Luke Kornet ra under 8.5 + Carter Bryant 5+ pr,2,0.7647,0.5211,1.92,2.02,1.92,-0.0004,0.999,1.85-2.10
-ATL @ SAS,Luke Kornet ra under 8.5 + Onyeka Okongwu 15+ pr,2,0.7618,0.5338,1.87,1.97,1.86,-0.0087,1.0,1.85-2.10
-ATL @ SAS,Luke Kornet ra under 8.5 + Dyson Daniels 15+ pra,2,0.7862,0.5546,1.8,1.89,1.78,-0.0112,0.999,1.65-1.85
-ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pr,2,0.7849,0.5535,1.81,1.9,1.79,-0.0116,0.999,1.65-1.85
-ATL @ SAS,Luke Kornet ra under 8.5 + Onyeka Okongwu 4+ reb,2,0.7792,0.5512,1.81,1.9,1.79,-0.0121,0.999,1.65-1.85
-ATL @ SAS,Luke Kornet reb under 6.5 + Carter Bryant 5+ pr,2,0.7494,0.5244,1.91,2.0,1.88,-0.014,0.998,1.85-2.10
-ATL @ SAS,Luke Kornet ra under 8.5 + Dyson Daniels 6+ reb,2,0.6652,0.4687,2.13,2.24,2.1,-0.0144,0.996,2.10-2.50
-ATL @ SAS,SAS win + Carter Bryant 3pm under 1.5,2,0.4664,0.3924,2.55,2.68,2.48,-0.0276,0.981,2.10-2.50
-ATL @ SAS,SAS win + Devin Vassell 10+ pr,2,0.6471,0.5999,1.67,1.75,1.61,-0.0336,1.006,1.50-1.65
-ATL @ SAS,SAS win + Dyson Daniels 15+ pra,2,0.6385,0.5922,1.69,1.77,1.61,-0.0475,0.992,1.50-1.65
-ATL @ SAS,SAS win + Onyeka Okongwu 10+ pa,2,0.6322,0.5875,1.7,1.79,1.62,-0.0502,0.99,1.50-1.65
+POR @ DET,DET win + Duncan Robinson 10+ pts,2,0.5298,0.4266,2.34,2.46,2.35,0.0044,1.028,2.10-2.50
+POR @ DET,DET win + Duncan Robinson 10+ pa,2,0.5871,0.4897,2.04,2.14,2.0,-0.0191,1.016,1.85-2.10
+POR @ DET,DET win + Duncan Robinson 10+ pr,2,0.5828,0.4867,2.05,2.16,2.01,-0.0213,1.014,1.85-2.10
+POR @ DET,DET win + Duncan Robinson 10+ pra,2,0.6167,0.5244,1.91,2.0,1.85,-0.0316,1.009,1.65-1.85
+POR @ DET,DET win + Daniss Jenkins 15+ pra,2,0.5973,0.5168,1.93,2.03,1.87,-0.033,1.013,1.85-2.10
+POR @ DET,game over 217.5 + Scoot Henderson 10+ pr,2,0.5369,0.4104,2.44,2.56,2.34,-0.039,1.037,2.10-2.50
+POR @ DET,POR +3.5 + Scoot Henderson 10+ pr,2,0.3863,0.4131,2.42,2.54,2.31,-0.0457,1.024,2.10-2.50
+POR @ DET,DET win + Toumani Camara 1+ 3pm,2,0.5871,0.5148,1.94,2.04,1.84,-0.0552,0.994,1.65-1.85
+POR @ DET,Duncan Robinson 15+ pa + Daniss Jenkins 15+ pra,2,0.601,0.5204,1.92,2.02,1.76,-0.0827,1.004,1.65-1.85
+POR @ DET,Scoot Henderson 10+ pr + Duncan Robinson 10+ pra + Ausar Thompson 1+ stl,3,0.6772,0.5724,1.75,1.83,1.5,-0.1399,1.001,1.50-1.65
+POR @ DET,Scoot Henderson 10+ pr + Ausar Thompson 1+ stl + Deni Avdija 4+ reb,3,0.6549,0.5648,1.77,1.86,1.52,-0.1433,1.004,1.50-1.65
+POR @ DET,Scoot Henderson 10+ pr + Ausar Thompson 1+ stl + Daniss Jenkins 15+ pra,3,0.6532,0.5618,1.78,1.87,1.52,-0.1447,1.001,1.50-1.65
+ATL @ SAS,SAS win + Devin Vassell 10+ pts,2,0.5657,0.5313,1.88,1.98,1.88,-0.0032,1.025,1.85-2.10
+ATL @ SAS,Luke Kornet ra under 8.5 + Carter Bryant 5+ pr,2,0.7573,0.5193,1.93,2.02,1.92,-0.0055,0.999,1.85-2.10
+ATL @ SAS,SAS win + Julian Champagnie 10+ pa,2,0.5563,0.5361,1.87,1.96,1.84,-0.0111,1.025,1.65-1.85
+ATL @ SAS,SAS win + Devin Vassell 15+ pra,2,0.5984,0.5691,1.76,1.85,1.73,-0.0152,1.017,1.65-1.85
+ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pts,2,0.6787,0.4745,2.11,2.21,2.07,-0.0161,0.994,1.85-2.10
+ATL @ SAS,SAS win + Carter Bryant 5+ pr,2,0.615,0.5665,1.77,1.85,1.73,-0.0183,1.003,1.65-1.85
+ATL @ SAS,SAS win + Devin Vassell 10+ pts + Julian Champagnie 10+ pa,3,0.4881,0.4348,2.3,2.41,2.24,-0.027,1.054,2.10-2.50
+ATL @ SAS,SAS win + Devin Vassell 10+ pr,2,0.627,0.6033,1.66,1.74,1.61,-0.0281,1.007,1.50-1.65
+ATL @ SAS,SAS win + Stephon Castle 4+ ast,2,0.6128,0.5978,1.67,1.76,1.62,-0.0289,1.011,1.50-1.65
+ATL @ SAS,Carter Bryant 6+ pts + Devin Vassell 10+ pts,2,0.5963,0.4461,2.24,2.35,2.18,-0.0292,1.008,2.10-2.50
+ATL @ SAS,Carter Bryant 10+ pr + Devin Vassell 10+ pts,2,0.571,0.4308,2.32,2.44,2.24,-0.0345,1.008,2.10-2.50
+ATL @ SAS,SAS win + Dyson Daniels 15+ pra,2,0.6083,0.5928,1.69,1.77,1.61,-0.0451,0.994,1.50-1.65
 IND @ DEN,Pascal Siakam pts under 21.5 + DEN win,2,0.4209,0.4168,2.4,2.52,2.44,0.0164,1.056,2.10-2.50
 IND @ DEN,DEN win + Aaron Nesmith pts under 15.5,2,0.4178,0.4179,2.39,2.51,2.42,0.0102,1.054,2.10-2.50
 IND @ DEN,Pascal Siakam pr under 27.5 + DEN win,2,0.442,0.4363,2.29,2.41,2.31,0.0089,1.047,2.10-2.50
