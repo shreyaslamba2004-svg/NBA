@@ -1,37 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pr,2,0.5495,0.4244,2.36,2.47,2.32,-0.0143,0.999,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pa,2,0.5495,0.4248,2.35,2.47,2.32,-0.0156,0.998,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Isaac Okoro 5+ pr,2,0.5605,0.4347,2.3,2.42,2.26,-0.0177,0.997,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Caleb Wilson 5+ pa,2,0.6094,0.4782,2.09,2.2,2.05,-0.0197,0.998,1.85-2.10
-DET @ CHI,Isaiah Joe pts under 15.5 + Caleb Wilson 5+ pa,2,0.6489,0.5012,2.0,2.1,1.95,-0.0235,0.999,1.85-2.10
-DET @ CHI,Ausar Thompson pts under 12.5 + Caleb Wilson 5+ pa,2,0.5668,0.4874,2.05,2.15,2.0,-0.0246,1.002,1.85-2.10
-DET @ CHI,Nic Claxton pr under 15.5 + Caleb Wilson 5+ pa,2,0.6812,0.5258,1.9,2.0,1.81,-0.0497,0.999,1.65-1.85
-DET @ CHI,Nic Claxton pr under 15.5 + Duncan Robinson 1+ 3pm,2,0.6533,0.5169,1.93,2.03,1.83,-0.0547,1.001,1.65-1.85
-DET @ CHI,Nic Claxton pr under 15.5 + Tre Jones 5+ pr,2,0.6626,0.5218,1.92,2.01,1.81,-0.0557,0.999,1.65-1.85
-DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pr + Ausar Thompson 1+ stl,3,0.6471,0.5501,1.82,1.91,1.57,-0.1384,1.005,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pr + Ausar Thompson 1+ stl,3,0.6473,0.5507,1.82,1.91,1.56,-0.1393,1.004,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.648,0.5594,1.79,1.88,1.53,-0.1429,1.004,1.50-1.65
-PHX @ DAL,Daniel Gafford 13+ pts + Collin Gillespie 10+ pra,2,0.4697,0.4051,2.47,2.59,2.46,-0.0045,1.002,2.10-2.50
-PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pr,2,0.4612,0.4131,2.42,2.54,2.41,-0.0059,1.003,2.10-2.50
-PHX @ DAL,Collin Gillespie 10+ pts + Caleb Martin 10+ pra,2,0.4635,0.4188,2.39,2.51,2.37,-0.0094,1.002,2.10-2.50
-PHX @ DAL,Daniel Gafford 13+ pts + Jordan Goodwin 5+ pra,2,0.5124,0.4653,2.15,2.26,2.1,-0.0239,1.0,1.85-2.10
-PHX @ DAL,Khaman Maluach pts under 8.5 + Jordan Goodwin 5+ pra,2,0.6405,0.505,1.98,2.08,1.91,-0.0359,0.999,1.85-2.10
-PHX @ DAL,Khaman Maluach pts under 8.5 + Daniel Gafford 4+ reb,2,0.6212,0.493,2.03,2.13,1.95,-0.0381,0.998,1.85-2.10
-PHX @ DAL,Daniel Gafford 15+ pr + Max Christie 1+ 3pm,2,0.6754,0.5906,1.69,1.78,1.54,-0.0879,1.002,1.50-1.65
-PHX @ DAL,Collin Gillespie 10+ pra + Daniel Gafford 15+ pr + Ryan Dunn 5+ pr,3,0.664,0.512,1.95,2.05,1.74,-0.11,1.006,1.65-1.85
-PHX @ DAL,Collin Gillespie 10+ pra + Ryan Dunn 5+ pr + Daniel Gafford 10+ pa,3,0.6568,0.5227,1.91,2.01,1.69,-0.1185,1.006,1.65-1.85
-PHX @ DAL,Collin Gillespie 10+ pra + Daniel Gafford 10+ pa + Caleb Martin 10+ pra,3,0.6617,0.5312,1.88,1.98,1.66,-0.1193,1.008,1.65-1.85
-PHX @ DAL,Collin Gillespie 10+ pra + Ryan Dunn 5+ pr + Caleb Martin 10+ pra,3,0.6724,0.5359,1.87,1.96,1.64,-0.1213,1.004,1.50-1.65
-PHX @ DAL,Daniel Gafford 15+ pr + Ryan Dunn 5+ pr + Caleb Martin 5+ pa,3,0.7052,0.5789,1.73,1.81,1.5,-0.1292,1.004,1.50-1.65
-MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4772,2.1,2.2,2.03,-0.0292,1.005,1.85-2.10
-MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4929,2.03,2.13,1.96,-0.0341,1.007,1.85-2.10
-MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4678,2.14,2.24,2.06,-0.0365,1.006,1.85-2.10
-MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 1+ 3pm,2,0.5397,0.4163,2.4,2.52,2.3,-0.0407,1.007,2.10-2.50
-MEM @ LAC,Brook Lopez 16+ pra + Aaron Gordon 4+ reb,2,0.5425,0.4201,2.38,2.5,2.27,-0.045,1.003,2.10-2.50
-MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 1+ 3pm,2,0.5483,0.4298,2.33,2.44,2.22,-0.046,1.007,2.10-2.50
-MEM @ LAC,Brook Lopez 14+ pr + Jerami Grant 5+ pr,2,0.6552,0.5146,1.94,2.04,1.84,-0.0544,0.999,1.65-1.85
-MEM @ LAC,Brook Lopez 4+ reb + Kobe Sanders 5+ pa,2,0.6437,0.5131,1.95,2.05,1.84,-0.0581,1.002,1.65-1.85
-MEM @ LAC,Brook Lopez 4+ reb + Aaron Gordon 10+ pr,2,0.6488,0.5326,1.88,1.97,1.75,-0.0661,1.003,1.65-1.85
-MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5912,1.69,1.78,1.53,-0.0956,1.001,1.50-1.65
-MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5831,1.71,1.8,1.55,-0.0957,1.0,1.50-1.65
-MEM @ LAC,Kobe Sanders 1+ 3pm + Aaron Gordon 4+ reb,2,0.6235,0.5895,1.7,1.78,1.51,-0.1094,1.003,1.50-1.65
+MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4758,2.1,2.21,2.04,-0.028,1.005,1.85-2.10
+MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4923,2.03,2.13,1.97,-0.0319,1.007,1.85-2.10
+MEM @ LAC,Brook Lopez 16+ pra + Jaylen Wells 5+ pa,2,0.6144,0.4606,2.17,2.28,2.09,-0.0364,1.002,1.85-2.10
+MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 1+ 3pm,2,0.5397,0.4151,2.41,2.53,2.31,-0.0396,1.007,2.10-2.50
+MEM @ LAC,Brook Lopez 16+ pra + Aaron Gordon 4+ reb,2,0.5425,0.4186,2.39,2.51,2.29,-0.0436,1.003,2.10-2.50
+MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 1+ 3pm,2,0.5483,0.4293,2.33,2.45,2.23,-0.0438,1.007,2.10-2.50
+MEM @ LAC,Brook Lopez 14+ pr + Jerami Grant 5+ pr,2,0.6552,0.514,1.95,2.04,1.84,-0.0523,0.999,1.65-1.85
+MEM @ LAC,Keaton Wagler pts under 15.5 + Jerami Grant 5+ pr,2,0.6183,0.5074,1.97,2.07,1.83,-0.0709,0.998,1.65-1.85
+MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5893,1.7,1.78,1.54,-0.0946,1.001,1.50-1.65
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5818,1.72,1.8,1.56,-0.095,1.0,1.50-1.65
+MEM @ LAC,Kobe Sanders 1+ 3pm + Aaron Gordon 4+ reb,2,0.6235,0.589,1.7,1.78,1.51,-0.1092,1.003,1.50-1.65
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 5+ pa + Aaron Gordon 4+ reb,3,0.6213,0.5166,1.94,2.03,1.68,-0.1329,1.004,1.65-1.85
