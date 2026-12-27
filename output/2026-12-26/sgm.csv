@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ CHI,Norman Powell pts under 20.5 + Isaac Okoro 5+ pr,2,0.5643,0.4333,2.31,2.42,2.28,-0.013,0.999,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pr,2,0.5462,0.4211,2.37,2.49,2.34,-0.0146,0.998,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Isaac Okoro 5+ pr,2,0.5643,0.4359,2.29,2.41,2.26,-0.0149,0.999,2.10-2.50
 DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pa,2,0.549,0.4249,2.35,2.47,2.32,-0.0154,0.999,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pr,2,0.5462,0.4235,2.36,2.48,2.32,-0.0163,0.998,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Caleb Wilson 5+ pa,2,0.6063,0.4781,2.09,2.2,2.05,-0.02,1.0,1.85-2.10
+DET @ CHI,Ausar Thompson pts under 12.5 + Caleb Wilson 5+ pa,2,0.5736,0.4874,2.05,2.15,2.0,-0.0246,0.998,1.85-2.10
 DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 1+ 3pm,2,0.5821,0.469,2.13,2.24,2.07,-0.0272,0.999,1.85-2.10
-DET @ CHI,Norman Powell pts under 20.5 + Matas Buzelis 10+ pr,2,0.5786,0.4651,2.15,2.26,2.09,-0.0276,0.998,1.85-2.10
-DET @ CHI,Ausar Thompson pts under 12.5 + Matas Buzelis 10+ pr,2,0.5482,0.475,2.11,2.21,2.04,-0.0304,0.998,1.85-2.10
+DET @ CHI,Norman Powell 3pm under 2.5 + Caleb Wilson 5+ pa,2,0.648,0.5157,1.94,2.04,1.82,-0.0617,0.998,1.65-1.85
+DET @ CHI,Caleb Wilson 11+ pts + Tre Jones 5+ pr,2,0.6245,0.5068,1.97,2.07,1.85,-0.0637,1.0,1.65-1.85
 DET @ CHI,Norman Powell 3pm under 2.5 + Duncan Robinson 1+ 3pm,2,0.624,0.5075,1.97,2.07,1.84,-0.0658,1.0,1.65-1.85
-DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pr + Ausar Thompson 1+ stl,3,0.6504,0.5453,1.83,1.93,1.59,-0.1335,1.006,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Ausar Thompson 1+ stl,3,0.6068,0.5147,1.94,2.04,1.68,-0.1371,1.006,1.65-1.85
-DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pa + Ausar Thompson 1+ stl,3,0.6516,0.5483,1.82,1.91,1.57,-0.1373,1.003,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pa + Ausar Thompson 1+ stl,3,0.6088,0.5184,1.93,2.03,1.66,-0.1394,1.004,1.65-1.85
-DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.6505,0.5581,1.79,1.88,1.54,-0.1413,1.004,1.50-1.65
+DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pr + Ausar Thompson 1+ stl,3,0.6504,0.5514,1.81,1.9,1.57,-0.1364,1.006,1.50-1.65
+DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pa + Ausar Thompson 1+ stl,3,0.6516,0.5512,1.81,1.91,1.56,-0.1386,1.003,1.50-1.65
+DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.6538,0.5616,1.78,1.87,1.53,-0.1414,1.004,1.50-1.65
 PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pr,2,0.4855,0.4189,2.39,2.51,2.41,0.008,1.005,2.10-2.50
 PHX @ DAL,Daniel Gafford 13+ pts + Ryan Dunn 5+ pr,2,0.4882,0.4193,2.38,2.5,2.38,-0.0007,1.005,2.10-2.50
 PHX @ DAL,Daniel Gafford 13+ pts + Collin Gillespie 10+ pra,2,0.4694,0.4063,2.46,2.58,2.46,-0.0015,1.007,2.10-2.50
