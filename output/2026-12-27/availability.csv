@@ -6,29 +6,29 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910201,DET,904397449,Elijah Harkless,,,1.0,,,
 401910201,DET,1641842,Ronald Holland II,,,1.0,,,
 401910201,DET,1628989,Kevin Huerter,,,1.0,,,
-401910201,DET,1642450,Daniss Jenkins,,,1.0,,,
-401910201,DET,1630198,Isaiah Joe,,,1.0,,,
+401910201,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
+401910201,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
 401910201,DET,905107818,Isaac Jones,,,1.0,,,
 401910201,DET,1642404,Chaz Lanier,,,1.0,,,
 401910201,DET,905258459,Ebuka Okorie,,,1.0,,,
 401910201,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401910201,DET,1627752,Taurean Prince,Out,,0.0,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,,
-401910201,DET,1630194,Paul Reed,,,1.0,,,
-401910201,DET,1629130,Duncan Robinson,,,1.0,,,
+401910201,DET,1630194,Paul Reed,Starting,,1.0,,,1.0
+401910201,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
 401910201,DET,1642449,Tolu Smith,Out,Injury/Illness-LeftKneeSprain,0.0,Smith (knee) has been ruled out for Sunday's game against Portland.,,
-401910201,DET,1641709,Ausar Thompson,,,1.0,,,
-401910201,POR,1630166,Deni Avdija,,,1.0,,,
-401910201,POR,1641739,Toumani Camara,,,1.0,,,
+401910201,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
+401910201,POR,1630166,Deni Avdija,Starting,,1.0,,,1.0
+401910201,POR,1641739,Toumani Camara,Starting,,1.0,,,1.0
 401910201,POR,904592435,Branden Carlson,,,1.0,,,
 401910201,POR,1631321,Sidy Cissoko,,,1.0,,,
-401910201,POR,1642270,Donovan Clingan,,,1.0,,,
+401910201,POR,1642270,Donovan Clingan,Starting,,1.0,,,1.0
 401910201,POR,1642905,Yang Hansen,,,1.0,,,
 401910201,POR,1630703,Scoot Henderson,,,1.0,,,
 401910201,POR,201950,Jrue Holiday,,,1.0,,,
-401910201,POR,1643257,Jayson Kent,,,1.0,,,
+401910201,POR,1643257,Jayson Kent,Starting,,1.0,,,1.0
 401910201,POR,1630249,Vit Krejci,Out,Injury/Illness-LeftAnkleFracture,0.0,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,
 401910201,POR,203081,Damian Lillard,Out,,0.0,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,
-401910201,POR,1629630,Ja Morant,,,1.0,,,
+401910201,POR,1629630,Ja Morant,Starting,,1.0,,,1.0
 401910201,POR,1630695,Micah Potter,,,1.0,,,
 401910201,POR,1631101,Shaedon Sharpe,Out,,0.0,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,
 401910201,POR,904593043,John Tonje,,,1.0,,,
@@ -38,35 +38,35 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910202,SAS,203084,Harrison Barnes,,,1.0,,,
 401910202,SAS,905105337,Maliq Brown,Day-To-Day,"Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",0.7,"Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",,
 401910202,SAS,1642868,Carter Bryant,,,1.0,,,
-401910202,SAS,1642264,Stephon Castle,Available,-,1.0,,,
-401910202,SAS,1630577,Julian Champagnie,,,1.0,,,
+401910202,SAS,1642264,Stephon Castle,Starting,-,1.0,,,1.0
+401910202,SAS,1630577,Julian Champagnie,Starting,,1.0,,,1.0
 401910202,SAS,1628368,De'Aaron Fox,Out,Injury/Illness-RightHamstringStrain,0.0,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,
 401910202,SAS,905107968,Ja'Kobi Gillespie,,,1.0,,,
-401910202,SAS,1642844,Dylan Harper,,,1.0,,,
+401910202,SAS,1642844,Dylan Harper,Starting,,1.0,,,1.0
 401910202,SAS,202699,Tobias Harris,,,1.0,,,
 401910202,SAS,1629640,Keldon Johnson,Out,Injury/Illness-RightHamstringStrain,0.0,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,
 401910202,SAS,1642357,David Jones Garcia,,,1.0,,,
-401910202,SAS,1628436,Luke Kornet,,,1.0,,,
+401910202,SAS,1628436,Luke Kornet,Starting,,1.0,,,1.0
 401910202,SAS,1629162,Jordan McLaughlin,Out,Injury/Illness-Illness,0.0,McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.,,
 401910202,SAS,905101845,Jayden Quaintance,Out,Injury/Illness-RightKneeSurgery,0.0,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,
 401910202,SAS,905105809,Tarris Reed Jr.,,,1.0,,,
-401910202,SAS,1630170,Devin Vassell,,,1.0,,,
+401910202,SAS,1630170,Devin Vassell,Starting,,1.0,,,1.0
 401910202,SAS,1641705,Victor Wembanyama,Out,Injury/Illness-LeftAnkleSprain,0.0,"Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",,
-401910202,ATL,1629638,Nickeil Alexander-Walker,,,1.0,,,
+401910202,ATL,1629638,Nickeil Alexander-Walker,Starting,,1.0,,,1.0
 401910202,ATL,904684443,Rafael Castro,,,1.0,,,
-401910202,ATL,1630700,Dyson Daniels,,,1.0,,,
+401910202,ATL,1630700,Dyson Daniels,Starting,,1.0,,,1.0
 401910202,ATL,1642484,RayJ Dennis,,,1.0,,,
-401910202,ATL,1629652,Luguentz Dort,,,1.0,,,
+401910202,ATL,1629652,Luguentz Dort,Starting,,1.0,,,1.0
 401910202,ATL,905106262,Zuby Ejiofor,,,1.0,,,
 401910202,ATL,1627827,Dorian Finney-Smith,,,1.0,,,
-401910202,ATL,905149077,Kingston Flemings,,,1.0,,,
+401910202,ATL,905149077,Kingston Flemings,Starting,,1.0,,,1.0
 401910202,ATL,1631243,Mouhamed Gueye,Out,Injury/Illness-LeftFootFracture,0.0,Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.,,
 401910202,ATL,1630552,Jalen Johnson,Out,Injury/Illness-LeftAnkleSprain,0.0,"Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",,
 401910202,ATL,1630557,Corey Kispert,Out,PersonalReasons,0.0,Kispert (personal) has been ruled out for Sunday's game against the Spurs.,,
 401910202,ATL,1629111,Jock Landale,,,1.0,,,
 401910202,ATL,203468,CJ McCollum,Out,Injury/Illness-LeftCalfStrain,0.0,The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.,,
 401910202,ATL,1642854,Asa Newell,Out,Injury/Illness-LeftGreatToeSurgery,0.0,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,
-401910202,ATL,1630168,Onyeka Okongwu,,,1.0,,,
+401910202,ATL,1630168,Onyeka Okongwu,Starting,,1.0,,,1.0
 401910202,ATL,905105571,Henri Veesaar,Out,,0.0,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,
 401910202,ATL,1630598,Aaron Wiggins,Out,,0.0,"Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",,
 401910202,ATL,1630592,Jalen Wilson,,,1.0,,,

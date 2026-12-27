@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ DET,Kevin Huerter 11+ pts + Daniss Jenkins 10+ pr,2,0.5363,0.4635,2.16,2.27,2.12,-0.0171,1.005,2.10-2.50
-POR @ DET,Kevin Huerter 11+ pts + Duncan Robinson 10+ pra,2,0.5348,0.4604,2.17,2.28,2.13,-0.0183,1.003,2.10-2.50
-POR @ DET,Kevin Huerter 11+ pts + Daniss Jenkins 15+ pra,2,0.5216,0.4553,2.2,2.31,2.16,-0.0185,1.007,2.10-2.50
-POR @ DET,Duncan Robinson 14+ pts + Daniss Jenkins 15+ pra,2,0.5452,0.4695,2.13,2.24,2.05,-0.036,1.008,1.85-2.10
-POR @ DET,Toumani Camara pts under 13.5 + Duncan Robinson 10+ pra,2,0.5192,0.474,2.11,2.22,2.03,-0.0375,1.0,1.85-2.10
-POR @ DET,Scoot Henderson 12+ pts + Duncan Robinson 10+ pra,2,0.5364,0.4626,2.16,2.27,2.08,-0.0378,1.002,1.85-2.10
-POR @ DET,Scoot Henderson 13+ pa + Daniss Jenkins 10+ pr,2,0.6292,0.5083,1.97,2.07,1.84,-0.0633,1.001,1.65-1.85
-POR @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.6981,0.5625,1.78,1.87,1.66,-0.0654,0.998,1.65-1.85
-POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pra,2,0.697,0.5594,1.79,1.88,1.67,-0.0656,0.997,1.65-1.85
-POR @ DET,Kevin Huerter 10+ pa + Daniss Jenkins 15+ pr,2,0.6453,0.5935,1.68,1.77,1.52,-0.0964,1.009,1.50-1.65
-POR @ DET,Duncan Robinson 10+ pts + Kevin Huerter 10+ pa + Daniss Jenkins 15+ pra,3,0.631,0.5341,1.87,1.97,1.63,-0.1287,1.014,1.50-1.65
-POR @ DET,Duncan Robinson 10+ pts + Kevin Huerter 10+ pa + Toumani Camara 1+ 3pm,3,0.6219,0.5276,1.9,1.99,1.64,-0.1334,1.01,1.50-1.65
-ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pts,2,0.6828,0.4406,2.27,2.38,2.32,0.0221,0.996,2.10-2.50
-ATL @ SAS,Luke Kornet ra under 8.5 + Onyeka Okongwu 15+ pr,2,0.7494,0.4905,2.04,2.14,2.08,0.0216,1.001,1.85-2.10
-ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 1+ 3pm,2,0.7293,0.4832,2.07,2.17,2.1,0.0166,1.0,2.10-2.50
-ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 15+ pra,2,0.7273,0.481,2.08,2.18,2.11,0.0159,0.998,2.10-2.50
-ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pr,2,0.7684,0.5127,1.95,2.05,1.98,0.015,1.0,1.85-2.10
-ATL @ SAS,Luke Kornet ra under 8.5 + Stephon Castle 4+ ast,2,0.7495,0.5079,1.97,2.07,1.99,0.01,1.0,1.85-2.10
-ATL @ SAS,Julian Champagnie 10+ pa + Dyson Daniels 15+ pr,2,0.6761,0.5987,1.67,1.75,1.51,-0.0939,1.0,1.50-1.65
-ATL @ SAS,Julian Champagnie 10+ pa + Stephon Castle 6+ ast,2,0.6632,0.6003,1.67,1.75,1.51,-0.0956,1.005,1.50-1.65
-ATL @ SAS,Dyson Daniels 15+ pr + Stephon Castle 6+ ast,2,0.6274,0.5736,1.74,1.83,1.56,-0.1042,0.998,1.50-1.65
-ATL @ SAS,Julian Champagnie 10+ pa + Devin Vassell 15+ pra + Dyson Daniels 15+ pr,3,0.6226,0.5189,1.93,2.02,1.67,-0.1311,1.007,1.65-1.85
-ATL @ SAS,Onyeka Okongwu 15+ pr + Julian Champagnie 10+ pa + Dyson Daniels 15+ pr,3,0.6371,0.5256,1.9,2.0,1.65,-0.1322,1.003,1.65-1.85
-ATL @ SAS,Julian Champagnie 10+ pa + Devin Vassell 15+ pra + Stephon Castle 6+ ast,3,0.6103,0.5199,1.92,2.02,1.67,-0.1333,1.011,1.65-1.85
+POR @ DET,Toumani Camara pts under 13.5 + Duncan Robinson 10+ pts,2,0.4728,0.3968,2.52,2.65,2.48,-0.0147,0.997,2.10-2.50
+POR @ DET,Deni Avdija pts under 22.5 + Duncan Robinson 10+ pra,2,0.565,0.4745,2.11,2.21,2.06,-0.0228,1.0,1.85-2.10
+POR @ DET,Toumani Camara pts under 13.5 + Duncan Robinson 10+ pra,2,0.556,0.4813,2.08,2.18,2.03,-0.0228,0.998,1.85-2.10
+POR @ DET,Toumani Camara pts under 13.5 + Daniss Jenkins 10+ pr,2,0.5519,0.4825,2.07,2.18,2.02,-0.0254,0.999,1.85-2.10
+POR @ DET,Toumani Camara pts under 13.5 + Kevin Huerter 10+ pa,2,0.4668,0.4083,2.45,2.57,2.38,-0.0276,0.997,2.10-2.50
+POR @ DET,Deni Avdija pts under 22.5 + Kevin Huerter 10+ pa,2,0.4742,0.4024,2.49,2.61,2.42,-0.028,0.998,2.10-2.50
+POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pra,2,0.6963,0.5595,1.79,1.88,1.67,-0.0655,0.997,1.65-1.85
+POR @ DET,Isaiah Joe 3pm under 3.5 + Paul Reed 4+ reb,2,0.6849,0.5561,1.8,1.89,1.68,-0.0662,1.0,1.65-1.85
+POR @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.6915,0.5612,1.78,1.87,1.66,-0.0676,0.998,1.65-1.85
+POR @ DET,Paul Reed 6+ reb + Kevin Huerter 10+ pa,2,0.6342,0.5893,1.7,1.78,1.52,-0.1046,1.003,1.50-1.65
+POR @ DET,Duncan Robinson 10+ pts + Kevin Huerter 10+ pa + Ausar Thompson 4+ reb,3,0.6072,0.5277,1.89,1.99,1.63,-0.14,1.01,1.50-1.65
+POR @ DET,Duncan Robinson 10+ pts + Paul Reed 6+ reb + Daniss Jenkins 10+ pr,3,0.6096,0.5246,1.91,2.0,1.64,-0.1403,1.006,1.50-1.65
+ATL @ SAS,Carter Bryant 7+ pts + Julian Champagnie 10+ pa,2,0.4985,0.4054,2.47,2.59,2.49,0.0091,1.009,2.10-2.50
+ATL @ SAS,Carter Bryant 7+ pts + Devin Vassell 15+ pra,2,0.5385,0.4414,2.27,2.38,2.28,0.006,1.008,2.10-2.50
+ATL @ SAS,Carter Bryant 7+ pts + Devin Vassell 1+ 3pm,2,0.5399,0.4425,2.26,2.37,2.27,0.0046,1.006,2.10-2.50
+ATL @ SAS,Kingston Flemings pts under 12.5 + Devin Vassell 10+ pr,2,0.493,0.4751,2.1,2.21,2.07,-0.0146,1.0,1.85-2.10
+ATL @ SAS,Kingston Flemings pts under 12.5 + Dyson Daniels 10+ pr,2,0.4939,0.479,2.09,2.19,2.05,-0.0186,0.997,1.85-2.10
+ATL @ SAS,Kingston Flemings pts under 12.5 + Onyeka Okongwu 4+ reb,2,0.4792,0.47,2.13,2.23,2.08,-0.0238,0.996,1.85-2.10
+ATL @ SAS,Luke Kornet pr under 14.5 + Devin Vassell 10+ pr,2,0.685,0.5215,1.92,2.01,1.83,-0.0432,1.0,1.65-1.85
+ATL @ SAS,Luke Kornet pr under 14.5 + Dyson Daniels 10+ pr,2,0.6872,0.5265,1.9,1.99,1.81,-0.0458,1.0,1.65-1.85
+ATL @ SAS,Luke Kornet pra under 16.5 + Dyson Daniels 10+ pr,2,0.6739,0.5184,1.93,2.03,1.84,-0.0475,1.0,1.65-1.85
+ATL @ SAS,Julian Champagnie 10+ pa + Dyson Daniels 15+ pr,2,0.6751,0.6002,1.67,1.75,1.51,-0.0916,1.004,1.50-1.65
+ATL @ SAS,Julian Champagnie 10+ pa + Stephon Castle 6+ ast,2,0.6626,0.6008,1.66,1.75,1.51,-0.0947,1.006,1.50-1.65
+ATL @ SAS,Dyson Daniels 15+ pr + Stephon Castle 6+ ast,2,0.6296,0.5768,1.73,1.82,1.56,-0.0992,1.005,1.50-1.65
 IND @ DEN,Obi Toppin pr under 21.5 + DEN win,2,0.4906,0.4129,2.42,2.54,2.4,-0.0086,1.031,2.10-2.50
 IND @ DEN,Obi Toppin pts under 16.5 + DEN win,2,0.496,0.4247,2.35,2.47,2.33,-0.0101,1.036,2.10-2.50
 IND @ DEN,Obi Toppin pra under 23.5 + DEN win,2,0.4738,0.4085,2.45,2.57,2.41,-0.0148,1.033,2.10-2.50
