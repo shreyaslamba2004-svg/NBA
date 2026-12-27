@@ -1,9 +1,9 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ LAC,Brook Lopez 15+ pra + Kobe Sanders 5+ pa,2,0.6946,0.4855,2.06,2.16,2.04,-0.0092,1.001,1.85-2.10
-MEM @ LAC,Brook Lopez 13+ pr + Kobe Sanders 5+ pa,2,0.708,0.5,2.0,2.1,1.98,-0.0117,1.001,1.85-2.10
-MEM @ LAC,Brook Lopez 15+ pra + Jaylen Wells 5+ pa,2,0.6678,0.4755,2.1,2.21,2.07,-0.0133,1.003,1.85-2.10
-MEM @ LAC,Brook Lopez 15+ pra + Aaron Gordon 4+ reb,2,0.5817,0.4206,2.38,2.5,2.34,-0.0175,1.003,2.10-2.50
-MEM @ LAC,Brook Lopez 13+ pr + Aaron Gordon 4+ reb,2,0.5931,0.4332,2.31,2.42,2.26,-0.0198,1.003,2.10-2.50
-MEM @ LAC,Keaton Wagler pts under 14.5 + Brook Lopez 10+ pra,2,0.5599,0.3985,2.51,2.64,2.44,-0.0259,0.998,2.10-2.50
+MEM @ LAC,Keaton Wagler pts under 15.5 + Brook Lopez 10+ pra,2,0.6113,0.4413,2.27,2.38,2.4,0.0583,0.998,2.10-2.50
+MEM @ LAC,Cameron Boozer pts under 12.5 + Brook Lopez 10+ pra,2,0.5766,0.4189,2.39,2.51,2.46,0.0292,1.001,2.10-2.50
+MEM @ LAC,Keaton Wagler pts under 15.5 + Kobe Sanders 5+ pa,2,0.6142,0.487,2.05,2.16,2.1,0.0251,0.997,2.10-2.50
+MEM @ LAC,Keaton Wagler pts under 15.5 + Jerami Grant 5+ pr,2,0.6183,0.5012,2.0,2.09,2.03,0.0194,0.999,1.85-2.10
+MEM @ LAC,Brook Lopez 9+ pts + Jaylen Wells 5+ pa,2,0.6651,0.4958,2.02,2.12,2.05,0.0161,1.003,1.85-2.10
+MEM @ LAC,Keaton Wagler pts under 15.5 + Aaron Gordon 10+ pr,2,0.6157,0.4992,2.0,2.1,2.03,0.0153,0.995,1.85-2.10
 MEM @ LAC,Brook Lopez 10+ pra + Kobe Sanders 5+ pa + Aaron Gordon 4+ reb,3,0.6924,0.5416,1.85,1.94,1.63,-0.1148,1.003,1.50-1.65
 MEM @ LAC,Brook Lopez 10+ pra + Jaylen Wells 5+ pa + Aaron Gordon 4+ reb,3,0.6664,0.531,1.88,1.98,1.66,-0.1177,1.006,1.65-1.85
