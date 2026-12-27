@@ -11,18 +11,18 @@ OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra,3,0.5786,0.5807,1
 OKC @ HOU,HOU win + Marcus Smart 5+ pr + Kevin Durant 20+ pr,3,0.563,0.5694,1.76,1.84,1.61,-0.0813,1.033,1.50-1.65
 OKC @ HOU,HOU win + Kevin Durant 20+ pr + Amen Thompson 10+ pts,3,0.5454,0.5641,1.77,1.86,1.63,-0.082,1.04,1.50-1.65
 OKC @ HOU,Marcus Smart 5+ pr + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.6236,0.4892,2.04,2.15,1.82,-0.1095,1.012,1.65-1.85
-WAS @ CLE,CLE win + Jarrett Allen 23+ pra,2,0.5233,0.4411,2.27,2.38,2.32,0.0241,1.023,2.10-2.50
-WAS @ CLE,CLE win + Jarrett Allen 22+ pr,2,0.4898,0.4133,2.42,2.54,2.47,0.0198,1.023,2.10-2.50
-WAS @ CLE,CLE win + Jarrett Allen 15+ pa,2,0.4764,0.419,2.39,2.51,2.43,0.0194,1.036,2.10-2.50
-WAS @ CLE,CLE win + Jarrett Allen 8+ reb,2,0.5519,0.486,2.06,2.16,2.02,-0.0184,1.0,1.85-2.10
-WAS @ CLE,CLE win + Peyton Watson 10+ pr,2,0.6877,0.6432,1.55,1.63,1.51,-0.0298,1.009,1.50-1.65
-WAS @ CLE,CLE win + Sam Merrill 3pm under 2.5,2,0.5415,0.4785,2.09,2.19,2.01,-0.0379,0.981,1.85-2.10
-WAS @ CLE,CLE win + Trae Young 15+ pr,2,0.6565,0.5977,1.67,1.76,1.61,-0.0386,0.991,1.50-1.65
-WAS @ CLE,CLE win + Donovan Mitchell 1+ stl,2,0.6361,0.608,1.64,1.73,1.57,-0.0432,1.001,1.50-1.65
-WAS @ CLE,Jarrett Allen 23+ pra + Trae Young 20+ pra,2,0.5944,0.4631,2.16,2.27,2.06,-0.0468,1.003,1.85-2.10
-WAS @ CLE,Jarrett Allen 10+ ra + Peyton Watson 5+ pa,2,0.6529,0.5188,1.93,2.02,1.82,-0.0574,1.001,1.65-1.85
-WAS @ CLE,CLE win + Peyton Watson 10+ pr + Jarrett Allen 10+ pa,3,0.5981,0.5222,1.92,2.01,1.8,-0.0614,1.022,1.65-1.85
-WAS @ CLE,Evan Mobley 12+ ra + Peyton Watson 5+ pa,2,0.6259,0.5128,1.95,2.05,1.82,-0.0653,1.001,1.65-1.85
+WAS @ CLE,CLE win + Jarrett Allen 23+ pra,2,0.5156,0.441,2.27,2.38,2.32,0.0239,1.021,2.10-2.50
+WAS @ CLE,CLE win + Jarrett Allen 22+ pr,2,0.4806,0.4127,2.42,2.54,2.47,0.0182,1.02,2.10-2.50
+WAS @ CLE,CLE win + Jarrett Allen 15+ pa,2,0.4657,0.4174,2.4,2.52,2.43,0.0155,1.031,2.10-2.50
+WAS @ CLE,CLE win + Jarrett Allen 8+ reb,2,0.5471,0.4874,2.05,2.15,2.02,-0.0155,1.0,1.85-2.10
+WAS @ CLE,CLE win + Peyton Watson 10+ pr,2,0.6759,0.6436,1.55,1.63,1.51,-0.0291,1.009,1.50-1.65
+WAS @ CLE,CLE win + Sam Merrill 3pm under 2.5,2,0.5312,0.4779,2.09,2.2,2.01,-0.0392,0.979,1.85-2.10
+WAS @ CLE,Jarrett Allen 23+ pra + Trae Young 10+ pr,2,0.6278,0.4879,2.05,2.15,1.96,-0.0448,1.004,1.85-2.10
+WAS @ CLE,Jarrett Allen 10+ ra + Trae Young 10+ pr,2,0.657,0.5136,1.95,2.04,1.85,-0.0502,1.003,1.65-1.85
+WAS @ CLE,Jarrett Allen 10+ ra + Peyton Watson 5+ pa,2,0.6576,0.519,1.93,2.02,1.82,-0.0571,0.998,1.65-1.85
+WAS @ CLE,CLE win + Peyton Watson 10+ pr + Jarrett Allen 10+ pa,3,0.5865,0.5218,1.92,2.01,1.8,-0.0621,1.021,1.65-1.85
+WAS @ CLE,CLE win + Jarrett Allen 10+ pa + Peyton Watson 5+ pa,3,0.6545,0.5971,1.67,1.76,1.55,-0.0763,1.014,1.50-1.65
+WAS @ CLE,CLE win + Peyton Watson 10+ pr + Trae Young 10+ pr,3,0.6491,0.5795,1.73,1.81,1.59,-0.0772,1.006,1.50-1.65
 CHA @ MIA,Klay Thompson 3pm under 3.5 + Bam Adebayo 1+ 3pm,2,0.5748,0.4013,2.49,2.62,2.48,-0.0044,0.999,2.10-2.50
 CHA @ MIA,Klay Thompson 3pm under 3.5 + MIA win,2,0.5308,0.455,2.2,2.31,2.18,-0.0064,0.982,2.10-2.50
 CHA @ MIA,Klay Thompson 3pm under 3.5 + Brandon Miller 1+ 3pm,2,0.7819,0.5553,1.8,1.89,1.78,-0.0141,1.0,1.65-1.85
