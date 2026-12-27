@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4758,2.1,2.21,2.04,-0.028,1.005,1.85-2.10
-MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4923,2.03,2.13,1.97,-0.0319,1.007,1.85-2.10
-MEM @ LAC,Brook Lopez 16+ pra + Jaylen Wells 5+ pa,2,0.6144,0.4606,2.17,2.28,2.09,-0.0364,1.002,1.85-2.10
+MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4929,2.03,2.13,1.96,-0.0341,1.007,1.85-2.10
+MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4685,2.13,2.24,2.06,-0.0351,1.006,1.85-2.10
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 1+ 3pm,2,0.5397,0.4151,2.41,2.53,2.31,-0.0396,1.007,2.10-2.50
 MEM @ LAC,Brook Lopez 16+ pra + Aaron Gordon 4+ reb,2,0.5425,0.4186,2.39,2.51,2.29,-0.0436,1.003,2.10-2.50
-MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 1+ 3pm,2,0.5483,0.4293,2.33,2.45,2.23,-0.0438,1.007,2.10-2.50
-MEM @ LAC,Brook Lopez 14+ pr + Jerami Grant 5+ pr,2,0.6552,0.514,1.95,2.04,1.84,-0.0523,0.999,1.65-1.85
-MEM @ LAC,Keaton Wagler pts under 15.5 + Jerami Grant 5+ pr,2,0.6183,0.5074,1.97,2.07,1.83,-0.0709,0.998,1.65-1.85
-MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5893,1.7,1.78,1.54,-0.0946,1.001,1.50-1.65
-MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5818,1.72,1.8,1.56,-0.095,1.0,1.50-1.65
+MEM @ LAC,Brook Lopez 12+ pa + Jaylen Wells 5+ pa,2,0.5885,0.4523,2.21,2.32,2.11,-0.0459,1.0,2.10-2.50
+MEM @ LAC,Brook Lopez 14+ pr + Jerami Grant 5+ pr,2,0.6552,0.5146,1.94,2.04,1.84,-0.0544,0.999,1.65-1.85
+MEM @ LAC,Brook Lopez 4+ reb + Kobe Sanders 5+ pa,2,0.6437,0.5131,1.95,2.05,1.84,-0.0581,1.002,1.65-1.85
+MEM @ LAC,Brook Lopez 4+ reb + Aaron Gordon 10+ pr,2,0.6488,0.5334,1.87,1.97,1.75,-0.0665,1.003,1.65-1.85
+MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5888,1.7,1.78,1.54,-0.0943,1.001,1.50-1.65
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5813,1.72,1.81,1.56,-0.0947,1.0,1.50-1.65
 MEM @ LAC,Kobe Sanders 1+ 3pm + Aaron Gordon 4+ reb,2,0.6235,0.589,1.7,1.78,1.51,-0.1092,1.003,1.50-1.65
-MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 5+ pa + Aaron Gordon 4+ reb,3,0.6213,0.5166,1.94,2.03,1.68,-0.1329,1.004,1.65-1.85
