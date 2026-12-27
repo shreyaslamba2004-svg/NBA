@@ -1,13 +1,8 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4734,2.11,2.22,2.06,-0.0265,1.005,1.85-2.10
-MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4903,2.04,2.14,1.97,-0.0325,1.007,1.85-2.10
-MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4661,2.15,2.25,2.07,-0.0335,1.006,1.85-2.10
-MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 1+ 3pm,2,0.5397,0.4151,2.41,2.53,2.31,-0.0396,1.007,2.10-2.50
-MEM @ LAC,Brook Lopez 16+ pra + Aaron Gordon 4+ reb,2,0.5425,0.4186,2.39,2.51,2.29,-0.0436,1.003,2.10-2.50
-MEM @ LAC,Brook Lopez 12+ pa + Jaylen Wells 5+ pa,2,0.5885,0.4523,2.21,2.32,2.11,-0.0459,1.0,2.10-2.50
-MEM @ LAC,Brook Lopez 14+ pr + Jerami Grant 5+ pr,2,0.6552,0.5146,1.94,2.04,1.84,-0.0544,0.999,1.65-1.85
-MEM @ LAC,Brook Lopez 4+ reb + Kobe Sanders 5+ pa,2,0.6437,0.5114,1.96,2.05,1.85,-0.0547,1.002,1.65-1.85
-MEM @ LAC,Brook Lopez 4+ reb + Aaron Gordon 10+ pr,2,0.6488,0.5344,1.87,1.96,1.75,-0.0646,1.003,1.65-1.85
-MEM @ LAC,Brook Lopez 1+ 3pm + Aaron Gordon 4+ reb,2,0.6597,0.5888,1.7,1.78,1.54,-0.0943,1.001,1.50-1.65
-MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5813,1.72,1.81,1.56,-0.0947,1.0,1.50-1.65
-MEM @ LAC,Kobe Sanders 1+ 3pm + Aaron Gordon 4+ reb,2,0.6235,0.589,1.7,1.78,1.51,-0.1092,1.003,1.50-1.65
+MEM @ LAC,Cam Spencer pr under 20.5 + Jaylen Wells 5+ pa,2,0.5815,0.457,2.19,2.3,2.06,-0.0601,0.995,1.85-2.10
+MEM @ LAC,Cameron Boozer pts under 12.5 + Jaylen Wells 5+ pa,2,0.546,0.4325,2.31,2.43,2.17,-0.0607,0.997,2.10-2.50
+MEM @ LAC,Keaton Wagler pts under 14.5 + Jaylen Wells 5+ pa,2,0.5408,0.4354,2.3,2.41,2.15,-0.0628,1.001,2.10-2.50
+MEM @ LAC,Cam Spencer pts under 16.5 + Jaylen Wells 5+ pa,2,0.5661,0.4499,2.22,2.33,2.08,-0.0637,0.996,1.85-2.10
+MEM @ LAC,Cam Spencer pr under 20.5 + Jerami Grant 5+ pr,2,0.615,0.4957,2.02,2.12,1.89,-0.0638,0.999,1.85-2.10
+MEM @ LAC,Zach Edey pts under 9.5 + Jaylen Wells 5+ pa,2,0.5324,0.4284,2.33,2.45,2.18,-0.0652,0.998,2.10-2.50
+MEM @ LAC,Cam Spencer 3pm under 2.5 + Jerami Grant 5+ pr,2,0.6166,0.5177,1.93,2.03,1.78,-0.0809,0.995,1.65-1.85
