@@ -1,8 +1,12 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ LAC,Cam Spencer pr under 20.5 + Jaylen Wells 5+ pa,2,0.5815,0.457,2.19,2.3,2.06,-0.0601,0.995,1.85-2.10
-MEM @ LAC,Cameron Boozer pts under 12.5 + Jaylen Wells 5+ pa,2,0.546,0.4325,2.31,2.43,2.17,-0.0607,0.997,2.10-2.50
-MEM @ LAC,Keaton Wagler pts under 14.5 + Jaylen Wells 5+ pa,2,0.5408,0.4354,2.3,2.41,2.15,-0.0628,1.001,2.10-2.50
-MEM @ LAC,Cam Spencer pts under 16.5 + Jaylen Wells 5+ pa,2,0.5661,0.4499,2.22,2.33,2.08,-0.0637,0.996,1.85-2.10
-MEM @ LAC,Cam Spencer pr under 20.5 + Jerami Grant 5+ pr,2,0.615,0.4957,2.02,2.12,1.89,-0.0638,0.999,1.85-2.10
-MEM @ LAC,Zach Edey pts under 9.5 + Jaylen Wells 5+ pa,2,0.5324,0.4284,2.33,2.45,2.18,-0.0652,0.998,2.10-2.50
-MEM @ LAC,Cam Spencer 3pm under 2.5 + Jerami Grant 5+ pr,2,0.6166,0.5177,1.93,2.03,1.78,-0.0809,0.995,1.65-1.85
+MEM @ LAC,Brook Lopez 15+ pra + Kobe Sanders 5+ pa,2,0.6945,0.49,2.04,2.14,2.03,-0.0075,1.005,1.85-2.10
+MEM @ LAC,Brook Lopez 15+ pra + Kobe Sanders 1+ 3pm,2,0.5813,0.4165,2.4,2.52,2.37,-0.0109,1.006,2.10-2.50
+MEM @ LAC,Brook Lopez 15+ pra + Jaylen Wells 5+ pa,2,0.6613,0.4677,2.14,2.24,2.11,-0.0122,1.001,2.10-2.50
+MEM @ LAC,Brook Lopez 13+ pr + Kobe Sanders 5+ pa,2,0.7075,0.5085,1.97,2.06,1.93,-0.0163,1.006,1.85-2.10
+MEM @ LAC,Brook Lopez 10+ pts + Kobe Sanders 5+ pa,2,0.6281,0.4547,2.2,2.31,2.16,-0.0179,1.007,2.10-2.50
+MEM @ LAC,Brook Lopez 15+ pra + Jerami Grant 5+ pr,2,0.6951,0.5029,1.99,2.09,1.95,-0.0214,0.998,1.85-2.10
+MEM @ LAC,Keaton Wagler pr under 19.5 + Jerami Grant 5+ pr,2,0.6135,0.5039,1.98,2.08,1.85,-0.0702,0.999,1.65-1.85
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6532,0.5661,1.77,1.85,1.61,-0.0871,1.0,1.50-1.65
+MEM @ LAC,Brook Lopez 10+ pra + Jaylen Wells 5+ pa + Kobe Sanders 1+ 3pm,3,0.6564,0.5135,1.95,2.04,1.72,-0.1193,0.999,1.65-1.85
+MEM @ LAC,Brook Lopez 1+ 3pm + Kobe Sanders 5+ pa + Jaylen Wells 5+ pa,3,0.7029,0.5666,1.76,1.85,1.54,-0.1266,1.001,1.50-1.65
+MEM @ LAC,Brook Lopez 1+ 3pm + Jaylen Wells 5+ pa + Kobe Sanders 1+ 3pm,3,0.5876,0.4811,2.08,2.18,1.81,-0.1307,1.001,1.65-1.85
