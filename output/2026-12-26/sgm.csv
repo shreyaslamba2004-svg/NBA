@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MEM @ LAC,Brook Lopez 9+ pts + Yanic Konan Niederhauser 5+ pa,2,0.6023,0.4519,2.21,2.32,2.24,0.0141,1.01,2.10-2.50
+MEM @ LAC,Brook Lopez 10+ pts + Yanic Konan Niederhauser 5+ pa,2,0.5385,0.4117,2.43,2.55,2.46,0.0132,1.01,2.10-2.50
 MEM @ LAC,Baba Miller 9+ pts + Yanic Konan Niederhauser 5+ pa,2,0.6179,0.4527,2.21,2.32,2.23,0.0079,1.005,2.10-2.50
 MEM @ LAC,Cameron Boozer pts under 12.5 + Yanic Konan Niederhauser 5+ pa,2,0.537,0.4177,2.39,2.51,2.4,0.0027,0.997,2.10-2.50
-MEM @ LAC,Brook Lopez 9+ pts + Kobe Sanders 5+ pa,2,0.645,0.4964,2.01,2.12,2.02,0.0018,1.006,1.85-2.10
-MEM @ LAC,Brook Lopez 9+ pts + Yanic Konan Niederhauser 5+ pr,2,0.6799,0.522,1.92,2.01,1.91,-0.0009,1.002,1.85-2.10
-MEM @ LAC,Brook Lopez 9+ pts + Jaylen Wells 5+ pa,2,0.6339,0.4845,2.06,2.17,2.06,-0.0009,1.001,1.85-2.10
-MEM @ LAC,Baba Miller 2+ ast + Jaylen Wells 5+ pa,2,0.7514,0.5368,1.86,1.96,1.84,-0.013,1.001,1.65-1.85
-MEM @ LAC,Baba Miller 2+ ast + Kobe Sanders 5+ pa,2,0.7623,0.5485,1.82,1.91,1.8,-0.0134,1.003,1.65-1.85
-MEM @ LAC,Baba Miller 2+ ast + Yanic Konan Niederhauser 5+ pr,2,0.8046,0.5775,1.73,1.82,1.71,-0.0146,1.001,1.65-1.85
-MEM @ LAC,Yanic Konan Niederhauser 5+ pa + Jaylen Wells 1+ 3pm,2,0.6612,0.6005,1.67,1.75,1.5,-0.098,1.003,1.50-1.65
-MEM @ LAC,Aaron Gordon 4+ reb + Jaylen Wells 1+ 3pm,2,0.6038,0.5727,1.75,1.83,1.55,-0.1116,1.001,1.50-1.65
-MEM @ LAC,Yanic Konan Niederhauser 5+ pa + Kobe Sanders 5+ pa + Aaron Gordon 4+ reb,3,0.6257,0.535,1.87,1.96,1.61,-0.1405,1.004,1.50-1.65
+MEM @ LAC,Baba Miller 9+ pts + Jaylen Wells 5+ pa,2,0.6542,0.4883,2.05,2.15,2.05,-0.0011,1.002,1.85-2.10
+MEM @ LAC,Brook Lopez 10+ pts + Yanic Konan Niederhauser 5+ pr,2,0.6077,0.4754,2.1,2.21,2.1,-0.0022,1.002,1.85-2.10
+MEM @ LAC,Baba Miller 9+ pts + Kobe Sanders 5+ pa,2,0.6631,0.4984,2.01,2.11,2.0,-0.0023,1.003,1.85-2.10
+MEM @ LAC,Baba Miller 11+ pa + Yanic Konan Niederhauser 5+ pr,2,0.7627,0.5473,1.83,1.92,1.79,-0.0183,1.001,1.65-1.85
+MEM @ LAC,Baba Miller 11+ pa + Aaron Gordon 10+ pr,2,0.738,0.5354,1.87,1.96,1.83,-0.0194,1.003,1.65-1.85
+MEM @ LAC,Baba Miller 11+ pa + Jerami Grant 5+ pr,2,0.7385,0.5377,1.86,1.95,1.82,-0.0218,1.001,1.65-1.85
+MEM @ LAC,Baba Miller 2+ ast + Yanic Konan Niederhauser 5+ pr,2,0.8046,0.6063,1.65,1.73,1.59,-0.0382,1.001,1.50-1.65
+MEM @ LAC,Baba Miller 2+ ast + Aaron Gordon 10+ pr,2,0.7772,0.5921,1.69,1.77,1.62,-0.0409,1.001,1.50-1.65
+MEM @ LAC,Baba Miller 2+ ast + Jerami Grant 5+ pr,2,0.7781,0.5949,1.68,1.77,1.61,-0.0428,1.0,1.50-1.65
