@@ -95,18 +95,8 @@ ATL @ SAS,Luke Kornet reb under 6.5 + Dyson Daniels 10+ pr,2,0.7599,0.5558,1.8,1
 ATL @ SAS,Devin Vassell 10+ pts + Luguentz Dort 10+ pa,2,0.7138,0.6078,1.65,1.73,1.51,-0.0831,0.999,1.50-1.65
 ATL @ SAS,Devin Vassell 10+ pts + Dyson Daniels 15+ pr,2,0.686,0.598,1.67,1.76,1.53,-0.0849,1.004,1.50-1.65
 ATL @ SAS,Luguentz Dort 10+ pa + Dyson Daniels 15+ pr,2,0.6731,0.5904,1.69,1.78,1.55,-0.087,1.004,1.50-1.65
-IND @ DEN,Pascal Siakam pts under 21.5 + DEN win,2,0.4209,0.4135,2.42,2.54,2.45,0.0113,1.056,2.10-2.50
-IND @ DEN,Aaron Nesmith pts under 15.5 + DEN win,2,0.4178,0.4203,2.38,2.5,2.38,0.0003,1.054,2.10-2.50
-IND @ DEN,Pascal Siakam pr under 27.5 + DEN win,2,0.442,0.4387,2.28,2.39,2.28,-0.001,1.047,2.10-2.50
-IND @ DEN,Derrick Jones Jr. pts under 11.5 + Jamal Murray 1+ 3pm,2,0.5797,0.4545,2.2,2.31,2.08,-0.0557,0.997,1.85-2.10
-IND @ DEN,Julian Strawther pts under 12.5 + Jamal Murray 1+ 3pm,2,0.6306,0.4985,2.01,2.11,1.89,-0.0564,1.0,1.85-2.10
-IND @ DEN,Julian Strawther pts under 12.5 + Nikola Jokic 6+ reb,2,0.6213,0.4968,2.01,2.11,1.89,-0.0588,1.001,1.85-2.10
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.5554,0.6171,1.62,1.7,1.51,-0.0666,1.016,1.50-1.65
-IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Aaron Nesmith 10+ pr,2,0.6342,0.5259,1.9,2.0,1.76,-0.0725,1.0,1.65-1.85
-IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Nikola Jokic 6+ reb,2,0.6509,0.544,1.84,1.93,1.7,-0.0741,1.001,1.65-1.85
-IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Andrew Nembhard 15+ pra,2,0.6267,0.5264,1.9,1.99,1.76,-0.0751,1.001,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Nikola Jokic 20+ pa,3,0.527,0.5699,1.75,1.84,1.56,-0.1118,1.026,1.50-1.65
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Nikola Jokic 6+ reb,3,0.5199,0.5635,1.77,1.86,1.56,-0.1226,1.014,1.50-1.65
+IND @ DEN,DEN win + game under 233.5,2,0.4016,0.3934,2.54,2.67,2.4,-0.0555,1.013,2.10-2.50
+IND @ DEN,DEN win + game over 233.5,2,0.3728,0.3834,2.61,2.74,2.39,-0.0835,0.987,2.10-2.50
 MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4109,2.43,2.56,2.4,-0.0138,1.047,2.10-2.50
 MIN @ GSW,game over 229.5 + LaMelo Ball 20+ pr,2,0.4055,0.4193,2.39,2.5,2.34,-0.0197,1.054,2.10-2.50
 MIN @ GSW,MIN -1.5 + LaMelo Ball 15+ pts,2,0.3198,0.4122,2.43,2.55,2.37,-0.0243,1.042,2.10-2.50
