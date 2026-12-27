@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ CHI,Norman Powell pts under 20.5 + Isaac Okoro 5+ pr,2,0.5643,0.4359,2.29,2.41,2.26,-0.0149,0.999,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pa,2,0.549,0.4249,2.35,2.47,2.32,-0.0154,0.999,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pr,2,0.5462,0.4235,2.36,2.48,2.32,-0.0163,0.998,2.10-2.50
-DET @ CHI,Norman Powell pts under 20.5 + Caleb Wilson 5+ pa,2,0.6063,0.4781,2.09,2.2,2.05,-0.02,1.0,1.85-2.10
-DET @ CHI,Ausar Thompson pts under 12.5 + Caleb Wilson 5+ pa,2,0.5736,0.4874,2.05,2.15,2.0,-0.0246,0.998,1.85-2.10
-DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 1+ 3pm,2,0.5821,0.469,2.13,2.24,2.07,-0.0272,0.999,1.85-2.10
-DET @ CHI,Norman Powell 3pm under 2.5 + Caleb Wilson 5+ pa,2,0.648,0.5157,1.94,2.04,1.82,-0.0617,0.998,1.65-1.85
-DET @ CHI,Caleb Wilson 11+ pts + Tre Jones 5+ pr,2,0.6245,0.5068,1.97,2.07,1.85,-0.0637,1.0,1.65-1.85
-DET @ CHI,Norman Powell 3pm under 2.5 + Duncan Robinson 1+ 3pm,2,0.624,0.5075,1.97,2.07,1.84,-0.0658,1.0,1.65-1.85
-DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pr + Ausar Thompson 1+ stl,3,0.6504,0.5514,1.81,1.9,1.57,-0.1364,1.006,1.50-1.65
-DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pa + Ausar Thompson 1+ stl,3,0.6516,0.5512,1.81,1.91,1.56,-0.1386,1.003,1.50-1.65
-DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.6538,0.5616,1.78,1.87,1.53,-0.1414,1.004,1.50-1.65
-PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pr,2,0.4855,0.4189,2.39,2.51,2.41,0.008,1.005,2.10-2.50
-PHX @ DAL,Daniel Gafford 13+ pts + Ryan Dunn 5+ pr,2,0.4882,0.4193,2.38,2.5,2.38,-0.0007,1.005,2.10-2.50
-PHX @ DAL,Daniel Gafford 13+ pts + Collin Gillespie 10+ pra,2,0.4694,0.4063,2.46,2.58,2.46,-0.0015,1.007,2.10-2.50
-PHX @ DAL,Daniel Gafford 13+ pts + Jordan Goodwin 5+ pra,2,0.5141,0.4665,2.14,2.25,2.1,-0.0215,1.002,1.85-2.10
-PHX @ DAL,Ryan Dunn 5+ pa + Collin Gillespie 10+ pra,2,0.67,0.4901,2.04,2.14,1.98,-0.0289,1.004,1.85-2.10
-PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 15+ pr,2,0.646,0.4813,2.08,2.18,2.0,-0.0363,1.002,1.85-2.10
-PHX @ DAL,Ryan Dunn 5+ pa + Jordan Goodwin 5+ pra,2,0.7359,0.5643,1.77,1.86,1.69,-0.0456,1.001,1.65-1.85
-PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 4+ reb,2,0.7172,0.5516,1.81,1.9,1.73,-0.0463,1.001,1.65-1.85
-PHX @ DAL,Daniel Gafford 15+ pr + Max Christie 1+ 3pm,2,0.6749,0.5905,1.69,1.78,1.54,-0.0881,1.002,1.50-1.65
-PHX @ DAL,Ryan Dunn 5+ pa + Jordan Goodwin 5+ pra + Daniel Gafford 10+ pr,3,0.72,0.5218,1.92,2.01,1.74,-0.0914,1.003,1.65-1.85
-PHX @ DAL,Ryan Dunn 5+ pr + Collin Gillespie 10+ pra + Daniel Gafford 4+ reb,3,0.7786,0.5933,1.69,1.77,1.5,-0.1095,1.002,1.50-1.65
-PHX @ DAL,Ryan Dunn 5+ pr + Collin Gillespie 10+ pra + Caleb Martin 10+ pra,3,0.7069,0.5425,1.84,1.94,1.64,-0.1105,1.004,1.50-1.65
+DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pr,2,0.5495,0.4244,2.36,2.47,2.32,-0.0143,0.999,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pa,2,0.5495,0.4248,2.35,2.47,2.32,-0.0156,0.998,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Isaac Okoro 5+ pr,2,0.5605,0.4347,2.3,2.42,2.26,-0.0177,0.997,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Caleb Wilson 5+ pa,2,0.6094,0.4782,2.09,2.2,2.05,-0.0197,0.998,1.85-2.10
+DET @ CHI,Isaiah Joe pts under 15.5 + Caleb Wilson 5+ pa,2,0.6489,0.5012,2.0,2.1,1.95,-0.0235,0.999,1.85-2.10
+DET @ CHI,Ausar Thompson pts under 12.5 + Caleb Wilson 5+ pa,2,0.5668,0.4874,2.05,2.15,2.0,-0.0246,1.002,1.85-2.10
+DET @ CHI,Nic Claxton pr under 15.5 + Caleb Wilson 5+ pa,2,0.6812,0.5258,1.9,2.0,1.81,-0.0497,0.999,1.65-1.85
+DET @ CHI,Nic Claxton pr under 15.5 + Duncan Robinson 1+ 3pm,2,0.6533,0.5169,1.93,2.03,1.83,-0.0547,1.001,1.65-1.85
+DET @ CHI,Nic Claxton pr under 15.5 + Tre Jones 5+ pr,2,0.6626,0.5218,1.92,2.01,1.81,-0.0557,0.999,1.65-1.85
+DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pr + Ausar Thompson 1+ stl,3,0.6471,0.5501,1.82,1.91,1.57,-0.1384,1.005,1.50-1.65
+DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pr + Ausar Thompson 1+ stl,3,0.6473,0.5507,1.82,1.91,1.56,-0.1393,1.004,1.50-1.65
+DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.648,0.5594,1.79,1.88,1.53,-0.1429,1.004,1.50-1.65
+PHX @ DAL,Daniel Gafford 13+ pts + Collin Gillespie 10+ pra,2,0.4697,0.4051,2.47,2.59,2.46,-0.0045,1.002,2.10-2.50
+PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pr,2,0.4612,0.4131,2.42,2.54,2.41,-0.0059,1.003,2.10-2.50
+PHX @ DAL,Collin Gillespie 10+ pts + Caleb Martin 10+ pra,2,0.4635,0.4188,2.39,2.51,2.37,-0.0094,1.002,2.10-2.50
+PHX @ DAL,Daniel Gafford 13+ pts + Jordan Goodwin 5+ pra,2,0.5124,0.4653,2.15,2.26,2.1,-0.0239,1.0,1.85-2.10
+PHX @ DAL,Khaman Maluach pts under 8.5 + Jordan Goodwin 5+ pra,2,0.6405,0.505,1.98,2.08,1.91,-0.0359,0.999,1.85-2.10
+PHX @ DAL,Khaman Maluach pts under 8.5 + Daniel Gafford 4+ reb,2,0.6212,0.493,2.03,2.13,1.95,-0.0381,0.998,1.85-2.10
+PHX @ DAL,Daniel Gafford 15+ pr + Max Christie 1+ 3pm,2,0.6754,0.5906,1.69,1.78,1.54,-0.0879,1.002,1.50-1.65
+PHX @ DAL,Collin Gillespie 10+ pra + Daniel Gafford 15+ pr + Ryan Dunn 5+ pr,3,0.664,0.512,1.95,2.05,1.74,-0.11,1.006,1.65-1.85
+PHX @ DAL,Collin Gillespie 10+ pra + Ryan Dunn 5+ pr + Daniel Gafford 10+ pa,3,0.6568,0.5227,1.91,2.01,1.69,-0.1185,1.006,1.65-1.85
+PHX @ DAL,Collin Gillespie 10+ pra + Daniel Gafford 10+ pa + Caleb Martin 10+ pra,3,0.6617,0.5312,1.88,1.98,1.66,-0.1193,1.008,1.65-1.85
+PHX @ DAL,Collin Gillespie 10+ pra + Ryan Dunn 5+ pr + Caleb Martin 10+ pra,3,0.6724,0.5359,1.87,1.96,1.64,-0.1213,1.004,1.50-1.65
+PHX @ DAL,Daniel Gafford 15+ pr + Ryan Dunn 5+ pr + Caleb Martin 5+ pa,3,0.7052,0.5789,1.73,1.81,1.5,-0.1292,1.004,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4772,2.1,2.2,2.03,-0.0292,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4929,2.03,2.13,1.96,-0.0341,1.007,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4678,2.14,2.24,2.06,-0.0365,1.006,1.85-2.10
