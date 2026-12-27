@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ HOU,Fred VanVleet 12+ pts + HOU win,2,0.3736,0.4632,2.16,2.27,2.17,0.0055,1.05,2.10-2.50
-OKC @ HOU,Kenrich Williams 13+ pts + Aday Mara 15+ pr,2,0.5677,0.4547,2.2,2.31,2.19,-0.0049,1.003,2.10-2.50
-OKC @ HOU,Kenrich Williams 13+ pts + Marcus Smart 5+ pr,2,0.536,0.4294,2.33,2.45,2.32,-0.005,1.003,2.10-2.50
-OKC @ HOU,Alperen Sengun 16+ ra + HOU win,2,0.446,0.4695,2.13,2.24,2.06,-0.0312,1.016,1.85-2.10
-OKC @ HOU,Bennett Stirtz 13+ pts + Aday Mara 15+ pr,2,0.5943,0.4782,2.09,2.2,2.01,-0.0405,1.002,1.85-2.10
-OKC @ HOU,Bennett Stirtz 16+ pr + Aday Mara 15+ pr,2,0.5821,0.4624,2.16,2.27,2.07,-0.0422,1.004,1.85-2.10
-OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra,3,0.5576,0.5849,1.71,1.8,1.56,-0.0848,1.031,1.50-1.65
-OKC @ HOU,Bennett Stirtz 15+ pra + Amen Thompson 20+ pra,2,0.6579,0.5753,1.74,1.83,1.58,-0.0909,0.999,1.50-1.65
-OKC @ HOU,Bennett Stirtz 15+ pra + Tari Eason 10+ pr,2,0.6859,0.6015,1.66,1.75,1.51,-0.0917,0.999,1.50-1.65
-OKC @ HOU,Kenrich Williams 10+ pa + Aday Mara 6+ reb + Bennett Stirtz 15+ pra,3,0.66,0.5157,1.94,2.04,1.72,-0.1133,1.007,1.65-1.85
-OKC @ HOU,Kenrich Williams 10+ pa + Marcus Smart 5+ pr + Bennett Stirtz 15+ pra,3,0.6574,0.5131,1.95,2.05,1.72,-0.1158,1.004,1.65-1.85
-OKC @ HOU,HOU win + Bennett Stirtz 15+ pra + Amen Thompson 20+ pra,3,0.4861,0.5151,1.94,2.04,1.72,-0.1165,0.998,1.65-1.85
+OKC @ HOU,Amen Thompson 15+ pts + HOU win,2,0.4707,0.4988,2.0,2.1,2.07,0.0337,1.048,1.85-2.10
+OKC @ HOU,Kevin Durant 21+ pts + HOU win,2,0.4269,0.4792,2.09,2.19,2.14,0.0251,1.043,2.10-2.50
+OKC @ HOU,Bennett Stirtz 3pm under 2.5 + HOU win,2,0.4998,0.4788,2.09,2.19,2.11,0.0101,1.025,2.10-2.50
+OKC @ HOU,Amen Thompson 15+ pts + HOU win + Marcus Smart 5+ pr,3,0.432,0.4173,2.4,2.52,2.41,0.0066,1.061,2.10-2.50
+OKC @ HOU,Kevin Durant 29+ pra + HOU win,2,0.4799,0.4888,2.05,2.15,2.05,0.0044,1.037,1.85-2.10
+OKC @ HOU,Amen Thompson 18+ pa + HOU win,2,0.4945,0.5048,1.98,2.08,1.98,0.0009,1.043,1.85-2.10
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Marcus Smart 5+ pr,3,0.5775,0.5814,1.72,1.81,1.6,-0.0716,1.032,1.50-1.65
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Marcus Smart 5+ pa,3,0.5784,0.5957,1.68,1.76,1.55,-0.078,1.032,1.50-1.65
+OKC @ HOU,HOU win + Kenrich Williams 10+ pa + Amen Thompson 20+ pra,3,0.5722,0.5578,1.79,1.88,1.65,-0.0808,1.01,1.50-1.65
+OKC @ HOU,HOU win + Kenrich Williams 15+ pra + Amen Thompson 20+ pra,3,0.5516,0.5388,1.86,1.95,1.7,-0.0823,1.009,1.65-1.85
+OKC @ HOU,Kenrich Williams 15+ pra + Amen Thompson 20+ pra + Marcus Smart 5+ pr,3,0.6755,0.4963,2.01,2.12,1.83,-0.0936,1.008,1.65-1.85
+OKC @ HOU,Kenrich Williams 10+ pa + Amen Thompson 20+ pra + Marcus Smart 5+ pr,3,0.6989,0.5125,1.95,2.05,1.77,-0.0944,1.007,1.65-1.85
 WAS @ CLE,CLE win + AJ Dybantsa pr under 26.5,2,0.4764,0.414,2.42,2.54,2.38,-0.013,1.041,2.10-2.50
 WAS @ CLE,Jarrett Allen 24+ pra + CLE win,2,0.4799,0.4028,2.48,2.61,2.45,-0.015,1.024,2.10-2.50
 WAS @ CLE,Jarrett Allen 22+ pr + CLE win,2,0.4806,0.41,2.44,2.56,2.37,-0.0264,1.02,2.10-2.50
