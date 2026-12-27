@@ -47,18 +47,18 @@ BKN @ NYK,Mikel Brown Jr. ast under 4.5 + Day'Ron Sharpe 5+ pa,2,0.6585,0.5352,1
 BKN @ NYK,Mikel Brown Jr. ast under 4.5 + Day'Ron Sharpe 10+ pra,2,0.6522,0.5378,1.86,1.95,1.73,-0.0715,0.999,1.65-1.85
 BKN @ NYK,NYK win + Josh Hart 10+ pa + Day'Ron Sharpe 5+ pa,3,0.567,0.5451,1.83,1.93,1.64,-0.1041,1.017,1.50-1.65
 BKN @ NYK,NYK win + Josh Hart 10+ pa + Day'Ron Sharpe 10+ pra,3,0.5625,0.5487,1.82,1.91,1.63,-0.1066,1.019,1.50-1.65
-MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 4+ ast,2,0.6307,0.423,2.36,2.48,2.38,0.0049,1.002,2.10-2.50
-MIL @ ORL,Brayden Burries 21+ pra + Ryan Rollins 20+ pra,2,0.6127,0.4168,2.4,2.52,2.4,0.0024,1.01,2.10-2.50
-MIL @ ORL,Brayden Burries 16+ pa + Ryan Rollins 15+ pa,2,0.6062,0.4214,2.37,2.49,2.38,0.0011,1.011,2.10-2.50
-MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 15+ pa,2,0.672,0.4789,2.09,2.19,2.06,-0.0141,1.004,1.85-2.10
-MIL @ ORL,Brayden Burries 3+ ast + Ryan Rollins 15+ pa,2,0.6544,0.4731,2.11,2.22,2.07,-0.02,1.006,1.85-2.10
-MIL @ ORL,Brayden Burries 8+ ra + Tristan da Silva 15+ pra,2,0.6772,0.49,2.04,2.14,2.0,-0.0208,1.002,1.85-2.10
+MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 4+ ast,2,0.6307,0.4243,2.36,2.47,2.37,0.0039,1.002,2.10-2.50
+MIL @ ORL,Brayden Burries 3+ ast + Ryan Rollins 4+ ast,2,0.6144,0.4193,2.38,2.5,2.38,-0.0019,1.005,2.10-2.50
+MIL @ ORL,Brayden Burries 22+ pra + Ryan Rollins 15+ pa,2,0.5978,0.4198,2.38,2.5,2.37,-0.0049,1.01,2.10-2.50
+MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 15+ pa,2,0.672,0.4745,2.11,2.21,2.08,-0.0112,1.004,1.85-2.10
+MIL @ ORL,Brayden Burries 8+ ra + Ryan Rollins 10+ pts,2,0.6762,0.4864,2.06,2.16,2.02,-0.0162,1.004,1.85-2.10
+MIL @ ORL,Brayden Burries 3+ ast + Ryan Rollins 15+ pa,2,0.6544,0.4687,2.13,2.24,2.1,-0.0172,1.006,1.85-2.10
 MIL @ ORL,ORL win + Tristan da Silva 10+ pts,2,0.6232,0.583,1.72,1.8,1.63,-0.0505,1.023,1.50-1.65
-MIL @ ORL,ORL win + Anthony Black 15+ pa,2,0.6165,0.5837,1.71,1.8,1.63,-0.0514,1.026,1.50-1.65
+MIL @ ORL,ORL win + Anthony Black 15+ pa,2,0.6165,0.5824,1.72,1.8,1.63,-0.0507,1.026,1.50-1.65
 MIL @ ORL,ORL win + Brayden Burries 4+ reb,2,0.6195,0.5507,1.82,1.91,1.72,-0.0551,1.001,1.65-1.85
 MIL @ ORL,ORL win + Tristan da Silva 15+ pra,2,0.6504,0.6156,1.62,1.71,1.53,-0.0563,1.02,1.50-1.65
-MIL @ ORL,ORL win + Anthony Black 1+ 3pm,2,0.6221,0.5675,1.76,1.85,1.66,-0.0571,1.007,1.65-1.85
-MIL @ ORL,ORL win + Ryan Rollins 1+ stl,2,0.5842,0.5538,1.81,1.9,1.67,-0.0755,1.0,1.65-1.85
+MIL @ ORL,ORL win + Anthony Black 1+ 3pm,2,0.6221,0.5692,1.76,1.84,1.65,-0.0581,1.007,1.65-1.85
+MIL @ ORL,ORL win + Ryan Rollins 20+ pra,2,0.5937,0.5424,1.84,1.94,1.69,-0.0825,0.981,1.65-1.85
 UTA @ SAC,Domantas Sabonis 4+ ast + Precious Achiuwa 15+ pr,2,0.56,0.4251,2.35,2.47,2.27,-0.0359,1.005,2.10-2.50
 UTA @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 10+ pa,2,0.608,0.4641,2.15,2.26,2.07,-0.0383,1.004,1.85-2.10
 UTA @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 1+ 3pm,2,0.5993,0.4597,2.18,2.28,2.09,-0.0406,1.003,1.85-2.10
@@ -71,18 +71,18 @@ UTA @ SAC,Zach LaVine 2+ 3pm + Domantas Sabonis 10+ pts,2,0.6654,0.5527,1.81,1.9
 UTA @ SAC,De'Andre Hunter 2+ 3pm + Zach LaVine 1+ 3pm,2,0.6003,0.5061,1.98,2.07,1.83,-0.0733,1.002,1.65-1.85
 UTA @ SAC,Zach LaVine 2+ 3pm + De'Andre Hunter 10+ pa + Precious Achiuwa 10+ pr,3,0.6949,0.5374,1.86,1.95,1.65,-0.1135,1.002,1.50-1.65
 UTA @ SAC,Zach LaVine 2+ 3pm + Darius Acuff Jr. 1+ 3pm + Precious Achiuwa 10+ pr,3,0.7327,0.5765,1.73,1.82,1.53,-0.1196,1.001,1.50-1.65
-POR @ DET,DET win + Duncan Robinson 10+ pa,2,0.5871,0.45,2.22,2.33,2.12,-0.0477,1.016,2.10-2.50
-POR @ DET,DET win + Duncan Robinson 10+ pr,2,0.5828,0.4486,2.23,2.34,2.12,-0.0507,1.014,2.10-2.50
-POR @ DET,Isaiah Joe 3pm under 3.5 + Ausar Thompson 1+ stl,2,0.617,0.4754,2.1,2.21,1.99,-0.0515,0.998,1.85-2.10
-POR @ DET,Ausar Thompson 2+ stl + Scoot Henderson 10+ pa,2,0.482,0.3879,2.58,2.71,2.45,-0.0516,1.008,2.10-2.50
-POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pa,2,0.6574,0.5075,1.97,2.07,1.87,-0.0536,0.996,1.85-2.10
-POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pr,2,0.6536,0.5066,1.97,2.07,1.87,-0.0552,0.996,1.85-2.10
-POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pra,2,0.6962,0.5483,1.82,1.91,1.72,-0.0583,0.998,1.65-1.85
-POR @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.6956,0.5557,1.8,1.89,1.69,-0.0613,0.999,1.65-1.85
-POR @ DET,Isaiah Joe 3pm under 3.5 + Deni Avdija 4+ reb,2,0.6737,0.5444,1.84,1.93,1.72,-0.0628,1.001,1.65-1.85
-POR @ DET,Duncan Robinson 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.7089,0.5732,1.74,1.83,1.63,-0.0678,0.996,1.50-1.65
-POR @ DET,Ausar Thompson 1+ stl + Scoot Henderson 10+ pa + Duncan Robinson 10+ pra,3,0.67,0.5525,1.81,1.9,1.57,-0.1322,1.002,1.50-1.65
-POR @ DET,Ausar Thompson 1+ stl + Scoot Henderson 10+ pr + Duncan Robinson 10+ pra,3,0.6772,0.5605,1.78,1.87,1.54,-0.1341,1.001,1.50-1.65
+POR @ DET,Duncan Robinson 3pm under 3.5 + Ausar Thompson 1+ blk,2,0.5265,0.3895,2.57,2.7,2.47,-0.0376,0.999,2.10-2.50
+POR @ DET,Isaiah Joe 3pm under 3.5 + Scoot Henderson 10+ pr,2,0.6191,0.4712,2.12,2.23,2.02,-0.0473,0.997,1.85-2.10
+POR @ DET,Isaiah Joe 3pm under 3.5 + Scoot Henderson 10+ pa,2,0.6114,0.4655,2.15,2.26,2.04,-0.0482,0.996,1.85-2.10
+POR @ DET,Isaiah Joe 3pm under 3.5 + Ausar Thompson 1+ stl,2,0.617,0.4743,2.11,2.21,2.0,-0.0494,0.998,1.85-2.10
+POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pra,2,0.6962,0.537,1.86,1.96,1.77,-0.0507,0.998,1.65-1.85
+POR @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.6956,0.5434,1.84,1.93,1.74,-0.0532,0.999,1.65-1.85
+POR @ DET,Isaiah Joe 3pm under 3.5 + Deni Avdija 4+ reb,2,0.6737,0.5313,1.88,1.98,1.78,-0.0542,1.001,1.65-1.85
+POR @ DET,Donovan Clingan reb under 11.5 + Scoot Henderson 10+ pr,2,0.5118,0.3967,2.52,2.65,2.37,-0.0592,0.992,2.10-2.50
+POR @ DET,Donovan Clingan reb under 11.5 + Scoot Henderson 1+ 3pm,2,0.5042,0.4003,2.5,2.62,2.35,-0.0594,0.999,2.10-2.50
+POR @ DET,Duncan Robinson 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.7089,0.5679,1.76,1.85,1.65,-0.0647,0.996,1.50-1.65
+POR @ DET,Ausar Thompson 1+ blk + Duncan Robinson 10+ pra,2,0.6688,0.564,1.77,1.86,1.64,-0.0769,1.002,1.50-1.65
+POR @ DET,Ausar Thompson 1+ blk + Daniss Jenkins 10+ pr,2,0.6658,0.5686,1.76,1.85,1.61,-0.0828,1.0,1.50-1.65
 ATL @ SAS,Luke Kornet ra under 8.5 + Carter Bryant 5+ pr,2,0.7628,0.522,1.92,2.01,1.91,-0.0041,0.999,1.85-2.10
 ATL @ SAS,Luke Kornet ra under 8.5 + Luguentz Dort 10+ pa,2,0.6702,0.4684,2.13,2.24,2.11,-0.0115,0.999,2.10-2.50
 ATL @ SAS,Luke Kornet reb under 6.5 + Carter Bryant 5+ pr,2,0.7465,0.518,1.93,2.03,1.91,-0.0118,0.999,1.85-2.10
@@ -95,18 +95,18 @@ ATL @ SAS,Luke Kornet reb under 6.5 + Dyson Daniels 10+ pr,2,0.7599,0.5558,1.8,1
 ATL @ SAS,Devin Vassell 10+ pts + Luguentz Dort 10+ pa,2,0.7138,0.6078,1.65,1.73,1.51,-0.0831,0.999,1.50-1.65
 ATL @ SAS,Devin Vassell 10+ pts + Dyson Daniels 15+ pr,2,0.686,0.598,1.67,1.76,1.53,-0.0849,1.004,1.50-1.65
 ATL @ SAS,Luguentz Dort 10+ pa + Dyson Daniels 15+ pr,2,0.6731,0.5904,1.69,1.78,1.55,-0.087,1.004,1.50-1.65
-IND @ DEN,Kelly Oubre Jr. 18+ pr + Andrew Nembhard 20+ pra,2,0.6353,0.4219,2.37,2.49,2.4,0.0133,1.007,2.10-2.50
-IND @ DEN,Kelly Oubre Jr. 14+ pts + Andrew Nembhard 20+ pra,2,0.6117,0.4097,2.44,2.56,2.46,0.0094,1.007,2.10-2.50
-IND @ DEN,Kelly Oubre Jr. 18+ pr + Andrew Nembhard 6+ ast,2,0.6188,0.4392,2.28,2.39,2.25,-0.0109,1.005,2.10-2.50
-IND @ DEN,Derrick Jones Jr. pr under 16.5 + Andrew Nembhard 15+ pra,2,0.5742,0.4517,2.21,2.32,2.08,-0.0586,0.998,1.85-2.10
-IND @ DEN,Derrick Jones Jr. pr under 16.5 + Ivica Zubac 6+ reb,2,0.5431,0.4447,2.25,2.36,2.09,-0.071,0.998,1.85-2.10
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.637,0.6123,1.63,1.71,1.51,-0.0739,1.01,1.50-1.65
-IND @ DEN,DEN win + Kelly Oubre Jr. 1+ 3pm,2,0.6654,0.609,1.64,1.72,1.52,-0.0745,0.993,1.50-1.65
-IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6199,0.5887,1.7,1.78,1.56,-0.0808,0.999,1.50-1.65
-IND @ DEN,Andrew Nembhard 20+ pra + DEN win + Kelly Oubre Jr. 1+ 3pm,3,0.5803,0.4602,2.17,2.28,1.94,-0.1054,0.981,1.85-2.10
-IND @ DEN,DEN win + Kelly Oubre Jr. 1+ 3pm + Jamal Murray 2+ 3pm,3,0.5483,0.4807,2.08,2.18,1.84,-0.1137,1.005,1.65-1.85
-IND @ DEN,DEN win + Andrew Nembhard 15+ pra + Ivica Zubac 8+ reb,3,0.6038,0.5297,1.89,1.98,1.66,-0.1212,0.997,1.65-1.85
-IND @ DEN,DEN win + Andrew Nembhard 6+ ast + Jamal Murray 2+ 3pm,3,0.5422,0.4826,2.07,2.18,1.81,-0.1243,0.998,1.65-1.85
+IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Christian Braun stl under 1.5,2,0.5039,0.3835,2.61,2.74,2.49,-0.047,1.0,2.10-2.50
+IND @ DEN,Christian Braun stl under 1.5 + DEN win,2,0.568,0.5019,1.99,2.09,1.89,-0.0501,1.008,1.85-2.10
+IND @ DEN,Kris Dunn ra under 6.5 + DEN win,2,0.4562,0.388,2.58,2.71,2.45,-0.051,0.991,2.10-2.50
+IND @ DEN,Julian Strawther pts under 12.5 + DEN win,2,0.5032,0.415,2.41,2.53,2.28,-0.0549,0.978,2.10-2.50
+IND @ DEN,Julian Strawther pts under 12.5 + Jamal Murray 1+ 3pm,2,0.632,0.4997,2.0,2.1,1.89,-0.0579,0.999,1.85-2.10
+IND @ DEN,Derrick Jones Jr. pts under 11.5 + Jamal Murray 1+ 3pm,2,0.5763,0.4572,2.19,2.3,2.05,-0.0608,0.997,1.85-2.10
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.637,0.6075,1.65,1.73,1.53,-0.0716,1.01,1.50-1.65
+IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Nikola Jokic 20+ pa,2,0.6479,0.5444,1.84,1.93,1.69,-0.0809,0.996,1.65-1.85
+IND @ DEN,Derrick Jones Jr. 3pm under 1.5 + Nikola Jokic 6+ ast,2,0.6063,0.5122,1.95,2.05,1.79,-0.081,0.997,1.65-1.85
+IND @ DEN,Christian Braun stl under 1.5 + Nikola Jokic 20+ pa,2,0.6835,0.5853,1.71,1.79,1.57,-0.0837,0.999,1.50-1.65
+IND @ DEN,Christian Braun stl under 1.5 + Nikola Jokic 6+ ast,2,0.6386,0.5497,1.82,1.91,1.66,-0.0852,0.999,1.65-1.85
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Nikola Jokic 20+ pa,3,0.6043,0.5605,1.78,1.87,1.58,-0.1166,1.02,1.50-1.65
 MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4109,2.43,2.56,2.4,-0.0138,1.047,2.10-2.50
 MIN @ GSW,game over 229.5 + LaMelo Ball 20+ pr,2,0.4055,0.4193,2.39,2.5,2.34,-0.0197,1.054,2.10-2.50
 MIN @ GSW,MIN -1.5 + LaMelo Ball 15+ pts,2,0.3198,0.4122,2.43,2.55,2.37,-0.0243,1.042,2.10-2.50
