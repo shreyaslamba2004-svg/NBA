@@ -1,6 +1,6 @@
 # NBA model · Sun 27 Dec 2026 (US date)
 
-Updated **Mon 28 Dec, 05:48 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-27/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 28 Dec, 05:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-27/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -90,7 +90,7 @@ Game lines below assume every questionable player sits; each game's section show
 | WAS @ CLE | Mon 28 Dec 10:00 | 109.2–120.2 | WAS 21% | 4.68 / 1.27 | CLE -10.5 | 229.5 | CLE -9.5 covers 54%; o228.5 51% |
 | CHA @ MIA | Mon 28 Dec 10:00 | 109.0–116.9 | CHA 29% | 3.47 / 1.41 | MIA -7.5 | 225.5 | MIA -10.5 covers 42%; o216.5 70% |
 | BKN @ NYK | Mon 28 Dec 10:00 | 105.9–113.0 | BKN 31% | 3.27 / 1.44 | NYK -7.5 | 218.5 | NYK -10.5 covers 40%; o212.5 63% |
-| MIL @ ORL | Mon 28 Dec 10:00 | 103.1–112.0 | MIL 27% | 3.76 / 1.36 | ORL -8.5 | 214.5 | ORL -8.5 covers 51%; o221.5 36% |
+| MIL @ ORL | Mon 28 Dec 10:00 | 103.1–112.0 | MIL 27% | 3.76 / 1.36 | ORL -8.5 | 214.5 | ORL -8.5 covers 51%; o222.5 34% |
 | UTA @ SAC | Mon 28 Dec 10:00 | 119.8–117.4 | UTA 57% | 1.77 / 2.31 | SAC +2.5 | 237.5 | SAC +2.5 covers 49%; o234.5 56% |
 | POR @ DET | Mon 28 Dec 11:00 | 109.0–113.8 | POR 37% | 2.73 / 1.58 | DET -4.5 | 222.5 | DET -1.5 covers 61%; o218.5 59% |
 | ATL @ SAS | Mon 28 Dec 11:00 | 106.5–111.6 | ATL 35% | 2.82 / 1.55 | SAS -5.5 | 217.5 | SAS -4.5 covers 52%; o221.5 42% |
@@ -111,7 +111,7 @@ Out: Alex Caruso (OKC), Shai Gilgeous-Alexander (OKC), Isaiah Hartenstein (OKC),
 | Kenrich Williams | 99% | 31.8<br><sub>30,28,26,32,28</sub> | 15.3<br><sub>12,14,14,10,2</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 5.1<br><sub>4,2,2,8,6</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 3.3<br><sub>3,2,0,5,3</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.8<br><sub>1,2,2,2,0</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.1 | 0.2 | 1.5 | 23.7 |
 | Bennett Stirtz | 99% | 29.6<br><sub>26,29,25,24,18</sub> | 14.7<br><sub>7,13,5,10,2</sub> | 13.5 · –<br><sub>o 48% · u 52%</sub> | 2.8<br><sub>3,2,2,5,1</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 3.0<br><sub>0,5,3,3,2</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 2.1<br><sub>1,3,1,2,0</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 1.1 | 0.2 | 1.2 | 20.4 |
 | Nique Clifford | 91% | 29.2<br><sub>8,24,20,23,7</sub> | 11.2<br><sub>0,9,12,6,0</sub> |  | 4.0<br><sub>2,3,1,2,1</sub> |  | 2.2<br><sub>0,0,2,1,1</sub> |  | 0.9<br><sub>0,1,2,0,0</sub> |  | 1.0 | 0.3 | 1.8 | 17.5 |
-| Nikola Topic | 91% | 27.5<br><sub>22,18,17,13,12</sub> | 12.1<br><sub>15,3,5,2,6</sub> | 10.5 · –<br><sub>o 49% · u 51%</sub> | 3.2<br><sub>2,2,2,4,2</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 5.2<br><sub>1,3,3,2,4</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 0.8<br><sub>1,0,1,0,0</sub> |  | 1.1 | 0.1 | 3.2 | 20.5 |
+| Nikola Topic | 91% | 27.5<br><sub>22,18,17,13,12</sub> | 12.1<br><sub>15,3,5,2,6</sub> | 10.5 · –<br><sub>o 48% · u 52%</sub> | 3.2<br><sub>2,2,2,4,2</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 5.2<br><sub>1,3,3,2,4</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 0.8<br><sub>1,0,1,0,0</sub> |  | 1.1 | 0.1 | 3.2 | 20.5 |
 | Micah Peavy | 98% | 26.5<br><sub>-,-,-,4,16</sub> | 7.2<br><sub>-,-,-,0,7</sub> |  | 4.5<br><sub>-,-,-,1,2</sub> |  | 1.3<br><sub>-,-,-,0,1</sub> |  | 0.8<br><sub>-,-,-,0,2</sub> |  | 0.9 | 0.3 | 0.7 | 12.9 |
 | Josh Dix | 64% | 23.1<br><sub>-,14,16,11,-</sub> | 6.3<br><sub>-,0,0,0,-</sub> |  | 2.6<br><sub>-,1,5,0,-</sub> |  | 1.6<br><sub>-,0,2,1,-</sub> |  | 0.7<br><sub>-,0,0,0,-</sub> |  | 0.6 | 0.2 | 0.5 | 10.5 |
 | Brooks Barnhizer | 52% | 16.5<br><sub>1,6,4,-,-</sub> | 5.2<br><sub>0,0,0,-,-</sub> |  | 3.9<br><sub>0,3,1,-,-</sub> |  | 1.1<br><sub>0,1,0,-,-</sub> |  | 0.2<br><sub>0,0,0,-,-</sub> |  | 0.6 | 0.2 | 0.8 | 10.2 |
@@ -124,10 +124,10 @@ Out: Alex Caruso (OKC), Shai Gilgeous-Alexander (OKC), Isaiah Hartenstein (OKC),
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Kevin Durant | 99% | 35.9<br><sub>37,30,29,35,30</sub> | 22.8<br><sub>27,21,16,21,26</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 5.4<br><sub>9,1,1,1,6</sub> | 4.5<br><sub>o 50% · u 50%</sub> | 4.5<br><sub>3,3,3,2,3</sub> | 3.5<br><sub>o 55% · u 45%</sub> | 1.8<br><sub>2,0,0,1,3</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.7 | 0.8 | 2.9 | 32.6 |
 | Alperen Sengun | 88% | 34.8<br><sub>-,26,34,36,32</sub> | 21.2<br><sub>-,15,25,26,27</sub> | 20.5 · –<br><sub>o 49% · u 51%</sub> | 9.6<br><sub>-,6,5,10,11</sub> | 8.5<br><sub>o 56% · u 44%</sub> | 7.6<br><sub>-,5,7,7,7</sub> | 6.5<br><sub>o 51% · u 49%</sub> | 0.7<br><sub>-,0,1,2,1</sub> | 0.5<br><sub>o 53% · u 47%</sub> | 1.1 | 0.9 | 3.1 | 38.4 |
-| Amen Thompson | 98% | 34.0<br><sub>42,21,32,31,30</sub> | 17.3<br><sub>26,10,16,4,20</sub> | 14.5 · –<br><sub>o 53% · u 47%</sub> | 7.0<br><sub>17,4,5,8,4</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 3.8<br><sub>6,5,4,1,3</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 0.8<br><sub>2,1,1,1,2</sub> |  | 1.1 | 0.7 | 2.0 | 28.0 |
+| Amen Thompson | 98% | 34.0<br><sub>42,21,32,31,30</sub> | 17.3<br><sub>26,10,16,4,20</sub> | 14.5 · –<br><sub>o 53% · u 47%</sub> | 7.0<br><sub>17,4,5,8,4</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 3.8<br><sub>6,5,4,1,3</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 0.8<br><sub>2,1,1,1,2</sub> |  | 1.1 | 0.7 | 2.0 | 28.0 |
 | Fred VanVleet | 88% | 31.0<br><sub>-,24,27,34,24</sub> | 12.4<br><sub>-,11,9,22,2</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 2.9<br><sub>-,3,3,3,3</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 5.3<br><sub>-,5,7,3,2</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 2.3<br><sub>-,3,1,6,0</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.2 | 0.5 | 1.3 | 20.6 |
-| Jabari Smith Jr. | 92% | 30.2<br><sub>38,24,29,12,-</sub> | 14.1<br><sub>17,14,13,6,-</sub> | 13.5 · –<br><sub>o 49% · u 51%</sub> | 6.3<br><sub>8,10,6,4,-</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 1.7<br><sub>4,2,1,1,-</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 2.0<br><sub>1,0,1,0,-</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.5 | 0.8 | 1.1 | 22.1 |
-| Tari Eason | 99% | 24.3<br><sub>37,20,26,28,28</sub> | 10.8<br><sub>16,15,15,13,12</sub> | 9.5 · –<br><sub>o 51% · u 49%</sub> | 5.9<br><sub>7,5,7,3,7</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 1.5<br><sub>3,3,2,2,1</sub> |  | 1.3<br><sub>2,1,3,3,3</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 1.1 | 0.8 | 1.4 | 18.1 |
+| Jabari Smith Jr. | 92% | 30.2<br><sub>38,24,29,12,-</sub> | 14.1<br><sub>17,14,13,6,-</sub> | 13.5 · –<br><sub>o 49% · u 51%</sub> | 6.3<br><sub>8,10,6,4,-</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 1.7<br><sub>4,2,1,1,-</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 2.0<br><sub>1,0,1,0,-</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.5 | 0.8 | 1.1 | 22.1 |
+| Tari Eason | 99% | 24.3<br><sub>37,20,26,28,28</sub> | 10.8<br><sub>16,15,15,13,12</sub> | 9.5 · –<br><sub>o 51% · u 49%</sub> | 5.9<br><sub>7,5,7,3,7</sub> | 5.5<br><sub>o 47% · u 53%</sub> | 1.5<br><sub>3,3,2,2,1</sub> |  | 1.3<br><sub>2,1,3,3,3</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 1.1 | 0.8 | 1.4 | 18.1 |
 | Marcus Smart | 96% | 22.5<br><sub>33,19,23,21,29</sub> | 8.0<br><sub>9,7,22,4,16</sub> | 6.5 · –<br><sub>o 53% · u 47%</sub> | 2.6<br><sub>5,1,0,6,5</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 2.7<br><sub>4,5,3,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.2<br><sub>1,2,4,0,4</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.9 | 0.3 | 1.6 | 13.3 |
 | Reed Sheppard | 98% | 17.9<br><sub>19,21,21,20,17</sub> | 8.1<br><sub>0,13,12,6,3</sub> |  | 1.7<br><sub>1,3,1,2,2</sub> |  | 2.0<br><sub>0,4,1,3,3</sub> |  | 1.3<br><sub>0,2,1,2,1</sub> |  | 0.9 | 0.3 | 0.9 | 11.9 |
 | Steven Adams | 58% | 12.9<br><sub>18,9,-,-,13</sub> | 3.4<br><sub>6,2,-,-,2</sub> |  | 4.8<br><sub>13,5,-,-,4</sub> |  | 0.9<br><sub>2,1,-,-,0</sub> |  | 0.0<br><sub>0,0,-,-,0</sub> |  | 0.3 | 0.4 | 0.7 | 9.1 |
@@ -382,8 +382,8 @@ Out: Paolo Banchero (ORL), Goga Bitadze (ORL), Jonathan Isaac (ORL), Noah Penda 
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 103.1–112.0 | MIL 27% | 3.76 / 1.36 | ORL -8.5 | 214.5 | ORL -8.5 covers 51%; o221.5 36% |
-| Expected (weighted by chance each plays) | 103.3–112.1 | MIL 27% | 3.72 / 1.37 | ORL -8.5 | 215.5 | ORL -8.5 covers 51%; o221.5 37% |
+| Confirmed players only | 103.1–112.0 | MIL 27% | 3.76 / 1.36 | ORL -8.5 | 214.5 | ORL -8.5 covers 51%; o222.5 34% |
+| Expected (weighted by chance each plays) | 103.3–112.1 | MIL 27% | 3.72 / 1.37 | ORL -8.5 | 215.5 | ORL -8.5 covers 51%; o222.5 35% |
 
 **Questionable players: chance to play, and their projection if they do**
 
