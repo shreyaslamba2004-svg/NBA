@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ HOU,Kevin Durant 29+ pra + HOU win,2,0.4799,0.4809,2.08,2.18,2.07,-0.0028,1.037,1.85-2.10
+OKC @ HOU,Kevin Durant 29+ pra + HOU win,2,0.4799,0.4816,2.08,2.18,2.07,-0.0013,1.037,1.85-2.10
 OKC @ HOU,Kevin Durant 9+ ra + HOU win,2,0.4702,0.4438,2.25,2.37,2.24,-0.0041,1.015,2.10-2.50
 OKC @ HOU,Amen Thompson 18+ pa + HOU win,2,0.4945,0.5045,1.98,2.08,1.97,-0.0045,1.043,1.85-2.10
 OKC @ HOU,Amen Thompson 15+ pts + HOU win,2,0.4707,0.4885,2.05,2.15,2.03,-0.0073,1.048,1.85-2.10
-OKC @ HOU,Amen Thompson 18+ pa + HOU win + Kevin Durant 20+ pr,3,0.4147,0.3934,2.54,2.67,2.49,-0.0185,1.076,2.10-2.50
+OKC @ HOU,Kevin Durant 25+ pa + HOU win,2,0.4413,0.4583,2.18,2.29,2.16,-0.0111,1.046,2.10-2.50
 OKC @ HOU,Kevin Durant 9+ ra + Marcus Smart 5+ pr,2,0.571,0.4135,2.42,2.54,2.37,-0.0204,1.006,2.10-2.50
 OKC @ HOU,Bennett Stirtz 3pm under 2.5 + Amen Thompson 10+ pa,2,0.6307,0.5139,1.95,2.04,1.81,-0.0677,1.0,1.65-1.85
-OKC @ HOU,HOU win + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.5258,0.5372,1.86,1.95,1.73,-0.0718,1.047,1.65-1.85
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.5258,0.5452,1.83,1.93,1.69,-0.0761,1.047,1.65-1.85
 OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra,3,0.5775,0.5796,1.73,1.81,1.59,-0.0803,1.032,1.50-1.65
-OKC @ HOU,HOU win + Kevin Durant 20+ pr + Amen Thompson 10+ pts,3,0.5465,0.5636,1.77,1.86,1.63,-0.0803,1.041,1.50-1.65
-OKC @ HOU,HOU win + Marcus Smart 5+ pr + Kevin Durant 20+ pr,3,0.5624,0.5682,1.76,1.85,1.62,-0.0821,1.032,1.50-1.65
-OKC @ HOU,Marcus Smart 5+ pr + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.6267,0.4913,2.04,2.14,1.82,-0.1038,1.018,1.65-1.85
+OKC @ HOU,HOU win + Amen Thompson 10+ pts + Kevin Durant 20+ pr,3,0.5465,0.5719,1.75,1.84,1.6,-0.0846,1.041,1.50-1.65
+OKC @ HOU,HOU win + Marcus Smart 5+ pr + Kevin Durant 20+ pr,3,0.5624,0.5766,1.73,1.82,1.58,-0.0864,1.032,1.50-1.65
+OKC @ HOU,Marcus Smart 5+ pr + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.6267,0.4986,2.01,2.11,1.79,-0.108,1.018,1.65-1.85
 WAS @ CLE,CLE win + Bilal Coulibaly pts under 8.5,2,0.5118,0.4578,2.18,2.29,2.21,0.0107,1.028,2.10-2.50
 WAS @ CLE,CLE win + Bilal Coulibaly pr under 11.5,2,0.4643,0.4113,2.43,2.55,2.46,0.0099,1.024,2.10-2.50
 WAS @ CLE,CLE win + Jarrett Allen 24+ pra,2,0.4799,0.426,2.35,2.46,2.37,0.0095,1.024,2.10-2.50
