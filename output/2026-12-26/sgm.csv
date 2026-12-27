@@ -12,17 +12,17 @@ DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pa + Ausar Thompson 1+ stl,3,0
 DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pa + Ausar Thompson 1+ stl,3,0.6088,0.5184,1.93,2.03,1.66,-0.1394,1.004,1.65-1.85
 DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.6505,0.5581,1.79,1.88,1.54,-0.1413,1.004,1.50-1.65
 PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pr,2,0.4855,0.4189,2.39,2.51,2.41,0.008,1.005,2.10-2.50
-PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pra,2,0.4993,0.4446,2.25,2.36,2.24,-0.0027,1.004,2.10-2.50
-PHX @ DAL,Collin Gillespie 10+ pts + Daniel Gafford 15+ pra,2,0.48,0.4322,2.31,2.43,2.3,-0.0059,1.005,2.10-2.50
-PHX @ DAL,Ryan Dunn 5+ pa + Collin Gillespie 10+ pra,2,0.67,0.4902,2.04,2.14,1.98,-0.0291,1.004,1.85-2.10
-PHX @ DAL,Collin Gillespie 15+ pra + Ryan Dunn 5+ pra,2,0.6074,0.4599,2.17,2.28,2.1,-0.035,1.002,1.85-2.10
-PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 15+ pr,2,0.646,0.4819,2.07,2.18,2.0,-0.037,1.002,1.85-2.10
-PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 15+ pra,2,0.6891,0.5256,1.9,2.0,1.82,-0.0441,1.002,1.65-1.85
-PHX @ DAL,Ryan Dunn 5+ pa + Jordan Goodwin 5+ pra,2,0.7359,0.5678,1.76,1.85,1.68,-0.0478,1.001,1.65-1.85
-PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 4+ reb,2,0.7172,0.5552,1.8,1.89,1.71,-0.0488,1.001,1.65-1.85
-PHX @ DAL,Ryan Dunn 5+ pr + Collin Gillespie 10+ pra + Daniel Gafford 15+ pra,3,0.7492,0.5583,1.79,1.88,1.61,-0.1016,1.004,1.50-1.65
-PHX @ DAL,Collin Gillespie 10+ pra + Daniel Gafford 15+ pr + Ryan Dunn 5+ pra,3,0.7236,0.5444,1.84,1.93,1.65,-0.1029,1.006,1.50-1.65
-PHX @ DAL,Ryan Dunn 5+ pr + Collin Gillespie 10+ pra + Daniel Gafford 4+ reb,3,0.7786,0.589,1.7,1.78,1.52,-0.1073,1.002,1.50-1.65
+PHX @ DAL,Daniel Gafford 13+ pts + Ryan Dunn 5+ pr,2,0.4882,0.4193,2.38,2.5,2.38,-0.0007,1.005,2.10-2.50
+PHX @ DAL,Daniel Gafford 13+ pts + Collin Gillespie 10+ pra,2,0.4694,0.4063,2.46,2.58,2.46,-0.0015,1.007,2.10-2.50
+PHX @ DAL,Daniel Gafford 13+ pts + Jordan Goodwin 5+ pra,2,0.5141,0.4665,2.14,2.25,2.1,-0.0215,1.002,1.85-2.10
+PHX @ DAL,Ryan Dunn 5+ pa + Collin Gillespie 10+ pra,2,0.67,0.4901,2.04,2.14,1.98,-0.0289,1.004,1.85-2.10
+PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 15+ pr,2,0.646,0.4813,2.08,2.18,2.0,-0.0363,1.002,1.85-2.10
+PHX @ DAL,Ryan Dunn 5+ pa + Jordan Goodwin 5+ pra,2,0.7359,0.5643,1.77,1.86,1.69,-0.0456,1.001,1.65-1.85
+PHX @ DAL,Ryan Dunn 5+ pa + Daniel Gafford 4+ reb,2,0.7172,0.5516,1.81,1.9,1.73,-0.0463,1.001,1.65-1.85
+PHX @ DAL,Daniel Gafford 15+ pr + Max Christie 1+ 3pm,2,0.6749,0.5905,1.69,1.78,1.54,-0.0881,1.002,1.50-1.65
+PHX @ DAL,Ryan Dunn 5+ pa + Jordan Goodwin 5+ pra + Daniel Gafford 10+ pr,3,0.72,0.5218,1.92,2.01,1.74,-0.0914,1.003,1.65-1.85
+PHX @ DAL,Ryan Dunn 5+ pr + Collin Gillespie 10+ pra + Daniel Gafford 4+ reb,3,0.7786,0.5933,1.69,1.77,1.5,-0.1095,1.002,1.50-1.65
+PHX @ DAL,Ryan Dunn 5+ pr + Collin Gillespie 10+ pra + Caleb Martin 10+ pra,3,0.7069,0.5425,1.84,1.94,1.64,-0.1105,1.004,1.50-1.65
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4772,2.1,2.2,2.03,-0.0292,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.4929,2.03,2.13,1.96,-0.0341,1.007,1.85-2.10
 MEM @ LAC,Brook Lopez 12+ pa + Kobe Sanders 5+ pa,2,0.6194,0.4678,2.14,2.24,2.06,-0.0365,1.006,1.85-2.10
