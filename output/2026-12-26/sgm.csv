@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-DET @ CHI,Nic Claxton pra under 16.5 + Duncan Robinson 10+ pa,2,0.5818,0.4287,2.33,2.45,2.26,-0.0297,1.002,2.10-2.50
-DET @ CHI,Nic Claxton pra under 16.5 + Duncan Robinson 10+ pr,2,0.5792,0.4258,2.35,2.47,2.27,-0.0322,0.999,2.10-2.50
-DET @ CHI,Nic Claxton pr under 14.5 + Duncan Robinson 10+ pr,2,0.5644,0.4183,2.39,2.51,2.31,-0.0354,0.999,2.10-2.50
-DET @ CHI,Nic Claxton pra under 16.5 + Duncan Robinson 1+ 3pm,2,0.6171,0.4712,2.12,2.23,2.04,-0.0401,1.002,1.85-2.10
-DET @ CHI,Nic Claxton pra under 16.5 + Matas Buzelis 10+ pr,2,0.6108,0.4644,2.15,2.26,2.06,-0.0435,0.997,1.85-2.10
-DET @ CHI,Nic Claxton pr under 14.5 + Matas Buzelis 10+ pr,2,0.5966,0.4574,2.19,2.3,2.09,-0.0443,1.0,1.85-2.10
-DET @ CHI,Nic Claxton reb under 6.5 + Matas Buzelis 10+ pr,2,0.6586,0.5331,1.88,1.97,1.75,-0.0645,1.0,1.65-1.85
-DET @ CHI,Nic Claxton reb under 6.5 + Daniss Jenkins 1+ 3pm,2,0.6282,0.511,1.96,2.05,1.83,-0.0655,1.0,1.65-1.85
-DET @ CHI,Nic Claxton reb under 6.5 + Duncan Robinson 1+ 3pm,2,0.6619,0.5381,1.86,1.95,1.74,-0.0662,0.999,1.65-1.85
+DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pr,2,0.5495,0.4251,2.35,2.47,2.32,-0.0148,0.999,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 10+ pa,2,0.5495,0.4261,2.35,2.46,2.31,-0.0166,0.998,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Isaac Okoro 5+ pr,2,0.5605,0.4342,2.3,2.42,2.26,-0.0174,0.997,2.10-2.50
+DET @ CHI,Norman Powell pts under 20.5 + Matas Buzelis 10+ pr,2,0.5782,0.4627,2.16,2.27,2.1,-0.0283,0.996,1.85-2.10
+DET @ CHI,Norman Powell pts under 20.5 + Duncan Robinson 1+ 3pm,2,0.5819,0.4677,2.14,2.24,2.08,-0.0286,0.997,1.85-2.10
+DET @ CHI,Isaiah Joe pts under 15.5 + Daniss Jenkins 1+ 3pm,2,0.5891,0.4662,2.14,2.25,2.08,-0.0302,1.0,1.85-2.10
+DET @ CHI,Norman Powell 3pm under 2.5 + Duncan Robinson 1+ 3pm,2,0.6255,0.506,1.98,2.08,1.84,-0.0672,0.996,1.65-1.85
+DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Ausar Thompson 1+ stl,3,0.608,0.5192,1.93,2.02,1.66,-0.1375,1.007,1.65-1.85
 DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pr + Ausar Thompson 1+ stl,3,0.6471,0.5506,1.82,1.91,1.56,-0.1387,1.005,1.50-1.65
+DET @ CHI,Duncan Robinson 10+ pa + Isaac Okoro 5+ pa + Ausar Thompson 1+ stl,3,0.6081,0.5206,1.92,2.02,1.65,-0.1389,1.006,1.65-1.85
 DET @ CHI,Isaac Okoro 5+ pr + Duncan Robinson 10+ pa + Ausar Thompson 1+ stl,3,0.6473,0.5521,1.81,1.9,1.56,-0.14,1.004,1.50-1.65
 DET @ CHI,Duncan Robinson 10+ pr + Isaac Okoro 5+ pa + Daniss Jenkins 1+ 3pm,3,0.648,0.5618,1.78,1.87,1.52,-0.1439,1.004,1.50-1.65
-PHX @ DAL,Daniel Gafford 8+ reb + Ryan Dunn 5+ pr,2,0.532,0.4192,2.39,2.5,2.27,-0.0489,1.005,2.10-2.50
-PHX @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.461,0.4717,2.12,2.23,2.01,-0.0498,1.029,1.85-2.10
-PHX @ DAL,DAL win + Max Christie 1+ 3pm,2,0.4273,0.4355,2.3,2.41,2.18,-0.0521,1.025,2.10-2.50
-PHX @ DAL,PHX +2.5 + Ryan Dunn 5+ pr,2,0.4628,0.4026,2.48,2.61,2.35,-0.0539,1.011,2.10-2.50
-PHX @ DAL,Daniel Gafford 8+ reb + Ryan Dunn 5+ pra,2,0.5548,0.4489,2.23,2.34,2.09,-0.0599,1.002,1.85-2.10
-PHX @ DAL,Khaman Maluach pr under 14.5 + Jordan Goodwin 5+ pra,2,0.5745,0.4573,2.19,2.3,2.05,-0.0605,1.0,1.85-2.10
+PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pr,2,0.4612,0.4053,2.47,2.59,2.47,0.0001,1.003,2.10-2.50
+PHX @ DAL,Collin Gillespie 10+ pts + Ryan Dunn 5+ pra,2,0.4824,0.4352,2.3,2.41,2.28,-0.0087,1.003,2.10-2.50
+PHX @ DAL,Collin Gillespie 10+ pts + Jordan Goodwin 5+ pra,2,0.5201,0.4678,2.14,2.24,2.12,-0.01,1.0,2.10-2.50
+PHX @ DAL,Khaman Maluach pts under 8.5 + Jordan Goodwin 5+ pra,2,0.6405,0.5054,1.98,2.08,1.91,-0.0361,0.999,1.85-2.10
+PHX @ DAL,Khaman Maluach pts under 8.5 + Caleb Martin 5+ pr,2,0.6396,0.5082,1.97,2.07,1.9,-0.0363,1.001,1.85-2.10
+PHX @ DAL,Khaman Maluach pts under 8.5 + Daniel Gafford 4+ reb,2,0.6212,0.4922,2.03,2.13,1.95,-0.0378,0.998,1.85-2.10
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Jordan Goodwin 5+ pra,2,0.6345,0.51,1.96,2.06,1.83,-0.0654,0.998,1.65-1.85
 PHX @ DAL,Morez Johnson Jr. pr under 19.5 + Caleb Martin 5+ pr,2,0.6334,0.5127,1.95,2.05,1.82,-0.0659,1.0,1.65-1.85
-PHX @ DAL,Caleb Martin ast under 3.5 + Jordan Goodwin 5+ pra,2,0.7076,0.5754,1.74,1.82,1.62,-0.0667,1.001,1.50-1.65
-PHX @ DAL,Khaman Maluach pts under 8.5 + Jordan Goodwin 5+ pra,2,0.6405,0.5178,1.93,2.03,1.8,-0.0667,0.999,1.65-1.85
 PHX @ DAL,Ryan Dunn 5+ pr + Max Christie 1+ 3pm,2,0.6824,0.6017,1.66,1.75,1.51,-0.0892,1.003,1.50-1.65
 PHX @ DAL,Cooper Flagg 1+ stl + Max Christie 1+ 3pm,2,0.6402,0.5858,1.71,1.79,1.53,-0.1037,0.999,1.50-1.65
+PHX @ DAL,Ryan Dunn 5+ pr + Jordan Goodwin 5+ pra + Max Christie 1+ 3pm,3,0.6668,0.5547,1.8,1.89,1.56,-0.1332,1.004,1.50-1.65
+PHX @ DAL,Ryan Dunn 5+ pr + Max Christie 1+ 3pm + Daniel Gafford 10+ pa,3,0.5807,0.4917,2.03,2.14,1.76,-0.1337,1.009,1.65-1.85
 MEM @ LAC,Brook Lopez 16+ pra + Kobe Sanders 5+ pa,2,0.645,0.4812,2.08,2.18,2.01,-0.0318,1.005,1.85-2.10
 MEM @ LAC,Brook Lopez 14+ pr + Kobe Sanders 5+ pa,2,0.6556,0.497,2.01,2.11,1.94,-0.0367,1.007,1.85-2.10
 MEM @ LAC,Brook Lopez 16+ pra + Jaylen Wells 5+ pa,2,0.6144,0.4619,2.16,2.27,2.08,-0.0375,1.002,1.85-2.10
