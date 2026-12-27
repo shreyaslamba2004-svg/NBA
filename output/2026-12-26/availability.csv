@@ -1,40 +1,40 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910192,CHI,905105555,Tobe Awaka,,,1.0,,,
-401910192,CHI,1641824,Matas Buzelis,,,1.0,,,
-401910192,CHI,1629651,Nic Claxton,,,1.0,,,
+401910192,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
+401910192,CHI,1629651,Nic Claxton,Starting,,1.0,,,1.0
 401910192,CHI,1628380,Zach Collins,,,1.0,,,
 401910192,CHI,1642855,Noa Essengue,Available,-,1.0,,,
-401910192,CHI,1630581,Josh Giddey,,,1.0,,,
+401910192,CHI,1630581,Josh Giddey,Starting,,1.0,,,1.0
 401910192,CHI,1641722,Jordan Hawkins,,,1.0,,,
 401910192,CHI,1627741,Buddy Hield,,,1.0,,,
 401910192,CHI,1630200,Tre Jones,,,1.0,,,
 401910192,CHI,1631159,Leonard Miller,,,1.0,,,
-401910192,CHI,1630171,Isaac Okoro,,,1.0,,,
+401910192,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
 401910192,CHI,1641809,Drew Peterson,,,1.0,,,
-401910192,CHI,1626181,Norman Powell,,,1.0,,,
+401910192,CHI,1626181,Norman Powell,Starting,,1.0,,,1.0
 401910192,CHI,904898010,Jaylin Sellers,,,1.0,,,
 401910192,CHI,1630188,Jalen Smith,Out,Injury/Illness-LeftCalfStrain,0.0,Smith (calf) has been ruled out for Saturday's game against the Pistons.,,
 401910192,CHI,904848625,Dailyn Swain,,,1.0,,,
 401910192,CHI,1630172,Patrick Williams,Out,,0.0,Williams (hamstring) has been ruled out for Saturday's game against Detroit.,,
 401910192,CHI,905095151,Caleb Wilson,Available,-,1.0,,,
-401910192,DET,1628381,John Collins,,,1.0,,,
+401910192,DET,1628381,John Collins,Starting,,1.0,,,1.0
 401910192,DET,1630595,Cade Cunningham,Out,,0.0,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,
 401910192,DET,1631105,Jalen Duren,Out,,0.0,Duren (hamstring) has been ruled out for Saturday's game against the Bulls,,
 401910192,DET,1629750,Javonte Green,,,1.0,,,
 401910192,DET,904397449,Elijah Harkless,Out,GLeague-Two-Way,0.0,,,
 401910192,DET,1641842,Ronald Holland II,,,1.0,,,
 401910192,DET,1628989,Kevin Huerter,,,1.0,,,
-401910192,DET,1642450,Daniss Jenkins,,,1.0,,,
-401910192,DET,1630198,Isaiah Joe,,,1.0,,,
+401910192,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
+401910192,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
 401910192,DET,905107818,Isaac Jones,Out,GLeague-Two-Way,0.0,,,
 401910192,DET,1642404,Chaz Lanier,,,1.0,,,
 401910192,DET,905258459,Ebuka Okorie,,,1.0,,,
 401910192,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,,,
 401910192,DET,1627752,Taurean Prince,Out,,0.0,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,
 401910192,DET,1630194,Paul Reed,,,1.0,,,
-401910192,DET,1629130,Duncan Robinson,,,1.0,,,
+401910192,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
 401910192,DET,1642449,Tolu Smith,,,1.0,,,
-401910192,DET,1641709,Ausar Thompson,,,1.0,,,
+401910192,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
 401910193,DAL,1630583,Santi Aldama,,,1.0,,,
 401910193,DAL,905148538,Tarik Biberovic,Available,Injury/Illness-RightHeelBursitis,1.0,,,
 401910193,DAL,1631108,Max Christie,,,1.0,,,
