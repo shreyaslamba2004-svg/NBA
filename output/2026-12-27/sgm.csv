@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-OKC @ HOU,Kevin Durant 21+ pts + HOU win,2,0.4269,0.4792,2.09,2.19,2.12,0.0155,1.043,2.10-2.50
-OKC @ HOU,Amen Thompson 15+ pts + HOU win,2,0.4707,0.4988,2.0,2.1,2.03,0.0123,1.048,1.85-2.10
-OKC @ HOU,Kevin Durant 9+ ra + HOU win,2,0.4702,0.4458,2.24,2.36,2.26,0.0065,1.015,2.10-2.50
-OKC @ HOU,Kevin Durant 29+ pra + HOU win,2,0.4799,0.4903,2.04,2.14,2.05,0.0033,1.037,1.85-2.10
-OKC @ HOU,Kenrich Williams 13+ pts + Marcus Smart 5+ pr,2,0.5613,0.4312,2.32,2.44,2.32,0.0014,1.001,2.10-2.50
-OKC @ HOU,Amen Thompson 25+ pra + HOU win,2,0.479,0.5012,2.0,2.1,1.98,-0.0063,1.037,1.85-2.10
-OKC @ HOU,Bennett Stirtz 3pm under 2.5 + Amen Thompson 10+ pa,2,0.6307,0.5139,1.95,2.04,1.81,-0.0677,1.0,1.65-1.85
-OKC @ HOU,HOU win + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.5258,0.5519,1.81,1.9,1.68,-0.0702,1.047,1.65-1.85
-OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra,3,0.5775,0.5901,1.69,1.78,1.57,-0.076,1.032,1.50-1.65
-OKC @ HOU,HOU win + Amen Thompson 10+ pts + Kevin Durant 20+ pr,3,0.5465,0.5777,1.73,1.82,1.6,-0.0781,1.041,1.50-1.65
-OKC @ HOU,HOU win + Marcus Smart 5+ pr + Kevin Durant 20+ pr,3,0.5624,0.5837,1.71,1.8,1.57,-0.0806,1.032,1.50-1.65
-OKC @ HOU,Marcus Smart 5+ pr + Amen Thompson 20+ pra + Kevin Durant 20+ pr,3,0.6267,0.4958,2.02,2.12,1.8,-0.1065,1.018,1.65-1.85
+OKC @ HOU,Fred VanVleet 12+ pts + HOU win,2,0.3736,0.4632,2.16,2.27,2.17,0.0055,1.05,2.10-2.50
+OKC @ HOU,Amen Thompson 18+ pa + HOU win,2,0.4697,0.5085,1.97,2.07,1.95,-0.01,1.044,1.85-2.10
+OKC @ HOU,Kevin Durant 9+ ra + HOU win,2,0.4538,0.4469,2.24,2.35,2.21,-0.0105,1.014,2.10-2.50
+OKC @ HOU,Aday Mara 16+ pts + Kenrich Williams 10+ pa,2,0.5087,0.4402,2.27,2.39,2.24,-0.0136,1.013,2.10-2.50
+OKC @ HOU,Alperen Sengun 7+ ast + HOU win,2,0.4588,0.471,2.12,2.23,2.09,-0.0153,1.033,1.85-2.10
+OKC @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4742,0.5,2.0,2.1,1.95,-0.023,1.023,1.85-2.10
+OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra,3,0.5576,0.5868,1.7,1.79,1.56,-0.0858,1.031,1.50-1.65
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Tari Eason 10+ pr,3,0.5246,0.5655,1.77,1.86,1.6,-0.0927,1.031,1.50-1.65
+OKC @ HOU,HOU win + Amen Thompson 20+ pra + Marcus Smart 5+ pa,3,0.5584,0.6011,1.66,1.75,1.51,-0.0933,1.03,1.50-1.65
+OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra + Tari Eason 10+ pr,4,0.4783,0.4762,2.1,2.2,1.85,-0.1202,1.044,1.65-1.85
+OKC @ HOU,HOU win + Marcus Smart 5+ pr + Amen Thompson 20+ pra + Alperen Sengun 4+ ast,4,0.515,0.5101,1.96,2.06,1.72,-0.1217,1.04,1.65-1.85
+OKC @ HOU,Marcus Smart 5+ pr + Amen Thompson 20+ pra + Tari Eason 10+ pr,3,0.626,0.5144,1.94,2.04,1.7,-0.1245,1.01,1.65-1.85
 WAS @ CLE,CLE win + AJ Dybantsa pr under 26.5,2,0.4764,0.414,2.42,2.54,2.38,-0.013,1.041,2.10-2.50
 WAS @ CLE,Jarrett Allen 24+ pra + CLE win,2,0.4799,0.4028,2.48,2.61,2.45,-0.015,1.024,2.10-2.50
 WAS @ CLE,Jarrett Allen 22+ pr + CLE win,2,0.4806,0.41,2.44,2.56,2.37,-0.0264,1.02,2.10-2.50
@@ -95,8 +95,18 @@ ATL @ SAS,Luke Kornet reb under 6.5 + Dyson Daniels 10+ pr,2,0.7599,0.5558,1.8,1
 ATL @ SAS,Devin Vassell 10+ pts + Luguentz Dort 10+ pa,2,0.7138,0.6078,1.65,1.73,1.51,-0.0831,0.999,1.50-1.65
 ATL @ SAS,Devin Vassell 10+ pts + Dyson Daniels 15+ pr,2,0.686,0.598,1.67,1.76,1.53,-0.0849,1.004,1.50-1.65
 ATL @ SAS,Luguentz Dort 10+ pa + Dyson Daniels 15+ pr,2,0.6731,0.5904,1.69,1.78,1.55,-0.087,1.004,1.50-1.65
-IND @ DEN,DEN win + game under 233.5,2,0.4016,0.3934,2.54,2.67,2.4,-0.0555,1.013,2.10-2.50
-IND @ DEN,DEN win + game over 233.5,2,0.3728,0.3834,2.61,2.74,2.39,-0.0835,0.987,2.10-2.50
+IND @ DEN,Kelly Oubre Jr. 18+ pr + Andrew Nembhard 20+ pra,2,0.6353,0.4219,2.37,2.49,2.4,0.0133,1.007,2.10-2.50
+IND @ DEN,Kelly Oubre Jr. 14+ pts + Andrew Nembhard 20+ pra,2,0.6117,0.4097,2.44,2.56,2.46,0.0094,1.007,2.10-2.50
+IND @ DEN,Kelly Oubre Jr. 18+ pr + Andrew Nembhard 6+ ast,2,0.6188,0.4392,2.28,2.39,2.25,-0.0109,1.005,2.10-2.50
+IND @ DEN,Derrick Jones Jr. pr under 16.5 + Andrew Nembhard 15+ pra,2,0.5742,0.4517,2.21,2.32,2.08,-0.0586,0.998,1.85-2.10
+IND @ DEN,Derrick Jones Jr. pr under 16.5 + Ivica Zubac 6+ reb,2,0.5431,0.4447,2.25,2.36,2.09,-0.071,0.998,1.85-2.10
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.637,0.6123,1.63,1.71,1.51,-0.0739,1.01,1.50-1.65
+IND @ DEN,DEN win + Kelly Oubre Jr. 1+ 3pm,2,0.6654,0.609,1.64,1.72,1.52,-0.0745,0.993,1.50-1.65
+IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6199,0.5887,1.7,1.78,1.56,-0.0808,0.999,1.50-1.65
+IND @ DEN,Andrew Nembhard 20+ pra + DEN win + Kelly Oubre Jr. 1+ 3pm,3,0.5803,0.4602,2.17,2.28,1.94,-0.1054,0.981,1.85-2.10
+IND @ DEN,DEN win + Kelly Oubre Jr. 1+ 3pm + Jamal Murray 2+ 3pm,3,0.5483,0.4807,2.08,2.18,1.84,-0.1137,1.005,1.65-1.85
+IND @ DEN,DEN win + Andrew Nembhard 15+ pra + Ivica Zubac 8+ reb,3,0.6038,0.5297,1.89,1.98,1.66,-0.1212,0.997,1.65-1.85
+IND @ DEN,DEN win + Andrew Nembhard 6+ ast + Jamal Murray 2+ 3pm,3,0.5422,0.4826,2.07,2.18,1.81,-0.1243,0.998,1.65-1.85
 MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4109,2.43,2.56,2.4,-0.0138,1.047,2.10-2.50
 MIN @ GSW,game over 229.5 + LaMelo Ball 20+ pr,2,0.4055,0.4193,2.39,2.5,2.34,-0.0197,1.054,2.10-2.50
 MIN @ GSW,MIN -1.5 + LaMelo Ball 15+ pts,2,0.3198,0.4122,2.43,2.55,2.37,-0.0243,1.042,2.10-2.50
