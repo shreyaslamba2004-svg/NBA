@@ -1,23 +1,23 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pr,2,0.6409,0.4508,2.22,2.33,2.3,0.0371,0.998,2.10-2.50
-PHI @ LAC,Joel Embiid 29+ pra + PHI win,2,0.4928,0.4101,2.44,2.56,2.5,0.0233,1.032,2.10-2.50
-PHI @ LAC,Max Strus 11+ pts + Brook Lopez 1+ 3pm,2,0.576,0.4233,2.36,2.48,2.42,0.0227,1.008,2.10-2.50
-PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pra,2,0.6688,0.4953,2.02,2.12,2.06,0.0213,1.0,1.85-2.10
-PHI @ LAC,Jaylen Brown pts under 22.5 + Kobe Sanders 5+ pa,2,0.6678,0.5065,1.97,2.07,2.0,0.0131,0.999,1.85-2.10
-PHI @ LAC,Jaylen Brown pts under 22.5 + Joel Embiid 15+ pr,2,0.6424,0.4849,2.06,2.17,2.09,0.0115,0.996,1.85-2.10
-PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 5+ pa,2,0.7339,0.5339,1.87,1.97,1.82,-0.0258,1.001,1.65-1.85
-PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr,2,0.8302,0.6269,1.6,1.67,1.53,-0.0422,1.002,1.50-1.65
-PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6318,0.5698,1.76,1.84,1.67,-0.047,0.991,1.65-1.85
-PHI @ LAC,PHI win + Max Strus 10+ pr,2,0.6859,0.6261,1.6,1.68,1.52,-0.0485,0.993,1.50-1.65
-PHI @ LAC,Kobe Sanders 1+ 3pm + Brook Lopez 1+ 3pm,2,0.7592,0.601,1.66,1.75,1.57,-0.0586,1.001,1.50-1.65
-PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr + Brook Lopez 1+ 3pm,3,0.7217,0.4994,2.0,2.1,1.85,-0.0783,1.004,1.65-1.85
+PHI @ LAC,Max Strus 11+ pts + Brook Lopez 1+ 3pm,2,0.576,0.4216,2.37,2.49,2.44,0.0292,1.008,2.10-2.50
+PHI @ LAC,Max Strus 19+ pra + Kobe Sanders 1+ 3pm,2,0.6438,0.4181,2.39,2.51,2.45,0.0262,1.007,2.10-2.50
+PHI @ LAC,Max Strus 11+ pts + Keaton Wagler 15+ pr,2,0.5518,0.411,2.43,2.55,2.49,0.0233,1.008,2.10-2.50
+PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pra,2,0.6688,0.4971,2.01,2.11,2.05,0.0201,1.0,1.85-2.10
+PHI @ LAC,Jaylen Brown pts under 22.5 + Kobe Sanders 5+ pa,2,0.6678,0.5068,1.97,2.07,2.0,0.0129,0.999,1.85-2.10
+PHI @ LAC,Max Strus 11+ pts + Kobe Sanders 5+ pa,2,0.6492,0.4911,2.04,2.14,2.06,0.0106,1.001,1.85-2.10
+PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6318,0.568,1.76,1.85,1.68,-0.0459,0.991,1.65-1.85
+PHI @ LAC,Kobe Sanders 1+ 3pm + Brook Lopez 1+ 3pm,2,0.7592,0.5967,1.68,1.76,1.58,-0.0563,1.001,1.50-1.65
+PHI @ LAC,Kobe Sanders 1+ 3pm + Keaton Wagler 15+ pr,2,0.7283,0.5825,1.72,1.8,1.61,-0.0605,1.002,1.50-1.65
+PHI @ LAC,PHI win + Brook Lopez 1+ 3pm,2,0.6276,0.598,1.67,1.76,1.57,-0.0631,0.992,1.50-1.65
+PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm + Joel Embiid 15+ pr,3,0.604,0.5113,1.96,2.05,1.79,-0.0869,0.996,1.65-1.85
+PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm + Max Strus 10+ pra,3,0.6224,0.5169,1.93,2.03,1.77,-0.0876,0.989,1.65-1.85
 MEM @ LAL,Quentin Grimes pts under 17.5 + Matisse Thybulle 5+ pr,2,0.5634,0.4305,2.32,2.44,2.26,-0.0257,0.997,2.10-2.50
-MEM @ LAL,Quentin Grimes pts under 17.5 + Ziaire Williams 5+ pr,2,0.5661,0.433,2.31,2.42,2.24,-0.0284,0.995,2.10-2.50
 MEM @ LAL,Quentin Grimes pts under 17.5 + Matisse Thybulle 1+ stl,2,0.5391,0.4201,2.38,2.5,2.31,-0.0285,1.001,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 17.5 + Ziaire Williams 5+ pr,2,0.5661,0.4339,2.3,2.42,2.24,-0.0289,0.995,2.10-2.50
 MEM @ LAL,Quentin Grimes pts under 17.5 + Jaylen Wells 5+ pra,2,0.6053,0.472,2.12,2.22,2.06,-0.0298,1.0,1.85-2.10
 MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 5+ pra,2,0.5418,0.4621,2.16,2.27,2.09,-0.0352,0.996,1.85-2.10
 MEM @ LAL,Cameron Boozer pts under 12.5 + Jaylen Wells 5+ pra,2,0.5583,0.4806,2.08,2.18,2.01,-0.0356,0.998,1.85-2.10
 MEM @ LAL,Isaiah Stewart reb under 4.5 + Jaylen Wells 5+ pra,2,0.6661,0.5214,1.92,2.01,1.81,-0.0551,0.998,1.65-1.85
-MEM @ LAL,Ziaire Williams 5+ pr + Jake LaRavia 10+ pra + Cameron Boozer 4+ reb,3,0.6292,0.5474,1.83,1.92,1.56,-0.1448,1.005,1.50-1.65
-MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Cameron Boozer 4+ reb,3,0.648,0.5586,1.79,1.88,1.53,-0.1453,1.001,1.50-1.65
-MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Jake LaRavia 10+ pra,3,0.6475,0.5578,1.79,1.88,1.53,-0.1458,1.0,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Jake LaRavia 10+ pra + Cameron Boozer 4+ reb,3,0.6292,0.5485,1.82,1.91,1.56,-0.1453,1.005,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Cameron Boozer 4+ reb,3,0.648,0.5597,1.79,1.88,1.53,-0.1458,1.001,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Jake LaRavia 10+ pra,3,0.6475,0.5589,1.79,1.88,1.53,-0.1463,1.0,1.50-1.65
