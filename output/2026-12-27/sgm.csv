@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + DEN win,2,0.4373,0.4317,2.32,2.43,2.43,0.0509,1.045,2.10-2.50
-IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3764,0.4074,2.45,2.58,2.49,0.0158,1.052,2.10-2.50
-IND @ DEN,Obi Toppin pts under 15.5 + DEN win,2,0.4444,0.4041,2.47,2.6,2.49,0.0077,1.039,2.10-2.50
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Jamal Murray 1+ 3pm,2,0.5282,0.487,2.05,2.16,2.01,-0.0204,1.001,1.85-2.10
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5135,0.4737,2.11,2.22,2.06,-0.0243,0.997,1.85-2.10
-IND @ DEN,Derrick Jones Jr. pts under 11.5 + Ivica Zubac 6+ reb,2,0.5518,0.4674,2.14,2.25,2.06,-0.0373,0.998,1.85-2.10
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6141,0.6031,1.66,1.74,1.53,-0.0756,1.004,1.50-1.65
-IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6296,0.5956,1.68,1.76,1.54,-0.081,0.986,1.50-1.65
-IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6081,0.6089,1.64,1.72,1.5,-0.085,0.999,1.50-1.65
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.5296,0.5023,1.99,2.09,1.73,-0.1314,0.999,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.5243,0.4987,2.01,2.11,1.74,-0.1323,0.999,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Obi Toppin 1+ 3pm,3,0.54,0.5102,1.96,2.06,1.7,-0.1329,0.996,1.65-1.85
 MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 20+ pra,2,0.5024,0.4268,2.34,2.46,2.37,0.0112,1.013,2.10-2.50
 MIN @ GSW,Ayo Dosunmu 18+ pts + Rudy Gobert 20+ pra,2,0.4838,0.4225,2.37,2.49,2.35,-0.0066,1.013,2.10-2.50
 MIN @ GSW,LaMelo Ball 20+ pts + Jaden McDaniels 4+ reb,2,0.521,0.4533,2.21,2.32,2.19,-0.0069,1.003,2.10-2.50
@@ -23,21 +11,23 @@ MIN @ GSW,Rudy Gobert 20+ pra + Jonathan Kuminga 4+ reb + LaMelo Ball 15+ pr,3,0
 MIN @ GSW,Jaden McDaniels 4+ reb + Jonathan Kuminga 4+ reb + Rudy Gobert 15+ pra,3,0.6962,0.5667,1.76,1.85,1.54,-0.1292,1.002,1.50-1.65
 MIN @ GSW,Jaden McDaniels 4+ reb + Jonathan Kuminga 4+ reb + LaMelo Ball 15+ pr,3,0.6784,0.5602,1.79,1.87,1.55,-0.1317,1.003,1.50-1.65
 MIN @ GSW,Jonathan Kuminga 4+ reb + Jaden McDaniels 15+ pr + LaMelo Ball 25+ pra,3,0.6622,0.5558,1.8,1.89,1.56,-0.1338,1.006,1.50-1.65
-PHI @ LAC,Max Strus 19+ pra + Kobe Sanders 1+ 3pm,2,0.5682,0.4021,2.49,2.61,2.45,-0.0138,1.005,2.10-2.50
-PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 1+ 3pm,2,0.59,0.4239,2.36,2.48,2.31,-0.0209,1.006,2.10-2.50
-PHI @ LAC,Kobe Sanders 10+ pts + Max Strus 15+ pra,2,0.5524,0.4057,2.47,2.59,2.41,-0.021,1.012,2.10-2.50
-PHI @ LAC,Max Strus 19+ pra + Kobe Sanders 5+ pa,2,0.6472,0.4961,2.02,2.12,1.93,-0.043,1.002,1.85-2.10
-PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pa,2,0.7496,0.5802,1.72,1.81,1.64,-0.0484,1.004,1.50-1.65
-PHI @ LAC,Kobe Sanders 10+ pts + Max Strus 1+ 3pm,2,0.5938,0.4673,2.14,2.25,2.03,-0.0507,1.005,1.85-2.10
-PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6111,0.5656,1.77,1.86,1.68,-0.0507,0.991,1.65-1.85
-PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 5+ pa,2,0.6713,0.5224,1.91,2.01,1.82,-0.0512,1.001,1.65-1.85
-PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr,2,0.7912,0.6167,1.62,1.7,1.54,-0.0518,1.003,1.50-1.65
-PHI @ LAC,PHI win + Max Strus 15+ pra,2,0.6013,0.5519,1.81,1.9,1.72,-0.0524,0.986,1.65-1.85
-PHI @ LAC,Kobe Sanders 13+ pr + Max Strus 1+ 3pm,2,0.6007,0.4706,2.12,2.23,2.01,-0.0541,1.005,1.85-2.10
-PHI @ LAC,PHI win + Max Strus 10+ pr,2,0.6556,0.6192,1.61,1.7,1.52,-0.0563,0.992,1.50-1.65
-MEM @ LAL,LAL win + Walker Kessler 10+ pa,2,0.4251,0.4558,2.19,2.3,2.39,0.0916,1.027,2.10-2.50
-MEM @ LAL,LAL win + Matisse Thybulle 5+ pr,2,0.4541,0.4832,2.07,2.17,2.23,0.0754,1.009,2.10-2.50
-MEM @ LAL,LAL win + Walker Kessler 15+ pr,2,0.457,0.4951,2.02,2.12,2.16,0.0716,1.011,2.10-2.50
-MEM @ LAL,Quentin Grimes pts under 20.5 + Ziaire Williams 5+ pr,2,0.6569,0.4657,2.15,2.25,2.1,-0.0228,0.995,1.85-2.10
-MEM @ LAL,Quentin Grimes pts under 20.5 + Walker Kessler 1+ blk,2,0.64,0.4689,2.13,2.24,2.08,-0.026,1.002,1.85-2.10
-MEM @ LAL,Quentin Grimes pts under 20.5 + Matisse Thybulle 5+ pr,2,0.6494,0.4645,2.15,2.26,2.09,-0.0284,0.992,1.85-2.10
+PHI @ LAC,Max Strus 19+ pra + Kobe Sanders 1+ 3pm,2,0.5682,0.4027,2.48,2.61,2.45,-0.0143,1.005,2.10-2.50
+PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 1+ 3pm,2,0.59,0.4224,2.37,2.49,2.32,-0.0196,1.006,2.10-2.50
+PHI @ LAC,Max Strus 14+ pa + Kobe Sanders 1+ 3pm,2,0.5655,0.4032,2.48,2.6,2.43,-0.0211,1.005,2.10-2.50
+PHI @ LAC,Brook Lopez 6+ ra + Max Strus 10+ pr,2,0.6409,0.4821,2.07,2.18,1.99,-0.0387,1.002,1.85-2.10
+PHI @ LAC,Max Strus 19+ pra + Kobe Sanders 5+ pa,2,0.6472,0.4948,2.02,2.12,1.94,-0.0422,1.002,1.85-2.10
+PHI @ LAC,Max Strus 11+ pts + Kobe Sanders 5+ pa,2,0.5992,0.4635,2.16,2.27,2.06,-0.0431,1.002,1.85-2.10
+PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 5+ pa,2,0.6713,0.5183,1.93,2.03,1.84,-0.0485,1.001,1.65-1.85
+PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6111,0.5665,1.77,1.85,1.67,-0.0512,0.991,1.65-1.85
+PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr,2,0.7912,0.6182,1.62,1.7,1.53,-0.0526,1.003,1.50-1.65
+PHI @ LAC,PHI win + Max Strus 10+ pr,2,0.6556,0.6198,1.61,1.69,1.52,-0.0565,0.992,1.50-1.65
+PHI @ LAC,Brook Lopez 6+ ra + Kobe Sanders 5+ pa,2,0.6826,0.5431,1.84,1.93,1.74,-0.0576,1.001,1.65-1.85
+PHI @ LAC,Kobe Sanders 1+ 3pm + Brook Lopez 1+ 3pm,2,0.734,0.5945,1.68,1.77,1.58,-0.0634,1.004,1.50-1.65
+MEM @ LAL,LAL win + Walker Kessler 10+ pa,2,0.4251,0.4588,2.18,2.29,2.37,0.0893,1.027,2.10-2.50
+MEM @ LAL,LAL win + Matisse Thybulle 5+ pr,2,0.4541,0.4838,2.07,2.17,2.22,0.075,1.009,2.10-2.50
+MEM @ LAL,LAL win + Walker Kessler 15+ pr,2,0.457,0.4963,2.01,2.12,2.16,0.0707,1.011,2.10-2.50
+MEM @ LAL,LAL win + Walker Kessler 6+ reb,2,0.4596,0.5047,1.98,2.08,2.09,0.0554,1.0,1.85-2.10
+MEM @ LAL,Quentin Grimes pts under 20.5 + Walker Kessler 1+ blk,2,0.64,0.4714,2.12,2.23,2.06,-0.0276,1.002,1.85-2.10
+MEM @ LAL,Quentin Grimes pts under 20.5 + Walker Kessler 6+ reb,2,0.6699,0.4945,2.02,2.12,1.97,-0.0281,1.002,1.85-2.10
+MEM @ LAL,Quentin Grimes pa under 25.5 + Walker Kessler 6+ reb,2,0.6873,0.5221,1.92,2.01,1.84,-0.0402,1.001,1.65-1.85
+MEM @ LAL,Cedric Coward ra under 11.5 + Walker Kessler 6+ reb,2,0.6048,0.5059,1.98,2.08,1.83,-0.0763,0.998,1.65-1.85
