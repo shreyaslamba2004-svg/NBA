@@ -1,6 +1,6 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910207,TOR,203937,Kyle Anderson,,,1.0,,,
-401910207,TOR,1630567,Scottie Barnes,Out,Injury/Illness-RightKneeStrain,0.0,"Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",,
+401910207,TOR,1630567,Scottie Barnes,Out,Injury/Illness-RightKneeStrain,0.0,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",,
 401910207,TOR,1629628,RJ Barrett,,,1.0,,,
 401910207,TOR,1642419,Jamison Battle,Questionable,Injury/Illness-LeftAnkleSprain,0.55,"Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",,
 401910207,TOR,904432586,Nate Bittle,Probable,,0.93,Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.,,
@@ -107,7 +107,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910210,DEN,1628963,Marvin Bagley III,,,1.0,,,
 401910210,DEN,1631128,Christian Braun,,,1.0,,,
 401910210,DEN,904698719,Trevon Brazile,Out,Brazile (thumb) is out for Sunday's game against the Pacers.,0.0,Brazile (thumb) is out for Sunday's game against the Pacers.,,
-401910210,DEN,201942,DeMar DeRozan,Out,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",0.0,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",,
+401910210,DEN,201942,DeMar DeRozan,Out,,0.0,,,
 401910210,DEN,904065813,Alpha Diallo,,,1.0,,,
 401910210,DEN,1627739,Kris Dunn,,,1.0,,,
 401910210,DEN,1629060,Rui Hachimura,Day-To-Day,"Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",0.7,"Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",,
