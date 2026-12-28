@@ -1,15 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIN @ GSW,LaMelo Ball 20+ pts + Trey Lyles 5+ pa,2,0.5532,0.4833,2.07,2.17,2.05,-0.0112,1.006,1.85-2.10
-MIN @ GSW,LaMelo Ball 20+ pts + Jonathan Kuminga 10+ pa,2,0.5661,0.4962,2.02,2.12,1.99,-0.0127,1.005,1.85-2.10
-MIN @ GSW,LaMelo Ball 20+ pts + Jaden McDaniels 4+ reb,2,0.521,0.4543,2.2,2.31,2.17,-0.0134,1.003,2.10-2.50
-MIN @ GSW,MIN win + LaMelo Ball 25+ pra,2,0.3722,0.4307,2.32,2.44,2.29,-0.0141,1.042,2.10-2.50
-MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 15+ pra,2,0.5756,0.5044,1.98,2.08,1.95,-0.0159,1.002,1.85-2.10
-MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 8+ reb,2,0.5188,0.4611,2.17,2.28,2.13,-0.0171,1.005,2.10-2.50
-MIN @ GSW,Jonathan Kuminga 8+ ra + LaMelo Ball 15+ pa,2,0.647,0.5195,1.93,2.02,1.81,-0.0601,1.002,1.65-1.85
-MIN @ GSW,Jaden McDaniels 4+ reb + Trey Lyles 5+ pa + LaMelo Ball 25+ pra,3,0.6898,0.5715,1.75,1.84,1.52,-0.1318,1.004,1.50-1.65
-MIN @ GSW,Jaden McDaniels 4+ reb + Trey Lyles 5+ pa + Jonathan Kuminga 4+ reb,3,0.6661,0.5485,1.82,1.91,1.58,-0.1327,1.001,1.50-1.65
-MIN @ GSW,Jaden McDaniels 4+ reb + Rudy Gobert 15+ pra + Jonathan Kuminga 4+ reb,3,0.6962,0.5749,1.74,1.83,1.51,-0.1331,1.002,1.50-1.65
-MIN @ GSW,Jaden McDaniels 4+ reb + Jonathan Kuminga 4+ reb + LaMelo Ball 25+ pra,3,0.6206,0.52,1.92,2.02,1.67,-0.1336,1.006,1.65-1.85
+MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 20+ pra,2,0.5372,0.4309,2.32,2.44,2.38,0.0269,1.015,2.10-2.50
+MIN @ GSW,Ayo Dosunmu 19+ pts + LaMelo Ball 20+ pr,2,0.4878,0.4082,2.45,2.57,2.47,0.0089,1.019,2.10-2.50
+MIN @ GSW,Ayo Dosunmu 19+ pts + LaMelo Ball 25+ pra,2,0.5179,0.4322,2.31,2.43,2.33,0.0086,1.018,2.10-2.50
+MIN @ GSW,LaMelo Ball 20+ pts + Trey Lyles 5+ pa,2,0.5954,0.492,2.03,2.13,2.05,0.0067,1.005,1.85-2.10
+MIN @ GSW,MIN win + Rudy Gobert 15+ pra,2,0.4057,0.4623,2.16,2.27,2.07,-0.0422,1.007,1.85-2.10
+MIN @ GSW,Jaden McDaniels 10+ ra + Trey Lyles 5+ pa,2,0.6091,0.4652,2.15,2.26,2.05,-0.0444,1.003,1.85-2.10
+MIN @ GSW,Rudy Gobert 20+ pra + LaMelo Ball 20+ pr + Ayo Dosunmu 20+ pra,3,0.626,0.4926,2.03,2.13,1.83,-0.101,1.023,1.65-1.85
+MIN @ GSW,Rudy Gobert 20+ pra + LaMelo Ball 25+ pra + Ayo Dosunmu 20+ pra,3,0.6638,0.521,1.92,2.02,1.72,-0.1022,1.02,1.65-1.85
+MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 15+ pts,3,0.6363,0.5024,1.99,2.09,1.78,-0.1045,1.02,1.65-1.85
+MIN @ GSW,Trey Lyles 5+ pa + Jaden McDaniels 4+ reb + LaMelo Ball 20+ pr,3,0.689,0.5482,1.82,1.92,1.61,-0.118,1.007,1.50-1.65
+MIN @ GSW,Trey Lyles 5+ pa + LaMelo Ball 20+ pr + Ayo Dosunmu 20+ pra,3,0.6925,0.5613,1.78,1.87,1.57,-0.1203,1.011,1.50-1.65
+MIN @ GSW,Trey Lyles 5+ pa + Jaden McDaniels 4+ reb + LaMelo Ball 25+ pra,3,0.7297,0.579,1.73,1.81,1.52,-0.1203,1.004,1.50-1.65
 PHI @ LAC,Joel Embiid 18+ pts + PHI win,2,0.4771,0.4261,2.35,2.46,2.41,0.0274,1.04,2.10-2.50
 PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pr,2,0.6076,0.4437,2.25,2.37,2.31,0.0243,0.999,2.10-2.50
 PHI @ LAC,Jaylen Brown pts under 22.5 + Brook Lopez 1+ 3pm,2,0.5616,0.4255,2.35,2.47,2.38,0.0137,1.001,2.10-2.50
@@ -22,12 +23,14 @@ PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6203,0.5659,1.77,1.86,1.67,-0.0522,0
 PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr,2,0.7941,0.6173,1.62,1.7,1.54,-0.0522,1.002,1.50-1.65
 PHI @ LAC,PHI win + Max Strus 10+ pr,2,0.6664,0.6189,1.62,1.7,1.53,-0.0561,0.991,1.50-1.65
 PHI @ LAC,Kobe Sanders 1+ 3pm + Joel Embiid 20+ pr,2,0.7181,0.568,1.76,1.85,1.65,-0.0604,0.999,1.65-1.85
-MEM @ LAL,Cameron Boozer pts under 12.5 + Ziaire Williams 5+ pr,2,0.595,0.4581,2.18,2.29,2.19,0.0047,1.0,2.10-2.50
-MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 5+ pr,2,0.5874,0.4532,2.21,2.32,2.21,0.0013,0.998,2.10-2.50
-MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 1+ stl,2,0.5643,0.4418,2.26,2.38,2.26,-0.0006,1.0,2.10-2.50
-MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 5+ pra,2,0.6127,0.477,2.1,2.2,2.09,-0.0021,0.997,1.85-2.10
-MEM @ LAL,Cameron Boozer pts under 12.5 + Jaylen Wells 5+ pra,2,0.6257,0.4935,2.03,2.13,2.01,-0.0074,0.996,1.85-2.10
-MEM @ LAL,Cameron Boozer pts under 12.5 + Walker Kessler 6+ reb,2,0.6152,0.49,2.04,2.14,2.02,-0.008,0.998,1.85-2.10
-MEM @ LAL,Isaiah Stewart reb under 4.5 + Jaylen Wells 5+ pra,2,0.66,0.5196,1.92,2.02,1.82,-0.056,1.0,1.65-1.85
-MEM @ LAL,Isaiah Stewart reb under 4.5 + Walker Kessler 6+ reb,2,0.6473,0.5146,1.94,2.04,1.83,-0.059,0.999,1.65-1.85
-MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Walker Kessler 8+ reb,3,0.6609,0.5668,1.76,1.85,1.52,-0.1412,1.004,1.50-1.65
+MEM @ LAL,Quentin Grimes pts under 18.5 + Matisse Thybulle 5+ pr,2,0.6094,0.436,2.29,2.41,2.24,-0.0229,0.998,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 18.5 + Matisse Thybulle 1+ stl,2,0.5832,0.4249,2.35,2.47,2.29,-0.025,1.001,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 18.5 + Jaylen Wells 5+ pra,2,0.6554,0.4777,2.09,2.2,2.04,-0.0253,1.001,1.85-2.10
+MEM @ LAL,Quentin Grimes pts under 18.5 + Matisse Thybulle 5+ pra,2,0.6358,0.4592,2.18,2.29,2.12,-0.0256,0.998,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 18.5 + Walker Kessler 6+ reb,2,0.6408,0.4726,2.12,2.22,2.05,-0.0294,1.001,1.85-2.10
+MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 5+ pra,2,0.5418,0.4614,2.17,2.28,2.09,-0.0348,0.996,1.85-2.10
+MEM @ LAL,Isaiah Stewart reb under 4.5 + Jaylen Wells 5+ pra,2,0.6661,0.5204,1.92,2.02,1.82,-0.0545,0.998,1.65-1.85
+MEM @ LAL,Isaiah Stewart reb under 4.5 + Walker Kessler 6+ reb,2,0.6534,0.5166,1.94,2.03,1.83,-0.0552,1.001,1.65-1.85
+MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Cameron Boozer 4+ reb,3,0.648,0.5571,1.79,1.88,1.54,-0.1445,1.001,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Walker Kessler 8+ reb,3,0.6534,0.5637,1.77,1.86,1.52,-0.1459,1.001,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Cameron Boozer 4+ reb + Walker Kessler 8+ reb,3,0.6327,0.5522,1.81,1.9,1.54,-0.1482,1.002,1.50-1.65
