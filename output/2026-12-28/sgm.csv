@@ -20,9 +20,9 @@ CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7195,0.5356,1.87,
 CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 4+ ast,2,0.7272,0.5501,1.82,1.91,1.78,-0.0193,1.002,1.65-1.85
 CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.7509,0.5618,1.78,1.87,1.75,-0.0194,0.998,1.65-1.85
 CLE @ BOS,Meleek Thomas 3pm under 1.5 + Peyton Watson 5+ pa,2,0.6537,0.5062,1.98,2.07,1.91,-0.0348,0.999,1.85-2.10
-CLE @ BOS,BOS win + Jayson Tatum 6+ reb,2,0.62,0.5823,1.72,1.8,1.58,-0.0794,1.003,1.50-1.65
 CLE @ BOS,BOS win + Jayson Tatum 2+ 3pm + Derrick White 1+ 3pm,3,0.615,0.5567,1.8,1.89,1.58,-0.1195,1.013,1.50-1.65
 CLE @ BOS,BOS win + Peyton Watson 5+ pa + Jayson Tatum 2+ 3pm,3,0.6249,0.5597,1.79,1.88,1.56,-0.1262,1.002,1.50-1.65
+CLE @ BOS,BOS win + James Harden 10+ pts + Jayson Tatum 2+ 3pm,3,0.5985,0.5334,1.87,1.97,1.64,-0.1263,1.0,1.50-1.65
 GSW @ PHX,Charles Bassey pr under 20.5 + PHX win,2,0.5009,0.4211,2.37,2.49,2.48,0.0452,1.023,2.10-2.50
 GSW @ PHX,Charles Bassey pts under 11.5 + PHX win,2,0.4839,0.4203,2.38,2.5,2.48,0.0432,1.037,2.10-2.50
 GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pr,2,0.6332,0.4354,2.3,2.41,2.32,0.0107,0.995,2.10-2.50
@@ -35,15 +35,15 @@ GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.6,0.6134,1.63,1.71,1.56,-0.0416,
 GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Jordan Goodwin 5+ pa,3,0.5806,0.5333,1.88,1.97,1.75,-0.0657,1.024,1.65-1.85
 GSW @ PHX,PHX win + Jordan Goodwin 5+ pa + Collin Gillespie 10+ pa,3,0.5589,0.5261,1.9,2.0,1.77,-0.0669,1.032,1.65-1.85
 GSW @ PHX,PHX win + Jordan Goodwin 5+ pa + Collin Gillespie 10+ pr,3,0.5414,0.5056,1.98,2.08,1.84,-0.068,1.028,1.65-1.85
-MIN @ DEN,game over 230.5 + Rudy Gobert 20+ pra,2,0.4378,0.4046,2.47,2.6,2.45,-0.0095,1.057,2.10-2.50
-MIN @ DEN,game over 230.5 + Cameron Johnson 10+ pr,2,0.4518,0.4204,2.38,2.5,2.3,-0.0319,1.036,2.10-2.50
-MIN @ DEN,Rudy Gobert blk under 1.5 + Christian Braun 3pm under 1.5,2,0.5396,0.4242,2.36,2.48,2.26,-0.0433,1.001,2.10-2.50
-MIN @ DEN,game over 230.5 + Jaden McDaniels 15+ pr,2,0.4818,0.4569,2.19,2.3,2.08,-0.0478,1.026,1.85-2.10
-MIN @ DEN,game over 230.5 + Jaden McDaniels 10+ pts,2,0.482,0.4573,2.19,2.3,2.07,-0.0513,1.022,1.85-2.10
-MIN @ DEN,game over 230.5 + LaMelo Ball 20+ pra,2,0.4931,0.4661,2.15,2.25,2.03,-0.053,1.019,1.85-2.10
-MIN @ DEN,DEN win + Cameron Johnson 10+ pr,2,0.5654,0.5324,1.88,1.97,1.77,-0.057,1.017,1.65-1.85
-MIN @ DEN,Rudy Gobert blk under 1.5 + Cameron Johnson 10+ pr,2,0.6375,0.5319,1.88,1.97,1.76,-0.0639,1.002,1.65-1.85
-MIN @ DEN,Rudy Gobert blk under 1.5 + Jaden McDaniels 15+ pra,2,0.7228,0.6122,1.63,1.71,1.52,-0.0708,1.0,1.50-1.65
-MIN @ DEN,Rudy Gobert blk under 1.5 + Jaden McDaniels 10+ pts,2,0.6887,0.5859,1.71,1.79,1.59,-0.0709,1.002,1.50-1.65
-MIN @ DEN,Rudy Gobert blk under 1.5 + Jaden McDaniels 15+ pr,2,0.6859,0.5832,1.71,1.8,1.59,-0.071,1.002,1.50-1.65
-MIN @ DEN,Christian Braun 3pm under 1.5 + Cameron Johnson 10+ pr,2,0.6126,0.5157,1.94,2.04,1.8,-0.0724,0.997,1.65-1.85
+MIN @ DEN,game over 230.5 + Rudy Gobert 20+ pra,2,0.4386,0.4043,2.47,2.6,2.45,-0.0075,1.059,2.10-2.50
+MIN @ DEN,game over 230.5 + Jaden McDaniels 20+ pra,2,0.4618,0.4397,2.27,2.39,2.2,-0.0344,1.043,2.10-2.50
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert blk under 1.5,2,0.564,0.432,2.32,2.43,2.23,-0.0355,0.999,2.10-2.50
+MIN @ DEN,game over 230.5 + Jaden McDaniels 15+ pr,2,0.4824,0.4554,2.2,2.31,2.09,-0.0489,1.024,1.85-2.10
+MIN @ DEN,game over 230.5 + Jaden McDaniels 10+ pts,2,0.4827,0.4565,2.19,2.3,2.07,-0.0536,1.02,1.85-2.10
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 20+ pra,2,0.6054,0.4926,2.03,2.13,1.91,-0.0603,0.996,1.85-2.10
+MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 2+ 3pm,2,0.6511,0.5367,1.86,1.96,1.75,-0.0629,0.998,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pr,2,0.6925,0.5771,1.73,1.82,1.62,-0.0634,1.002,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 10+ pts,2,0.6955,0.5806,1.72,1.81,1.61,-0.0647,1.001,1.50-1.65
+MIN @ DEN,DEN win + Cameron Johnson 10+ pr,2,0.5576,0.5197,1.92,2.02,1.8,-0.0662,1.015,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 20+ pra,2,0.6503,0.5466,1.83,1.92,1.71,-0.0673,1.0,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 6+ reb,2,0.7055,0.5917,1.69,1.77,1.58,-0.0676,0.999,1.50-1.65
