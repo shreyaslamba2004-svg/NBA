@@ -1,6 +1,6 @@
 # NBA model · Mon 28 Dec 2026 (US date)
 
-Updated **Mon 28 Dec, 06:33 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 28 Dec, 07:03 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -85,7 +85,7 @@ Out: Scottie Barnes (TOR), Trayce Jackson-Davis (TOR), Tyreke Key (TOR), Kawhi L
 | Collin Murray-Boyles | 91% | 28.8<br><sub>28,31,35,25,27</sub> | 14.2<br><sub>17,20,22,14,12</sub> | 14.5 · –<br><sub>o 47% · u 53%</sub> | 7.1<br><sub>7,8,11,6,9</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 2.8<br><sub>6,6,4,4,2</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.6<br><sub>1,0,1,1,1</sub> | 0.5<br><sub>o 50% · u 50%</sub> | 1.9 | 1.8 | 1.9 | 24.2 |
 | Allen Graves | 99% | 27.0<br><sub>27,30,24,29,29</sub> | 8.4<br><sub>12,4,2,3,9</sub> | 8.5 · –<br><sub>o 44% · u 56%</sub> | 5.9<br><sub>9,6,4,8,7</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 1.0<br><sub>1,1,0,1,0</sub> |  | 0.8<br><sub>1,0,0,0,1</sub> | 0.5<br><sub>o 64% · u 36%</sub> | 0.9 | 0.4 | 0.9 | 15.3 |
 | Jakob Poeltl | 98% | 26.6<br><sub>15,-,-,-,24</sub> | 12.4<br><sub>8,-,-,-,5</sub> | 10.5 · –<br><sub>o 52% · u 48%</sub> | 8.2<br><sub>5,-,-,-,9</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 2.0<br><sub>0,-,-,-,0</sub> |  | 0.0<br><sub>0,-,-,-,0</sub> |  | 0.9 | 1.3 | 1.5 | 22.7 |
-| Jamal Shead | 99% | 24.2<br><sub>31,27,33,23,17</sub> | 8.5<br><sub>4,11,8,14,0</sub> | 7.5 · –<br><sub>o 48% · u 52%</sub> | 2.0<br><sub>1,0,5,2,2</sub> |  | 5.8<br><sub>8,5,4,4,4</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 0.9<br><sub>0,1,0,1,0</sub> | 0.5<br><sub>o 62% · u 38%</sub> | 0.9 | 0.2 | 1.7 | 16.3 |
+| Jamal Shead | 99% | 24.2<br><sub>31,27,33,23,17</sub> | 8.5<br><sub>4,11,8,14,0</sub> | 7.5 · –<br><sub>o 48% · u 52%</sub> | 2.0<br><sub>1,0,5,2,2</sub> |  | 5.8<br><sub>8,5,4,4,4</sub> | 4.5<br><sub>o 57% · u 43%</sub> | 0.9<br><sub>0,1,0,1,0</sub> | 0.5<br><sub>o 62% · u 38%</sub> | 0.9 | 0.2 | 1.7 | 16.3 |
 | Alijah Martin | 96% | 15.8<br><sub>17,15,16,22,15</sub> | 5.7<br><sub>9,6,3,11,0</sub> |  | 2.5<br><sub>3,5,4,3,1</sub> |  | 0.9<br><sub>1,1,0,1,1</sub> |  | 0.6<br><sub>1,1,1,2,0</sub> |  | 0.6 | 0.2 | 0.9 | 9.2 |
 | Malachi Smith | 88% | 13.5<br><sub>8,6,4,15,11</sub> | 4.6<br><sub>0,0,0,3,4</sub> |  | 1.9<br><sub>1,0,0,2,0</sub> |  | 1.5<br><sub>0,0,0,4,1</sub> |  | 0.4<br><sub>0,0,0,1,0</sub> |  | 0.6 | 0.2 | 0.5 | 8.0 |
 | Nate Bittle | 84% | 10.9<br><sub>-,12,4,25,7</sub> | 4.3<br><sub>-,6,2,20,4</sub> |  | 2.2<br><sub>-,4,3,2,2</sub> |  | 0.6<br><sub>-,1,0,1,0</sub> |  | 0.5<br><sub>-,0,0,6,0</sub> |  | 0.3 | 0.8 | 0.6 | 7.1 |
