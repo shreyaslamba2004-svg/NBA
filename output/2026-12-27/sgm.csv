@@ -1,43 +1,40 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 IND @ DEN,Kelly Oubre Jr. pts under 17.5 + DEN win,2,0.4373,0.4317,2.32,2.43,2.43,0.0509,1.045,2.10-2.50
-IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3764,0.4074,2.45,2.58,2.49,0.0158,1.052,2.10-2.50
-IND @ DEN,Obi Toppin pts under 15.5 + DEN win,2,0.4444,0.4041,2.47,2.6,2.49,0.0077,1.039,2.10-2.50
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Jamal Murray 1+ 3pm,2,0.5282,0.4863,2.06,2.16,2.02,-0.02,1.001,1.85-2.10
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Andrew Nembhard 4+ ast,2,0.5318,0.4862,2.06,2.16,2.01,-0.0212,0.997,1.85-2.10
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5135,0.4726,2.12,2.22,2.07,-0.0237,0.997,1.85-2.10
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6141,0.6005,1.67,1.75,1.54,-0.0743,1.004,1.50-1.65
-IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6081,0.603,1.66,1.74,1.52,-0.0823,0.999,1.50-1.65
-IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6296,0.605,1.65,1.74,1.51,-0.0856,0.986,1.50-1.65
-IND @ DEN,DEN win + Andrew Nembhard 15+ pa + Jamal Murray 2+ 3pm,3,0.5718,0.5236,1.91,2.01,1.67,-0.1233,0.997,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Obi Toppin 1+ 3pm,3,0.54,0.5029,1.99,2.09,1.73,-0.129,0.996,1.65-1.85
-IND @ DEN,DEN win + Andrew Nembhard 15+ pa + Ivica Zubac 8+ reb,3,0.5659,0.5256,1.9,2.0,1.65,-0.1311,0.992,1.65-1.85
-MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4084,2.45,2.57,2.4,-0.0198,1.047,2.10-2.50
+IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3764,0.4055,2.47,2.59,2.49,0.0112,1.052,2.10-2.50
+IND @ DEN,Obi Toppin pts under 15.5 + DEN win,2,0.4444,0.4037,2.48,2.6,2.49,0.0066,1.039,2.10-2.50
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Jamal Murray 1+ 3pm,2,0.5282,0.4855,2.06,2.16,2.02,-0.0195,1.001,1.85-2.10
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5135,0.4717,2.12,2.23,2.07,-0.023,0.997,1.85-2.10
+IND @ DEN,Cameron Johnson pts under 13.5 + Jamal Murray 1+ 3pm,2,0.5221,0.459,2.18,2.29,2.07,-0.0503,0.996,1.85-2.10
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6141,0.6009,1.66,1.75,1.54,-0.0745,1.004,1.50-1.65
+IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6081,0.5989,1.67,1.75,1.54,-0.0804,0.999,1.50-1.65
+IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6296,0.6056,1.65,1.73,1.51,-0.086,0.986,1.50-1.65
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Obi Toppin 1+ 3pm,3,0.54,0.5033,1.99,2.09,1.73,-0.1292,0.996,1.65-1.85
+IND @ DEN,DEN win + Obi Toppin 1+ 3pm + Ivica Zubac 8+ reb,3,0.5366,0.5034,1.99,2.09,1.72,-0.1317,0.995,1.65-1.85
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.5243,0.4981,2.01,2.11,1.74,-0.1319,0.999,1.65-1.85
+MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4134,0.4109,2.43,2.56,2.4,-0.0138,1.047,2.10-2.50
 MIN @ GSW,MIN -1.5 + Rudy Gobert 20+ pra,2,0.3168,0.3953,2.53,2.66,2.48,-0.02,1.029,2.10-2.50
 MIN @ GSW,MIN -1.5 + LaMelo Ball 25+ pra,2,0.3318,0.4303,2.32,2.44,2.27,-0.0242,1.037,2.10-2.50
+MIN @ GSW,game over 229.5 + Jaden McDaniels 15+ pr,2,0.4521,0.4655,2.15,2.26,2.05,-0.0463,1.024,1.85-2.10
 MIN @ GSW,Rudy Gobert 25+ pra + LaMelo Ball 20+ pa,2,0.5605,0.4562,2.19,2.3,2.08,-0.0494,1.015,1.85-2.10
-MIN @ GSW,Jaden McDaniels 10+ ra + LaMelo Ball 25+ pra,2,0.5711,0.4522,2.21,2.32,2.1,-0.0509,1.005,1.85-2.10
-MIN @ GSW,game over 229.5 + Jaden McDaniels 15+ pr,2,0.4521,0.4627,2.16,2.27,2.05,-0.0521,1.024,1.85-2.10
+MIN @ GSW,game over 229.5 + Brandin Podziemski 15+ pra,2,0.4493,0.4661,2.15,2.25,2.04,-0.0505,1.022,1.85-2.10
 MIN @ GSW,Jaden McDaniels 6+ reb + Brandin Podziemski 10+ pa,2,0.6182,0.5239,1.91,2.0,1.77,-0.0752,1.001,1.65-1.85
 MIN @ GSW,Jaden McDaniels 6+ reb + Brandin Podziemski 15+ pra,2,0.6041,0.5131,1.95,2.05,1.8,-0.0762,1.001,1.65-1.85
 MIN @ GSW,Jaden McDaniels 6+ reb + Brandin Podziemski 10+ pa + LaMelo Ball 20+ pra,3,0.5969,0.4803,2.08,2.19,1.83,-0.1197,1.004,1.65-1.85
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Brook Lopez 10+ pts,2,0.5964,0.4161,2.4,2.52,2.36,-0.0196,0.997,2.10-2.50
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + PHI win,2,0.5752,0.5017,1.99,2.09,1.94,-0.0278,0.988,1.85-2.10
-PHI @ LAC,Brook Lopez 6+ ra + PHI win,2,0.4775,0.4257,2.35,2.47,2.27,-0.0317,0.99,2.10-2.50
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Brook Lopez 1+ 3pm,2,0.6896,0.5072,1.97,2.07,1.9,-0.0358,0.998,1.85-2.10
-PHI @ LAC,Brook Lopez 18+ pra + Max Strus 1+ 3pm,2,0.5926,0.4438,2.25,2.37,2.17,-0.0359,1.002,2.10-2.50
-PHI @ LAC,Brook Lopez 18+ pra + Aaron Gordon 10+ pr,2,0.6144,0.4712,2.12,2.23,2.03,-0.0414,1.004,1.85-2.10
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Max Strus 1+ 3pm,2,0.7507,0.5738,1.74,1.83,1.66,-0.0452,1.001,1.65-1.85
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Aaron Gordon 10+ pr,2,0.7762,0.6076,1.65,1.73,1.56,-0.0532,1.0,1.50-1.65
-PHI @ LAC,PHI win + VJ Edgecombe 10+ pts,2,0.5887,0.6196,1.61,1.69,1.53,-0.0545,1.024,1.50-1.65
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 1+ 3pm,2,0.6701,0.5221,1.92,2.01,1.81,-0.0555,0.996,1.65-1.85
-PHI @ LAC,Brook Lopez 6+ ra + Aaron Gordon 10+ pr,2,0.6448,0.516,1.94,2.03,1.83,-0.0563,1.002,1.65-1.85
-PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Keaton Wagler 10+ pr,2,0.7645,0.6053,1.65,1.73,1.56,-0.0581,0.998,1.50-1.65
-MEM @ LAL,LAL win + Walker Kessler 10+ pa,2,0.4251,0.4556,2.19,2.3,2.35,0.0703,1.027,2.10-2.50
-MEM @ LAL,LAL win + Walker Kessler 15+ pr,2,0.457,0.4945,2.02,2.12,2.12,0.0509,1.011,2.10-2.50
-MEM @ LAL,LAL win + Walker Kessler 6+ reb,2,0.4596,0.5051,1.98,2.08,2.05,0.0344,1.0,1.85-2.10
-MEM @ LAL,LAL win + Walker Kessler 1+ blk,2,0.4383,0.4795,2.09,2.19,2.16,0.034,0.998,2.10-2.50
-MEM @ LAL,Cameron Boozer pa under 15.5 + Walker Kessler 1+ blk,2,0.5561,0.453,2.21,2.32,2.06,-0.0676,0.999,1.85-2.10
-MEM @ LAL,Cameron Boozer pa under 15.5 + Walker Kessler 15+ pr,2,0.5701,0.4595,2.18,2.29,2.03,-0.068,0.996,1.85-2.10
-MEM @ LAL,Cameron Boozer pts under 12.5 + Walker Kessler 6+ reb,2,0.6064,0.5063,1.97,2.07,1.82,-0.0766,0.998,1.65-1.85
-MEM @ LAL,Cedric Coward ra under 11.5 + Walker Kessler 6+ reb,2,0.6048,0.5093,1.96,2.06,1.81,-0.0775,0.998,1.65-1.85
-MEM @ LAL,Cedric Coward reb under 7.5 + Walker Kessler 6+ reb,2,0.5787,0.5009,2.0,2.1,1.82,-0.0865,1.0,1.65-1.85
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Brook Lopez 4+ reb,2,0.5847,0.4023,2.49,2.61,2.46,-0.0113,0.999,2.10-2.50
+PHI @ LAC,Brook Lopez 6+ ra + PHI win,2,0.4775,0.4192,2.39,2.5,2.32,-0.0266,0.99,2.10-2.50
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Brook Lopez 10+ pts,2,0.5964,0.4271,2.34,2.46,2.27,-0.0287,0.997,2.10-2.50
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + PHI win,2,0.5752,0.5047,1.98,2.08,1.92,-0.0299,0.988,1.85-2.10
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Brook Lopez 1+ 3pm,2,0.6896,0.5123,1.95,2.05,1.88,-0.0392,0.998,1.85-2.10
+PHI @ LAC,Brook Lopez 6+ ra + Max Strus 1+ 3pm,2,0.6223,0.4796,2.08,2.19,1.99,-0.0458,1.001,1.85-2.10
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Max Strus 1+ 3pm,2,0.7507,0.5782,1.73,1.82,1.65,-0.0477,1.001,1.50-1.65
+PHI @ LAC,Brook Lopez 4+ reb + Max Strus 1+ 3pm,2,0.6522,0.5176,1.93,2.03,1.82,-0.0564,1.002,1.65-1.85
+PHI @ LAC,PHI win + Tyrese Maxey 4+ ast,2,0.5791,0.609,1.64,1.72,1.55,-0.0579,1.02,1.50-1.65
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + Aaron Gordon 10+ pts,2,0.6424,0.5115,1.96,2.05,1.84,-0.0589,0.999,1.65-1.85
+PHI @ LAC,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 1+ 3pm,2,0.6701,0.5284,1.89,1.99,1.78,-0.0593,0.996,1.65-1.85
+PHI @ LAC,PHI win + Jaylen Brown 1+ 3pm,2,0.5662,0.5824,1.72,1.8,1.61,-0.0605,1.011,1.50-1.65
+MEM @ LAL,LAL win + Walker Kessler 10+ pa,2,0.4251,0.4555,2.2,2.31,2.4,0.0919,1.027,2.10-2.50
+MEM @ LAL,LAL win + Walker Kessler 15+ pr,2,0.457,0.4942,2.02,2.12,2.17,0.072,1.011,2.10-2.50
+MEM @ LAL,LAL win + Walker Kessler 1+ blk,2,0.4383,0.4786,2.09,2.19,2.2,0.0552,0.998,2.10-2.50
+MEM @ LAL,Cameron Boozer pa under 15.5 + Walker Kessler 1+ blk,2,0.5561,0.4508,2.22,2.33,2.07,-0.066,0.999,1.85-2.10
+MEM @ LAL,Cameron Boozer pa under 15.5 + Walker Kessler 15+ pr,2,0.5701,0.4577,2.18,2.29,2.04,-0.0668,0.996,1.85-2.10
+MEM @ LAL,Cam Spencer pr under 19.5 + Walker Kessler 15+ pr,2,0.5556,0.4518,2.21,2.32,2.06,-0.0707,0.996,1.85-2.10
