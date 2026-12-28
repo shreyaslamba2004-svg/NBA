@@ -1,0 +1,5 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+CLE @ BOS,BOS win + game under 222.5,2,0.3393,0.3891,2.57,2.7,2.38,-0.0746,1.009,2.10-2.50
+CLE @ BOS,BOS win + game over 222.5,2,0.4072,0.386,2.59,2.72,2.36,-0.0898,0.992,2.10-2.50
+GSW @ PHX,PHX win + game under 218.5,2,0.2894,0.3835,2.61,2.74,2.4,-0.0811,1.002,2.10-2.50
+GSW @ PHX,PHX win + game over 218.5,2,0.3484,0.3822,2.62,2.75,2.4,-0.0842,0.998,2.10-2.50
