@@ -11,26 +11,25 @@ MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 15+ pts,3,0.63
 MIN @ GSW,Trey Lyles 5+ pa + Jaden McDaniels 4+ reb + LaMelo Ball 20+ pr,3,0.689,0.5482,1.82,1.92,1.61,-0.118,1.007,1.50-1.65
 MIN @ GSW,Trey Lyles 5+ pa + LaMelo Ball 20+ pr + Ayo Dosunmu 20+ pra,3,0.6925,0.5613,1.78,1.87,1.57,-0.1203,1.011,1.50-1.65
 MIN @ GSW,Trey Lyles 5+ pa + Jaden McDaniels 4+ reb + LaMelo Ball 25+ pra,3,0.7297,0.579,1.73,1.81,1.52,-0.1203,1.004,1.50-1.65
-PHI @ LAC,Joel Embiid 18+ pts + PHI win,2,0.4771,0.4261,2.35,2.46,2.41,0.0274,1.04,2.10-2.50
-PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pr,2,0.6076,0.4437,2.25,2.37,2.31,0.0243,0.999,2.10-2.50
-PHI @ LAC,Jaylen Brown pts under 22.5 + Brook Lopez 1+ 3pm,2,0.5616,0.4255,2.35,2.47,2.38,0.0137,1.001,2.10-2.50
-PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pra,2,0.6419,0.4913,2.04,2.14,2.05,0.0087,0.999,1.85-2.10
-PHI @ LAC,Jaylen Brown pts under 22.5 + Kobe Sanders 5+ pa,2,0.6495,0.5031,1.99,2.09,2.0,0.0067,1.001,1.85-2.10
-PHI @ LAC,Max Strus 11+ pts + Kobe Sanders 5+ pa,2,0.6095,0.4822,2.07,2.18,2.05,-0.0114,1.001,1.85-2.10
-PHI @ LAC,PHI win + Joel Embiid 20+ pr,2,0.618,0.5841,1.71,1.8,1.64,-0.0401,1.014,1.50-1.65
-PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 5+ pa,2,0.6816,0.5239,1.91,2.0,1.82,-0.0467,1.001,1.65-1.85
-PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6203,0.5659,1.77,1.86,1.67,-0.0522,0.989,1.65-1.85
-PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr,2,0.7941,0.6173,1.62,1.7,1.54,-0.0522,1.002,1.50-1.65
-PHI @ LAC,PHI win + Max Strus 10+ pr,2,0.6664,0.6189,1.62,1.7,1.53,-0.0561,0.991,1.50-1.65
-PHI @ LAC,Kobe Sanders 1+ 3pm + Joel Embiid 20+ pr,2,0.7181,0.568,1.76,1.85,1.65,-0.0604,0.999,1.65-1.85
-MEM @ LAL,Quentin Grimes pts under 18.5 + Matisse Thybulle 5+ pr,2,0.6094,0.436,2.29,2.41,2.24,-0.0229,0.998,2.10-2.50
-MEM @ LAL,Quentin Grimes pts under 18.5 + Matisse Thybulle 1+ stl,2,0.5832,0.4249,2.35,2.47,2.29,-0.025,1.001,2.10-2.50
-MEM @ LAL,Quentin Grimes pts under 18.5 + Jaylen Wells 5+ pra,2,0.6554,0.4777,2.09,2.2,2.04,-0.0253,1.001,1.85-2.10
-MEM @ LAL,Quentin Grimes pts under 18.5 + Matisse Thybulle 5+ pra,2,0.6358,0.4592,2.18,2.29,2.12,-0.0256,0.998,2.10-2.50
-MEM @ LAL,Quentin Grimes pts under 18.5 + Walker Kessler 6+ reb,2,0.6408,0.4726,2.12,2.22,2.05,-0.0294,1.001,1.85-2.10
-MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 5+ pra,2,0.5418,0.4614,2.17,2.28,2.09,-0.0348,0.996,1.85-2.10
-MEM @ LAL,Isaiah Stewart reb under 4.5 + Jaylen Wells 5+ pra,2,0.6661,0.5204,1.92,2.02,1.82,-0.0545,0.998,1.65-1.85
-MEM @ LAL,Isaiah Stewart reb under 4.5 + Walker Kessler 6+ reb,2,0.6534,0.5166,1.94,2.03,1.83,-0.0552,1.001,1.65-1.85
-MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Cameron Boozer 4+ reb,3,0.648,0.5571,1.79,1.88,1.54,-0.1445,1.001,1.50-1.65
-MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Walker Kessler 8+ reb,3,0.6534,0.5637,1.77,1.86,1.52,-0.1459,1.001,1.50-1.65
-MEM @ LAL,Ziaire Williams 5+ pr + Cameron Boozer 4+ reb + Walker Kessler 8+ reb,3,0.6327,0.5522,1.81,1.9,1.54,-0.1482,1.002,1.50-1.65
+PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pr,2,0.6409,0.4508,2.22,2.33,2.3,0.0371,0.998,2.10-2.50
+PHI @ LAC,Joel Embiid 29+ pra + PHI win,2,0.4928,0.4101,2.44,2.56,2.5,0.0233,1.032,2.10-2.50
+PHI @ LAC,Max Strus 11+ pts + Brook Lopez 1+ 3pm,2,0.576,0.4233,2.36,2.48,2.42,0.0227,1.008,2.10-2.50
+PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pra,2,0.6688,0.4953,2.02,2.12,2.06,0.0213,1.0,1.85-2.10
+PHI @ LAC,Jaylen Brown pts under 22.5 + Kobe Sanders 5+ pa,2,0.6678,0.5065,1.97,2.07,2.0,0.0131,0.999,1.85-2.10
+PHI @ LAC,Jaylen Brown pts under 22.5 + Joel Embiid 15+ pr,2,0.6424,0.4849,2.06,2.17,2.09,0.0115,0.996,1.85-2.10
+PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 5+ pa,2,0.7339,0.5339,1.87,1.97,1.82,-0.0258,1.001,1.65-1.85
+PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr,2,0.8302,0.6269,1.6,1.67,1.53,-0.0422,1.002,1.50-1.65
+PHI @ LAC,PHI win + Kobe Sanders 1+ 3pm,2,0.6318,0.5698,1.76,1.84,1.67,-0.047,0.991,1.65-1.85
+PHI @ LAC,PHI win + Max Strus 10+ pr,2,0.6859,0.6261,1.6,1.68,1.52,-0.0485,0.993,1.50-1.65
+PHI @ LAC,Kobe Sanders 1+ 3pm + Brook Lopez 1+ 3pm,2,0.7592,0.601,1.66,1.75,1.57,-0.0586,1.001,1.50-1.65
+PHI @ LAC,Kobe Sanders 1+ 3pm + Max Strus 10+ pr + Brook Lopez 1+ 3pm,3,0.7217,0.4994,2.0,2.1,1.85,-0.0783,1.004,1.65-1.85
+MEM @ LAL,Quentin Grimes pts under 17.5 + Matisse Thybulle 5+ pr,2,0.5634,0.4305,2.32,2.44,2.26,-0.0257,0.997,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 17.5 + Ziaire Williams 5+ pr,2,0.5661,0.433,2.31,2.42,2.24,-0.0284,0.995,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 17.5 + Matisse Thybulle 1+ stl,2,0.5391,0.4201,2.38,2.5,2.31,-0.0285,1.001,2.10-2.50
+MEM @ LAL,Quentin Grimes pts under 17.5 + Jaylen Wells 5+ pra,2,0.6053,0.472,2.12,2.22,2.06,-0.0298,1.0,1.85-2.10
+MEM @ LAL,Cameron Boozer pts under 12.5 + Matisse Thybulle 5+ pra,2,0.5418,0.4621,2.16,2.27,2.09,-0.0352,0.996,1.85-2.10
+MEM @ LAL,Cameron Boozer pts under 12.5 + Jaylen Wells 5+ pra,2,0.5583,0.4806,2.08,2.18,2.01,-0.0356,0.998,1.85-2.10
+MEM @ LAL,Isaiah Stewart reb under 4.5 + Jaylen Wells 5+ pra,2,0.6661,0.5214,1.92,2.01,1.81,-0.0551,0.998,1.65-1.85
+MEM @ LAL,Ziaire Williams 5+ pr + Jake LaRavia 10+ pra + Cameron Boozer 4+ reb,3,0.6292,0.5474,1.83,1.92,1.56,-0.1448,1.005,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Cameron Boozer 4+ reb,3,0.648,0.5586,1.79,1.88,1.53,-0.1453,1.001,1.50-1.65
+MEM @ LAL,Ziaire Williams 5+ pr + Matisse Thybulle 1+ stl + Jake LaRavia 10+ pra,3,0.6475,0.5578,1.79,1.88,1.53,-0.1458,1.0,1.50-1.65
