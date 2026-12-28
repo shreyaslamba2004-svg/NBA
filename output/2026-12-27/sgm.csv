@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-POR @ DET,Toumani Camara pts under 13.5 + Duncan Robinson 10+ pa,2,0.5272,0.4458,2.24,2.36,2.21,-0.0165,0.997,2.10-2.50
-POR @ DET,Deni Avdija pts under 22.5 + Duncan Robinson 10+ pa,2,0.5352,0.4394,2.28,2.39,2.24,-0.0169,0.998,2.10-2.50
-POR @ DET,Deni Avdija pts under 22.5 + Duncan Robinson 10+ pra,2,0.565,0.4722,2.12,2.22,2.07,-0.0203,1.0,1.85-2.10
-POR @ DET,Toumani Camara pts under 13.5 + Duncan Robinson 10+ pra,2,0.556,0.4786,2.09,2.19,2.05,-0.0211,0.998,1.85-2.10
-POR @ DET,Toumani Camara pts under 13.5 + Ausar Thompson 10+ pr,2,0.5601,0.4872,2.05,2.16,2.0,-0.0237,0.999,1.85-2.10
-POR @ DET,Kevin Huerter 11+ pts + Duncan Robinson 10+ pa,2,0.478,0.4196,2.38,2.5,2.32,-0.028,1.01,2.10-2.50
-POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pa,2,0.6602,0.5156,1.94,2.04,1.83,-0.0578,0.996,1.65-1.85
-POR @ DET,Isaiah Joe ra under 6.5 + Duncan Robinson 10+ pra,2,0.656,0.5181,1.93,2.03,1.82,-0.0581,0.998,1.65-1.85
-POR @ DET,Isaiah Joe ra under 6.5 + Daniss Jenkins 10+ pr,2,0.651,0.5194,1.93,2.02,1.81,-0.0611,0.998,1.65-1.85
-POR @ DET,Ausar Thompson 15+ pr + Paul Reed 6+ reb,2,0.6276,0.5786,1.73,1.81,1.55,-0.1035,1.002,1.50-1.65
-POR @ DET,Duncan Robinson 10+ pra + Ausar Thompson 15+ pr + Paul Reed 6+ reb,3,0.6002,0.5258,1.9,2.0,1.62,-0.1465,1.005,1.50-1.65
-POR @ DET,Ausar Thompson 15+ pr + Daniss Jenkins 10+ pr + Paul Reed 6+ reb,3,0.5952,0.5267,1.9,1.99,1.61,-0.1498,1.004,1.50-1.65
-ATL @ SAS,Carter Bryant 7+ pts + Devin Vassell 10+ pts,2,0.5062,0.4011,2.49,2.62,2.49,-0.0005,1.01,2.10-2.50
-ATL @ SAS,Kingston Flemings pts under 12.5 + Carter Bryant 5+ pr,2,0.4864,0.4479,2.23,2.34,2.23,-0.0013,0.998,2.10-2.50
-ATL @ SAS,Kingston Flemings pts under 12.5 + Devin Vassell 10+ pts,2,0.4368,0.4044,2.47,2.6,2.47,-0.0021,0.999,2.10-2.50
-ATL @ SAS,Kingston Flemings pts under 12.5 + Devin Vassell 10+ pr,2,0.493,0.4722,2.12,2.22,2.09,-0.0127,1.0,1.85-2.10
-ATL @ SAS,Kingston Flemings pts under 12.5 + Dyson Daniels 10+ pr,2,0.4939,0.4792,2.09,2.19,2.05,-0.0187,0.997,1.85-2.10
-ATL @ SAS,Kingston Flemings pts under 12.5 + Stephon Castle 4+ ast,2,0.4794,0.4682,2.14,2.24,2.1,-0.0189,0.999,1.85-2.10
-ATL @ SAS,Carter Bryant 5+ pr + Devin Vassell 10+ pts + Julian Champagnie 10+ pa,3,0.6864,0.5339,1.87,1.97,1.67,-0.111,1.008,1.65-1.85
-ATL @ SAS,Devin Vassell 10+ pts + Onyeka Okongwu 15+ pr + Julian Champagnie 10+ pa,3,0.6782,0.5413,1.85,1.94,1.63,-0.1182,1.008,1.50-1.65
-ATL @ SAS,Devin Vassell 10+ pts + Julian Champagnie 10+ pa + Stephon Castle 4+ ast,3,0.676,0.5577,1.79,1.88,1.56,-0.1275,1.008,1.50-1.65
-ATL @ SAS,Onyeka Okongwu 15+ pr + Julian Champagnie 10+ pa + Dyson Daniels 15+ pr,3,0.6372,0.5327,1.88,1.97,1.63,-0.1303,1.009,1.50-1.65
-ATL @ SAS,Devin Vassell 15+ pra + Julian Champagnie 10+ pa + Dyson Daniels 15+ pr,3,0.6152,0.5161,1.94,2.03,1.68,-0.1334,1.006,1.65-1.85
-ATL @ SAS,Carter Bryant 5+ pr + Devin Vassell 10+ pts + Onyeka Okongwu 15+ pr + Julian Champagnie 10+ pa,4,0.6468,0.4691,2.13,2.24,1.82,-0.1479,1.012,1.65-1.85
+POR @ DET,Kevin Huerter 11+ pts + Duncan Robinson 10+ pa,2,0.5093,0.4252,2.35,2.47,2.32,-0.015,1.007,2.10-2.50
+POR @ DET,Kevin Huerter 11+ pts + Daniss Jenkins 10+ pr,2,0.5363,0.4573,2.19,2.3,2.14,-0.0235,1.005,2.10-2.50
+POR @ DET,Kevin Huerter 11+ pts + Daniss Jenkins 15+ pra,2,0.5216,0.4473,2.24,2.35,2.18,-0.0236,1.007,2.10-2.50
+POR @ DET,Duncan Robinson 14+ pts + Daniss Jenkins 15+ pra,2,0.5452,0.4643,2.15,2.26,2.08,-0.0346,1.008,1.85-2.10
+POR @ DET,Toumani Camara pts under 13.5 + Duncan Robinson 10+ pra,2,0.5192,0.4714,2.12,2.23,2.05,-0.0358,1.0,1.85-2.10
+POR @ DET,Scoot Henderson 12+ pts + Duncan Robinson 10+ pra,2,0.5364,0.46,2.17,2.28,2.1,-0.0361,1.002,1.85-2.10
+POR @ DET,Isaiah Joe ra under 6.5 + Daniss Jenkins 10+ pr,2,0.6616,0.5221,1.92,2.01,1.81,-0.0562,0.999,1.65-1.85
+POR @ DET,Isaiah Joe ra under 6.5 + Duncan Robinson 10+ pra,2,0.6604,0.519,1.93,2.02,1.82,-0.0565,0.998,1.65-1.85
+POR @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pa,2,0.66,0.5153,1.94,2.04,1.83,-0.0583,0.995,1.65-1.85
+POR @ DET,Duncan Robinson 10+ pa + Scoot Henderson 1+ 3pm + Ausar Thompson 1+ stl,3,0.6357,0.554,1.81,1.9,1.54,-0.1458,1.004,1.50-1.65
+POR @ DET,Duncan Robinson 10+ pra + Ausar Thompson 15+ pr + Scoot Henderson 1+ 3pm,3,0.6314,0.5485,1.82,1.91,1.55,-0.1476,1.001,1.50-1.65
+POR @ DET,Ausar Thompson 15+ pr + Daniss Jenkins 10+ pr + Scoot Henderson 1+ 3pm,3,0.6312,0.5507,1.82,1.91,1.55,-0.1491,1.0,1.50-1.65
+ATL @ SAS,Luke Kornet ra under 8.5 + Carter Bryant 5+ pr,2,0.7605,0.4778,2.09,2.2,2.17,0.0353,0.999,2.10-2.50
+ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pts,2,0.6828,0.4301,2.32,2.44,2.4,0.0312,0.996,2.10-2.50
+ATL @ SAS,Luke Kornet ra under 8.5 + Onyeka Okongwu 15+ pr,2,0.7494,0.4844,2.06,2.17,2.12,0.0269,1.001,2.10-2.50
+ATL @ SAS,Luke Kornet ra under 8.5 + Devin Vassell 10+ pr,2,0.7684,0.5031,1.99,2.09,2.03,0.0222,1.0,1.85-2.10
+ATL @ SAS,Luke Kornet ra under 8.5 + Dyson Daniels 10+ pr,2,0.7722,0.5119,1.95,2.05,1.99,0.0186,1.0,1.85-2.10
+ATL @ SAS,Luke Kornet reb under 6.5 + Carter Bryant 5+ pr,2,0.746,0.487,2.05,2.16,2.08,0.015,0.999,1.85-2.10
+ATL @ SAS,Julian Champagnie 10+ pa + Stephon Castle 15+ pts,2,0.6746,0.6047,1.65,1.74,1.5,-0.092,1.006,1.50-1.65
+ATL @ SAS,Dyson Daniels 15+ pr + Stephon Castle 15+ pts,2,0.6382,0.5844,1.71,1.8,1.53,-0.1037,0.999,1.50-1.65
+ATL @ SAS,Carter Bryant 5+ pr + Devin Vassell 10+ pts + Julian Champagnie 10+ pa,3,0.6962,0.5352,1.87,1.96,1.67,-0.1088,1.006,1.65-1.85
+ATL @ SAS,Carter Bryant 5+ pr + Devin Vassell 10+ pts + Stephon Castle 15+ pts,3,0.6574,0.5183,1.93,2.03,1.71,-0.1158,1.006,1.65-1.85
+ATL @ SAS,Devin Vassell 10+ pts + Onyeka Okongwu 15+ pr + Julian Champagnie 10+ pa,3,0.6845,0.5414,1.85,1.94,1.63,-0.118,1.005,1.50-1.65
+ATL @ SAS,Devin Vassell 10+ pts + Onyeka Okongwu 15+ pr + Stephon Castle 15+ pts,3,0.6474,0.5251,1.9,2.0,1.67,-0.1235,1.007,1.65-1.85
 IND @ DEN,Obi Toppin pts under 16.5 + DEN win,2,0.4798,0.4134,2.42,2.54,2.41,-0.0028,1.036,2.10-2.50
 IND @ DEN,Obi Toppin pa under 18.5 + DEN win,2,0.4648,0.4122,2.43,2.55,2.4,-0.0102,1.039,2.10-2.50
 IND @ DEN,Obi Toppin pr under 22.5 + DEN win,2,0.5062,0.4397,2.27,2.39,2.24,-0.0133,1.028,2.10-2.50
