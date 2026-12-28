@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.5816,0.4381,2.28,2.4,2.23,-0.0239,1.0,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Ja'Kobe Walter 10+ pr,2,0.5638,0.4274,2.34,2.46,2.27,-0.0287,0.997,2.10-2.50
 NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 10+ pra,2,0.5467,0.4153,2.41,2.53,2.34,-0.0293,0.997,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Jakob Poeltl 15+ pra,2,0.5386,0.4036,2.48,2.6,2.4,-0.0296,0.992,2.10-2.50
 NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.6074,0.4628,2.16,2.27,2.1,-0.0303,0.999,1.85-2.10
 NOP @ TOR,Jalen Green pa under 17.5 + Jakob Poeltl 4+ reb,2,0.5976,0.4617,2.17,2.27,2.1,-0.0311,1.002,1.85-2.10
-NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 4+ ast,2,0.5979,0.4647,2.15,2.26,2.07,-0.0359,0.999,1.85-2.10
-NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.6781,0.5448,1.84,1.93,1.75,-0.0487,1.001,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6737,0.5418,1.85,1.94,1.75,-0.0499,1.0,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6797,0.5493,1.82,1.91,1.73,-0.0517,1.0,1.65-1.85
-NOP @ TOR,Derik Queen ast under 2.5 + Immanuel Quickley 1+ 3pm,2,0.6687,0.5656,1.77,1.86,1.65,-0.0683,1.002,1.50-1.65
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 15+ pra,2,0.6159,0.4744,2.11,2.21,2.03,-0.0349,0.999,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.6781,0.5385,1.86,1.95,1.78,-0.0438,1.001,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6737,0.5356,1.87,1.96,1.78,-0.0451,1.0,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6797,0.543,1.84,1.93,1.76,-0.0468,1.0,1.65-1.85
 NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra,2,0.6884,0.6102,1.64,1.72,1.5,-0.0837,1.005,1.50-1.65
 NOP @ TOR,Jakob Poeltl 15+ pra + Saddiq Bey 10+ pr,2,0.6819,0.6064,1.65,1.73,1.5,-0.0882,1.001,1.50-1.65
+NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra + Ja'Kobe Walter 1+ 3pm,3,0.6233,0.5333,1.88,1.97,1.64,-0.1278,1.011,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6616,0.4918,2.03,2.13,2.09,0.0297,1.017,1.85-2.10
 CLE @ BOS,Sam Merrill pr under 12.5 + BOS win,2,0.5464,0.4182,2.39,2.51,2.45,0.0243,1.026,2.10-2.50
 CLE @ BOS,Sam Merrill pra under 14.5 + BOS win,2,0.5375,0.4159,2.4,2.52,2.46,0.0233,1.031,2.10-2.50
