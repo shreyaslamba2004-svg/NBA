@@ -11,12 +11,12 @@ IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6192,0.5915,1.69,1.78,1.55,-0.084
 IND @ DEN,DEN win + Obi Toppin 1+ 3pm + Jamal Murray 2+ 3pm,3,0.5686,0.5179,1.93,2.03,1.72,-0.1118,1.008,1.65-1.85
 IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Ivica Zubac 8+ reb,3,0.501,0.4759,2.1,2.21,1.85,-0.1208,1.011,1.65-1.85
 IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.531,0.5019,1.99,2.09,1.74,-0.1253,1.005,1.65-1.85
-MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4165,0.4142,2.41,2.54,2.39,-0.0103,1.051,2.10-2.50
-MIN @ GSW,MIN win + LaMelo Ball 20+ pr,2,0.3398,0.4099,2.44,2.56,2.41,-0.0137,1.041,2.10-2.50
-MIN @ GSW,MIN win + LaMelo Ball 15+ pts,2,0.3447,0.4169,2.4,2.52,2.36,-0.0165,1.039,2.10-2.50
+MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 20+ pra,2,0.5423,0.4415,2.26,2.38,2.3,0.0166,1.012,2.10-2.50
+MIN @ GSW,Ayo Dosunmu 19+ pts + Rudy Gobert 20+ pra,2,0.5079,0.4057,2.46,2.59,2.49,0.0113,1.014,2.10-2.50
+MIN @ GSW,Ayo Dosunmu 19+ pts + LaMelo Ball 20+ pr,2,0.4975,0.4076,2.45,2.58,2.47,0.0048,1.016,2.10-2.50
+MIN @ GSW,LaMelo Ball 20+ pts + Jaden McDaniels 15+ pr,2,0.5994,0.5043,1.98,2.08,1.98,-0.0026,1.003,1.85-2.10
 MIN @ GSW,MIN win + Jaden McDaniels 15+ pr,2,0.3791,0.4607,2.17,2.28,2.09,-0.0373,1.019,1.85-2.10
-MIN @ GSW,game over 229.5 + Jaden McDaniels 15+ pr,2,0.452,0.4645,2.15,2.26,2.05,-0.0467,1.023,1.85-2.10
-MIN @ GSW,Rudy Gobert 25+ pra + Jaden McDaniels 15+ pr,2,0.5956,0.4801,2.08,2.19,1.98,-0.0507,1.011,1.85-2.10
+MIN @ GSW,Rudy Gobert 11+ pts + Jaden McDaniels 15+ pr,2,0.5711,0.4778,2.09,2.2,2.0,-0.0438,1.009,1.85-2.10
 MIN @ GSW,Rudy Gobert 20+ pra + LaMelo Ball 20+ pr + Jaden McDaniels 4+ reb,3,0.6228,0.4967,2.01,2.11,1.78,-0.1159,1.01,1.65-1.85
 MIN @ GSW,Rudy Gobert 20+ pra + Jaden McDaniels 4+ reb + LaMelo Ball 15+ pts,3,0.6333,0.5065,1.97,2.07,1.74,-0.1162,1.011,1.65-1.85
 PHI @ LAC,Brook Lopez 19+ pra + Kobe Sanders 1+ 3pm,2,0.5344,0.399,2.51,2.63,2.43,-0.0294,1.011,2.10-2.50

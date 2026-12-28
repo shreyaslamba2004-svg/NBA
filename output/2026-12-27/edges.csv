@@ -16,6 +16,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910205,PHI @ LAC,prop_reb,over,Yanic Konan Niederhauser,905108024.0,8.5,draftkings,610.0,7.1,0.2836,3.53,0.1316,0.1316,0.152,,1.0139,0.166,0.1785,0.0073,True,False,False,,,
 401910203,IND @ DEN,prop_ast,over,Obi Toppin,1630167.0,4.5,draftkings,1460.0,15.6,0.1282,7.8,0.0599,0.0599,0.0683,,0.9999,0.0753,0.1753,0.003,False,False,False,,,
 401910203,IND @ DEN,prop_ast,over,T.J. McConnell,204456.0,6.5,draftkings,256.0,3.56,0.5484,1.82,0.2625,0.2625,0.2859,,0.9525,0.3271,0.1646,0.0161,True,False,False,,,
+401910204,MIN @ GSW,prop_pts,under,Cody Williams,904895758.0,3.5,tab,100.0,2.0,0.9621,1.04,0.4669,0.4669,0.4952,7.08,0.9242,0.5788,0.1577,0.0394,True,False,True,,,
 401910203,IND @ DEN,prop_reb,over,T.J. McConnell,204456.0,6.5,draftkings,2600.0,27.0,0.0707,14.14,0.0346,0.0346,0.0361,,0.9099,0.0428,0.155,0.0015,False,False,False,,,
 401910203,IND @ DEN,prop_ast,over,Kelly Oubre Jr.,1626162.0,3.5,draftkings,1440.0,15.4,0.1226,8.15,0.0607,0.0607,0.062,,0.8888,0.0747,0.1502,0.0026,False,True,False,,,
 401910203,IND @ DEN,prop_ast,over,Obi Toppin,1630167.0,3.5,draftkings,630.0,7.3,0.2541,3.94,0.128,0.128,0.1261,,0.8549,0.1565,0.1426,0.0057,False,True,False,,,
@@ -64,6 +65,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910203,IND @ DEN,prop_ast,over,Kelly Oubre Jr.,1626162.0,1.5,draftkings,168.0,2.68,0.543,1.84,0.3487,0.3481,0.1949,,0.4552,0.3921,0.0509,0.0076,True,True,True,,,
 401910204,MIN @ GSW,prop_ast,over,Ayo Dosunmu,1630245.0,7.5,draftkings,920.0,10.2,0.1415,7.07,0.0916,0.0916,0.0499,,0.4435,0.1029,0.0496,0.0013,False,True,False,Jonathan Kuminga,0.1725,0.1121
 401910203,IND @ DEN,prop_ast,over,Andrew Nembhard,1629614.0,15.5,draftkings,2900.0,30.0,0.0475,21.05,0.0312,0.0312,0.0163,,0.425,0.0348,0.0454,0.0004,False,True,False,,,
+401910204,MIN @ GSW,prop_pts,over,LaMelo Ball,1630163.0,19.5,tab,-118.0,1.85,0.6327,1.58,0.5071,0.5458,0.0868,6.74,0.1688,0.5655,0.0447,0.0132,False,True,True,Jonathan Kuminga,0.6727,0.6
 401910204,MIN @ GSW,prop_pts,over,Jonathan Kuminga,1630228.0,29.5,draftkings,2100.0,22.0,0.0646,15.47,0.0425,0.0425,0.0222,,0.422,0.0475,0.0447,0.0005,False,True,False,Jonathan Kuminga,0.0,0.062
 401910205,PHI @ LAC,prop_ast,over,Aaron Gordon,203932.0,5.5,draftkings,670.0,7.7,0.1844,5.42,0.1214,0.1214,0.063,,0.42,0.1356,0.0443,0.0017,False,True,False,,,
 401910205,PHI @ LAC,prop_fg3m,over,Kobe Sanders,1642920.0,2.5,draftkings,393.0,4.93,0.2863,3.49,0.1896,0.1896,0.0967,,0.4115,0.2114,0.0424,0.0027,False,True,False,,,
@@ -77,10 +79,12 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910203,IND @ DEN,prop_pts,over,T.J. McConnell,204456.0,14.5,draftkings,337.0,4.37,0.3199,3.13,0.2139,0.2139,0.1061,,0.398,0.2378,0.0393,0.0029,False,True,False,,,
 401910203,IND @ DEN,prop_pts,under,Julian Strawther,1631124.0,11.5,tab,100.0,2.0,0.5896,1.7,0.4669,0.499,0.0906,7.08,0.1791,0.5195,0.0389,0.0097,False,True,True,,,
 401910204,MIN @ GSW,prop_ast,over,LaMelo Ball,1630163.0,11.5,draftkings,740.0,8.4,0.1659,6.03,0.1113,0.1113,0.0546,,0.3936,0.1236,0.0383,0.0013,False,True,False,Jonathan Kuminga,0.2054,0.1324
+401910204,MIN @ GSW,prop_pts,over,Jaden McDaniels,1630183.0,18.5,pointsbetau,105.0,2.05,0.5593,1.79,0.4675,0.491,0.0683,4.34,0.1466,0.5064,0.0381,0.0091,False,True,True,Jonathan Kuminga,0.6372,0.4901
 401910203,IND @ DEN,prop_pts,under,Kelly Oubre Jr.,1626162.0,17.5,pointsbetau,-105.0,1.95,0.5569,1.8,0.4892,0.5235,0.0334,4.71,0.0873,0.5311,0.0368,0.0097,False,True,True,,,
+401910204,MIN @ GSW,prop_pts,over,Ayo Dosunmu,1630245.0,18.5,sportsbet,100.0,2.0,0.591,1.69,0.4711,0.4969,0.0941,6.14,0.182,0.5181,0.0363,0.0091,False,True,True,Jonathan Kuminga,0.6506,0.5468
 401910205,PHI @ LAC,prop_fg3m,under,Dean Wade,1629731.0,1.5,draftkings,-195.0,1.51,0.9134,1.09,0.6178,0.6178,0.2956,,0.3818,0.6846,0.0357,0.0174,True,True,True,Joel Embiid,0.8882,0.9324
-401910204,MIN @ GSW,prop_pra,over,Rudy Gobert,203497.0,39.5,draftkings,1660.0,17.6,0.0781,12.8,0.0531,0.0531,0.025,,0.3751,0.0588,0.0341,0.0005,False,True,False,,,
 401910203,IND @ DEN,prop_pra,over,T.J. McConnell,204456.0,16.5,draftkings,-121.0,1.83,0.7495,1.33,0.5117,0.5126,0.2368,,0.3689,0.5662,0.0341,0.0103,True,True,True,,,
+401910204,MIN @ GSW,prop_pra,over,Rudy Gobert,203497.0,39.5,draftkings,1660.0,17.6,0.0781,12.8,0.0531,0.0531,0.025,,0.3751,0.0588,0.0341,0.0005,False,True,False,,,
 401910203,IND @ DEN,prop_ast,over,T.J. McConnell,204456.0,4.5,draftkings,-130.0,1.77,0.7768,1.29,0.5282,0.5282,0.2486,,0.3743,0.5844,0.034,0.011,True,True,True,,,
 401910203,IND @ DEN,prop_ast,over,T.J. McConnell,204456.0,4.5,draftkings,-130.0,1.77,0.7768,1.29,0.5282,0.5282,0.2486,,0.3743,0.5844,0.034,0.011,True,True,True,,,
 401910204,MIN @ GSW,prop_ast,over,Ayo Dosunmu,1630245.0,6.5,draftkings,487.0,5.87,0.234,4.27,0.1592,0.1592,0.0747,,0.3733,0.1761,0.0337,0.0017,False,False,False,Jonathan Kuminga,0.2773,0.1939
@@ -89,14 +93,14 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910203,IND @ DEN,prop_pra,over,T.J. McConnell,204456.0,16.5,draftkings,-122.0,1.82,0.7495,1.33,0.5136,0.5126,0.2368,,0.3638,0.5662,0.0302,0.0092,True,True,True,,,
 401910203,IND @ DEN,moneyline,IND,,,,sportsbet,365.0,4.65,0.246,4.06,0.2065,0.2215,0.0245,4.14,0.1441,0.2215,0.03,0.0021,False,True,True,,,
 401910204,MIN @ GSW,prop_ast,over,Jaden McDaniels,1630183.0,5.5,draftkings,369.0,4.69,0.2888,3.46,0.1993,0.1993,0.0896,,0.3547,0.2195,0.0295,0.002,False,True,False,Jonathan Kuminga,0.3265,0.2587
-401910204,MIN @ GSW,prop_pra,over,LaMelo Ball,1630163.0,54.5,draftkings,1680.0,17.8,0.0759,13.18,0.0525,0.0525,0.0234,,0.3505,0.0578,0.0286,0.0004,False,True,False,,,
 401910204,MIN @ GSW,prop_pa,over,LaMelo Ball,1630163.0,44.5,draftkings,1000.0,11.0,0.1228,8.15,0.085,0.085,0.0378,,0.3504,0.0935,0.0286,0.0007,False,True,False,Jonathan Kuminga,0.1546,0.1014
+401910204,MIN @ GSW,prop_pra,over,LaMelo Ball,1630163.0,54.5,draftkings,1680.0,17.8,0.0759,13.18,0.0525,0.0525,0.0234,,0.3505,0.0578,0.0286,0.0004,False,True,False,,,
 401910205,PHI @ LAC,prop_pr,over,Yanic Konan Niederhauser,905108024.0,11.5,draftkings,-128.0,1.78,0.7611,1.31,0.5247,0.5238,0.2373,,0.3557,0.5774,0.0285,0.0091,True,True,True,,,
 401910206,MEM @ LAL,prop_pts,under,Quentin Grimes,1629656.0,20.5,draftkings,-109.0,1.92,0.7043,1.42,0.4874,0.4874,0.2169,,0.3504,0.5364,0.0285,0.0078,True,True,True,Austin Reaves,0.5889,0.7915
 401910205,PHI @ LAC,prop_pts,under,Dean Wade,1629731.0,5.5,draftkings,-119.0,1.84,0.7335,1.36,0.5078,0.5078,0.2257,,0.3499,0.5588,0.0284,0.0085,True,False,True,Joel Embiid,0.6771,0.7788
 401910204,MIN @ GSW,prop_ast,over,Rudy Gobert,203497.0,3.5,draftkings,287.0,3.87,0.347,2.88,0.2415,0.2415,0.1055,,0.3429,0.2653,0.0269,0.0023,False,True,False,Jonathan Kuminga,0.3804,0.3185
-401910204,MIN @ GSW,prop_ast,over,Jaden McDaniels,1630183.0,8.5,draftkings,2400.0,25.0,0.0536,18.67,0.0374,0.0374,0.0162,,0.3392,0.041,0.026,0.0003,False,False,False,,,
 401910204,MIN @ GSW,prop_ast,over,Rudy Gobert,203497.0,4.5,draftkings,600.0,7.0,0.1913,5.23,0.1335,0.1335,0.0578,,0.3393,0.1466,0.026,0.0011,False,False,False,Jonathan Kuminga,0.2188,0.1682
+401910204,MIN @ GSW,prop_ast,over,Jaden McDaniels,1630183.0,8.5,draftkings,2400.0,25.0,0.0536,18.67,0.0374,0.0374,0.0162,,0.3392,0.041,0.026,0.0003,False,False,False,,,
 401910206,MEM @ LAL,prop_stl,over,Matisse Thybulle,1629680.0,3.5,draftkings,527.0,6.27,0.2135,4.68,0.1491,0.1491,0.0644,,0.3386,0.1636,0.0259,0.0012,False,True,False,Austin Reaves,0.2458,0.1985
 401910203,IND @ DEN,prop_pa,over,T.J. McConnell,204456.0,14.5,draftkings,-116.0,1.86,0.7177,1.39,0.5019,0.5019,0.2158,,0.3364,0.5507,0.0254,0.0074,True,True,True,,,
 401910203,IND @ DEN,prop_pa,over,T.J. McConnell,204456.0,14.5,draftkings,-116.0,1.86,0.7177,1.39,0.5019,0.5019,0.2158,,0.3364,0.5507,0.0254,0.0074,True,True,True,,,
@@ -110,6 +114,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910205,PHI @ LAC,prop_reb,over,Yanic Konan Niederhauser,905108024.0,4.5,draftkings,-134.0,1.75,0.7488,1.34,0.5352,0.5352,0.2136,,0.3076,0.5835,0.0189,0.0063,True,True,True,,,
 401910205,PHI @ LAC,prop_reb,over,Yanic Konan Niederhauser,905108024.0,4.5,draftkings,-134.0,1.75,0.7488,1.34,0.5352,0.5352,0.2136,,0.3076,0.5835,0.0189,0.0063,True,True,True,,,
 401910205,PHI @ LAC,prop_ast,over,Aaron Gordon,203932.0,4.5,draftkings,315.0,4.15,0.3144,3.18,0.2252,0.2252,0.0892,,0.3049,0.2454,0.0183,0.0015,False,False,False,,,
+401910204,MIN @ GSW,prop_pts,over,Yaxel Lendeborg,905175737.0,17.5,draftkings,110.0,2.1,0.478,2.09,0.445,0.4869,-0.0089,,0.0039,0.4849,0.0183,0.0042,False,True,True,,,
 401910203,IND @ DEN,prop_pts,over,T.J. McConnell,204456.0,9.5,pointsbetau,-111.0,1.9,0.6396,1.56,0.5,0.5052,0.1344,5.21,0.2158,0.5355,0.018,0.005,False,True,True,,,
 401910204,MIN @ GSW,prop_pa,over,Brandin Podziemski,1641764.0,29.5,draftkings,860.0,9.6,0.1357,7.37,0.0974,0.0974,0.0384,,0.3029,0.106,0.0178,0.0005,False,True,False,,,
 401910203,IND @ DEN,prop_ast,over,Andrew Nembhard,1629614.0,9.5,draftkings,220.0,3.2,0.4065,2.46,0.2921,0.2921,0.1144,,0.3008,0.3179,0.0173,0.002,False,True,False,,,
@@ -135,8 +140,8 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910205,PHI @ LAC,prop_reb,over,Max Strus,1629622.0,8.5,draftkings,860.0,9.6,0.1322,7.56,0.0974,0.0974,0.0349,,0.2695,0.1052,0.0103,0.0003,False,False,False,,,
 401910205,PHI @ LAC,moneyline,LAC,,,,betfair_ex_au,323.00000000000006,4.23,0.2812,3.56,0.2304,0.2388,0.0424,2.62,0.1897,0.2388,0.0101,0.0008,False,True,True,,,
 401910203,IND @ DEN,prop_pts,under,Kris Dunn,1627739.0,5.5,sportsbet,-104.0,1.96,0.6194,1.61,0.4785,0.4843,0.1351,6.54,0.215,0.5148,0.0098,0.0026,False,False,True,,,
-401910205,PHI @ LAC,prop_fg3m,over,Kobe Sanders,1642920.0,3.5,draftkings,1040.0,11.4,0.111,9.01,0.082,0.082,0.0291,,0.2658,0.0885,0.0094,0.0002,False,True,False,,,
 401910204,MIN @ GSW,prop_ast,over,Rudy Gobert,203497.0,2.5,draftkings,127.0,2.27,0.5576,1.79,0.4117,0.4117,0.1459,,0.2657,0.4447,0.0094,0.0019,False,True,True,Jonathan Kuminga,0.5908,0.5315
+401910205,PHI @ LAC,prop_fg3m,over,Kobe Sanders,1642920.0,3.5,draftkings,1040.0,11.4,0.111,9.01,0.082,0.082,0.0291,,0.2658,0.0885,0.0094,0.0002,False,True,False,,,
 401910204,MIN @ GSW,prop_ast,over,Rudy Gobert,203497.0,2.5,draftkings,127.0,2.27,0.5576,1.79,0.4117,0.4117,0.1459,,0.2657,0.4447,0.0094,0.0019,False,True,True,Jonathan Kuminga,0.5908,0.5315
 401910203,IND @ DEN,prop_pr,over,T.J. McConnell,204456.0,11.5,draftkings,-123.0,1.81,0.6958,1.44,0.5155,0.5155,0.1803,,0.2615,0.5562,0.0085,0.0026,True,True,True,,,
 401910203,IND @ DEN,prop_pr,over,T.J. McConnell,204456.0,11.5,draftkings,-123.0,1.81,0.6958,1.44,0.5155,0.5155,0.1803,,0.2615,0.5562,0.0085,0.0026,True,True,True,,,
@@ -157,6 +162,7 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910204,MIN @ GSW,prop_ast,over,LaMelo Ball,1630163.0,14.5,draftkings,2600.0,27.0,0.0462,21.65,0.0346,0.0346,0.0116,,0.2469,0.0372,0.0052,0.0,False,False,False,,,
 401910203,IND @ DEN,prop_pts,under,Kris Dunn,1627739.0,5.5,draftkings,-105.0,1.95,0.6194,1.61,0.4787,0.4843,0.1351,,0.2093,0.5148,0.0051,0.0013,False,False,True,,,
 401910204,MIN @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,6.5,draftkings,492.0,5.92,0.2106,4.75,0.1579,0.1579,0.0527,,0.2467,0.1698,0.0051,0.0003,False,False,False,,,
+401910204,MIN @ GSW,prop_pts,over,Ayo Dosunmu,1630245.0,17.5,pointsbetau,-120.0,1.83,0.6391,1.56,0.5217,0.5217,0.1173,4.55,0.1716,0.5483,0.0051,0.0015,False,True,True,Jonathan Kuminga,0.6963,0.5988
 401910203,IND @ DEN,prop_ast,over,Obi Toppin,1630167.0,1.5,draftkings,-127.0,1.79,0.6964,1.44,0.5229,0.5229,0.1736,,0.2448,0.5621,0.0047,0.0015,True,True,True,,,
 401910203,IND @ DEN,prop_ast,over,Obi Toppin,1630167.0,1.5,draftkings,-127.0,1.79,0.6964,1.44,0.5229,0.5229,0.1736,,0.2448,0.5621,0.0047,0.0015,True,True,True,,,
 401910203,IND @ DEN,prop_pts,over,Jarace Walker,1641716.0,5.5,tab,-118.0,1.85,0.6693,1.49,0.5071,0.5071,0.1622,6.74,0.2365,0.5438,0.0046,0.0014,True,False,True,,,
@@ -165,6 +171,10 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910205,PHI @ LAC,moneyline,LAC,,,,tabtouch,320.0,4.2,0.2812,3.56,0.2265,0.2388,0.0424,5.12,0.1813,0.2388,0.003,0.0002,False,True,True,,,
 401910204,MIN @ GSW,prop_ast,over,Brandin Podziemski,1641764.0,5.5,draftkings,401.0,5.01,0.2466,4.06,0.1865,0.1865,0.06,,0.2354,0.2001,0.0026,0.0002,False,True,False,,,
 401910204,MIN @ GSW,prop_pa,over,Jonathan Kuminga,1630228.0,19.5,draftkings,147.0,2.47,0.4978,2.01,0.3784,0.3784,0.1194,,0.2296,0.4054,0.0013,0.0002,False,True,False,Jonathan Kuminga,0.0,0.4962
+401910204,MIN @ GSW,prop_pts,over,Brandin Podziemski,1641764.0,15.5,draftkings,100.0,2.0,0.5361,1.87,0.4673,0.4899,0.0462,,0.0722,0.5003,0.0007,0.0002,False,True,True,,,
+401910204,MIN @ GSW,prop_pts,over,Brandin Podziemski,1641764.0,15.5,sportsbet,100.0,2.0,0.5361,1.87,0.4711,0.4899,0.0462,6.14,0.0722,0.5003,0.0007,0.0002,False,True,True,,,
+401910204,MIN @ GSW,prop_pts,over,Brandin Podziemski,1641764.0,15.5,draftkings,100.0,2.0,0.5361,1.87,0.4673,0.4899,0.0462,,0.0722,0.5003,0.0007,0.0002,False,True,True,,,
 401910205,PHI @ LAC,prop_pr,over,Max Strus,1629622.0,15.5,draftkings,-103.0,1.97,0.6224,1.61,0.4742,0.4742,0.1482,,0.2267,0.5077,0.0006,0.0002,False,True,True,,,
 401910205,PHI @ LAC,prop_pr,over,Max Strus,1629622.0,15.5,draftkings,-103.0,1.97,0.6224,1.61,0.4742,0.4742,0.1482,,0.2267,0.5077,0.0006,0.0002,False,True,True,,,
+401910204,MIN @ GSW,prop_pts,over,LaMelo Ball,1630163.0,21.5,sportsbet,-104.0,1.96,0.5415,1.85,0.4785,0.5009,0.0406,6.54,0.0622,0.5101,0.0005,0.0001,False,True,True,Jonathan Kuminga,0.5854,0.5081
 401910205,PHI @ LAC,prop_reb,over,Max Strus,1629622.0,9.5,draftkings,1500.0,16.0,0.0766,13.05,0.0584,0.0584,0.0182,,0.2257,0.0625,0.0004,0.0,False,True,False,,,

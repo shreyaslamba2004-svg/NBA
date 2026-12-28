@@ -1326,15 +1326,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910203,IND @ DEN,IND,1627826,Ivica Zubac,ra,13.5,False,0.4835,0.4357,est,0.4465
 401910203,IND @ DEN,IND,1627826,Ivica Zubac,ra,14.5,False,0.4017,0.3563,est,0.3665
 401910203,IND @ DEN,IND,1627826,Ivica Zubac,ra,15.5,False,0.3278,0.2868,est,0.2961
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,3.5,False,0.7803,,model only,0.7803
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,4.5,False,0.6899,,model only,0.6899
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,5.5,False,0.5928,,model only,0.5928
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,6.5,False,0.5004,,model only,0.5004
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,7.5,False,0.4132,,model only,0.4132
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,8.5,False,0.3366,,model only,0.3366
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,9.5,False,0.2705,,model only,0.2705
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,10.5,False,0.2119,,model only,0.2119
-401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,11.5,False,0.1641,,model only,0.1641
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,2.5,False,0.8622,0.8653,est,0.8646
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,3.5,False,0.7803,0.7848,est,0.7838
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,4.5,False,0.6899,0.6956,est,0.6943
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,5.5,False,0.5928,0.5993,est,0.5978
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,6.5,True,0.5004,0.5071,book,0.5056
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,7.5,False,0.4132,0.4198,est,0.4183
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,8.5,False,0.3366,0.3426,est,0.3413
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,9.5,False,0.2705,0.2758,est,0.2746
+401910204,MIN @ GSW,GSW,1629646,Charles Bassey,pts,10.5,False,0.2119,0.2165,est,0.2155
 401910204,MIN @ GSW,GSW,1629646,Charles Bassey,reb,2.5,False,0.822,,model only,0.822
 401910204,MIN @ GSW,GSW,1629646,Charles Bassey,reb,3.5,False,0.7133,,model only,0.7133
 401910204,MIN @ GSW,GSW,1629646,Charles Bassey,reb,4.5,False,0.5936,,model only,0.5936
@@ -1391,15 +1391,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,1629646,Charles Bassey,ra,7.5,False,0.37,,model only,0.37
 401910204,MIN @ GSW,GSW,1629646,Charles Bassey,ra,8.5,False,0.2831,,model only,0.2831
 401910204,MIN @ GSW,GSW,1629646,Charles Bassey,ra,9.5,False,0.2118,,model only,0.2118
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,22.5,False,0.6639,0.64,est,0.6454
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,23.5,False,0.6261,0.6011,est,0.6067
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,24.5,False,0.5891,0.5634,est,0.5692
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,25.5,False,0.553,0.5268,est,0.5327
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,26.5,True,0.518,0.4916,book,0.4976
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,27.5,False,0.4816,0.4553,est,0.4612
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,28.5,False,0.4468,0.4209,est,0.4268
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,29.5,False,0.4124,0.3871,est,0.3928
-401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,30.5,False,0.3818,0.3572,est,0.3628
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,22.5,False,0.6639,0.6431,est,0.6478
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,23.5,False,0.6261,0.6043,est,0.6092
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,24.5,False,0.5891,0.5667,est,0.5718
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,25.5,False,0.553,0.5215,book,0.5286
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,26.5,True,0.518,0.495,book,0.5002
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,27.5,False,0.4816,0.4587,est,0.4639
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,28.5,False,0.4468,0.4242,est,0.4293
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,29.5,False,0.4124,0.3903,est,0.3953
+401910204,MIN @ GSW,GSW,201939,Stephen Curry,pts,30.5,False,0.3818,0.3604,est,0.3652
 401910204,MIN @ GSW,GSW,201939,Stephen Curry,reb,0.5,False,0.9705,0.971,est,0.9709
 401910204,MIN @ GSW,GSW,201939,Stephen Curry,reb,1.5,False,0.8862,0.8877,est,0.8874
 401910204,MIN @ GSW,GSW,201939,Stephen Curry,reb,2.5,False,0.7337,0.7217,book,0.7244
@@ -1459,14 +1459,14 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,201939,Stephen Curry,ra,8.5,False,0.4401,0.4284,est,0.4311
 401910204,MIN @ GSW,GSW,201939,Stephen Curry,ra,9.5,False,0.3291,0.3187,est,0.321
 401910204,MIN @ GSW,GSW,201939,Stephen Curry,ra,10.5,False,0.2346,0.2261,est,0.228
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,1.5,False,0.934,0.9292,est,0.9302
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,2.5,False,0.85,0.8402,est,0.8424
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,3.5,False,0.7372,0.7223,est,0.7257
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,4.5,False,0.6078,0.5898,est,0.5939
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,5.5,True,0.4768,0.4581,book,0.4623
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,6.5,False,0.3628,0.3456,est,0.3495
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,1.5,False,0.934,0.9347,est,0.9345
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,2.5,False,0.85,0.8515,est,0.8511
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,3.5,False,0.7372,0.7394,est,0.7389
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,4.5,False,0.6078,0.6106,est,0.61
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,5.5,True,0.4768,0.4797,book,0.479
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,6.5,False,0.3628,0.3655,est,0.3649
 401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,7.5,False,0.272,0.2867,book,0.2834
-401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,8.5,False,0.1966,0.1851,est,0.1877
+401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,8.5,False,0.1966,0.1985,est,0.1981
 401910204,MIN @ GSW,GSW,203110,Draymond Green,pts,9.5,False,0.1374,0.1648,book,0.1586
 401910204,MIN @ GSW,GSW,203110,Draymond Green,reb,1.5,False,0.8869,0.9139,est,0.9078
 401910204,MIN @ GSW,GSW,203110,Draymond Green,reb,2.5,False,0.7493,0.7921,book,0.7824
@@ -1526,15 +1526,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,203110,Draymond Green,ra,11.5,False,0.2545,0.3906,est,0.3599
 401910204,MIN @ GSW,GSW,203110,Draymond Green,ra,12.5,False,0.1895,0.3051,est,0.279
 401910204,MIN @ GSW,GSW,203110,Draymond Green,ra,13.5,False,0.1393,0.2331,est,0.2119
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,1.5,False,0.8821,,model only,0.8821
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,2.5,False,0.7696,,model only,0.7696
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,3.5,False,0.649,,model only,0.649
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,4.5,False,0.5211,,model only,0.5211
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,5.5,False,0.4095,,model only,0.4095
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,6.5,False,0.3133,,model only,0.3133
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,7.5,False,0.2298,,model only,0.2298
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,8.5,False,0.1653,,model only,0.1653
-401910204,MIN @ GSW,GSW,201143,Al Horford,pts,9.5,False,0.1168,,model only,0.1168
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,0.5,False,0.9606,0.9561,est,0.9571
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,1.5,False,0.8821,0.8699,est,0.8726
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,2.5,False,0.7696,0.749,est,0.7536
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,3.5,False,0.649,0.6229,est,0.6288
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,4.5,True,0.5211,0.4929,book,0.4993
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,5.5,False,0.4095,0.3826,est,0.3886
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,6.5,False,0.3133,0.2896,est,0.295
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,7.5,False,0.2298,0.2105,est,0.2149
+401910204,MIN @ GSW,GSW,201143,Al Horford,pts,8.5,False,0.1653,0.1503,est,0.1537
 401910204,MIN @ GSW,GSW,201143,Al Horford,reb,0.5,False,0.935,,model only,0.935
 401910204,MIN @ GSW,GSW,201143,Al Horford,reb,1.5,False,0.8098,,model only,0.8098
 401910204,MIN @ GSW,GSW,201143,Al Horford,reb,2.5,False,0.6453,,model only,0.6453
@@ -1597,8 +1597,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,14.5,False,0.6505,0.6145,book,0.6226
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,15.5,False,0.5915,0.5583,est,0.5658
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,16.5,True,0.5348,0.5009,book,0.5086
-401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,17.5,False,0.478,0.445,book,0.4525
-401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,18.5,False,0.4264,0.3936,est,0.401
+401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,17.5,False,0.478,0.4869,book,0.4849
+401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,18.5,False,0.4264,0.4797,book,0.4677
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,19.5,False,0.375,0.3423,book,0.3497
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,pts,20.5,False,0.3283,0.2991,est,0.3057
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,reb,4.5,False,0.8029,0.8048,book,0.8044
@@ -1661,15 +1661,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,ra,12.5,False,0.4099,0.3855,est,0.391
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,ra,13.5,False,0.3192,0.2974,est,0.3023
 401910204,MIN @ GSW,GSW,905175737,Yaxel Lendeborg,ra,14.5,False,0.2436,0.2253,est,0.2295
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,1.5,False,0.8587,,model only,0.8587
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,2.5,False,0.7506,,model only,0.7506
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,3.5,False,0.6384,,model only,0.6384
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,4.5,False,0.5225,,model only,0.5225
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,5.5,False,0.4175,,model only,0.4175
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,6.5,False,0.3248,,model only,0.3248
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,7.5,False,0.2454,,model only,0.2454
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,8.5,False,0.1859,,model only,0.1859
-401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,9.5,False,0.1375,,model only,0.1375
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,2.5,False,0.7506,0.8523,est,0.8293
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,3.5,False,0.6384,0.7719,est,0.7418
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,4.5,False,0.5225,0.6772,est,0.6423
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,5.5,False,0.4175,0.5788,est,0.5423
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,6.5,True,0.3248,0.4797,book,0.4447
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,7.5,False,0.2454,0.3841,est,0.3527
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,8.5,False,0.1859,0.3045,est,0.2777
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,9.5,False,0.1375,0.2341,est,0.2122
+401910204,MIN @ GSW,GSW,1627777,Georges Niang,pts,10.5,False,0.0996,0.1749,est,0.1579
 401910204,MIN @ GSW,GSW,1627777,Georges Niang,reb,0.5,False,0.7726,,model only,0.7726
 401910204,MIN @ GSW,GSW,1627777,Georges Niang,reb,1.5,False,0.5022,,model only,0.5022
 401910204,MIN @ GSW,GSW,1627777,Georges Niang,reb,2.5,False,0.2816,,model only,0.2816
@@ -1723,15 +1723,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,1627777,Georges Niang,ra,3.5,False,0.3243,,model only,0.3243
 401910204,MIN @ GSW,GSW,1627777,Georges Niang,ra,4.5,False,0.1985,,model only,0.1985
 401910204,MIN @ GSW,GSW,1627777,Georges Niang,ra,5.5,False,0.1165,,model only,0.1165
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,1.5,False,0.8888,,model only,0.8888
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,2.5,False,0.7956,,model only,0.7956
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,3.5,False,0.6824,,model only,0.6824
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,4.5,False,0.5698,,model only,0.5698
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,5.5,False,0.462,,model only,0.462
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,6.5,False,0.3652,,model only,0.3652
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,7.5,False,0.2804,,model only,0.2804
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,8.5,False,0.2122,,model only,0.2122
-401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,9.5,False,0.1564,,model only,0.1564
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,1.5,False,0.8888,0.9055,est,0.9017
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,2.5,False,0.7956,0.8235,est,0.8172
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,3.5,False,0.6824,0.7202,est,0.7117
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,4.5,False,0.5698,0.6134,est,0.6036
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,5.5,True,0.462,0.5071,book,0.4969
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,6.5,False,0.3652,0.408,est,0.3983
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,7.5,False,0.2804,0.3183,est,0.3097
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,8.5,False,0.2122,0.2439,est,0.2368
+401910204,MIN @ GSW,GSW,1627780,Gary Payton II,pts,9.5,False,0.1564,0.1818,est,0.1761
 401910204,MIN @ GSW,GSW,1627780,Gary Payton II,reb,0.5,False,0.8938,,model only,0.8938
 401910204,MIN @ GSW,GSW,1627780,Gary Payton II,reb,1.5,False,0.7169,,model only,0.7169
 401910204,MIN @ GSW,GSW,1627780,Gary Payton II,reb,2.5,False,0.5183,,model only,0.5183
@@ -1788,15 +1788,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,1627780,Gary Payton II,ra,5.5,False,0.2849,,model only,0.2849
 401910204,MIN @ GSW,GSW,1627780,Gary Payton II,ra,6.5,False,0.1901,,model only,0.1901
 401910204,MIN @ GSW,GSW,1627780,Gary Payton II,ra,7.5,False,0.1201,,model only,0.1201
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,11.5,False,0.7665,0.7136,est,0.7256
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,12.5,False,0.7149,0.6556,est,0.669
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,13.5,False,0.6597,0.5953,est,0.6099
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,14.5,False,0.5979,0.5302,est,0.5455
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,15.5,True,0.5361,0.4673,book,0.4829
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,16.5,False,0.4781,0.4102,est,0.4255
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,17.5,False,0.4224,0.357,est,0.3717
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,18.5,False,0.3682,0.3067,est,0.3206
-401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,19.5,False,0.3207,0.2638,est,0.2766
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,12.5,False,0.7149,0.7268,est,0.7241
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,13.5,False,0.6597,0.6728,est,0.6699
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,14.5,False,0.5979,0.5108,book,0.5305
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,15.5,False,0.5361,0.4899,book,0.5003
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,16.5,True,0.4781,0.4929,book,0.4896
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,17.5,False,0.4224,0.4369,est,0.4336
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,18.5,False,0.3682,0.3821,est,0.3789
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,19.5,False,0.3207,0.3337,est,0.3307
+401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,pts,20.5,False,0.2762,0.2882,est,0.2855
 401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,reb,2.5,False,0.863,0.858,book,0.8591
 401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,reb,3.5,False,0.7283,0.7442,book,0.7406
 401910204,MIN @ GSW,GSW,1641764,Brandin Podziemski,reb,4.5,False,0.5657,0.6008,book,0.5929
@@ -1920,15 +1920,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,1642954,Will Richard,ra,4.5,False,0.2165,,model only,0.2165
 401910204,MIN @ GSW,GSW,1642954,Will Richard,ra,5.5,False,0.12,,model only,0.12
 401910204,MIN @ GSW,GSW,1642954,Will Richard,ra,6.5,False,0.063,,model only,0.063
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,4.5,False,0.8819,0.8542,est,0.8605
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,5.5,False,0.8173,0.7782,est,0.787
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,6.5,False,0.7417,0.6926,est,0.7037
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,7.5,False,0.6592,0.6028,est,0.6155
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,8.5,True,0.5737,0.5136,book,0.5272
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,9.5,False,0.4883,0.4281,est,0.4417
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,10.5,False,0.411,0.3538,est,0.3667
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,11.5,False,0.3434,0.2909,est,0.3028
-401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,12.5,False,0.2803,0.234,est,0.2445
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,4.5,False,0.8819,0.854,est,0.8603
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,5.5,False,0.8173,0.7779,est,0.7868
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,6.5,False,0.7417,0.6921,est,0.7033
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,7.5,False,0.6592,0.6023,est,0.6151
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,8.5,True,0.5737,0.5131,book,0.5268
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,9.5,False,0.4883,0.4686,book,0.4731
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,10.5,False,0.411,0.3533,est,0.3663
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,11.5,False,0.3434,0.2905,est,0.3025
+401910204,MIN @ GSW,GSW,1630611,Gui Santos,pts,12.5,False,0.2803,0.2337,est,0.2442
 401910204,MIN @ GSW,GSW,1630611,Gui Santos,reb,1.5,False,0.8774,0.9046,est,0.8984
 401910204,MIN @ GSW,GSW,1630611,Gui Santos,reb,2.5,False,0.727,0.7686,book,0.7592
 401910204,MIN @ GSW,GSW,1630611,Gui Santos,reb,3.5,False,0.5531,0.6167,book,0.6023
@@ -1987,15 +1987,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,1630611,Gui Santos,ra,7.5,False,0.3496,0.3783,est,0.3718
 401910204,MIN @ GSW,GSW,1630611,Gui Santos,ra,8.5,False,0.25,0.2739,est,0.2685
 401910204,MIN @ GSW,GSW,1630611,Gui Santos,ra,9.5,False,0.1719,0.1902,est,0.1861
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,6.5,False,0.7624,0.744,est,0.7482
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,7.5,False,0.6947,0.6733,est,0.6782
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,8.5,False,0.6245,0.601,est,0.6063
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,9.5,False,0.556,0.5314,est,0.537
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,10.5,True,0.4897,0.465,book,0.4706
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,11.5,False,0.4269,0.4028,est,0.4083
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,12.5,False,0.3702,0.3474,est,0.3526
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,13.5,False,0.319,0.2979,est,0.3027
-401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,14.5,False,0.2712,0.2521,est,0.2564
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,6.5,False,0.7624,0.7604,est,0.7608
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,7.5,False,0.6947,0.6923,est,0.6929
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,8.5,False,0.6245,0.6219,est,0.6225
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,9.5,False,0.556,0.5532,est,0.5539
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,10.5,True,0.4897,0.4869,book,0.4875
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,11.5,False,0.4269,0.4241,est,0.4248
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,12.5,False,0.3702,0.3676,est,0.3682
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,13.5,False,0.319,0.3166,est,0.3172
+401910204,MIN @ GSW,GSW,1630314,Brandon Williams,pts,14.5,False,0.2712,0.269,est,0.2695
 401910204,MIN @ GSW,GSW,1630314,Brandon Williams,reb,0.5,False,0.8406,,model only,0.8406
 401910204,MIN @ GSW,GSW,1630314,Brandon Williams,reb,1.5,False,0.5923,,model only,0.5923
 401910204,MIN @ GSW,GSW,1630314,Brandon Williams,reb,2.5,False,0.3672,0.4117,book,0.4016
@@ -2054,10 +2054,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,GSW,1630314,Brandon Williams,ra,7.5,False,0.1349,,model only,0.1349
 401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,17.5,False,0.7252,0.666,book,0.6794
 401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,18.5,False,0.6778,0.6413,est,0.6496
-401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,19.5,False,0.6327,0.5845,book,0.5954
-401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,20.5,False,0.5872,0.5472,est,0.5562
+401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,19.5,False,0.6327,0.5458,book,0.5654
+401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,20.5,False,0.5872,0.516,book,0.5321
 401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,21.5,True,0.5415,0.5009,book,0.5101
-401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,22.5,False,0.4998,0.4592,est,0.4684
+401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,22.5,False,0.4998,0.4836,book,0.4873
 401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,23.5,False,0.4587,0.4186,est,0.4277
 401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,24.5,False,0.4161,0.3768,book,0.3857
 401910204,MIN @ GSW,MIN,1630163,LaMelo Ball,pts,25.5,False,0.3791,0.3415,est,0.35
@@ -2182,15 +2182,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,MIN,1641780,Johni Broome,ra,4.5,False,0.3522,,model only,0.3522
 401910204,MIN @ GSW,MIN,1641780,Johni Broome,ra,5.5,False,0.2486,,model only,0.2486
 401910204,MIN @ GSW,MIN,1641780,Johni Broome,ra,6.5,False,0.1694,,model only,0.1694
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,14.5,False,0.7787,0.7036,est,0.7206
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,15.5,False,0.7338,0.6504,est,0.6693
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,16.5,False,0.6868,0.5967,est,0.6171
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,17.5,False,0.6391,0.5444,est,0.5658
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,18.5,True,0.591,0.4937,book,0.5157
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,19.5,False,0.5415,0.4435,est,0.4656
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,20.5,False,0.4938,0.397,est,0.4188
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,21.5,False,0.445,0.3511,est,0.3723
-401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,22.5,False,0.4028,0.3128,est,0.3331
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,14.5,False,0.7787,0.7063,est,0.7227
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,15.5,False,0.7338,0.6533,est,0.6715
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,16.5,False,0.6868,0.5998,est,0.6195
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,17.5,False,0.6391,0.5217,book,0.5482
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,18.5,True,0.591,0.4969,book,0.5182
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,19.5,False,0.5415,0.4466,est,0.4681
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,20.5,False,0.4938,0.4,est,0.4212
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,21.5,False,0.445,0.354,est,0.3746
+401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,pts,22.5,False,0.4028,0.3156,est,0.3353
 401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,reb,1.5,False,0.9184,0.9131,est,0.9143
 401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,reb,2.5,False,0.7923,0.7628,book,0.7695
 401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,reb,3.5,False,0.6188,0.596,book,0.6012
@@ -2251,15 +2251,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,ra,9.5,False,0.4362,0.3537,est,0.3724
 401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,ra,10.5,False,0.3311,0.2593,est,0.2755
 401910204,MIN @ GSW,MIN,1630245,Ayo Dosunmu,ra,11.5,False,0.2414,0.1837,est,0.1967
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,6.5,False,0.8713,0.8306,est,0.8398
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,7.5,False,0.8137,0.7598,est,0.772
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,8.5,False,0.7479,0.6824,est,0.6972
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,9.5,False,0.6766,0.6024,est,0.6192
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,10.5,True,0.5994,0.5201,book,0.538
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,11.5,False,0.5237,0.4434,est,0.4615
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,12.5,False,0.4511,0.3731,est,0.3908
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,13.5,False,0.3816,0.309,est,0.3254
-401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,14.5,False,0.3176,0.2521,est,0.2669
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,6.5,False,0.8713,0.8266,est,0.8367
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,7.5,False,0.8137,0.7547,est,0.768
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,8.5,False,0.7479,0.6763,est,0.6925
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,9.5,False,0.6766,0.5957,est,0.614
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,10.5,True,0.5994,0.5131,book,0.5326
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,11.5,False,0.5237,0.4669,book,0.4797
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,12.5,False,0.4511,0.3666,est,0.3857
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,13.5,False,0.3816,0.303,est,0.3208
+401910204,MIN @ GSW,MIN,203497,Rudy Gobert,pts,14.5,False,0.3176,0.2468,est,0.2628
 401910204,MIN @ GSW,MIN,203497,Rudy Gobert,reb,8.5,False,0.8019,0.7431,book,0.7564
 401910204,MIN @ GSW,MIN,203497,Rudy Gobert,reb,9.5,False,0.7191,0.6581,book,0.6719
 401910204,MIN @ GSW,MIN,203497,Rudy Gobert,reb,10.5,False,0.6265,0.5622,book,0.5767
@@ -2318,15 +2318,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,MIN,203497,Rudy Gobert,ra,14.5,False,0.5217,0.4185,est,0.4418
 401910204,MIN @ GSW,MIN,203497,Rudy Gobert,ra,15.5,False,0.4374,0.339,est,0.3613
 401910204,MIN @ GSW,MIN,203497,Rudy Gobert,ra,16.5,False,0.3625,0.2728,est,0.2931
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,6.5,False,0.7868,,model only,0.7868
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,7.5,False,0.7111,,model only,0.7111
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,8.5,False,0.635,,model only,0.635
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,9.5,False,0.5597,,model only,0.5597
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,10.5,False,0.4806,,model only,0.4806
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,11.5,False,0.4077,,model only,0.4077
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,12.5,False,0.3429,,model only,0.3429
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,13.5,False,0.2821,,model only,0.2821
-401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,14.5,False,0.2312,,model only,0.2312
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,5.5,False,0.8553,0.8188,est,0.827
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,6.5,False,0.7868,0.7383,est,0.7493
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,7.5,False,0.7111,0.653,est,0.6661
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,8.5,False,0.635,0.5709,est,0.5853
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,9.5,True,0.5597,0.4929,book,0.508
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,10.5,False,0.4806,0.4144,est,0.4293
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,11.5,False,0.4077,0.3448,est,0.359
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,12.5,False,0.3429,0.2852,est,0.2982
+401910204,MIN @ GSW,MIN,1626168,Trey Lyles,pts,13.5,False,0.2821,0.231,est,0.2426
 401910204,MIN @ GSW,MIN,1626168,Trey Lyles,reb,3.5,False,0.8375,,model only,0.8375
 401910204,MIN @ GSW,MIN,1626168,Trey Lyles,reb,4.5,False,0.7292,,model only,0.7292
 401910204,MIN @ GSW,MIN,1626168,Trey Lyles,reb,5.5,False,0.5903,,model only,0.5903
@@ -2385,15 +2385,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910204,MIN @ GSW,MIN,1626168,Trey Lyles,ra,9.5,False,0.3504,,model only,0.3504
 401910204,MIN @ GSW,MIN,1626168,Trey Lyles,ra,10.5,False,0.2604,,model only,0.2604
 401910204,MIN @ GSW,MIN,1626168,Trey Lyles,ra,11.5,False,0.1852,,model only,0.1852
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,14.5,False,0.7569,0.7062,est,0.7176
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,15.5,False,0.7109,0.6549,est,0.6675
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,16.5,False,0.6607,0.6005,est,0.6141
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,17.5,False,0.6095,0.5464,est,0.5606
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,18.5,True,0.5593,0.4948,book,0.5094
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,19.5,False,0.5082,0.4437,est,0.4582
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,20.5,False,0.4601,0.3968,est,0.4111
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,21.5,False,0.4138,0.3526,est,0.3665
-401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,22.5,False,0.3722,0.3139,est,0.327
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,14.5,False,0.7569,0.703,est,0.7152
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,15.5,False,0.7109,0.6514,est,0.6649
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,16.5,False,0.6607,0.5968,est,0.6113
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,17.5,False,0.6095,0.5164,book,0.5374
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,18.5,True,0.5593,0.491,book,0.5064
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,19.5,False,0.5082,0.4399,est,0.4553
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,20.5,False,0.4601,0.3931,est,0.4083
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,21.5,False,0.4138,0.3492,est,0.3638
+401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,pts,22.5,False,0.3722,0.3106,est,0.3245
 401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,reb,2.5,False,0.9463,0.8879,book,0.9011
 401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,reb,3.5,False,0.8782,0.8066,book,0.8228
 401910204,MIN @ GSW,MIN,1630183,Jaden McDaniels,reb,4.5,False,0.7689,0.6912,book,0.7088
