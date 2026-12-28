@@ -1,49 +1,46 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5913,0.4579,2.18,2.29,2.1,-0.037,0.998,2.10-2.50
-NOP @ TOR,Jalen Green pa under 18.5 + Jamal Shead 5+ pr,2,0.6072,0.4711,2.12,2.23,2.04,-0.0375,0.999,1.85-2.10
+NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5913,0.4553,2.2,2.31,2.12,-0.0349,0.998,2.10-2.50
+NOP @ TOR,Jalen Green pa under 18.5 + Jamal Shead 5+ pr,2,0.6072,0.4683,2.14,2.24,2.06,-0.0354,0.999,1.85-2.10
+NOP @ TOR,Michael Porter Jr. pra under 26.5 + Jamal Shead 5+ pr,2,0.5473,0.4243,2.36,2.47,2.27,-0.0376,0.999,2.10-2.50
 NOP @ TOR,Jalen Green pra under 21.5 + Jakob Poeltl 15+ pra,2,0.5477,0.4244,2.36,2.47,2.27,-0.0376,0.998,2.10-2.50
-NOP @ TOR,Jalen Green pa under 18.5 + Jakob Poeltl 15+ pra,2,0.5621,0.4364,2.29,2.41,2.2,-0.0386,0.998,2.10-2.50
 NOP @ TOR,Jalen Green pra under 21.5 + Immanuel Quickley 4+ ast,2,0.614,0.4835,2.07,2.17,1.98,-0.041,1.0,1.85-2.10
 NOP @ TOR,Jalen Green pa under 18.5 + Immanuel Quickley 4+ ast,2,0.6299,0.4969,2.01,2.11,1.93,-0.0424,1.0,1.85-2.10
 NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.667,0.5341,1.87,1.97,1.78,-0.0489,1.0,1.65-1.85
 NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6703,0.537,1.86,1.96,1.77,-0.049,1.0,1.65-1.85
 NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6578,0.5311,1.88,1.98,1.78,-0.0529,0.998,1.65-1.85
+NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra,2,0.6716,0.6065,1.65,1.73,1.5,-0.0884,1.006,1.50-1.65
 NOP @ TOR,Jakob Poeltl 15+ pra + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.635,0.5504,1.82,1.91,1.58,-0.1287,1.015,1.50-1.65
-NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra + Immanuel Quickley 4+ ast,3,0.6153,0.5371,1.86,1.95,1.62,-0.1311,1.014,1.50-1.65
-NOP @ TOR,Jamal Shead 5+ pr + Jakob Poeltl 15+ pra + Immanuel Quickley 4+ ast,3,0.6538,0.5652,1.77,1.86,1.54,-0.1324,1.009,1.50-1.65
+NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra + Immanuel Quickley 4+ ast,3,0.6153,0.5351,1.87,1.96,1.63,-0.1298,1.014,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6615,0.4883,2.05,2.15,2.1,0.0249,1.016,1.85-2.10
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5794,0.4408,2.27,2.38,2.3,0.0119,1.017,2.10-2.50
-CLE @ BOS,Evan Mobley pts under 15.5 + BOS win,2,0.51,0.4126,2.42,2.55,2.44,0.006,1.039,2.10-2.50
-CLE @ BOS,Sam Merrill pr under 12.5 + BOS win,2,0.5293,0.4174,2.4,2.52,2.4,0.0003,1.022,2.10-2.50
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.749,0.56,1.79,1.88,1.75,-0.0188,0.999,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 1+ 3pm,2,0.7257,0.5509,1.82,1.91,1.77,-0.0241,0.999,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7101,0.5344,1.87,1.96,1.83,-0.0245,0.996,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.667,0.5099,1.96,2.06,1.91,-0.0285,0.997,1.85-2.10
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + Peyton Watson 5+ pa,2,0.6546,0.5045,1.98,2.08,1.92,-0.0334,0.999,1.85-2.10
-CLE @ BOS,BOS win + Jayson Tatum 2+ 3pm + Derrick White 1+ 3pm,3,0.6162,0.5612,1.78,1.87,1.56,-0.1267,1.012,1.50-1.65
-CLE @ BOS,BOS win + Peyton Watson 5+ pa + Jayson Tatum 2+ 3pm,3,0.638,0.5672,1.76,1.85,1.54,-0.1278,1.002,1.50-1.65
-CLE @ BOS,BOS win + Sam Merrill 5+ pr + Jayson Tatum 2+ 3pm,3,0.6409,0.5767,1.73,1.82,1.51,-0.1298,1.004,1.50-1.65
-GSW @ PHX,Charles Bassey pr under 21.5 + PHX win,2,0.5251,0.4472,2.24,2.35,2.32,0.0393,1.017,2.10-2.50
-GSW @ PHX,Charles Bassey reb under 9.5 + PHX win,2,0.5096,0.4337,2.31,2.42,2.35,0.0188,0.996,2.10-2.50
-GSW @ PHX,Charles Bassey reb under 9.5 + Brandon Williams 10+ pr,2,0.6721,0.4601,2.17,2.28,2.21,0.0145,0.997,2.10-2.50
-GSW @ PHX,Charles Bassey reb under 9.5 + Ryan Dunn 5+ pr,2,0.6641,0.4802,2.08,2.19,2.08,-0.0031,1.001,1.85-2.10
-GSW @ PHX,Charles Bassey pr under 21.5 + Ryan Dunn 5+ pr,2,0.6703,0.485,2.06,2.16,2.05,-0.0037,1.001,1.85-2.10
-GSW @ PHX,Charles Bassey reb under 9.5 + Brandin Podziemski 10+ pts,2,0.6933,0.4973,2.01,2.11,2.0,-0.0041,0.997,1.85-2.10
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6197,1.61,1.69,1.55,-0.0389,1.014,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6087,1.64,1.73,1.57,-0.0467,1.013,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5878,1.7,1.79,1.62,-0.047,1.011,1.50-1.65
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5173,1.93,2.03,1.78,-0.078,1.019,1.65-1.85
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Miles Bridges 4+ reb,3,0.5309,0.5087,1.97,2.06,1.8,-0.0838,1.015,1.65-1.85
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Ryan Dunn 5+ pr,3,0.5242,0.5086,1.97,2.06,1.8,-0.0846,1.019,1.65-1.85
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5794,0.4329,2.31,2.43,2.36,0.0206,1.017,2.10-2.50
+CLE @ BOS,Evan Mobley pts under 15.5 + BOS win,2,0.51,0.4099,2.44,2.56,2.46,0.0087,1.039,2.10-2.50
+CLE @ BOS,Evan Mobley pa under 18.5 + BOS win,2,0.4931,0.4039,2.48,2.6,2.48,0.0031,1.042,2.10-2.50
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.749,0.559,1.79,1.88,1.76,-0.0181,0.999,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7304,0.5514,1.81,1.9,1.77,-0.0223,0.999,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7101,0.5321,1.88,1.97,1.84,-0.0229,0.996,1.65-1.85
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + Peyton Watson 5+ pa,2,0.6546,0.4945,2.02,2.12,1.97,-0.0243,0.999,1.85-2.10
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6563,0.5011,2.0,2.1,1.94,-0.028,0.999,1.85-2.10
+GSW @ PHX,Charles Bassey pts under 11.5 + PHX win,2,0.4835,0.4223,2.37,2.49,2.45,0.0351,1.025,2.10-2.50
+GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pr,2,0.6416,0.4301,2.33,2.44,2.38,0.0243,0.996,2.10-2.50
+GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pa,2,0.6501,0.4425,2.26,2.37,2.3,0.0198,0.997,2.10-2.50
+GSW @ PHX,Charles Bassey reb under 9.5 + Ryan Dunn 5+ pr,2,0.6641,0.4788,2.09,2.19,2.08,-0.0019,1.001,1.85-2.10
+GSW @ PHX,Charles Bassey reb under 9.5 + Brandin Podziemski 10+ pts,2,0.6933,0.5037,1.99,2.08,1.97,-0.0089,0.997,1.85-2.10
+GSW @ PHX,Charles Bassey reb under 9.5 + Miles Bridges 4+ reb,2,0.649,0.4724,2.12,2.22,2.1,-0.0089,0.997,1.85-2.10
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6193,1.61,1.7,1.55,-0.0386,1.014,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6091,1.64,1.72,1.56,-0.047,1.013,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5892,1.7,1.78,1.62,-0.0479,1.011,1.50-1.65
+GSW @ PHX,Brandon Williams 3+ ast + Brandin Podziemski 10+ pts,2,0.6283,0.5144,1.94,2.04,1.84,-0.0533,1.004,1.65-1.85
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5155,1.94,2.04,1.79,-0.0767,1.019,1.65-1.85
+GSW @ PHX,PHX win + Brandon Williams 10+ pa + Oso Ighodaro 5+ pa,3,0.5493,0.5041,1.98,2.08,1.82,-0.0807,1.002,1.65-1.85
 MIN @ DEN,game over 230.5 + Cameron Johnson 10+ pr,2,0.4561,0.417,2.4,2.52,2.31,-0.0359,1.042,2.10-2.50
-MIN @ DEN,Christian Braun 3pm under 1.5 + Ayo Dosunmu 3pm under 2.5,2,0.531,0.4128,2.42,2.54,2.33,-0.0399,1.0,2.10-2.50
-MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert blk under 1.5,2,0.5553,0.4331,2.31,2.42,2.21,-0.0422,0.999,2.10-2.50
-MIN @ DEN,Ayo Dosunmu pa under 22.5 + LaMelo Ball 1+ 3pm,2,0.5715,0.4671,2.14,2.25,2.01,-0.0614,0.995,1.85-2.10
-MIN @ DEN,Ayo Dosunmu pa under 22.5 + Jamal Murray 1+ 3pm,2,0.5652,0.4651,2.15,2.26,2.02,-0.0624,0.996,1.85-2.10
-MIN @ DEN,Ayo Dosunmu pts under 18.5 + LaMelo Ball 1+ 3pm,2,0.5858,0.4828,2.07,2.17,1.94,-0.0638,0.996,1.85-2.10
-MIN @ DEN,Ayo Dosunmu pr under 23.5 + LaMelo Ball 1+ 3pm,2,0.616,0.5091,1.96,2.06,1.84,-0.0646,0.996,1.65-1.85
-MIN @ DEN,Ayo Dosunmu pr under 23.5 + Jamal Murray 1+ 3pm,2,0.6082,0.5061,1.98,2.07,1.84,-0.0671,0.996,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + Cameron Johnson 10+ pr,2,0.6025,0.5129,1.95,2.05,1.81,-0.0737,0.999,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 1+ 3pm,2,0.702,0.5956,1.68,1.76,1.56,-0.0738,0.997,1.50-1.65
-MIN @ DEN,Christian Braun 3pm under 1.5 + Jamal Murray 1+ 3pm,2,0.6937,0.5924,1.69,1.77,1.56,-0.0756,0.998,1.50-1.65
-MIN @ DEN,Ayo Dosunmu 3pm under 2.5 + LaMelo Ball 1+ 3pm,2,0.6846,0.5881,1.7,1.79,1.57,-0.077,0.999,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert blk under 1.5,2,0.5553,0.4269,2.34,2.46,2.26,-0.0364,0.999,2.10-2.50
+MIN @ DEN,Christian Braun 3pm under 1.5 + Ayo Dosunmu 3pm under 2.5,2,0.531,0.4107,2.43,2.56,2.34,-0.0379,1.0,2.10-2.50
+MIN @ DEN,game over 230.5 + Rudy Gobert 15+ pra,2,0.5039,0.4614,2.17,2.28,2.06,-0.0506,1.026,1.85-2.10
+MIN @ DEN,Ayo Dosunmu pts under 18.5 + Jamal Murray 1+ 3pm,2,0.5793,0.478,2.09,2.2,1.96,-0.0629,0.997,1.85-2.10
+MIN @ DEN,LaMelo Ball pts under 20.5 + Jamal Murray 1+ 3pm,2,0.56,0.4612,2.17,2.28,2.03,-0.063,0.996,1.85-2.10
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 15+ pra,2,0.6765,0.5738,1.74,1.83,1.62,-0.0709,1.0,1.50-1.65
+MIN @ DEN,Ayo Dosunmu pra under 27.5 + LaMelo Ball 1+ 3pm,2,0.6025,0.5055,1.98,2.08,1.84,-0.0712,0.996,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Cameron Johnson 10+ pr,2,0.6025,0.5103,1.96,2.06,1.82,-0.0717,0.999,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Jamal Murray 1+ 3pm,2,0.6937,0.5861,1.71,1.79,1.58,-0.0717,0.998,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 1+ 3pm,2,0.702,0.5925,1.69,1.77,1.57,-0.0718,0.997,1.50-1.65
+MIN @ DEN,Rudy Gobert blk under 1.5 + Cameron Johnson 10+ pr,2,0.6151,0.527,1.9,1.99,1.76,-0.0744,1.001,1.65-1.85
