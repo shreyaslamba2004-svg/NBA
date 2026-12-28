@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ TOR,Jalen Green pa under 17.5 + Saddiq Bey 10+ pr,2,0.5314,0.4043,2.47,2.6,2.39,-0.0336,0.994,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.5657,0.4352,2.3,2.41,2.22,-0.034,0.998,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Jakob Poeltl 15+ pra,2,0.5226,0.3993,2.5,2.63,2.42,-0.0344,0.995,2.10-2.50
-NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5913,0.4609,2.17,2.28,2.08,-0.0393,0.998,1.85-2.10
-NOP @ TOR,Jalen Green pra under 21.5 + Immanuel Quickley 4+ ast,2,0.614,0.483,2.07,2.17,1.99,-0.0406,1.0,1.85-2.10
-NOP @ TOR,Jalen Green pra under 21.5 + Jakob Poeltl 4+ reb,2,0.6091,0.479,2.09,2.19,2.0,-0.0434,0.997,1.85-2.10
-NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.667,0.5336,1.87,1.97,1.78,-0.0485,1.0,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6703,0.5365,1.86,1.96,1.77,-0.0487,1.0,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6578,0.5311,1.88,1.98,1.78,-0.0529,0.998,1.65-1.85
-NOP @ TOR,Saddiq Bey 10+ pr + Jakob Poeltl 15+ pra,2,0.6739,0.6016,1.66,1.75,1.52,-0.0877,1.003,1.50-1.65
-NOP @ TOR,Saddiq Bey 10+ pr + Jakob Poeltl 15+ pra + Immanuel Quickley 4+ ast,3,0.6169,0.5299,1.89,1.98,1.64,-0.1295,1.01,1.50-1.65
-NOP @ TOR,Jakob Poeltl 15+ pra + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.635,0.5531,1.81,1.9,1.57,-0.1302,1.015,1.50-1.65
+NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 4+ ast,2,0.5872,0.4531,2.21,2.32,2.13,-0.0335,0.999,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.5657,0.4346,2.3,2.42,2.22,-0.0336,0.998,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Saddiq Bey 10+ pr,2,0.5314,0.4049,2.47,2.59,2.39,-0.0341,0.994,2.10-2.50
+NOP @ TOR,Jalen Green pra under 21.5 + Immanuel Quickley 4+ ast,2,0.614,0.48,2.08,2.19,2.0,-0.0385,1.0,1.85-2.10
+NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5913,0.4603,2.17,2.28,2.09,-0.0389,0.998,1.85-2.10
+NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 1+ 3pm,2,0.6,0.4737,2.11,2.22,2.02,-0.0422,0.999,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6703,0.5331,1.88,1.97,1.79,-0.0465,1.0,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.667,0.5367,1.86,1.96,1.77,-0.0506,1.0,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 1+ 3pm,2,0.6857,0.558,1.79,1.88,1.7,-0.054,1.0,1.65-1.85
+NOP @ TOR,Saddiq Bey 10+ pr + Jamal Shead 5+ pr + Ja'Kobe Walter 10+ pr,3,0.6158,0.5291,1.89,1.98,1.63,-0.1365,1.002,1.50-1.65
+NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.639,0.5513,1.81,1.9,1.57,-0.1367,1.003,1.50-1.65
+NOP @ TOR,Jamal Shead 5+ pr + Ja'Kobe Walter 10+ pr + RJ Barrett 4+ reb,3,0.6285,0.5525,1.81,1.9,1.56,-0.1368,1.01,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6451,0.4848,2.06,2.17,2.09,0.0149,1.018,1.85-2.10
 CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5701,0.44,2.27,2.39,2.26,-0.0042,1.011,2.10-2.50
 CLE @ BOS,Sam Hauser 3pm under 1.5 + BOS win,2,0.5495,0.4209,2.38,2.49,2.31,-0.0268,0.985,2.10-2.50
@@ -25,25 +25,25 @@ CLE @ BOS,BOS win + Evan Mobley 10+ pts,2,0.6511,0.5878,1.7,1.79,1.55,-0.0897,0.
 CLE @ BOS,BOS win + Evan Mobley 20+ pra,2,0.6423,0.5843,1.71,1.8,1.56,-0.0914,0.986,1.50-1.65
 GSW @ PHX,Charles Bassey pr under 21.5 + PHX win,2,0.5251,0.4461,2.24,2.35,2.33,0.0404,1.017,2.10-2.50
 GSW @ PHX,Charles Bassey reb under 9.5 + PHX win,2,0.5096,0.4337,2.31,2.42,2.35,0.0188,0.996,2.10-2.50
-GSW @ PHX,Charles Bassey reb under 9.5 + Brandon Williams 10+ pr,2,0.6721,0.4619,2.16,2.27,2.19,0.0128,0.997,2.10-2.50
+GSW @ PHX,Charles Bassey reb under 9.5 + Brandon Williams 10+ pr,2,0.6721,0.4582,2.18,2.29,2.22,0.0162,0.997,2.10-2.50
 GSW @ PHX,Charles Bassey pr under 21.5 + Ryan Dunn 5+ pr,2,0.6703,0.4825,2.07,2.18,2.07,-0.0015,1.001,1.85-2.10
 GSW @ PHX,Charles Bassey reb under 9.5 + Ryan Dunn 5+ pr,2,0.6641,0.4788,2.09,2.19,2.08,-0.0019,1.001,1.85-2.10
-GSW @ PHX,Charles Bassey pr under 21.5 + Brandin Podziemski 10+ pts,2,0.6996,0.5033,1.99,2.09,1.97,-0.006,0.996,1.85-2.10
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6201,1.61,1.69,1.55,-0.0392,1.014,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5874,1.7,1.79,1.62,-0.0467,1.011,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6091,1.64,1.72,1.56,-0.047,1.013,1.50-1.65
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5162,1.94,2.03,1.79,-0.0772,1.019,1.65-1.85
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Ryan Dunn 5+ pr,3,0.5242,0.5075,1.97,2.07,1.81,-0.0839,1.019,1.65-1.85
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Miles Bridges 4+ reb,3,0.5309,0.5115,1.96,2.05,1.79,-0.0856,1.015,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 2+ ast,2,0.5291,0.3934,2.54,2.67,2.49,-0.0211,1.0,2.10-2.50
-MIN @ DEN,MIN +5.5 + Rudy Gobert 20+ pra,2,0.3805,0.4021,2.49,2.61,2.43,-0.0217,1.041,2.10-2.50
-MIN @ DEN,Rudy Gobert 2+ ast + Donte DiVincenzo 15+ pra,2,0.5221,0.402,2.49,2.61,2.42,-0.0253,1.01,2.10-2.50
-MIN @ DEN,Rudy Gobert 2+ ast + Donte DiVincenzo 10+ pr,2,0.6162,0.4708,2.12,2.23,2.07,-0.0266,1.006,1.85-2.10
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 5+ pr,2,0.5969,0.4723,2.12,2.22,2.02,-0.0461,0.999,1.85-2.10
+GSW @ PHX,Charles Bassey pr under 21.5 + Brandin Podziemski 10+ pts,2,0.6996,0.5043,1.98,2.08,1.97,-0.0067,0.996,1.85-2.10
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6197,1.61,1.69,1.55,-0.0389,1.014,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5884,1.7,1.78,1.62,-0.0474,1.011,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6099,1.64,1.72,1.56,-0.0474,1.013,1.50-1.65
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5158,1.94,2.04,1.79,-0.0769,1.019,1.65-1.85
+GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Ryan Dunn 5+ pr,3,0.5242,0.5081,1.97,2.07,1.8,-0.0843,1.019,1.65-1.85
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Miles Bridges 4+ reb,3,0.5309,0.5111,1.96,2.05,1.79,-0.0854,1.015,1.65-1.85
+MIN @ DEN,MIN +5.5 + Rudy Gobert 20+ pra,2,0.3805,0.4,2.5,2.63,2.45,-0.0198,1.041,2.10-2.50
+MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 10+ pr,2,0.5953,0.4532,2.21,2.32,2.14,-0.0319,1.0,2.10-2.50
+MIN @ DEN,MIN +5.5 + Donte DiVincenzo 10+ pra,2,0.4247,0.4366,2.29,2.41,2.21,-0.0355,1.016,2.10-2.50
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 5+ pr,2,0.5969,0.4673,2.14,2.25,2.05,-0.0416,0.999,1.85-2.10
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 5+ pa,2,0.5968,0.4711,2.12,2.23,2.03,-0.0437,1.0,1.85-2.10
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Rudy Gobert 15+ pra,2,0.5795,0.4586,2.18,2.29,2.08,-0.046,0.999,1.85-2.10
 MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 10+ pra,2,0.6608,0.5241,1.91,2.0,1.82,-0.0475,1.0,1.65-1.85
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 5+ pa,2,0.5968,0.476,2.1,2.21,2.0,-0.048,1.0,1.85-2.10
-MIN @ DEN,Rudy Gobert 2+ ast + Donte DiVincenzo 5+ pa,2,0.7265,0.5948,1.68,1.77,1.59,-0.0558,1.002,1.50-1.65
-MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 5+ pa,2,0.7049,0.5737,1.74,1.83,1.65,-0.0561,1.0,1.50-1.65
-MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pra,2,0.6968,0.571,1.75,1.84,1.65,-0.0574,1.001,1.65-1.85
-MIN @ DEN,Rudy Gobert 2+ ast + Jaden McDaniels 15+ pr,2,0.6807,0.5637,1.77,1.86,1.67,-0.0583,1.003,1.65-1.85
-MIN @ DEN,Rudy Gobert 2+ ast + Jaden McDaniels 15+ pra,2,0.7167,0.5909,1.69,1.78,1.59,-0.059,1.001,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 5+ pa,2,0.7049,0.5735,1.74,1.83,1.65,-0.0559,1.0,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pra,2,0.6968,0.5707,1.75,1.84,1.65,-0.0572,1.001,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 15+ pra,2,0.6843,0.5582,1.79,1.88,1.69,-0.0583,0.999,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 15+ pa,2,0.6916,0.5689,1.76,1.85,1.65,-0.0616,0.998,1.50-1.65
+MIN @ DEN,Donte DiVincenzo 10+ pr + Jaden McDaniels 20+ pra,2,0.7269,0.6164,1.62,1.7,1.51,-0.0679,1.004,1.50-1.65
