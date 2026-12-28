@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 20+ pra,2,0.5372,0.4309,2.32,2.44,2.38,0.0269,1.015,2.10-2.50
-MIN @ GSW,Ayo Dosunmu 19+ pts + LaMelo Ball 20+ pr,2,0.4878,0.4082,2.45,2.57,2.47,0.0089,1.019,2.10-2.50
-MIN @ GSW,Ayo Dosunmu 19+ pts + LaMelo Ball 25+ pra,2,0.5179,0.4322,2.31,2.43,2.33,0.0086,1.018,2.10-2.50
-MIN @ GSW,LaMelo Ball 20+ pts + Trey Lyles 5+ pa,2,0.5954,0.492,2.03,2.13,2.05,0.0067,1.005,1.85-2.10
-MIN @ GSW,MIN win + Rudy Gobert 15+ pra,2,0.4057,0.4623,2.16,2.27,2.07,-0.0422,1.007,1.85-2.10
-MIN @ GSW,Jaden McDaniels 10+ ra + Trey Lyles 5+ pa,2,0.6091,0.4652,2.15,2.26,2.05,-0.0444,1.003,1.85-2.10
-MIN @ GSW,Rudy Gobert 20+ pra + LaMelo Ball 20+ pr + Ayo Dosunmu 20+ pra,3,0.626,0.4926,2.03,2.13,1.83,-0.101,1.023,1.65-1.85
-MIN @ GSW,Rudy Gobert 20+ pra + LaMelo Ball 25+ pra + Ayo Dosunmu 20+ pra,3,0.6638,0.521,1.92,2.02,1.72,-0.1022,1.02,1.65-1.85
-MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 15+ pts,3,0.6363,0.5024,1.99,2.09,1.78,-0.1045,1.02,1.65-1.85
-MIN @ GSW,Trey Lyles 5+ pa + Jaden McDaniels 4+ reb + LaMelo Ball 20+ pr,3,0.689,0.5482,1.82,1.92,1.61,-0.118,1.007,1.50-1.65
-MIN @ GSW,Trey Lyles 5+ pa + LaMelo Ball 20+ pr + Ayo Dosunmu 20+ pra,3,0.6925,0.5613,1.78,1.87,1.57,-0.1203,1.011,1.50-1.65
-MIN @ GSW,Trey Lyles 5+ pa + Jaden McDaniels 4+ reb + LaMelo Ball 25+ pra,3,0.7297,0.579,1.73,1.81,1.52,-0.1203,1.004,1.50-1.65
 PHI @ LAC,Jaylen Brown pts under 22.5 + Max Strus 10+ pr,2,0.6409,0.4508,2.22,2.33,2.3,0.0371,0.998,2.10-2.50
 PHI @ LAC,Joel Embiid 29+ pra + PHI win,2,0.4928,0.4101,2.44,2.56,2.5,0.0233,1.032,2.10-2.50
 PHI @ LAC,Max Strus 11+ pts + Brook Lopez 1+ 3pm,2,0.576,0.4233,2.36,2.48,2.42,0.0227,1.008,2.10-2.50
