@@ -1,0 +1,5 @@
+snapshot_utc,game_id,date,matchup,book,spread_home,total,over_price,under_price,ml_home,ml_away,spread_home_price,spread_away_price,spread_home_open,total_open
+2026-12-28T13:27Z,401910207,2026-12-28,NOP @ TOR,Draft Kings,-4.5,223.5,-111.0,-109.0,-184,155,-110.0,-110.0,-5.5,223.5
+2026-12-28T13:27Z,401910208,2026-12-28,CLE @ BOS,Draft Kings,-10.5,221.5,-110.0,-110.0,-405,319,-108.0,-112.0,-10.5,222.5
+2026-12-28T13:27Z,401910209,2026-12-28,GSW @ PHX,Draft Kings,-9.5,219.5,-105.0,-115.0,-372,296,-107.0,-113.0,-8.5,218.5
+2026-12-28T13:27Z,401910210,2026-12-28,MIN @ DEN,Draft Kings,-5.5,232.5,-106.0,-114.0,-216,180,-108.0,-112.0,-5.5,230.5
