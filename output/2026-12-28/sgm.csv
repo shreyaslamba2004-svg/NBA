@@ -1,25 +1,25 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.56,0.434,2.3,2.42,2.22,-0.0355,1.0,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Ja'Kobe Walter 10+ pr,2,0.5455,0.4198,2.38,2.5,2.29,-0.0381,0.995,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 1+ 3pm,2,0.5998,0.4726,2.12,2.22,2.03,-0.0409,1.0,1.85-2.10
-NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5867,0.46,2.17,2.28,2.08,-0.0412,0.999,1.85-2.10
-NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 4+ ast,2,0.5909,0.4649,2.15,2.26,2.06,-0.0416,0.999,1.85-2.10
-NOP @ TOR,Jalen Green pra under 21.5 + Ja'Kobe Walter 10+ pr,2,0.5723,0.4456,2.24,2.36,2.15,-0.0423,0.996,2.10-2.50
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6858,0.5506,1.82,1.91,1.73,-0.0469,1.003,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 1+ 3pm,2,0.6945,0.5584,1.79,1.88,1.7,-0.0483,1.002,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6666,0.5339,1.87,1.97,1.78,-0.0485,1.0,1.65-1.85
-NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Jakob Poeltl 4+ reb,3,0.6386,0.5474,1.83,1.92,1.59,-0.1315,1.007,1.50-1.65
-NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.6478,0.5528,1.81,1.9,1.57,-0.1334,1.003,1.50-1.65
-NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Immanuel Quickley 1+ 3pm,3,0.6564,0.5611,1.78,1.87,1.54,-0.1341,1.003,1.50-1.65
+NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.5602,0.4326,2.31,2.43,2.22,-0.0386,0.996,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Ja'Kobe Walter 10+ pr,2,0.543,0.419,2.39,2.51,2.29,-0.04,0.994,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Saddiq Bey 10+ pr,2,0.5253,0.4047,2.47,2.59,2.37,-0.0405,0.993,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 4+ ast,2,0.59,0.4649,2.15,2.26,2.06,-0.0416,1.0,1.85-2.10
+NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5897,0.4593,2.18,2.29,2.08,-0.0427,0.995,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Saddiq Bey 10+ pr,2,0.6082,0.4795,2.09,2.19,1.99,-0.0453,0.998,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6644,0.5337,1.87,1.97,1.78,-0.0488,1.001,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6787,0.5472,1.83,1.92,1.73,-0.0527,0.999,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.6659,0.5395,1.85,1.95,1.75,-0.0548,0.998,1.65-1.85
+NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.6478,0.5546,1.8,1.89,1.57,-0.1306,1.008,1.50-1.65
+NOP @ TOR,Saddiq Bey 10+ pr + Jamal Shead 5+ pr + Immanuel Quickley 4+ ast,3,0.666,0.5707,1.75,1.84,1.52,-0.1323,1.006,1.50-1.65
+NOP @ TOR,Saddiq Bey 10+ pr + Jamal Shead 5+ pr + Ja'Kobe Walter 1+ 3pm,3,0.6491,0.5542,1.8,1.89,1.57,-0.1326,1.004,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6452,0.4842,2.07,2.17,2.09,0.0137,1.016,1.85-2.10
 CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5733,0.4458,2.24,2.36,2.24,-0.0014,1.017,2.10-2.50
 CLE @ BOS,Sam Merrill 3pm under 2.5 + Evan Mobley 10+ pa,2,0.7091,0.5405,1.85,1.94,1.79,-0.0317,0.996,1.65-1.85
 CLE @ BOS,Sam Hauser 3pm under 1.5 + BOS win,2,0.5496,0.4291,2.33,2.45,2.26,-0.0323,0.988,2.10-2.50
 CLE @ BOS,BOS win + Sam Merrill pra under 14.5,2,0.4965,0.4276,2.34,2.46,2.26,-0.0324,1.028,2.10-2.50
 CLE @ BOS,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7115,0.5522,1.81,1.9,1.75,-0.0325,1.002,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Donovan Mitchell 15+ pa,2,0.7282,0.5596,1.79,1.88,1.73,-0.0326,0.998,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Derrick White 1+ 3pm,2,0.6938,0.5408,1.85,1.94,1.78,-0.0348,1.001,1.65-1.85
 CLE @ BOS,Sam Merrill 3pm under 2.5 + Evan Mobley 10+ pts,2,0.6189,0.4758,2.1,2.21,2.02,-0.0384,0.992,1.85-2.10
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + Sam Merrill 5+ pr,2,0.652,0.5145,1.94,2.04,1.86,-0.0437,0.999,1.85-2.10
+CLE @ BOS,Sam Hauser 3pm under 1.5 + Evan Mobley 10+ pa,2,0.624,0.4949,2.02,2.12,1.93,-0.0451,1.0,1.85-2.10
 CLE @ BOS,BOS win + Evan Mobley 10+ pts,2,0.6494,0.5875,1.7,1.79,1.55,-0.0909,0.984,1.50-1.65
 CLE @ BOS,BOS win + James Harden 4+ ast + Derrick White 1+ 3pm,3,0.6398,0.5689,1.76,1.85,1.52,-0.1332,0.998,1.50-1.65
 CLE @ BOS,BOS win + Evan Mobley 10+ pa + James Harden 4+ ast,3,0.651,0.566,1.77,1.86,1.53,-0.1345,0.989,1.50-1.65
