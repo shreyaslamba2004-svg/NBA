@@ -1,4 +1,15 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+NOP @ TOR,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 2+ ast,2,0.5343,0.3923,2.55,2.68,2.48,-0.0282,1.0,2.10-2.50
+NOP @ TOR,Jamal Shead 5+ ast + Jakob Poeltl 15+ pra,2,0.5184,0.423,2.36,2.48,2.22,-0.0589,1.009,2.10-2.50
+NOP @ TOR,Ja'Kobe Walter 2+ ast + Jakob Poeltl 15+ pra,2,0.5448,0.4359,2.29,2.41,2.16,-0.0593,1.002,2.10-2.50
+NOP @ TOR,Ja'Kobe Walter 2+ ast + RJ Barrett 4+ reb,2,0.549,0.4497,2.22,2.33,2.09,-0.0607,1.008,1.85-2.10
+NOP @ TOR,Allen Graves 3pm under 1.5 + Jakob Poeltl 15+ pra,2,0.6674,0.5352,1.87,1.96,1.75,-0.0619,0.996,1.65-1.85
+NOP @ TOR,Allen Graves 3pm under 1.5 + TOR win,2,0.4815,0.4512,2.22,2.33,2.07,-0.0664,0.985,1.85-2.10
+NOP @ TOR,Allen Graves 3pm under 1.5 + Jakob Poeltl 4+ reb,2,0.7384,0.6089,1.64,1.72,1.53,-0.0678,0.999,1.50-1.65
+NOP @ TOR,Allen Graves 3pm under 1.5 + RJ Barrett 4+ reb,2,0.6693,0.5494,1.82,1.91,1.7,-0.0678,0.997,1.65-1.85
+NOP @ TOR,Ja'Kobe Walter 2+ ast + Jakob Poeltl 4+ reb,2,0.5996,0.4933,2.03,2.13,1.88,-0.0702,0.999,1.85-2.10
+NOP @ TOR,TOR win + Jakob Poeltl 15+ pra,2,0.5043,0.5149,1.94,2.04,1.8,-0.0718,1.013,1.65-1.85
+NOP @ TOR,TOR win + Jakob Poeltl 4+ reb,2,0.5472,0.5745,1.74,1.83,1.57,-0.0954,0.996,1.50-1.65
 CLE @ BOS,BOS win + game under 222.5,2,0.3393,0.3891,2.57,2.7,2.38,-0.0746,1.009,2.10-2.50
 CLE @ BOS,BOS win + game over 222.5,2,0.4072,0.386,2.59,2.72,2.36,-0.0898,0.992,2.10-2.50
 GSW @ PHX,PHX win + game under 218.5,2,0.2894,0.3835,2.61,2.74,2.4,-0.0811,1.002,2.10-2.50

@@ -1,6 +1,6 @@
 # NBA model · Mon 28 Dec 2026 (US date)
 
-Updated **Mon 28 Dec, 04:13 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Mon 28 Dec, 04:33 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -10,19 +10,19 @@ All automatic checks passed (team minutes, player minutes vs recent games, team 
 
 DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Australian books are priced about 40 minutes before each tip. **A DraftKings bet is an early flag:** Aussie lines usually sit close, so check Sportsbet's line and price. **Min odds** is the break-even price on the Blend: any price at or above it is +EV, and the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) works out the stake at the price you actually find.
 
-_No market prices were available for this run._
+_No bets clear the edge threshold right now._
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
 Same rules as best bets, kept apart because the model's tails (big nights, rare outcomes) aren't proven yet. Expect long losing runs even if the edge is real.
 
-_No market prices were available for this run._
+_No long shots clear the edge threshold right now._
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
 Bets that pass the best-bets rules but that Sportsbet doesn't list as far as we know (e.g. odd-number assist milestones like 7+, alt-line unders, turnovers). Ladbrokes, TAB and others sometimes do. Graded in HEALTH.md.
 
-_No market prices were available for this run._
+_Nothing clears the edge threshold right now._
 
 ## Projections
 
@@ -35,7 +35,7 @@ Game lines below assume every questionable player sits; each game's section show
 | NOP @ TOR | Tue 29 Dec 11:30 | 109.0–112.3 | NOP 40% | 2.47 / 1.68 | TOR -3.5 | 221.5 | TOR -5.5 covers 44%; o223.5 45% |
 | CLE @ BOS | Tue 29 Dec 12:00 | 108.3–116.8 | CLE 27% | 3.68 / 1.37 | BOS -8.5 | 224.5 | BOS -10.5 covers 44%; o222.5 55% |
 | GSW @ PHX | Tue 29 Dec 13:00 | 108.0–112.9 | GSW 36% | 2.76 / 1.57 | PHX -4.5 | 220.5 | PHX -10.5 covers 34%; o218.5 55% |
-| MIN @ DEN | Tue 29 Dec 14:30 | 112.4–118.6 | MIN 33% | 3.02 / 1.49 | DEN -6.5 | 231.5 | DEN -5.5 covers 53%; o231.5 49% |
+| MIN @ DEN | Tue 29 Dec 14:30 | 112.4–118.6 | MIN 33% | 3.02 / 1.49 | DEN -6.5 | 231.5 | DEN -5.5 covers 53%; o229.5 53% |
 
 ### NOP @ TOR
 Out: Scottie Barnes (TOR), Trayce Jackson-Davis (TOR), Tyreke Key (TOR), Kawhi Leonard (TOR), Jaron Pierre Jr. (NOP)
@@ -77,13 +77,13 @@ Out: Scottie Barnes (TOR), Trayce Jackson-Davis (TOR), Tyreke Key (TOR), Kawhi L
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| RJ Barrett | 99% | 35.1<br><sub>39,36,33,29,38</sub> | 23.2<br><sub>19,16,9,19,28</sub> |  | 6.3<br><sub>8,9,5,3,9</sub> |  | 4.6<br><sub>6,4,3,3,5</sub> |  | 1.7<br><sub>0,0,1,2,1</sub> |  | 0.9 | 0.4 | 2.8 | 34.1 |
-| Immanuel Quickley | 98% | 33.3<br><sub>38,29,35,21,35</sub> | 20.1<br><sub>30,18,40,12,17</sub> |  | 4.1<br><sub>1,1,3,4,5</sub> |  | 7.7<br><sub>6,7,6,4,6</sub> |  | 2.8<br><sub>4,4,4,2,0</sub> |  | 1.1 | 0.1 | 2.4 | 31.9 |
-| Ja'Kobe Walter | 99% | 33.2<br><sub>34,32,31,21,37</sub> | 12.8<br><sub>16,17,5,5,5</sub> |  | 4.0<br><sub>8,3,5,0,1</sub> |  | 2.4<br><sub>3,2,2,0,3</sub> |  | 2.3<br><sub>3,3,1,1,1</sub> |  | 1.3 | 0.3 | 1.1 | 19.2 |
-| Collin Murray-Boyles | 91% | 28.8<br><sub>28,31,35,25,27</sub> | 14.2<br><sub>17,20,22,14,12</sub> |  | 7.1<br><sub>7,8,11,6,9</sub> |  | 2.8<br><sub>6,6,4,4,2</sub> |  | 0.6<br><sub>1,0,1,1,1</sub> |  | 1.9 | 1.8 | 1.9 | 24.2 |
-| Allen Graves | 99% | 27.0<br><sub>27,30,24,29,29</sub> | 8.4<br><sub>12,4,2,3,9</sub> |  | 5.9<br><sub>9,6,4,8,7</sub> |  | 1.0<br><sub>1,1,0,1,0</sub> |  | 0.8<br><sub>1,0,0,0,1</sub> |  | 0.9 | 0.4 | 0.9 | 15.3 |
-| Jakob Poeltl | 98% | 26.6<br><sub>15,-,-,-,24</sub> | 12.4<br><sub>8,-,-,-,5</sub> |  | 8.2<br><sub>5,-,-,-,9</sub> |  | 2.0<br><sub>0,-,-,-,0</sub> |  | 0.0<br><sub>0,-,-,-,0</sub> |  | 0.9 | 1.3 | 1.5 | 22.7 |
-| Jamal Shead | 99% | 24.2<br><sub>31,27,33,23,17</sub> | 8.5<br><sub>4,11,8,14,0</sub> |  | 2.0<br><sub>1,0,5,2,2</sub> |  | 5.8<br><sub>8,5,4,4,4</sub> |  | 0.9<br><sub>0,1,0,1,0</sub> |  | 0.9 | 0.2 | 1.7 | 16.3 |
+| RJ Barrett | 99% | 35.1<br><sub>39,36,33,29,38</sub> | 23.2<br><sub>19,16,9,19,28</sub> | 22.5 · –<br><sub>o 47% · u 53%</sub> | 6.3<br><sub>8,9,5,3,9</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 4.6<br><sub>6,4,3,3,5</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 1.7<br><sub>0,0,1,2,1</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.9 | 0.4 | 2.8 | 34.1 |
+| Immanuel Quickley | 98% | 33.3<br><sub>38,29,35,21,35</sub> | 20.1<br><sub>30,18,40,12,17</sub> | 19.5 · –<br><sub>o 49% · u 51%</sub> | 4.1<br><sub>1,1,3,4,5</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 7.7<br><sub>6,7,6,4,6</sub> | 7.5<br><sub>o 45% · u 55%</sub> | 2.8<br><sub>4,4,4,2,0</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 1.1 | 0.1 | 2.4 | 31.9 |
+| Ja'Kobe Walter | 99% | 33.2<br><sub>34,32,31,21,37</sub> | 12.8<br><sub>16,17,5,5,5</sub> | 11.5 · –<br><sub>o 49% · u 51%</sub> | 4.0<br><sub>8,3,5,0,1</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 2.4<br><sub>3,2,2,0,3</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 2.3<br><sub>3,3,1,1,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.3 | 0.3 | 1.1 | 19.2 |
+| Collin Murray-Boyles | 91% | 28.8<br><sub>28,31,35,25,27</sub> | 14.2<br><sub>17,20,22,14,12</sub> | 14.5 · –<br><sub>o 48% · u 52%</sub> | 7.1<br><sub>7,8,11,6,9</sub> | 6.5<br><sub>o 48% · u 52%</sub> | 2.8<br><sub>6,6,4,4,2</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.6<br><sub>1,0,1,1,1</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.9 | 1.8 | 1.9 | 24.2 |
+| Allen Graves | 99% | 27.0<br><sub>27,30,24,29,29</sub> | 8.4<br><sub>12,4,2,3,9</sub> | 8.5 · –<br><sub>o 47% · u 53%</sub> | 5.9<br><sub>9,6,4,8,7</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 1.0<br><sub>1,1,0,1,0</sub> |  | 0.8<br><sub>1,0,0,0,1</sub> | 1.5<br><sub>o 30% · u 70%</sub> | 0.9 | 0.4 | 0.9 | 15.3 |
+| Jakob Poeltl | 98% | 26.6<br><sub>15,-,-,-,24</sub> | 12.4<br><sub>8,-,-,-,5</sub> | 10.5 · –<br><sub>o 52% · u 48%</sub> | 8.2<br><sub>5,-,-,-,9</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 2.0<br><sub>0,-,-,-,0</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 0.0<br><sub>0,-,-,-,0</sub> |  | 0.9 | 1.3 | 1.5 | 22.7 |
+| Jamal Shead | 99% | 24.2<br><sub>31,27,33,23,17</sub> | 8.5<br><sub>4,11,8,14,0</sub> | 7.5 · –<br><sub>o 48% · u 52%</sub> | 2.0<br><sub>1,0,5,2,2</sub> |  | 5.8<br><sub>8,5,4,4,4</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 0.9<br><sub>0,1,0,1,0</sub> | 0.5<br><sub>o 62% · u 38%</sub> | 0.9 | 0.2 | 1.7 | 16.3 |
 | Alijah Martin | 96% | 15.8<br><sub>17,15,16,22,15</sub> | 5.7<br><sub>9,6,3,11,0</sub> |  | 2.5<br><sub>3,5,4,3,1</sub> |  | 0.9<br><sub>1,1,0,1,1</sub> |  | 0.6<br><sub>1,1,1,2,0</sub> |  | 0.6 | 0.2 | 0.9 | 9.2 |
 | Malachi Smith | 88% | 13.5<br><sub>8,6,4,15,11</sub> | 4.6<br><sub>0,0,0,3,4</sub> |  | 1.9<br><sub>1,0,0,2,0</sub> |  | 1.5<br><sub>0,0,0,4,1</sub> |  | 0.4<br><sub>0,0,0,1,0</sub> |  | 0.6 | 0.2 | 0.5 | 8.0 |
 | Nate Bittle | 84% | 10.9<br><sub>-,12,4,25,7</sub> | 4.3<br><sub>-,6,2,20,4</sub> |  | 2.2<br><sub>-,4,3,2,2</sub> |  | 0.6<br><sub>-,1,0,1,0</sub> |  | 0.5<br><sub>-,0,0,6,0</sub> |  | 0.3 | 0.8 | 0.6 | 7.1 |
@@ -201,9 +201,9 @@ Out: Trevon Brazile (DEN), DeMar DeRozan (DEN), Rui Hachimura (DEN), Spencer Jon
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 112.4–118.6 | MIN 33% | 3.02 / 1.49 | DEN -6.5 | 231.5 | DEN -5.5 covers 53%; o231.5 49% |
-| Expected (weighted by chance each plays) | 113.6–118.0 | MIN 38% | 2.65 / 1.61 | DEN -4.5 | 231.5 | DEN -5.5 covers 48%; o231.5 50% |
-| if Jonathan Kuminga plays | 114.4–117.8 | MIN 40% | 2.49 / 1.67 | DEN -3.5 | 232.5 | DEN -5.5 covers 45%; o231.5 52% |
+| Confirmed players only | 112.4–118.6 | MIN 33% | 3.02 / 1.49 | DEN -6.5 | 231.5 | DEN -5.5 covers 53%; o229.5 53% |
+| Expected (weighted by chance each plays) | 113.6–118.0 | MIN 38% | 2.65 / 1.61 | DEN -4.5 | 231.5 | DEN -5.5 covers 48%; o229.5 55% |
+| if Jonathan Kuminga plays | 114.4–117.8 | MIN 40% | 2.49 / 1.67 | DEN -3.5 | 232.5 | DEN -5.5 covers 45%; o229.5 56% |
 
 **Questionable players: chance to play, and their projection if they do**
 
