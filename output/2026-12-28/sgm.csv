@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ TOR,Jalen Green ast under 3.5 + Allen Graves 3pm under 1.5,2,0.5969,0.4256,2.35,2.47,2.35,-0.0018,1.002,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 4+ ast,2,0.5909,0.4542,2.2,2.31,2.13,-0.0326,0.999,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.56,0.4318,2.32,2.43,2.24,-0.0329,1.0,2.10-2.50
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6858,0.5384,1.86,1.95,1.79,-0.0385,1.003,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Jamal Shead 5+ pr,2,0.6492,0.5113,1.96,2.05,1.88,-0.0399,1.003,1.85-2.10
-NOP @ TOR,Jalen Green ast under 3.5 + Saddiq Bey 10+ pr,2,0.6127,0.4752,2.1,2.21,2.02,-0.0404,0.996,1.85-2.10
-NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 1+ 3pm,2,0.5998,0.4732,2.11,2.22,2.03,-0.0405,1.0,1.85-2.10
-NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6666,0.534,1.87,1.97,1.78,-0.0479,1.0,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 1+ 3pm,2,0.6945,0.5597,1.79,1.88,1.7,-0.0485,1.002,1.65-1.85
-NOP @ TOR,Allen Graves 3pm under 1.5 + Jamal Shead 5+ pr,2,0.6963,0.5727,1.75,1.83,1.64,-0.0587,1.002,1.50-1.65
-NOP @ TOR,Allen Graves 3pm under 1.5 + Immanuel Quickley 4+ ast,2,0.7335,0.6013,1.66,1.75,1.56,-0.06,0.999,1.50-1.65
-NOP @ TOR,Allen Graves 3pm under 1.5 + Jeremiah Fears 10+ pr,2,0.7295,0.6086,1.64,1.73,1.54,-0.0639,1.001,1.50-1.65
+NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.56,0.434,2.3,2.42,2.22,-0.0355,1.0,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Ja'Kobe Walter 10+ pr,2,0.5455,0.4198,2.38,2.5,2.29,-0.0381,0.995,2.10-2.50
+NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 1+ 3pm,2,0.5998,0.4726,2.12,2.22,2.03,-0.0409,1.0,1.85-2.10
+NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5867,0.46,2.17,2.28,2.08,-0.0412,0.999,1.85-2.10
+NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 4+ ast,2,0.5909,0.4649,2.15,2.26,2.06,-0.0416,0.999,1.85-2.10
+NOP @ TOR,Jalen Green pra under 21.5 + Ja'Kobe Walter 10+ pr,2,0.5723,0.4456,2.24,2.36,2.15,-0.0423,0.996,2.10-2.50
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6858,0.5506,1.82,1.91,1.73,-0.0469,1.003,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 1+ 3pm,2,0.6945,0.5584,1.79,1.88,1.7,-0.0483,1.002,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6666,0.5339,1.87,1.97,1.78,-0.0485,1.0,1.65-1.85
+NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Jakob Poeltl 4+ reb,3,0.6386,0.5474,1.83,1.92,1.59,-0.1315,1.007,1.50-1.65
+NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.6478,0.5528,1.81,1.9,1.57,-0.1334,1.003,1.50-1.65
+NOP @ TOR,Saddiq Bey 10+ pr + Ja'Kobe Walter 10+ pr + Immanuel Quickley 1+ 3pm,3,0.6564,0.5611,1.78,1.87,1.54,-0.1341,1.003,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6452,0.4842,2.07,2.17,2.09,0.0137,1.016,1.85-2.10
 CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5733,0.4458,2.24,2.36,2.24,-0.0014,1.017,2.10-2.50
 CLE @ BOS,Sam Hauser 3pm under 1.5 + BOS win,2,0.5496,0.427,2.34,2.46,2.27,-0.0303,0.988,2.10-2.50
@@ -35,15 +35,15 @@ GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6109,1.64,1.72,1.56,-0.04
 GSW @ PHX,Brandon Williams 3+ ast + Brandin Podziemski 10+ pts,2,0.6283,0.5186,1.93,2.02,1.82,-0.0567,1.004,1.65-1.85
 GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Collin Gillespie 10+ pa,3,0.533,0.5062,1.98,2.07,1.84,-0.0686,1.028,1.65-1.85
 GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5196,1.92,2.02,1.77,-0.0795,1.019,1.65-1.85
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Rudy Gobert 15+ pra,2,0.5795,0.4577,2.18,2.29,2.09,-0.0453,0.999,1.85-2.10
-MIN @ DEN,Donte DiVincenzo 14+ pr + Rudy Gobert 20+ pra,2,0.4768,0.3871,2.58,2.71,2.46,-0.0476,1.013,2.10-2.50
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + LaMelo Ball 20+ pra,2,0.5758,0.4576,2.19,2.29,2.08,-0.048,0.998,1.85-2.10
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + LaMelo Ball 15+ pa,2,0.5862,0.4678,2.14,2.24,2.03,-0.0485,0.999,1.85-2.10
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 1+ 3pm,2,0.5486,0.4402,2.27,2.39,2.16,-0.0489,1.001,2.10-2.50
-MIN @ DEN,Donte DiVincenzo 17+ pra + Rudy Gobert 20+ pra,2,0.4775,0.3964,2.52,2.65,2.4,-0.05,1.016,2.10-2.50
+MIN @ DEN,Donte DiVincenzo 14+ pr + Rudy Gobert 20+ pra,2,0.4768,0.3906,2.56,2.69,2.46,-0.0397,1.013,2.10-2.50
+MIN @ DEN,Donte DiVincenzo 14+ pr + LaMelo Ball 25+ pra,2,0.5003,0.4141,2.42,2.54,2.31,-0.0454,1.011,2.10-2.50
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Rudy Gobert 15+ pra,2,0.5795,0.4595,2.18,2.29,2.07,-0.0467,0.999,1.85-2.10
+MIN @ DEN,Donte DiVincenzo 11+ pts + Rudy Gobert 20+ pra,2,0.4642,0.3855,2.59,2.72,2.47,-0.0477,1.018,2.10-2.50
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + LaMelo Ball 20+ pra,2,0.5758,0.4573,2.19,2.3,2.08,-0.0477,0.998,1.85-2.10
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + LaMelo Ball 15+ pa,2,0.5862,0.4673,2.14,2.25,2.04,-0.0481,0.999,1.85-2.10
 MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pra,2,0.6968,0.5714,1.75,1.84,1.65,-0.0576,1.001,1.50-1.65
-MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 15+ pra,2,0.6843,0.5571,1.79,1.88,1.69,-0.0576,0.999,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 15+ pra,2,0.6843,0.5593,1.79,1.88,1.68,-0.059,0.999,1.65-1.85
 MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pr,2,0.6591,0.543,1.84,1.93,1.73,-0.0608,1.0,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 20+ pra,2,0.6792,0.5564,1.8,1.89,1.69,-0.0613,0.997,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 15+ pa,2,0.6916,0.5689,1.76,1.85,1.65,-0.0616,0.998,1.50-1.65
-MIN @ DEN,Rudy Gobert 20+ pra + LaMelo Ball 20+ pa + Jaden McDaniels 20+ pra,3,0.6201,0.5371,1.86,1.96,1.63,-0.1265,1.017,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 20+ pra,2,0.6792,0.556,1.8,1.89,1.69,-0.061,0.997,1.65-1.85
+MIN @ DEN,Rudy Gobert 20+ pra + Trey Lyles 1+ 3pm,2,0.6545,0.5965,1.68,1.76,1.52,-0.0951,1.002,1.50-1.65
+MIN @ DEN,Rudy Gobert 20+ pra + Jaden McDaniels 20+ pra + LaMelo Ball 20+ pa,3,0.6201,0.541,1.85,1.94,1.61,-0.129,1.017,1.50-1.65
