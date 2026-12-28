@@ -15,7 +15,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910201,DET,1627752,Taurean Prince,Out,,0.0,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,,
 401910201,DET,1630194,Paul Reed,Starting,,1.0,,,1.0
 401910201,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
-401910201,DET,1642449,Tolu Smith,Out,Injury/Illness-LeftKneeSprain,0.0,Smith (knee) has been ruled out for Sunday's game against Portland.,,
+401910201,DET,1642449,Tolu Smith,Out,Injury/Illness-RightKneeSprain,0.0,Smith (knee) has been ruled out for Sunday's game against Portland.,,
 401910201,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
 401910201,POR,1630166,Deni Avdija,Starting,,1.0,,,1.0
 401910201,POR,1641739,Toumani Camara,Starting,,1.0,,,1.0
@@ -76,7 +76,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910203,DEN,201942,DeMar DeRozan,Out,PersonalReasons,0.0,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",,
 401910203,DEN,904065813,Alpha Diallo,,,1.0,,,
 401910203,DEN,1627739,Kris Dunn,,,1.0,,,
-401910203,DEN,1629060,Rui Hachimura,Doubtful,Injury/Illness-Illness,0.2,"Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",,
+401910203,DEN,1629060,Rui Hachimura,Out,Injury/Illness-Illness,0.0,"Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",,
 401910203,DEN,1641747,DaRon Holmes II,,,1.0,,,
 401910203,DEN,904565698,Bryce Hopkins,,,1.0,,,
 401910203,DEN,1629661,Cameron Johnson,,,1.0,,,
@@ -89,11 +89,11 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910203,DEN,1631124,Julian Strawther,,,1.0,,,
 401910203,DEN,1641715,Cam Whitmore,,,1.0,,,
 401910203,IND,1641738,Kobe Brown,,,1.0,,,
-401910203,IND,1642277,Johnny Furphy,Questionable,,0.55,Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.,,
+401910203,IND,1642277,Johnny Furphy,Out,,0.0,Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.,,
 401910203,IND,1630169,Tyrese Haliburton,Out,Injury/Illness-LeftHamstringStrain,0.0,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,
 401910203,IND,1630643,Jay Huff,,,1.0,,,
 401910203,IND,1631245,Quenton Jackson,Out,,0.0,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,
-401910203,IND,204456,T.J. McConnell,Questionable,,0.55,McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.,,
+401910203,IND,204456,T.J. McConnell,Available,,1.0,McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.,,
 401910203,IND,1626204,Larry Nance Jr.,,,1.0,,,
 401910203,IND,1629614,Andrew Nembhard,,,1.0,,,
 401910203,IND,1630174,Aaron Nesmith,Out,Injury/Illness-RightAnkleSoreness,0.0,Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.,,
@@ -150,7 +150,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910205,LAC,1630543,Isaiah Jackson,Out,Injury/Illness-Illness,0.0,Jackson (illness) has been ruled out for Sunday's game against Philadelphia.,,
 401910205,LAC,201572,Brook Lopez,,,1.0,,,
 401910205,LAC,905105832,Nick Martinelli,,,1.0,,,
-401910205,LAC,1641757,Baba Miller,Questionable,,0.55,"Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",,
+401910205,LAC,1641757,Baba Miller,Questionable,Injury/Illness-RightFoot,0.55,"Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",,
 401910205,LAC,905108024,Yanic Konan Niederhauser,,,1.0,,,
 401910205,LAC,1630192,Zeke Nnaji,,,1.0,,,
 401910205,LAC,1629618,Jalen Pickett,,,1.0,,,
@@ -174,7 +174,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910205,PHI,1629014,Anfernee Simons,,,1.0,,,
 401910205,PHI,1629731,Dean Wade,,,1.0,,,
 401910205,PHI,1631133,Jabari Walker,,,1.0,,,
-401910206,LAL,905113969,Cameron Carr,Questionable,Injury/Illness-RightHipContusion,0.55,Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.,,
+401910206,LAL,905113969,Cameron Carr,Doubtful,Injury/Illness-RightHipContusion,0.2,Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.,,
 401910206,LAL,905105817,Carson Cooper,,,1.0,,,
 401910206,LAL,1629029,Luka Doncic,Doubtful,,0.2,Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.,,
 401910206,LAL,1629656,Quentin Grimes,Available,Injury/Illness-RightFingerSplint,1.0,,,
@@ -187,7 +187,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910206,LAL,1630572,Sandro Mamukelashvili,,,1.0,,,
 401910206,LAL,1643024,Chris Manon,,,1.0,,,
 401910206,LAL,905114350,AK Okereke,,,1.0,,,
-401910206,LAL,1630559,Austin Reaves,,,1.0,,,
+401910206,LAL,1630559,Austin Reaves,Questionable,Injury/Illness-Illness,0.55,,,
 401910206,LAL,1629012,Collin Sexton,,,1.0,,,
 401910206,LAL,1642876,Adou Thiero,Available,Injury/Illness-FaceMask,1.0,,,
 401910206,LAL,1629680,Matisse Thybulle,,,1.0,,,
