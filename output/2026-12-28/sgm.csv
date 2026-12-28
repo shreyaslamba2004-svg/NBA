@@ -23,27 +23,27 @@ CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.7178,0.564,1.77,1.
 CLE @ BOS,BOS win + Evan Mobley 10+ pts,2,0.6511,0.5867,1.7,1.79,1.55,-0.0891,0.985,1.50-1.65
 CLE @ BOS,BOS win + Sam Merrill 5+ pr + Peyton Watson 10+ pra,3,0.6533,0.5598,1.79,1.88,1.56,-0.1286,0.991,1.50-1.65
 CLE @ BOS,BOS win + Evan Mobley 10+ pa + Peyton Watson 10+ pra,3,0.6312,0.5411,1.85,1.94,1.6,-0.1324,0.986,1.50-1.65
-GSW @ PHX,Charles Bassey pr under 21.5 + PHX win,2,0.5251,0.4461,2.24,2.35,2.33,0.0404,1.017,2.10-2.50
-GSW @ PHX,Charles Bassey reb under 9.5 + PHX win,2,0.5096,0.4337,2.31,2.42,2.35,0.0188,0.996,2.10-2.50
-GSW @ PHX,Charles Bassey reb under 9.5 + Brandon Williams 10+ pr,2,0.6721,0.4582,2.18,2.29,2.22,0.0162,0.997,2.10-2.50
-GSW @ PHX,Charles Bassey pr under 21.5 + Ryan Dunn 5+ pr,2,0.6703,0.4825,2.07,2.18,2.07,-0.0015,1.001,1.85-2.10
-GSW @ PHX,Charles Bassey reb under 9.5 + Ryan Dunn 5+ pr,2,0.6641,0.4788,2.09,2.19,2.08,-0.0019,1.001,1.85-2.10
-GSW @ PHX,Charles Bassey pr under 21.5 + Brandin Podziemski 10+ pts,2,0.6996,0.5043,1.98,2.08,1.97,-0.0067,0.996,1.85-2.10
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6207,1.61,1.69,1.55,-0.0395,1.014,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5884,1.7,1.78,1.62,-0.0474,1.011,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6099,1.64,1.72,1.56,-0.0474,1.013,1.50-1.65
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5166,1.94,2.03,1.79,-0.0775,1.019,1.65-1.85
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Ryan Dunn 5+ pr,3,0.5242,0.5081,1.97,2.07,1.8,-0.0843,1.019,1.65-1.85
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Miles Bridges 4+ reb,3,0.5309,0.5119,1.95,2.05,1.79,-0.0859,1.015,1.65-1.85
-MIN @ DEN,MIN +5.5 + Rudy Gobert 20+ pra,2,0.3805,0.4,2.5,2.63,2.45,-0.0198,1.041,2.10-2.50
-MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 10+ pr,2,0.5953,0.4532,2.21,2.32,2.14,-0.0319,1.0,2.10-2.50
-MIN @ DEN,MIN +5.5 + Donte DiVincenzo 10+ pra,2,0.4247,0.4366,2.29,2.41,2.21,-0.0355,1.016,2.10-2.50
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 5+ pr,2,0.5969,0.4673,2.14,2.25,2.05,-0.0416,0.999,1.85-2.10
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Donte DiVincenzo 5+ pa,2,0.5968,0.4711,2.12,2.23,2.03,-0.0437,1.0,1.85-2.10
-MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Rudy Gobert 15+ pra,2,0.5795,0.4586,2.18,2.29,2.08,-0.046,0.999,1.85-2.10
-MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 10+ pra,2,0.6608,0.5241,1.91,2.0,1.82,-0.0475,1.0,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 5+ pa,2,0.7049,0.5735,1.74,1.83,1.65,-0.0559,1.0,1.50-1.65
-MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pra,2,0.6968,0.5707,1.75,1.84,1.65,-0.0572,1.001,1.65-1.85
-MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 15+ pra,2,0.6843,0.5582,1.79,1.88,1.69,-0.0583,0.999,1.65-1.85
+GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pr,2,0.6416,0.4239,2.36,2.48,2.43,0.0304,0.996,2.10-2.50
+GSW @ PHX,Charles Bassey pr under 20.5 + Oso Ighodaro 5+ pa,2,0.6365,0.4381,2.28,2.4,2.32,0.0145,0.996,2.10-2.50
+GSW @ PHX,Charles Bassey pts under 11.5 + Brandon Williams 10+ pr,2,0.6175,0.4204,2.38,2.5,2.41,0.0125,0.993,2.10-2.50
+GSW @ PHX,Charles Bassey reb under 9.5 + Oso Ighodaro 5+ pa,2,0.6671,0.4834,2.07,2.17,2.05,-0.0096,0.998,1.85-2.10
+GSW @ PHX,Brandon Williams 18+ pra + Brandin Podziemski 10+ pts,2,0.6426,0.4766,2.1,2.2,2.07,-0.0127,1.004,1.85-2.10
+GSW @ PHX,Charles Bassey reb under 9.5 + Ryan Dunn 5+ pr,2,0.6641,0.4919,2.03,2.13,2.0,-0.0151,1.001,1.85-2.10
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6243,1.6,1.68,1.54,-0.0416,1.014,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5886,1.7,1.78,1.62,-0.0475,1.011,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6106,1.64,1.72,1.56,-0.0479,1.013,1.50-1.65
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Collin Gillespie 10+ pa,3,0.533,0.506,1.98,2.08,1.84,-0.0685,1.028,1.65-1.85
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5197,1.92,2.02,1.77,-0.0796,1.019,1.65-1.85
+GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Ryan Dunn 5+ pr,3,0.5242,0.5087,1.97,2.06,1.8,-0.0847,1.019,1.65-1.85
+MIN @ DEN,MIN +5.5 + Rudy Gobert 20+ pra,2,0.3805,0.3989,2.51,2.63,2.46,-0.0188,1.041,2.10-2.50
+MIN @ DEN,MIN +5.5 + LaMelo Ball 25+ pra,2,0.3986,0.4267,2.34,2.46,2.27,-0.0302,1.037,2.10-2.50
+MIN @ DEN,MIN +5.5 + LaMelo Ball 20+ pa,2,0.4081,0.4387,2.28,2.39,2.21,-0.0323,1.036,2.10-2.50
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + Rudy Gobert 15+ pra,2,0.5795,0.4579,2.18,2.29,2.08,-0.0454,0.999,1.85-2.10
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + LaMelo Ball 15+ pa,2,0.5862,0.4678,2.14,2.24,2.03,-0.0485,0.999,1.85-2.10
+MIN @ DEN,Derrick Jones Jr. pts under 10.5 + LaMelo Ball 20+ pra,2,0.5758,0.4585,2.18,2.29,2.07,-0.0487,0.998,1.85-2.10
+MIN @ DEN,Christian Braun 3pm under 1.5 + Jaden McDaniels 15+ pra,2,0.6968,0.5714,1.75,1.84,1.65,-0.0576,1.001,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + Rudy Gobert 15+ pra,2,0.6843,0.5574,1.79,1.88,1.69,-0.0577,0.999,1.65-1.85
 MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 15+ pa,2,0.6916,0.5689,1.76,1.85,1.65,-0.0616,0.998,1.50-1.65
-MIN @ DEN,Donte DiVincenzo 10+ pr + Jaden McDaniels 20+ pra,2,0.7269,0.6164,1.62,1.7,1.51,-0.0679,1.004,1.50-1.65
+MIN @ DEN,Christian Braun 3pm under 1.5 + LaMelo Ball 20+ pra,2,0.6792,0.5575,1.79,1.88,1.68,-0.062,0.997,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 1+ 3pm,2,0.6465,0.5335,1.87,1.97,1.76,-0.0624,0.999,1.65-1.85
+MIN @ DEN,Rudy Gobert 20+ pra + Trey Lyles 1+ 3pm,2,0.6545,0.5935,1.69,1.77,1.53,-0.0933,1.002,1.50-1.65
