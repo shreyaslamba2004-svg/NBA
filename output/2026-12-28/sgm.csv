@@ -1,17 +1,31 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+NOP @ TOR,Jalen Green ast under 3.5 + Allen Graves 3pm under 1.5,2,0.609,0.4167,2.4,2.52,2.39,-0.0044,1.005,2.10-2.50
+NOP @ TOR,Jeremiah Fears ast under 5.5 + Allen Graves 3pm under 1.5,2,0.5731,0.4095,2.44,2.56,2.38,-0.0243,1.001,2.10-2.50
 NOP @ TOR,Jalen Green pa under 17.5 + Jakob Poeltl 15+ pra,2,0.5447,0.3976,2.51,2.64,2.44,-0.0311,0.997,2.10-2.50
-NOP @ TOR,Jalen Green pa under 17.5 + Jamal Shead 5+ pr,2,0.586,0.4323,2.31,2.43,2.23,-0.034,0.998,2.10-2.50
-NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 15+ pra,2,0.6181,0.4602,2.17,2.28,2.1,-0.035,1.001,1.85-2.10
-NOP @ TOR,Jalen Green pa under 17.5 + Ja'Kobe Walter 1+ 3pm,2,0.5968,0.4475,2.23,2.35,2.15,-0.0361,1.001,2.10-2.50
-NOP @ TOR,Jalen Green ast under 3.5 + Jamal Shead 5+ pr,2,0.6635,0.4993,2.0,2.1,1.92,-0.0399,1.0,1.85-2.10
-NOP @ TOR,Jalen Green pa under 17.5 + Immanuel Quickley 1+ 3pm,2,0.6133,0.4667,2.14,2.25,2.06,-0.0402,1.001,1.85-2.10
-NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.6805,0.5201,1.92,2.02,1.84,-0.0454,0.999,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 1+ 3pm,2,0.6923,0.5373,1.86,1.95,1.77,-0.049,0.999,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6762,0.5251,1.9,2.0,1.81,-0.0511,0.997,1.65-1.85
-NOP @ TOR,Derik Queen ast under 2.5 + Immanuel Quickley 1+ 3pm,2,0.656,0.5598,1.79,1.88,1.64,-0.0807,1.001,1.50-1.65
-NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra + Ja'Kobe Walter 1+ 3pm,3,0.6262,0.5445,1.84,1.93,1.58,-0.1392,1.011,1.50-1.65
-NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 5+ pr + Ja'Kobe Walter 1+ 3pm,3,0.6653,0.5697,1.76,1.84,1.51,-0.1397,1.006,1.50-1.65
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 15+ pra,2,0.6181,0.4649,2.15,2.26,2.07,-0.0389,1.001,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Jamal Shead 5+ pr,2,0.6635,0.506,1.98,2.07,1.89,-0.0447,1.0,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 10+ pr,2,0.6421,0.4861,2.06,2.16,1.96,-0.0449,0.997,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6749,0.5202,1.92,2.02,1.83,-0.0465,1.001,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.6805,0.5254,1.9,2.0,1.81,-0.0493,0.999,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6762,0.5293,1.89,1.98,1.79,-0.0544,0.997,1.65-1.85
+NOP @ TOR,Allen Graves 3pm under 1.5 + Jamal Shead 5+ pr,2,0.7192,0.5835,1.71,1.8,1.6,-0.0678,0.998,1.50-1.65
+NOP @ TOR,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.7309,0.5993,1.67,1.75,1.55,-0.0703,0.999,1.50-1.65
+NOP @ TOR,Allen Graves 3pm under 1.5 + Jakob Poeltl 4+ reb,2,0.7384,0.6066,1.65,1.73,1.53,-0.0711,0.999,1.50-1.65
 CLE @ BOS,BOS win + game under 222.5,2,0.3393,0.3849,2.6,2.73,2.4,-0.0746,1.009,2.10-2.50
-CLE @ BOS,BOS win + game over 222.5,2,0.4072,0.3819,2.62,2.75,2.38,-0.0898,0.992,2.10-2.50
-GSW @ PHX,PHX win + game under 218.5,2,0.2894,0.3846,2.6,2.73,2.39,-0.0812,1.002,2.10-2.50
-GSW @ PHX,PHX win + game over 218.5,2,0.3484,0.3834,2.61,2.74,2.39,-0.0842,0.998,2.10-2.50
+CLE @ BOS,BOS -10.5 + Jayson Tatum 2+ 3pm,2,0.3904,0.4047,2.47,2.59,2.28,-0.0768,1.026,2.10-2.50
+CLE @ BOS,BOS win + Jayson Tatum 3+ 3pm,2,0.4748,0.4772,2.1,2.2,1.93,-0.0783,1.02,1.85-2.10
+CLE @ BOS,game over 222.5 + Jayson Tatum 2+ 3pm,2,0.4669,0.4148,2.41,2.53,2.22,-0.0787,1.024,2.10-2.50
+CLE @ BOS,Derrick White 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.5052,0.4517,2.21,2.32,2.0,-0.098,0.998,1.85-2.10
+CLE @ BOS,BOS win + Jayson Tatum 3pm under 3.5,2,0.4252,0.4381,2.28,2.4,2.0,-0.1257,0.975,1.85-2.10
+GSW @ PHX,Jordan Goodwin 3pm under 1.5 + Collin Gillespie 1+ 3pm,2,0.5364,0.4371,2.29,2.4,2.13,-0.0688,0.998,2.10-2.50
+GSW @ PHX,Jordan Goodwin 3pm under 1.5 + Devin Booker 1+ 3pm,2,0.5335,0.4382,2.28,2.4,2.12,-0.069,1.0,2.10-2.50
+GSW @ PHX,PHX win + Miles Bridges 2+ 3pm,2,0.4007,0.4789,2.09,2.19,1.94,-0.0697,1.032,1.85-2.10
+GSW @ PHX,PHX win + Dejounte Murray 1+ 3pm,2,0.4324,0.5072,1.97,2.07,1.82,-0.0782,1.015,1.65-1.85
+GSW @ PHX,Jordan Goodwin 3pm under 1.5 + PHX win,2,0.3662,0.3697,2.7,2.84,2.49,-0.0793,0.968,2.10-2.50
+GSW @ PHX,game over 218.5 + Collin Gillespie 1+ 3pm,2,0.5045,0.4559,2.19,2.3,2.01,-0.084,1.018,1.85-2.10
+GSW @ PHX,PHX -9.5 + Collin Gillespie 1+ 3pm,2,0.3414,0.4566,2.19,2.3,1.99,-0.0899,1.011,1.85-2.10
+GSW @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.5587,0.491,2.04,2.14,1.85,-0.0932,0.997,1.65-1.85
+GSW @ PHX,Dejounte Murray 1+ 3pm + Collin Gillespie 1+ 3pm,2,0.6072,0.5748,1.74,1.83,1.55,-0.1062,1.003,1.50-1.65
+GSW @ PHX,Dejounte Murray 1+ 3pm + Devin Booker 1+ 3pm,2,0.6017,0.5741,1.74,1.83,1.55,-0.1098,1.001,1.50-1.65
+GSW @ PHX,Devin Booker 1+ 3pm + Miles Bridges 2+ 3pm,2,0.5504,0.5351,1.87,1.96,1.66,-0.1131,1.005,1.65-1.85
+GSW @ PHX,PHX win + Collin Gillespie 1+ 3pm + Jordan Goodwin 1+ 3pm,3,0.4558,0.5431,1.84,1.93,1.59,-0.1346,1.028,1.50-1.65
