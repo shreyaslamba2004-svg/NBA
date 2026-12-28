@@ -12,17 +12,17 @@ NOP @ TOR,Jamal Shead 5+ pr + Ja'Kobe Walter 10+ pr + RJ Barrett 4+ reb,3,0.6285
 NOP @ TOR,Saddiq Bey 10+ pr + Jamal Shead 5+ pr + Ja'Kobe Walter 10+ pr,3,0.6158,0.5267,1.9,1.99,1.64,-0.1351,1.002,1.50-1.65
 NOP @ TOR,Saddiq Bey 10+ pr + Jamal Shead 5+ pr + RJ Barrett 4+ reb,3,0.6092,0.5249,1.91,2.0,1.65,-0.1361,1.004,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6451,0.4848,2.06,2.17,2.09,0.0149,1.018,1.85-2.10
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5701,0.4389,2.28,2.39,2.27,-0.0033,1.011,2.10-2.50
-CLE @ BOS,Sam Hauser 3pm under 1.5 + BOS win,2,0.5495,0.4187,2.39,2.51,2.33,-0.0245,0.985,2.10-2.50
-CLE @ BOS,BOS win + Sam Merrill pra under 14.5,2,0.494,0.4218,2.37,2.49,2.3,-0.0283,1.03,2.10-2.50
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5701,0.4411,2.27,2.38,2.26,-0.0053,1.011,2.10-2.50
 CLE @ BOS,Sam Merrill 3pm under 2.5 + Evan Mobley 10+ pa,2,0.7095,0.5414,1.85,1.94,1.79,-0.0313,0.997,1.65-1.85
-CLE @ BOS,Sam Hauser 3pm under 1.5 + Evan Mobley 10+ pa,2,0.6273,0.4853,2.06,2.16,1.99,-0.0337,1.001,1.85-2.10
-CLE @ BOS,Sam Hauser 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6455,0.4992,2.0,2.1,1.93,-0.035,0.999,1.85-2.10
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Evan Mobley 4+ reb,2,0.7173,0.561,1.78,1.87,1.72,-0.0367,1.0,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.7178,0.564,1.77,1.86,1.71,-0.0372,1.001,1.65-1.85
-CLE @ BOS,BOS win + Evan Mobley 10+ pts,2,0.6511,0.5867,1.7,1.79,1.55,-0.0891,0.985,1.50-1.65
-CLE @ BOS,BOS win + Sam Merrill 5+ pr + Peyton Watson 10+ pra,3,0.6533,0.5598,1.79,1.88,1.56,-0.1286,0.991,1.50-1.65
-CLE @ BOS,BOS win + Evan Mobley 10+ pa + Peyton Watson 10+ pra,3,0.6312,0.5411,1.85,1.94,1.6,-0.1324,0.986,1.50-1.65
+CLE @ BOS,BOS win + Sam Merrill pr under 12.5,2,0.5043,0.4318,2.32,2.43,2.24,-0.0327,1.026,2.10-2.50
+CLE @ BOS,BOS win + Sam Merrill pra under 14.5,2,0.494,0.4273,2.34,2.46,2.26,-0.0331,1.03,2.10-2.50
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 10+ pra,2,0.651,0.498,2.01,2.11,1.94,-0.035,0.994,1.85-2.10
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Evan Mobley 4+ reb,2,0.7173,0.5615,1.78,1.87,1.71,-0.0371,1.0,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Derrick White 1+ 3pm,2,0.6896,0.5394,1.85,1.95,1.78,-0.0373,0.999,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Evan Mobley 10+ pts,2,0.6175,0.4724,2.12,2.22,2.04,-0.0376,0.991,1.85-2.10
+CLE @ BOS,BOS win + Evan Mobley 10+ pts,2,0.6511,0.5847,1.71,1.8,1.56,-0.0879,0.985,1.50-1.65
+CLE @ BOS,BOS win + Sam Merrill 5+ pr + Peyton Watson 10+ pra,3,0.6533,0.5593,1.79,1.88,1.56,-0.1283,0.991,1.50-1.65
+CLE @ BOS,BOS win + Peyton Watson 10+ pra + Derrick White 1+ 3pm,3,0.6173,0.542,1.85,1.94,1.6,-0.1321,0.995,1.50-1.65
 GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pr,2,0.6416,0.4239,2.36,2.48,2.43,0.0304,0.996,2.10-2.50
 GSW @ PHX,Charles Bassey pr under 20.5 + Oso Ighodaro 5+ pa,2,0.6365,0.4381,2.28,2.4,2.32,0.0145,0.996,2.10-2.50
 GSW @ PHX,Charles Bassey pts under 11.5 + Brandon Williams 10+ pr,2,0.6175,0.4204,2.38,2.5,2.41,0.0125,0.993,2.10-2.50
