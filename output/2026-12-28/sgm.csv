@@ -1,25 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5913,0.4553,2.2,2.31,2.12,-0.0349,0.998,2.10-2.50
-NOP @ TOR,Jalen Green pa under 18.5 + Jamal Shead 5+ pr,2,0.6072,0.4683,2.14,2.24,2.06,-0.0354,0.999,1.85-2.10
-NOP @ TOR,Michael Porter Jr. pra under 26.5 + Jamal Shead 5+ pr,2,0.5473,0.4243,2.36,2.47,2.27,-0.0376,0.999,2.10-2.50
-NOP @ TOR,Jalen Green pra under 21.5 + Jakob Poeltl 15+ pra,2,0.5477,0.4244,2.36,2.47,2.27,-0.0376,0.998,2.10-2.50
-NOP @ TOR,Jalen Green pra under 21.5 + Immanuel Quickley 4+ ast,2,0.614,0.4835,2.07,2.17,1.98,-0.041,1.0,1.85-2.10
-NOP @ TOR,Jalen Green pa under 18.5 + Immanuel Quickley 4+ ast,2,0.6299,0.4969,2.01,2.11,1.93,-0.0424,1.0,1.85-2.10
-NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.667,0.5341,1.87,1.97,1.78,-0.0489,1.0,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6703,0.537,1.86,1.96,1.77,-0.049,1.0,1.65-1.85
-NOP @ TOR,Jalen Green ast under 3.5 + Ja'Kobe Walter 1+ 3pm,2,0.6578,0.5311,1.88,1.98,1.78,-0.0529,0.998,1.65-1.85
-NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra,2,0.6716,0.6065,1.65,1.73,1.5,-0.0884,1.006,1.50-1.65
-NOP @ TOR,Jakob Poeltl 15+ pra + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.635,0.5504,1.82,1.91,1.58,-0.1287,1.015,1.50-1.65
-NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra + Immanuel Quickley 4+ ast,3,0.6153,0.5351,1.87,1.96,1.63,-0.1298,1.014,1.50-1.65
-CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6615,0.4883,2.05,2.15,2.1,0.0249,1.016,1.85-2.10
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5794,0.4329,2.31,2.43,2.36,0.0206,1.017,2.10-2.50
-CLE @ BOS,Evan Mobley pts under 15.5 + BOS win,2,0.51,0.4099,2.44,2.56,2.46,0.0087,1.039,2.10-2.50
-CLE @ BOS,Evan Mobley pa under 18.5 + BOS win,2,0.4931,0.4039,2.48,2.6,2.48,0.0031,1.042,2.10-2.50
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.749,0.559,1.79,1.88,1.76,-0.0181,0.999,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7304,0.5514,1.81,1.9,1.77,-0.0223,0.999,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7101,0.5321,1.88,1.97,1.84,-0.0229,0.996,1.65-1.85
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + Peyton Watson 5+ pa,2,0.6546,0.4945,2.02,2.12,1.97,-0.0243,0.999,1.85-2.10
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6563,0.5011,2.0,2.1,1.94,-0.028,0.999,1.85-2.10
+NOP @ TOR,Jalen Green pra under 21.5 + Jamal Shead 5+ pr,2,0.5913,0.4546,2.2,2.31,2.12,-0.0343,0.998,2.10-2.50
+NOP @ TOR,Jalen Green pa under 18.5 + Jamal Shead 5+ pr,2,0.6072,0.4676,2.14,2.25,2.06,-0.0348,0.999,1.85-2.10
+NOP @ TOR,Michael Porter Jr. pra under 26.5 + Jamal Shead 5+ pr,2,0.5473,0.425,2.35,2.47,2.26,-0.0385,0.999,2.10-2.50
+NOP @ TOR,Jalen Green pra under 21.5 + Jakob Poeltl 15+ pra,2,0.5477,0.4255,2.35,2.47,2.26,-0.0386,0.998,2.10-2.50
+NOP @ TOR,Jalen Green pra under 21.5 + Immanuel Quickley 4+ ast,2,0.614,0.4826,2.07,2.18,1.99,-0.0403,1.0,1.85-2.10
+NOP @ TOR,Jalen Green pa under 18.5 + Immanuel Quickley 4+ ast,2,0.6299,0.496,2.02,2.12,1.93,-0.0417,1.0,1.85-2.10
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 4+ ast,2,0.6703,0.536,1.87,1.96,1.78,-0.0483,1.0,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Jakob Poeltl 4+ reb,2,0.667,0.5336,1.87,1.97,1.78,-0.0485,1.0,1.65-1.85
+NOP @ TOR,Jalen Green ast under 3.5 + Immanuel Quickley 1+ 3pm,2,0.6857,0.5549,1.8,1.89,1.71,-0.0522,1.0,1.65-1.85
+NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra,2,0.6716,0.6065,1.65,1.73,1.5,-0.0885,1.006,1.50-1.65
+NOP @ TOR,Jakob Poeltl 15+ pra + Jamal Shead 10+ pra + Immanuel Quickley 4+ ast,3,0.6153,0.5341,1.87,1.97,1.63,-0.1293,1.014,1.50-1.65
+NOP @ TOR,Jakob Poeltl 15+ pra + Ja'Kobe Walter 10+ pr + Immanuel Quickley 4+ ast,3,0.635,0.5518,1.81,1.9,1.58,-0.1295,1.015,1.50-1.65
+CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6615,0.4874,2.05,2.15,2.1,0.0258,1.016,2.10-2.50
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5794,0.4352,2.3,2.41,2.34,0.0181,1.017,2.10-2.50
+CLE @ BOS,Evan Mobley pts under 15.5 + BOS win,2,0.51,0.4151,2.41,2.53,2.42,0.0032,1.039,2.10-2.50
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.749,0.5583,1.79,1.88,1.76,-0.0175,0.999,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7101,0.5312,1.88,1.98,1.84,-0.0221,0.996,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.7304,0.5515,1.81,1.9,1.77,-0.0221,0.999,1.65-1.85
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + Peyton Watson 5+ pa,2,0.6546,0.4974,2.01,2.11,1.96,-0.027,0.999,1.85-2.10
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6563,0.5,2.0,2.1,1.94,-0.0277,0.999,1.85-2.10
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.667,0.5104,1.96,2.06,1.9,-0.0286,0.997,1.85-2.10
+CLE @ BOS,BOS win + Sam Merrill 5+ pr + Jayson Tatum 2+ 3pm,3,0.6409,0.572,1.75,1.84,1.53,-0.1271,1.004,1.50-1.65
+CLE @ BOS,BOS win + Derrick White 1+ 3pm + Jayson Tatum 2+ 3pm,3,0.6162,0.5624,1.78,1.87,1.55,-0.1273,1.012,1.50-1.65
+CLE @ BOS,BOS win + Peyton Watson 5+ pa + Jayson Tatum 2+ 3pm,3,0.638,0.568,1.76,1.85,1.53,-0.1282,1.002,1.50-1.65
 GSW @ PHX,Charles Bassey pts under 11.5 + PHX win,2,0.4835,0.4223,2.37,2.49,2.45,0.0351,1.025,2.10-2.50
 GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pr,2,0.6416,0.4301,2.33,2.44,2.38,0.0243,0.996,2.10-2.50
 GSW @ PHX,Charles Bassey pr under 20.5 + Brandon Williams 10+ pa,2,0.6501,0.4425,2.26,2.37,2.3,0.0198,0.997,2.10-2.50
