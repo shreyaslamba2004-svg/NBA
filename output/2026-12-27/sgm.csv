@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + DEN win,2,0.4388,0.4321,2.31,2.43,2.43,0.0517,1.045,2.10-2.50
-IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3716,0.4061,2.46,2.59,2.49,0.0125,1.052,2.10-2.50
-IND @ DEN,Julian Strawther pts under 11.5 + Andrew Nembhard 6+ ast,2,0.4915,0.4035,2.48,2.6,2.48,-0.0012,1.0,2.10-2.50
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5134,0.473,2.11,2.22,2.06,-0.0258,0.995,1.85-2.10
-IND @ DEN,Derrick Jones Jr. pts under 11.5 + Ivica Zubac 6+ reb,2,0.5416,0.4652,2.15,2.26,2.06,-0.0419,0.998,1.85-2.10
-IND @ DEN,Kelly Oubre Jr. 6+ ra + Obi Toppin 1+ 3pm,2,0.6043,0.4664,2.14,2.25,2.05,-0.0447,1.003,1.85-2.10
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6224,0.6082,1.64,1.73,1.53,-0.0679,1.011,1.50-1.65
-IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6068,0.609,1.64,1.72,1.5,-0.0848,1.0,1.50-1.65
-IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6192,0.5928,1.69,1.77,1.54,-0.0854,0.985,1.50-1.65
-IND @ DEN,DEN win + Obi Toppin 1+ 3pm + Jamal Murray 2+ 3pm,3,0.5686,0.5215,1.92,2.01,1.7,-0.1137,1.008,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.5376,0.5058,1.98,2.08,1.73,-0.1253,1.003,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.531,0.5025,1.99,2.09,1.74,-0.1257,1.005,1.65-1.85
-MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 20+ pra,2,0.5372,0.4346,2.3,2.42,2.37,0.0298,1.015,2.10-2.50
-MIN @ GSW,Ayo Dosunmu 18+ pts + Rudy Gobert 20+ pra,2,0.5427,0.4343,2.3,2.42,2.35,0.0212,1.012,2.10-2.50
-MIN @ GSW,Ayo Dosunmu 18+ pts + LaMelo Ball 25+ pra,2,0.5635,0.4718,2.12,2.23,2.14,0.0096,1.015,2.10-2.50
-MIN @ GSW,LaMelo Ball 20+ pts + Jaden McDaniels 15+ pr,2,0.5941,0.502,1.99,2.09,2.0,0.006,1.006,1.85-2.10
-MIN @ GSW,Ayo Dosunmu 18+ pts + Jaden McDaniels 15+ pr,2,0.6002,0.5016,1.99,2.09,1.99,-0.0024,1.003,1.85-2.10
-MIN @ GSW,Brandin Podziemski 15+ pts + Jaden McDaniels 15+ pr,2,0.5595,0.4744,2.11,2.21,2.03,-0.0379,1.001,1.85-2.10
-MIN @ GSW,Rudy Gobert 20+ pra + Ayo Dosunmu 20+ pra + LaMelo Ball 20+ pr,3,0.626,0.4958,2.02,2.12,1.81,-0.103,1.023,1.65-1.85
-MIN @ GSW,Rudy Gobert 20+ pra + LaMelo Ball 25+ pra + Ayo Dosunmu 20+ pra,3,0.6638,0.5224,1.91,2.01,1.72,-0.1031,1.02,1.65-1.85
-MIN @ GSW,Rudy Gobert 20+ pra + Jaden McDaniels 4+ reb + LaMelo Ball 25+ pra,3,0.6566,0.5045,1.98,2.08,1.78,-0.1045,1.011,1.65-1.85
-MIN @ GSW,Trey Lyles 10+ pr + LaMelo Ball 25+ pra + Ayo Dosunmu 20+ pra,3,0.6717,0.5462,1.83,1.92,1.61,-0.1195,1.012,1.50-1.65
-MIN @ GSW,Jaden McDaniels 4+ reb + Trey Lyles 10+ pr + Ayo Dosunmu 20+ pra,3,0.6744,0.5375,1.86,1.95,1.64,-0.1197,1.006,1.50-1.65
-MIN @ GSW,Jaden McDaniels 4+ reb + Brandin Podziemski 10+ pts + LaMelo Ball 25+ pra,3,0.6689,0.5356,1.87,1.96,1.64,-0.1208,1.006,1.50-1.65
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + DEN win,2,0.4373,0.4317,2.32,2.43,2.43,0.0509,1.045,2.10-2.50
+IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3764,0.4074,2.45,2.58,2.49,0.0158,1.052,2.10-2.50
+IND @ DEN,Obi Toppin pts under 15.5 + DEN win,2,0.4444,0.4041,2.47,2.6,2.49,0.0077,1.039,2.10-2.50
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Jamal Murray 1+ 3pm,2,0.5282,0.487,2.05,2.16,2.01,-0.0204,1.001,1.85-2.10
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5135,0.4737,2.11,2.22,2.06,-0.0243,0.997,1.85-2.10
+IND @ DEN,Derrick Jones Jr. pts under 11.5 + Ivica Zubac 6+ reb,2,0.5518,0.4674,2.14,2.25,2.06,-0.0373,0.998,1.85-2.10
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6141,0.6031,1.66,1.74,1.53,-0.0756,1.004,1.50-1.65
+IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6296,0.5956,1.68,1.76,1.54,-0.081,0.986,1.50-1.65
+IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6081,0.6089,1.64,1.72,1.5,-0.085,0.999,1.50-1.65
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.5296,0.5023,1.99,2.09,1.73,-0.1314,0.999,1.65-1.85
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.5243,0.4987,2.01,2.11,1.74,-0.1323,0.999,1.65-1.85
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Obi Toppin 1+ 3pm,3,0.54,0.5102,1.96,2.06,1.7,-0.1329,0.996,1.65-1.85
+MIN @ GSW,LaMelo Ball 20+ pts + Rudy Gobert 20+ pra,2,0.5024,0.4268,2.34,2.46,2.37,0.0112,1.013,2.10-2.50
+MIN @ GSW,Ayo Dosunmu 18+ pts + Rudy Gobert 20+ pra,2,0.4838,0.4225,2.37,2.49,2.35,-0.0066,1.013,2.10-2.50
+MIN @ GSW,LaMelo Ball 20+ pts + Jaden McDaniels 4+ reb,2,0.521,0.4533,2.21,2.32,2.19,-0.0069,1.003,2.10-2.50
+MIN @ GSW,LaMelo Ball 20+ pts + Jonathan Kuminga 10+ pa,2,0.5661,0.4981,2.01,2.11,1.99,-0.008,1.005,1.85-2.10
+MIN @ GSW,LaMelo Ball 20+ pts + Jaden McDaniels 15+ pr,2,0.5572,0.4938,2.03,2.13,2.0,-0.0104,1.005,1.85-2.10
+MIN @ GSW,Ayo Dosunmu 18+ pts + Jonathan Kuminga 10+ pa,2,0.5446,0.4925,2.03,2.13,1.98,-0.0265,1.004,1.85-2.10
+MIN @ GSW,Rudy Gobert 20+ pra + Jonathan Kuminga 4+ reb + LaMelo Ball 25+ pra,3,0.5948,0.4785,2.09,2.19,1.84,-0.1183,1.01,1.65-1.85
+MIN @ GSW,Rudy Gobert 20+ pra + Jonathan Kuminga 4+ reb + Jaden McDaniels 15+ pr,3,0.642,0.5127,1.95,2.05,1.71,-0.122,1.004,1.65-1.85
+MIN @ GSW,Rudy Gobert 20+ pra + Jonathan Kuminga 4+ reb + LaMelo Ball 15+ pr,3,0.6476,0.5223,1.91,2.01,1.68,-0.1246,1.004,1.65-1.85
+MIN @ GSW,Jaden McDaniels 4+ reb + Jonathan Kuminga 4+ reb + Rudy Gobert 15+ pra,3,0.6962,0.5667,1.76,1.85,1.54,-0.1292,1.002,1.50-1.65
+MIN @ GSW,Jaden McDaniels 4+ reb + Jonathan Kuminga 4+ reb + LaMelo Ball 15+ pr,3,0.6784,0.5602,1.79,1.87,1.55,-0.1317,1.003,1.50-1.65
+MIN @ GSW,Jonathan Kuminga 4+ reb + Jaden McDaniels 15+ pr + LaMelo Ball 25+ pra,3,0.6622,0.5558,1.8,1.89,1.56,-0.1338,1.006,1.50-1.65
 PHI @ LAC,Max Strus 19+ pra + Kobe Sanders 1+ 3pm,2,0.5682,0.4021,2.49,2.61,2.45,-0.0138,1.005,2.10-2.50
 PHI @ LAC,Max Strus 15+ pr + Kobe Sanders 1+ 3pm,2,0.59,0.4239,2.36,2.48,2.31,-0.0209,1.006,2.10-2.50
 PHI @ LAC,Kobe Sanders 10+ pts + Max Strus 15+ pra,2,0.5524,0.4057,2.47,2.59,2.41,-0.021,1.012,2.10-2.50
