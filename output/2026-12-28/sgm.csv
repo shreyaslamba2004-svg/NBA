@@ -12,29 +12,26 @@ NOP @ TOR,Allen Graves 3pm under 1.5 + Jamal Shead 5+ pr,2,0.7192,0.5851,1.71,1.
 NOP @ TOR,Allen Graves 3pm under 1.5 + Jakob Poeltl 4+ reb,2,0.7384,0.6072,1.65,1.73,1.53,-0.0715,0.999,1.50-1.65
 NOP @ TOR,Allen Graves 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.7309,0.6023,1.66,1.74,1.54,-0.072,0.999,1.50-1.65
 CLE @ BOS,Sam Merrill 3pm under 2.5 + BOS win,2,0.6095,0.4655,2.15,2.26,2.18,0.0159,1.018,2.10-2.50
-CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5221,0.4151,2.41,2.53,2.41,0.0023,1.021,2.10-2.50
+CLE @ BOS,Meleek Thomas 3pm under 1.5 + BOS win,2,0.5221,0.4164,2.4,2.52,2.4,0.001,1.021,2.10-2.50
 CLE @ BOS,Sam Merrill pra under 14.5 + BOS win,2,0.4956,0.4083,2.45,2.57,2.45,-0.0006,1.033,2.10-2.50
-CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7261,0.5133,1.95,2.05,1.92,-0.0153,0.999,1.85-2.10
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.7535,0.5357,1.87,1.96,1.84,-0.0168,0.999,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 15+ pa,2,0.7379,0.5261,1.9,2.0,1.87,-0.0189,0.998,1.85-2.10
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Jarrett Allen 5+ pa,2,0.7691,0.5509,1.82,1.91,1.78,-0.0203,0.998,1.65-1.85
-CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 20+ pra,2,0.7045,0.5056,1.98,2.08,1.93,-0.022,0.996,1.85-2.10
-CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.7484,0.5402,1.85,1.94,1.81,-0.022,0.998,1.65-1.85
-CLE @ BOS,BOS win + Peyton Watson 5+ pa + Jayson Tatum 2+ 3pm,3,0.5859,0.5587,1.79,1.88,1.54,-0.137,1.006,1.50-1.65
-CLE @ BOS,BOS win + James Harden 10+ pts + Jayson Tatum 2+ 3pm,3,0.5608,0.5318,1.88,1.97,1.61,-0.1415,0.999,1.50-1.65
-CLE @ BOS,BOS win + James Harden 15+ pa + Jayson Tatum 2+ 3pm,3,0.5705,0.5456,1.83,1.92,1.57,-0.1437,0.999,1.50-1.65
-GSW @ PHX,Yaxel Lendeborg pts under 19.5 + PHX win,2,0.3963,0.4068,2.46,2.58,2.48,0.0081,1.066,2.10-2.50
-GSW @ PHX,Brandon Williams 6+ ra + Oso Ighodaro 5+ pa,2,0.5829,0.4036,2.48,2.6,2.46,-0.0081,1.001,2.10-2.50
-GSW @ PHX,Brandon Williams 18+ pra + Oso Ighodaro 5+ pa,2,0.6337,0.4389,2.28,2.39,2.26,-0.0081,1.002,2.10-2.50
-GSW @ PHX,Brandon Williams 15+ pa + Jordan Goodwin 5+ pa,2,0.661,0.4804,2.08,2.19,2.03,-0.027,1.001,1.85-2.10
-GSW @ PHX,Brandon Williams 3+ ast + Oso Ighodaro 5+ pa,2,0.6222,0.466,2.15,2.25,2.06,-0.0395,1.001,1.85-2.10
-GSW @ PHX,Brandon Williams 3+ ast + Jordan Goodwin 5+ pa,2,0.6428,0.4884,2.05,2.15,1.95,-0.0451,1.0,1.85-2.10
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.558,0.6174,1.62,1.7,1.53,-0.0543,1.026,1.50-1.65
+CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 10+ pts,2,0.7261,0.514,1.95,2.04,1.91,-0.0157,0.999,1.85-2.10
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Peyton Watson 5+ pa,2,0.7535,0.5364,1.86,1.96,1.83,-0.0172,0.999,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + James Harden 15+ pa,2,0.7379,0.5256,1.9,2.0,1.87,-0.0187,0.998,1.85-2.10
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Jarrett Allen 5+ pa,2,0.7691,0.551,1.81,1.91,1.78,-0.0204,0.998,1.65-1.85
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 4+ ast,2,0.7208,0.5232,1.91,2.01,1.87,-0.0224,0.999,1.85-2.10
+CLE @ BOS,Sam Merrill 3pm under 2.5 + Jayson Tatum 4+ reb,2,0.7484,0.5414,1.85,1.94,1.81,-0.0226,0.998,1.65-1.85
+GSW @ PHX,Brandon Williams 18+ pra + Miles Bridges 20+ pra,2,0.595,0.4182,2.39,2.51,2.37,-0.0085,1.006,2.10-2.50
+GSW @ PHX,Brandon Williams 6+ ra + Oso Ighodaro 5+ pa,2,0.5829,0.4064,2.46,2.58,2.44,-0.0103,1.001,2.10-2.50
+GSW @ PHX,Brandon Williams 18+ pra + Oso Ighodaro 5+ pa,2,0.6337,0.4419,2.26,2.38,2.24,-0.0104,1.002,2.10-2.50
+GSW @ PHX,Brandon Williams 15+ pa + Jordan Goodwin 5+ pa,2,0.661,0.4821,2.07,2.18,2.02,-0.0282,1.001,1.85-2.10
+GSW @ PHX,Brandon Williams 12+ pts + Jordan Goodwin 5+ pa,2,0.6402,0.4784,2.09,2.19,2.01,-0.039,1.0,1.85-2.10
+GSW @ PHX,Brandon Williams 3+ ast + Oso Ighodaro 5+ pa,2,0.6222,0.4692,2.13,2.24,2.04,-0.0417,1.001,1.85-2.10
 GSW @ PHX,PHX win + Miles Bridges 20+ pra,2,0.54,0.599,1.67,1.75,1.57,-0.0573,1.024,1.50-1.65
-GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5417,0.6004,1.67,1.75,1.57,-0.0576,1.023,1.50-1.65
-GSW @ PHX,Oso Ighodaro 5+ pa + PHX win + Collin Gillespie 10+ pa,3,0.5009,0.5032,1.99,2.09,1.84,-0.076,1.041,1.65-1.85
-GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Jordan Goodwin 5+ pa,3,0.5169,0.5268,1.9,1.99,1.74,-0.0825,1.039,1.65-1.85
-GSW @ PHX,PHX win + Miles Bridges 20+ pra + Jordan Goodwin 5+ pa,3,0.5014,0.5123,1.95,2.05,1.79,-0.0833,1.038,1.65-1.85
+GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.558,0.6243,1.6,1.68,1.51,-0.0577,1.026,1.50-1.65
+GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5417,0.6009,1.66,1.75,1.57,-0.0578,1.023,1.50-1.65
+GSW @ PHX,Oso Ighodaro 5+ pa + PHX win + Collin Gillespie 10+ pa,3,0.5009,0.5123,1.95,2.05,1.79,-0.0814,1.041,1.65-1.85
+GSW @ PHX,PHX win + Miles Bridges 20+ pra + Jordan Goodwin 5+ pa,3,0.5014,0.5141,1.95,2.04,1.78,-0.0844,1.038,1.65-1.85
+GSW @ PHX,PHX win + Jordan Goodwin 5+ pa + Collin Gillespie 10+ pa,3,0.5169,0.5347,1.87,1.96,1.71,-0.0869,1.039,1.65-1.85
 MIN @ DEN,Ayo Dosunmu 23+ pa + Rudy Gobert 20+ pra,2,0.5054,0.4029,2.48,2.61,2.37,-0.0439,1.018,2.10-2.50
 MIN @ DEN,Ayo Dosunmu 23+ pr + Rudy Gobert 20+ pra,2,0.4904,0.4049,2.47,2.59,2.34,-0.0508,1.017,2.10-2.50
 MIN @ DEN,Ayo Dosunmu 19+ pts + Rudy Gobert 20+ pra,2,0.472,0.384,2.6,2.73,2.47,-0.0512,1.018,2.10-2.50
