@@ -1,6 +1,6 @@
 # NBA model · Mon 28 Dec 2026 (US date)
 
-Updated **Tue 29 Dec, 09:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Tue 29 Dec, 09:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-28/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -52,9 +52,9 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | NOP @ TOR | Tue 29 Dec 11:30 | 109.4–111.6 | NOP 44% | 2.28 / 1.78 | TOR -2.5 | 220.5 | TOR -4.5 covers 44%; o222.5 46% |
-| CLE @ BOS | Tue 29 Dec 12:00 | 106.4–119.1 | CLE 18% | 5.50 / 1.22 | BOS -12.5 | 225.5 | BOS -9.5 covers 59%; o221.5 58% |
+| CLE @ BOS | Tue 29 Dec 12:00 | 106.4–119.1 | CLE 18% | 5.50 / 1.22 | BOS -12.5 | 225.5 | BOS -10.5 covers 56%; o221.5 58% |
 | GSW @ PHX | Tue 29 Dec 13:00 | 107.1–113.6 | GSW 32% | 3.13 / 1.47 | PHX -6.5 | 220.5 | PHX -9.5 covers 41%; o219.5 52% |
-| MIN @ DEN | Tue 29 Dec 14:30 | 113.0–119.5 | MIN 32% | 3.09 / 1.48 | DEN -6.5 | 232.5 | DEN -6.5 covers 51%; o230.5 54% |
+| MIN @ DEN | Tue 29 Dec 14:30 | 113.0–119.5 | MIN 32% | 3.09 / 1.48 | DEN -6.5 | 232.5 | DEN -5.5 covers 54%; o230.5 54% |
 
 ### NOP @ TOR
 Out: Scottie Barnes (TOR), Trayce Jackson-Davis (TOR), Tyreke Key (TOR), Kawhi Leonard (TOR), Jaron Pierre Jr. (NOP)
@@ -125,8 +125,8 @@ Out: Norchad Omier (CLE), Nae'Qwan Tomlin (CLE), Jaylon Tyson (CLE)
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 106.4–119.1 | CLE 18% | 5.50 / 1.22 | BOS -12.5 | 225.5 | BOS -9.5 covers 59%; o221.5 58% |
-| Expected (weighted by chance each plays) | 106.5–119.2 | CLE 18% | 5.55 / 1.22 | BOS -12.5 | 225.5 | BOS -9.5 covers 59%; o221.5 59% |
+| Confirmed players only | 106.4–119.1 | CLE 18% | 5.50 / 1.22 | BOS -12.5 | 225.5 | BOS -10.5 covers 56%; o221.5 58% |
+| Expected (weighted by chance each plays) | 106.5–119.2 | CLE 18% | 5.55 / 1.22 | BOS -12.5 | 225.5 | BOS -10.5 covers 56%; o221.5 59% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -239,9 +239,9 @@ Out: Trevon Brazile (DEN), Spencer Jones (DEN), Joan Beringer (MIN), Jaylen Clar
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 113.0–119.5 | MIN 32% | 3.09 / 1.48 | DEN -6.5 | 232.5 | DEN -6.5 covers 51%; o230.5 54% |
-| Expected (weighted by chance each plays) | 112.7–119.7 | MIN 32% | 3.17 / 1.46 | DEN -7.5 | 232.5 | DEN -6.5 covers 52%; o230.5 54% |
-| if Rui Hachimura plays | 112.1–120.2 | MIN 29% | 3.50 / 1.40 | DEN -8.5 | 232.5 | DEN -6.5 covers 55%; o230.5 54% |
+| Confirmed players only | 113.0–119.5 | MIN 32% | 3.09 / 1.48 | DEN -6.5 | 232.5 | DEN -5.5 covers 54%; o230.5 54% |
+| Expected (weighted by chance each plays) | 112.7–119.7 | MIN 32% | 3.17 / 1.46 | DEN -7.5 | 232.5 | DEN -5.5 covers 55%; o230.5 54% |
+| if Rui Hachimura plays | 112.1–120.2 | MIN 29% | 3.50 / 1.40 | DEN -8.5 | 232.5 | DEN -5.5 covers 58%; o230.5 54% |
 
 **Questionable players: chance to play, and their projection if they do**
 
