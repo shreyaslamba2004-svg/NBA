@@ -29,9 +29,21 @@ GSW @ PHX,Charles Bassey reb under 9.5 + PHX win,2,0.5096,0.4337,2.31,2.42,2.35,
 GSW @ PHX,Charles Bassey pr under 21.5 + Ryan Dunn 5+ pr,2,0.6703,0.4825,2.07,2.18,2.07,-0.0015,1.001,1.85-2.10
 GSW @ PHX,Charles Bassey reb under 9.5 + Ryan Dunn 5+ pr,2,0.6641,0.4788,2.09,2.19,2.08,-0.0019,1.001,1.85-2.10
 GSW @ PHX,Charles Bassey pr under 21.5 + Brandin Podziemski 10+ pts,2,0.6996,0.5033,1.99,2.09,1.97,-0.006,0.996,1.85-2.10
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6197,1.61,1.69,1.55,-0.0389,1.014,1.50-1.65
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa,2,0.6131,0.6189,1.62,1.7,1.55,-0.0384,1.014,1.50-1.65
 GSW @ PHX,PHX win + Collin Gillespie 10+ pa,2,0.5909,0.6091,1.64,1.72,1.56,-0.047,1.013,1.50-1.65
 GSW @ PHX,PHX win + Collin Gillespie 10+ pr,2,0.5731,0.5892,1.7,1.78,1.62,-0.0479,1.011,1.50-1.65
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5158,1.94,2.04,1.79,-0.0769,1.019,1.65-1.85
-GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Miles Bridges 4+ reb,3,0.5309,0.5087,1.97,2.06,1.8,-0.0838,1.015,1.65-1.85
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Ryan Dunn 5+ pr,3,0.5435,0.5151,1.94,2.04,1.79,-0.0765,1.019,1.65-1.85
+GSW @ PHX,PHX win + Oso Ighodaro 5+ pa + Miles Bridges 4+ reb,3,0.5309,0.508,1.97,2.07,1.8,-0.0833,1.015,1.65-1.85
 GSW @ PHX,PHX win + Collin Gillespie 10+ pa + Ryan Dunn 5+ pr,3,0.5242,0.5075,1.97,2.07,1.81,-0.0839,1.019,1.65-1.85
+MIN @ DEN,game over 230.5 + Rudy Gobert 20+ pra,2,0.4628,0.4057,2.47,2.59,2.45,-0.0058,1.061,2.10-2.50
+MIN @ DEN,Rudy Gobert 2+ ast + Donte DiVincenzo 10+ pa,2,0.609,0.4507,2.22,2.33,2.19,-0.013,1.007,2.10-2.50
+MIN @ DEN,Donte DiVincenzo 10+ pts + Rudy Gobert 20+ pra,2,0.5214,0.4003,2.5,2.62,2.45,-0.0189,1.014,2.10-2.50
+MIN @ DEN,Rudy Gobert 2+ ast + Donte DiVincenzo 10+ pra,2,0.683,0.524,1.91,2.0,1.85,-0.0305,1.004,1.85-2.10
+MIN @ DEN,Donte DiVincenzo 10+ pts + LaMelo Ball 20+ pra,2,0.6088,0.4735,2.11,2.22,2.04,-0.0329,1.004,1.85-2.10
+MIN @ DEN,Donte DiVincenzo 10+ pts + LaMelo Ball 15+ pa,2,0.6192,0.4835,2.07,2.17,2.0,-0.0342,1.004,1.85-2.10
+MIN @ DEN,Donte DiVincenzo 15+ pra + LaMelo Ball 20+ pra,2,0.6683,0.5293,1.89,1.98,1.81,-0.0406,1.004,1.65-1.85
+MIN @ DEN,Donte DiVincenzo 15+ pra + LaMelo Ball 15+ pa,2,0.679,0.5399,1.85,1.94,1.77,-0.043,1.003,1.65-1.85
+MIN @ DEN,Donte DiVincenzo 10+ pa + Rudy Gobert 20+ pra,2,0.6654,0.5418,1.85,1.94,1.75,-0.0498,1.007,1.65-1.85
+MIN @ DEN,Christian Braun 3pm under 1.5 + Donte DiVincenzo 5+ pa,2,0.7049,0.573,1.75,1.83,1.65,-0.056,1.0,1.50-1.65
+MIN @ DEN,Donte DiVincenzo 10+ pa + Jaden McDaniels 20+ pra,2,0.719,0.5964,1.68,1.76,1.58,-0.0571,1.007,1.50-1.65
+MIN @ DEN,Rudy Gobert 2+ ast + LaMelo Ball 15+ pa,2,0.713,0.5826,1.72,1.8,1.62,-0.0571,1.0,1.50-1.65
