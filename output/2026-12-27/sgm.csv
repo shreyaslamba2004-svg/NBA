@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + DEN win,2,0.4373,0.4317,2.32,2.43,2.43,0.0509,1.045,2.10-2.50
-IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3764,0.4055,2.47,2.59,2.49,0.0112,1.052,2.10-2.50
-IND @ DEN,Obi Toppin pts under 15.5 + DEN win,2,0.4444,0.4037,2.48,2.6,2.49,0.0066,1.039,2.10-2.50
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Jamal Murray 1+ 3pm,2,0.5282,0.4855,2.06,2.16,2.02,-0.0195,1.001,1.85-2.10
-IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5135,0.4717,2.12,2.23,2.07,-0.023,0.997,1.85-2.10
-IND @ DEN,Cameron Johnson pts under 13.5 + Jamal Murray 1+ 3pm,2,0.5221,0.459,2.18,2.29,2.07,-0.0503,0.996,1.85-2.10
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6141,0.6009,1.66,1.75,1.54,-0.0745,1.004,1.50-1.65
-IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6081,0.5989,1.67,1.75,1.54,-0.0804,0.999,1.50-1.65
-IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6296,0.6056,1.65,1.73,1.51,-0.086,0.986,1.50-1.65
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Obi Toppin 1+ 3pm,3,0.54,0.5033,1.99,2.09,1.73,-0.1292,0.996,1.65-1.85
-IND @ DEN,DEN win + Obi Toppin 1+ 3pm + Ivica Zubac 8+ reb,3,0.5366,0.5034,1.99,2.09,1.72,-0.1317,0.995,1.65-1.85
-IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.5243,0.4981,2.01,2.11,1.74,-0.1319,0.999,1.65-1.85
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + DEN win,2,0.4388,0.4321,2.31,2.43,2.43,0.0517,1.045,2.10-2.50
+IND @ DEN,Jamal Murray 27+ pts + DEN win,2,0.3716,0.4042,2.47,2.6,2.49,0.0079,1.052,2.10-2.50
+IND @ DEN,Julian Strawther pts under 11.5 + Obi Toppin 1+ 3pm,2,0.5387,0.4411,2.27,2.38,2.25,-0.0088,0.998,2.10-2.50
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Andrew Nembhard 4+ ast,2,0.5309,0.4867,2.05,2.16,2.01,-0.0241,0.995,1.85-2.10
+IND @ DEN,Kelly Oubre Jr. pts under 17.5 + Ivica Zubac 6+ reb,2,0.5134,0.471,2.12,2.23,2.07,-0.0244,0.995,1.85-2.10
+IND @ DEN,Derrick Jones Jr. pts under 11.5 + Ivica Zubac 6+ reb,2,0.5416,0.4632,2.16,2.27,2.07,-0.0406,0.998,1.85-2.10
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm,2,0.6224,0.606,1.65,1.73,1.54,-0.0667,1.011,1.50-1.65
+IND @ DEN,DEN win + Ivica Zubac 8+ reb,2,0.6068,0.5991,1.67,1.75,1.54,-0.0802,1.0,1.50-1.65
+IND @ DEN,DEN win + Andrew Nembhard 6+ ast,2,0.6192,0.6027,1.66,1.74,1.51,-0.0903,0.985,1.50-1.65
+IND @ DEN,DEN win + Obi Toppin 1+ 3pm + Jamal Murray 2+ 3pm,3,0.5686,0.5145,1.94,2.04,1.73,-0.1098,1.008,1.65-1.85
+IND @ DEN,DEN win + Obi Toppin 1+ 3pm + Ivica Zubac 8+ reb,3,0.5536,0.508,1.97,2.07,1.72,-0.1237,0.997,1.65-1.85
+IND @ DEN,DEN win + Jamal Murray 2+ 3pm + Andrew Nembhard 1+ 3pm,3,0.531,0.5019,1.99,2.09,1.74,-0.1253,1.005,1.65-1.85
 MIN @ GSW,game over 229.5 + Rudy Gobert 20+ pra,2,0.4165,0.4154,2.41,2.53,2.38,-0.0112,1.051,2.10-2.50
 MIN @ GSW,MIN -1.5 + Rudy Gobert 20+ pra,2,0.3176,0.3977,2.51,2.64,2.46,-0.0223,1.027,2.10-2.50
 MIN @ GSW,game over 229.5 + Ayo Dosunmu 20+ pra,2,0.4321,0.4427,2.26,2.37,2.2,-0.0263,1.044,2.10-2.50
