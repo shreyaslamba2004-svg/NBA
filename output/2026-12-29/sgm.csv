@@ -1,27 +1,27 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CHI @ ATL,CHI +5.5 + Isaac Okoro 5+ pa,2,0.5302,0.4097,2.44,2.56,2.38,-0.0247,1.021,2.10-2.50
-CHI @ ATL,Luguentz Dort pra under 17.5 + Isaac Okoro 5+ pa,2,0.5719,0.4361,2.29,2.41,2.22,-0.0323,0.999,2.10-2.50
-CHI @ ATL,Nic Claxton pr under 16.5 + CJ McCollum 10+ pa,2,0.5249,0.4023,2.49,2.61,2.4,-0.033,1.0,2.10-2.50
-CHI @ ATL,Luguentz Dort pra under 17.5 + Isaac Okoro 5+ pr,2,0.6006,0.4688,2.13,2.24,2.05,-0.0403,0.999,1.85-2.10
-CHI @ ATL,Luguentz Dort pra under 17.5 + Isaac Okoro 5+ pra,2,0.6265,0.494,2.02,2.13,1.93,-0.0442,0.999,1.85-2.10
-CHI @ ATL,Luguentz Dort pa under 13.5 + Isaac Okoro 5+ pr,2,0.5803,0.4586,2.18,2.29,2.08,-0.0468,0.998,1.85-2.10
-CHI @ ATL,Isaac Okoro 3pm under 1.5 + Kingston Flemings 4+ ast,2,0.6399,0.5188,1.93,2.02,1.82,-0.0542,1.001,1.65-1.85
-CHI @ ATL,Isaac Okoro 3pm under 1.5 + CJ McCollum 10+ pa,2,0.6594,0.5284,1.89,1.99,1.79,-0.0548,0.996,1.65-1.85
-CHI @ ATL,Isaac Okoro 3pm under 1.5 + Zuby Ejiofor 5+ pr,2,0.731,0.6103,1.64,1.72,1.53,-0.0658,1.0,1.50-1.65
-CHI @ ATL,Isaac Okoro 3pm under 1.5 + Buddy Hield 5+ pr,2,0.6712,0.5629,1.78,1.87,1.66,-0.0679,0.999,1.65-1.85
-CHI @ ATL,Isaac Okoro 3pm under 1.5 + Buddy Hield 5+ pra,2,0.6981,0.5883,1.7,1.78,1.58,-0.0701,0.999,1.50-1.65
-CHI @ ATL,Isaac Okoro 5+ pa + Kingston Flemings 4+ ast,2,0.7237,0.6147,1.63,1.71,1.51,-0.0729,1.0,1.50-1.65
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Tristan da Silva 10+ pa,2,0.5638,0.4114,2.43,2.55,2.42,-0.0035,1.004,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Naz Reid 10+ pts,2,0.6012,0.4458,2.24,2.36,2.22,-0.0086,1.005,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Naz Reid 20+ pra,2,0.5794,0.4308,2.32,2.44,2.3,-0.0089,1.006,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Naz Reid 10+ pa,2,0.6381,0.4746,2.11,2.21,2.08,-0.013,1.002,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Jalen Suggs 10+ pr,2,0.6364,0.4745,2.11,2.21,2.08,-0.0142,1.001,1.85-2.10
+CHI @ ATL,CHI +5.5 + Isaac Okoro 5+ pa,2,0.5291,0.409,2.45,2.57,2.38,-0.0265,1.019,2.10-2.50
+CHI @ ATL,Nic Claxton pr under 16.5 + CJ McCollum 10+ pa,2,0.5258,0.4028,2.48,2.61,2.4,-0.0318,1.001,2.10-2.50
+CHI @ ATL,Luguentz Dort pra under 17.5 + Isaac Okoro 5+ pa,2,0.5671,0.4351,2.3,2.41,2.22,-0.0347,0.999,2.10-2.50
+CHI @ ATL,Luguentz Dort pra under 17.5 + Isaac Okoro 5+ pr,2,0.5947,0.4673,2.14,2.25,2.05,-0.0435,0.999,1.85-2.10
+CHI @ ATL,Nic Claxton pr under 16.5 + Zuby Ejiofor 5+ pr,2,0.5802,0.4635,2.16,2.27,2.06,-0.0468,1.001,1.85-2.10
+CHI @ ATL,Luguentz Dort pra under 17.5 + Isaac Okoro 5+ pra,2,0.6204,0.4926,2.03,2.13,1.93,-0.0468,0.999,1.85-2.10
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + CJ McCollum 10+ pa,2,0.6628,0.5295,1.89,1.98,1.79,-0.0527,0.997,1.65-1.85
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Kingston Flemings 4+ ast,2,0.6391,0.5183,1.93,2.03,1.82,-0.055,1.001,1.65-1.85
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Zuby Ejiofor 5+ pr,2,0.7335,0.611,1.64,1.72,1.53,-0.0648,1.0,1.50-1.65
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Buddy Hield 5+ pr,2,0.6726,0.5634,1.78,1.86,1.66,-0.0671,1.0,1.65-1.85
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Buddy Hield 5+ pra,2,0.6997,0.5889,1.7,1.78,1.58,-0.0691,0.999,1.50-1.65
+CHI @ ATL,Isaac Okoro 5+ pa + Kingston Flemings 4+ ast,2,0.7215,0.6142,1.63,1.71,1.51,-0.0737,1.0,1.50-1.65
+ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.5395,0.4033,2.48,2.6,2.45,-0.0133,1.006,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 5+ reb + Tristan da Silva 10+ pa,2,0.5531,0.4125,2.42,2.55,2.39,-0.0157,1.003,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Tristan da Silva 10+ pa,2,0.6257,0.4678,2.14,2.24,2.1,-0.0173,1.002,2.10-2.50
 ORL @ CHA,Ryan Kalkbrenner 5+ reb + Wendell Carter Jr. 10+ pr,2,0.6222,0.4677,2.14,2.24,2.09,-0.0212,1.0,1.85-2.10
-ORL @ CHA,Grayson Allen pra under 21.5 + Jalen Suggs 10+ pr,2,0.6219,0.5101,1.96,2.06,1.84,-0.0589,0.999,1.65-1.85
-ORL @ CHA,Grayson Allen pra under 21.5 + Naz Reid 10+ pa,2,0.6209,0.5082,1.97,2.07,1.85,-0.0617,0.996,1.65-1.85
-ORL @ CHA,Nikola Vucevic ra under 9.5 + Naz Reid 10+ pa,2,0.6073,0.5078,1.97,2.07,1.84,-0.0657,1.0,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7043,0.5307,1.88,1.98,1.84,-0.0223,1.0,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 10+ pts,2,0.6664,0.5063,1.97,2.07,1.93,-0.0233,1.002,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 20+ pra,2,0.6419,0.489,2.04,2.15,2.0,-0.0243,1.002,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 4+ reb,2,0.6965,0.5328,1.88,1.97,1.83,-0.026,1.002,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.707,0.5395,1.85,1.95,1.8,-0.0262,1.0,1.65-1.85
 ORL @ CHA,Tristan da Silva 10+ pa + Jalen Suggs 1+ stl,2,0.6519,0.5967,1.68,1.76,1.51,-0.0995,0.999,1.50-1.65
-ORL @ CHA,Ryan Kalkbrenner 5+ pr + Naz Reid 20+ pra + Jalen Suggs 1+ stl,3,0.6368,0.5326,1.88,1.97,1.64,-0.1261,1.003,1.50-1.65
+ORL @ CHA,Jalen Suggs 1+ stl + Naz Reid 15+ pa,2,0.6169,0.5807,1.72,1.81,1.54,-0.1058,1.002,1.50-1.65
 ORL @ CHA,Tristan da Silva 10+ pa + Wendell Carter Jr. 10+ pr + Jalen Suggs 1+ stl,3,0.6199,0.5415,1.85,1.94,1.59,-0.1408,1.003,1.50-1.65
 LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 10+ pra,2,0.6963,0.4783,2.09,2.2,2.12,0.0146,0.997,2.10-2.50
 LAC @ IND,Keaton Wagler pra under 22.5 + Brook Lopez 10+ pra,2,0.7039,0.4886,2.05,2.15,2.07,0.0138,1.0,1.85-2.10
@@ -60,11 +60,11 @@ SAS @ MEM,SAS win + Jerami Grant 5+ pra,2,0.5208,0.565,1.77,1.86,1.65,-0.0697,0.
 SAS @ MEM,Zach Edey blk under 1.5 + Stephon Castle 15+ pa,2,0.6757,0.5691,1.76,1.85,1.63,-0.0702,0.999,1.50-1.65
 MIL @ OKC,Bennett Stirtz 14+ pra + OKC win,2,0.6234,0.4589,2.18,2.29,2.23,0.0213,1.013,2.10-2.50
 MIL @ OKC,Bennett Stirtz 12+ pa + OKC win,2,0.5918,0.4477,2.23,2.35,2.27,0.0141,1.015,2.10-2.50
+MIL @ OKC,Bennett Stirtz 11+ pr + OKC win,2,0.6429,0.4848,2.06,2.17,2.09,0.0111,1.011,1.85-2.10
 MIL @ OKC,Bennett Stirtz 14+ pra + Kenrich Williams 1+ 3pm,2,0.5941,0.4176,2.39,2.51,2.41,0.0056,1.002,2.10-2.50
-MIL @ OKC,Bennett Stirtz 11+ pr + OKC win,2,0.6429,0.4813,2.08,2.18,2.09,0.0039,1.011,1.85-2.10
 MIL @ OKC,Bennett Stirtz 14+ pra + Jared McCain 15+ pra,2,0.641,0.4759,2.1,2.21,2.08,-0.0115,1.006,1.85-2.10
 MIL @ OKC,Bennett Stirtz 14+ pra + Brayden Burries 10+ pa,2,0.6752,0.5004,2.0,2.1,1.97,-0.0137,1.003,1.85-2.10
-MIL @ OKC,Bennett Stirtz 11+ pr + Brayden Burries 10+ pa,2,0.6973,0.5257,1.9,2.0,1.85,-0.029,1.002,1.65-1.85
+MIL @ OKC,Bennett Stirtz 11+ pr + Brayden Burries 10+ pa,2,0.6973,0.5295,1.89,1.98,1.85,-0.022,1.002,1.65-1.85
 MIL @ OKC,Bennett Stirtz 2+ reb + OKC win,2,0.6576,0.53,1.89,1.98,1.83,-0.0308,0.999,1.65-1.85
 MIL @ OKC,Bennett Stirtz 2+ reb + Shai Gilgeous-Alexander 4+ ast,2,0.6608,0.5292,1.89,1.98,1.8,-0.0483,1.001,1.65-1.85
 MIL @ OKC,Bennett Stirtz 2+ reb + Brayden Burries 10+ pa,2,0.7206,0.5848,1.71,1.8,1.62,-0.0528,1.001,1.50-1.65

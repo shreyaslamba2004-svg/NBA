@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 09:59 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 10:04 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -16,7 +16,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| LAC to win | LAC @ IND | draftkings | 3.87 | 3.34 | 4.34 | 23.0% | 29.9% | 29.9% | +15.8% | -10.9% | 1.4% |
+| LAC to win | LAC @ IND | draftkings | 3.96 | 3.34 | 4.34 | 23.0% | 29.9% | 29.9% | +18.5% | -8.9% | 1.6% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
 
@@ -42,13 +42,13 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Daniel Gafford REB over 13.5 (14+) | MIA @ DAL | draftkings | 13.00 | 11.85 | 8.28 | 12.1% | 7.2% | 8.4% | +9.7% | +57.0% | 0.2% |
 | Kevin Durant AST over 7.5 (8+) | HOU @ LAL | draftkings | 17.00 | 15.50 | 10.87 | 9.2% | 5.5% | 6.5% | +9.6% | +56.4% | 0.1% |
 | Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 10.20 | 9.35 | 6.59 | 15.2% | 9.2% | 10.7% | +9.2% | +54.8% | 0.2% |
-| Ryan Kalkbrenner PR over 14.5 (15+) | ORL @ CHA | draftkings | 5.09 | 4.67 | 3.30 | 30.3% | 18.4% | 21.4% | +9.0% | +54.2% | 0.5% |
 | Day'Ron Sharpe STL over 2.5 (3+) | BKN @ POR | draftkings | 7.00 | 6.43 | 4.55 | 22.0% | 13.4% | 15.6% | +8.9% | +53.9% | 0.4% |
 | Naji Marshall REB over 3.5 (4+) | MIA @ DAL | draftkings | 4.28 | 3.95 | 2.82 | 35.5% | 21.8% | 25.3% | +8.4% | +51.8% | 0.6% |
 | Tyler Herro AST over 7.5 (8+) | MIL @ OKC | draftkings | 8.00 | 7.38 | 5.27 | 19.0% | 11.7% | 13.6% | +8.4% | +51.8% | 0.3% |
 | Pascal Siakam AST over 5.5 (6+) | LAC @ IND | draftkings | 6.87 | 6.35 | 4.54 | 22.0% | 13.6% | 15.8% | +8.2% | +51.2% | 0.4% |
 | Daniel Gafford REB over 11.5 (12+) | MIA @ DAL | draftkings | 6.17 | 5.70 | 4.08 | 24.5% | 15.2% | 17.5% | +8.2% | +51.1% | 0.4% |
 | Darius Acuff Jr. PRA over 49.5 (50+) | PHI @ SAC | draftkings | 10.70 | 9.92 | 7.14 | 14.0% | 8.7% | 10.1% | +7.9% | +49.8% | 0.2% |
+| Daniel Gafford PR over 29.5 (30+) | MIA @ DAL | draftkings | 8.10 | 7.54 | 5.47 | 18.3% | 11.5% | 13.3% | +7.4% | +48.0% | 0.3% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -84,7 +84,7 @@ Game lines below assume every questionable player sits; each game's section show
 |---|--:|--:|--:|--:|--:|--:|--:|
 | CHI @ ATL | Wed 30 Dec 11:00 | 114.6–116.4 | CHI 45% | 2.21 / 1.82 | ATL -2.5 | 230.5 | ATL -5.5 covers 40%; o234.5 42% |
 | ORL @ CHA | Wed 30 Dec 11:00 | 106.5–108.7 | ORL 44% | 2.29 / 1.78 | CHA -2.5 | 215.5 | CHA -1.5 covers 53%; o204.5 71% |
-| LAC @ IND | Wed 30 Dec 11:00 | 106.7–117.2 | LAC 23% | 4.34 / 1.30 | IND -10.5 | 223.5 | IND -9.5 covers 53%; o221.5 55% |
+| LAC @ IND | Wed 30 Dec 11:00 | 106.7–117.2 | LAC 23% | 4.34 / 1.30 | IND -10.5 | 223.5 | IND -9.5 covers 53%; o220.5 57% |
 | MIA @ DAL | Wed 30 Dec 12:00 | 118.7–117.6 | MIA 53% | 1.89 / 2.12 | DAL +1.5 | 236.5 | DAL +2.5 covers 53%; o230.5 62% |
 | SAS @ MEM | Wed 30 Dec 12:00 | 109.8–108.9 | SAS 53% | 1.90 / 2.11 | MEM +1.5 | 218.5 | MEM +3.5 covers 57%; o218.5 50% |
 | MIL @ OKC | Wed 30 Dec 12:00 | 101.7–116.9 | MIL 14% | 6.97 / 1.17 | OKC -15.5 | 218.5 | OKC -12.5 covers 58%; o226.5 33% |
@@ -99,20 +99,8 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), Asa Newell (ATL), Aaron Wiggins 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Luguentz Dort PRA under 17.5 | CHI @ ATL | draftkings | 1.82 | 1.81 | 1.51 | 66.2% | 51.4% | 55.2% | +0.4% | +20.5% | 0.1% |
-| Nic Claxton PR under 16.5 | CHI @ ATL | draftkings | 1.98 | 1.98 | 1.65 | 60.6% | 47.2% | 50.6% | +0.2% | +19.9% | 0.1% |
-| Nic Claxton REB under 6.5 | CHI @ ATL | draftkings | 2.13 | 2.13 | 1.79 | 56.0% | 43.9% | 47.0% | +0.1% | +19.2% | 0.0% |
-
-| Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
-|---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 114.6–116.4 | CHI 45% | 2.21 / 1.82 | ATL -2.5 | 230.5 | ATL -5.5 covers 40%; o234.5 42% |
-| Expected (weighted by chance each plays) | 114.7–116.5 | CHI 45% | 2.21 / 1.83 | ATL -2.5 | 231.5 | ATL -5.5 covers 40%; o234.5 43% |
-
-**Questionable players: chance to play, and their projection if they do**
-
-| Player | Status | Chance | Min | PTS | REB | AST | 3PM | STL | BLK | TOV | PRA | Effect on others |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Rafael Castro (ATL) | Doubtful | 20% | 6.1 | 2.5 | 1.6 | 0.4 | 0.1 | 0.3 | 0.1 | 0.4 | 4.5 | small |
+| Nic Claxton PR under 16.5 | CHI @ ATL | draftkings | 1.98 | 1.98 | 1.65 | 60.5% | 47.2% | 50.6% | +0.2% | +19.7% | 0.1% |
+| Luguentz Dort PRA under 17.5 | CHI @ ATL | draftkings | 1.82 | 1.82 | 1.52 | 65.7% | 51.4% | 55.0% | +0.1% | +19.5% | 0.0% |
 
 <details><summary>CHI players (confirmed only)</summary>
 
@@ -143,7 +131,7 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), Asa Newell (ATL), Aaron Wiggins 
 | Dyson Daniels | 99% | 32.0<br><sub>33,34,31,35,26</sub> | 10.9<br><sub>8,6,2,22,13</sub> | 10.5 · –<br><sub>o 50% · u 50%</sub> | 8.0<br><sub>9,6,6,14,8</sub> | 8.5<br><sub>o 45% · u 55%</sub> | 6.2<br><sub>7,7,6,4,3</sub> | 6.5<br><sub>o 44% · u 56%</sub> | 0.5<br><sub>0,0,0,2,1</sub> | 0.5<br><sub>o 39% · u 61%</sub> | 2.8 | 0.5 | 1.4 | 25.1 |
 | Onyeka Okongwu | 99% | 30.7<br><sub>26,36,26,33,25</sub> | 17.1<br><sub>9,28,21,29,12</sub> | 15.5 · –<br><sub>o 53% · u 47%</sub> | 7.9<br><sub>8,10,5,8,9</sub> | 7.5<br><sub>o 53% · u 47%</sub> | 3.0<br><sub>3,5,2,3,3</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 2.0<br><sub>1,6,3,3,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 1.0 | 1.1 | 1.4 | 28.0 |
 | Kingston Flemings | 96% | 30.0<br><sub>33,36,26,35,30</sub> | 10.9<br><sub>12,14,11,12,13</sub> | 11.5 · –<br><sub>o 45% · u 55%</sub> | 3.3<br><sub>2,6,2,1,1</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 6.4<br><sub>6,8,5,8,5</sub> | 5.5<br><sub>o 53% · u 47%</sub> | 0.6<br><sub>2,0,0,0,0</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.2 | 0.3 | 2.3 | 20.6 |
-| Luguentz Dort | 99% | 26.7<br><sub>30,33,29,33,23</sub> | 10.8<br><sub>6,15,27,19,2</sub> | 11.5 · –<br><sub>o 46% · u 54%</sub> | 3.4<br><sub>4,5,9,2,3</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 1.5<br><sub>0,2,4,0,1</sub> |  | 1.5<br><sub>2,3,4,4,0</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.1 | 0.3 | 1.0 | 15.7 |
+| Luguentz Dort | 99% | 26.7<br><sub>30,33,29,33,23</sub> | 10.8<br><sub>6,15,27,19,2</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 3.4<br><sub>4,5,9,2,3</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 1.5<br><sub>0,2,4,0,1</sub> |  | 1.5<br><sub>2,3,4,4,0</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.1 | 0.3 | 1.0 | 15.7 |
 | CJ McCollum | 98% | 23.5<br><sub>-,-,-,-,-</sub> | 14.5<br><sub>-,-,-,-,-</sub> | 11.5 · –<br><sub>o 53% · u 47%</sub> | 2.7<br><sub>-,-,-,-,-</sub> |  | 3.3<br><sub>-,-,-,-,-</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.6<br><sub>-,-,-,-,-</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 0.9 | 0.5 | 1.8 | 20.5 |
 | Zuby Ejiofor | 98% | 21.2<br><sub>18,18,21,20,29</sub> | 8.4<br><sub>8,12,13,6,10</sub> | 7.5 · –<br><sub>o 51% · u 49%</sub> | 5.3<br><sub>3,1,9,3,10</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 1.4<br><sub>1,0,0,3,1</sub> |  | 0.8<br><sub>1,2,2,0,1</sub> | 0.5<br><sub>o 52% · u 48%</sub> | 0.6 | 0.6 | 0.8 | 15.0 |
 | Corey Kispert | 97% | 18.8<br><sub>31,21,29,18,-</sub> | 9.7<br><sub>15,9,16,0,-</sub> |  | 2.8<br><sub>3,2,5,2,-</sub> |  | 1.5<br><sub>5,2,0,2,-</sub> |  | 1.4<br><sub>2,1,4,0,-</sub> |  | 0.3 | 0.2 | 0.8 | 13.9 |
