@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 09:09 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 09:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -38,7 +38,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Naji Marshall REB over 5.5 (6+) | MIA @ DAL | draftkings | 15.60 | 13.87 | 9.30 | 10.8% | 6.0% | 7.2% | +12.5% | +67.8% | 0.2% |
 | Kevin Durant PR over 39.5 (40+) | HOU @ LAL | draftkings | 14.40 | 12.82 | 8.60 | 11.6% | 6.5% | 7.8% | +12.4% | +67.4% | 0.2% |
 | Bennett Stirtz PRA over 29.5 (30+) | MIL @ OKC | draftkings | 27.00 | 24.45 | 16.94 | 5.9% | 3.5% | 4.1% | +10.3% | +59.4% | 0.1% |
-| Ryan Kalkbrenner REB over 7.5 (8+) | ORL @ CHA | draftkings | 5.64 | 5.12 | 3.54 | 28.2% | 16.6% | 19.6% | +10.3% | +59.2% | 0.5% |
+| Ryan Kalkbrenner REB over 7.5 (8+) | ORL @ CHA | draftkings | 5.62 | 5.10 | 3.54 | 28.2% | 16.6% | 19.6% | +10.1% | +58.6% | 0.5% |
 | Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 10.40 | 9.46 | 6.59 | 15.2% | 9.0% | 10.6% | +9.9% | +57.8% | 0.3% |
 | Daniel Gafford REB over 13.5 (14+) | MIA @ DAL | draftkings | 13.00 | 11.85 | 8.28 | 12.1% | 7.2% | 8.4% | +9.7% | +57.0% | 0.2% |
 | Ryan Kalkbrenner REB over 9.5 (10+) | ORL @ CHA | draftkings | 12.40 | 11.31 | 7.91 | 12.7% | 7.5% | 8.8% | +9.7% | +56.8% | 0.2% |
@@ -167,6 +167,7 @@ Out: Kon Knueppel (CHA), Coby White (CHA), Paolo Banchero (ORL), Goga Bitadze (O
 | Grayson Allen 3PM under 2.5 | ORL @ CHA | draftkings | 2.02 | 2.01 | 1.67 | 59.9% | 46.3% | 49.8% | +0.5% | +21.1% | 0.1% |
 | Grayson Allen PR under 17.5 | ORL @ CHA | draftkings | 1.96 | 1.96 | 1.63 | 61.2% | 47.6% | 51.1% | +0.3% | +20.1% | 0.1% |
 | Nikola Vucevic REB under 6.5 | ORL @ CHA | draftkings | 2.01 | 2.01 | 1.68 | 59.6% | 46.5% | 49.8% | +0.2% | +19.7% | 0.0% |
+| Dennis Schroder PRA under 19.5 | ORL @ CHA | draftkings | 1.79 | 1.79 | 1.50 | 66.6% | 52.3% | 56.0% | +0.0% | +19.1% | 0.0% |
 
 <details><summary>ORL players (confirmed only)</summary>
 
@@ -194,10 +195,10 @@ Out: Kon Knueppel (CHA), Coby White (CHA), Paolo Banchero (ORL), Goga Bitadze (O
 | Naz Reid | 92% | 33.4<br><sub>43,37,36,34,-</sub> | 18.6<br><sub>28,17,23,31,-</sub> | 17.5 · –<br><sub>o 49% · u 51%</sub> | 8.0<br><sub>8,16,9,10,-</sub> | 7.5<br><sub>o 52% · u 48%</sub> | 2.9<br><sub>3,3,4,3,-</sub> | 2.5<br><sub>o 52% · u 48%</sub> | 2.2<br><sub>2,2,6,3,-</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.9 | 1.0 | 2.7 | 29.4 |
 | Brandon Miller | 99% | 32.1<br><sub>38,31,39,36,36</sub> | 21.5<br><sub>18,14,35,19,33</sub> | 21.5 · –<br><sub>o 47% · u 53%</sub> | 4.5<br><sub>2,5,3,5,5</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 3.6<br><sub>4,3,3,7,4</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 2.9<br><sub>2,2,4,2,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 0.9 | 0.6 | 2.2 | 29.6 |
 | Grayson Allen | 99% | 28.4<br><sub>39,36,8,-,34</sub> | 13.4<br><sub>8,22,0,-,24</sub> | 14.5 · –<br><sub>o 46% · u 54%</sub> | 3.0<br><sub>4,6,1,-,6</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 3.0<br><sub>2,4,1,-,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.3<br><sub>0,5,0,-,4</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 1.1 | 0.2 | 1.6 | 19.5 |
-| Dennis Schroder | 96% | 26.3<br><sub>16,18,26,33,34</sub> | 10.1<br><sub>2,6,19,20,17</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 2.6<br><sub>0,6,3,2,2</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 4.5<br><sub>4,3,4,5,7</sub> | 5.5<br><sub>o 40% · u 60%</sub> | 1.0<br><sub>0,0,3,3,1</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.8 | 0.1 | 1.9 | 17.2 |
+| Dennis Schroder | 96% | 26.3<br><sub>16,18,26,33,34</sub> | 10.1<br><sub>2,6,19,20,17</sub> | 10.5 · –<br><sub>o 49% · u 51%</sub> | 2.6<br><sub>0,6,3,2,2</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 4.5<br><sub>4,3,4,5,7</sub> | 5.5<br><sub>o 40% · u 60%</sub> | 1.0<br><sub>0,0,3,3,1</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.8 | 0.1 | 1.9 | 17.2 |
 | Moussa Diabate | 90% | 24.9<br><sub>36,21,-,-,-</sub> | 8.3<br><sub>5,3,-,-,-</sub> | 7.5 · –<br><sub>o 54% · u 46%</sub> | 7.9<br><sub>9,7,-,-,-</sub> | 8.5<br><sub>o 45% · u 55%</sub> | 2.0<br><sub>4,4,-,-,-</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 0.0<br><sub>0,0,-,-,-</sub> |  | 0.8 | 0.9 | 1.2 | 18.3 |
 | Grant Williams | 98% | 22.6<br><sub>13,11,26,24,31</sub> | 8.8<br><sub>5,0,20,3,19</sub> | 6.5 · –<br><sub>o 55% · u 45%</sub> | 3.1<br><sub>1,1,1,3,6</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 1.3<br><sub>0,0,1,1,0</sub> |  | 1.4<br><sub>1,0,3,1,4</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 0.6 | 0.5 | 0.9 | 13.2 |
-| Ryan Kalkbrenner | 99% | 22.3<br><sub>17,26,31,26,28</sub> | 6.3<br><sub>4,10,7,3,6</sub> | 4.5 · –<br><sub>o 51% · u 49%</sub> | 6.0<br><sub>6,7,9,5,4</sub> | 4.5<br><sub>o 52% · u 48%</sub> | 1.7<br><sub>0,2,6,4,1</sub> |  | 0.0<br><sub>0,0,0,1,0</sub> |  | 0.5 | 1.3 | 1.0 | 14.0 |
+| Ryan Kalkbrenner | 99% | 22.3<br><sub>17,26,31,26,28</sub> | 6.3<br><sub>4,10,7,3,6</sub> | 4.5 · –<br><sub>o 50% · u 50%</sub> | 6.0<br><sub>6,7,9,5,4</sub> | 4.5<br><sub>o 52% · u 48%</sub> | 1.7<br><sub>0,2,6,4,1</sub> |  | 0.0<br><sub>0,0,0,1,0</sub> |  | 0.5 | 1.3 | 1.0 | 14.0 |
 | Christian Anderson | 99% | 19.9<br><sub>14,18,23,26,20</sub> | 7.7<br><sub>2,7,2,6,7</sub> |  | 2.1<br><sub>3,4,2,1,1</sub> |  | 3.0<br><sub>1,2,6,1,6</sub> |  | 1.2<br><sub>0,2,0,2,1</sub> |  | 0.5 | 0.2 | 1.1 | 12.8 |
 | Sion James | 80% | 15.4<br><sub>-,-,9,20,15</sub> | 4.6<br><sub>-,-,4,15,8</sub> |  | 2.3<br><sub>-,-,1,2,2</sub> |  | 1.6<br><sub>-,-,3,1,1</sub> |  | 0.5<br><sub>-,-,0,3,2</sub> |  | 0.5 | 0.1 | 0.6 | 8.4 |
 | Hannes Steinbach | 67% | 14.6<br><sub>-,-,14,16,19</sub> | 4.9<br><sub>-,-,6,6,4</sub> |  | 4.6<br><sub>-,-,4,5,7</sub> |  | 0.8<br><sub>-,-,1,0,2</sub> |  | 0.0<br><sub>-,-,0,0,0</sub> |  | 0.2 | 0.5 | 0.6 | 10.3 |
