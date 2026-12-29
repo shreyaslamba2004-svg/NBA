@@ -1,75 +1,75 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910211,ATL,1629638,Nickeil Alexander-Walker,,,1.0,,,
+401910211,ATL,1629638,Nickeil Alexander-Walker,Starting,,1.0,,,1.0
 401910211,ATL,904684443,Rafael Castro,Out,GLeague-Two-Way,0.0,,,
-401910211,ATL,1630700,Dyson Daniels,,,1.0,,,
+401910211,ATL,1630700,Dyson Daniels,Starting,,1.0,,,1.0
 401910211,ATL,1642484,RayJ Dennis,,,1.0,,,
-401910211,ATL,1629652,Luguentz Dort,,,1.0,,,
+401910211,ATL,1629652,Luguentz Dort,Starting,,1.0,,,1.0
 401910211,ATL,905106262,Zuby Ejiofor,,,1.0,,,
 401910211,ATL,1627827,Dorian Finney-Smith,,,1.0,,,
-401910211,ATL,905149077,Kingston Flemings,,,1.0,,,
+401910211,ATL,905149077,Kingston Flemings,Starting,,1.0,,,1.0
 401910211,ATL,1631243,Mouhamed Gueye,Out,Injury/Illness-LeftFootFracture,0.0,"Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",,
 401910211,ATL,1630552,Jalen Johnson,Out,Injury/Illness-LeftAnkleSprain,0.0,"Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",,
 401910211,ATL,1630557,Corey Kispert,Available,PersonalReasons,1.0,,,
 401910211,ATL,1629111,Jock Landale,,,1.0,,,
 401910211,ATL,203468,CJ McCollum,Available,Injury/Illness-LeftCalfStrain,1.0,,,
 401910211,ATL,1642854,Asa Newell,Out,Injury/Illness-LeftGreatToeSurgery,0.0,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,
-401910211,ATL,1630168,Onyeka Okongwu,,,1.0,,,
+401910211,ATL,1630168,Onyeka Okongwu,Starting,,1.0,,,1.0
 401910211,ATL,905105571,Henri Veesaar,Out,,0.0,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,
 401910211,ATL,1630598,Aaron Wiggins,Out,,0.0,"Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",,
 401910211,ATL,1630592,Jalen Wilson,,,1.0,,,
 401910211,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
-401910211,CHI,1641824,Matas Buzelis,,,1.0,,,
-401910211,CHI,1629651,Nic Claxton,Available,-,1.0,,,
+401910211,CHI,1641824,Matas Buzelis,Starting,,1.0,,,1.0
+401910211,CHI,1629651,Nic Claxton,Starting,-,1.0,,,1.0
 401910211,CHI,1628380,Zach Collins,Available,-,1.0,,,
 401910211,CHI,1642855,Noa Essengue,,,1.0,,,
-401910211,CHI,1630581,Josh Giddey,,,1.0,,,
+401910211,CHI,1630581,Josh Giddey,Starting,,1.0,,,1.0
 401910211,CHI,1641722,Jordan Hawkins,,,1.0,,,
 401910211,CHI,1627741,Buddy Hield,,,1.0,,,
 401910211,CHI,1630200,Tre Jones,,,1.0,,,
 401910211,CHI,1631159,Leonard Miller,,,1.0,,,
-401910211,CHI,1630171,Isaac Okoro,,,1.0,,,
+401910211,CHI,1630171,Isaac Okoro,Starting,,1.0,,,1.0
 401910211,CHI,1641809,Drew Peterson,,,1.0,,,
-401910211,CHI,1626181,Norman Powell,,,1.0,,,
+401910211,CHI,1626181,Norman Powell,Starting,,1.0,,,1.0
 401910211,CHI,904898010,Jaylin Sellers,Out,GLeague-Two-Way,0.0,,,
 401910211,CHI,1630188,Jalen Smith,Out,Injury/Illness-LeftCalfStrain,0.0,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",,
 401910211,CHI,904848625,Dailyn Swain,Out,GLeague-OnAssignment,0.0,,,
 401910211,CHI,1630172,Patrick Williams,,,1.0,,,
 401910211,CHI,905095151,Caleb Wilson,,,1.0,,,
 401910212,CHA,905176517,Michael Ajayi,,,1.0,,,
-401910212,CHA,1628960,Grayson Allen,,,1.0,,,
+401910212,CHA,1628960,Grayson Allen,Starting,,1.0,,,1.0
 401910212,CHA,905060701,Christian Anderson,,,1.0,,,
 401910212,CHA,904684269,Kylan Boswell,,,1.0,,,
-401910212,CHA,1631217,Moussa Diabate,Available,,1.0,,,
+401910212,CHA,1631217,Moussa Diabate,Starting,,1.0,,,1.0
 401910212,CHA,1641790,PJ Hall,,,1.0,,,
 401910212,CHA,1642883,Sion James,,,1.0,,,
 401910212,CHA,1641750,Ryan Kalkbrenner,,,1.0,,,
 401910212,CHA,1642851,Kon Knueppel,Out,Injury/Illness-LeftHamstringStrain,0.0,"Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",,
 401910212,CHA,1642862,Liam McNeeley,,,1.0,,,
-401910212,CHA,1641706,Brandon Miller,,,1.0,,,
+401910212,CHA,1641706,Brandon Miller,Starting,,1.0,,,1.0
 401910212,CHA,1626220,Royce O'Neale,,,1.0,,,
-401910212,CHA,1629675,Naz Reid,Available,,1.0,,,
+401910212,CHA,1629675,Naz Reid,Starting,,1.0,,,1.0
 401910212,CHA,1642275,Tidjane Salaun,,,1.0,,,
-401910212,CHA,203471,Dennis Schroder,,,1.0,,,
+401910212,CHA,203471,Dennis Schroder,Starting,,1.0,,,1.0
 401910212,CHA,905281370,Hannes Steinbach,,,1.0,,,
 401910212,CHA,1629632,Coby White,Out,Injury/Illness-LeftGroinStrain,0.0,"White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",,
 401910212,CHA,1629684,Grant Williams,,,1.0,,,
 401910212,ORL,1631094,Paolo Banchero,Out,,0.0,Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.,,
-401910212,ORL,1630217,Desmond Bane,,,1.0,,,
+401910212,ORL,1630217,Desmond Bane,Starting,,1.0,,,1.0
 401910212,ORL,1629048,Goga Bitadze,Out,,0.0,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,
 401910212,ORL,1641710,Anthony Black,,,1.0,,,
 401910212,ORL,1631288,Jamal Cain,,,1.0,,,
 401910212,ORL,1628975,Jevon Carter,,,1.0,,,
-401910212,ORL,1628976,Wendell Carter Jr.,,,1.0,,,
+401910212,ORL,1628976,Wendell Carter Jr.,Starting,,1.0,,,1.0
 401910212,ORL,1630658,Colin Castleton,,,1.0,,,
-401910212,ORL,1641783,Tristan da Silva,,,1.0,,,
+401910212,ORL,1641783,Tristan da Silva,Starting,,1.0,,,1.0
 401910212,ORL,1628371,Jonathan Isaac,Out,,0.0,Isaac (knee) is out for Tuesday's game against Charlotte.,,
 401910212,ORL,1631457,Alex Morales,,,1.0,,,
 401910212,ORL,905107251,Izaiyah Nelson,Out,,0.0,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,
 401910212,ORL,1642869,Noah Penda,Out,,0.0,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,
 401910212,ORL,1629645,Kevin Porter Jr.,,,1.0,,,
 401910212,ORL,1642859,Jase Richardson,Available,Injury/Illness-ConcussionProtocol,1.0,,,
-401910212,ORL,1630591,Jalen Suggs,,,1.0,,,
-401910212,ORL,202696,Nikola Vucevic,,,1.0,,,
+401910212,ORL,1630591,Jalen Suggs,Starting,,1.0,,,1.0
+401910212,ORL,202696,Nikola Vucevic,Starting,,1.0,,,1.0
 401910212,ORL,1630532,Franz Wagner,Out,Injury/Illness-LeftAnkleSprain,0.0,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",,
 401910213,IND,1641738,Kobe Brown,,,1.0,,,
 401910213,IND,1642277,Johnny Furphy,,,1.0,,,
@@ -171,7 +171,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910215,SAS,1629640,Keldon Johnson,Out,Injury/Illness-RightHamstringStrain,0.0,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,
 401910215,SAS,1642357,David Jones Garcia,,,1.0,,,
 401910215,SAS,1628436,Luke Kornet,,,1.0,,,
-401910215,SAS,1629162,Jordan McLaughlin,Questionable,Injury/Illness-Illness,0.55,McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.,,
+401910215,SAS,1629162,Jordan McLaughlin,Available,-,1.0,McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.,,
 401910215,SAS,905101845,Jayden Quaintance,Out,Injury/Illness-RightKneeSurgery,0.0,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,
 401910215,SAS,905105809,Tarris Reed Jr.,,,1.0,,,
 401910215,SAS,1630170,Devin Vassell,,,1.0,,,
