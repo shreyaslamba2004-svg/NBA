@@ -11,15 +11,15 @@ CHI @ ATL,Josh Giddey pr under 19.5 + Zuby Ejiofor 5+ pr,2,0.6035,0.5073,1.97,2.
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 10+ pa,2,0.7192,0.6075,1.65,1.73,1.53,-0.0702,1.0,1.50-1.65
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 10+ pts,2,0.6625,0.5595,1.79,1.88,1.66,-0.0709,0.999,1.65-1.85
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.697,0.5909,1.69,1.78,1.57,-0.0724,0.999,1.50-1.65
-ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.5474,0.4069,2.46,2.58,2.43,-0.0126,1.004,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Tristan da Silva 10+ pa,2,0.632,0.4738,2.11,2.22,2.08,-0.0142,1.007,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Tristan da Silva 10+ pa,2,0.632,0.4732,2.11,2.22,2.09,-0.0122,1.007,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.5474,0.4083,2.45,2.57,2.41,-0.0142,1.004,2.10-2.50
 ORL @ CHA,Ryan Kalkbrenner 5+ reb + Tristan da Silva 10+ pa,2,0.5544,0.4189,2.39,2.51,2.34,-0.0179,1.007,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 5+ pts + Desmond Bane 10+ pts,2,0.6031,0.4554,2.2,2.31,2.15,-0.0199,1.003,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Desmond Bane 10+ pts,2,0.6949,0.5292,1.89,1.98,1.85,-0.0233,1.003,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7037,0.5331,1.88,1.97,1.83,-0.0237,1.001,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 5+ pts + Jalen Suggs 10+ pr,2,0.6145,0.4672,2.14,2.25,2.09,-0.0253,1.0,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Desmond Bane 10+ pts,2,0.6949,0.5286,1.89,1.99,1.85,-0.0213,1.003,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 5+ pts + Desmond Bane 10+ pts,2,0.6031,0.4569,2.19,2.3,2.14,-0.0215,1.003,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7037,0.5325,1.88,1.97,1.84,-0.0217,1.001,1.65-1.85
 ORL @ CHA,Ryan Kalkbrenner 5+ reb + Desmond Bane 10+ pts,2,0.6104,0.4685,2.13,2.24,2.08,-0.0258,1.004,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.7079,0.5427,1.84,1.93,1.79,-0.029,1.0,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.7079,0.5421,1.84,1.94,1.79,-0.0271,1.0,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Brandon Miller 1+ 3pm,2,0.6985,0.5391,1.86,1.95,1.8,-0.0282,1.001,1.65-1.85
 LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 10+ pra,2,0.7004,0.4762,2.1,2.2,2.14,0.0214,0.996,2.10-2.50
 LAC @ IND,Keaton Wagler pra under 22.5 + Brook Lopez 10+ pra,2,0.7069,0.4848,2.06,2.17,2.1,0.0162,0.995,1.85-2.10
 LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 5+ pa,2,0.7296,0.5038,1.98,2.08,2.02,0.0158,0.997,1.85-2.10
@@ -78,18 +78,18 @@ BKN @ POR,Trey Murphy III 3pm under 2.5 + Deni Avdija 4+ reb,2,0.5813,0.5017,1.9
 BKN @ POR,Trey Murphy III 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.5934,0.5101,1.96,2.06,1.81,-0.0774,0.999,1.65-1.85
 BKN @ POR,Trey Murphy III 3pm under 2.5 + Day'Ron Sharpe 4+ reb,2,0.5872,0.5091,1.96,2.06,1.81,-0.081,0.998,1.65-1.85
 BKN @ POR,Toumani Camara 10+ pa + Deni Avdija 4+ ast + Day'Ron Sharpe 10+ pr,3,0.6941,0.5531,1.81,1.9,1.61,-0.1102,1.003,1.50-1.65
-PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5126,0.4005,2.5,2.62,2.42,-0.031,1.009,2.10-2.50
-PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 15+ pra,2,0.562,0.4419,2.26,2.38,2.19,-0.0316,1.009,2.10-2.50
-PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5542,0.4346,2.3,2.42,2.22,-0.0337,1.008,2.10-2.50
-PHI @ SAC,Darius Acuff Jr. 11+ ra + Domantas Sabonis 10+ pa,2,0.5605,0.4544,2.2,2.31,2.1,-0.0472,1.006,1.85-2.10
-PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 15+ pra,2,0.5949,0.4848,2.06,2.17,1.96,-0.0484,1.005,1.85-2.10
-PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 1+ 3pm,2,0.6063,0.4962,2.02,2.12,1.91,-0.0499,1.005,1.85-2.10
-PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 15+ pra,2,0.6149,0.5102,1.96,2.06,1.85,-0.0566,1.005,1.65-1.85
-PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 1+ 3pm,2,0.6255,0.5211,1.92,2.01,1.8,-0.06,1.003,1.65-1.85
-PHI @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 10+ pa,2,0.6318,0.5248,1.91,2.0,1.79,-0.0612,1.0,1.65-1.85
-PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast,2,0.699,0.6072,1.65,1.73,1.51,-0.0803,1.001,1.50-1.65
-PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast + Domantas Sabonis 10+ pa,3,0.6583,0.5461,1.83,1.92,1.6,-0.1242,1.003,1.50-1.65
-PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast + Darius Acuff Jr. 4+ ast,3,0.6553,0.5457,1.83,1.92,1.6,-0.1248,1.004,1.50-1.65
+PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5126,0.4015,2.49,2.62,2.41,-0.032,1.009,2.10-2.50
+PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5542,0.4358,2.29,2.41,2.22,-0.0347,1.008,2.10-2.50
+PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 15+ pra,2,0.562,0.4419,2.26,2.38,2.18,-0.035,1.009,2.10-2.50
+PHI @ SAC,Zach LaVine 6+ ra + Darius Acuff Jr. 4+ ast,2,0.6029,0.4901,2.04,2.14,1.94,-0.0494,1.005,1.85-2.10
+PHI @ SAC,Zach LaVine 6+ ra + Domantas Sabonis 10+ pa,2,0.6052,0.4901,2.04,2.14,1.94,-0.0494,1.004,1.85-2.10
+PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 15+ pra,2,0.5949,0.4823,2.07,2.18,1.97,-0.05,1.005,1.85-2.10
+PHI @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 10+ pa,2,0.6318,0.5222,1.91,2.01,1.8,-0.0596,1.0,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + Darius Acuff Jr. 4+ ast,2,0.6288,0.5218,1.92,2.01,1.8,-0.0602,1.001,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + Darius Acuff Jr. 1+ 3pm,2,0.6359,0.5291,1.89,1.98,1.77,-0.0613,1.001,1.65-1.85
+PHI @ SAC,De'Andre Hunter 4+ reb + Darius Acuff Jr. 4+ ast,2,0.6749,0.5843,1.71,1.8,1.58,-0.0765,1.003,1.50-1.65
+PHI @ SAC,De'Andre Hunter 4+ reb + Domantas Sabonis 10+ pa,2,0.6775,0.5842,1.71,1.8,1.58,-0.0766,1.002,1.50-1.65
+PHI @ SAC,De'Andre Hunter 4+ reb + Zach LaVine 15+ pra,2,0.6561,0.5665,1.77,1.85,1.63,-0.0775,1.001,1.50-1.65
 HOU @ LAL,HOU win + Kevin Durant 20+ pr,2,0.4542,0.4461,2.24,2.35,2.26,0.0089,1.038,2.10-2.50
 HOU @ LAL,HOU win + Kevin Durant 20+ pra,2,0.5084,0.5002,2.0,2.1,1.99,-0.0058,1.023,1.85-2.10
 HOU @ LAL,HOU win + Amen Thompson 15+ pr,2,0.497,0.4876,2.05,2.15,2.03,-0.0113,1.017,1.85-2.10
