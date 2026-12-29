@@ -500,3 +500,7 @@ game_id,game_date,home,away,book,spread_home,total,over_price,under_price,ml_hom
 401910204,2026-12-27,GSW,MIN,Draft Kings,-1.5,229.5,-110.0,-110.0,-113,-104,-106.0,-114.0,2.5,223.5,"James Williams, Brett Nansel, Natalie Sago"
 401910205,2026-12-27,LAC,PHI,Draft Kings,11.5,221.5,-110.0,-110.0,381,-499,-115.0,-105.0,8.5,219.5,"Brian Forte, Jason Goldenberg, Jenna Schroeder"
 401910206,2026-12-27,LAL,MEM,Draft Kings,-1.5,223.5,-113.0,-107.0,-124,105,-113.0,-107.0,-2.5,220.5,"Sean Wright, John Conley, Mousa Dagher"
+401910207,2026-12-28,TOR,NOP,DraftKings,-4.5,223.5,-108.0,-112.0,-179,150,-114.0,-106.0,-5.5,223.5,"James Capers, Eric Lewis, John Butler"
+401910208,2026-12-28,BOS,CLE,DraftKings,-10.5,221.5,-120.0,-101.0,-394,311,-106.0,-114.0,-10.5,222.5,"Karl Lane, Mitchell Ervin, Intae Hwang"
+401910209,2026-12-28,PHX,GSW,DraftKings,-8.5,219.5,-112.0,-108.0,-326,263,-112.0,-108.0,-8.5,218.5,"Tyler Ford, John Conley, Ashley Moyer-Gleich"
+401910210,2026-12-28,DEN,MIN,DraftKings,-6.5,229.5,-110.0,-110.0,-250,206,-113.0,-107.0,-5.5,230.5,"Nick Buchert, Brandon Adair, Nate Green"
