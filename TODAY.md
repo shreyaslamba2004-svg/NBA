@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 10:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 10:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -30,7 +30,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Bennett Stirtz REB over 5.5 (6+) | MIL @ OKC | draftkings | 19.60 | 16.31 | 9.91 | 10.1% | 4.8% | 6.1% | +20.2% | +97.8% | 0.3% |
 | Kevin Durant PA over 39.5 (40+) | HOU @ LAL | draftkings | 17.00 | 14.58 | 9.23 | 10.8% | 5.5% | 6.9% | +16.7% | +84.1% | 0.3% |
 | Kevin Durant PRA over 44.5 (45+) | HOU @ LAL | draftkings | 15.80 | 13.55 | 8.61 | 11.6% | 5.9% | 7.4% | +16.5% | +83.6% | 0.3% |
-| Bennett Stirtz PR over 19.5 (20+) | MIL @ OKC | draftkings | 8.60 | 7.39 | 4.70 | 21.3% | 10.9% | 13.5% | +16.4% | +82.9% | 0.5% |
 | Ryan Kalkbrenner REB over 9.5 (10+) | ORL @ CHA | draftkings | 13.80 | 11.88 | 7.57 | 13.2% | 6.8% | 8.4% | +16.2% | +82.4% | 0.3% |
 | Cooper Flagg PTS over 44.5 (45+) | MIA @ DAL | draftkings | 12.40 | 10.72 | 6.88 | 14.5% | 7.5% | 9.3% | +15.7% | +80.3% | 0.3% |
 | Kasparas Jakucionis AST over 5.5 (6+) | MIL @ OKC | draftkings | 6.84 | 5.93 | 3.82 | 26.2% | 13.7% | 16.9% | +15.4% | +79.1% | 0.7% |
@@ -44,11 +43,12 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Daniel Gafford REB over 13.5 (14+) | MIA @ DAL | draftkings | 13.00 | 11.85 | 8.28 | 12.1% | 7.2% | 8.4% | +9.7% | +57.0% | 0.2% |
 | Kevin Durant AST over 7.5 (8+) | HOU @ LAL | draftkings | 17.00 | 15.50 | 10.87 | 9.2% | 5.5% | 6.5% | +9.6% | +56.4% | 0.1% |
 | Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 10.20 | 9.35 | 6.59 | 15.2% | 9.2% | 10.7% | +9.2% | +54.8% | 0.2% |
-| Bennett Stirtz PR over 24.5 (25+) | MIL @ OKC | draftkings | 21.00 | 19.27 | 13.63 | 7.3% | 4.5% | 5.2% | +9.0% | +54.0% | 0.1% |
 | Day'Ron Sharpe STL over 2.5 (3+) | BKN @ POR | draftkings | 7.00 | 6.43 | 4.55 | 22.0% | 13.4% | 15.6% | +8.9% | +53.9% | 0.4% |
 | Naji Marshall REB over 3.5 (4+) | MIA @ DAL | draftkings | 4.28 | 3.95 | 2.82 | 35.5% | 21.8% | 25.3% | +8.4% | +51.8% | 0.6% |
 | Pascal Siakam AST over 5.5 (6+) | LAC @ IND | draftkings | 6.87 | 6.35 | 4.54 | 22.0% | 13.6% | 15.8% | +8.2% | +51.2% | 0.4% |
 | Daniel Gafford REB over 11.5 (12+) | MIA @ DAL | draftkings | 6.17 | 5.70 | 4.08 | 24.5% | 15.2% | 17.5% | +8.2% | +51.1% | 0.4% |
+| Darius Acuff Jr. PRA over 49.5 (50+) | PHI @ SAC | draftkings | 10.70 | 9.92 | 7.14 | 14.0% | 8.7% | 10.1% | +7.9% | +49.8% | 0.2% |
+| CJ McCollum PTS over 24.5 (25+) | CHI @ ATL | draftkings | 16.40 | 15.22 | 10.98 | 9.1% | 5.7% | 6.6% | +7.8% | +49.3% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -70,7 +70,6 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Bennett Stirtz PR over 14.5 (15+) | MIL @ OKC | draftkings | 3.28 | 2.99 | 2.10 | 47.7% | 28.5% | 33.4% | +9.6% | +56.5% | 1.1% |
 | Ryan Kalkbrenner REB over 5.5 (6+) | ORL @ CHA | draftkings | 2.80 | 2.62 | 1.91 | 52.3% | 33.4% | 38.2% | +7.0% | +46.4% | 1.0% |
 
 ## Projections

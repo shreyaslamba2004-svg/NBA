@@ -11,14 +11,14 @@ CHI @ ATL,Kingston Flemings 4+ ast + CJ McCollum 1+ 3pm,2,0.659,0.5876,1.7,1.79,
 CHI @ ATL,Isaac Okoro 5+ pa + CJ McCollum 10+ pa + Kingston Flemings 4+ ast,3,0.6272,0.4895,2.04,2.15,1.83,-0.1056,1.001,1.65-1.85
 CHI @ ATL,CJ McCollum 10+ pa + Kingston Flemings 4+ ast + Isaac Okoro 5+ pr,3,0.6579,0.5258,1.9,2.0,1.69,-0.1136,1.001,1.65-1.85
 CHI @ ATL,Isaac Okoro 5+ pa + CJ McCollum 10+ pa + Buddy Hield 5+ pa,3,0.6391,0.5147,1.94,2.04,1.72,-0.1151,1.002,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Grant Williams 5+ pr,2,0.6923,0.5058,1.98,2.08,1.97,-0.0032,0.999,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Tristan da Silva 10+ pa,2,0.6257,0.4652,2.15,2.26,2.14,-0.0064,1.002,2.10-2.50
 ORL @ CHA,Ryan Kalkbrenner 5+ pts + Grant Williams 5+ pr,2,0.5954,0.4331,2.31,2.42,2.29,-0.008,1.0,2.10-2.50
 ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.5395,0.3994,2.5,2.63,2.48,-0.0085,1.006,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7043,0.5278,1.89,1.99,1.87,-0.0114,1.0,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 10+ pts,2,0.6664,0.5035,1.99,2.09,1.96,-0.0125,1.002,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 10+ pa,2,0.7084,0.537,1.86,1.96,1.83,-0.0153,1.0,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.707,0.5365,1.86,1.96,1.84,-0.0154,1.0,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 5+ reb + Grant Williams 5+ pr,2,0.6124,0.4436,2.25,2.37,2.23,-0.0087,1.0,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Grant Williams 5+ pr,2,0.6923,0.5029,1.99,2.09,1.97,-0.0088,0.999,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7043,0.5248,1.91,2.0,1.87,-0.017,1.0,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 10+ pts,2,0.6664,0.5007,2.0,2.1,1.96,-0.018,1.002,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Naz Reid 10+ pa,2,0.7084,0.534,1.87,1.97,1.83,-0.0208,1.0,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.707,0.5335,1.87,1.97,1.84,-0.0209,1.0,1.65-1.85
 ORL @ CHA,Nikola Vucevic ra under 9.5 + Naz Reid 10+ pa,2,0.6073,0.5078,1.97,2.07,1.84,-0.0657,1.0,1.65-1.85
 ORL @ CHA,Tristan da Silva 10+ pa + Jalen Suggs 1+ stl,2,0.6519,0.5967,1.68,1.76,1.51,-0.0995,0.999,1.50-1.65
 ORL @ CHA,Grant Williams 5+ pr + Tristan da Silva 10+ pa + Naz Reid 20+ pra,3,0.6764,0.5755,1.74,1.82,1.51,-0.1318,1.004,1.50-1.65
@@ -58,15 +58,15 @@ SAS @ MEM,SAS win + Devin Vassell 10+ pr,2,0.5029,0.5395,1.85,1.95,1.76,-0.0496,
 SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pr,2,0.6802,0.5664,1.77,1.85,1.65,-0.0677,0.997,1.50-1.65
 SAS @ MEM,SAS win + Jerami Grant 5+ pra,2,0.5208,0.565,1.77,1.86,1.65,-0.0697,0.993,1.50-1.65
 SAS @ MEM,Zach Edey blk under 1.5 + Stephon Castle 15+ pa,2,0.6757,0.5691,1.76,1.85,1.63,-0.0702,0.999,1.50-1.65
-MIL @ OKC,Bennett Stirtz 12+ pr + OKC win,2,0.5903,0.4383,2.28,2.4,2.33,0.0212,1.013,2.10-2.50
+MIL @ OKC,Bennett Stirtz 12+ pr + OKC win,2,0.5903,0.4382,2.28,2.4,2.33,0.021,1.013,2.10-2.50
 MIL @ OKC,Bennett Stirtz 14+ pra + OKC win,2,0.6234,0.4666,2.14,2.25,2.18,0.0172,1.013,2.10-2.50
 MIL @ OKC,Bennett Stirtz 12+ pa + OKC win,2,0.5918,0.4543,2.2,2.31,2.22,0.0069,1.015,2.10-2.50
-MIL @ OKC,Bennett Stirtz 12+ pr + Brayden Burries 10+ pa,2,0.6392,0.4778,2.09,2.2,2.06,-0.0139,1.002,1.85-2.10
-MIL @ OKC,Bennett Stirtz 10+ pr + Kenrich Williams 1+ 3pm,2,0.6625,0.4921,2.03,2.13,2.0,-0.0175,1.001,1.85-2.10
+MIL @ OKC,Bennett Stirtz 12+ pr + Brayden Burries 10+ pa,2,0.6392,0.4777,2.09,2.2,2.06,-0.0142,1.002,1.85-2.10
+MIL @ OKC,Bennett Stirtz 14+ pra + Jared McCain 15+ pra,2,0.641,0.4839,2.07,2.17,2.03,-0.0154,1.006,1.85-2.10
 MIL @ OKC,Bennett Stirtz 14+ pra + Brayden Burries 10+ pa,2,0.6752,0.5088,1.97,2.06,1.93,-0.0175,1.003,1.85-2.10
-MIL @ OKC,Kel'el Ware blk under 1.5 + Bennett Stirtz 5+ pr,2,0.7145,0.5464,1.83,1.92,1.77,-0.032,1.0,1.65-1.85
 MIL @ OKC,Bennett Stirtz 2+ reb + OKC win,2,0.6576,0.5372,1.86,1.95,1.79,-0.0365,0.999,1.65-1.85
 MIL @ OKC,Kel'el Ware blk under 1.5 + Brayden Burries 10+ pa,2,0.6831,0.5528,1.81,1.9,1.71,-0.052,1.0,1.65-1.85
+MIL @ OKC,Kel'el Ware blk under 1.5 + Jared McCain 15+ pra,2,0.6461,0.5239,1.91,2.0,1.81,-0.0534,0.999,1.65-1.85
 MIL @ OKC,Bennett Stirtz 2+ reb + Jared McCain 1+ 3pm,2,0.7377,0.6014,1.66,1.75,1.57,-0.0568,0.999,1.50-1.65
 MIL @ OKC,Bennett Stirtz 2+ reb + Brayden Burries 10+ pa,2,0.7206,0.5927,1.69,1.77,1.59,-0.0584,1.001,1.50-1.65
 MIL @ OKC,Kenrich Williams 10+ pr + AJ Green 10+ pra,2,0.7148,0.6127,1.63,1.71,1.51,-0.0757,1.001,1.50-1.65
