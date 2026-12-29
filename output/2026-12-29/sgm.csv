@@ -1,0 +1,29 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + ATL win,2,0.3856,0.4335,2.31,2.42,2.22,-0.0366,1.026,2.10-2.50
+CHI @ ATL,Zuby Ejiofor 8+ pts + Onyeka Okongwu 1+ 3pm,2,0.5864,0.4803,2.08,2.19,1.97,-0.0523,1.004,1.85-2.10
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Josh Giddey 3pm under 1.5,2,0.4652,0.3803,2.63,2.76,2.49,-0.054,1.005,2.10-2.50
+CHI @ ATL,Zuby Ejiofor 8+ pts + Luguentz Dort 1+ 3pm,2,0.5615,0.4689,2.13,2.24,2.01,-0.0567,1.007,1.85-2.10
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Zuby Ejiofor 1+ 3pm,2,0.4795,0.3925,2.55,2.67,2.39,-0.0613,0.998,2.10-2.50
+CHI @ ATL,Zuby Ejiofor 8+ pts + Nickeil Alexander-Walker 1+ 3pm,2,0.6225,0.5173,1.93,2.03,1.81,-0.0618,1.0,1.65-1.85
+CHI @ ATL,Onyeka Okongwu 16+ pts + Luguentz Dort 1+ 3pm,2,0.5213,0.4465,2.24,2.35,2.1,-0.0627,1.007,1.85-2.10
+CHI @ ATL,ATL win + Onyeka Okongwu 1+ 3pm,2,0.449,0.5387,1.86,1.95,1.72,-0.0713,1.014,1.65-1.85
+CHI @ ATL,ATL win + Luguentz Dort 1+ 3pm,2,0.4307,0.527,1.9,1.99,1.76,-0.0738,1.018,1.65-1.85
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 1+ 3pm,2,0.664,0.5713,1.75,1.84,1.61,-0.0778,0.999,1.50-1.65
+CHI @ ATL,ATL win + Nickeil Alexander-Walker 1+ 3pm,2,0.4762,0.5799,1.72,1.81,1.58,-0.0811,1.008,1.50-1.65
+CHI @ ATL,Isaac Okoro 3pm under 1.5 + Luguentz Dort 1+ 3pm,2,0.633,0.5553,1.8,1.89,1.65,-0.0861,0.997,1.50-1.65
+MIA @ DAL,DAL win + Daniel Gafford 10+ pa,2,0.4093,0.3963,2.52,2.65,2.41,-0.0454,1.03,2.10-2.50
+MIA @ DAL,Morez Johnson Jr. pts under 11.5 + Daniel Gafford 6+ reb,2,0.4965,0.3953,2.53,2.66,2.41,-0.0458,1.003,2.10-2.50
+MIA @ DAL,DAL win + Daniel Gafford 15+ pr,2,0.4155,0.3943,2.54,2.66,2.41,-0.0491,1.018,2.10-2.50
+MIA @ DAL,Morez Johnson Jr. pr under 19.5 + Caleb Martin 10+ pra,2,0.5726,0.4653,2.15,2.26,2.02,-0.0603,0.995,1.85-2.10
+MIA @ DAL,Daniel Gafford 8+ reb + Caleb Martin 10+ pra,2,0.6027,0.5081,1.97,2.07,1.84,-0.0629,1.002,1.65-1.85
+MIA @ DAL,Morez Johnson Jr. pr under 19.5 + Santi Aldama 10+ pra,2,0.5605,0.4617,2.17,2.27,2.03,-0.0634,0.997,1.85-2.10
+MIA @ DAL,Morez Johnson Jr. pts under 11.5 + Cooper Flagg 4+ reb,2,0.5448,0.4494,2.23,2.34,2.08,-0.0645,0.996,1.85-2.10
+MIA @ DAL,Daniel Gafford 8+ reb + Cooper Flagg 4+ reb,2,0.5995,0.5142,1.94,2.04,1.81,-0.0691,1.001,1.65-1.85
+MIA @ DAL,Zaccharie Risacher 3pm under 1.5 + Caleb Martin 10+ pra,2,0.6085,0.517,1.93,2.03,1.79,-0.0754,0.997,1.65-1.85
+MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 6+ reb,2,0.7057,0.6071,1.65,1.73,1.52,-0.0759,1.002,1.50-1.65
+MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 15+ pr + Santi Aldama 10+ pra,3,0.6666,0.5537,1.81,1.9,1.59,-0.121,1.007,1.50-1.65
+MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 6+ reb + Santi Aldama 10+ pra,3,0.6458,0.5344,1.87,1.96,1.64,-0.121,1.006,1.50-1.65
+MIL @ OKC,OKC win + game under 224.5,2,0.5114,0.4115,2.43,2.55,2.27,-0.0651,1.003,2.10-2.50
+MIL @ OKC,OKC win + game over 224.5,2,0.344,0.4081,2.45,2.57,2.27,-0.0728,0.995,2.10-2.50
+PHI @ SAC,PHI win + game under 227.5,2,0.3678,0.3697,2.7,2.84,2.48,-0.0816,1.001,2.10-2.50
+PHI @ SAC,PHI win + game over 227.5,2,0.3034,0.3685,2.71,2.85,2.48,-0.0846,0.998,2.10-2.50
