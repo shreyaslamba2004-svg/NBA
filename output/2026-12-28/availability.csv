@@ -1,7 +1,7 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910207,TOR,203937,Kyle Anderson,,,1.0,,,
 401910207,TOR,1630567,Scottie Barnes,Out,Injury/Illness-RightKneeStrain,0.0,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",,
-401910207,TOR,1629628,RJ Barrett,Starting,,1.0,,,1.0
+401910207,TOR,1629628,RJ Barrett,,,1.0,,,
 401910207,TOR,1642419,Jamison Battle,Available,Injury/Illness-LeftAnkleSprain,1.0,,,
 401910207,TOR,904432586,Nate Bittle,Available,,1.0,,,
 401910207,TOR,904432737,Jaden Bradley,,,1.0,,,
@@ -11,56 +11,56 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910207,TOR,202695,Kawhi Leonard,Out,Injury/Illness-LeftKneeSurgery,0.0,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,
 401910207,TOR,1642918,Alijah Martin,,,1.0,,,
 401910207,TOR,1641755,Kevin McCullar Jr.,Day-To-Day,,0.7,,,
-401910207,TOR,1642867,Collin Murray-Boyles,Starting,,1.0,,,1.0
-401910207,TOR,1627751,Jakob Poeltl,Starting,,1.0,,,1.0
-401910207,TOR,1630193,Immanuel Quickley,Starting,,1.0,,,1.0
+401910207,TOR,1642867,Collin Murray-Boyles,,,1.0,,,
+401910207,TOR,1627751,Jakob Poeltl,,,1.0,,,
+401910207,TOR,1630193,Immanuel Quickley,,,1.0,,,
 401910207,TOR,1642347,Jamal Shead,,,1.0,,,
 401910207,TOR,1641869,Malachi Smith,,,1.0,,,
-401910207,TOR,1642266,Ja'Kobe Walter,Starting,,1.0,,,1.0
+401910207,TOR,1642266,Ja'Kobe Walter,,,1.0,,,
 401910207,NOP,1630180,Saddiq Bey,Active,,1.0,,,
 401910207,NOP,904712862,Malik Dia,Out,GLeague-Two-Way,0.0,,,
-401910207,NOP,1642847,Jeremiah Fears,Starting,,1.0,,,1.0
-401910207,NOP,1630224,Jalen Green,Starting,,1.0,,,1.0
+401910207,NOP,1642847,Jeremiah Fears,Active,,1.0,,,
+401910207,NOP,1630224,Jalen Green,Active,,1.0,,,
 401910207,NOP,905170947,AJ Johnson,Out,GLeague-OnAssignment,0.0,,,
 401910207,NOP,1630529,Herbert Jones,Active,,1.0,,,
-401910207,NOP,201599,DeAndre Jordan,Starting,,1.0,,,1.0
+401910207,NOP,201599,DeAndre Jordan,Active,,1.0,,,
 401910207,NOP,1629611,Terance Mann,Active,,1.0,,,
 401910207,NOP,1631097,Bennedict Mathurin,Active,,1.0,,,
 401910207,NOP,1631255,Karlo Matkovic,Active,,1.0,,,
 401910207,NOP,1631121,Bryce McGowens,Active,,1.0,,,
 401910207,NOP,1642274,Yves Missi,Active,,1.0,,,
 401910207,NOP,904703115,Jaron Pierre Jr.,Out,GLeague-Two-Way,0.0,,,
-401910207,NOP,1629008,Michael Porter Jr.,Starting,,1.0,,,1.0
+401910207,NOP,1629008,Michael Porter Jr.,Active,,1.0,,,
 401910207,NOP,1642852,Derik Queen,Active,,1.0,,,
 401910207,NOP,904683742,Julian Reese,Out,GLeague-Two-Way,0.0,,,
 401910207,NOP,1630570,Trendon Watford,Active,,1.0,,,
-401910207,NOP,1629627,Zion Williamson,Starting,,1.0,,,1.0
+401910207,NOP,1629627,Zion Williamson,Active,,1.0,,,
 401910208,BOS,1642269,Devin Carter,Active,,1.0,,,
 401910208,BOS,905142621,Chris Cenac Jr.,Active,,1.0,,,
 401910208,BOS,201144,Mike Conley,Active,,1.0,,,
 401910208,BOS,1630568,Luka Garza,Active,,1.0,,,
-401910208,BOS,202331,Paul George,Active,,1.0,,,
+401910208,BOS,202331,Paul George,Starting,,1.0,,,1.0
 401910208,BOS,1642864,Hugo Gonzalez,Active,,1.0,,,
 401910208,BOS,1631199,Ron Harper Jr.,Active,,1.0,,,
 401910208,BOS,1630573,Sam Hauser,Active,,1.0,,,
 401910208,BOS,905106283,Dillon Mitchell,Available,GLeague-Two-Way,1.0,,,
 401910208,BOS,1630202,Payton Pritchard,Active,,1.0,,,
-401910208,BOS,1629674,Neemias Queta,Active,,1.0,,,
+401910208,BOS,1629674,Neemias Queta,Starting,,1.0,,,1.0
 401910208,BOS,1629011,Mitchell Robinson,Active,,1.0,,,
 401910208,BOS,1631248,Baylor Scheierman,Active,,1.0,,,
-401910208,BOS,1628369,Jayson Tatum,Active,,1.0,,,
-401910208,BOS,1641775,Jordan Walsh,Active,,1.0,,,
-401910208,BOS,1628401,Derrick White,Active,,1.0,,,
+401910208,BOS,1628369,Jayson Tatum,Starting,,1.0,,,1.0
+401910208,BOS,1641775,Jordan Walsh,Starting,,1.0,,,1.0
+401910208,BOS,1628401,Derrick White,Starting,,1.0,,,1.0
 401910208,BOS,1642873,Amari Williams,Available,GLeague-Two-Way,1.0,,,
-401910208,CLE,1628386,Jarrett Allen,,,1.0,,,
+401910208,CLE,1628386,Jarrett Allen,Starting,,1.0,,,1.0
 401910208,CLE,904702099,Zack Austin,Out,GLeague-Two-Way,0.0,,,
 401910208,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910208,CLE,904997530,Khalifa Diop,,,1.0,,,
-401910208,CLE,201935,James Harden,,,1.0,,,
+401910208,CLE,201935,James Harden,Starting,,1.0,,,1.0
 401910208,CLE,1626209,Mario Hezonja,,,1.0,,,
-401910208,CLE,1630241,Sam Merrill,,,1.0,,,
-401910208,CLE,1628378,Donovan Mitchell,,,1.0,,,
-401910208,CLE,1630596,Evan Mobley,,,1.0,,,
+401910208,CLE,1630241,Sam Merrill,Starting,,1.0,,,1.0
+401910208,CLE,1628378,Donovan Mitchell,Starting,,1.0,,,1.0
+401910208,CLE,1630596,Evan Mobley,Starting,,1.0,,,1.0
 401910208,CLE,1641807,Norchad Omier,Out,GLeague-Two-Way,0.0,,,
 401910208,CLE,1641854,Craig Porter Jr.,,,1.0,,,
 401910208,CLE,1642878,Tyrese Proctor,,,1.0,,,
