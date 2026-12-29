@@ -12,14 +12,14 @@ CHI @ ATL,Isaac Okoro 5+ pa + Onyeka Okongwu 15+ pa,2,0.7106,0.6112,1.64,1.72,1.
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 10+ pts,2,0.6723,0.5727,1.75,1.83,1.61,-0.0768,0.997,1.50-1.65
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.7039,0.604,1.66,1.74,1.53,-0.0787,0.998,1.50-1.65
 ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.545,0.4211,2.37,2.49,2.3,-0.0299,1.004,2.10-2.50
-ORL @ CHA,Grayson Allen 3pm under 2.5 + Ryan Kalkbrenner 5+ pr,2,0.5608,0.4299,2.33,2.44,2.24,-0.0355,0.997,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Tristan da Silva 10+ pa,2,0.5682,0.4465,2.24,2.35,2.16,-0.037,1.006,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Tristan da Silva 10+ pa,2,0.5682,0.446,2.24,2.35,2.16,-0.0348,1.006,2.10-2.50
+ORL @ CHA,Grayson Allen 3pm under 2.5 + Ryan Kalkbrenner 5+ pr,2,0.5608,0.4304,2.32,2.44,2.24,-0.0359,0.997,2.10-2.50
 ORL @ CHA,Ryan Kalkbrenner 5+ pts + Wendell Carter Jr. 5+ pa,2,0.6309,0.4987,2.01,2.11,1.92,-0.0404,1.001,1.85-2.10
 ORL @ CHA,Ryan Kalkbrenner 5+ pts + Wendell Carter Jr. 10+ pr,2,0.609,0.484,2.07,2.17,1.98,-0.0415,1.002,1.85-2.10
-ORL @ CHA,Grant Williams 7+ pts + Ryan Kalkbrenner 5+ pr,2,0.6108,0.4847,2.06,2.17,1.97,-0.0452,1.002,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Wendell Carter Jr. 5+ pa,2,0.6568,0.528,1.89,1.99,1.8,-0.0489,1.002,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Jalen Suggs 10+ pr,2,0.6422,0.5265,1.9,1.99,1.8,-0.0546,1.003,1.65-1.85
-ORL @ CHA,Dennis Schroder 3pm under 1.5 + Ryan Kalkbrenner 5+ pr,2,0.6913,0.5607,1.78,1.87,1.68,-0.0565,0.999,1.65-1.85
+ORL @ CHA,Grant Williams 7+ pts + Ryan Kalkbrenner 5+ pr,2,0.6108,0.4853,2.06,2.16,1.97,-0.0456,1.002,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Wendell Carter Jr. 5+ pa,2,0.6568,0.5274,1.9,1.99,1.81,-0.0467,1.002,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Jalen Suggs 10+ pr,2,0.6422,0.5259,1.9,2.0,1.8,-0.0525,1.003,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Nikola Vucevic 5+ pa,2,0.6289,0.5155,1.94,2.04,1.83,-0.0546,1.001,1.65-1.85
 ORL @ CHA,Dennis Schroder 3pm under 1.5 + Wendell Carter Jr. 5+ pa,2,0.7076,0.5923,1.69,1.77,1.58,-0.0666,1.0,1.50-1.65
 ORL @ CHA,Dennis Schroder 3pm under 1.5 + Wendell Carter Jr. 10+ pr,2,0.683,0.5747,1.74,1.83,1.62,-0.0678,1.001,1.50-1.65
 ORL @ CHA,Dennis Schroder 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6829,0.5828,1.72,1.8,1.59,-0.0729,1.001,1.50-1.65
@@ -35,42 +35,42 @@ LAC @ IND,Aaron Gordon 3pm under 1.5 + Kelly Oubre Jr. 1+ 3pm,2,0.593,0.5073,1.9
 LAC @ IND,Aaron Gordon 3pm under 1.5 + Aaron Nesmith 1+ 3pm,2,0.6567,0.568,1.76,1.85,1.62,-0.0785,1.0,1.50-1.65
 LAC @ IND,Aaron Gordon 3pm under 1.5 + Kelly Oubre Jr. 10+ pra,2,0.6806,0.5897,1.7,1.78,1.56,-0.0791,1.0,1.50-1.65
 LAC @ IND,Brandon Ingram 3pm under 1.5 + Kelly Oubre Jr. 10+ pra,2,0.5552,0.4949,2.02,2.12,1.85,-0.0869,1.002,1.65-1.85
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6748,0.4781,2.09,2.2,2.1,0.0054,1.001,2.10-2.50
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.6697,0.4707,2.12,2.23,2.13,0.0029,0.996,2.10-2.50
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.6937,0.4934,2.03,2.13,2.03,0.0015,0.999,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6905,0.4983,2.01,2.11,2.0,-0.0037,0.999,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 10+ pa,2,0.6767,0.4939,2.02,2.13,2.01,-0.0069,1.0,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pr,2,0.7818,0.5707,1.75,1.84,1.74,-0.0082,0.999,1.65-1.85
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pa,2,0.7755,0.567,1.76,1.85,1.75,-0.0105,0.997,1.65-1.85
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 10+ pra,2,0.699,0.5394,1.85,1.95,1.79,-0.0327,1.001,1.65-1.85
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pr,2,0.7747,0.5991,1.67,1.75,1.61,-0.0352,0.999,1.50-1.65
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pa,2,0.7698,0.5963,1.68,1.76,1.62,-0.0356,0.999,1.50-1.65
-MIA @ DAL,Morez Johnson Jr. reb under 7.5 + Daniel Gafford 15+ pr,2,0.5069,0.3917,2.55,2.68,2.46,-0.0362,1.0,2.10-2.50
-MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 6+ reb,2,0.7057,0.5988,1.67,1.75,1.55,-0.071,1.002,1.50-1.65
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Jerami Grant 5+ pr,2,0.6675,0.4886,2.05,2.15,2.02,-0.0117,0.997,1.85-2.10
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Stephon Castle 10+ pts,2,0.6473,0.4731,2.11,2.22,2.08,-0.0161,0.993,1.85-2.10
-SAS @ MEM,Julian Champagnie 3pm under 2.5 + Devin Vassell 10+ pra,2,0.6903,0.512,1.95,2.05,1.92,-0.0161,0.998,1.85-2.10
-SAS @ MEM,SAS win + Cameron Boozer 3pm under 1.5,2,0.4011,0.4082,2.45,2.57,2.4,-0.0197,1.033,2.10-2.50
-SAS @ MEM,Cameron Boozer pts under 13.5 + Stephon Castle 10+ pts,2,0.5935,0.451,2.22,2.33,2.15,-0.0295,0.997,2.10-2.50
-SAS @ MEM,Cameron Boozer pts under 13.5 + Devin Vassell 10+ pr,2,0.5925,0.4512,2.22,2.33,2.15,-0.0302,0.998,2.10-2.50
-SAS @ MEM,SAS win + Stephon Castle 10+ pts,2,0.5047,0.5422,1.84,1.94,1.73,-0.0599,1.012,1.65-1.85
-SAS @ MEM,SAS win + Stephon Castle 15+ pa,2,0.515,0.5595,1.79,1.88,1.68,-0.0619,1.014,1.65-1.85
-SAS @ MEM,SAS win + Stephon Castle 20+ pra,2,0.5017,0.545,1.84,1.93,1.72,-0.0621,1.014,1.65-1.85
-SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pr,2,0.6802,0.5673,1.76,1.85,1.64,-0.0682,0.997,1.50-1.65
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6748,0.4819,2.08,2.18,2.08,0.0012,1.001,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.6937,0.4937,2.03,2.13,2.03,0.0,0.999,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.6697,0.4753,2.1,2.21,2.1,-0.002,0.996,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pr,2,0.7818,0.5755,1.74,1.82,1.72,-0.0127,0.999,1.65-1.85
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pa,2,0.7755,0.5706,1.75,1.84,1.73,-0.014,0.997,1.65-1.85
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6841,0.5239,1.91,2.0,1.85,-0.0317,0.999,1.65-1.85
+MIA @ DAL,Morez Johnson Jr. reb under 7.5 + Daniel Gafford 15+ pr,2,0.5069,0.3883,2.58,2.7,2.49,-0.0331,1.0,2.10-2.50
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pa,2,0.7698,0.5954,1.68,1.76,1.62,-0.0352,0.999,1.50-1.65
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pr,2,0.7747,0.5994,1.67,1.75,1.61,-0.0356,0.999,1.50-1.65
+MIA @ DAL,Daniel Gafford 23+ pra + Caleb Martin 10+ pr,2,0.505,0.3995,2.5,2.63,2.41,-0.0359,1.011,2.10-2.50
+MIA @ DAL,Ryan Conwell 3pm under 1.5 + Caleb Martin 10+ pr,2,0.5184,0.3988,2.51,2.63,2.41,-0.0374,0.997,2.10-2.50
+MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 15+ pr,2,0.7289,0.6156,1.62,1.71,1.51,-0.0675,1.004,1.50-1.65
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Jerami Grant 5+ pr,2,0.6675,0.4876,2.05,2.15,2.03,-0.011,0.997,1.85-2.10
+SAS @ MEM,Cameron Boozer 3pm under 1.5 + SAS win,2,0.4011,0.4031,2.48,2.6,2.45,-0.0127,1.033,2.10-2.50
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Stephon Castle 10+ pts,2,0.6473,0.4719,2.12,2.23,2.09,-0.0152,0.993,1.85-2.10
+SAS @ MEM,Julian Champagnie 3pm under 2.5 + Devin Vassell 10+ pra,2,0.6903,0.5108,1.96,2.06,1.93,-0.0152,0.998,1.85-2.10
+SAS @ MEM,Cameron Boozer pts under 13.5 + Devin Vassell 10+ pr,2,0.5925,0.4403,2.27,2.38,2.23,-0.0194,0.998,2.10-2.50
+SAS @ MEM,Cameron Boozer pts under 13.5 + Stephon Castle 10+ pts,2,0.5935,0.4413,2.27,2.38,2.22,-0.0197,0.997,2.10-2.50
+SAS @ MEM,SAS win + Stephon Castle 10+ pts,2,0.5047,0.5408,1.85,1.94,1.74,-0.0571,1.012,1.65-1.85
+SAS @ MEM,SAS win + Devin Vassell 10+ pr,2,0.5029,0.5386,1.86,1.95,1.75,-0.0587,1.01,1.65-1.85
+SAS @ MEM,SAS win + Stephon Castle 20+ pra,2,0.5017,0.5433,1.84,1.93,1.73,-0.0592,1.014,1.65-1.85
+SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pr,2,0.6802,0.5662,1.77,1.85,1.65,-0.0675,0.997,1.50-1.65
 SAS @ MEM,Zach Edey blk under 1.5 + Stephon Castle 15+ pa,2,0.6757,0.5692,1.76,1.84,1.63,-0.0703,0.999,1.50-1.65
-SAS @ MEM,Jerami Grant 5+ pr + Devin Vassell 15+ pra + Stephon Castle 1+ 3pm,3,0.669,0.5764,1.73,1.82,1.51,-0.1322,1.008,1.50-1.65
-MIL @ OKC,AJ Green 3pm under 2.5 + Bennett Stirtz 10+ pra,2,0.6883,0.4452,2.25,2.36,2.35,0.0441,1.001,2.10-2.50
+SAS @ MEM,Zach Edey blk under 1.5 + Cedric Coward 10+ pa,2,0.6936,0.5948,1.68,1.77,1.55,-0.0755,1.0,1.50-1.65
+MIL @ OKC,AJ Green 3pm under 2.5 + Bennett Stirtz 10+ pra,2,0.6883,0.4439,2.25,2.37,2.36,0.0454,1.001,2.10-2.50
 MIL @ OKC,AJ Green 3pm under 2.5 + OKC win,2,0.6509,0.4756,2.1,2.21,2.16,0.0288,1.011,2.10-2.50
 MIL @ OKC,Bennett Stirtz 12+ pa + OKC win,2,0.5975,0.4492,2.23,2.34,2.28,0.0222,1.019,2.10-2.50
-MIL @ OKC,Bennett Stirtz 11+ pr + AJ Green 5+ pr,2,0.7021,0.5067,1.97,2.07,1.97,0.0001,1.003,1.85-2.10
-MIL @ OKC,AJ Green 3pm under 2.5 + Jared McCain 10+ pa,2,0.7119,0.5173,1.93,2.03,1.93,-0.0028,1.001,1.85-2.10
-MIL @ OKC,AJ Green 3pm under 2.5 + Jared McCain 10+ pts,2,0.6749,0.4901,2.04,2.14,2.03,-0.0031,1.0,1.85-2.10
-MIL @ OKC,Bennett Stirtz 2+ reb + OKC win,2,0.6598,0.5354,1.87,1.96,1.81,-0.0324,1.0,1.65-1.85
+MIL @ OKC,Bennett Stirtz 11+ pr + AJ Green 5+ pr,2,0.7021,0.506,1.98,2.07,1.97,-0.0012,1.003,1.85-2.10
+MIL @ OKC,AJ Green 3pm under 2.5 + Ryan Rollins 1+ 3pm,2,0.6591,0.484,2.07,2.17,2.05,-0.0087,0.999,1.85-2.10
+MIL @ OKC,Bennett Stirtz 9+ pts + AJ Green 5+ pr,2,0.6598,0.4884,2.05,2.15,2.03,-0.0103,1.003,1.85-2.10
+MIL @ OKC,Bennett Stirtz 2+ reb + OKC win,2,0.6598,0.5325,1.88,1.97,1.82,-0.0301,1.0,1.65-1.85
 MIL @ OKC,Kel'el Ware blk under 1.5 + OKC win,2,0.6375,0.5217,1.92,2.01,1.85,-0.036,1.0,1.65-1.85
-MIL @ OKC,Bennett Stirtz 2+ reb + AJ Green 5+ pr,2,0.722,0.5691,1.76,1.85,1.69,-0.0403,1.003,1.65-1.85
-MIL @ OKC,Bennett Stirtz 10+ pra + Kenrich Williams 1+ 3pm,2,0.7517,0.5911,1.69,1.78,1.62,-0.0412,1.003,1.50-1.65
-MIL @ OKC,Bennett Stirtz 2+ reb + Jared McCain 10+ pa,2,0.7297,0.5888,1.7,1.78,1.61,-0.0517,1.0,1.50-1.65
-MIL @ OKC,Bennett Stirtz 10+ pra + Shai Gilgeous-Alexander 4+ ast,2,0.7831,0.63,1.59,1.67,1.5,-0.052,1.0,1.50-1.65
+MIL @ OKC,Bennett Stirtz 2+ reb + AJ Green 5+ pr,2,0.722,0.566,1.77,1.86,1.7,-0.038,1.003,1.65-1.85
+MIL @ OKC,Bennett Stirtz 10+ pra + Kenrich Williams 1+ 3pm,2,0.7517,0.595,1.68,1.76,1.61,-0.0435,1.003,1.50-1.65
+MIL @ OKC,Bennett Stirtz 10+ pra + Jared McCain 2+ 3pm,2,0.7572,0.6094,1.64,1.72,1.56,-0.0502,1.002,1.50-1.65
+MIL @ OKC,Bennett Stirtz 10+ pra + OKC win + AJ Green 5+ pr,3,0.7297,0.5644,1.77,1.86,1.63,-0.0796,1.001,1.50-1.65
 BKN @ POR,Trey Murphy III 3pm under 2.5 + POR win,2,0.3947,0.4032,2.48,2.6,2.44,-0.0167,1.042,2.10-2.50
 BKN @ POR,Danny Wolf 3pm under 1.5 + Deni Avdija 4+ ast,2,0.6019,0.4479,2.23,2.34,2.19,-0.0184,1.0,2.10-2.50
 BKN @ POR,Danny Wolf 3pm under 1.5 + Toumani Camara 10+ pa,2,0.6071,0.4604,2.17,2.28,2.12,-0.0241,1.002,2.10-2.50
@@ -83,27 +83,27 @@ BKN @ POR,POR win + Toumani Camara 10+ pa,2,0.5315,0.5766,1.73,1.82,1.63,-0.0601
 BKN @ POR,POR win + Toumani Camara 15+ pra,2,0.5121,0.5568,1.8,1.89,1.68,-0.0628,1.017,1.65-1.85
 BKN @ POR,POR win + Day'Ron Sharpe 10+ pr,2,0.554,0.605,1.65,1.74,1.51,-0.0878,0.991,1.50-1.65
 BKN @ POR,POR win + Danny Wolf 5+ pa,2,0.529,0.5754,1.74,1.82,1.58,-0.0899,0.988,1.50-1.65
-PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5136,0.3979,2.51,2.64,2.45,-0.0268,1.009,2.10-2.50
-PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5515,0.4256,2.35,2.47,2.28,-0.028,1.006,2.10-2.50
-PHI @ SAC,Darius Acuff Jr. 11+ ra + Precious Achiuwa 15+ pra,2,0.5021,0.3964,2.52,2.65,2.44,-0.0326,1.01,2.10-2.50
-PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 10+ pr,2,0.6127,0.4852,2.06,2.16,1.98,-0.0414,1.002,1.85-2.10
-PHI @ SAC,Darius Acuff Jr. 7+ ast + De'Andre Hunter 15+ pra,2,0.5713,0.4604,2.17,2.28,2.08,-0.0427,1.01,1.85-2.10
-PHI @ SAC,Zach LaVine 6+ ra + Precious Achiuwa 4+ reb,2,0.5856,0.4688,2.13,2.24,2.04,-0.0435,1.004,1.85-2.10
-PHI @ SAC,De'Andre Hunter 2+ ast + Darius Acuff Jr. 4+ ast,2,0.6218,0.5128,1.95,2.05,1.84,-0.0567,1.002,1.65-1.85
-PHI @ SAC,Darius Acuff Jr. 7+ ast + De'Andre Hunter 10+ pr,2,0.6334,0.5238,1.91,2.0,1.8,-0.0578,1.004,1.65-1.85
-PHI @ SAC,De'Andre Hunter 2+ ast + Darius Acuff Jr. 1+ 3pm,2,0.6262,0.5168,1.94,2.03,1.82,-0.058,1.001,1.65-1.85
-PHI @ SAC,Precious Achiuwa 15+ pra + Zach LaVine 15+ pra + De'Andre Hunter 1+ 3pm,3,0.6622,0.5508,1.82,1.91,1.59,-0.1222,1.007,1.50-1.65
-PHI @ SAC,Precious Achiuwa 15+ pra + De'Andre Hunter 1+ 3pm + Darius Acuff Jr. 4+ ast,3,0.6724,0.566,1.77,1.86,1.54,-0.1281,1.004,1.50-1.65
-PHI @ SAC,Precious Achiuwa 15+ pra + De'Andre Hunter 1+ 3pm + Darius Acuff Jr. 1+ 3pm,3,0.6768,0.57,1.75,1.84,1.53,-0.1299,1.002,1.50-1.65
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Matisse Thybulle 3pm under 1.5,2,0.6046,0.4396,2.27,2.39,2.25,-0.0122,1.0,2.10-2.50
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 1+ stl,2,0.5695,0.4381,2.28,2.4,2.21,-0.0333,1.002,2.10-2.50
+PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5515,0.433,2.31,2.42,2.23,-0.0361,1.006,2.10-2.50
+PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5136,0.4082,2.45,2.57,2.35,-0.039,1.009,2.10-2.50
+PHI @ SAC,SAC +8.5 + De'Andre Hunter 15+ pra,2,0.4999,0.4024,2.48,2.61,2.39,-0.0398,1.026,2.10-2.50
+PHI @ SAC,Zach LaVine 6+ ra + Precious Achiuwa 4+ reb,2,0.5856,0.475,2.11,2.21,2.0,-0.05,1.004,1.85-2.10
+PHI @ SAC,Zach LaVine 6+ ra + VJ Edgecombe 10+ pa,2,0.6023,0.4911,2.04,2.14,1.93,-0.0526,1.003,1.85-2.10
+PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 15+ pra,2,0.5586,0.4591,2.18,2.29,2.06,-0.0529,1.007,1.85-2.10
+PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 15+ pra,2,0.6016,0.507,1.97,2.07,1.85,-0.0646,1.004,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + VJ Edgecombe 10+ pa,2,0.6195,0.5199,1.92,2.02,1.8,-0.0652,1.001,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 1+ 3pm,2,0.616,0.5158,1.94,2.04,1.81,-0.0653,1.0,1.65-1.85
+PHI @ SAC,De'Andre Hunter 15+ pra + Darius Acuff Jr. 2+ 3pm,2,0.6749,0.5905,1.69,1.78,1.55,-0.0826,1.001,1.50-1.65
+PHI @ SAC,De'Andre Hunter 1+ 3pm + Zach LaVine 15+ pra + Darius Acuff Jr. 2+ 3pm,3,0.631,0.5336,1.87,1.97,1.64,-0.127,1.007,1.50-1.65
+PHI @ SAC,De'Andre Hunter 1+ 3pm + Darius Acuff Jr. 2+ 3pm + Precious Achiuwa 4+ reb,3,0.6198,0.5281,1.89,1.99,1.64,-0.132,1.004,1.50-1.65
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Matisse Thybulle 3pm under 1.5,2,0.6046,0.4401,2.27,2.39,2.24,-0.0127,1.0,2.10-2.50
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 1+ stl,2,0.5695,0.4386,2.28,2.39,2.2,-0.0337,1.002,2.10-2.50
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 1+ stl,2,0.5551,0.4278,2.34,2.45,2.25,-0.0386,0.997,2.10-2.50
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 20+ pra,2,0.6335,0.5054,1.98,2.08,1.87,-0.0527,0.996,1.85-2.10
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 20+ pra,2,0.6208,0.4961,2.02,2.12,1.91,-0.053,0.996,1.85-2.10
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7049,0.5719,1.75,1.84,1.65,-0.054,1.001,1.65-1.85
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 15+ pr,2,0.688,0.5573,1.79,1.88,1.69,-0.0556,0.998,1.65-1.85
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 20+ pra,2,0.6335,0.506,1.98,2.08,1.87,-0.0532,0.996,1.85-2.10
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7049,0.5725,1.75,1.83,1.65,-0.0545,1.001,1.65-1.85
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Amen Thompson 15+ pr,2,0.688,0.5579,1.79,1.88,1.69,-0.056,0.998,1.65-1.85
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 15+ pr,2,0.6736,0.5466,1.83,1.92,1.73,-0.0566,0.998,1.65-1.85
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Kevin Durant 20+ pra,2,0.7044,0.5748,1.74,1.83,1.64,-0.0581,0.999,1.50-1.65
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.7157,0.5881,1.7,1.79,1.6,-0.0592,1.0,1.50-1.65
-HOU @ LAL,Marcus Smart 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7321,0.5998,1.67,1.75,1.57,-0.0595,0.998,1.50-1.65
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Kevin Durant 20+ pra,2,0.7044,0.5755,1.74,1.82,1.64,-0.0585,0.999,1.50-1.65
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.7157,0.5888,1.7,1.78,1.6,-0.0597,1.0,1.50-1.65
+HOU @ LAL,Marcus Smart 3pm under 1.5 + Jake LaRavia 5+ pr,2,0.7321,0.6005,1.67,1.75,1.57,-0.06,0.998,1.50-1.65
 HOU @ LAL,Kevin Durant 8+ ra + Amen Thompson 4+ reb,2,0.5856,0.4902,2.04,2.14,1.91,-0.0614,1.006,1.85-2.10
