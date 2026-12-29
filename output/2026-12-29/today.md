@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 10:29 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 10:34 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -103,7 +103,7 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), Asa Newell (ATL), Aaron Wiggins 
 | Caleb Wilson PTS under 13.5 | CHI @ ATL | sportsbet | 1.96 | 1.94 | 1.72 | 58.0% | 49.3% | 51.5% | +1.1% | +13.8% | 0.3% |
 | CJ McCollum PTS over 12.5 (13+) | CHI @ ATL | sportsbet | 2.05 | 2.03 | 1.78 | 56.1% | 46.9% | 49.3% | +1.0% | +15.0% | 0.2% |
 | Nickeil Alexander-Walker PTS under 22.5 | CHI @ ATL | tab | 1.85 | 1.84 | 1.55 | 64.7% | 50.7% | 54.3% | +0.3% | +19.6% | 0.1% |
-| Nic Claxton PTS under 10.5 | CHI @ ATL | pointsbetau | 1.80 | 1.80 | 1.51 | 66.2% | 52.0% | 55.7% | +0.2% | +19.2% | 0.1% |
+| Nic Claxton PTS under 10.5 | CHI @ ATL | tab | 1.80 | 1.80 | 1.51 | 66.2% | 52.0% | 55.7% | +0.2% | +19.2% | 0.1% |
 | Nic Claxton PR under 16.5 | CHI @ ATL | draftkings | 1.98 | 1.98 | 1.65 | 60.5% | 47.2% | 50.6% | +0.2% | +19.7% | 0.1% |
 
 <details><summary>CHI players (confirmed only)</summary>
