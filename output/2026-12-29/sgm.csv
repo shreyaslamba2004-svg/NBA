@@ -11,27 +11,28 @@ CHI @ ATL,Isaac Okoro 3pm under 1.5 + Zuby Ejiofor 5+ pr,2,0.731,0.6096,1.64,1.7
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Buddy Hield 5+ pr,2,0.6712,0.5629,1.78,1.87,1.66,-0.0679,0.999,1.65-1.85
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Buddy Hield 5+ pra,2,0.6981,0.5879,1.7,1.79,1.58,-0.0698,0.999,1.50-1.65
 CHI @ ATL,Isaac Okoro 5+ pa + Kingston Flemings 4+ ast,2,0.7237,0.6131,1.63,1.71,1.51,-0.0719,1.0,1.50-1.65
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Tristan da Silva 10+ pa,2,0.5716,0.4147,2.41,2.53,2.42,0.0045,1.007,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Desmond Bane 10+ pts,2,0.6285,0.4643,2.15,2.26,2.14,-0.0057,1.004,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Wendell Carter Jr. 10+ pr,2,0.636,0.4677,2.14,2.24,2.12,-0.007,1.001,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Jalen Suggs 10+ pr,2,0.6393,0.4754,2.1,2.21,2.08,-0.013,0.999,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Brandon Miller 1+ 3pm,2,0.6315,0.4743,2.11,2.21,2.08,-0.0137,1.002,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 10+ pr + Nikola Vucevic 5+ pa,2,0.6245,0.4704,2.13,2.23,2.09,-0.0159,1.0,1.85-2.10
-ORL @ CHA,Dennis Schroder pa under 16.5 + Jalen Suggs 10+ pr,2,0.6272,0.5158,1.94,2.04,1.82,-0.0589,1.0,1.65-1.85
-ORL @ CHA,Grayson Allen pra under 21.5 + Jalen Suggs 10+ pr,2,0.6178,0.509,1.96,2.06,1.84,-0.0617,0.998,1.65-1.85
-ORL @ CHA,Dennis Schroder pa under 16.5 + Jalen Suggs 15+ pra,2,0.6088,0.5074,1.97,2.07,1.85,-0.0633,1.0,1.65-1.85
-LAC @ IND,Keaton Wagler pra under 22.5 + Brook Lopez 10+ pra,2,0.7126,0.4911,2.04,2.14,2.07,0.0164,0.997,1.85-2.10
-LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 10+ pra,2,0.6994,0.4799,2.08,2.19,2.12,0.0163,0.996,2.10-2.50
-LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 5+ pa,2,0.7345,0.5082,1.97,2.07,2.0,0.0149,0.997,1.85-2.10
-LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 5+ pr,2,0.7487,0.5239,1.91,2.0,1.93,0.0122,0.999,1.85-2.10
-LAC @ IND,Keaton Wagler pra under 22.5 + Brook Lopez 1+ 3pm,2,0.6374,0.4488,2.23,2.34,2.25,0.009,0.998,2.10-2.50
-LAC @ IND,Keaton Wagler pts under 14.5 + Max Strus 10+ pra,2,0.6588,0.4623,2.16,2.27,2.17,0.0047,0.996,2.10-2.50
-LAC @ IND,Aaron Gordon pa under 18.5 + Max Strus 5+ pr,2,0.7092,0.5317,1.88,1.97,1.84,-0.0225,0.999,1.65-1.85
-LAC @ IND,Aaron Gordon pra under 24.5 + Max Strus 5+ pr,2,0.6931,0.5267,1.9,1.99,1.84,-0.0283,0.999,1.65-1.85
-LAC @ IND,Keaton Wagler ast under 3.5 + Max Strus 10+ pra,2,0.6852,0.5259,1.9,2.0,1.83,-0.0353,0.998,1.65-1.85
-LAC @ IND,Aaron Gordon 3pm under 1.5 + Max Strus 5+ pr,2,0.7277,0.5865,1.7,1.79,1.61,-0.0533,0.999,1.50-1.65
-LAC @ IND,Max Strus 10+ pra + Brook Lopez 10+ pra + Kelly Oubre Jr. 1+ 3pm,3,0.6855,0.5779,1.73,1.82,1.51,-0.1297,1.003,1.50-1.65
-LAC @ IND,Max Strus 10+ pra + Brook Lopez 1+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.6106,0.5259,1.9,2.0,1.64,-0.1397,0.999,1.50-1.65
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Tristan da Silva 10+ pa,2,0.5638,0.4114,2.43,2.55,2.42,-0.0035,1.004,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Naz Reid 10+ pts,2,0.6012,0.4466,2.24,2.35,2.22,-0.0093,1.005,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Wendell Carter Jr. 10+ pr,2,0.6335,0.466,2.15,2.25,2.12,-0.0106,1.0,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Jalen Suggs 10+ pr,2,0.6364,0.4745,2.11,2.21,2.08,-0.0142,1.001,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Brandon Miller 1+ 3pm,2,0.6272,0.4725,2.12,2.22,2.08,-0.0174,1.002,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 10+ pr + Nikola Vucevic 5+ pa,2,0.6224,0.4695,2.13,2.24,2.09,-0.0177,1.002,1.85-2.10
+ORL @ CHA,Dennis Schroder pa under 16.5 + Nikola Vucevic 5+ pa,2,0.6225,0.5133,1.95,2.05,1.84,-0.0563,1.003,1.65-1.85
+ORL @ CHA,Dennis Schroder pa under 16.5 + Naz Reid 4+ reb,2,0.6245,0.5101,1.96,2.06,1.85,-0.0567,1.0,1.65-1.85
+ORL @ CHA,Dennis Schroder pa under 16.5 + Jalen Suggs 10+ pr,2,0.6327,0.5155,1.94,2.04,1.83,-0.0587,0.997,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 5+ pr + Tristan da Silva 10+ pa + Naz Reid 10+ pts,3,0.7128,0.5834,1.71,1.8,1.51,-0.1205,1.002,1.50-1.65
+LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 10+ pra,2,0.6963,0.479,2.09,2.19,2.12,0.0143,0.997,2.10-2.50
+LAC @ IND,Keaton Wagler pra under 22.5 + Brook Lopez 10+ pra,2,0.7039,0.4896,2.04,2.14,2.07,0.0133,1.0,1.85-2.10
+LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 5+ pa,2,0.722,0.505,1.98,2.08,2.0,0.0086,0.997,1.85-2.10
+LAC @ IND,Keaton Wagler pr under 19.5 + Max Strus 10+ pra,2,0.698,0.4884,2.05,2.15,2.06,0.006,0.997,1.85-2.10
+LAC @ IND,Keaton Wagler pts under 14.5 + Max Strus 10+ pra,2,0.6532,0.4609,2.17,2.28,2.17,0.0017,0.997,2.10-2.50
+LAC @ IND,Keaton Wagler pts under 14.5 + Brook Lopez 10+ pra,2,0.6594,0.4705,2.13,2.23,2.12,-0.0006,0.999,2.10-2.50
+LAC @ IND,Aaron Gordon pa under 18.5 + Max Strus 5+ pr,2,0.6977,0.5288,1.89,1.99,1.84,-0.0279,0.999,1.65-1.85
+LAC @ IND,Aaron Gordon pra under 24.5 + Max Strus 5+ pr,2,0.6868,0.525,1.9,2.0,1.84,-0.0314,0.999,1.65-1.85
+LAC @ IND,Max Strus 15+ pra + Brook Lopez 10+ pra,2,0.6908,0.5436,1.84,1.93,1.76,-0.0413,1.003,1.65-1.85
+LAC @ IND,Max Strus 5+ pa + Brook Lopez 1+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.6487,0.5598,1.79,1.88,1.54,-0.1365,1.003,1.50-1.65
+LAC @ IND,Brook Lopez 10+ pra + Max Strus 1+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.651,0.5656,1.77,1.86,1.52,-0.1421,0.999,1.50-1.65
+LAC @ IND,Brook Lopez 1+ 3pm + Max Strus 1+ 3pm + Kelly Oubre Jr. 1+ 3pm,3,0.5807,0.5175,1.93,2.03,1.65,-0.1475,1.003,1.50-1.65
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6748,0.4771,2.1,2.2,2.11,0.0051,1.001,2.10-2.50
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.6937,0.4892,2.04,2.15,2.05,0.0035,0.999,1.85-2.10
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.6697,0.4742,2.11,2.21,2.11,-0.0011,0.996,2.10-2.50
