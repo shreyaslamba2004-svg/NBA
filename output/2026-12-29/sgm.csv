@@ -11,18 +11,15 @@ CHI @ ATL,Josh Giddey pr under 19.5 + Zuby Ejiofor 5+ pr,2,0.6035,0.5073,1.97,2.
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 10+ pa,2,0.7192,0.6075,1.65,1.73,1.53,-0.0702,1.0,1.50-1.65
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 10+ pts,2,0.6625,0.5595,1.79,1.88,1.66,-0.0709,0.999,1.65-1.85
 CHI @ ATL,Isaac Okoro 3pm under 1.5 + Onyeka Okongwu 15+ pr,2,0.697,0.5909,1.69,1.78,1.57,-0.0724,0.999,1.50-1.65
-ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.5474,0.4042,2.47,2.6,2.45,-0.0095,1.004,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Tristan da Silva 10+ pa,2,0.632,0.4727,2.12,2.22,2.09,-0.0132,1.007,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 5+ pts + Wendell Carter Jr. 10+ pr,2,0.6107,0.4557,2.19,2.3,2.16,-0.0171,1.0,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 5+ pts + Desmond Bane 10+ pts,2,0.6031,0.4534,2.21,2.32,2.17,-0.0177,1.003,2.10-2.50
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7037,0.5319,1.88,1.97,1.84,-0.0227,1.001,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Desmond Bane 10+ pts,2,0.6949,0.5293,1.89,1.98,1.85,-0.0232,1.003,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.7079,0.5415,1.85,1.94,1.79,-0.0281,1.0,1.65-1.85
-ORL @ CHA,Ryan Kalkbrenner 5+ reb + Desmond Bane 10+ pts,2,0.6104,0.471,2.12,2.23,2.06,-0.0281,1.004,1.85-2.10
-ORL @ CHA,Ryan Kalkbrenner 5+ reb + Wendell Carter Jr. 10+ pr,2,0.6167,0.4723,2.12,2.22,2.05,-0.0299,1.0,1.85-2.10
-ORL @ CHA,Tristan da Silva 10+ pa + Jalen Suggs 1+ stl,2,0.6565,0.6,1.67,1.75,1.5,-0.098,1.0,1.50-1.65
-ORL @ CHA,Tristan da Silva 10+ pa + Wendell Carter Jr. 10+ pr + Jalen Suggs 1+ stl,3,0.6214,0.5427,1.84,1.93,1.58,-0.1416,1.002,1.50-1.65
-ORL @ CHA,Tristan da Silva 10+ pa + Desmond Bane 10+ pts + Jalen Suggs 1+ stl,3,0.6134,0.5397,1.85,1.95,1.59,-0.1426,1.004,1.50-1.65
+ORL @ CHA,Ryan Kalkbrenner 5+ pts + Tristan da Silva 10+ pa,2,0.5474,0.4069,2.46,2.58,2.43,-0.0126,1.004,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Tristan da Silva 10+ pa,2,0.632,0.4732,2.11,2.22,2.08,-0.0154,1.007,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 5+ reb + Tristan da Silva 10+ pa,2,0.5544,0.4189,2.39,2.51,2.34,-0.0179,1.007,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 5+ pts + Desmond Bane 10+ pts,2,0.6031,0.4554,2.2,2.31,2.15,-0.0199,1.003,2.10-2.50
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Desmond Bane 10+ pts,2,0.6949,0.5286,1.89,1.99,1.85,-0.0244,1.003,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Wendell Carter Jr. 10+ pr,2,0.7037,0.5325,1.88,1.97,1.83,-0.0248,1.001,1.65-1.85
+ORL @ CHA,Ryan Kalkbrenner 5+ pts + Jalen Suggs 10+ pr,2,0.6145,0.4672,2.14,2.25,2.09,-0.0253,1.0,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 5+ reb + Desmond Bane 10+ pts,2,0.6104,0.4685,2.13,2.24,2.08,-0.0258,1.004,1.85-2.10
+ORL @ CHA,Ryan Kalkbrenner 9+ pr + Jalen Suggs 10+ pr,2,0.7079,0.5421,1.84,1.94,1.79,-0.0302,1.0,1.65-1.85
 LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 10+ pra,2,0.7004,0.4762,2.1,2.2,2.14,0.0214,0.996,2.10-2.50
 LAC @ IND,Keaton Wagler pra under 22.5 + Brook Lopez 10+ pra,2,0.7069,0.4848,2.06,2.17,2.1,0.0162,0.995,1.85-2.10
 LAC @ IND,Keaton Wagler pra under 22.5 + Max Strus 5+ pa,2,0.7296,0.5038,1.98,2.08,2.02,0.0158,0.997,1.85-2.10
@@ -59,18 +56,18 @@ SAS @ MEM,SAS win + Stephon Castle 20+ pra,2,0.5017,0.5461,1.83,1.92,1.74,-0.051
 SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pr,2,0.6802,0.5669,1.76,1.85,1.64,-0.068,0.997,1.50-1.65
 SAS @ MEM,SAS win + Jerami Grant 5+ pra,2,0.5208,0.5642,1.77,1.86,1.65,-0.0692,0.993,1.50-1.65
 SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pra,2,0.6976,0.5867,1.7,1.79,1.58,-0.0705,0.998,1.50-1.65
-MIL @ OKC,Bennett Stirtz 9+ pts + OKC win,2,0.6092,0.4541,2.2,2.31,2.25,0.0196,1.014,2.10-2.50
-MIL @ OKC,Bennett Stirtz 11+ pr + OKC win,2,0.6429,0.4725,2.12,2.22,2.15,0.0182,1.011,2.10-2.50
-MIL @ OKC,Bennett Stirtz 11+ pa + OKC win,2,0.6472,0.4878,2.05,2.15,2.08,0.0139,1.013,1.85-2.10
-MIL @ OKC,Kel'el Ware 2+ ast + Bennett Stirtz 10+ pra,2,0.5829,0.4106,2.44,2.56,2.45,0.0073,1.002,2.10-2.50
-MIL @ OKC,Bennett Stirtz 11+ pr + Jared McCain 15+ pra,2,0.6628,0.4903,2.04,2.14,2.02,-0.0109,1.006,1.85-2.10
-MIL @ OKC,Bennett Stirtz 11+ pa + Shai Gilgeous-Alexander 4+ ast,2,0.6443,0.4819,2.08,2.18,2.05,-0.013,1.005,1.85-2.10
-MIL @ OKC,Bennett Stirtz 11+ pa + Brayden Burries 10+ pa,2,0.7006,0.5312,1.88,1.98,1.84,-0.0208,1.002,1.65-1.85
-MIL @ OKC,Bennett Stirtz 10+ pra + OKC win,2,0.7837,0.6354,1.57,1.65,1.53,-0.0279,1.005,1.50-1.65
-MIL @ OKC,Bennett Stirtz 11+ pa + AJ Green 1+ 3pm,2,0.6852,0.5258,1.9,2.0,1.85,-0.0293,0.998,1.65-1.85
-MIL @ OKC,Bennett Stirtz 2+ reb + OKC win,2,0.6576,0.5315,1.88,1.98,1.82,-0.032,0.999,1.65-1.85
-MIL @ OKC,Bennett Stirtz 10+ pra + AJ Green 10+ pra,2,0.77,0.6048,1.65,1.74,1.58,-0.0418,1.001,1.50-1.65
-MIL @ OKC,Bennett Stirtz 10+ pra + Shai Gilgeous-Alexander 4+ ast,2,0.7839,0.6306,1.59,1.67,1.51,-0.0492,1.002,1.50-1.65
+MIL @ OKC,AJ Green 3pm under 3.5 + Bennett Stirtz 2+ reb,2,0.6324,0.4138,2.42,2.54,2.5,0.0333,0.998,2.10-2.50
+MIL @ OKC,AJ Green 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.7519,0.5007,2.0,2.1,2.05,0.0287,1.001,1.85-2.10
+MIL @ OKC,Bennett Stirtz 11+ pr + OKC win,2,0.6429,0.4779,2.09,2.2,2.13,0.0183,1.011,2.10-2.50
+MIL @ OKC,Bennett Stirtz 12+ pa + OKC win,2,0.5918,0.4443,2.25,2.36,2.29,0.0156,1.015,2.10-2.50
+MIL @ OKC,AJ Green 3pm under 3.5 + OKC win,2,0.7175,0.5421,1.84,1.94,1.87,0.0148,1.016,1.85-2.10
+MIL @ OKC,AJ Green 3pm under 3.5 + Bennett Stirtz 1+ 3pm,2,0.7461,0.5422,1.84,1.94,1.83,-0.0057,1.002,1.65-1.85
+MIL @ OKC,AJ Green 3pm under 3.5 + Jared McCain 2+ 3pm,2,0.6879,0.5005,2.0,2.1,1.98,-0.0098,0.999,1.85-2.10
+MIL @ OKC,AJ Green 3pm under 3.5 + Shai Gilgeous-Alexander 4+ ast,2,0.7082,0.5301,1.89,1.98,1.85,-0.02,0.999,1.65-1.85
+MIL @ OKC,AJ Green 3pm under 3.5 + Jared McCain 10+ pts,2,0.7434,0.5613,1.78,1.87,1.74,-0.0225,1.0,1.65-1.85
+MIL @ OKC,Bennett Stirtz 10+ pra + OKC win,2,0.7837,0.6429,1.56,1.63,1.5,-0.0328,1.005,1.50-1.65
+MIL @ OKC,Bennett Stirtz 10+ pra + AJ Green 10+ pra,2,0.77,0.6108,1.64,1.72,1.56,-0.046,1.001,1.50-1.65
+MIL @ OKC,Bennett Stirtz 2+ reb + Brayden Burries 10+ pa,2,0.7206,0.5848,1.71,1.8,1.62,-0.0528,1.001,1.50-1.65
 BKN @ POR,Danny Wolf 3pm under 1.5 + Toumani Camara 10+ pa,2,0.6083,0.4425,2.26,2.37,2.23,-0.014,0.996,2.10-2.50
 BKN @ POR,Mikel Brown Jr. pts under 17.5 + Toumani Camara 15+ pra,2,0.5801,0.4251,2.35,2.47,2.32,-0.0141,0.999,2.10-2.50
 BKN @ POR,Danny Wolf 3pm under 1.5 + Toumani Camara 15+ pra,2,0.5897,0.4296,2.33,2.44,2.29,-0.0151,0.996,2.10-2.50
