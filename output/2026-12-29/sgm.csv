@@ -59,18 +59,18 @@ SAS @ MEM,SAS win + Stephon Castle 20+ pra,2,0.5017,0.5461,1.83,1.92,1.74,-0.051
 SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pr,2,0.6802,0.5669,1.76,1.85,1.64,-0.068,0.997,1.50-1.65
 SAS @ MEM,SAS win + Jerami Grant 5+ pra,2,0.5208,0.5642,1.77,1.86,1.65,-0.0692,0.993,1.50-1.65
 SAS @ MEM,Zach Edey blk under 1.5 + Jerami Grant 5+ pra,2,0.6976,0.5867,1.7,1.79,1.58,-0.0705,0.998,1.50-1.65
-MIL @ OKC,Bennett Stirtz 11+ pr + OKC win,2,0.6429,0.4749,2.11,2.21,2.15,0.0234,1.011,2.10-2.50
 MIL @ OKC,Bennett Stirtz 9+ pts + OKC win,2,0.6092,0.4541,2.2,2.31,2.25,0.0196,1.014,2.10-2.50
+MIL @ OKC,Bennett Stirtz 11+ pr + OKC win,2,0.6429,0.4725,2.12,2.22,2.15,0.0182,1.011,2.10-2.50
 MIL @ OKC,Bennett Stirtz 11+ pa + OKC win,2,0.6472,0.4878,2.05,2.15,2.08,0.0139,1.013,1.85-2.10
-MIL @ OKC,Bennett Stirtz 11+ pr + AJ Green 10+ pra,2,0.6296,0.4464,2.24,2.35,2.26,0.0091,1.003,2.10-2.50
-MIL @ OKC,Bennett Stirtz 11+ pr + AJ Green 5+ pa,2,0.7133,0.5093,1.96,2.06,1.97,0.0042,1.001,1.85-2.10
-MIL @ OKC,Bennett Stirtz 9+ pts + AJ Green 5+ pa,2,0.6738,0.4854,2.06,2.16,2.05,-0.0027,1.001,1.85-2.10
+MIL @ OKC,Kel'el Ware 2+ ast + Bennett Stirtz 10+ pra,2,0.5829,0.4106,2.44,2.56,2.45,0.0073,1.002,2.10-2.50
+MIL @ OKC,Bennett Stirtz 11+ pr + Jared McCain 15+ pra,2,0.6628,0.4903,2.04,2.14,2.02,-0.0109,1.006,1.85-2.10
+MIL @ OKC,Bennett Stirtz 11+ pa + Shai Gilgeous-Alexander 4+ ast,2,0.6443,0.4819,2.08,2.18,2.05,-0.013,1.005,1.85-2.10
 MIL @ OKC,Bennett Stirtz 11+ pa + Brayden Burries 10+ pa,2,0.7006,0.5312,1.88,1.98,1.84,-0.0208,1.002,1.65-1.85
-MIL @ OKC,Bennett Stirtz 10+ pra + OKC win,2,0.7837,0.6366,1.57,1.65,1.53,-0.0288,1.005,1.50-1.65
+MIL @ OKC,Bennett Stirtz 10+ pra + OKC win,2,0.7837,0.6354,1.57,1.65,1.53,-0.0279,1.005,1.50-1.65
+MIL @ OKC,Bennett Stirtz 11+ pa + AJ Green 1+ 3pm,2,0.6852,0.5258,1.9,2.0,1.85,-0.0293,0.998,1.65-1.85
 MIL @ OKC,Bennett Stirtz 2+ reb + OKC win,2,0.6576,0.5315,1.88,1.98,1.82,-0.032,0.999,1.65-1.85
-MIL @ OKC,Kel'el Ware blk under 1.5 + AJ Green 5+ pa,2,0.6991,0.543,1.84,1.93,1.77,-0.0379,1.0,1.65-1.85
-MIL @ OKC,Bennett Stirtz 10+ pra + AJ Green 10+ pra,2,0.77,0.6003,1.67,1.75,1.6,-0.0392,1.001,1.50-1.65
-MIL @ OKC,Bennett Stirtz 10+ pra + Jared McCain 2+ 3pm,2,0.7623,0.5993,1.67,1.75,1.6,-0.0404,1.003,1.50-1.65
+MIL @ OKC,Bennett Stirtz 10+ pra + AJ Green 10+ pra,2,0.77,0.6048,1.65,1.74,1.58,-0.0418,1.001,1.50-1.65
+MIL @ OKC,Bennett Stirtz 10+ pra + Shai Gilgeous-Alexander 4+ ast,2,0.7839,0.6306,1.59,1.67,1.51,-0.0492,1.002,1.50-1.65
 BKN @ POR,Mikel Brown Jr. pts under 17.5 + Toumani Camara 15+ pra,2,0.5801,0.4198,2.38,2.5,2.36,-0.0092,0.999,2.10-2.50
 BKN @ POR,Danny Wolf 3pm under 1.5 + Toumani Camara 15+ pra,2,0.5897,0.4243,2.36,2.47,2.33,-0.0103,0.996,2.10-2.50
 BKN @ POR,Mikel Brown Jr. pa under 21.5 + Toumani Camara 15+ pra,2,0.5692,0.4131,2.42,2.54,2.39,-0.0132,0.997,2.10-2.50
@@ -81,18 +81,18 @@ BKN @ POR,Toumani Camara 14+ pa + Day'Ron Sharpe 4+ reb,2,0.6135,0.5093,1.96,2.0
 BKN @ POR,Toumani Camara 14+ pa + Trey Murphy III 10+ pr,2,0.6183,0.5137,1.95,2.04,1.83,-0.0597,1.002,1.65-1.85
 BKN @ POR,Trey Murphy III 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.5934,0.508,1.97,2.07,1.82,-0.0759,0.999,1.65-1.85
 BKN @ POR,Deni Avdija 4+ ast + Trey Murphy III 10+ pr + Day'Ron Sharpe 6+ reb,3,0.6247,0.5478,1.83,1.92,1.57,-0.1405,1.004,1.50-1.65
-PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5126,0.4006,2.5,2.62,2.42,-0.0311,1.009,2.10-2.50
-PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5542,0.4348,2.3,2.42,2.22,-0.0338,1.008,2.10-2.50
-PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 15+ pra,2,0.562,0.4409,2.27,2.38,2.19,-0.0342,1.009,2.10-2.50
-PHI @ SAC,Darius Acuff Jr. 11+ ra + Domantas Sabonis 10+ pa,2,0.5605,0.4554,2.2,2.31,2.09,-0.0481,1.006,1.85-2.10
-PHI @ SAC,Zach LaVine 6+ ra + Darius Acuff Jr. 4+ ast,2,0.6029,0.492,2.03,2.13,1.93,-0.0507,1.005,1.85-2.10
-PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 15+ pra,2,0.5949,0.4835,2.07,2.17,1.96,-0.0509,1.005,1.85-2.10
-PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 15+ pra,2,0.6149,0.5117,1.95,2.05,1.84,-0.0591,1.005,1.65-1.85
-PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 1+ 3pm,2,0.6255,0.5227,1.91,2.01,1.79,-0.0625,1.003,1.65-1.85
-PHI @ SAC,De'Andre Hunter 2+ ast + Darius Acuff Jr. 1+ 3pm,2,0.6359,0.5305,1.89,1.98,1.77,-0.0637,1.001,1.65-1.85
-PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast,2,0.699,0.6073,1.65,1.73,1.51,-0.0805,1.001,1.50-1.65
-PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast + Darius Acuff Jr. 4+ ast,3,0.6553,0.5453,1.83,1.93,1.61,-0.1246,1.004,1.50-1.65
-PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast + Domantas Sabonis 10+ pa,3,0.6583,0.5475,1.83,1.92,1.6,-0.125,1.003,1.50-1.65
+PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5126,0.4005,2.5,2.62,2.42,-0.031,1.009,2.10-2.50
+PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 15+ pra,2,0.562,0.4419,2.26,2.38,2.19,-0.0316,1.009,2.10-2.50
+PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5542,0.4346,2.3,2.42,2.22,-0.0337,1.008,2.10-2.50
+PHI @ SAC,Darius Acuff Jr. 11+ ra + Domantas Sabonis 10+ pa,2,0.5605,0.4544,2.2,2.31,2.1,-0.0472,1.006,1.85-2.10
+PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 15+ pra,2,0.5949,0.4848,2.06,2.17,1.96,-0.0484,1.005,1.85-2.10
+PHI @ SAC,Domantas Sabonis 4+ ast + Zach LaVine 1+ 3pm,2,0.6063,0.4962,2.02,2.12,1.91,-0.0499,1.005,1.85-2.10
+PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 15+ pra,2,0.6149,0.5102,1.96,2.06,1.85,-0.0566,1.005,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 1+ 3pm,2,0.6255,0.5211,1.92,2.01,1.8,-0.06,1.003,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 10+ pa,2,0.6318,0.5248,1.91,2.0,1.79,-0.0612,1.0,1.65-1.85
+PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast,2,0.699,0.6072,1.65,1.73,1.51,-0.0803,1.001,1.50-1.65
+PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast + Domantas Sabonis 10+ pa,3,0.6583,0.5461,1.83,1.92,1.6,-0.1242,1.003,1.50-1.65
+PHI @ SAC,De'Andre Hunter 15+ pra + Tyrese Maxey 4+ ast + Darius Acuff Jr. 4+ ast,3,0.6553,0.5457,1.83,1.92,1.6,-0.1248,1.004,1.50-1.65
 HOU @ LAL,HOU win + Kevin Durant 20+ pr,2,0.4542,0.4461,2.24,2.35,2.34,0.0437,1.038,2.10-2.50
 HOU @ LAL,HOU win + Kevin Durant 20+ pra,2,0.5084,0.5002,2.0,2.1,2.06,0.0285,1.023,1.85-2.10
 HOU @ LAL,HOU win + Amen Thompson 15+ pr,2,0.497,0.4876,2.05,2.15,2.1,0.0228,1.017,1.85-2.10
