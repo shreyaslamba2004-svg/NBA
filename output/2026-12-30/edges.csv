@@ -7,45 +7,63 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910223,PHI @ PHX,prop_pts,over,Devin Booker,1626164.0,49.5,draftkings,2500.0,26.0,0.0711,14.07,0.0359,0.0359,0.0351,,0.848,0.0449,0.1684,0.0017,False,True,False,,,
 401910223,PHI @ PHX,prop_pa,over,Devin Booker,1626164.0,49.5,draftkings,1120.0,12.2,0.1446,6.92,0.0766,0.0766,0.068,,0.7637,0.094,0.1468,0.0033,False,True,False,,,
 401910221,WAS @ TOR,prop_ast,over,Trae Young,1629027.0,11.5,draftkings,496.0,5.96,0.2921,3.42,0.1568,0.1568,0.1353,,0.741,0.1914,0.141,0.0071,False,True,False,,,
-401910223,PHI @ PHX,prop_pts,over,Devin Booker,1626164.0,44.5,draftkings,1260.0,13.6,0.1247,8.02,0.0687,0.0687,0.056,,0.6957,0.083,0.1294,0.0026,False,True,False,,,
+401910225,HOU @ GSW,prop_pra,over,Brandon Williams,1630314.0,34.5,draftkings,1780.0,18.8,0.0924,10.82,0.0497,0.0497,0.0427,,0.7377,0.0606,0.1402,0.002,False,True,False,,,
+401910223,PHI @ PHX,prop_pts,over,Devin Booker,1626164.0,44.5,draftkings,1240.0,13.4,0.1247,8.02,0.0697,0.0697,0.0549,,0.6708,0.0838,0.123,0.0025,False,True,False,,,
+401910225,HOU @ GSW,prop_pra,over,Brandon Williams,1630314.0,29.5,draftkings,770.0,8.7,0.1872,5.34,0.1074,0.1074,0.0798,,0.6287,0.1278,0.1123,0.0036,False,True,False,,,
 401910220,NOP @ DET,prop_stl,over,Jeremiah Fears,1642847.0,2.5,draftkings,840.0,9.4,0.1684,5.94,0.0994,0.0994,0.069,,0.5832,0.1171,0.1006,0.003,False,True,False,,,
 401910221,WAS @ TOR,prop_ast,over,Trae Young,1629027.0,10.5,draftkings,308.0,4.08,0.3825,2.61,0.2291,0.2291,0.1534,,0.5606,0.2683,0.0948,0.0077,True,False,False,Kyshawn George,0.4243,0.3827
 401910221,WAS @ TOR,prop_ast,over,Alex Sarr,1642259.0,3.5,draftkings,840.0,9.4,0.1659,6.03,0.0994,0.0994,0.0665,,0.5597,0.1164,0.0946,0.0028,False,True,False,Kyshawn George,0.225,0.1625
 401910223,PHI @ PHX,prop_ast,over,Devin Booker,1626164.0,8.5,draftkings,990.0,10.9,0.1347,7.43,0.0857,0.0857,0.0489,,0.4677,0.0983,0.0711,0.0018,False,False,False,,,
 401910223,PHI @ PHX,prop_ast,over,Devin Booker,1626164.0,9.5,draftkings,1740.0,18.4,0.0797,12.55,0.0508,0.0508,0.0289,,0.4662,0.0582,0.0707,0.001,False,True,False,,,
+401910225,HOU @ GSW,prop_pts,over,Brandon Williams,1630314.0,29.5,draftkings,2800.0,29.0,0.0502,19.93,0.0322,0.0322,0.018,,0.4552,0.0368,0.0678,0.0006,False,True,False,,,
 401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,12.5,draftkings,1540.0,16.4,0.0883,11.33,0.057,0.057,0.0313,,0.4479,0.065,0.066,0.0011,False,False,False,Immanuel Quickley,0.0,0.0814
+401910225,HOU @ GSW,prop_ast,over,Gui Santos,1630611.0,5.5,draftkings,890.0,9.9,0.1461,6.84,0.0944,0.0944,0.0517,,0.4464,0.1076,0.0656,0.0018,False,True,False,,,
 401910220,NOP @ DET,prop_reb,over,Derik Queen,1642852.0,10.5,draftkings,1140.0,12.4,0.1148,8.71,0.0754,0.0754,0.0395,,0.4239,0.0855,0.0598,0.0013,False,False,False,,,
 401910220,NOP @ DET,prop_reb,over,Derik Queen,1642852.0,9.5,draftkings,730.0,8.3,0.1709,5.85,0.1126,0.1126,0.0583,,0.4185,0.1275,0.0585,0.002,False,True,False,Saddiq Bey,0.1987,0.1456
+401910225,HOU @ GSW,prop_ast,over,Gui Santos,1630611.0,6.5,draftkings,1800.0,19.0,0.0742,13.47,0.0492,0.0492,0.025,,0.4105,0.0556,0.0564,0.0008,False,False,False,,,
 401910221,WAS @ TOR,prop_ast,over,Alex Sarr,1642259.0,2.5,draftkings,315.0,4.15,0.3395,2.95,0.2252,0.2252,0.1143,,0.409,0.2545,0.056,0.0044,False,False,False,Kyshawn George,0.4209,0.3344
 401910221,WAS @ TOR,prop_ast,over,Alex Sarr,1642259.0,4.5,draftkings,1860.0,19.6,0.0718,13.92,0.0477,0.0477,0.0241,,0.4076,0.0539,0.0557,0.0007,False,False,False,,,
 401910221,WAS @ TOR,prop_ast,over,Trae Young,1629027.0,9.5,draftkings,188.0,2.88,0.4876,2.05,0.3245,0.3245,0.1631,,0.4044,0.3663,0.0548,0.0073,True,True,False,Kyshawn George,0.5324,0.4878
 401910223,PHI @ PHX,prop_ast,over,Miles Bridges,1628970.0,5.5,draftkings,1240.0,13.4,0.1043,9.59,0.0697,0.0697,0.0346,,0.3977,0.0786,0.0531,0.0011,False,True,False,,,
 401910223,PHI @ PHX,prop_pa,over,Devin Booker,1626164.0,44.5,draftkings,497.0,5.97,0.2337,4.28,0.1565,0.1565,0.0772,,0.3953,0.1763,0.0525,0.0026,False,True,False,,,
+401910225,HOU @ GSW,prop_pra,over,Brandon Williams,1630314.0,24.5,draftkings,298.0,3.98,0.3491,2.86,0.2348,0.2348,0.1143,,0.3895,0.2641,0.051,0.0043,False,True,False,,,
+401910225,HOU @ GSW,prop_pts,over,Yaxel Lendeborg,905175737.0,29.5,draftkings,1220.0,13.2,0.1048,9.54,0.0708,0.0708,0.034,,0.3838,0.0795,0.0496,0.001,False,True,False,,,
+401910225,HOU @ GSW,prop_ast,over,Brandon Williams,1630314.0,6.5,draftkings,1260.0,13.6,0.101,9.9,0.0687,0.0687,0.0323,,0.3738,0.077,0.047,0.0009,False,False,False,,,
 401910223,PHI @ PHX,prop_pts,under,Khaman Maluach,1642863.0,9.5,draftkings,-116.0,1.86,0.7375,1.36,0.5019,0.5019,0.2356,,0.3732,0.5622,0.0469,0.0136,True,True,True,,,
+401910222,BOS @ CHI,prop_pra,under,Nic Claxton,1629651.0,18.5,draftkings,-105.0,1.95,0.7027,1.42,0.4787,0.4787,0.224,,0.372,0.536,0.0466,0.0122,True,True,True,,,
 401910223,PHI @ PHX,prop_ast,over,Devin Booker,1626164.0,7.5,draftkings,534.0,6.34,0.2162,4.63,0.1474,0.1474,0.0688,,0.3707,0.165,0.0462,0.0022,False,True,False,,,
 401910220,NOP @ DET,prop_stl,over,Jeremiah Fears,1642847.0,1.5,draftkings,252.0,3.52,0.3891,2.57,0.2655,0.2655,0.1236,,0.3697,0.2971,0.046,0.0046,False,True,False,,,
 401910220,NOP @ DET,prop_reb,over,Derik Queen,1642852.0,8.5,draftkings,459.0,5.59,0.2442,4.09,0.1672,0.1672,0.077,,0.3652,0.1869,0.0448,0.0024,False,False,False,Saddiq Bey,0.2782,0.2139
 401910221,WAS @ TOR,prop_ast,over,Jakob Poeltl,1627751.0,4.5,draftkings,1200.0,13.0,0.1049,9.53,0.0719,0.0719,0.033,,0.3636,0.0803,0.0444,0.0009,False,False,False,,,
+401910223,PHI @ PHX,prop_pra,under,Tyrese Maxey,1630178.0,36.5,draftkings,-114.0,1.88,0.7258,1.38,0.4979,0.4979,0.2279,,0.3625,0.5562,0.0441,0.0126,True,True,True,Jaylen Brown,0.6532,0.7567
 401910223,PHI @ PHX,prop_ast,over,Miles Bridges,1628970.0,4.5,draftkings,566.0,6.66,0.2043,4.9,0.1403,0.1403,0.0639,,0.3605,0.1567,0.0436,0.0019,False,False,False,,,
+401910225,HOU @ GSW,prop_ast,over,Brandon Williams,1630314.0,5.5,draftkings,660.0,7.6,0.1788,5.59,0.123,0.123,0.0558,,0.3587,0.1373,0.0431,0.0016,False,True,False,,,
 401910223,PHI @ PHX,prop_pa,under,Khaman Maluach,1642863.0,10.5,draftkings,-118.0,1.85,0.7339,1.36,0.5059,0.5059,0.228,,0.3558,0.5642,0.0424,0.0125,True,True,True,,,
-401910223,PHI @ PHX,prop_pts,over,Devin Booker,1626164.0,39.5,draftkings,542.0,6.42,0.2109,4.74,0.1456,0.1456,0.0653,,0.3537,0.1623,0.0419,0.0019,False,True,False,,,
 401910221,WAS @ TOR,prop_ast,over,Jakob Poeltl,1627751.0,3.5,draftkings,519.0,6.19,0.2187,4.57,0.151,0.151,0.0677,,0.3535,0.1683,0.0418,0.002,False,True,False,Immanuel Quickley,0.2463,0.1907
+401910225,HOU @ GSW,prop_ast,over,Gui Santos,1630611.0,4.5,draftkings,415.0,5.15,0.2628,3.81,0.1815,0.1815,0.0813,,0.3534,0.2023,0.0418,0.0025,False,False,False,,,
+401910222,BOS @ CHI,prop_pr,under,Nic Claxton,1629651.0,16.5,draftkings,-107.0,1.93,0.697,1.43,0.4831,0.4831,0.2139,,0.3484,0.5379,0.0405,0.0108,True,True,True,,,
 401910223,PHI @ PHX,prop_pa,under,Tyrese Maxey,1630178.0,32.5,draftkings,-113.0,1.88,0.7145,1.4,0.4958,0.4958,0.2187,,0.3467,0.5518,0.0401,0.0113,True,True,True,Jaylen Brown,0.643,0.7467
 401910221,WAS @ TOR,prop_pa,over,Trae Young,1629027.0,44.5,draftkings,1540.0,16.4,0.0821,12.18,0.057,0.057,0.0251,,0.3465,0.0634,0.04,0.0006,False,True,False,Kyshawn George,0.1236,0.0752
 401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,11.5,draftkings,910.0,10.1,0.1332,7.51,0.0925,0.0925,0.0407,,0.3454,0.1029,0.0397,0.0011,False,True,False,Immanuel Quickley,0.0,0.1254
 401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,13.5,draftkings,2300.0,24.0,0.056,17.85,0.0389,0.0389,0.0171,,0.3442,0.0433,0.0395,0.0004,False,True,False,Immanuel Quickley,0.0,0.0499
-401910223,PHI @ PHX,prop_pra,under,Tyrese Maxey,1630178.0,36.5,draftkings,-118.0,1.85,0.7258,1.38,0.5059,0.5059,0.2199,,0.3409,0.5622,0.0386,0.0114,True,True,True,Jaylen Brown,0.6532,0.7567
+401910222,BOS @ CHI,prop_ra,under,Nic Claxton,1629651.0,9.5,draftkings,-135.0,1.74,0.767,1.3,0.5384,0.5384,0.2286,6.71,0.3351,0.5969,0.039,0.0132,True,True,True,,,
+401910223,PHI @ PHX,prop_pts,over,Devin Booker,1626164.0,39.5,draftkings,535.0,6.35,0.2109,4.74,0.1472,0.1472,0.0637,,0.339,0.1635,0.0381,0.0018,False,True,False,,,
 401910220,NOP @ DET,prop_reb,over,Derik Queen,1642852.0,11.5,draftkings,1700.0,18.0,0.0744,13.45,0.0519,0.0519,0.0224,,0.3386,0.0577,0.038,0.0006,False,True,False,,,
 401910220,NOP @ DET,prop_stl,over,Jeremiah Fears,1642847.0,3.5,draftkings,2100.0,22.0,0.0604,16.56,0.0425,0.0425,0.0179,,0.3289,0.0471,0.0355,0.0004,False,True,False,,,
 401910220,NOP @ DET,prop_ast,over,Ausar Thompson,1641709.0,10.5,draftkings,1680.0,17.8,0.0746,13.41,0.0525,0.0525,0.0221,,0.3273,0.0582,0.0351,0.0005,False,False,False,,,
 401910223,PHI @ PHX,prop_pr,under,Tyrese Maxey,1630178.0,30.5,draftkings,-115.0,1.87,0.7092,1.41,0.4999,0.4999,0.2093,,0.3259,0.5535,0.0348,0.01,True,True,True,Jaylen Brown,0.6349,0.7426
 401910221,WAS @ TOR,prop_pa,over,Trae Young,1629027.0,39.5,draftkings,720.0,8.2,0.1614,6.19,0.114,0.114,0.0475,,0.3238,0.1261,0.0342,0.0012,False,True,False,Kyshawn George,0.2259,0.1532
 401910223,PHI @ PHX,prop_pts,under,Tyrese Maxey,1630178.0,26.5,draftkings,-112.0,1.89,0.697,1.43,0.4937,0.4937,0.2033,,0.3193,0.5458,0.0331,0.0093,True,True,True,Jaylen Brown,0.6246,0.7318
+401910222,BOS @ CHI,prop_reb,under,Nic Claxton,1629651.0,7.5,draftkings,-143.0,1.7,0.7703,1.3,0.55,0.55,0.2203,,0.3089,0.6064,0.0304,0.0109,True,True,True,,,
 401910220,NOP @ DET,prop_ast,over,Ausar Thompson,1641709.0,9.5,draftkings,980.0,10.8,0.121,8.27,0.0865,0.0865,0.0344,,0.3065,0.0954,0.0298,0.0008,False,True,False,,,
+401910225,HOU @ GSW,prop_pr,under,Charles Bassey,1629646.0,20.5,draftkings,-117.0,1.85,0.6987,1.43,0.5039,0.5039,0.1948,,0.2958,0.5538,0.0271,0.0079,True,True,True,Will Richard,0.6665,0.7106
 401910221,WAS @ TOR,prop_pra,over,RJ Barrett,1629628.0,49.5,draftkings,1100.0,12.0,0.1077,9.29,0.0779,0.0779,0.0298,,0.2921,0.0855,0.0261,0.0006,False,True,False,Immanuel Quickley,0.1439,0.0795
-401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,10.5,draftkings,560.0,6.6,0.1948,5.13,0.1416,0.1416,0.0532,,0.2854,0.1552,0.0244,0.0011,False,False,False,Immanuel Quickley,0.0,0.1872
-401910220,NOP @ DET,prop_reb,over,Saddiq Bey,1630180.0,5.5,draftkings,427.0,5.27,0.2432,4.11,0.1773,0.1773,0.0659,,0.2818,0.1942,0.0235,0.0014,False,True,False,Saddiq Bey,0.0,0.2403
-401910220,NOP @ DET,prop_reb,over,Derik Queen,1642852.0,7.5,draftkings,279.0,3.79,0.3382,2.96,0.2466,0.2466,0.0916,,0.2817,0.27,0.0234,0.0021,False,True,False,Saddiq Bey,0.3753,0.3066
+401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,10.5,draftkings,562.0,6.62,0.1948,5.13,0.1412,0.1412,0.0536,,0.2893,0.1549,0.0254,0.0011,False,False,False,Immanuel Quickley,0.0,0.1872
+401910220,NOP @ DET,prop_reb,over,Derik Queen,1642852.0,7.5,draftkings,278.0,3.78,0.3382,2.96,0.2472,0.2472,0.0909,,0.2783,0.2705,0.0226,0.002,False,True,False,Saddiq Bey,0.3753,0.3066
+401910224,NYK @ UTA,prop_pr,under,Karl-Anthony Towns,1626157.0,34.5,draftkings,-106.0,1.94,0.6576,1.52,0.4809,0.4809,0.1767,,0.278,0.5261,0.0225,0.006,True,True,True,,,
+401910225,HOU @ GSW,prop_pts,under,Charles Bassey,1629646.0,11.5,draftkings,-117.0,1.85,0.6879,1.45,0.5039,0.5039,0.184,,0.2758,0.551,0.0219,0.0064,True,True,True,,,
+401910225,HOU @ GSW,prop_reb,under,Charles Bassey,1629646.0,8.5,draftkings,106.0,2.06,0.6192,1.61,0.4537,0.4537,0.1655,,0.2756,0.4961,0.0219,0.0052,True,True,True,Will Richard,0.6017,0.6423
+401910220,NOP @ DET,prop_reb,over,Saddiq Bey,1630180.0,5.5,draftkings,424.0,5.24,0.2432,4.11,0.1784,0.1784,0.0649,,0.2745,0.195,0.0216,0.0013,False,True,False,Saddiq Bey,0.0,0.2403
 401910224,NYK @ UTA,prop_pts,under,Karl-Anthony Towns,1626157.0,21.5,draftkings,-107.0,1.93,0.6568,1.52,0.4831,0.4831,0.1737,,0.2707,0.5276,0.0206,0.0055,True,True,True,,,
 401910223,PHI @ PHX,prop_ast,over,Devin Booker,1626164.0,6.5,draftkings,283.0,3.83,0.3313,3.02,0.244,0.244,0.0873,,0.269,0.2664,0.0202,0.0018,False,False,False,,,
 401910221,WAS @ TOR,prop_ast,over,Trae Young,1629027.0,8.5,draftkings,113.0,2.13,0.5945,1.68,0.4388,0.4388,0.1557,,0.2662,0.4786,0.0195,0.0043,True,True,True,Kyshawn George,0.6391,0.5935
@@ -53,30 +71,43 @@ game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,
 401910223,PHI @ PHX,prop_pr,under,Khaman Maluach,1642863.0,16.5,draftkings,-104.0,1.96,0.6428,1.56,0.4765,0.4765,0.1664,,0.261,0.519,0.0181,0.0047,True,True,True,,,
 401910223,PHI @ PHX,prop_ast,over,Devin Booker,1626164.0,10.5,draftkings,2700.0,28.0,0.0447,22.37,0.0334,0.0334,0.0113,,0.2516,0.0363,0.0157,0.0001,False,False,False,,,
 401910223,PHI @ PHX,prop_pra,under,Khaman Maluach,1642863.0,18.5,draftkings,-126.0,1.79,0.6967,1.44,0.521,0.521,0.1756,,0.2496,0.566,0.0152,0.0048,True,True,True,,,
-401910224,NYK @ UTA,prop_pts,over,Brice Sensabaugh,1641729.0,6.5,draftkings,-122.0,1.82,0.6814,1.47,0.5136,0.5145,0.1668,,0.2399,0.5573,0.014,0.0043,True,True,True,,,
-401910224,NYK @ UTA,prop_pr,under,Karl-Anthony Towns,1626157.0,35.5,draftkings,-124.0,1.81,0.6888,1.45,0.5174,0.5174,0.1714,,0.2443,0.5612,0.0139,0.0043,True,True,True,,,
+401910225,HOU @ GSW,prop_ast,over,Brandon Williams,1630314.0,4.5,draftkings,320.0,4.2,0.2965,3.37,0.2225,0.2225,0.074,,0.2453,0.2415,0.0141,0.0011,False,False,False,,,
 401910224,NYK @ UTA,prop_pa,under,Karl-Anthony Towns,1626157.0,25.5,draftkings,-108.0,1.93,0.6442,1.55,0.4853,0.4853,0.159,,0.2408,0.526,0.013,0.0035,True,True,True,,,
-401910222,BOS @ CHI,prop_pts,under,Neemias Queta,1629674.0,12.5,draftkings,-120.0,1.83,0.6648,1.5,0.5134,0.5134,0.1514,6.24,0.2188,0.5522,0.0123,0.0037,True,True,True,,,
+401910225,HOU @ GSW,prop_fg3m,under,Will Richard,1642954.0,0.5,draftkings,163.0,2.63,0.4718,2.12,0.3554,0.3554,0.1164,,0.2408,0.3852,0.013,0.002,False,False,True,Will Richard,0.0,0.4808
+401910222,BOS @ CHI,prop_pa,under,Nic Claxton,1629651.0,11.5,draftkings,-114.0,1.88,0.6606,1.51,0.4979,0.4979,0.1628,,0.2402,0.5395,0.0128,0.0036,True,True,True,,,
+401910224,NYK @ UTA,prop_pts,over,Brice Sensabaugh,1641729.0,6.5,draftkings,-122.0,1.82,0.6814,1.47,0.5136,0.5136,0.1678,,0.2399,0.5565,0.0127,0.0039,True,True,True,,,
+401910224,NYK @ UTA,prop_pts,over,Brice Sensabaugh,1641729.0,6.5,draftkings,-122.0,1.82,0.6814,1.47,0.5136,0.5136,0.1678,,0.2399,0.5565,0.0127,0.0039,True,True,True,,,
 401910223,PHI @ PHX,prop_ast,over,Oso Ighodaro,1642345.0,4.5,draftkings,810.0,9.1,0.136,7.35,0.1027,0.1027,0.0333,,0.2377,0.1112,0.0122,0.0004,False,False,False,,,
 401910221,WAS @ TOR,prop_ast,over,Jakob Poeltl,1627751.0,2.5,draftkings,205.0,3.05,0.4055,2.47,0.3064,0.3064,0.0991,,0.2368,0.3318,0.0119,0.0015,False,False,False,Immanuel Quickley,0.4413,0.3697
+401910222,BOS @ CHI,prop_pts,under,Nic Claxton,1629651.0,9.5,draftkings,-111.0,1.9,0.6496,1.54,0.4917,0.4917,0.158,,0.2348,0.5321,0.0114,0.0032,True,True,True,,,
 401910220,NOP @ DET,prop_reb,over,Saddiq Bey,1630180.0,6.5,draftkings,800.0,9.0,0.1368,7.31,0.1038,0.1038,0.0329,,0.2308,0.1123,0.0104,0.0003,False,False,False,Saddiq Bey,0.0,0.1389
-401910224,NYK @ UTA,prop_pts,over,Brice Sensabaugh,1641729.0,6.5,draftkings,-123.0,1.81,0.6814,1.47,0.5155,0.5145,0.1668,,0.2353,0.5573,0.0103,0.0032,True,True,True,,,
 401910221,WAS @ TOR,prop_pr,over,RJ Barrett,1629628.0,44.5,draftkings,1220.0,13.2,0.0932,10.73,0.0708,0.0708,0.0224,,0.2303,0.0765,0.0103,0.0002,False,True,False,Immanuel Quickley,0.122,0.0733
+401910225,HOU @ GSW,prop_ast,over,Gui Santos,1630611.0,3.5,draftkings,182.0,2.82,0.4363,2.29,0.3314,0.3314,0.1049,,0.2303,0.3583,0.0103,0.0014,False,True,False,,,
+401910225,HOU @ GSW,prop_pts,over,Yaxel Lendeborg,905175737.0,34.5,draftkings,2700.0,28.0,0.0439,22.76,0.0334,0.0334,0.0105,,0.23,0.0361,0.0102,0.0001,False,True,False,,,
 401910221,WAS @ TOR,prop_pra,over,RJ Barrett,1629628.0,54.5,draftkings,2000.0,21.0,0.0586,17.08,0.0445,0.0445,0.0141,,0.2299,0.0481,0.0102,0.0001,False,True,False,,,
 401910224,NYK @ UTA,prop_pra,under,Karl-Anthony Towns,1626157.0,39.5,draftkings,-124.0,1.81,0.6793,1.47,0.5174,0.5174,0.162,,0.2272,0.5588,0.0095,0.0029,True,True,True,,,
 401910221,WAS @ TOR,prop_reb,over,Jakob Poeltl,1627751.0,11.5,draftkings,474.0,5.74,0.2135,4.68,0.1628,0.1628,0.0507,,0.2257,0.1758,0.0091,0.0005,False,True,False,,,
+401910222,BOS @ CHI,prop_ast,under,Nic Claxton,1629651.0,1.5,draftkings,132.0,2.32,0.5238,1.91,0.4043,0.4043,0.1195,6.61,0.2152,0.4349,0.009,0.0017,False,True,True,,,
 401910223,PHI @ PHX,prop_ast,over,Miles Bridges,1628970.0,3.5,draftkings,239.0,3.39,0.3611,2.77,0.2757,0.2757,0.0854,,0.2242,0.2976,0.0087,0.0009,False,True,False,,,
+401910225,HOU @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,7.5,draftkings,660.0,7.6,0.161,6.21,0.123,0.123,0.038,,0.2236,0.1327,0.0086,0.0003,False,True,False,,,
 401910221,WAS @ TOR,prop_pra,over,Jakob Poeltl,1627751.0,34.5,draftkings,800.0,9.0,0.1358,7.36,0.1038,0.1038,0.0319,,0.222,0.112,0.0082,0.0003,False,True,False,Immanuel Quickley,0.1644,0.1225
-401910222,BOS @ CHI,prop_pts,under,Nic Claxton,1629651.0,9.5,draftkings,-114.0,1.88,0.6496,1.54,0.4979,0.4979,0.1517,,0.2194,0.5367,0.0075,0.0021,True,True,True,,,
+401910225,HOU @ GSW,prop_pts,under,Will Richard,1642954.0,6.5,draftkings,100.0,2.0,0.611,1.64,0.4673,0.4673,0.1437,,0.222,0.5041,0.0082,0.002,False,False,True,Will Richard,0.0,0.6083
+401910225,HOU @ GSW,prop_reb,over,Brandon Williams,1630314.0,4.5,draftkings,533.0,6.33,0.1925,5.2,0.1476,0.1476,0.0448,,0.2184,0.1591,0.0072,0.0003,False,False,False,,,
 401910223,PHI @ PHX,prop_ra,under,Tyrese Maxey,1630178.0,9.5,draftkings,-116.0,1.86,0.6504,1.54,0.5031,0.5031,0.1474,6.76,0.2111,0.5408,0.007,0.002,False,True,True,Jaylen Brown,0.6168,0.6644
+401910225,HOU @ GSW,prop_ast,over,Yaxel Lendeborg,905175737.0,8.5,draftkings,1240.0,13.4,0.0908,11.01,0.0697,0.0697,0.0211,,0.2171,0.0751,0.0069,0.0001,False,False,False,,,
+401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,9.5,draftkings,335.0,4.35,0.2798,3.57,0.2148,0.2148,0.0649,,0.217,0.2315,0.0069,0.0005,False,True,False,Immanuel Quickley,0.0,0.265
 401910223,PHI @ PHX,prop_ast,over,Oso Ighodaro,1642345.0,5.5,draftkings,1700.0,18.0,0.0676,14.79,0.0519,0.0519,0.0157,,0.2168,0.0559,0.0068,0.0001,False,True,False,,,
-401910221,WAS @ TOR,prop_ast,over,Immanuel Quickley,1630193.0,9.5,draftkings,334.0,4.34,0.2798,3.57,0.2153,0.2153,0.0644,,0.2142,0.2318,0.0062,0.0005,False,True,False,Immanuel Quickley,0.0,0.265
-401910220,NOP @ DET,prop_reb,over,Saddiq Bey,1630180.0,4.5,draftkings,222.0,3.22,0.3762,2.66,0.2902,0.2902,0.0859,,0.2112,0.3122,0.0054,0.0006,False,False,False,Saddiq Bey,0.0,0.3737
 401910221,WAS @ TOR,prop_reb,over,Jakob Poeltl,1627751.0,12.5,draftkings,700.0,8.0,0.1512,6.61,0.1168,0.1168,0.0344,,0.21,0.1256,0.0051,0.0002,False,False,False,,,
+401910220,NOP @ DET,prop_reb,over,Saddiq Bey,1630180.0,4.5,draftkings,221.0,3.21,0.3762,2.66,0.2911,0.2911,0.085,,0.2075,0.3129,0.0044,0.0005,False,False,False,Saddiq Bey,0.0,0.3737
+401910222,BOS @ CHI,prop_pa,over,Jayson Tatum,1628369.0,49.5,draftkings,1200.0,13.0,0.0928,10.77,0.0719,0.0719,0.0209,,0.2068,0.0773,0.0043,0.0001,False,True,False,,,
 401910223,PHI @ PHX,prop_fg3m,under,Collin Gillespie,1631221.0,2.5,draftkings,-136.0,1.74,0.6932,1.44,0.5386,0.5386,0.1546,,0.2029,0.5782,0.0033,0.0011,True,True,True,,,
 401910221,WAS @ TOR,prop_ast,over,Bilal Coulibaly,1641731.0,1.5,draftkings,171.0,2.71,0.4433,2.26,0.3449,0.3449,0.0984,,0.2013,0.3701,0.0029,0.0004,False,True,False,Kyshawn George,0.519,0.4434
 401910221,WAS @ TOR,prop_ast,over,AJ Dybantsa,905142718.0,6.5,draftkings,1040.0,11.4,0.1053,9.49,0.082,0.082,0.0234,,0.2009,0.088,0.0028,0.0001,False,False,False,Kyshawn George,0.1379,0.0925
+401910222,BOS @ CHI,prop_pts,under,Neemias Queta,1629674.0,12.5,draftkings,-130.0,1.77,0.6648,1.5,0.5331,0.5331,0.1317,6.03,0.1762,0.5668,0.0028,0.0009,False,True,True,,,
+401910222,BOS @ CHI,prop_pa,under,Neemias Queta,1629674.0,14.5,draftkings,-121.0,1.83,0.6575,1.52,0.5117,0.5117,0.1458,,0.2009,0.549,0.0028,0.0008,False,True,True,,,
 401910220,NOP @ DET,prop_ast,over,Ausar Thompson,1641709.0,8.5,draftkings,544.0,6.44,0.1865,5.36,0.1451,0.1451,0.0413,,0.2008,0.1557,0.0027,0.0001,False,False,False,,,
+401910222,BOS @ CHI,prop_pa,over,Jayson Tatum,1628369.0,54.5,draftkings,2300.0,24.0,0.0499,20.05,0.0389,0.0389,0.0109,,0.1967,0.0417,0.0017,0.0,False,True,False,,,
 401910221,WAS @ TOR,prop_ast,over,Alex Sarr,1642259.0,1.5,draftkings,103.0,2.03,0.5894,1.7,0.4604,0.4604,0.129,,0.1964,0.4934,0.0016,0.0004,False,True,False,Kyshawn George,0.671,0.5865
 401910221,WAS @ TOR,prop_reb,over,Kyshawn George,1642273.0,7.5,draftkings,660.0,7.6,0.1574,6.35,0.123,0.123,0.0344,,0.1962,0.1318,0.0015,0.0001,False,True,False,Kyshawn George,0.0,0.1631
 401910220,NOP @ DET,prop_reb,over,Zion Williamson,1629627.0,8.5,draftkings,680.0,7.8,0.1532,6.53,0.1198,0.1198,0.0334,,0.1949,0.1284,0.0012,0.0,False,False,False,,,
+401910221,WAS @ TOR,prop_pa,over,Trae Young,1629027.0,34.5,draftkings,302.0,4.02,0.2969,3.37,0.2325,0.2325,0.0644,,0.1934,0.249,0.0008,0.0001,False,True,False,Kyshawn George,0.374,0.2827
