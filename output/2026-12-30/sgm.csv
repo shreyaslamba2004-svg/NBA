@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ DET,Derik Queen 18+ pra + Jeremiah Fears 15+ pr,2,0.6111,0.4317,2.32,2.43,2.36,0.0202,1.006,2.10-2.50
-NOP @ DET,Derik Queen 18+ pra + Kevin Huerter 1+ 3pm,2,0.6082,0.4253,2.35,2.47,2.39,0.0185,1.001,2.10-2.50
-NOP @ DET,Derik Queen 18+ pra + DET win,2,0.5648,0.4094,2.44,2.56,2.48,0.016,0.981,2.10-2.50
-NOP @ DET,Derik Queen 18+ pra + Jeremiah Fears 15+ pra,2,0.6993,0.4968,2.01,2.11,2.04,0.0144,1.002,1.85-2.10
-NOP @ DET,Derik Queen 16+ pr + Jeremiah Fears 15+ pra,2,0.676,0.4832,2.07,2.17,2.08,0.0047,1.002,1.85-2.10
-NOP @ DET,Derik Queen 18+ pra + Ausar Thompson 4+ reb,2,0.6869,0.4977,2.01,2.11,2.02,0.0046,1.0,1.85-2.10
-NOP @ DET,Jeremiah Fears 1+ stl + Derik Queen 4+ reb,2,0.6884,0.551,1.81,1.91,1.72,-0.0502,0.999,1.65-1.85
-NOP @ DET,DET win + Derik Queen 4+ reb,2,0.7164,0.6222,1.61,1.69,1.52,-0.054,0.997,1.50-1.65
-NOP @ DET,DET win + Kevin Huerter 1+ 3pm,2,0.6527,0.584,1.71,1.8,1.62,-0.0563,1.007,1.50-1.65
-NOP @ DET,Jeremiah Fears 1+ stl + Kevin Huerter 1+ 3pm,2,0.6245,0.5149,1.94,2.04,1.83,-0.0565,1.004,1.65-1.85
-NOP @ DET,DET win + Ausar Thompson 4+ ast,2,0.6415,0.5827,1.72,1.8,1.62,-0.0574,1.011,1.50-1.65
-NOP @ DET,Jeremiah Fears 1+ stl + Ausar Thompson 4+ ast,2,0.6127,0.5129,1.95,2.05,1.83,-0.0593,1.006,1.65-1.85
+NOP @ DET,Derik Queen 18+ pra + Jeremiah Fears 15+ pr,2,0.6111,0.4403,2.27,2.38,2.29,0.0104,1.006,2.10-2.50
+NOP @ DET,Derik Queen 18+ pra + Kevin Huerter 1+ 3pm,2,0.6082,0.4353,2.3,2.41,2.31,0.0074,1.001,2.10-2.50
+NOP @ DET,Derik Queen 18+ pra + Kevin Huerter 10+ pr,2,0.6141,0.4458,2.24,2.36,2.26,0.0067,1.005,2.10-2.50
+NOP @ DET,Derik Queen 18+ pra + Jeremiah Fears 15+ pra,2,0.6993,0.5089,1.96,2.06,1.97,0.0029,1.002,1.85-2.10
+NOP @ DET,Derik Queen 9+ ra + Jeremiah Fears 15+ pra,2,0.664,0.4791,2.09,2.19,2.08,-0.0023,1.0,1.85-2.10
+NOP @ DET,Derik Queen 16+ pr + Jeremiah Fears 15+ pra,2,0.676,0.4955,2.02,2.12,1.99,-0.0119,1.002,1.85-2.10
+NOP @ DET,DET win + Derik Queen 4+ reb,2,0.7164,0.6176,1.62,1.7,1.54,-0.0511,0.997,1.50-1.65
+NOP @ DET,DET win + Daniss Jenkins 10+ pts,2,0.653,0.5996,1.67,1.75,1.58,-0.055,1.018,1.50-1.65
+NOP @ DET,DET win + Kevin Huerter 1+ 3pm,2,0.6527,0.5827,1.72,1.8,1.62,-0.0555,1.007,1.50-1.65
+NOP @ DET,Jalen Green 6+ ra + Jeremiah Fears 15+ pra,2,0.6105,0.5153,1.94,2.04,1.81,-0.0659,1.002,1.65-1.85
+NOP @ DET,Duncan Robinson 3pm under 3.5 + Jeremiah Fears 15+ pra,2,0.6524,0.5443,1.84,1.93,1.71,-0.0675,0.999,1.65-1.85
+NOP @ DET,DET win + Derik Queen 4+ reb + Kevin Huerter 10+ pa,3,0.6108,0.5001,2.0,2.1,1.83,-0.0835,1.012,1.65-1.85
 WAS @ TOR,Alex Sarr 2+ ast + Trae Young 25+ pra,2,0.5715,0.4142,2.41,2.54,2.44,0.0089,1.012,2.10-2.50
 WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5995,0.4427,2.26,2.37,2.25,-0.0046,1.006,2.10-2.50
 WAS @ TOR,Alex Sarr 2+ ast + Trae Young 1+ 3pm,2,0.6167,0.4549,2.2,2.31,2.18,-0.0071,1.003,2.10-2.50
@@ -59,15 +59,15 @@ NYK @ UTA,Josh Hart ast under 5.5 + Jaren Jackson Jr. 10+ pra,2,0.6112,0.5095,1.
 NYK @ UTA,Brice Sensabaugh 5+ pa + Josh Hart 10+ pr + Ace Bailey 10+ pts,3,0.6507,0.5488,1.82,1.91,1.59,-0.1297,1.003,1.50-1.65
 NYK @ UTA,Brice Sensabaugh 5+ pa + Ace Bailey 10+ pts + Jalen Brunson 1+ 3pm,3,0.6467,0.5542,1.8,1.89,1.56,-0.1366,1.001,1.50-1.65
 NYK @ UTA,Josh Hart 10+ pr + Ace Bailey 10+ pts + Jalen Brunson 1+ 3pm,3,0.6413,0.5683,1.76,1.85,1.51,-0.1442,1.004,1.50-1.65
-HOU @ GSW,HOU win + Reed Sheppard 10+ pts,2,0.3939,0.4834,2.07,2.17,2.35,0.1343,1.031,2.10-2.50
-HOU @ GSW,HOU win + Jabari Smith Jr. 20+ pra,2,0.4231,0.5588,1.79,1.88,1.98,0.1056,1.034,1.85-2.10
-HOU @ GSW,HOU win + Reed Sheppard 10+ pr,2,0.4455,0.5629,1.78,1.87,1.96,0.1011,1.013,1.85-2.10
-HOU @ GSW,HOU win + Reed Sheppard 10+ pts + Jabari Smith Jr. 10+ pa,3,0.3778,0.4426,2.26,2.37,2.48,0.0962,1.049,2.10-2.50
-HOU @ GSW,HOU win + Reed Sheppard 10+ pts + Jabari Smith Jr. 15+ pra,3,0.3771,0.443,2.26,2.37,2.47,0.093,1.047,2.10-2.50
+HOU @ GSW,HOU win + Reed Sheppard 10+ pts,2,0.3939,0.4828,2.07,2.17,2.35,0.1348,1.031,2.10-2.50
+HOU @ GSW,HOU win + Reed Sheppard 10+ pr,2,0.4455,0.5604,1.78,1.87,1.97,0.1031,1.013,1.85-2.10
+HOU @ GSW,HOU win + Reed Sheppard 10+ pts + Jabari Smith Jr. 10+ pa,3,0.3778,0.442,2.26,2.38,2.48,0.0966,1.049,2.10-2.50
+HOU @ GSW,HOU win + Marcus Smart 10+ pa,2,0.4309,0.5848,1.71,1.8,1.86,0.0872,1.027,1.85-2.10
 HOU @ GSW,HOU win + Jabari Smith Jr. 10+ pa,2,0.4886,0.6499,1.54,1.62,1.66,0.0802,1.013,1.65-1.85
-HOU @ GSW,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.4668,0.6221,1.61,1.69,1.74,0.0796,1.013,1.65-1.85
+HOU @ GSW,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.4668,0.623,1.61,1.69,1.73,0.0791,1.013,1.65-1.85
+HOU @ GSW,HOU win + Reed Sheppard 10+ pr + Marcus Smart 10+ pa,3,0.3789,0.4644,2.15,2.26,2.32,0.079,1.05,2.10-2.50
 HOU @ GSW,HOU win + Reed Sheppard 1+ 3pm,2,0.4813,0.6306,1.59,1.67,1.71,0.0786,1.006,1.65-1.85
-HOU @ GSW,HOU win + Reed Sheppard 10+ pr + Jabari Smith Jr. 10+ pa,3,0.4263,0.5143,1.94,2.04,2.06,0.0619,1.028,1.85-2.10
-HOU @ GSW,Brandon Williams 10+ pts + Jabari Smith Jr. 20+ pra,2,0.6514,0.5787,1.73,1.81,1.58,-0.0855,1.004,1.50-1.65
-HOU @ GSW,Brandon Williams 10+ pts + Reed Sheppard 1+ 3pm + Georges Niang 5+ pr,3,0.7025,0.5827,1.72,1.8,1.5,-0.1235,1.004,1.50-1.65
-HOU @ GSW,Reed Sheppard 1+ 3pm + Georges Niang 5+ pr + Jabari Smith Jr. 20+ pra,3,0.6925,0.5811,1.72,1.81,1.5,-0.1269,1.005,1.50-1.65
+HOU @ GSW,HOU win + Reed Sheppard 10+ pr + Jabari Smith Jr. 10+ pa,3,0.4263,0.512,1.95,2.05,2.08,0.0638,1.028,1.85-2.10
+HOU @ GSW,HOU win + Brandon Williams 10+ pra,2,0.484,0.645,1.55,1.63,1.64,0.0564,0.991,1.50-1.65
+HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 15+ pra,2,0.7106,0.5941,1.68,1.77,1.57,-0.0675,1.0,1.50-1.65
+HOU @ GSW,Reed Sheppard 10+ pr + Jabari Smith Jr. 10+ pa + Marcus Smart 10+ pa,3,0.6764,0.5681,1.76,1.85,1.56,-0.1151,1.017,1.50-1.65
