@@ -11,30 +11,30 @@ NOP @ DET,DET win + Kevin Huerter 10+ pr,2,0.6575,0.5899,1.7,1.78,1.6,-0.0553,1.
 NOP @ DET,Jalen Green 6+ ra + Jeremiah Fears 15+ pra,2,0.6105,0.5123,1.95,2.05,1.82,-0.0663,1.002,1.65-1.85
 NOP @ DET,Duncan Robinson 3pm under 3.5 + Jeremiah Fears 15+ pra,2,0.6524,0.5433,1.84,1.93,1.72,-0.0668,0.999,1.65-1.85
 NOP @ DET,Duncan Robinson 3pm under 3.5 + Ausar Thompson 4+ reb,2,0.6433,0.5462,1.83,1.92,1.7,-0.0723,1.0,1.65-1.85
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 20+ pa,2,0.6093,0.4462,2.24,2.35,2.23,-0.0043,1.008,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 15+ pr,2,0.5991,0.4439,2.25,2.37,2.24,-0.0059,1.011,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5995,0.4411,2.27,2.38,2.25,-0.0082,1.006,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 10+ pts,2,0.6367,0.4748,2.11,2.21,2.08,-0.0143,1.005,1.85-2.10
-WAS @ TOR,Trae Young 31+ pra + Bilal Coulibaly 5+ pa,2,0.597,0.4673,2.14,2.25,2.06,-0.0363,1.007,1.85-2.10
-WAS @ TOR,Trae Young 28+ pa + Bilal Coulibaly 5+ pa,2,0.5966,0.4689,2.13,2.24,2.05,-0.0368,1.006,1.85-2.10
-WAS @ TOR,Alex Sarr 2+ blk + Trae Young 10+ pts,2,0.6148,0.5134,1.95,2.05,1.82,-0.067,0.999,1.65-1.85
-WAS @ TOR,Alex Sarr 1+ 3pm + Bilal Coulibaly 5+ pa + Trae Young 15+ pr,3,0.7035,0.5741,1.74,1.83,1.54,-0.1146,1.008,1.50-1.65
-WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 6+ ast + Bilal Coulibaly 5+ pa,3,0.7037,0.5703,1.75,1.84,1.55,-0.1171,1.003,1.50-1.65
-WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 15+ pr + Bilal Coulibaly 10+ pra,3,0.6251,0.5173,1.93,2.03,1.71,-0.1172,1.01,1.65-1.85
-WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 6+ ast + Bilal Coulibaly 10+ pra,3,0.6242,0.513,1.95,2.05,1.71,-0.121,1.003,1.65-1.85
-WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 10+ pts + Bilal Coulibaly 10+ pra,3,0.6647,0.5537,1.81,1.9,1.58,-0.124,1.005,1.50-1.65
-BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4593,0.4389,2.28,2.39,2.28,0.0016,1.037,2.10-2.50
-BOS @ CHI,Caleb Wilson pra under 17.5 + BOS win,2,0.4435,0.4296,2.33,2.44,2.32,-0.0017,1.04,2.10-2.50
-BOS @ CHI,Caleb Wilson pts under 12.5 + BOS win,2,0.4799,0.4652,2.15,2.26,2.13,-0.0069,1.035,2.10-2.50
+WAS @ TOR,Jamal Shead 15+ pa + Trae Young 6+ ast,2,0.4572,0.4998,2.0,2.1,2.07,0.0323,1.004,1.85-2.10
+WAS @ TOR,Jamal Shead 15+ pa + Alex Sarr 10+ pa,2,0.4637,0.5043,1.98,2.08,2.04,0.0302,1.0,1.85-2.10
+WAS @ TOR,Jamal Shead 15+ pa + AJ Dybantsa 15+ pts,2,0.4059,0.458,2.18,2.29,2.25,0.0294,1.013,2.10-2.50
+WAS @ TOR,Jamal Shead 15+ pa + Alex Sarr 1+ 3pm,2,0.4309,0.4704,2.13,2.23,2.19,0.0283,1.0,2.10-2.50
+WAS @ TOR,Jamal Shead 15+ pa + Alex Sarr 1+ blk,2,0.4503,0.4992,2.0,2.1,2.06,0.0271,1.004,1.85-2.10
+WAS @ TOR,Jamal Shead 15+ pa + Bilal Coulibaly 5+ pr,2,0.4941,0.5553,1.8,1.89,1.83,0.0181,1.0,1.65-1.85
+WAS @ TOR,Alex Sarr 2+ ast + Trae Young 15+ pr,2,0.5991,0.4433,2.26,2.37,2.24,-0.0054,1.011,2.10-2.50
+WAS @ TOR,Allen Graves pr under 13.5 + Bilal Coulibaly 5+ pr,2,0.6076,0.5117,1.95,2.05,1.82,-0.0682,1.0,1.65-1.85
+WAS @ TOR,Alex Sarr 1+ 3pm + AJ Dybantsa 15+ pts,2,0.6684,0.5969,1.68,1.76,1.53,-0.0884,1.002,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 15+ pr + Bilal Coulibaly 5+ pa,3,0.7035,0.5729,1.75,1.83,1.55,-0.114,1.008,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 6+ ast + Bilal Coulibaly 5+ pa,3,0.7037,0.5699,1.75,1.84,1.55,-0.1168,1.003,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 15+ pr + AJ Dybantsa 15+ pts,3,0.5999,0.5014,1.99,2.09,1.76,-0.1199,1.011,1.65-1.85
+BOS @ CHI,Caleb Wilson pts under 11.5 + BOS win,2,0.4353,0.4201,2.38,2.5,2.38,-0.0001,1.04,2.10-2.50
+BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4593,0.4428,2.26,2.37,2.25,-0.0024,1.037,2.10-2.50
+BOS @ CHI,Norman Powell pra under 23.5 + BOS win,2,0.4266,0.4303,2.32,2.44,2.31,-0.0047,1.054,2.10-2.50
 BOS @ CHI,Isaac Okoro 3pm under 1.5 + BOS win,2,0.5439,0.5513,1.81,1.9,1.75,-0.0359,1.023,1.65-1.85
-BOS @ CHI,Norman Powell 3pm under 2.5 + BOS win,2,0.4854,0.4936,2.03,2.13,1.95,-0.0361,1.025,1.85-2.10
-BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pa,2,0.6115,0.4856,2.06,2.16,1.97,-0.0444,1.002,1.85-2.10
-BOS @ CHI,Caleb Wilson pa under 13.5 + Josh Giddey 15+ pra,2,0.5855,0.4611,2.17,2.28,2.07,-0.0446,0.998,1.85-2.10
-BOS @ CHI,Caleb Wilson pts under 12.5 + Matas Buzelis 10+ pra,2,0.6296,0.5135,1.95,2.04,1.84,-0.0553,1.001,1.65-1.85
-BOS @ CHI,Neemias Queta pts under 12.5 + Matas Buzelis 10+ pra,2,0.6341,0.5204,1.92,2.02,1.81,-0.0587,1.0,1.65-1.85
+BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pr,2,0.5997,0.4701,2.13,2.23,2.04,-0.0428,0.999,1.85-2.10
+BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pa,2,0.6115,0.4852,2.06,2.16,1.97,-0.0441,1.002,1.85-2.10
+BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 15+ pra,2,0.6073,0.4803,2.08,2.19,1.99,-0.0448,1.0,1.85-2.10
+BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.6946,0.5751,1.74,1.83,1.63,-0.065,0.998,1.50-1.65
+BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ reb,2,0.6581,0.5524,1.81,1.9,1.69,-0.0688,0.999,1.65-1.85
 BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 15+ pra,2,0.7019,0.5862,1.71,1.79,1.59,-0.0691,0.997,1.50-1.65
-BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pa,2,0.7056,0.5917,1.69,1.77,1.57,-0.0702,0.998,1.50-1.65
-BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ ast,2,0.691,0.5902,1.69,1.78,1.57,-0.0741,1.0,1.50-1.65
+BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pa,2,0.7056,0.5913,1.69,1.78,1.57,-0.0699,0.998,1.50-1.65
+BOS @ CHI,Nic Claxton pr under 16.5 + Matas Buzelis 10+ pra,2,0.6019,0.5087,1.97,2.06,1.82,-0.0726,0.997,1.65-1.85
 PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + PHX win,2,0.5624,0.4154,2.41,2.53,2.46,0.0232,1.015,2.10-2.50
 PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Jaylen Brown 1+ 3pm,2,0.6944,0.5226,1.91,2.01,1.87,-0.0241,0.999,1.85-2.10
 PHI @ PHX,Khaman Maluach pa under 9.5 + Jaylen Brown 1+ 3pm,2,0.5257,0.4002,2.5,2.62,2.43,-0.0265,1.002,2.10-2.50
@@ -48,12 +48,12 @@ PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Anfernee Simons 1+ 3pm,2,0.72
 PHI @ PHX,Khaman Maluach pa under 9.5 + Devin Booker 1+ 3pm,2,0.5944,0.4687,2.13,2.24,2.04,-0.0429,0.998,1.85-2.10
 PHI @ PHX,Khaman Maluach pa under 9.5 + Tyrese Maxey 1+ 3pm,2,0.5981,0.4744,2.11,2.21,2.01,-0.0445,0.999,1.85-2.10
 NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 10+ pts,2,0.5227,0.4167,2.4,2.52,2.31,-0.0363,1.011,2.10-2.50
-NYK @ UTA,Karl-Anthony Towns pr under 33.5 + Brice Sensabaugh 5+ pa,2,0.5611,0.4363,2.29,2.41,2.2,-0.0403,0.999,2.10-2.50
-NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 10+ pr,2,0.6187,0.4944,2.02,2.12,1.93,-0.0448,1.003,1.85-2.10
-NYK @ UTA,Karl-Anthony Towns pr under 33.5 + Brice Sensabaugh 5+ pr,2,0.583,0.4604,2.17,2.28,2.07,-0.0448,1.0,1.85-2.10
+NYK @ UTA,Karl-Anthony Towns pr under 33.5 + Brice Sensabaugh 5+ pa,2,0.5611,0.4372,2.29,2.4,2.2,-0.0384,0.999,2.10-2.50
+NYK @ UTA,Karl-Anthony Towns pr under 33.5 + Brice Sensabaugh 5+ pr,2,0.583,0.4625,2.16,2.27,2.07,-0.0438,1.0,1.85-2.10
+NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 10+ pr,2,0.6187,0.4938,2.03,2.13,1.94,-0.0444,1.003,1.85-2.10
 NYK @ UTA,Karl-Anthony Towns pts under 20.5 + Brice Sensabaugh 5+ pa,2,0.558,0.4415,2.27,2.38,2.16,-0.0455,1.001,2.10-2.50
 NYK @ UTA,Brice Sensabaugh 8+ pts + Josh Hart 10+ pr,2,0.5828,0.464,2.16,2.26,2.06,-0.0459,1.001,1.85-2.10
-NYK @ UTA,Josh Hart ast under 5.5 + Ace Bailey 10+ pr,2,0.6204,0.5101,1.96,2.06,1.84,-0.06,1.0,1.65-1.85
+NYK @ UTA,Josh Hart ast under 5.5 + Ace Bailey 10+ pr,2,0.6204,0.5094,1.96,2.06,1.85,-0.0596,1.0,1.65-1.85
 NYK @ UTA,Josh Hart ast under 5.5 + Brice Sensabaugh 5+ pra,2,0.626,0.514,1.95,2.04,1.83,-0.0602,0.999,1.65-1.85
 NYK @ UTA,Josh Hart ast under 5.5 + Jaren Jackson Jr. 10+ pra,2,0.6112,0.5095,1.96,2.06,1.84,-0.0624,1.002,1.65-1.85
 NYK @ UTA,Brice Sensabaugh 5+ pa + Josh Hart 10+ pr + Ace Bailey 10+ pts,3,0.6507,0.5488,1.82,1.91,1.59,-0.1297,1.003,1.50-1.65
