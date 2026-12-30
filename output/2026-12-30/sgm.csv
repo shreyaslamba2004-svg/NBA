@@ -11,18 +11,18 @@ NOP @ DET,DET win + Daniss Jenkins 10+ pts,2,0.6457,0.6136,1.63,1.71,1.52,-0.065
 NOP @ DET,Duncan Robinson 3pm under 3.5 + Ausar Thompson 10+ pr,2,0.6798,0.566,1.77,1.86,1.65,-0.067,0.997,1.50-1.65
 NOP @ DET,Zion Williamson 3+ ast + Ausar Thompson 10+ pr,2,0.599,0.514,1.95,2.04,1.81,-0.0708,1.003,1.65-1.85
 NOP @ DET,Zion Williamson 3+ ast + Duncan Robinson 10+ pra,2,0.5888,0.5056,1.98,2.08,1.83,-0.0747,0.999,1.65-1.85
-WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 10+ pa,2,0.6542,0.4401,2.27,2.39,2.35,0.033,0.999,2.10-2.50
-WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 1+ 3pm,2,0.6053,0.4123,2.43,2.55,2.5,0.0306,1.002,2.10-2.50
-WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 6+ ast,2,0.6472,0.4403,2.27,2.38,2.33,0.0264,0.997,2.10-2.50
-WAS @ TOR,Jamal Shead ast under 9.5 + Alex Sarr 10+ pa,2,0.7087,0.5089,1.97,2.06,1.96,-0.0042,0.999,1.85-2.10
-WAS @ TOR,Jamal Shead ast under 9.5 + Trae Young 25+ pra,2,0.6613,0.4743,2.11,2.21,2.1,-0.0046,0.998,1.85-2.10
-WAS @ TOR,Jamal Shead ast under 9.5 + Alex Sarr 1+ 3pm,2,0.6561,0.477,2.1,2.2,2.08,-0.0058,1.002,1.85-2.10
+WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 10+ pa,2,0.6542,0.4444,2.25,2.36,2.31,0.0277,0.999,2.10-2.50
+WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 1+ 3pm,2,0.6053,0.4173,2.4,2.52,2.46,0.0245,1.002,2.10-2.50
+WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 25+ pra,2,0.6093,0.4155,2.41,2.53,2.46,0.0233,0.997,2.10-2.50
+WAS @ TOR,Jamal Shead pra under 23.5 + Alex Sarr 10+ pa,2,0.6757,0.4775,2.09,2.2,2.1,0.0022,0.997,1.85-2.10
+WAS @ TOR,Jamal Shead pra under 23.5 + Trae Young 6+ ast,2,0.67,0.4776,2.09,2.2,2.09,-0.001,0.997,1.85-2.10
+WAS @ TOR,Jamal Shead pra under 23.5 + Bilal Coulibaly 5+ pa,2,0.691,0.4982,2.01,2.11,2.0,-0.002,1.0,1.85-2.10
+WAS @ TOR,Jamal Shead ast under 9.5 + Bilal Coulibaly 5+ pa,2,0.7241,0.5346,1.87,1.96,1.85,-0.013,1.001,1.65-1.85
+WAS @ TOR,Jamal Shead ast under 9.5 + Trae Young 1+ 3pm,2,0.7202,0.5332,1.88,1.97,1.85,-0.0141,1.001,1.65-1.85
 WAS @ TOR,Jamal Shead 3pm under 1.5 + Alex Sarr 10+ pa,2,0.695,0.5481,1.82,1.92,1.74,-0.0456,0.999,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Trae Young 6+ ast,2,0.6884,0.549,1.82,1.91,1.73,-0.0506,0.998,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Bilal Coulibaly 5+ pa,2,0.7079,0.5697,1.76,1.84,1.66,-0.0534,0.999,1.65-1.85
-WAS @ TOR,Trae Young 25+ pra + Alex Sarr 10+ pa + Jakob Poeltl 10+ pa,3,0.6725,0.5425,1.84,1.94,1.64,-0.1123,1.006,1.50-1.65
-WAS @ TOR,Trae Young 25+ pra + Alex Sarr 1+ 3pm + Bilal Coulibaly 5+ pa,3,0.6676,0.5425,1.84,1.94,1.64,-0.1127,1.008,1.50-1.65
-WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 20+ pra + Bilal Coulibaly 10+ pra,3,0.666,0.559,1.79,1.88,1.57,-0.1233,1.009,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 15+ pts,2,0.6689,0.5952,1.68,1.76,1.53,-0.0866,1.003,1.50-1.65
+WAS @ TOR,Trae Young 25+ pra + Alex Sarr 1+ 3pm + Bilal Coulibaly 5+ pa,3,0.6676,0.5465,1.83,1.92,1.62,-0.1151,1.008,1.50-1.65
+WAS @ TOR,Trae Young 25+ pra + Bilal Coulibaly 5+ pa + Jakob Poeltl 10+ pa,3,0.6843,0.5671,1.76,1.85,1.55,-0.1227,1.005,1.50-1.65
 BOS @ CHI,Caleb Wilson pts under 11.5 + BOS win,2,0.4353,0.4314,2.32,2.43,2.32,-0.0009,1.04,2.10-2.50
 BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4593,0.4576,2.19,2.29,2.17,-0.0059,1.037,2.10-2.50
 BOS @ CHI,Caleb Wilson pra under 17.5 + BOS win,2,0.4435,0.4461,2.24,2.35,2.23,-0.0072,1.04,2.10-2.50
@@ -57,15 +57,15 @@ NYK @ UTA,Josh Hart ast under 5.5 + Ace Bailey 10+ pr,2,0.6204,0.5087,1.97,2.06,
 NYK @ UTA,Josh Hart ast under 5.5 + Brice Sensabaugh 5+ pra,2,0.626,0.5136,1.95,2.04,1.83,-0.0599,0.999,1.65-1.85
 NYK @ UTA,Josh Hart ast under 5.5 + Jaren Jackson Jr. 10+ pra,2,0.6112,0.5095,1.96,2.06,1.84,-0.0624,1.002,1.65-1.85
 NYK @ UTA,Brice Sensabaugh 5+ pa + Ace Bailey 1+ 3pm + Josh Hart 10+ pa,3,0.6362,0.5542,1.8,1.89,1.54,-0.144,0.998,1.50-1.65
-HOU @ GSW,Charles Bassey pr under 20.5 + Reed Sheppard 10+ pr,2,0.5718,0.4218,2.37,2.49,2.32,-0.0205,0.996,2.10-2.50
-HOU @ GSW,Charles Bassey pts under 11.5 + Reed Sheppard 10+ pr,2,0.5573,0.4156,2.41,2.53,2.34,-0.0266,0.995,2.10-2.50
-HOU @ GSW,Charles Bassey pr under 20.5 + Reed Sheppard 1+ 3pm,2,0.6244,0.4765,2.1,2.2,2.04,-0.0295,1.0,1.85-2.10
-HOU @ GSW,Charles Bassey pr under 20.5 + Georges Niang 5+ pr,2,0.6137,0.4663,2.14,2.25,2.08,-0.0304,0.997,1.85-2.10
-HOU @ GSW,Charles Bassey pr under 20.5 + Brandon Williams 15+ pra,2,0.5477,0.4113,2.43,2.55,2.36,-0.031,0.992,2.10-2.50
-HOU @ GSW,Charles Bassey pr under 20.5 + Brandin Podziemski 1+ 3pm,2,0.6316,0.4846,2.06,2.17,2.0,-0.0321,0.999,1.85-2.10
-HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 15+ pra,2,0.7106,0.6023,1.66,1.74,1.54,-0.0724,1.0,1.50-1.65
-HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 10+ pts,2,0.6983,0.5995,1.67,1.75,1.54,-0.0763,1.001,1.50-1.65
-HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 15+ pra + Georges Niang 5+ pr,3,0.6575,0.5239,1.91,2.0,1.7,-0.1101,1.004,1.65-1.85
-HOU @ GSW,Reed Sheppard 10+ pr + Georges Niang 5+ pr + Brandon Williams 10+ pts,3,0.646,0.5214,1.92,2.01,1.7,-0.1139,1.004,1.65-1.85
-HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 15+ pra + Brandin Podziemski 1+ 3pm,3,0.6743,0.5425,1.84,1.94,1.63,-0.1148,1.002,1.50-1.65
-HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 15+ pra + Marcus Smart 1+ 3pm,3,0.6025,0.4924,2.03,2.13,1.79,-0.1173,1.005,1.65-1.85
+HOU @ GSW,Brandin Podziemski 17+ pts + Brandon Williams 15+ pra,2,0.5519,0.4213,2.37,2.49,2.31,-0.0271,1.005,2.10-2.50
+HOU @ GSW,Brandin Podziemski 22+ pr + Brandon Williams 15+ pra,2,0.528,0.4057,2.46,2.59,2.4,-0.0276,1.007,2.10-2.50
+HOU @ GSW,Georges Niang 8+ pts + Brandon Williams 15+ pra,2,0.5124,0.3962,2.52,2.65,2.45,-0.0287,1.009,2.10-2.50
+HOU @ GSW,Brandin Podziemski 17+ pts + Georges Niang 5+ pr,2,0.6073,0.4739,2.11,2.22,2.04,-0.0342,1.006,1.85-2.10
+HOU @ GSW,Brandon Williams 6+ ra + Georges Niang 5+ pr,2,0.6084,0.4751,2.11,2.21,2.03,-0.0356,1.002,1.85-2.10
+HOU @ GSW,Brandon Williams 20+ pra + Georges Niang 5+ pr,2,0.6195,0.4833,2.07,2.17,1.99,-0.0369,1.003,1.85-2.10
+HOU @ GSW,Georges Niang 10+ pr + Jabari Smith Jr. 10+ pa,2,0.6159,0.51,1.96,2.06,1.84,-0.0605,1.002,1.65-1.85
+HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 10+ pts,2,0.7215,0.6057,1.65,1.73,1.54,-0.0668,1.002,1.50-1.65
+HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 10+ pts + Georges Niang 5+ pr,3,0.679,0.5285,1.89,1.99,1.7,-0.1018,1.004,1.65-1.85
+HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 10+ pts + Brandin Podziemski 1+ 3pm,3,0.6855,0.5449,1.84,1.93,1.63,-0.1104,1.002,1.50-1.65
+HOU @ GSW,Brandon Williams 15+ pra + Reed Sheppard 10+ pr + Marcus Smart 1+ 3pm,3,0.6205,0.496,2.02,2.12,1.79,-0.111,1.004,1.65-1.85
+HOU @ GSW,Reed Sheppard 10+ pr + Brandon Williams 10+ pts + Jabari Smith Jr. 10+ pa,3,0.6823,0.5477,1.83,1.92,1.62,-0.1126,1.004,1.50-1.65
