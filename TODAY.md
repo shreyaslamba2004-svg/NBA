@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 12:43 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 12:53 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -24,12 +24,12 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant PA over 39.5 (40+) | HOU @ LAL | draftkings | 15.60 | 13.83 | 9.23 | 10.8% | 6.0% | 7.2% | +12.8% | +68.9% | 0.2% |
 | Domantas Sabonis AST over 7.5 (8+) | PHI @ SAC | draftkings | 13.40 | 11.89 | 7.94 | 12.6% | 7.0% | 8.4% | +12.7% | +68.8% | 0.3% |
 | Deni Avdija AST over 11.5 (12+) | BKN @ POR | draftkings | 28.00 | 25.32 | 17.40 | 5.8% | 3.3% | 4.0% | +10.7% | +60.9% | 0.1% |
-| Day'Ron Sharpe STL over 3.5 (4+) | BKN @ POR | draftkings | 17.00 | 15.38 | 10.61 | 9.4% | 5.5% | 6.5% | +10.5% | +60.2% | 0.2% |
 | Kevin Durant PRA over 49.5 (50+) | HOU @ LAL | draftkings | 27.00 | 24.51 | 17.04 | 5.9% | 3.5% | 4.1% | +10.1% | +58.4% | 0.1% |
 | Kevin Durant AST over 7.5 (8+) | HOU @ LAL | draftkings | 17.20 | 15.62 | 10.87 | 9.2% | 5.4% | 6.4% | +10.0% | +58.2% | 0.1% |
-| Day'Ron Sharpe STL over 2.5 (3+) | BKN @ POR | draftkings | 7.10 | 6.48 | 4.53 | 22.1% | 13.2% | 15.4% | +9.6% | +56.6% | 0.4% |
+| Day'Ron Sharpe STL over 3.5 (4+) | BKN @ POR | draftkings | 16.60 | 15.15 | 10.61 | 9.4% | 5.6% | 6.6% | +9.6% | +56.4% | 0.1% |
 | Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 10.10 | 9.29 | 6.59 | 15.2% | 9.2% | 10.8% | +8.8% | +53.2% | 0.2% |
 | Deni Avdija AST over 7.5 (8+) | BKN @ POR | draftkings | 4.36 | 4.02 | 2.86 | 34.9% | 21.4% | 24.9% | +8.5% | +52.2% | 0.6% |
+| Day'Ron Sharpe STL over 2.5 (3+) | BKN @ POR | draftkings | 6.90 | 6.36 | 4.53 | 22.1% | 13.5% | 15.7% | +8.5% | +52.2% | 0.4% |
 | Deni Avdija PA over 44.5 (45+) | BKN @ POR | draftkings | 17.20 | 16.08 | 11.74 | 8.5% | 5.4% | 6.2% | +7.0% | +46.6% | 0.1% |
 | Kevin Durant PTS over 39.5 (40+) | HOU @ LAL | draftkings | 29.00 | 27.17 | 19.99 | 5.0% | 3.2% | 3.7% | +6.7% | +45.1% | 0.1% |
 | Domantas Sabonis PA over 29.5 (30+) | PHI @ SAC | draftkings | 13.40 | 12.56 | 9.25 | 10.8% | 7.0% | 8.0% | +6.6% | +44.8% | 0.1% |
@@ -54,7 +54,6 @@ These look good but hinge on a questionable player. The model's chance is shown 
 | Bet | Game | Book | Odds | Wait for news on | Model if he sits | Model if he plays | EV now (blended odds he plays) |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | Ja Morant PR over 24.5 (25+) | BKN @ POR | draftkings | 3.53 | Branden Carlson | 46.6% | 38.6% | +5.9% |
-| LAL to win | HOU @ LAL | draftkings | 2.30 | Luka Doncic | 39.8% | 47.9% | +5.7% |
 
 ## Projections
 
@@ -66,7 +65,7 @@ Game lines below assume every questionable player sits; each game's section show
 |---|--:|--:|--:|--:|--:|--:|--:|
 | BKN @ POR | Wed 30 Dec 14:00 | 107.0–114.9 | BKN 29% | 3.48 / 1.40 | POR -7.5 | 221.5 | POR -9.5 covers 46%; o223.5 46% |
 | PHI @ SAC | Wed 30 Dec 14:00 | 111.8–110.5 | PHI 54% | 1.86 / 2.17 | SAC +1.5 | 222.5 | SAC +8.5 covers 70%; o227.5 39% |
-| HOU @ LAL | Wed 30 Dec 14:30 | 112.7–109.0 | HOU 60% | 1.66 / 2.51 | LAL +3.5 | 221.5 | LAL +3.5 covers 49%; o224.5 44% |
+| HOU @ LAL | Wed 30 Dec 14:30 | 112.7–109.0 | HOU 60% | 1.66 / 2.51 | LAL +3.5 | 221.5 | LAL +2.5 covers 46%; o225.5 42% |
 
 ### BKN @ POR
 Out: Vit Krejci (POR), Shaedon Sharpe (POR), Chris Youngblood (POR), Chaney Johnson (BKN), Drake Powell (BKN), Ben Saraf (BKN), Nolan Traore (BKN)
@@ -94,11 +93,11 @@ Out: Vit Krejci (POR), Shaedon Sharpe (POR), Chris Youngblood (POR), Chaney John
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Julius Randle | 99% | 33.3<br><sub>38,22,39,39,30</sub> | 20.9<br><sub>15,10,19,33,23</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 6.5<br><sub>8,5,14,9,7</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 4.0<br><sub>8,1,5,3,2</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.6<br><sub>2,1,0,3,3</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.1 | 0.2 | 3.0 | 31.4 |
+| Julius Randle | 99% | 33.3<br><sub>38,22,39,39,30</sub> | 20.9<br><sub>15,10,19,33,23</sub> | 20.5 · –<br><sub>o 49% · u 51%</sub> | 6.5<br><sub>8,5,14,9,7</sub> | 6.5<br><sub>o 50% · u 50%</sub> | 4.0<br><sub>8,1,5,3,2</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.6<br><sub>2,1,0,3,3</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.1 | 0.2 | 3.0 | 31.4 |
 | Trey Murphy III | 99% | 31.5<br><sub>33,-,35,35,26</sub> | 15.4<br><sub>22,-,13,27,9</sub> | 15.5 · –<br><sub>o 48% · u 52%</sub> | 4.2<br><sub>0,-,7,5,3</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 2.4<br><sub>2,-,1,3,0</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 2.1<br><sub>5,-,3,4,0</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.4 | 0.5 | 1.4 | 22.1 |
-| Mikel Brown Jr. | 99% | 28.8<br><sub>32,-,36,31,28</sub> | 15.0<br><sub>20,-,12,23,10</sub> | 17.5 · –<br><sub>o 45% · u 55%</sub> | 2.7<br><sub>8,-,1,6,2</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 3.9<br><sub>4,-,5,4,5</sub> | 4.5<br><sub>o 40% · u 60%</sub> | 2.1<br><sub>4,-,2,5,1</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.1 | 2.3 | 21.6 |
+| Mikel Brown Jr. | 99% | 28.8<br><sub>32,-,36,31,28</sub> | 15.0<br><sub>20,-,12,23,10</sub> | 17.5 · –<br><sub>o 45% · u 55%</sub> | 2.7<br><sub>8,-,1,6,2</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 3.9<br><sub>4,-,5,4,5</sub> | 4.5<br><sub>o 40% · u 60%</sub> | 2.1<br><sub>4,-,2,5,1</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.1 | 2.3 | 21.6 |
 | Day'Ron Sharpe | 99% | 26.1<br><sub>27,-,24,29,28</sub> | 10.2<br><sub>11,-,7,6,11</sub> | 9.5 · –<br><sub>o 48% · u 52%</sub> | 8.4<br><sub>6,-,7,8,8</sub> | 7.5<br><sub>o 55% · u 45%</sub> | 3.5<br><sub>2,-,2,5,6</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 0.3<br><sub>1,-,0,0,1</sub> |  | 1.6 | 1.0 | 1.5 | 22.1 |
-| Danny Wolf | 98% | 23.1<br><sub>21,25,22,29,24</sub> | 8.2<br><sub>5,8,7,0,8</sub> | 7.5 · –<br><sub>o 50% · u 50%</sub> | 5.2<br><sub>3,10,4,4,7</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 1.9<br><sub>1,3,0,2,4</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.1<br><sub>1,2,1,0,2</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 0.7 | 0.5 | 1.1 | 15.3 |
+| Danny Wolf | 98% | 23.1<br><sub>21,25,22,29,24</sub> | 8.2<br><sub>5,8,7,0,8</sub> | 7.5 · –<br><sub>o 50% · u 50%</sub> | 5.2<br><sub>3,10,4,4,7</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 1.9<br><sub>1,3,0,2,4</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.1<br><sub>1,2,1,0,2</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 0.7 | 0.5 | 1.1 | 15.3 |
 | Egor Demin | 99% | 20.1<br><sub>25,30,21,17,19</sub> | 9.2<br><sub>17,19,11,9,9</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 2.1<br><sub>6,2,2,0,2</sub> |  | 2.3<br><sub>4,2,0,2,4</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.3<br><sub>5,3,3,1,3</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.3 | 1.5 | 13.6 |
 | Noah Clowney | 99% | 16.8<br><sub>9,24,4,9,22</sub> | 5.8<br><sub>0,7,0,0,10</sub> |  | 2.7<br><sub>1,4,3,0,6</sub> |  | 0.9<br><sub>0,4,0,0,0</sub> |  | 0.7<br><sub>0,1,0,0,2</sub> |  | 0.6 | 0.5 | 0.7 | 9.4 |
 | Tyler Bilodeau | 67% | 15.5<br><sub>-,32,17,23,16</sub> | 5.4<br><sub>-,19,6,9,8</sub> |  | 2.7<br><sub>-,6,3,5,2</sub> |  | 0.8<br><sub>-,4,0,1,0</sub> |  | 0.7<br><sub>-,4,2,2,2</sub> |  | 0.4 | 0.3 | 0.7 | 8.8 |
@@ -119,11 +118,11 @@ Out: Vit Krejci (POR), Shaedon Sharpe (POR), Chris Youngblood (POR), Chaney John
 | Toumani Camara | 99% | 35.0<br><sub>39,31,41,35,37</sub> | 14.7<br><sub>23,13,25,16,24</sub> | 12.5 · –<br><sub>o 51% · u 49%</sub> | 5.3<br><sub>3,5,7,7,11</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.0<br><sub>2,1,2,2,3</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 2.6<br><sub>7,3,6,2,6</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.3 | 0.5 | 1.4 | 21.9 |
 | Ja Morant | 84% | 33.1<br><sub>39,17,-,36,39</sub> | 21.1<br><sub>31,11,-,35,12</sub> | 16.5 · –<br><sub>o 53% · u 47%</sub> | 3.7<br><sub>3,1,-,8,3</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 6.8<br><sub>7,5,-,9,6</sub> | 5.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>4,1,-,3,0</sub> | 1.5<br><sub>o 45% · u 55%</sub> | 1.2 | 0.3 | 3.0 | 31.5 |
 | Jrue Holiday | 86% | 30.4<br><sub>34,28,36,29,29</sub> | 13.7<br><sub>9,14,15,13,15</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.0<br><sub>9,3,2,4,2</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 4.9<br><sub>6,6,5,4,4</sub> | 3.5<br><sub>o 60% · u 40%</sub> | 2.1<br><sub>1,3,2,2,3</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.4 | 0.2 | 2.2 | 22.7 |
-| Donovan Clingan | 99% | 26.3<br><sub>31,21,31,24,18</sub> | 11.0<br><sub>4,13,9,22,10</sub> | 9.5 · –<br><sub>o 53% · u 47%</sub> | 10.2<br><sub>10,8,6,14,10</sub> | 10.5<br><sub>o 45% · u 55%</sub> | 1.7<br><sub>1,0,1,1,0</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.6<br><sub>0,0,1,0,1</sub> | 0.5<br><sub>o 52% · u 48%</sub> | 0.7 | 1.9 | 1.1 | 22.9 |
+| Donovan Clingan | 99% | 26.3<br><sub>31,21,31,24,18</sub> | 11.0<br><sub>4,13,9,22,10</sub> | 10.5 · –<br><sub>o 46% · u 54%</sub> | 10.2<br><sub>10,8,6,14,10</sub> | 10.5<br><sub>o 45% · u 55%</sub> | 1.7<br><sub>1,0,1,1,0</sub> | 1.5<br><sub>o 54% · u 46%</sub> | 0.6<br><sub>0,0,1,0,1</sub> | 0.5<br><sub>o 52% · u 48%</sub> | 0.7 | 1.9 | 1.1 | 22.9 |
 | Damian Lillard | 38% | 25.9<br><sub>-,-,-,-,-</sub> | 16.9<br><sub>-,-,-,-,-</sub> | 17.5 · –<br><sub>o 48% · u 52%</sub> | 2.9<br><sub>-,-,-,-,-</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 4.1<br><sub>-,-,-,-,-</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>-,-,-,-,-</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 0.8 | 0.2 | 1.8 | 23.9 |
 | Scoot Henderson | 99% | 25.6<br><sub>29,32,37,25,18</sub> | 11.7<br><sub>18,11,7,9,14</sub> |  | 2.6<br><sub>3,3,4,3,1</sub> |  | 2.5<br><sub>3,0,4,0,1</sub> |  | 1.6<br><sub>2,3,1,2,2</sub> |  | 0.9 | 0.2 | 1.6 | 16.8 |
 | Sidy Cissoko | 99% | 21.1<br><sub>14,24,27,12,22</sub> | 5.5<br><sub>2,1,11,0,2</sub> |  | 2.7<br><sub>2,1,1,2,2</sub> |  | 1.4<br><sub>1,2,2,1,2</sub> |  | 0.7<br><sub>0,0,3,0,0</sub> |  | 0.8 | 0.4 | 0.7 | 9.6 |
-| Robert Williams III | 72% | 15.1<br><sub>21,9,19,17,-</sub> | 5.1<br><sub>10,4,3,6,-</sub> | 5.5 · –<br><sub>o 46% · u 54%</sub> | 6.2<br><sub>10,3,8,10,-</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 0.8<br><sub>2,0,0,1,-</sub> |  | 0.0<br><sub>0,0,0,0,-</sub> |  | 0.5 | 1.1 | 0.7 | 12.1 |
+| Robert Williams III | 72% | 15.1<br><sub>21,9,19,17,-</sub> | 5.1<br><sub>10,4,3,6,-</sub> | 5.5 · –<br><sub>o 47% · u 53%</sub> | 6.2<br><sub>10,3,8,10,-</sub> | 6.5<br><sub>o 46% · u 54%</sub> | 0.8<br><sub>2,0,0,1,-</sub> |  | 0.0<br><sub>0,0,0,0,-</sub> |  | 0.5 | 1.1 | 0.7 | 12.1 |
 | Gary Trent Jr. | 67% | 14.7<br><sub>-,-,-,11,16</sub> | 6.0<br><sub>-,-,-,0,3</sub> |  | 1.1<br><sub>-,-,-,2,1</sub> |  | 0.7<br><sub>-,-,-,0,1</sub> |  | 0.9<br><sub>-,-,-,0,1</sub> |  | 0.6 | 0.1 | 0.5 | 7.7 |
 | Micah Potter | 64% | 9.4<br><sub>-,6,15,-,10</sub> | 3.8<br><sub>-,4,7,-,2</sub> |  | 2.6<br><sub>-,2,3,-,4</sub> |  | 0.5<br><sub>-,0,0,-,1</sub> |  | 0.3<br><sub>-,0,2,-,0</sub> |  | 0.2 | 0.2 | 0.4 | 6.9 |
 | Yang Hansen | 63% | 6.4<br><sub>-,6,-,3,7</sub> | 2.2<br><sub>-,4,-,0,2</sub> |  | 1.5<br><sub>-,2,-,0,1</sub> |  | 0.5<br><sub>-,2,-,1,0</sub> |  | 0.1<br><sub>-,0,-,0,0</sub> |  | 0.1 | 0.2 | 0.4 | 4.3 |
@@ -263,10 +262,10 @@ Out: Leaky Black (SAC), Jonathan Mogbo (SAC), Keegan Murray (SAC), Ben Simmons (
 ### HOU @ LAL
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 112.7–109.0 | HOU 60% | 1.66 / 2.51 | LAL +3.5 | 221.5 | LAL +3.5 covers 49%; o224.5 44% |
-| Expected (weighted by chance each plays) | 112.3–110.6 | HOU 55% | 1.82 / 2.21 | LAL +2.5 | 222.5 | LAL +3.5 covers 55%; o224.5 46% |
-| if Tari Eason plays | 112.6–109.2 | HOU 60% | 1.67 / 2.48 | LAL +3.5 | 221.5 | LAL +3.5 covers 49%; o224.5 44% |
-| if Luka Doncic plays | 111.9–111.2 | HOU 52% | 1.92 / 2.09 | LAL +1.5 | 223.5 | LAL +3.5 covers 57%; o224.5 47% |
+| Confirmed players only | 112.7–109.0 | HOU 60% | 1.66 / 2.51 | LAL +3.5 | 221.5 | LAL +2.5 covers 46%; o225.5 42% |
+| Expected (weighted by chance each plays) | 112.3–110.6 | HOU 55% | 1.82 / 2.21 | LAL +2.5 | 222.5 | LAL +2.5 covers 51%; o225.5 44% |
+| if Tari Eason plays | 112.6–109.2 | HOU 60% | 1.67 / 2.48 | LAL +3.5 | 221.5 | LAL +2.5 covers 46%; o225.5 42% |
+| if Luka Doncic plays | 111.9–111.2 | HOU 52% | 1.92 / 2.09 | LAL +1.5 | 223.5 | LAL +2.5 covers 54%; o225.5 44% |
 
 **Questionable players: chance to play, and their projection if they do**
 
