@@ -48,9 +48,9 @@ game_id,player_id,market,book,line
 401910219,1629029.0,prop_pra,draftkings,45.5
 401910219,1631095.0,prop_pra,draftkings,21.5
 401910219,1630578.0,prop_pra,draftkings,38.5
-401910219,1631222.0,prop_pr,draftkings,10.5
-401910219,203935.0,prop_pa,draftkings,10.5
 401910219,201142.0,prop_pra,draftkings,29.5
+401910219,203935.0,prop_pa,draftkings,10.5
+401910219,1631222.0,prop_pr,draftkings,10.5
 401910219,1627832.0,prop_pra,draftkings,19.5
 401910219,1630559.0,prop_pra,draftkings,33.5
 401910219,1631222.0,prop_pa,draftkings,8.5
@@ -69,8 +69,8 @@ game_id,player_id,market,book,line
 401910219,1631222.0,prop_ra,draftkings,5.5
 401910219,1630578.0,prop_ra,draftkings,15.5
 401910219,1631095.0,prop_pa,draftkings,15.5
-401910219,1641708.0,prop_blk,draftkings,0.5
 401910219,201142.0,prop_reb,draftkings,4.5
+401910219,1641708.0,prop_blk,draftkings,0.5
 401910219,1642263.0,prop_pa,draftkings,10.5
 401910219,1641708.0,prop_reb,draftkings,6.5
 401910219,1629680.0,prop_stl,draftkings,1.5
@@ -91,8 +91,8 @@ game_id,player_id,market,book,line
 401910219,1641708.0,prop_ra,draftkings,10.5
 401910219,201142.0,prop_stocks,draftkings,1.5
 401910219,1630559.0,prop_ra,draftkings,9.5
-401910219,1630578.0,prop_ast,draftkings,6.5
 401910219,1631095.0,prop_ast,draftkings,1.5
+401910219,1630578.0,prop_ast,draftkings,6.5
 401910219,1631095.0,prop_reb,draftkings,5.5
 401910219,201142.0,prop_stl,draftkings,0.5
 401910219,1630559.0,prop_fg3m,draftkings,2.5
@@ -105,8 +105,8 @@ game_id,player_id,market,book,line
 401910219,1631222.0,prop_fg3m,draftkings,0.5
 401910219,1627832.0,prop_ast,draftkings,4.5
 401910219,1631222.0,prop_reb,draftkings,3.5
-401910219,1629029.0,prop_fg3m,draftkings,3.5
 401910219,1630559.0,prop_ast,draftkings,4.5
+401910219,1629029.0,prop_fg3m,draftkings,3.5
 401910219,1641708.0,prop_fg3m,draftkings,0.5
 401910219,1642263.0,prop_fg3m,draftkings,1.5
 401910219,1629656.0,prop_fg3m,draftkings,1.5
