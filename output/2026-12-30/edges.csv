@@ -1,8 +1,11 @@
 game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
-401910221,WAS @ TOR,prop_pts,over,RJ Barrett,1629628.0,39.5,draftkings,1980.0,20.8,0.0674,14.84,0.0449,0.0449,0.0224,,0.4012,0.0507,0.054,0.0007,False,True,False,,,
-401910221,WAS @ TOR,prop_pts,over,RJ Barrett,1629628.0,34.5,draftkings,840.0,9.4,0.1371,7.3,0.0994,0.0994,0.0376,,0.2883,0.1091,0.0251,0.0007,False,True,False,Immanuel Quickley,0.1711,0.1128
+401910221,WAS @ TOR,prop_pts,over,RJ Barrett,1629628.0,39.5,draftkings,1960.0,20.6,0.0674,14.84,0.0454,0.0454,0.022,,0.3877,0.051,0.0506,0.0006,False,True,False,,,
+401910221,WAS @ TOR,prop_pts,over,RJ Barrett,1629628.0,34.5,draftkings,860.0,9.6,0.1371,7.3,0.0974,0.0974,0.0397,,0.3157,0.1075,0.0322,0.0009,False,True,False,Immanuel Quickley,0.1711,0.1128
+401910222,BOS @ CHI,prop_pts,under,Neemias Queta,1629674.0,12.5,draftkings,-113.0,1.88,0.6648,1.5,0.5,0.5,0.1648,6.1,0.2531,0.5422,0.022,0.0062,True,True,True,,,
 401910224,NYK @ UTA,prop_pr,under,Karl-Anthony Towns,1626157.0,34.5,draftkings,-111.0,1.9,0.6576,1.52,0.4917,0.4917,0.1659,,0.25,0.5341,0.0153,0.0043,True,True,True,,,
 401910224,NYK @ UTA,prop_pra,under,Karl-Anthony Towns,1626157.0,38.5,draftkings,-109.0,1.92,0.6486,1.54,0.4874,0.4874,0.1612,,0.2437,0.5287,0.0137,0.0037,True,True,True,,,
+401910223,PHI @ PHX,prop_fg3m,under,Collin Gillespie,1631221.0,2.5,draftkings,-129.0,1.78,0.6932,1.44,0.5273,0.5273,0.1659,6.83,0.2306,0.5698,0.0115,0.0037,True,True,True,,,
 401910224,NYK @ UTA,prop_pts,under,Karl-Anthony Towns,1626157.0,21.5,draftkings,-114.0,1.88,0.6568,1.52,0.4979,0.4979,0.159,,0.233,0.5386,0.011,0.0031,True,True,True,,,
 401910224,NYK @ UTA,prop_ast,over,Mikal Bridges,1628969.0,5.5,draftkings,670.0,7.7,0.1569,6.37,0.1214,0.1214,0.0355,,0.2082,0.1305,0.0046,0.0002,False,True,False,,,
 401910224,NYK @ UTA,prop_pa,under,Karl-Anthony Towns,1626157.0,25.5,draftkings,-115.0,1.87,0.6442,1.55,0.4999,0.4999,0.1444,,0.2045,0.5368,0.0037,0.0011,False,True,True,,,
+401910222,BOS @ CHI,prop_fg3m,under,Paul George,202331.0,2.5,draftkings,125.0,2.25,0.5287,1.89,0.4165,0.4165,0.1122,6.71,0.1897,0.4452,0.0018,0.0004,False,True,True,,,
