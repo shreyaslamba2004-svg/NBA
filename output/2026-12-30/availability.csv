@@ -198,7 +198,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910225,HOU,904683860,Quadir Copeland,,,1.0,,,
 401910225,HOU,1642384,Isaiah Crawford,,,1.0,,,
 401910225,HOU,201142,Kevin Durant,,,1.0,,,
-401910225,HOU,1631106,Tari Eason,Out,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",0.0,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",,
+401910225,HOU,1631106,Tari Eason,Day-To-Day,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",0.7,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",,
 401910225,HOU,1641763,Julian Phillips,,,1.0,,,
 401910225,HOU,1630578,Alperen Sengun,,,1.0,,,
 401910225,HOU,1642263,Reed Sheppard,,,1.0,,,
