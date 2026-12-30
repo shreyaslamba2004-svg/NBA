@@ -1,28 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BKN @ POR,Mikel Brown Jr. pa under 21.5 + POR win,2,0.4942,0.4292,2.33,2.45,2.44,0.0475,1.05,2.10-2.50
-BKN @ POR,Mikel Brown Jr. pts under 17.5 + POR win,2,0.5,0.4308,2.32,2.44,2.43,0.0473,1.046,2.10-2.50
-BKN @ POR,Mikel Brown Jr. pra under 24.5 + POR win,2,0.4937,0.4389,2.28,2.39,2.36,0.0348,1.049,2.10-2.50
+BKN @ POR,Mikel Brown Jr. pts under 17.5 + POR win,2,0.5,0.4272,2.34,2.46,2.46,0.0514,1.046,2.10-2.50
+BKN @ POR,Mikel Brown Jr. pra under 24.5 + POR win,2,0.4937,0.4298,2.33,2.44,2.43,0.0448,1.049,2.10-2.50
+BKN @ POR,Mikel Brown Jr. pr under 20.5 + POR win,2,0.4984,0.4416,2.26,2.38,2.33,0.0299,1.042,2.10-2.50
 BKN @ POR,Mikel Brown Jr. 3pm under 2.5 + Toumani Camara 10+ pra,2,0.6348,0.4743,2.11,2.21,2.07,-0.0197,1.0,1.85-2.10
 BKN @ POR,Mikel Brown Jr. 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.6152,0.4686,2.13,2.24,2.08,-0.0252,1.001,1.85-2.10
-BKN @ POR,Mikel Brown Jr. 3pm under 2.5 + Donovan Clingan 5+ pa,2,0.6186,0.4728,2.12,2.22,2.05,-0.0288,0.999,1.85-2.10
+BKN @ POR,Mikel Brown Jr. pa under 21.5 + Day'Ron Sharpe 10+ pr,2,0.6201,0.4682,2.14,2.24,2.08,-0.0266,0.996,1.85-2.10
 BKN @ POR,POR win + Toumani Camara 10+ pa,2,0.6145,0.604,1.66,1.74,1.6,-0.0353,1.02,1.50-1.65
 BKN @ POR,POR win + Toumani Camara 15+ pra,2,0.5913,0.5843,1.71,1.8,1.65,-0.036,1.021,1.50-1.65
-BKN @ POR,Danny Wolf 3pm under 1.5 + Donovan Clingan 5+ pa,2,0.6596,0.521,1.92,2.02,1.84,-0.0421,1.0,1.65-1.85
 BKN @ POR,POR win + Deni Avdija 4+ ast,2,0.6134,0.6047,1.65,1.74,1.58,-0.0447,1.011,1.50-1.65
-BKN @ POR,Day'Ron Sharpe 1+ stl + Deni Avdija 4+ ast,2,0.6591,0.542,1.85,1.94,1.75,-0.0539,1.001,1.65-1.85
-BKN @ POR,Day'Ron Sharpe 1+ stl + Toumani Camara 15+ pra,2,0.6294,0.5189,1.93,2.02,1.82,-0.0542,1.002,1.65-1.85
-PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5126,0.3999,2.5,2.63,2.42,-0.0305,1.009,2.10-2.50
-PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5542,0.4346,2.3,2.42,2.23,-0.0318,1.008,2.10-2.50
+BKN @ POR,Danny Wolf 3pm under 1.5 + Trey Murphy III 10+ pr,2,0.649,0.5156,1.94,2.04,1.85,-0.0476,0.996,1.65-1.85
+BKN @ POR,Trey Murphy III 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.5879,0.5032,1.99,2.09,1.84,-0.0755,1.0,1.65-1.85
+BKN @ POR,POR win + Toumani Camara 10+ pa + Deni Avdija 4+ reb,3,0.5595,0.5285,1.89,1.99,1.73,-0.0879,1.017,1.65-1.85
+PHI @ SAC,Darius Acuff Jr. 11+ ra + De'Andre Hunter 15+ pra,2,0.5126,0.3969,2.52,2.65,2.45,-0.0277,1.009,2.10-2.50
+PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 15+ pra,2,0.5542,0.4314,2.32,2.43,2.25,-0.029,1.008,2.10-2.50
 PHI @ SAC,Darius Acuff Jr. 11+ ra + Precious Achiuwa 15+ pra,2,0.4998,0.3953,2.53,2.66,2.45,-0.0333,1.011,2.10-2.50
-PHI @ SAC,De'Andre Hunter 2+ ast + Precious Achiuwa 15+ pra,2,0.5641,0.459,2.18,2.29,2.07,-0.0478,1.007,1.85-2.10
-PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 1+ 3pm,2,0.5597,0.455,2.2,2.31,2.09,-0.049,1.006,1.85-2.10
-PHI @ SAC,Zach LaVine 6+ ra + Domantas Sabonis 10+ pa,2,0.6052,0.4925,2.03,2.13,1.93,-0.0492,1.004,1.85-2.10
-PHI @ SAC,PHI win + Tyrese Maxey 4+ ast,2,0.5171,0.5818,1.72,1.8,1.62,-0.0551,1.018,1.50-1.65
-PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 1+ 3pm,2,0.6255,0.5221,1.92,2.01,1.8,-0.0609,1.003,1.65-1.85
-PHI @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 10+ pa,2,0.6318,0.526,1.9,2.0,1.78,-0.0623,1.0,1.65-1.85
-PHI @ SAC,PHI win + De'Andre Hunter 15+ pra,2,0.5233,0.5753,1.74,1.83,1.6,-0.0813,0.981,1.50-1.65
-PHI @ SAC,PHI win + De'Andre Hunter 1+ 3pm,2,0.5277,0.5958,1.68,1.76,1.54,-0.0818,0.991,1.50-1.65
-PHI @ SAC,PHI win + Tyrese Maxey 4+ ast + Precious Achiuwa 4+ reb,3,0.4677,0.5002,2.0,2.1,1.8,-0.0992,1.02,1.65-1.85
+PHI @ SAC,Zach LaVine 6+ ra + De'Andre Hunter 10+ pr,2,0.612,0.4876,2.05,2.15,1.96,-0.0424,1.003,1.85-2.10
+PHI @ SAC,Domantas Sabonis 4+ ast + De'Andre Hunter 10+ pr,2,0.6202,0.4987,2.01,2.11,1.91,-0.0476,1.003,1.85-2.10
+PHI @ SAC,De'Andre Hunter 2+ ast + Precious Achiuwa 15+ pra,2,0.5641,0.4585,2.18,2.29,2.07,-0.0487,1.007,1.85-2.10
+PHI @ SAC,PHI win + Tyrese Maxey 4+ ast,2,0.5171,0.5807,1.72,1.81,1.63,-0.0545,1.018,1.50-1.65
+PHI @ SAC,De'Andre Hunter 2+ ast + Zach LaVine 15+ pra,2,0.6149,0.5111,1.96,2.05,1.84,-0.0587,1.005,1.65-1.85
+PHI @ SAC,De'Andre Hunter 2+ ast + Domantas Sabonis 10+ pa,2,0.6318,0.5255,1.9,2.0,1.78,-0.0632,1.0,1.65-1.85
+PHI @ SAC,Darius Acuff Jr. 3+ reb + De'Andre Hunter 10+ pr,2,0.6522,0.5501,1.82,1.91,1.7,-0.0651,1.001,1.65-1.85
+PHI @ SAC,PHI win + De'Andre Hunter 15+ pra,2,0.5233,0.571,1.75,1.84,1.61,-0.0787,0.981,1.50-1.65
+PHI @ SAC,Precious Achiuwa 15+ pra + Tyrese Maxey 4+ ast,2,0.681,0.5959,1.68,1.76,1.54,-0.0816,1.002,1.50-1.65
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Marcus Smart 3pm under 1.5,2,0.5717,0.4173,2.4,2.52,2.37,-0.0121,1.001,2.10-2.50
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 4+ reb,2,0.5308,0.3973,2.52,2.64,2.44,-0.0295,0.993,2.10-2.50
 HOU @ LAL,HOU win + Jabari Smith Jr. 15+ pra,2,0.4668,0.4461,2.24,2.35,2.17,-0.0321,1.03,2.10-2.50
