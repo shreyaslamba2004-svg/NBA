@@ -11,18 +11,18 @@ NOP @ DET,Derik Queen 6+ reb + Ausar Thompson 4+ reb,2,0.7059,0.5422,1.84,1.94,1
 NOP @ DET,DET win + Derik Queen 4+ reb,2,0.7164,0.6153,1.63,1.71,1.54,-0.0497,0.997,1.50-1.65
 NOP @ DET,DET win + Daniss Jenkins 10+ pts,2,0.653,0.5981,1.67,1.76,1.58,-0.054,1.018,1.50-1.65
 NOP @ DET,DET win + Duncan Robinson 10+ pts,2,0.6311,0.5775,1.73,1.82,1.64,-0.0555,1.016,1.50-1.65
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.6115,0.4387,2.28,2.39,2.29,0.0035,1.003,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 20+ pa,2,0.6165,0.4451,2.25,2.36,2.25,0.0008,1.003,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Bilal Coulibaly 5+ pa,2,0.6302,0.4568,2.19,2.3,2.19,0.0,1.004,2.10-2.50
-WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 6+ ast,2,0.6655,0.4932,2.03,2.13,1.99,-0.0165,1.0,1.85-2.10
-WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 10+ pa,2,0.6703,0.4931,2.03,2.13,1.99,-0.0167,0.997,1.85-2.10
-WAS @ TOR,Jamal Shead ast under 8.5 + Alex Sarr 10+ pa,2,0.6426,0.4716,2.12,2.23,2.08,-0.0175,0.996,1.85-2.10
-WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 10+ pts,2,0.6999,0.5313,1.88,1.98,1.84,-0.0251,1.0,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Alex Sarr 10+ pa,2,0.713,0.5431,1.84,1.93,1.78,-0.0329,0.997,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Trae Young 20+ pa,2,0.7131,0.5506,1.82,1.91,1.75,-0.0361,0.999,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Trae Young 10+ pts,2,0.7444,0.5851,1.71,1.79,1.64,-0.0413,1.001,1.50-1.65
-WAS @ TOR,Alex Sarr 1+ 3pm + AJ Dybantsa 25+ pra,2,0.6723,0.5914,1.69,1.78,1.55,-0.0821,1.003,1.50-1.65
-WAS @ TOR,Bilal Coulibaly 10+ pra + AJ Dybantsa 25+ pra,2,0.6593,0.5936,1.68,1.77,1.54,-0.0841,1.01,1.50-1.65
+WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 10+ pa,2,0.6542,0.4389,2.28,2.39,2.36,0.0341,0.999,2.10-2.50
+WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 1+ 3pm,2,0.6646,0.4564,2.19,2.3,2.25,0.0273,1.002,2.10-2.50
+WAS @ TOR,Jamal Shead ra under 11.5 + Bilal Coulibaly 5+ pa,2,0.6667,0.4555,2.2,2.31,2.26,0.027,0.999,2.10-2.50
+WAS @ TOR,Jamal Shead ast under 9.5 + Alex Sarr 10+ pa,2,0.7087,0.5044,1.98,2.08,1.98,-0.0002,0.999,1.85-2.10
+WAS @ TOR,Jamal Shead pra under 23.5 + Alex Sarr 10+ pa,2,0.6757,0.482,2.07,2.18,2.07,-0.0029,0.997,1.85-2.10
+WAS @ TOR,Jamal Shead ast under 9.5 + Bilal Coulibaly 5+ pa,2,0.7241,0.5247,1.91,2.0,1.9,-0.0045,1.001,1.85-2.10
+WAS @ TOR,Jamal Shead 3pm under 1.5 + Alex Sarr 10+ pa,2,0.695,0.5466,1.83,1.92,1.75,-0.0446,0.999,1.65-1.85
+WAS @ TOR,Jamal Shead 3pm under 1.5 + Bilal Coulibaly 5+ pa,2,0.7079,0.5669,1.76,1.85,1.67,-0.0517,0.999,1.65-1.85
+WAS @ TOR,Jamal Shead 3pm under 1.5 + Jakob Poeltl 15+ pr,2,0.6583,0.5272,1.9,1.99,1.8,-0.0519,0.998,1.65-1.85
+WAS @ TOR,Trae Young 25+ pra + Alex Sarr 10+ pa + Jakob Poeltl 10+ pa,3,0.6725,0.5429,1.84,1.93,1.64,-0.1124,1.006,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Jakob Poeltl 15+ pr + Bilal Coulibaly 5+ pa,3,0.6752,0.5541,1.8,1.9,1.59,-0.1191,1.005,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 20+ pra + Bilal Coulibaly 10+ pra,3,0.666,0.5574,1.79,1.88,1.57,-0.1223,1.009,1.50-1.65
 BOS @ CHI,Caleb Wilson pts under 11.5 + BOS win,2,0.4353,0.423,2.36,2.48,2.36,-0.0031,1.04,2.10-2.50
 BOS @ CHI,Norman Powell pra under 23.5 + BOS win,2,0.4266,0.4303,2.32,2.44,2.31,-0.0047,1.054,2.10-2.50
 BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4593,0.4467,2.24,2.35,2.22,-0.0061,1.037,2.10-2.50
