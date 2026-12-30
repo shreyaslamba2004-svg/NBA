@@ -1,0 +1,10 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+NOP @ DET,DET win + game under 220.5,2,0.3409,0.3746,2.67,2.8,2.47,-0.0748,1.009,2.10-2.50
+NOP @ DET,DET win + game over 220.5,2,0.4056,0.3815,2.62,2.75,2.39,-0.0898,0.993,2.10-2.50
+WAS @ TOR,TOR win + game over 220.5,2,0.3488,0.3805,2.63,2.76,2.44,-0.0712,1.012,2.10-2.50
+BOS @ CHI,BOS win + game over 225.5,2,0.4108,0.4165,2.4,2.52,2.21,-0.0798,1.003,2.10-2.50
+BOS @ CHI,BOS win + game under 225.5,2,0.2821,0.4027,2.48,2.61,2.27,-0.087,0.995,2.10-2.50
+NYK @ UTA,Karl-Anthony Towns pra under 38.5 + Josh Hart 10+ pa,2,0.5237,0.4023,2.49,2.61,2.38,-0.0428,0.99,2.10-2.50
+NYK @ UTA,Karl-Anthony Towns pts under 21.5 + Josh Hart 10+ pa,2,0.5295,0.4055,2.47,2.59,2.36,-0.043,0.988,2.10-2.50
+NYK @ UTA,OG Anunoby pra under 23.5 + Josh Hart 10+ pa,2,0.5132,0.4029,2.48,2.61,2.37,-0.0453,0.997,2.10-2.50
+NYK @ UTA,OG Anunoby 3pm under 2.5 + Josh Hart 10+ pa,2,0.5549,0.4498,2.22,2.33,2.09,-0.0602,0.995,1.85-2.10
