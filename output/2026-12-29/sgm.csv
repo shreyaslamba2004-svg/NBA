@@ -11,27 +11,26 @@ BKN @ POR,POR win + Deni Avdija 4+ ast,2,0.5989,0.6004,1.67,1.75,1.58,-0.0492,1.
 BKN @ POR,POR win + Deni Avdija 4+ ast + Ja Morant 4+ ast,3,0.5242,0.4975,2.01,2.11,1.85,-0.0802,1.027,1.65-1.85
 BKN @ POR,POR win + Ja Morant 15+ pr + Toumani Camara 10+ pra,3,0.5596,0.55,1.82,1.91,1.65,-0.0905,1.029,1.65-1.85
 BKN @ POR,POR win + Ja Morant 15+ pr + Day'Ron Sharpe 10+ pr,3,0.542,0.5286,1.89,1.99,1.71,-0.0962,1.02,1.65-1.85
-PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 15+ pra,2,0.5589,0.426,2.35,2.46,2.46,0.0484,0.995,2.10-2.50
+PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 15+ pra,2,0.5589,0.4256,2.35,2.47,2.46,0.0489,0.995,2.10-2.50
 PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 10+ pr,2,0.6286,0.4891,2.04,2.15,2.14,0.0455,1.0,2.10-2.50
-PHI @ SAC,Tyrese Maxey pts under 27.5 + Precious Achiuwa 15+ pra,2,0.5474,0.4218,2.37,2.49,2.47,0.042,0.993,2.10-2.50
-PHI @ SAC,Anfernee Simons pts under 10.5 + De'Andre Hunter 10+ pra + Precious Achiuwa 10+ pra,3,0.6243,0.4673,2.14,2.25,2.09,-0.0243,1.0,1.85-2.10
-PHI @ SAC,LeBron James pts under 19.5 + De'Andre Hunter 10+ pr,2,0.5571,0.4721,2.12,2.22,2.05,-0.0315,1.0,1.85-2.10
-PHI @ SAC,LeBron James pts under 19.5 + Domantas Sabonis 20+ pra,2,0.5398,0.4616,2.17,2.27,2.09,-0.0366,0.998,1.85-2.10
-PHI @ SAC,De'Andre Hunter 15+ pra + Precious Achiuwa 15+ pra,2,0.711,0.6012,1.66,1.75,1.55,-0.0679,1.004,1.50-1.65
-PHI @ SAC,De'Andre Hunter 15+ pra + Domantas Sabonis 20+ pr,2,0.7064,0.6072,1.65,1.73,1.53,-0.0724,1.005,1.50-1.65
-PHI @ SAC,Precious Achiuwa 15+ pra + Domantas Sabonis 20+ pr,2,0.6935,0.6025,1.66,1.74,1.53,-0.076,1.005,1.50-1.65
-PHI @ SAC,De'Andre Hunter 15+ pra + Precious Achiuwa 15+ pra + Zach LaVine 15+ pra,3,0.6546,0.52,1.92,2.02,1.72,-0.1052,1.009,1.65-1.85
-PHI @ SAC,De'Andre Hunter 15+ pra + Precious Achiuwa 15+ pra + Domantas Sabonis 20+ pra,3,0.6594,0.5253,1.9,2.0,1.7,-0.1058,1.009,1.65-1.85
-PHI @ SAC,De'Andre Hunter 15+ pra + Zach LaVine 15+ pra + Domantas Sabonis 20+ pr,3,0.6512,0.5259,1.9,2.0,1.7,-0.1083,1.011,1.65-1.85
-HOU @ LAL,HOU win + Kevin Durant 20+ pra,2,0.5084,0.4791,2.09,2.19,2.08,-0.0021,1.023,1.85-2.10
-HOU @ LAL,HOU win + Kevin Durant 15+ pa,2,0.5184,0.4922,2.03,2.13,2.02,-0.008,1.02,1.85-2.10
-HOU @ LAL,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.4758,0.4507,2.22,2.33,2.2,-0.0106,1.016,2.10-2.50
-HOU @ LAL,Kevin Durant 8+ ra + Quentin Grimes 1+ 3pm,2,0.5725,0.4251,2.35,2.47,2.31,-0.018,1.002,2.10-2.50
-HOU @ LAL,HOU win + Jabari Smith Jr. 10+ pr,2,0.5246,0.4959,2.02,2.12,1.98,-0.0184,1.008,1.85-2.10
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Marcus Smart 3pm under 1.5,2,0.5717,0.4231,2.36,2.48,2.32,-0.0184,1.001,2.10-2.50
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.6952,0.5592,1.79,1.88,1.7,-0.0513,0.999,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 10+ pa,2,0.7317,0.5927,1.69,1.77,1.6,-0.0518,1.001,1.50-1.65
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 4+ reb,2,0.6911,0.5591,1.79,1.88,1.69,-0.0528,0.999,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.655,0.5295,1.89,1.98,1.79,-0.0533,0.999,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 15+ pa,2,0.7113,0.5764,1.73,1.82,1.64,-0.0538,0.999,1.50-1.65
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pr,2,0.7269,0.5864,1.71,1.79,1.61,-0.0546,0.997,1.50-1.65
+PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 1+ 3pm,2,0.5642,0.4441,2.25,2.36,2.34,0.0399,0.999,2.10-2.50
+PHI @ SAC,Tyrese Maxey pts under 27.5 + Domantas Sabonis 15+ pr,2,0.6292,0.4987,2.01,2.11,2.08,0.037,0.999,1.85-2.10
+PHI @ SAC,Anfernee Simons pts under 10.5 + Domantas Sabonis 15+ pr,2,0.6259,0.4978,2.01,2.11,2.05,0.0205,0.999,1.85-2.10
+PHI @ SAC,Anfernee Simons pts under 10.5 + Domantas Sabonis 10+ pa,2,0.6169,0.4919,2.03,2.13,2.07,0.0203,0.999,1.85-2.10
+PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.8098,0.5787,1.73,1.81,1.73,0.0008,1.0,1.65-1.85
+PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + Zach LaVine 15+ pra,2,0.7812,0.5612,1.78,1.87,1.78,-0.0007,1.0,1.65-1.85
+PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + Domantas Sabonis 20+ pra,2,0.7853,0.5663,1.77,1.85,1.76,-0.0037,0.999,1.65-1.85
+PHI @ SAC,De'Andre Hunter 15+ pra + Domantas Sabonis 20+ pr,2,0.7064,0.6052,1.65,1.73,1.53,-0.0712,1.005,1.50-1.65
+PHI @ SAC,De'Andre Hunter 15+ pra + Zach LaVine 15+ pr,2,0.7176,0.6185,1.62,1.7,1.5,-0.0719,1.007,1.50-1.65
+PHI @ SAC,De'Andre Hunter 15+ pra + Domantas Sabonis 20+ pra + Zach LaVine 15+ pr,3,0.6655,0.5404,1.85,1.94,1.65,-0.1096,1.012,1.50-1.65
+HOU @ LAL,HOU win + Kevin Durant 20+ pa,2,0.4375,0.4251,2.35,2.47,2.42,0.0302,1.048,2.10-2.50
+HOU @ LAL,HOU win + Jabari Smith Jr. 15+ pr,2,0.4316,0.4237,2.36,2.48,2.39,0.0115,1.033,2.10-2.50
+HOU @ LAL,HOU win + Jabari Smith Jr. 10+ pa,2,0.4535,0.4485,2.23,2.34,2.25,0.0078,1.032,2.10-2.50
+HOU @ LAL,HOU win + Kevin Durant 20+ pra,2,0.4865,0.4783,2.09,2.2,2.08,-0.0038,1.018,1.85-2.10
+HOU @ LAL,HOU win + Amen Thompson 10+ pa,2,0.5036,0.5012,2.0,2.1,1.96,-0.0156,1.01,1.85-2.10
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pa,2,0.6621,0.4949,2.02,2.12,1.97,-0.0232,0.997,1.85-2.10
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pr,2,0.7978,0.6049,1.65,1.74,1.61,-0.0248,1.0,1.50-1.65
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.7598,0.5746,1.74,1.83,1.7,-0.0253,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.7191,0.5444,1.84,1.93,1.79,-0.0265,0.998,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pa,2,0.6985,0.5313,1.88,1.98,1.83,-0.0276,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 10+ pa,2,0.793,0.6071,1.65,1.73,1.6,-0.0287,1.0,1.50-1.65
