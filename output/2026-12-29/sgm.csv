@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ LAL,Walker Kessler pts under 10.5 + Kevin Durant 20+ pra,2,0.5666,0.4617,2.17,2.27,2.17,0.0029,0.999,2.10-2.50
-HOU @ LAL,Walker Kessler pts under 10.5 + Kevin Durant 15+ pa,2,0.5818,0.4763,2.1,2.2,2.11,0.0027,1.0,2.10-2.50
-HOU @ LAL,Walker Kessler pts under 10.5 + Jabari Smith Jr. 10+ pr,2,0.5942,0.4858,2.06,2.16,2.06,0.0019,0.999,1.85-2.10
-HOU @ LAL,Walker Kessler pts under 10.5 + Amen Thompson 10+ pa,2,0.5921,0.4877,2.05,2.15,2.05,0.001,1.001,1.85-2.10
-HOU @ LAL,Walker Kessler pts under 10.5 + Jabari Smith Jr. 4+ reb,2,0.5222,0.4297,2.33,2.44,2.33,0.0003,1.0,2.10-2.50
-HOU @ LAL,Quentin Grimes 10+ pts + Amen Thompson 10+ pa,2,0.593,0.4887,2.05,2.15,2.0,-0.0207,0.998,1.85-2.10
+HOU @ LAL,Walker Kessler pts under 10.5 + Kevin Durant 20+ pra,2,0.5666,0.4632,2.16,2.27,2.17,0.0049,0.999,2.10-2.50
+HOU @ LAL,Walker Kessler pts under 10.5 + Jabari Smith Jr. 10+ pr,2,0.5942,0.4869,2.05,2.16,2.06,0.0042,0.999,1.85-2.10
+HOU @ LAL,Walker Kessler pts under 10.5 + Marcus Smart 5+ pr,2,0.5606,0.4579,2.18,2.29,2.19,0.0038,0.997,2.10-2.50
+HOU @ LAL,Walker Kessler pts under 10.5 + Kevin Durant 15+ pa,2,0.5818,0.479,2.09,2.19,2.1,0.0036,1.0,1.85-2.10
+HOU @ LAL,Walker Kessler pts under 10.5 + Amen Thompson 10+ pa,2,0.5921,0.4885,2.05,2.15,2.05,0.0035,1.001,1.85-2.10
+HOU @ LAL,Walker Kessler pts under 10.5 + Jabari Smith Jr. 1+ 3pm,2,0.5353,0.4394,2.28,2.39,2.28,0.0007,0.996,2.10-2.50
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pr,2,0.7978,0.6053,1.65,1.73,1.61,-0.0251,1.0,1.50-1.65
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.7598,0.5746,1.74,1.83,1.7,-0.0253,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.7598,0.5752,1.74,1.83,1.69,-0.0256,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Marcus Smart 5+ pr,2,0.7525,0.5691,1.76,1.84,1.71,-0.0256,0.998,1.65-1.85
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.7191,0.5465,1.83,1.92,1.78,-0.0279,0.998,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 4+ reb,2,0.7512,0.5744,1.74,1.83,1.69,-0.0281,1.0,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 10+ pa,2,0.793,0.6063,1.65,1.73,1.6,-0.0282,1.0,1.50-1.65
-HOU @ LAL,Kevin Durant 20+ pa + Jabari Smith Jr. 15+ pr,2,0.6474,0.5814,1.72,1.81,1.57,-0.0869,1.006,1.50-1.65
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 10+ pa,2,0.793,0.606,1.65,1.73,1.6,-0.028,1.0,1.50-1.65
+HOU @ LAL,Kevin Durant 20+ pa + Jabari Smith Jr. 15+ pr,2,0.6474,0.5792,1.73,1.81,1.58,-0.0855,1.006,1.50-1.65
