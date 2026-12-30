@@ -11,32 +11,39 @@ NOP @ DET,DET win + Kevin Huerter 1+ 3pm,2,0.6227,0.598,1.67,1.76,1.54,-0.079,1.
 NOP @ DET,DET win + Isaiah Joe 2+ 3pm,2,0.6117,0.6083,1.64,1.73,1.51,-0.0817,1.016,1.50-1.65
 NOP @ DET,Jalen Green 1+ 3pm + Jeremiah Fears 3pm under 1.5,2,0.5512,0.4981,2.01,2.11,1.82,-0.096,0.998,1.65-1.85
 NOP @ DET,Kevin Huerter 1+ 3pm + Jeremiah Fears 3pm under 1.5,2,0.577,0.5209,1.92,2.02,1.73,-0.0991,0.995,1.65-1.85
-WAS @ TOR,AJ Dybantsa 3pm under 1.5 + TOR win,2,0.4733,0.4426,2.26,2.37,2.13,-0.057,1.02,2.10-2.50
-WAS @ TOR,TOR win + Ja'Kobe Walter 2+ 3pm,2,0.409,0.4051,2.47,2.59,2.31,-0.0658,1.027,2.10-2.50
-WAS @ TOR,game over 220.5 + Ja'Kobe Walter 1+ 3pm,2,0.4302,0.4198,2.38,2.5,2.21,-0.0714,1.021,2.10-2.50
-WAS @ TOR,game over 220.5 + Trae Young 10+ pts,2,0.4641,0.4567,2.19,2.3,2.02,-0.0755,1.019,1.85-2.10
-WAS @ TOR,game over 220.5 + Trae Young 1+ 3pm,2,0.4511,0.441,2.27,2.38,2.09,-0.0788,1.013,1.85-2.10
-WAS @ TOR,WAS +8.5 + Trae Young 10+ pts,2,0.4947,0.4582,2.18,2.29,2.01,-0.0804,1.016,1.85-2.10
-WAS @ TOR,AJ Dybantsa 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.5682,0.498,2.01,2.11,1.84,-0.0836,1.0,1.65-1.85
-WAS @ TOR,TOR win + RJ Barrett 1+ 3pm,2,0.5873,0.5758,1.74,1.82,1.59,-0.0846,1.007,1.50-1.65
-WAS @ TOR,AJ Dybantsa 3pm under 1.5 + Trae Young 10+ pts,2,0.6109,0.5401,1.85,1.94,1.68,-0.0906,0.996,1.65-1.85
-WAS @ TOR,Trae Young 2+ 3pm + RJ Barrett 1+ 3pm,2,0.5837,0.5272,1.9,1.99,1.72,-0.0925,1.002,1.65-1.85
-WAS @ TOR,TOR win + Ja'Kobe Walter 1+ 3pm + Trae Young 10+ pts,3,0.5645,0.5243,1.91,2.0,1.65,-0.136,0.998,1.50-1.65
-WAS @ TOR,Ja'Kobe Walter 1+ 3pm + Trae Young 1+ 3pm + RJ Barrett 1+ 3pm,3,0.6512,0.5707,1.75,1.84,1.5,-0.1423,1.003,1.50-1.65
-BOS @ CHI,Neemias Queta pts under 12.5 + Jayson Tatum 1+ 3pm,2,0.6332,0.5002,2.0,2.1,1.93,-0.0342,1.0,1.85-2.10
-BOS @ CHI,Neemias Queta pts under 12.5 + BOS win,2,0.4485,0.4327,2.31,2.43,2.21,-0.0439,0.974,2.10-2.50
-BOS @ CHI,Neemias Queta pts under 12.5 + Derrick White 1+ 3pm,2,0.573,0.4671,2.14,2.25,2.04,-0.0449,1.0,1.85-2.10
-BOS @ CHI,BOS win + Jayson Tatum 28+ pts,2,0.3234,0.4201,2.38,2.5,2.24,-0.06,1.07,2.10-2.50
-BOS @ CHI,BOS win + Jayson Tatum 3+ 3pm,2,0.4311,0.4935,2.03,2.13,1.9,-0.0645,1.029,1.85-2.10
-BOS @ CHI,BOS -11.5 + Jayson Tatum 2+ 3pm,2,0.3144,0.4129,2.42,2.54,2.24,-0.0733,1.026,2.10-2.50
-BOS @ CHI,Derrick White 3pm under 2.5 + Jayson Tatum 1+ 3pm,2,0.6625,0.5723,1.75,1.83,1.61,-0.0806,0.997,1.50-1.65
+WAS @ TOR,TOR win + Ja'Kobe Walter 11+ pts,2,0.3881,0.3805,2.63,2.76,2.49,-0.0534,1.037,2.10-2.50
+WAS @ TOR,TOR win + AJ Dybantsa 3pm under 1.5,2,0.4733,0.45,2.22,2.33,2.08,-0.0629,1.02,1.85-2.10
+WAS @ TOR,TOR win + RJ Barrett 2+ 3pm,2,0.3846,0.3759,2.66,2.79,2.47,-0.0722,1.02,2.10-2.50
+WAS @ TOR,game over 221.5 + Ja'Kobe Walter 1+ 3pm,2,0.4119,0.4137,2.42,2.54,2.24,-0.0726,1.021,2.10-2.50
+WAS @ TOR,game over 221.5 + Trae Young 10+ pts,2,0.4446,0.4508,2.22,2.33,2.05,-0.0765,1.021,1.85-2.10
+WAS @ TOR,WAS +8.5 + Trae Young 10+ pts,2,0.4947,0.4587,2.18,2.29,2.0,-0.0807,1.016,1.85-2.10
+WAS @ TOR,TOR win + Ja'Kobe Walter 1+ 3pm,2,0.6114,0.5914,1.69,1.78,1.55,-0.0809,1.006,1.50-1.65
+WAS @ TOR,AJ Dybantsa 3pm under 1.5 + Ja'Kobe Walter 1+ 3pm,2,0.5682,0.5063,1.98,2.07,1.8,-0.0893,1.0,1.65-1.85
+WAS @ TOR,Trae Young 2+ 3pm + Ja'Kobe Walter 1+ 3pm,2,0.6081,0.5451,1.83,1.93,1.67,-0.0901,1.002,1.65-1.85
+WAS @ TOR,Trae Young 2+ 3pm + RJ Barrett 1+ 3pm,2,0.5837,0.5315,1.88,1.98,1.7,-0.0952,1.002,1.65-1.85
+WAS @ TOR,AJ Dybantsa 3pm under 1.5 + Trae Young 10+ pts,2,0.6109,0.5496,1.82,1.91,1.64,-0.0965,0.996,1.50-1.65
+WAS @ TOR,TOR win + Ja'Kobe Walter 1+ 3pm + Trae Young 10+ pts,3,0.5645,0.5248,1.91,2.0,1.65,-0.1363,0.998,1.50-1.65
+BOS @ CHI,Norman Powell pts under 19.5 + BOS win,2,0.4533,0.4523,2.21,2.32,2.24,0.0122,1.055,2.10-2.50
+BOS @ CHI,Nic Claxton pts under 9.5 + BOS win,2,0.4647,0.458,2.18,2.29,2.17,-0.0043,1.032,2.10-2.50
+BOS @ CHI,Matas Buzelis pts under 13.5 + BOS win,2,0.4162,0.4265,2.34,2.46,2.33,-0.0051,1.049,2.10-2.50
+BOS @ CHI,Norman Powell 3pm under 2.5 + BOS win,2,0.4977,0.5228,1.91,2.01,1.83,-0.041,1.022,1.65-1.85
+BOS @ CHI,BOS win + Josh Giddey 3pm under 1.5,2,0.4518,0.5074,1.97,2.07,1.85,-0.0614,1.026,1.65-1.85
+BOS @ CHI,Norman Powell 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.5723,0.4927,2.03,2.13,1.87,-0.0787,0.998,1.85-2.10
 BOS @ CHI,Derrick White 3pm under 2.5 + BOS win,2,0.4729,0.4991,2.0,2.1,1.84,-0.0826,0.979,1.65-1.85
-BOS @ CHI,BOS win + Derrick White 2+ 3pm,2,0.4134,0.5303,1.89,1.98,1.68,-0.107,1.021,1.65-1.85
-BOS @ CHI,Jayson Tatum 3+ 3pm + Derrick White 1+ 3pm,2,0.5231,0.5058,1.98,2.08,1.75,-0.1126,1.003,1.65-1.85
-PHI @ PHX,Dejounte Murray 1+ 3pm + PHX win,2,0.3956,0.4006,2.5,2.62,2.36,-0.0556,1.016,2.10-2.50
-PHI @ PHX,Dejounte Murray 1+ 3pm + Miles Bridges 2+ 3pm,2,0.4023,0.3827,2.61,2.74,2.37,-0.0931,1.011,2.10-2.50
-PHI @ PHX,Dejounte Murray 1+ 3pm + Ryan Dunn 1+ 3pm,2,0.3828,0.3624,2.76,2.9,2.49,-0.0993,1.004,2.10-2.50
-NYK @ UTA,Karl-Anthony Towns pr under 34.5 + Josh Hart 10+ pa,2,0.5303,0.4023,2.49,2.61,2.39,-0.0386,0.988,2.10-2.50
-NYK @ UTA,Karl-Anthony Towns pra under 38.5 + Josh Hart 10+ pa,2,0.5237,0.3987,2.51,2.63,2.41,-0.0389,0.99,2.10-2.50
-NYK @ UTA,Karl-Anthony Towns pts under 21.5 + Josh Hart 10+ pa,2,0.5295,0.4055,2.47,2.59,2.36,-0.043,0.988,2.10-2.50
-NYK @ UTA,OG Anunoby 3pm under 2.5 + Josh Hart 10+ pa,2,0.5549,0.4498,2.22,2.33,2.09,-0.0602,0.995,1.85-2.10
+BOS @ CHI,Derrick White 3pm under 2.5 + Jayson Tatum 2+ 3pm,2,0.5653,0.4889,2.05,2.15,1.87,-0.0839,0.994,1.85-2.10
+BOS @ CHI,Josh Giddey 3pm under 1.5 + Jayson Tatum 2+ 3pm,2,0.5175,0.4763,2.1,2.2,1.89,-0.1018,0.999,1.85-2.10
+PHI @ PHX,Khaman Maluach pts under 9.5 + Devin Booker 1+ 3pm,2,0.6765,0.5039,1.98,2.08,1.95,-0.0163,0.999,1.85-2.10
+PHI @ PHX,Khaman Maluach pts under 9.5 + Miles Bridges 10+ pts,2,0.6313,0.4755,2.1,2.21,2.05,-0.0257,0.993,1.85-2.10
+PHI @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.6349,0.5051,1.98,2.08,1.88,-0.0482,0.997,1.85-2.10
+PHI @ PHX,Dejounte Murray 1+ 3pm + PHX win,2,0.3956,0.3985,2.51,2.64,2.36,-0.058,1.016,2.10-2.50
+PHI @ PHX,PHX win + Devin Booker 2+ 3pm,2,0.3997,0.4201,2.38,2.5,2.23,-0.0625,1.033,2.10-2.50
+PHI @ PHX,PHX -4.5 + Miles Bridges 10+ pts,2,0.3663,0.426,2.35,2.46,2.19,-0.0662,1.038,2.10-2.50
+PHI @ PHX,Dejounte Murray 1+ 3pm + Devin Booker 1+ 3pm,2,0.6737,0.606,1.65,1.73,1.51,-0.0846,1.003,1.50-1.65
+PHI @ PHX,Dejounte Murray 1+ 3pm + Miles Bridges 10+ pts,2,0.6306,0.5737,1.74,1.83,1.59,-0.0905,1.0,1.50-1.65
+NYK @ UTA,Brice Sensabaugh 8+ pts + Josh Hart 10+ pa,2,0.495,0.3878,2.58,2.71,2.49,-0.036,1.006,2.10-2.50
+NYK @ UTA,Karl-Anthony Towns pr under 34.5 + Josh Hart 10+ pa,2,0.5303,0.4028,2.48,2.61,2.39,-0.0391,0.988,2.10-2.50
+NYK @ UTA,Karl-Anthony Towns pra under 38.5 + Josh Hart 10+ pa,2,0.5237,0.3992,2.51,2.63,2.41,-0.0394,0.99,2.10-2.50
+NYK @ UTA,Karl-Anthony Towns pr under 34.5 + Keyonte George 10+ pts,2,0.594,0.4663,2.14,2.25,2.06,-0.0398,1.0,1.85-2.10
+NYK @ UTA,Karl-Anthony Towns pra under 38.5 + Keyonte George 10+ pts,2,0.5861,0.4616,2.17,2.27,2.08,-0.0412,1.0,1.85-2.10
+NYK @ UTA,Karl-Anthony Towns pts under 21.5 + Keyonte George 10+ pts,2,0.5929,0.4697,2.13,2.24,2.03,-0.0447,0.999,1.85-2.10
+NYK @ UTA,Lauri Markkanen 3pm under 3.5 + Keyonte George 10+ pts,2,0.6177,0.5119,1.95,2.05,1.83,-0.0657,0.996,1.65-1.85
