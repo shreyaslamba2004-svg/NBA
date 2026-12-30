@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.655,0.471,2.12,2.23,2.12,-0.0036,1.001,2.10-2.50
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6504,0.4709,2.12,2.23,2.1,-0.0127,0.994,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.662,0.4805,2.08,2.19,2.05,-0.0131,0.995,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Davion Mitchell 10+ pr,2,0.6734,0.4996,2.0,2.1,1.96,-0.0189,0.997,1.85-2.10
-MIA @ DAL,Ryan Conwell 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.589,0.4396,2.27,2.39,2.23,-0.019,0.999,2.10-2.50
-MIA @ DAL,Daniel Gafford 12+ pts + Caleb Martin 10+ pr,2,0.487,0.4088,2.45,2.57,2.4,-0.019,1.011,2.10-2.50
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.655,0.473,2.11,2.22,2.1,-0.0052,1.001,2.10-2.50
+MIA @ DAL,Max Christie 10+ pr + Caleb Martin 10+ pr,2,0.5576,0.4155,2.41,2.53,2.38,-0.0129,1.008,2.10-2.50
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Max Christie 1+ 3pm,2,0.6465,0.4762,2.1,2.21,2.07,-0.013,1.001,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.662,0.4822,2.07,2.18,2.04,-0.0144,0.995,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6504,0.4734,2.11,2.22,2.08,-0.0147,0.994,1.85-2.10
+MIA @ DAL,Max Christie 10+ pr + Daniel Gafford 6+ reb,2,0.5569,0.4183,2.39,2.51,2.35,-0.0166,1.007,2.10-2.50
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pr,2,0.7612,0.5715,1.75,1.84,1.71,-0.0206,1.0,1.65-1.85
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Cooper Flagg 4+ reb,2,0.721,0.5395,1.85,1.95,1.82,-0.0206,0.999,1.65-1.85
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.7314,0.5794,1.73,1.81,1.65,-0.0454,1.0,1.50-1.65
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Davion Mitchell 10+ pr,2,0.6818,0.5356,1.87,1.96,1.78,-0.0455,0.996,1.65-1.85
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pr,2,0.7709,0.6128,1.63,1.71,1.56,-0.0468,0.999,1.50-1.65
-MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 6+ reb,2,0.7024,0.5902,1.69,1.78,1.58,-0.0677,1.002,1.50-1.65
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pa,2,0.7564,0.5681,1.76,1.85,1.72,-0.0208,1.0,1.65-1.85
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Davion Mitchell 10+ pr,2,0.6818,0.5349,1.87,1.96,1.79,-0.045,0.996,1.65-1.85
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pr,2,0.7709,0.6121,1.63,1.72,1.56,-0.0463,0.999,1.50-1.65
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pa,2,0.7655,0.608,1.64,1.73,1.57,-0.0472,0.998,1.50-1.65
+MIA @ DAL,Caleb Martin 10+ pr + Daniel Gafford 15+ pr,2,0.7151,0.607,1.65,1.73,1.53,-0.0706,1.002,1.50-1.65
 SAS @ MEM,Cameron Boozer pts under 14.5 + Jerami Grant 5+ pr,2,0.6096,0.4808,2.08,2.18,2.11,0.0144,0.996,2.10-2.50
 SAS @ MEM,Cameron Boozer pts under 14.5 + Jaylen Wells 5+ pa,2,0.5803,0.4568,2.19,2.3,2.22,0.0141,0.995,2.10-2.50
 SAS @ MEM,Cameron Boozer pts under 14.5 + Jerami Grant 5+ pra,2,0.625,0.4982,2.01,2.11,2.03,0.0132,0.998,1.85-2.10
@@ -23,8 +23,8 @@ SAS @ MEM,Julian Champagnie pts under 10.5 + Jaylen Wells 5+ pra,2,0.6295,0.5207
 SAS @ MEM,Jaylen Wells 5+ pa + Jerami Grant 5+ pa + Cam Spencer 10+ pts,3,0.6919,0.5829,1.72,1.8,1.5,-0.1242,1.009,1.50-1.65
 SAS @ MEM,Jaylen Wells 5+ pa + Cam Spencer 10+ pts + Devin Vassell 10+ pr,3,0.6464,0.5517,1.81,1.9,1.58,-0.1284,1.009,1.50-1.65
 SAS @ MEM,Jerami Grant 5+ pr + Cam Spencer 10+ pts + Devin Vassell 10+ pr,3,0.6765,0.5784,1.73,1.82,1.5,-0.1315,1.006,1.50-1.65
-MIL @ OKC,Brayden Burries pts under 16.5 + OKC win,2,0.528,0.4568,2.19,2.3,2.29,0.0443,1.033,2.10-2.50
-MIL @ OKC,Alex Caruso 10+ pts + OKC win,2,0.4906,0.4317,2.32,2.43,2.34,0.0109,1.023,2.10-2.50
+MIL @ OKC,Brayden Burries pts under 16.5 + OKC win,2,0.528,0.4558,2.19,2.3,2.29,0.0419,1.033,2.10-2.50
+MIL @ OKC,Alex Caruso 10+ pts + OKC win,2,0.4906,0.4307,2.32,2.44,2.34,0.0085,1.023,2.10-2.50
 MIL @ OKC,Nate Ament 8+ pts + AJ Green 10+ pra,2,0.5298,0.4162,2.4,2.52,2.42,0.0066,1.008,2.10-2.50
 MIL @ OKC,Nate Ament 8+ pts + Alex Caruso 5+ pr,2,0.6132,0.4866,2.06,2.16,2.05,-0.0047,1.001,1.85-2.10
 MIL @ OKC,Shai Gilgeous-Alexander pts under 32.5 + Alex Caruso 5+ pr,2,0.6489,0.518,1.93,2.03,1.92,-0.0054,1.0,1.85-2.10
