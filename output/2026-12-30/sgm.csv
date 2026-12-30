@@ -12,29 +12,29 @@ NOP @ DET,DET win + Derik Queen 4+ reb,2,0.7164,0.6153,1.63,1.71,1.54,-0.0497,0.
 NOP @ DET,DET win + Daniss Jenkins 10+ pts,2,0.653,0.5981,1.67,1.76,1.58,-0.054,1.018,1.50-1.65
 NOP @ DET,DET win + Duncan Robinson 10+ pts,2,0.6311,0.5775,1.73,1.82,1.64,-0.0555,1.016,1.50-1.65
 WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.6115,0.4387,2.28,2.39,2.29,0.0035,1.003,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Bilal Coulibaly 5+ pa,2,0.6302,0.4546,2.2,2.31,2.2,0.0019,1.004,2.10-2.50
 WAS @ TOR,Alex Sarr 2+ ast + Trae Young 20+ pa,2,0.6165,0.4451,2.25,2.36,2.25,0.0008,1.003,2.10-2.50
+WAS @ TOR,Alex Sarr 2+ ast + Bilal Coulibaly 5+ pa,2,0.6302,0.4568,2.19,2.3,2.19,0.0,1.004,2.10-2.50
 WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 6+ ast,2,0.6655,0.4932,2.03,2.13,1.99,-0.0165,1.0,1.85-2.10
-WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 10+ pa,2,0.6703,0.4944,2.02,2.12,1.99,-0.0177,0.997,1.85-2.10
-WAS @ TOR,Jamal Shead ast under 8.5 + Trae Young 6+ ast,2,0.6375,0.4713,2.12,2.23,2.08,-0.018,0.998,1.85-2.10
+WAS @ TOR,Jamal Shead ra under 11.5 + Alex Sarr 10+ pa,2,0.6703,0.4931,2.03,2.13,1.99,-0.0167,0.997,1.85-2.10
+WAS @ TOR,Jamal Shead ast under 8.5 + Alex Sarr 10+ pa,2,0.6426,0.4716,2.12,2.23,2.08,-0.0175,0.996,1.85-2.10
 WAS @ TOR,Jamal Shead ra under 11.5 + Trae Young 10+ pts,2,0.6999,0.5313,1.88,1.98,1.84,-0.0251,1.0,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Alex Sarr 10+ pa,2,0.713,0.5446,1.84,1.93,1.77,-0.0339,0.997,1.65-1.85
-WAS @ TOR,Jamal Shead 3pm under 1.5 + Bilal Coulibaly 5+ pa,2,0.7293,0.5626,1.78,1.87,1.72,-0.0345,1.001,1.65-1.85
+WAS @ TOR,Jamal Shead 3pm under 1.5 + Alex Sarr 10+ pa,2,0.713,0.5431,1.84,1.93,1.78,-0.0329,0.997,1.65-1.85
+WAS @ TOR,Jamal Shead 3pm under 1.5 + Trae Young 20+ pa,2,0.7131,0.5506,1.82,1.91,1.75,-0.0361,0.999,1.65-1.85
 WAS @ TOR,Jamal Shead 3pm under 1.5 + Trae Young 10+ pts,2,0.7444,0.5851,1.71,1.79,1.64,-0.0413,1.001,1.50-1.65
 WAS @ TOR,Alex Sarr 1+ 3pm + AJ Dybantsa 25+ pra,2,0.6723,0.5914,1.69,1.78,1.55,-0.0821,1.003,1.50-1.65
 WAS @ TOR,Bilal Coulibaly 10+ pra + AJ Dybantsa 25+ pra,2,0.6593,0.5936,1.68,1.77,1.54,-0.0841,1.01,1.50-1.65
-BOS @ CHI,Caleb Wilson pts under 11.5 + BOS win,2,0.4353,0.4201,2.38,2.5,2.38,-0.0001,1.04,2.10-2.50
-BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4593,0.4428,2.26,2.37,2.25,-0.0024,1.037,2.10-2.50
+BOS @ CHI,Caleb Wilson pts under 11.5 + BOS win,2,0.4353,0.423,2.36,2.48,2.36,-0.0031,1.04,2.10-2.50
 BOS @ CHI,Norman Powell pra under 23.5 + BOS win,2,0.4266,0.4303,2.32,2.44,2.31,-0.0047,1.054,2.10-2.50
+BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4593,0.4467,2.24,2.35,2.22,-0.0061,1.037,2.10-2.50
 BOS @ CHI,Isaac Okoro 3pm under 1.5 + BOS win,2,0.5439,0.5513,1.81,1.9,1.75,-0.0359,1.023,1.65-1.85
-BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pr,2,0.5997,0.4701,2.13,2.23,2.04,-0.0428,0.999,1.85-2.10
-BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pa,2,0.6115,0.4852,2.06,2.16,1.97,-0.0441,1.002,1.85-2.10
-BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 15+ pra,2,0.6073,0.4803,2.08,2.19,1.99,-0.0448,1.0,1.85-2.10
+BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pr,2,0.5997,0.4751,2.1,2.21,2.01,-0.0471,0.999,1.85-2.10
+BOS @ CHI,Neemias Queta pts under 11.5 + Matas Buzelis 10+ pra,2,0.5732,0.4579,2.18,2.29,2.08,-0.0472,1.0,1.85-2.10
+BOS @ CHI,Neemias Queta pa under 14.5 + Josh Giddey 10+ pa,2,0.6115,0.4893,2.04,2.15,1.95,-0.0476,1.002,1.85-2.10
 BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pr,2,0.6946,0.5751,1.74,1.83,1.63,-0.065,0.998,1.50-1.65
-BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ reb,2,0.6581,0.5524,1.81,1.9,1.69,-0.0688,0.999,1.65-1.85
-BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 15+ pra,2,0.7019,0.5862,1.71,1.79,1.59,-0.0691,0.997,1.50-1.65
-BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pa,2,0.7056,0.5913,1.69,1.78,1.57,-0.0699,0.998,1.50-1.65
-BOS @ CHI,Nic Claxton pr under 16.5 + Matas Buzelis 10+ pra,2,0.6019,0.5087,1.97,2.06,1.82,-0.0726,0.997,1.65-1.85
+BOS @ CHI,Caleb Wilson pr under 16.5 + Matas Buzelis 10+ pra,2,0.6023,0.5071,1.97,2.07,1.84,-0.0677,1.001,1.65-1.85
+BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 4+ reb,2,0.6581,0.5516,1.81,1.9,1.69,-0.0684,0.999,1.65-1.85
+BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 15+ pra,2,0.7019,0.5857,1.71,1.79,1.59,-0.0687,0.997,1.50-1.65
+BOS @ CHI,Isaac Okoro 3pm under 1.5 + Josh Giddey 10+ pa,2,0.7056,0.59,1.69,1.78,1.58,-0.0692,0.998,1.50-1.65
 PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + PHX win,2,0.5624,0.4154,2.41,2.53,2.46,0.0232,1.015,2.10-2.50
 PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Jaylen Brown 1+ 3pm,2,0.6944,0.5226,1.91,2.01,1.87,-0.0241,0.999,1.85-2.10
 PHI @ PHX,Khaman Maluach pa under 9.5 + Jaylen Brown 1+ 3pm,2,0.5257,0.4002,2.5,2.62,2.43,-0.0265,1.002,2.10-2.50
