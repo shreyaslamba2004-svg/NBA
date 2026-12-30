@@ -2,9 +2,9 @@ matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,
 HOU @ LAL,Walker Kessler pts under 10.5 + Fred VanVleet 10+ pra,2,0.5979,0.4843,2.06,2.17,2.08,0.0058,0.999,1.85-2.10
 HOU @ LAL,Walker Kessler pts under 10.5 + Alperen Sengun 4+ ast,2,0.5474,0.4444,2.25,2.36,2.25,0.0012,0.996,2.10-2.50
 HOU @ LAL,Walker Kessler pts under 10.5 + Kevin Durant 20+ pra,2,0.5588,0.459,2.18,2.29,2.17,-0.0028,0.996,2.10-2.50
+HOU @ LAL,Quentin Grimes 10+ pts + Fred VanVleet 15+ pra,2,0.5021,0.4,2.5,2.62,2.49,-0.0033,1.003,2.10-2.50
 HOU @ LAL,Walker Kessler pts under 10.5 + Amen Thompson 10+ pa,2,0.5858,0.4856,2.06,2.16,2.05,-0.0033,0.999,1.85-2.10
 HOU @ LAL,Walker Kessler pts under 10.5 + Jabari Smith Jr. 10+ pr,2,0.5847,0.4831,2.07,2.17,2.06,-0.0036,0.997,1.85-2.10
-HOU @ LAL,Walker Kessler pts under 10.5 + Fred VanVleet 1+ 3pm,2,0.5584,0.4631,2.16,2.27,2.15,-0.0037,0.998,2.10-2.50
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 4+ ast,2,0.7243,0.552,1.81,1.9,1.76,-0.0288,0.999,1.65-1.85
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.7383,0.5694,1.76,1.84,1.7,-0.0341,0.998,1.65-1.85
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Alperen Sengun 6+ reb,2,0.7218,0.5597,1.79,1.88,1.72,-0.0347,1.0,1.65-1.85

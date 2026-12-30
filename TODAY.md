@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 02:23 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 02:28 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -71,7 +71,6 @@ Out: Tari Eason (HOU)
 | Luka Doncic PTS under 32.5 | HOU @ LAL | betright | 1.92 | 1.90 | 1.68 | 59.6% | 50.3% | 52.7% | +1.0% | +14.2% | 0.3% |
 | Austin Reaves PR under 28.5 | HOU @ LAL | draftkings | 1.92 | 1.91 | 1.58 | 63.1% | 48.7% | 52.4% | +0.5% | +21.1% | 0.1% |
 | Austin Reaves PTS under 23.5 | HOU @ LAL | tab | 1.95 | 1.95 | 1.67 | 59.7% | 48.4% | 51.3% | +0.2% | +16.6% | 0.1% |
-| Austin Reaves PRA under 33.5 | HOU @ LAL | draftkings | 1.95 | 1.95 | 1.63 | 61.2% | 47.9% | 51.3% | +0.1% | +19.4% | 0.0% |
 | Jabari Smith Jr. PTS under 13.5 | HOU @ LAL | pointsbetau | 2.00 | 2.00 | 1.90 | 52.7% | 49.1% | 50.0% | +0.1% | +5.4% | 0.0% |
 | Quentin Grimes 3PM over 1.5 (2+) | HOU @ LAL | draftkings | 2.35 | 2.35 | 1.99 | 50.2% | 39.9% | 42.6% | +0.0% | +17.9% | 0.0% |
 
@@ -105,7 +104,7 @@ Out: Tari Eason (HOU)
 | Quentin Grimes | 99% | 28.5<br><sub>37,20,22,32,36</sub> | 11.7<br><sub>25,3,4,18,23</sub> | 8.5 · 8.5<br><sub>o 53% · u 47%</sub> | 2.8<br><sub>3,3,4,2,3</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 2.7<br><sub>7,0,2,5,5</sub> |  | 1.7<br><sub>2,0,0,3,3</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 0.7 | 0.3 | 1.5 | 17.2 |
 | Jake LaRavia | 100% | 25.2<br><sub>37,33,18,28,24</sub> | 6.7<br><sub>13,9,4,5,8</sub> | 6.5 · 6.5<br><sub>o 49% · u 51%</sub> | 4.0<br><sub>2,5,3,5,4</sub> | 3.5<br><sub>o 57% · u 43%</sub> | 1.6<br><sub>1,1,0,1,3</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 0.8<br><sub>2,1,1,1,1</sub> | 0.5<br><sub>o 57% · u 43%</sub> | 1.2 | 0.5 | 0.9 | 12.3 |
 | Matisse Thybulle | 100% | 21.9<br><sub>-,23,16,27,29</sub> | 5.5<br><sub>-,3,0,13,4</sub> | 5.5 · 5.5<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>-,1,4,2,1</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 1.0<br><sub>-,3,0,0,2</sub> |  | 0.8<br><sub>-,1,0,3,1</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 2.0 | 0.7 | 0.8 | 8.8 |
-| Ziaire Williams | 99% | 17.1<br><sub>32,23,18,19,18</sub> | 5.9<br><sub>14,5,16,4,10</sub> |  | 2.2<br><sub>6,3,1,2,4</sub> |  | 0.8<br><sub>3,1,0,0,2</sub> |  | 0.8<br><sub>3,1,2,0,2</sub> |  | 0.7 | 0.2 | 0.6 | 8.9 |
+| Ziaire Williams | 99% | 17.1<br><sub>32,23,18,19,18</sub> | 5.9<br><sub>14,5,16,4,10</sub> | 5.5 · –<br><sub>o 50% · u 50%</sub> | 2.2<br><sub>6,3,1,2,4</sub> |  | 0.8<br><sub>3,1,0,0,2</sub> |  | 0.8<br><sub>3,1,2,0,2</sub> | 0.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.2 | 0.6 | 8.9 |
 | Collin Sexton | 99% | 15.7<br><sub>23,12,13,20,20</sub> | 8.8<br><sub>14,10,10,14,11</sub> |  | 1.6<br><sub>2,1,0,4,1</sub> |  | 1.8<br><sub>4,1,1,5,1</sub> |  | 0.9<br><sub>0,2,2,2,1</sub> |  | 0.6 | 0.1 | 1.3 | 12.2 |
 | Sandro Mamukelashvili | 99% | 14.8<br><sub>19,11,16,13,16</sub> | 5.9<br><sub>6,5,7,7,6</sub> |  | 3.1<br><sub>6,2,6,1,4</sub> |  | 1.0<br><sub>2,0,0,0,3</sub> |  | 0.6<br><sub>0,1,2,1,0</sub> |  | 0.5 | 0.3 | 0.6 | 10.0 |
 | Arthur Kaluma | 23% | 8.8<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 6.0 |
