@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6748,0.4773,2.1,2.2,2.11,0.0049,1.001,2.10-2.50
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.6937,0.4902,2.04,2.14,2.05,0.0028,0.999,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.6697,0.4726,2.12,2.22,2.12,0.0003,0.996,2.10-2.50
-MIA @ DAL,Zaccharie Risacher pts under 11.5 + Daniel Gafford 15+ pr,2,0.487,0.4071,2.46,2.58,2.43,-0.011,0.993,2.10-2.50
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Cooper Flagg 4+ reb,2,0.744,0.5471,1.83,1.92,1.81,-0.0117,0.999,1.65-1.85
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 15+ pr,2,0.6937,0.4888,2.05,2.15,2.05,0.0039,0.999,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Daniel Gafford 6+ reb,2,0.6748,0.4787,2.09,2.19,2.1,0.0037,1.001,1.85-2.10
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Caleb Martin 10+ pr,2,0.6697,0.4728,2.12,2.22,2.12,0.0001,0.996,2.10-2.50
+MIA @ DAL,Zaccharie Risacher pts under 11.5 + Daniel Gafford 6+ reb,2,0.4745,0.3982,2.51,2.64,2.49,-0.0085,0.997,2.10-2.50
+MIA @ DAL,Zaccharie Risacher pts under 11.5 + Daniel Gafford 15+ pr,2,0.487,0.4059,2.46,2.59,2.44,-0.0099,0.993,2.10-2.50
+MIA @ DAL,Klay Thompson 3pm under 3.5 + Cooper Flagg 4+ reb,2,0.744,0.5451,1.83,1.93,1.82,-0.0104,0.999,1.65-1.85
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pr,2,0.7818,0.576,1.74,1.82,1.71,-0.0129,0.999,1.65-1.85
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6905,0.5094,1.96,2.06,1.94,-0.0131,0.999,1.85-2.10
-MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 10+ pra,2,0.7017,0.5132,1.95,2.05,1.92,-0.0135,0.995,1.85-2.10
 MIA @ DAL,Klay Thompson 3pm under 3.5 + Pelle Larsson 5+ pa,2,0.7755,0.5716,1.75,1.84,1.72,-0.0148,0.997,1.65-1.85
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pr,2,0.7747,0.6113,1.64,1.72,1.56,-0.044,0.999,1.50-1.65
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pa,2,0.7698,0.6078,1.65,1.73,1.57,-0.0441,0.999,1.50-1.65
-MIA @ DAL,Bobby Portis 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.736,0.5796,1.73,1.81,1.65,-0.0444,0.998,1.50-1.65
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Cooper Flagg 4+ reb,2,0.736,0.5797,1.72,1.81,1.65,-0.0448,0.998,1.50-1.65
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pr,2,0.7747,0.6136,1.63,1.71,1.56,-0.0456,0.999,1.50-1.65
+MIA @ DAL,Bobby Portis 3pm under 1.5 + Pelle Larsson 5+ pa,2,0.7698,0.6101,1.64,1.72,1.56,-0.0457,0.999,1.50-1.65
 SAS @ MEM,Cameron Boozer pts under 14.5 + Jaylen Wells 5+ pr,2,0.6195,0.491,2.04,2.14,2.07,0.0164,0.999,1.85-2.10
 SAS @ MEM,Cameron Boozer pts under 14.5 + Jaylen Wells 5+ pa,2,0.5803,0.4545,2.2,2.31,2.24,0.016,0.995,2.10-2.50
 SAS @ MEM,Cameron Boozer pts under 14.5 + Jerami Grant 5+ pr,2,0.6096,0.4799,2.08,2.19,2.12,0.0151,0.996,2.10-2.50

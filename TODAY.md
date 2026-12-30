@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 11:34 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 11:39 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -16,7 +16,7 @@ DraftKings prices refresh every 5 to 30 minutes (5 within 3 hours of tip). Austr
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| MEM to win | SAS @ MEM | draftkings | 3.05 | 2.61 | 2.67 | 37.4% | 38.3% | 38.3% | +16.9% | +14.0% | 2.0% |
+| MEM to win | SAS @ MEM | draftkings | 2.96 | 2.61 | 2.67 | 37.4% | 38.3% | 38.3% | +13.5% | +10.7% | 1.7% |
 | Cameron Boozer PTS under 14.5 | SAS @ MEM | tab | 1.95 | 1.83 | 1.54 | 65.0% | 51.0% | 54.6% | +6.6% | +26.9% | 1.7% |
 
 ## Long shots (EV ≥ 5%, odds above 4)
@@ -25,31 +25,31 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Cooper Flagg PA over 59.5 (60+) | MIA @ DAL | draftkings | 20.80 | 17.30 | 10.51 | 9.5% | 4.5% | 5.8% | +20.2% | +97.8% | 0.2% |
+| Cooper Flagg PTS over 49.5 (50+) | MIA @ DAL | draftkings | 24.00 | 19.76 | 11.82 | 8.5% | 3.9% | 5.1% | +21.5% | +103.0% | 0.2% |
+| Cooper Flagg PA over 59.5 (60+) | MIA @ DAL | draftkings | 21.00 | 17.39 | 10.51 | 9.5% | 4.5% | 5.8% | +20.7% | +99.7% | 0.3% |
 | Kasparas Jakucionis AST over 7.5 (8+) | MIL @ OKC | draftkings | 21.00 | 17.51 | 10.69 | 9.4% | 4.5% | 5.7% | +19.8% | +96.5% | 0.2% |
 | Kasparas Jakucionis AST over 5.5 (6+) | MIL @ OKC | draftkings | 6.98 | 5.98 | 3.80 | 26.3% | 13.4% | 16.7% | +16.6% | +83.9% | 0.7% |
+| Cooper Flagg PTS over 44.5 (45+) | MIA @ DAL | draftkings | 12.40 | 10.72 | 6.88 | 14.5% | 7.5% | 9.3% | +15.7% | +80.3% | 0.3% |
 | Kevin Durant PRA over 44.5 (45+) | HOU @ LAL | draftkings | 15.40 | 13.35 | 8.61 | 11.6% | 6.1% | 7.5% | +15.3% | +78.9% | 0.3% |
 | Deni Avdija AST over 9.5 (10+) | BKN @ POR | draftkings | 11.40 | 9.99 | 6.55 | 15.3% | 8.2% | 10.0% | +14.1% | +74.1% | 0.3% |
 | Kevin Durant PA over 39.5 (40+) | HOU @ LAL | draftkings | 16.00 | 14.04 | 9.23 | 10.8% | 5.8% | 7.1% | +13.9% | +73.3% | 0.2% |
+| Cooper Flagg PA over 54.5 (55+) | MIA @ DAL | draftkings | 11.00 | 9.66 | 6.36 | 15.7% | 8.5% | 10.3% | +13.8% | +73.0% | 0.4% |
 | Nate Ament REB over 7.5 (8+) | MIL @ OKC | draftkings | 16.80 | 14.81 | 9.79 | 10.2% | 5.6% | 6.8% | +13.4% | +71.5% | 0.2% |
 | Domantas Sabonis AST over 7.5 (8+) | PHI @ SAC | draftkings | 13.40 | 11.89 | 7.94 | 12.6% | 7.0% | 8.4% | +12.7% | +68.8% | 0.3% |
-| Cooper Flagg PA over 54.5 (55+) | MIA @ DAL | draftkings | 10.70 | 9.50 | 6.36 | 15.7% | 8.7% | 10.5% | +12.6% | +68.3% | 0.3% |
 | Nate Ament REB over 5.5 (6+) | MIL @ OKC | draftkings | 5.78 | 5.15 | 3.48 | 28.8% | 16.2% | 19.4% | +12.1% | +66.3% | 0.6% |
-| Naji Marshall REB over 5.5 (6+) | MIA @ DAL | draftkings | 15.20 | 13.64 | 9.30 | 10.8% | 6.2% | 7.3% | +11.4% | +63.5% | 0.2% |
+| Daniel Gafford REB over 13.5 (14+) | MIA @ DAL | draftkings | 13.20 | 11.96 | 8.28 | 12.1% | 7.1% | 8.4% | +10.3% | +59.4% | 0.2% |
 | Kevin Durant PRA over 49.5 (50+) | HOU @ LAL | draftkings | 27.00 | 24.51 | 17.04 | 5.9% | 3.5% | 4.1% | +10.1% | +58.4% | 0.1% |
-| Daniel Gafford REB over 13.5 (14+) | MIA @ DAL | draftkings | 13.00 | 11.85 | 8.28 | 12.1% | 7.2% | 8.4% | +9.7% | +57.0% | 0.2% |
+| Naji Marshall REB over 5.5 (6+) | MIA @ DAL | draftkings | 14.60 | 13.30 | 9.30 | 10.8% | 6.4% | 7.5% | +9.7% | +57.0% | 0.2% |
 | Kevin Durant AST over 7.5 (8+) | HOU @ LAL | draftkings | 17.00 | 15.50 | 10.87 | 9.2% | 5.5% | 6.5% | +9.6% | +56.4% | 0.1% |
 | Kevin Durant PTS over 39.5 (40+) | HOU @ LAL | draftkings | 31.00 | 28.41 | 19.99 | 5.0% | 3.0% | 3.5% | +9.2% | +55.1% | 0.1% |
 | Day'Ron Sharpe STL over 2.5 (3+) | BKN @ POR | draftkings | 7.00 | 6.43 | 4.55 | 22.0% | 13.4% | 15.6% | +8.9% | +53.9% | 0.4% |
-| Naji Marshall REB over 3.5 (4+) | MIA @ DAL | draftkings | 4.28 | 3.95 | 2.82 | 35.5% | 21.8% | 25.3% | +8.4% | +51.8% | 0.6% |
-| Daniel Gafford REB over 11.5 (12+) | MIA @ DAL | draftkings | 6.17 | 5.70 | 4.08 | 24.5% | 15.2% | 17.5% | +8.2% | +51.1% | 0.4% |
+| Daniel Gafford REB over 11.5 (12+) | MIA @ DAL | draftkings | 6.14 | 5.69 | 4.08 | 24.5% | 15.2% | 17.6% | +8.0% | +50.4% | 0.4% |
+| Daniel Gafford PR over 29.5 (30+) | MIA @ DAL | draftkings | 8.20 | 7.60 | 5.47 | 18.3% | 11.4% | 13.2% | +7.9% | +49.8% | 0.3% |
+| Naji Marshall REB over 3.5 (4+) | MIA @ DAL | draftkings | 4.22 | 3.91 | 2.82 | 35.5% | 22.1% | 25.6% | +7.8% | +49.6% | 0.6% |
 | Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 9.80 | 9.11 | 6.59 | 15.2% | 9.5% | 11.0% | +7.6% | +48.7% | 0.2% |
 | Deni Avdija AST over 7.5 (8+) | BKN @ POR | draftkings | 4.28 | 3.99 | 2.90 | 34.5% | 21.8% | 25.1% | +7.3% | +47.7% | 0.6% |
 | Domantas Sabonis PA over 29.5 (30+) | PHI @ SAC | draftkings | 13.60 | 12.69 | 9.25 | 10.8% | 6.9% | 7.9% | +7.2% | +47.0% | 0.1% |
-| Daniel Gafford PR over 29.5 (30+) | MIA @ DAL | draftkings | 8.00 | 7.48 | 5.47 | 18.3% | 11.7% | 13.4% | +7.0% | +46.2% | 0.2% |
-| Kevin Durant AST over 5.5 (6+) | HOU @ LAL | draftkings | 5.18 | 4.85 | 3.57 | 28.0% | 18.0% | 20.6% | +6.7% | +45.1% | 0.4% |
-| Day'Ron Sharpe STL over 3.5 (4+) | BKN @ POR | draftkings | 15.80 | 14.84 | 10.96 | 9.1% | 5.9% | 6.7% | +6.5% | +44.2% | 0.1% |
-| Damian Lillard AST over 7.5 (8+) | BKN @ POR | draftkings | 18.20 | 17.12 | 12.67 | 7.9% | 5.1% | 5.8% | +6.3% | +43.6% | 0.1% |
+| Daniel Gafford PR over 34.5 (35+) | MIA @ DAL | draftkings | 18.80 | 17.61 | 12.95 | 7.7% | 5.0% | 5.7% | +6.7% | +45.2% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -74,10 +74,10 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | MIA @ DAL | Wed 30 Dec 12:00 | 118.7–117.6 | MIA 53% | 1.89 / 2.12 | DAL +1.5 | 236.5 | DAL +2.5 covers 53%; o230.5 62% |
-| SAS @ MEM | Wed 30 Dec 12:00 | 111.7–107.2 | SAS 63% | 1.60 / 2.67 | MEM +4.5 | 218.5 | MEM +6.5 covers 55%; o217.5 53% |
+| SAS @ MEM | Wed 30 Dec 12:00 | 111.7–107.2 | SAS 63% | 1.60 / 2.67 | MEM +4.5 | 218.5 | MEM +5.5 covers 52%; o218.5 51% |
 | MIL @ OKC | Wed 30 Dec 12:00 | 101.7–116.9 | MIL 14% | 6.97 / 1.17 | OKC -15.5 | 218.5 | OKC -12.5 covers 58%; o226.5 33% |
 | BKN @ POR | Wed 30 Dec 14:00 | 108.8–113.7 | BKN 36% | 2.76 / 1.57 | POR -5.5 | 222.5 | POR -9.5 covers 37%; o223.5 47% |
-| PHI @ SAC | Wed 30 Dec 14:00 | 111.8–110.5 | PHI 54% | 1.86 / 2.17 | SAC +1.5 | 222.5 | SAC +8.5 covers 70%; o227.5 39% |
+| PHI @ SAC | Wed 30 Dec 14:00 | 111.8–110.5 | PHI 54% | 1.86 / 2.17 | SAC +1.5 | 222.5 | SAC +8.5 covers 70%; o226.5 41% |
 | HOU @ LAL | Wed 30 Dec 14:30 | 112.7–109.0 | HOU 60% | 1.66 / 2.51 | LAL +3.5 | 221.5 | LAL +3.5 covers 49%; o223.5 46% |
 
 ### MIA @ DAL
@@ -98,9 +98,9 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Bam Adebayo | 99% | 34.9<br><sub>34,36,28,22,36</sub> | 20.4<br><sub>30,24,4,10,26</sub> | 18.5 · 18.5<br><sub>o 51% · u 49%</sub> | 9.3<br><sub>15,8,6,7,10</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.5<br><sub>2,0,7,2,6</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.3<br><sub>2,0,0,0,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 1.3 | 0.7 | 1.8 | 33.2 |
+| Bam Adebayo | 99% | 34.9<br><sub>34,36,28,22,36</sub> | 20.4<br><sub>30,24,4,10,26</sub> | 18.5 · 18.5<br><sub>o 51% · u 49%</sub> | 9.3<br><sub>15,8,6,7,10</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.5<br><sub>2,0,7,2,6</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 1.3<br><sub>2,0,0,0,1</sub> | 0.5<br><sub>o 67% · u 33%</sub> | 1.3 | 0.7 | 1.8 | 33.2 |
 | Davion Mitchell | 91% | 34.2<br><sub>32,33,32,20,37</sub> | 13.3<br><sub>9,14,12,4,11</sub> | 12.5 · 12.5<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>4,3,2,3,2</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 8.3<br><sub>9,9,9,2,6</sub> | 7.5<br><sub>o 53% · u 47%</sub> | 1.6<br><sub>0,1,1,1,1</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.1 | 0.3 | 2.2 | 24.5 |
-| Giannis Antetokounmpo | 96% | 33.5<br><sub>33,29,25,28,35</sub> | 27.0<br><sub>33,24,28,21,27</sub> | 26.5 · 26.5<br><sub>o 49% · u 51%</sub> | 11.9<br><sub>10,9,9,7,10</sub> | 11.5<br><sub>o 49% · u 51%</sub> | 5.3<br><sub>6,4,3,1,5</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 0.8<br><sub>1,1,2,2,3</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.1 | 1.2 | 3.0 | 44.2 |
+| Giannis Antetokounmpo | 96% | 33.5<br><sub>33,29,25,28,35</sub> | 27.0<br><sub>33,24,28,21,27</sub> | 26.5 · 26.5<br><sub>o 49% · u 51%</sub> | 11.9<br><sub>10,9,9,7,10</sub> | 11.5<br><sub>o 50% · u 50%</sub> | 5.3<br><sub>6,4,3,1,5</sub> | 5.5<br><sub>o 45% · u 55%</sub> | 0.8<br><sub>1,1,2,2,3</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.1 | 1.2 | 3.0 | 44.2 |
 | Pelle Larsson | 98% | 26.2<br><sub>30,33,24,18,25</sub> | 10.8<br><sub>8,20,11,4,13</sub> | 9.5 · 9.5<br><sub>o 51% · u 49%</sub> | 3.2<br><sub>4,10,0,1,4</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.7<br><sub>0,2,4,0,2</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.0<br><sub>1,2,2,0,1</sub> | 0.5<br><sub>o 64% · u 36%</sub> | 0.9 | 0.2 | 1.5 | 16.7 |
 | Klay Thompson | 98% | 23.1<br><sub>27,30,23,19,22</sub> | 12.1<br><sub>11,18,14,2,16</sub> | 12.5 · 12.5<br><sub>o 49% · u 51%</sub> | 2.0<br><sub>2,1,3,2,1</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 1.7<br><sub>1,2,1,2,0</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 2.3<br><sub>3,4,3,0,3</sub> | 3.5<br><sub>o 38% · u 62%</sub> | 0.6 | 0.5 | 0.9 | 15.8 |
 | Andrew Wiggins | 86% | 20.4<br><sub>-,18,14,27,24</sub> | 8.0<br><sub>-,5,7,9,8</sub> | 7.5 · –<br><sub>o 48% · u 52%</sub> | 2.4<br><sub>-,1,1,3,2</sub> |  | 1.3<br><sub>-,3,1,0,0</sub> |  | 1.0<br><sub>-,1,1,1,2</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 0.6 | 0.5 | 0.9 | 11.8 |
@@ -120,14 +120,14 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Cooper Flagg | 99% | 37.6<br><sub>39,33,37,38,40</sub> | 31.9<br><sub>19,48,29,39,41</sub> | 30.5 · 29.5<br><sub>o 52% · u 48%</sub> | 7.8<br><sub>13,7,8,7,7</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 9.6<br><sub>13,8,7,15,15</sub> | 9.5<br><sub>o 48% · u 52%</sub> | 1.8<br><sub>1,2,3,2,0</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.7 | 1.2 | 3.8 | 49.2 |
+| Cooper Flagg | 99% | 37.6<br><sub>39,33,37,38,40</sub> | 31.9<br><sub>19,48,29,39,41</sub> | 29.5 · 29.5<br><sub>o 49% · u 51%</sub> | 7.8<br><sub>13,7,8,7,7</sub> | 7.5<br><sub>o 47% · u 53%</sub> | 9.6<br><sub>13,8,7,15,15</sub> | 9.5<br><sub>o 48% · u 52%</sub> | 1.8<br><sub>1,2,3,2,0</sub> | 1.5<br><sub>o 53% · u 47%</sub> | 1.7 | 1.2 | 3.8 | 49.2 |
 | Daniel Gafford | 99% | 31.0<br><sub>27,20,33,34,34</sub> | 13.6<br><sub>18,7,13,12,11</sub> | 11.5 · 11.5<br><sub>o 53% · u 47%</sub> | 9.1<br><sub>8,5,13,7,7</sub> | 7.5<br><sub>o 55% · u 45%</sub> | 2.4<br><sub>0,0,6,5,0</sub> | 1.5<br><sub>o 62% · u 38%</sub> | 0.4<br><sub>0,1,1,0,0</sub> | 0.5<br><sub>o 32% · u 68%</sub> | 1.0 | 1.5 | 1.6 | 25.2 |
-| Caleb Martin | 99% | 30.4<br><sub>24,28,26,28,34</sub> | 10.6<br><sub>2,7,16,26,13</sub> | 9.5 · 9.5<br><sub>o 50% · u 50%</sub> | 4.5<br><sub>3,3,1,6,4</sub> | 3.5<br><sub>o 59% · u 41%</sub> | 3.2<br><sub>3,5,4,0,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.4<br><sub>0,1,4,4,2</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.3 | 0.5 | 1.2 | 18.4 |
+| Caleb Martin | 99% | 30.4<br><sub>24,28,26,28,34</sub> | 10.6<br><sub>2,7,16,26,13</sub> | 9.5 · 9.5<br><sub>o 50% · u 50%</sub> | 4.5<br><sub>3,3,1,6,4</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 3.2<br><sub>3,5,4,0,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.4<br><sub>0,1,4,4,2</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.3 | 0.5 | 1.2 | 18.4 |
 | Morez Johnson Jr. | 99% | 29.2<br><sub>8,35,31,33,30</sub> | 11.0<br><sub>3,14,16,14,8</sub> | 10.5 · 10.5<br><sub>o 50% · u 50%</sub> | 7.1<br><sub>2,9,13,5,10</sub> | 7.5<br><sub>o 50% · u 50%</sub> | 2.5<br><sub>1,5,2,2,2</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.3<br><sub>0,0,0,0,0</sub> | 0.5<br><sub>o 29% · u 71%</sub> | 0.8 | 0.5 | 1.5 | 20.7 |
 | Zaccharie Risacher | 99% | 27.3<br><sub>22,33,29,35,20</sub> | 11.3<br><sub>12,15,20,14,3</sub> | 11.5 · 11.5<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>3,5,2,7,2</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 1.4<br><sub>1,2,2,0,1</sub> |  | 1.2<br><sub>2,1,2,0,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 0.9 | 0.7 | 1.0 | 17.3 |
-| Santi Aldama | 99% | 24.1<br><sub>39,25,19,24,26</sub> | 11.2<br><sub>23,7,6,2,18</sub> | 10.5 · 10.5<br><sub>o 49% · u 51%</sub> | 5.3<br><sub>9,8,3,5,3</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 2.2<br><sub>5,4,3,2,2</sub> | 1.5<br><sub>o 60% · u 40%</sub> | 1.4<br><sub>3,1,0,0,3</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.7 | 0.5 | 1.2 | 18.8 |
+| Santi Aldama | 99% | 24.1<br><sub>39,25,19,24,26</sub> | 11.2<br><sub>23,7,6,2,18</sub> | 10.5 · 10.5<br><sub>o 49% · u 51%</sub> | 5.3<br><sub>9,8,3,5,3</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 2.2<br><sub>5,4,3,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 1.4<br><sub>3,1,0,0,3</sub> | 1.5<br><sub>o 36% · u 64%</sub> | 0.7 | 0.5 | 1.2 | 18.8 |
 | Max Christie | 99% | 22.3<br><sub>12,12,30,23,22</sub> | 9.7<br><sub>3,3,22,9,11</sub> |  | 2.7<br><sub>1,2,2,2,3</sub> |  | 1.2<br><sub>0,0,3,0,0</sub> |  | 1.6<br><sub>1,0,6,3,3</sub> |  | 0.5 | 0.3 | 0.9 | 13.6 |
-| Naji Marshall | 84% | 21.4<br><sub>25,23,12,-,15</sub> | 11.0<br><sub>15,10,3,-,10</sub> | 8.5 · 8.5<br><sub>o 52% · u 48%</sub> | 3.0<br><sub>4,5,0,-,1</sub> |  | 2.4<br><sub>1,2,1,-,1</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 0.8<br><sub>1,0,1,-,1</sub> | 0.5<br><sub>o 52% · u 48%</sub> | 1.0 | 0.1 | 1.3 | 16.4 |
+| Naji Marshall | 84% | 21.4<br><sub>25,23,12,-,15</sub> | 11.0<br><sub>15,10,3,-,10</sub> | 8.5 · 8.5<br><sub>o 52% · u 48%</sub> | 3.0<br><sub>4,5,0,-,1</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>1,2,1,-,1</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 0.8<br><sub>1,0,1,-,1</sub> | 0.5<br><sub>o 52% · u 48%</sub> | 1.0 | 0.1 | 1.3 | 16.4 |
 | Walter Clayton Jr. | 99% | 16.0<br><sub>15,19,17,10,8</sub> | 6.8<br><sub>11,14,3,0,0</sub> |  | 1.9<br><sub>1,0,1,0,0</sub> |  | 2.8<br><sub>4,2,5,2,2</sub> |  | 0.9<br><sub>3,2,1,0,0</sub> |  | 0.5 | 0.1 | 1.2 | 11.5 |
 | Sergio de Larrea | 64% | 11.2<br><sub>-,-,-,9,9</sub> | 4.0<br><sub>-,-,-,1,2</sub> |  | 2.2<br><sub>-,-,-,3,2</sub> |  | 1.1<br><sub>-,-,-,1,2</sub> |  | 0.3<br><sub>-,-,-,0,0</sub> |  | 0.3 | 0.1 | 0.5 | 7.3 |
 | Marcus Sasser | 52% | 9.0<br><sub>9,2,-,2,-</sub> | 3.4<br><sub>0,0,-,0,-</sub> |  | 0.8<br><sub>0,0,-,0,-</sub> |  | 1.1<br><sub>0,0,-,0,-</sub> |  | 0.4<br><sub>0,0,-,0,-</sub> |  | 0.3 | 0.1 | 0.4 | 5.3 |
@@ -155,8 +155,8 @@ Out: GG Jackson (MEM), Ty Jerome (MEM), Jahmai Mashack (MEM), Kris Murray (MEM),
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 111.7–107.2 | SAS 63% | 1.60 / 2.67 | MEM +4.5 | 218.5 | MEM +6.5 covers 55%; o217.5 53% |
-| Expected (weighted by chance each plays) | 111.7–107.2 | SAS 63% | 1.60 / 2.67 | MEM +4.5 | 218.5 | MEM +6.5 covers 55%; o217.5 53% |
+| Confirmed players only | 111.7–107.2 | SAS 63% | 1.60 / 2.67 | MEM +4.5 | 218.5 | MEM +5.5 covers 52%; o218.5 51% |
+| Expected (weighted by chance each plays) | 111.7–107.2 | SAS 63% | 1.60 / 2.67 | MEM +4.5 | 218.5 | MEM +5.5 covers 52%; o218.5 51% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -361,10 +361,10 @@ Out: Leaky Black (SAC), Jonathan Mogbo (SAC), Keegan Murray (SAC), Ben Simmons (
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 111.8–110.5 | PHI 54% | 1.86 / 2.17 | SAC +1.5 | 222.5 | SAC +8.5 covers 70%; o227.5 39% |
-| Expected (weighted by chance each plays) | 113.7–109.5 | PHI 62% | 1.61 / 2.65 | SAC +4.5 | 223.5 | SAC +8.5 covers 62%; o227.5 42% |
-| if LeBron James plays | 113.4–109.1 | PHI 62% | 1.61 / 2.64 | SAC +4.5 | 222.5 | SAC +8.5 covers 62%; o227.5 39% |
-| if Joel Embiid plays | 113.0–108.7 | PHI 62% | 1.61 / 2.65 | SAC +4.5 | 221.5 | SAC +8.5 covers 62%; o227.5 38% |
+| Confirmed players only | 111.8–110.5 | PHI 54% | 1.86 / 2.17 | SAC +1.5 | 222.5 | SAC +8.5 covers 70%; o226.5 41% |
+| Expected (weighted by chance each plays) | 113.7–109.5 | PHI 62% | 1.61 / 2.65 | SAC +4.5 | 223.5 | SAC +8.5 covers 62%; o226.5 44% |
+| if LeBron James plays | 113.4–109.1 | PHI 62% | 1.61 / 2.64 | SAC +4.5 | 222.5 | SAC +8.5 covers 62%; o226.5 42% |
+| if Joel Embiid plays | 113.0–108.7 | PHI 62% | 1.61 / 2.65 | SAC +4.5 | 221.5 | SAC +8.5 covers 62%; o226.5 40% |
 
 **Questionable players: chance to play, and their projection if they do**
 
