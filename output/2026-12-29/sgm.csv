@@ -23,15 +23,15 @@ PHI @ SAC,Precious Achiuwa 15+ pra + Domantas Sabonis 20+ pr,2,0.6935,0.6025,1.6
 PHI @ SAC,De'Andre Hunter 15+ pra + Precious Achiuwa 15+ pra + Zach LaVine 15+ pra,3,0.6546,0.52,1.92,2.02,1.72,-0.1052,1.009,1.65-1.85
 PHI @ SAC,De'Andre Hunter 15+ pra + Precious Achiuwa 15+ pra + Domantas Sabonis 20+ pra,3,0.6594,0.5253,1.9,2.0,1.7,-0.1058,1.009,1.65-1.85
 PHI @ SAC,De'Andre Hunter 15+ pra + Zach LaVine 15+ pra + Domantas Sabonis 20+ pr,3,0.6512,0.5259,1.9,2.0,1.7,-0.1083,1.011,1.65-1.85
-HOU @ LAL,HOU win + Kevin Durant 20+ pra,2,0.5084,0.4786,2.09,2.19,2.09,-0.0017,1.023,1.85-2.10
-HOU @ LAL,HOU win + Kevin Durant 15+ pa,2,0.5184,0.4915,2.03,2.14,2.02,-0.0075,1.02,1.85-2.10
-HOU @ LAL,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.4758,0.4513,2.22,2.33,2.19,-0.0111,1.016,2.10-2.50
-HOU @ LAL,HOU win + Amen Thompson 10+ pa,2,0.5265,0.499,2.0,2.1,1.97,-0.018,1.009,1.85-2.10
+HOU @ LAL,HOU win + Kevin Durant 20+ pra,2,0.5084,0.4791,2.09,2.19,2.08,-0.0021,1.023,1.85-2.10
+HOU @ LAL,HOU win + Kevin Durant 15+ pa,2,0.5184,0.4922,2.03,2.13,2.02,-0.008,1.02,1.85-2.10
+HOU @ LAL,HOU win + Jabari Smith Jr. 1+ 3pm,2,0.4758,0.4507,2.22,2.33,2.2,-0.0106,1.016,2.10-2.50
+HOU @ LAL,Kevin Durant 8+ ra + Quentin Grimes 1+ 3pm,2,0.5725,0.4251,2.35,2.47,2.31,-0.018,1.002,2.10-2.50
+HOU @ LAL,HOU win + Jabari Smith Jr. 10+ pr,2,0.5246,0.4959,2.02,2.12,1.98,-0.0184,1.008,1.85-2.10
 HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Marcus Smart 3pm under 1.5,2,0.5717,0.4231,2.36,2.48,2.32,-0.0184,1.001,2.10-2.50
-HOU @ LAL,HOU win + Matisse Thybulle 1+ stl,2,0.4623,0.4393,2.28,2.39,2.22,-0.026,1.002,2.10-2.50
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.6952,0.5586,1.79,1.88,1.7,-0.051,0.999,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 10+ pa,2,0.7317,0.5919,1.69,1.77,1.6,-0.0513,1.001,1.50-1.65
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 4+ reb,2,0.6911,0.5596,1.79,1.88,1.69,-0.0532,0.999,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 15+ pa,2,0.7113,0.5756,1.74,1.82,1.64,-0.0533,0.999,1.50-1.65
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.655,0.5302,1.89,1.98,1.78,-0.0537,0.999,1.65-1.85
-HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pr,2,0.7269,0.5868,1.7,1.79,1.61,-0.0548,0.997,1.50-1.65
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 20+ pra,2,0.6952,0.5592,1.79,1.88,1.7,-0.0513,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 10+ pa,2,0.7317,0.5927,1.69,1.77,1.6,-0.0518,1.001,1.50-1.65
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Amen Thompson 4+ reb,2,0.6911,0.5591,1.79,1.88,1.69,-0.0528,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 1+ 3pm,2,0.655,0.5295,1.89,1.98,1.79,-0.0533,0.999,1.65-1.85
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Kevin Durant 15+ pa,2,0.7113,0.5764,1.73,1.82,1.64,-0.0538,0.999,1.50-1.65
+HOU @ LAL,Matisse Thybulle 3pm under 1.5 + Jabari Smith Jr. 10+ pr,2,0.7269,0.5864,1.71,1.79,1.61,-0.0546,0.997,1.50-1.65
