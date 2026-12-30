@@ -11,18 +11,16 @@ NOP @ DET,DET win + Kevin Huerter 1+ 3pm,2,0.6527,0.5827,1.72,1.8,1.62,-0.0555,1
 NOP @ DET,Jalen Green 6+ ra + Jeremiah Fears 15+ pra,2,0.6105,0.5153,1.94,2.04,1.81,-0.0659,1.002,1.65-1.85
 NOP @ DET,Duncan Robinson 3pm under 3.5 + Jeremiah Fears 15+ pra,2,0.6524,0.5443,1.84,1.93,1.71,-0.0675,0.999,1.65-1.85
 NOP @ DET,DET win + Derik Queen 4+ reb + Kevin Huerter 10+ pa,3,0.6108,0.5001,2.0,2.1,1.83,-0.0835,1.012,1.65-1.85
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 25+ pra,2,0.5715,0.4142,2.41,2.54,2.44,0.0089,1.012,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5995,0.4427,2.26,2.37,2.25,-0.0046,1.006,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Bilal Coulibaly 5+ pa,2,0.6194,0.4568,2.19,2.3,2.18,-0.0059,1.004,2.10-2.50
-WAS @ TOR,Trae Young 9+ ast + Bilal Coulibaly 5+ pa,2,0.5968,0.4633,2.16,2.27,2.09,-0.0318,1.006,1.85-2.10
-WAS @ TOR,Trae Young 12+ ra + Bilal Coulibaly 5+ pa,2,0.586,0.4612,2.17,2.28,2.09,-0.036,1.005,1.85-2.10
-WAS @ TOR,Trae Young 9+ ast + AJ Dybantsa 20+ pra,2,0.5974,0.4696,2.13,2.24,2.05,-0.037,1.005,1.85-2.10
-WAS @ TOR,Trae Young 2+ 3pm + Alex Sarr 1+ 3pm,2,0.6266,0.5192,1.93,2.02,1.81,-0.0591,1.005,1.65-1.85
-WAS @ TOR,Trae Young 2+ 3pm + Alex Sarr 10+ pts,2,0.6158,0.5107,1.96,2.06,1.84,-0.0603,1.004,1.65-1.85
-WAS @ TOR,Trae Young 2+ 3pm + Alex Sarr 10+ pa,2,0.6731,0.5599,1.79,1.88,1.68,-0.0618,1.004,1.65-1.85
-WAS @ TOR,Trae Young 2+ 3pm + Bilal Coulibaly 5+ pa,2,0.683,0.5724,1.75,1.83,1.63,-0.0656,1.003,1.50-1.65
-WAS @ TOR,Trae Young 2+ 3pm + AJ Dybantsa 20+ pra,2,0.6841,0.5806,1.72,1.81,1.6,-0.0701,1.002,1.50-1.65
-WAS @ TOR,Alex Sarr 10+ pts + Bilal Coulibaly 10+ pra,2,0.6875,0.6047,1.65,1.74,1.52,-0.0806,1.005,1.50-1.65
+WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5995,0.4412,2.27,2.38,2.25,-0.0061,1.006,2.10-2.50
+WAS @ TOR,Alex Sarr 2+ ast + Trae Young 20+ pa,2,0.6093,0.4529,2.21,2.32,2.19,-0.0079,1.008,2.10-2.50
+WAS @ TOR,Alex Sarr 2+ ast + Trae Young 15+ pr,2,0.5991,0.45,2.22,2.33,2.2,-0.0088,1.011,2.10-2.50
+WAS @ TOR,Alex Sarr 2+ ast + Trae Young 10+ pts,2,0.6367,0.4771,2.1,2.2,2.07,-0.0138,1.005,1.85-2.10
+WAS @ TOR,Trae Young 28+ pa + Alex Sarr 10+ pa,2,0.5883,0.4646,2.15,2.26,2.08,-0.0347,1.008,1.85-2.10
+WAS @ TOR,Trae Young 31+ pra + Alex Sarr 10+ pa,2,0.5891,0.4619,2.16,2.27,2.09,-0.0365,1.01,1.85-2.10
+WAS @ TOR,Alex Sarr 2+ blk + Trae Young 10+ pts,2,0.6148,0.5187,1.93,2.02,1.8,-0.0641,0.999,1.65-1.85
+WAS @ TOR,Alex Sarr 10+ pts + Trae Young 6+ ast + Bilal Coulibaly 5+ pa,3,0.6951,0.5612,1.78,1.87,1.58,-0.112,1.007,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Trae Young 6+ ast + Bilal Coulibaly 5+ pa,3,0.7037,0.563,1.78,1.86,1.58,-0.1127,1.003,1.50-1.65
+WAS @ TOR,Alex Sarr 1+ 3pm + Bilal Coulibaly 5+ pa + Trae Young 20+ pa,3,0.7162,0.5789,1.73,1.81,1.53,-0.113,1.006,1.50-1.65
 BOS @ CHI,Caleb Wilson pa under 13.5 + BOS win,2,0.4628,0.4422,2.26,2.37,2.27,0.0048,1.04,2.10-2.50
 BOS @ CHI,Caleb Wilson pra under 17.5 + BOS win,2,0.4446,0.4285,2.33,2.45,2.32,-0.0043,1.035,2.10-2.50
 BOS @ CHI,Caleb Wilson pts under 12.5 + BOS win,2,0.4802,0.4679,2.14,2.24,2.12,-0.0081,1.036,2.10-2.50
@@ -43,7 +41,7 @@ PHI @ PHX,Khaman Maluach pa under 9.5 + Tyrese Maxey 4+ ast,2,0.5407,0.4205,2.38
 PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Tyrese Maxey 1+ 3pm,2,0.7931,0.622,1.61,1.69,1.55,-0.0384,1.0,1.50-1.65
 PHI @ PHX,Khaman Maluach pa under 9.5 + VJ Edgecombe 1+ 3pm,2,0.5476,0.4284,2.33,2.45,2.24,-0.0386,1.0,2.10-2.50
 PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Miles Bridges 15+ pra,2,0.813,0.6375,1.57,1.65,1.51,-0.0389,0.999,1.50-1.65
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Anfernee Simons 1+ 3pm,2,0.7288,0.5691,1.76,1.85,1.69,-0.0393,0.997,1.65-1.85
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Anfernee Simons 1+ 3pm,2,0.7288,0.5698,1.75,1.84,1.68,-0.0398,0.997,1.65-1.85
 PHI @ PHX,Khaman Maluach pa under 9.5 + Devin Booker 1+ 3pm,2,0.5944,0.4687,2.13,2.24,2.04,-0.0429,0.998,1.85-2.10
 PHI @ PHX,Khaman Maluach pa under 9.5 + Tyrese Maxey 1+ 3pm,2,0.5981,0.4744,2.11,2.21,2.01,-0.0445,0.999,1.85-2.10
 PHI @ PHX,Khaman Maluach pa under 9.5 + Miles Bridges 15+ pra,2,0.6126,0.4858,2.06,2.16,1.96,-0.0458,0.997,1.85-2.10
