@@ -1,6 +1,6 @@
 # NBA model · Wed 30 Dec 2026 (US date)
 
-Updated **Thu 31 Dec, 09:24 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 31 Dec, 09:29 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -35,9 +35,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Devin Booker PTS over 44.5 (45+) | PHI @ PHX | draftkings | 14.00 | 12.24 | 8.00 | 12.5% | 6.7% | 8.2% | +14.3% | +75.0% | 0.3% |
 | AJ Dybantsa PA over 39.5 (40+) | WAS @ TOR | draftkings | 22.00 | 19.38 | 12.80 | 7.8% | 4.2% | 5.2% | +13.5% | +71.9% | 0.2% |
 | AJ Dybantsa PTS over 34.5 (35+) | WAS @ TOR | draftkings | 21.00 | 18.59 | 12.35 | 8.1% | 4.5% | 5.4% | +13.1% | +70.0% | 0.2% |
-| AJ Dybantsa PA over 34.5 (35+) | WAS @ TOR | draftkings | 10.50 | 9.32 | 6.24 | 16.0% | 8.9% | 10.7% | +12.6% | +68.3% | 0.3% |
 | Derik Queen REB over 13.5 (14+) | NOP @ DET | draftkings | 20.80 | 18.52 | 12.42 | 8.1% | 4.5% | 5.4% | +12.4% | +67.5% | 0.2% |
 | Trae Young AST over 11.5 (12+) | WAS @ TOR | draftkings | 4.89 | 4.37 | 2.96 | 33.8% | 19.1% | 22.9% | +11.9% | +65.4% | 0.8% |
+| AJ Dybantsa PA over 34.5 (35+) | WAS @ TOR | draftkings | 10.20 | 9.16 | 6.24 | 16.0% | 9.2% | 10.9% | +11.4% | +63.5% | 0.3% |
 | RJ Barrett PTS over 39.5 (40+) | WAS @ TOR | draftkings | 23.00 | 20.70 | 14.17 | 7.1% | 4.1% | 4.8% | +11.1% | +62.4% | 0.1% |
 | AJ Dybantsa PRA over 44.5 (45+) | WAS @ TOR | draftkings | 13.00 | 11.75 | 8.09 | 12.3% | 7.2% | 8.5% | +10.7% | +60.6% | 0.2% |
 | Trae Young PTS over 34.5 (35+) | WAS @ TOR | draftkings | 17.20 | 15.85 | 11.31 | 8.8% | 5.4% | 6.3% | +8.5% | +52.1% | 0.1% |
