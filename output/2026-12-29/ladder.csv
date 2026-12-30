@@ -1339,8 +1339,8 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,stl,1.5,False,0.2264,0.2807,book,0.2668
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,stl,2.5,False,0.0659,0.1113,book,0.0997
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,blk,0.5,False,0.5993,0.6488,book,0.6361
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,blk,1.5,False,0.2447,0.3115,book,0.2944
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,blk,2.5,False,0.0779,0.128,book,0.1152
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,blk,1.5,False,0.2447,0.3084,book,0.2921
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,blk,2.5,False,0.0779,0.1246,book,0.1126
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pra,15.5,False,0.7887,0.767,est,0.7726
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pra,16.5,False,0.7417,0.7169,est,0.7233
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pra,17.5,False,0.6886,0.661,est,0.6681
@@ -1352,15 +1352,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pra,23.5,False,0.3649,0.3364,est,0.3437
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pra,24.5,False,0.3162,0.2897,est,0.2965
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pra,25.5,False,0.2737,0.2495,est,0.2557
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,14.5,False,0.7633,0.7548,est,0.757
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,15.5,False,0.7087,0.6989,est,0.7014
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,16.5,False,0.654,0.6434,est,0.6461
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,17.5,False,0.5948,0.5835,est,0.5864
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,18.5,True,0.5354,0.5238,book,0.5268
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,19.5,False,0.4768,0.4652,est,0.4682
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,20.5,False,0.4242,0.4128,est,0.4157
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,21.5,False,0.368,0.3573,est,0.36
-401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,22.5,False,0.3196,0.3096,est,0.3121
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,14.5,False,0.7633,0.7486,est,0.7523
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,15.5,False,0.7087,0.6919,est,0.6962
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,16.5,False,0.654,0.6357,est,0.6404
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,17.5,False,0.5948,0.5754,est,0.5804
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,18.5,True,0.5354,0.5155,book,0.5206
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,19.5,False,0.4768,0.457,est,0.4621
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,20.5,False,0.4242,0.4048,est,0.4097
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,21.5,False,0.368,0.3497,est,0.3544
+401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pr,22.5,False,0.3196,0.3025,est,0.3069
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pa,9.5,False,0.7718,0.726,book,0.7377
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pa,10.5,False,0.7073,0.6919,est,0.6958
 401910218,PHI @ SAC,SAC,1630173,Precious Achiuwa,pa,11.5,False,0.6388,0.6217,est,0.6261
@@ -1392,13 +1392,13 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,reb,3.5,False,0.4882,0.3846,book,0.4111
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,reb,4.5,False,0.3089,0.2296,book,0.2499
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,reb,5.5,False,0.1763,0.128,book,0.1404
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,4.5,False,0.8742,0.8048,book,0.8226
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,4.5,False,0.8742,0.8029,book,0.8212
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,5.5,False,0.7803,0.6962,book,0.7177
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,6.5,False,0.6691,0.5709,book,0.596
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,7.5,True,0.5513,0.4357,book,0.4653
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,8.5,False,0.4304,0.3157,book,0.3451
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,9.5,False,0.3226,0.2129,book,0.241
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,10.5,False,0.2317,0.1391,book,0.1628
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,6.5,False,0.6691,0.5695,book,0.595
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,7.5,True,0.5513,0.4367,book,0.466
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,8.5,False,0.4304,0.3179,book,0.3467
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,9.5,False,0.3226,0.2158,book,0.2432
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ast,10.5,False,0.2317,0.1397,book,0.1633
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,fg3m,0.5,False,0.943,0.8921,book,0.9051
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,fg3m,1.5,False,0.7903,0.7323,book,0.7471
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,fg3m,2.5,True,0.5733,0.5173,book,0.5316
@@ -1409,35 +1409,35 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,stl,2.5,False,0.0549,0.0697,book,0.0659
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,blk,0.5,False,0.2963,,model only,0.2963
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,blk,1.5,False,0.0539,,model only,0.0539
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,29.5,False,0.7242,0.6827,book,0.6933
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,30.5,False,0.6888,0.6452,est,0.6563
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,31.5,False,0.6548,0.609,est,0.6207
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,32.5,False,0.6177,0.5702,est,0.5823
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,33.5,False,0.583,0.5345,est,0.547
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,34.5,True,0.547,0.4979,book,0.5105
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,35.5,False,0.5154,0.4663,est,0.4789
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,36.5,False,0.4812,0.4324,est,0.4449
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,37.5,False,0.4456,0.3976,est,0.4098
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,38.5,False,0.4143,0.3674,est,0.3794
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,39.5,False,0.3808,0.3212,book,0.3365
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,23.5,False,0.6633,0.6436,est,0.6487
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,24.5,False,0.6244,0.6038,est,0.6091
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,25.5,False,0.5827,0.5615,est,0.5669
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,26.5,False,0.547,0.5254,est,0.5309
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,27.5,True,0.507,0.4852,book,0.4908
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,28.5,False,0.4713,0.4497,est,0.4552
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,29.5,False,0.4337,0.4125,est,0.4179
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,30.5,False,0.3966,0.376,est,0.3813
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,31.5,False,0.3608,0.3409,est,0.346
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,27.5,False,0.6715,0.6427,est,0.6501
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,28.5,False,0.6357,0.6056,est,0.6133
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,29.5,False,0.6,0.569,est,0.5769
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,30.5,False,0.5615,0.5299,est,0.538
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,31.5,True,0.5246,0.4927,book,0.5009
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,32.5,False,0.4899,0.4581,est,0.4662
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,33.5,False,0.4562,0.4248,est,0.4328
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,34.5,False,0.4214,0.3907,est,0.3985
-401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,35.5,False,0.388,0.3581,est,0.3657
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,29.5,False,0.7242,0.6792,book,0.6907
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,30.5,False,0.6888,0.6432,est,0.6549
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,31.5,False,0.6548,0.607,est,0.6192
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,32.5,False,0.6177,0.5681,est,0.5808
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,33.5,False,0.583,0.5324,est,0.5454
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,34.5,True,0.547,0.4958,book,0.5089
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,35.5,False,0.5154,0.4642,est,0.4773
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,36.5,False,0.4812,0.4303,est,0.4433
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,37.5,False,0.4456,0.3956,est,0.4084
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,38.5,False,0.4143,0.3655,est,0.378
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pra,39.5,False,0.3808,0.3147,book,0.3316
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,23.5,False,0.6633,0.6397,est,0.6457
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,24.5,False,0.6244,0.5997,est,0.606
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,25.5,False,0.5827,0.5572,est,0.5637
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,26.5,False,0.547,0.5211,est,0.5277
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,27.5,True,0.507,0.4809,book,0.4876
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,28.5,False,0.4713,0.4454,est,0.4521
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,29.5,False,0.4337,0.4083,est,0.4148
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,30.5,False,0.3966,0.3719,est,0.3783
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pr,31.5,False,0.3608,0.3371,est,0.3431
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,27.5,False,0.6715,0.6417,est,0.6494
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,28.5,False,0.6357,0.6045,est,0.6125
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,29.5,False,0.6,0.5679,est,0.5761
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,30.5,False,0.5615,0.5288,est,0.5372
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,31.5,True,0.5246,0.4916,book,0.5
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,32.5,False,0.4899,0.457,est,0.4654
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,33.5,False,0.4562,0.4237,est,0.432
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,34.5,False,0.4214,0.3896,est,0.3978
+401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,pa,35.5,False,0.388,0.3571,est,0.365
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ra,7.5,False,0.8629,0.7798,est,0.8011
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ra,8.5,False,0.7866,0.6747,est,0.7033
 401910218,PHI @ SAC,SAC,905142620,Darius Acuff Jr.,ra,9.5,False,0.701,0.5688,est,0.6026
@@ -1492,7 +1492,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,16.5,False,0.6399,0.5743,est,0.5911
 401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,17.5,True,0.5807,0.5126,book,0.53
 401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,18.5,False,0.5232,0.4545,est,0.4721
-401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,19.5,False,0.4679,0.4099,book,0.4248
+401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,19.5,False,0.4679,0.4117,book,0.4261
 401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,20.5,False,0.4143,0.3495,est,0.3661
 401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pr,21.5,False,0.3629,0.3019,est,0.3175
 401910218,PHI @ SAC,SAC,1629631,De'Andre Hunter,pa,11.5,False,0.7855,0.7458,est,0.756
@@ -1587,7 +1587,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,pts,11.5,False,0.1791,0.4742,book,0.3987
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,pts,12.5,False,0.1417,0.362,est,0.3056
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,pts,13.5,False,0.1111,0.3004,est,0.252
-401910218,PHI @ SAC,SAC,1628370,Malik Monk,pts,14.5,False,0.0851,0.3095,book,0.2521
+401910218,PHI @ SAC,SAC,1628370,Malik Monk,pts,14.5,False,0.0851,0.3084,book,0.2512
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,reb,0.5,False,0.7528,,model only,0.7528
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,reb,1.5,False,0.4526,,model only,0.4526
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,reb,2.5,False,0.2311,,model only,0.2311
@@ -1599,7 +1599,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,ast,3.5,False,0.267,0.4627,book,0.4126
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,ast,4.5,False,0.1483,0.3005,book,0.2615
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,ast,5.5,False,0.0771,0.1808,book,0.1543
-401910218,PHI @ SAC,SAC,1628370,Malik Monk,fg3m,0.5,False,0.6232,0.7241,book,0.6983
+401910218,PHI @ SAC,SAC,1628370,Malik Monk,fg3m,0.5,False,0.6232,0.7231,book,0.6975
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,fg3m,1.5,False,0.2624,0.4307,book,0.3876
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,fg3m,2.5,False,0.0847,0.2105,book,0.1783
 401910218,PHI @ SAC,SAC,1628370,Malik Monk,fg3m,3.5,False,0.0213,0.0944,book,0.0757
@@ -1712,18 +1712,18 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pts,8.5,False,0.4003,0.3389,est,0.3547
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pts,9.5,False,0.3259,0.2708,est,0.2849
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pts,10.5,False,0.2588,0.2114,est,0.2236
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,1.5,False,0.9226,0.8973,est,0.9038
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,2.5,False,0.8248,0.7596,book,0.7763
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,1.5,False,0.9226,0.8981,est,0.9044
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,2.5,False,0.8248,0.7599,book,0.7765
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,3.5,False,0.6991,0.6241,book,0.6433
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,4.5,True,0.5604,0.4831,book,0.5029
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,4.5,True,0.5604,0.4853,book,0.5045
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,5.5,False,0.4266,0.35,book,0.3696
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,6.5,False,0.3084,0.2427,book,0.2595
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,7.5,False,0.2132,0.1634,book,0.1762
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,6.5,False,0.3084,0.2421,book,0.2591
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,reb,7.5,False,0.2132,0.1637,book,0.1764
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,0.5,False,0.7635,,model only,0.7635
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,1.5,False,0.4629,0.4787,book,0.4747
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,2.5,False,0.233,0.2492,book,0.2451
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,2.5,False,0.233,0.2479,book,0.2441
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,3.5,False,0.099,0.1214,book,0.1157
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,4.5,False,0.0384,0.0563,book,0.0517
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,ast,4.5,False,0.0384,0.057,book,0.0522
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,fg3m,0.5,False,0.2099,,model only,0.2099
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,fg3m,1.5,False,0.0242,,model only,0.0242
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,fg3m,2.5,False,0.0015,,model only,0.0015
@@ -1742,15 +1742,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pra,17.5,False,0.3241,,model only,0.3241
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pra,18.5,False,0.2782,,model only,0.2782
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pra,19.5,False,0.2365,,model only,0.2365
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,7.5,False,0.8187,0.7774,est,0.788
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,8.5,False,0.7618,0.7121,est,0.7248
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,9.5,False,0.7019,0.6455,est,0.66
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,10.5,False,0.6382,0.577,est,0.5927
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,11.5,True,0.5697,0.5059,book,0.5222
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,12.5,False,0.507,0.443,est,0.4594
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,13.5,False,0.4442,0.382,est,0.3979
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,14.5,False,0.3854,0.3265,est,0.3416
-401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,15.5,False,0.3321,0.2777,est,0.2917
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,7.5,False,0.8187,0.776,est,0.787
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,8.5,False,0.7618,0.7104,est,0.7236
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,9.5,False,0.7019,0.6437,est,0.6586
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,10.5,False,0.6382,0.5751,est,0.5913
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,11.5,True,0.5697,0.5039,book,0.5208
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,12.5,False,0.507,0.441,est,0.4579
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,13.5,False,0.4442,0.3801,est,0.3965
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,14.5,False,0.3854,0.3248,est,0.3403
+401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pr,15.5,False,0.3321,0.2761,est,0.2905
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pa,5.5,False,0.7778,,model only,0.7778
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pa,6.5,False,0.6988,,model only,0.6988
 401910218,PHI @ SAC,SAC,1642875,Maxime Raynaud,pa,7.5,False,0.6189,,model only,0.6189
@@ -1818,7 +1818,7 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pr,28.5,False,0.428,0.3752,est,0.3887
 401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pr,29.5,False,0.3816,0.3362,book,0.3478
 401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pa,13.5,False,0.7956,0.742,est,0.7557
-401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pa,14.5,False,0.7458,0.6721,book,0.691
+401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pa,14.5,False,0.7458,0.6728,book,0.6915
 401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pa,15.5,False,0.6903,0.6222,est,0.6396
 401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pa,16.5,False,0.6333,0.5607,est,0.5793
 401910218,PHI @ SAC,SAC,1627734,Domantas Sabonis,pa,17.5,True,0.5769,0.5019,book,0.5211
@@ -2044,10 +2044,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,ast,2.5,False,0.1796,,model only,0.1796
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,ast,3.5,False,0.0666,,model only,0.0666
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,ast,4.5,False,0.0227,,model only,0.0227
-401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,0.5,False,0.5362,0.7241,book,0.676
-401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,1.5,True,0.148,0.4144,book,0.3462
-401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,2.5,False,0.0269,0.1923,book,0.15
-401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,3.5,False,0.0042,0.085,book,0.0643
+401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,0.5,False,0.5362,0.7202,book,0.6731
+401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,1.5,True,0.148,0.4126,book,0.3449
+401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,2.5,False,0.0269,0.1919,book,0.1497
+401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,fg3m,3.5,False,0.0042,0.082,book,0.0621
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,stl,0.5,False,0.5593,,model only,0.5593
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,stl,1.5,False,0.2157,,model only,0.2157
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,stl,2.5,False,0.0703,,model only,0.0703
@@ -2089,15 +2089,15 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,ra,4.5,False,0.2838,,model only,0.2838
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,ra,5.5,False,0.165,,model only,0.165
 401910218,PHI @ SAC,PHI,203484,Kentavious Caldwell-Pope,ra,6.5,False,0.0926,,model only,0.0926
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,10.5,False,0.7037,0.7524,est,0.7399
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,11.5,False,0.635,0.6589,book,0.6528
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,12.5,False,0.5665,0.6257,est,0.6106
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,13.5,False,0.4969,0.5582,est,0.5425
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,14.5,True,0.4329,0.4941,book,0.4784
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,10.5,False,0.7037,0.7499,est,0.7381
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,11.5,False,0.635,0.6531,book,0.6485
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,12.5,False,0.5665,0.6226,est,0.6083
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,13.5,False,0.4969,0.5549,est,0.5401
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,14.5,True,0.4329,0.4908,book,0.476
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,15.5,False,0.3708,0.484,book,0.455
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,16.5,False,0.3135,0.3688,est,0.3546
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,17.5,False,0.2621,0.3136,book,0.3004
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,18.5,False,0.2185,0.2635,est,0.252
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,16.5,False,0.3135,0.3657,est,0.3524
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,17.5,False,0.2621,0.3095,book,0.2974
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,pts,18.5,False,0.2185,0.2609,est,0.2501
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,reb,2.5,False,0.8511,0.8567,book,0.8553
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,reb,3.5,False,0.7081,0.7462,book,0.7365
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,reb,4.5,False,0.5434,0.6078,book,0.5913
@@ -2112,10 +2112,10 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,ast,5.5,False,0.3292,0.3423,book,0.339
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,ast,6.5,False,0.206,0.2119,book,0.2104
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,ast,7.5,False,0.1223,0.1263,book,0.1253
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,0.5,False,0.8086,0.8116,book,0.8108
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,1.5,True,0.4876,0.5468,book,0.5316
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,2.5,False,0.2168,0.2939,book,0.2742
-401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,3.5,False,0.0736,0.1397,book,0.1228
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,0.5,False,0.8086,0.81,book,0.8097
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,1.5,True,0.4876,0.5386,book,0.5255
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,2.5,False,0.2168,0.2911,book,0.2721
+401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,fg3m,3.5,False,0.0736,0.1391,book,0.1223
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,stl,0.5,False,0.7558,0.7959,book,0.7856
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,stl,1.5,True,0.4335,0.5145,book,0.4938
 401910218,PHI @ SAC,PHI,1642845,VJ Edgecombe,stl,2.5,False,0.1998,0.2717,book,0.2533
@@ -2314,11 +2314,11 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,ast,6.5,False,0.2999,0.2921,book,0.2941
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,ast,7.5,False,0.1955,0.1825,book,0.1858
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,ast,8.5,False,0.1185,0.1087,book,0.1112
-401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,0.5,False,0.9022,0.9024,book,0.9023
-401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,1.5,False,0.6812,0.7538,book,0.7352
-401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,2.5,True,0.4334,0.5444,book,0.516
-401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,3.5,False,0.2313,0.335,book,0.3085
-401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,4.5,False,0.1042,0.1851,book,0.1644
+401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,0.5,False,0.9022,0.9054,book,0.9046
+401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,1.5,False,0.6812,0.7576,book,0.738
+401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,2.5,True,0.4334,0.5452,book,0.5166
+401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,3.5,False,0.2313,0.3374,book,0.3102
+401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,fg3m,4.5,False,0.1042,0.1833,book,0.1631
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,stl,0.5,False,0.7138,0.7038,book,0.7064
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,stl,1.5,True,0.3651,0.3694,book,0.3683
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,stl,2.5,False,0.1517,0.1576,book,0.1561
@@ -2361,28 +2361,28 @@ game_id,matchup,team,player_id,player,stat,line,main,p_over_model,p_over_market,
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,ra,10.5,False,0.2741,0.29,est,0.2859
 401910218,PHI @ SAC,PHI,1630178,Tyrese Maxey,ra,11.5,False,0.1923,0.2048,est,0.2016
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,6.5,False,0.6629,0.782,est,0.7515
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,7.5,False,0.5784,0.6043,book,0.5977
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,8.5,False,0.4928,0.6393,est,0.6018
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,9.5,False,0.4132,0.465,book,0.4517
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,7.5,False,0.5784,0.7145,est,0.6796
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,8.5,False,0.4928,0.5265,book,0.5179
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,9.5,False,0.4132,0.5623,est,0.5241
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,10.5,True,0.3422,0.4869,book,0.4499
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,11.5,False,0.282,0.3423,book,0.3269
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,11.5,False,0.282,0.4174,est,0.3827
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,12.5,False,0.2231,0.3437,est,0.3129
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,13.5,False,0.1773,0.2822,est,0.2554
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,14.5,False,0.1398,0.2023,book,0.1863
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,pts,14.5,False,0.1398,0.2287,est,0.2059
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,0.5,False,0.7731,,model only,0.7731
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,1.5,False,0.4691,0.4307,book,0.4405
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,2.5,False,0.2347,0.2077,book,0.2146
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,1.5,False,0.4691,0.4287,book,0.439
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,2.5,False,0.2347,0.2072,book,0.2142
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,3.5,False,0.1013,0.0925,book,0.0948
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,4.5,False,0.0395,0.0454,book,0.0439
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,reb,4.5,False,0.0395,0.0445,book,0.0432
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,ast,0.5,False,0.7388,,model only,0.7388
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,ast,1.5,False,0.4165,,model only,0.4165
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,ast,2.5,False,0.1914,0.2019,book,0.1992
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,ast,2.5,False,0.1914,0.2014,book,0.1988
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,ast,3.5,False,0.0745,0.0907,book,0.0866
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,ast,4.5,False,0.0265,0.0445,book,0.0399
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,0.5,False,0.8108,0.8148,book,0.8138
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,1.5,True,0.4827,0.5758,book,0.552
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,2.5,False,0.2141,0.3411,book,0.3086
-401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,3.5,False,0.0766,0.1784,book,0.1523
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,1.5,True,0.4827,0.5716,book,0.5488
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,2.5,False,0.2141,0.3398,book,0.3076
+401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,fg3m,3.5,False,0.0766,0.1777,book,0.1518
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,stl,0.5,False,0.3911,,model only,0.3911
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,stl,1.5,False,0.0983,,model only,0.0983
 401910218,PHI @ SAC,PHI,1629014,Anfernee Simons,blk,0.5,False,0.074,,model only,0.074

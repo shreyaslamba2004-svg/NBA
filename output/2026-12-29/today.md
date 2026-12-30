@@ -1,6 +1,6 @@
 # NBA model · Tue 29 Dec 2026 (US date)
 
-Updated **Wed 30 Dec, 01:58 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Wed 30 Dec, 02:03 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-29/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -33,9 +33,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Kevin Durant AST over 5.5 (6+) | HOU @ LAL | draftkings | 6.12 | 5.29 | 3.39 | 29.5% | 15.3% | 18.9% | +15.8% | +80.8% | 0.8% |
 | Kevin Durant PRA over 39.5 (40+) | HOU @ LAL | draftkings | 7.40 | 6.42 | 4.15 | 24.1% | 12.6% | 15.6% | +15.2% | +78.4% | 0.6% |
 | Kevin Durant PA over 34.5 (35+) | HOU @ LAL | draftkings | 7.70 | 6.71 | 4.36 | 22.9% | 12.1% | 14.9% | +14.7% | +76.4% | 0.5% |
+| Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 10.70 | 9.43 | 6.25 | 16.0% | 8.7% | 10.6% | +13.4% | +71.2% | 0.3% |
 | Joel Embiid PRA over 49.5 (50+) | PHI @ SAC | draftkings | 12.40 | 11.06 | 7.45 | 13.4% | 7.5% | 9.0% | +12.1% | +66.4% | 0.3% |
 | Kevin Durant PR over 44.5 (45+) | HOU @ LAL | draftkings | 25.00 | 22.37 | 15.16 | 6.6% | 3.7% | 4.5% | +11.8% | +64.9% | 0.1% |
-| Darius Acuff Jr. AST over 11.5 (12+) | PHI @ SAC | draftkings | 10.30 | 9.22 | 6.25 | 16.0% | 9.1% | 10.8% | +11.7% | +64.8% | 0.3% |
 | Joel Embiid PRA over 54.5 (55+) | PHI @ SAC | draftkings | 22.00 | 19.72 | 13.42 | 7.4% | 4.2% | 5.1% | +11.5% | +63.9% | 0.1% |
 | Scoot Henderson AST over 3.5 (4+) | BKN @ POR | draftkings | 7.40 | 6.64 | 4.52 | 22.1% | 12.6% | 15.1% | +11.5% | +63.7% | 0.4% |
 | Alperen Sengun PTS over 39.5 (40+) | HOU @ LAL | draftkings | 26.00 | 23.36 | 15.92 | 6.3% | 3.6% | 4.3% | +11.3% | +63.4% | 0.1% |
@@ -46,10 +46,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Day'Ron Sharpe STL over 3.5 (4+) | BKN @ POR | draftkings | 16.60 | 15.29 | 10.90 | 9.2% | 5.6% | 6.5% | +8.5% | +52.3% | 0.1% |
 | Ja Morant PR over 29.5 (30+) | BKN @ POR | draftkings | 8.30 | 7.72 | 5.59 | 17.9% | 11.3% | 13.0% | +7.6% | +48.5% | 0.3% |
 | Fred VanVleet AST over 9.5 (10+) | HOU @ LAL | draftkings | 15.60 | 14.56 | 10.60 | 9.4% | 6.0% | 6.9% | +7.2% | +47.2% | 0.1% |
+| Darius Acuff Jr. PRA over 54.5 (55+) | PHI @ SAC | draftkings | 19.00 | 17.73 | 12.92 | 7.7% | 4.9% | 5.6% | +7.2% | +47.1% | 0.1% |
 | Deni Avdija AST over 9.5 (10+) | BKN @ POR | draftkings | 11.40 | 10.65 | 7.77 | 12.9% | 8.2% | 9.4% | +7.1% | +46.7% | 0.2% |
 | Domantas Sabonis PA over 29.5 (30+) | PHI @ SAC | draftkings | 14.20 | 13.28 | 9.73 | 10.3% | 6.6% | 7.5% | +6.9% | +46.0% | 0.1% |
 | Alperen Sengun AST over 11.5 (12+) | HOU @ LAL | draftkings | 16.60 | 15.60 | 11.50 | 8.7% | 5.6% | 6.4% | +6.5% | +44.3% | 0.1% |
-| Darius Acuff Jr. PRA over 54.5 (55+) | PHI @ SAC | draftkings | 18.60 | 17.48 | 12.92 | 7.7% | 5.0% | 5.7% | +6.4% | +44.0% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -75,7 +75,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| BKN @ POR | Wed 30 Dec 14:00 | 107.2–115.0 | BKN 29% | 3.43 / 1.41 | POR -7.5 | 222.5 | POR -9.5 covers 45%; o223.5 47% |
+| BKN @ POR | Wed 30 Dec 14:00 | 107.2–115.0 | BKN 29% | 3.43 / 1.41 | POR -7.5 | 222.5 | POR -10.5 covers 42%; o223.5 47% |
 | PHI @ SAC | Wed 30 Dec 14:00 | 115.6–110.0 | PHI 66% | 1.52 / 2.93 | SAC +5.5 | 225.5 | SAC +10.5 covers 64%; o227.5 46% |
 | HOU @ LAL | Wed 30 Dec 14:30 | 111.9–111.2 | HOU 52% | 1.92 / 2.09 | LAL +1.5 | 223.5 | LAL +1.5 covers 51%; o225.5 45% |
 
@@ -150,7 +150,6 @@ Out: Leaky Black (SAC), Jonathan Mogbo (SAC), Keegan Murray (SAC), Ben Simmons (
 | De'Andre Hunter PTS over 13.5 (14+) | PHI @ SAC | pointsbetau | 2.05 | 2.04 | 1.93 | 51.9% | 48.1% | 49.1% | +0.6% | +6.5% | 0.1% |
 | Zach LaVine RA over 5.5 (6+) | PHI @ SAC | draftkings | 1.85 | 1.85 | 1.55 | 64.6% | 50.5% | 54.1% | +0.4% | +19.8% | 0.1% |
 | VJ Edgecombe PTS under 14.5 | PHI @ SAC | pointsbetau | 1.95 | 1.95 | 1.76 | 56.7% | 49.5% | 51.3% | +0.2% | +10.7% | 0.1% |
-| Darius Acuff Jr. AST over 7.5 (8+) | PHI @ SAC | draftkings | 2.15 | 2.15 | 1.81 | 55.1% | 43.6% | 46.5% | +0.0% | +18.5% | 0.0% |
 
 <details><summary>PHI players (confirmed only)</summary>
 
@@ -162,8 +161,8 @@ Out: Leaky Black (SAC), Jonathan Mogbo (SAC), Keegan Murray (SAC), Ben Simmons (
 | Joel Embiid | 100% | 30.8<br><sub>31,-,-,-,31</sub> | 23.6<br><sub>30,-,-,-,16</sub> | 21.5 · 23.5<br><sub>o 50% · u 50%</sub> | 8.3<br><sub>3,-,-,-,10</sub> | 8.5<br><sub>o 45% · u 55%</sub> | 4.4<br><sub>1,-,-,-,4</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 0.8<br><sub>1,-,-,-,1</sub> |  | 0.9 | 1.1 | 2.8 | 36.3 |
 | Dominick Barlow | 100% | 21.9<br><sub>18,14,13,23,26</sub> | 7.4<br><sub>2,4,4,10,6</sub> |  | 4.5<br><sub>4,2,1,4,4</sub> |  | 0.9<br><sub>0,0,0,0,1</sub> |  | 0.2<br><sub>0,0,0,0,0</sub> |  | 0.9 | 0.9 | 0.7 | 12.8 |
 | Dean Wade | 91% | 21.5<br><sub>23,21,23,22,21</sub> | 4.2<br><sub>3,6,6,5,5</sub> | 4.5 · 4.5<br><sub>o 47% · u 53%</sub> | 3.5<br><sub>5,1,5,4,3</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.3<br><sub>4,1,2,3,0</sub> |  | 0.6<br><sub>1,2,2,1,1</sub> | 0.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.4 | 0.4 | 9.1 |
-| Kentavious Caldwell-Pope | 99% | 21.0<br><sub>16,22,20,17,21</sub> | 5.5<br><sub>0,3,5,6,6</sub> | 6.5 · –<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>1,3,4,3,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.4<br><sub>2,1,1,0,1</sub> |  | 0.7<br><sub>0,1,1,2,1</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 0.2 | 0.6 | 8.9 |
-| Anfernee Simons | 99% | 20.2<br><sub>12,14,26,18,20</sub> | 9.2<br><sub>2,5,12,9,17</sub> | 9.5 · –<br><sub>o 45% · u 55%</sub> | 1.6<br><sub>1,0,2,1,4</sub> |  | 1.5<br><sub>0,0,2,4,1</sub> |  | 1.6<br><sub>0,1,2,3,5</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.5 | 0.1 | 0.6 | 12.2 |
+| Kentavious Caldwell-Pope | 99% | 21.0<br><sub>16,22,20,17,21</sub> | 5.5<br><sub>0,3,5,6,6</sub> | 6.5 · –<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>1,3,4,3,1</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.4<br><sub>2,1,1,0,1</sub> |  | 0.7<br><sub>0,1,1,2,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 0.9 | 0.2 | 0.6 | 8.9 |
+| Anfernee Simons | 99% | 20.2<br><sub>12,14,26,18,20</sub> | 9.2<br><sub>2,5,12,9,17</sub> | 8.5 · –<br><sub>o 45% · u 55%</sub> | 1.6<br><sub>1,0,2,1,4</sub> |  | 1.5<br><sub>0,0,2,4,1</sub> |  | 1.6<br><sub>0,1,2,3,5</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 0.5 | 0.1 | 0.6 | 12.2 |
 | Adem Bona | 99% | 14.1<br><sub>4,25,19,17,14</sub> | 3.8<br><sub>0,4,8,4,2</sub> |  | 3.9<br><sub>0,3,5,2,5</sub> |  | 0.5<br><sub>0,0,0,1,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.4 | 0.9 | 0.6 | 8.2 |
 | Jabari Walker | 76% | 8.7<br><sub>-,6,20,5,-</sub> | 3.1<br><sub>-,1,9,0,-</sub> |  | 2.2<br><sub>-,1,1,3,-</sub> |  | 0.5<br><sub>-,0,0,1,-</sub> |  | 0.2<br><sub>-,0,2,0,-</sub> |  | 0.3 | 0.1 | 0.3 | 5.9 |
 | Justin Edwards | 58% | 7.2<br><sub>-,-,7,4,-</sub> | 2.9<br><sub>-,-,5,0,-</sub> |  | 0.9<br><sub>-,-,2,1,-</sub> |  | 0.5<br><sub>-,-,1,0,-</sub> |  | 0.3<br><sub>-,-,1,0,-</sub> |  | 0.3 | 0.1 | 0.3 | 4.2 |

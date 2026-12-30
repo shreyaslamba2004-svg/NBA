@@ -6223,3 +6223,6 @@ checked_utc,game,mins_to_tip,nba_id_found,source
 2026-12-30T02:57Z,BKN@POR,2,False,espn
 2026-12-30T02:57Z,PHI@SAC,2,False,espn
 2026-12-30T02:57Z,HOU@LAL,32,False,none
+2026-12-30T03:02Z,BKN@POR,-3,False,espn
+2026-12-30T03:02Z,PHI@SAC,-3,False,espn
+2026-12-30T03:02Z,HOU@LAL,27,False,none

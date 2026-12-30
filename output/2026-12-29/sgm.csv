@@ -1,23 +1,23 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BKN @ POR,Mikel Brown Jr. pts under 17.5 + POR win,2,0.5123,0.4385,2.28,2.39,2.44,0.0703,1.041,2.10-2.50
-BKN @ POR,Mikel Brown Jr. pa under 21.5 + POR win,2,0.5054,0.4306,2.32,2.44,2.45,0.0555,1.049,2.10-2.50
-BKN @ POR,Mikel Brown Jr. pra under 24.5 + POR win,2,0.5041,0.4404,2.27,2.38,2.36,0.0381,1.044,2.10-2.50
+BKN @ POR,Mikel Brown Jr. pts under 17.5 + POR win,2,0.5123,0.4389,2.28,2.39,2.44,0.0713,1.041,2.10-2.50
+BKN @ POR,Mikel Brown Jr. pa under 21.5 + POR win,2,0.5054,0.431,2.32,2.44,2.45,0.0565,1.049,2.10-2.50
+BKN @ POR,Mikel Brown Jr. pra under 24.5 + POR win,2,0.5041,0.4408,2.27,2.38,2.36,0.0391,1.044,2.10-2.50
 BKN @ POR,Egor Demin pts under 9.5 + Donovan Clingan 5+ pa,2,0.5535,0.4806,2.08,2.18,2.08,-0.0018,1.0,1.85-2.10
 BKN @ POR,Egor Demin pts under 9.5 + Toumani Camara 10+ pra,2,0.5537,0.48,2.08,2.19,2.08,-0.003,0.998,1.85-2.10
 BKN @ POR,Mikel Brown Jr. pts under 17.5 + Danny Wolf 5+ pa,2,0.6266,0.4744,2.11,2.21,2.1,-0.006,0.996,1.85-2.10
-BKN @ POR,POR win + Ja Morant 15+ pr,2,0.5875,0.5993,1.67,1.75,1.59,-0.0457,1.023,1.50-1.65
+BKN @ POR,POR win + Ja Morant 15+ pr,2,0.5875,0.5998,1.67,1.75,1.59,-0.0448,1.023,1.50-1.65
+BKN @ POR,POR win + Toumani Camara 10+ pa,2,0.583,0.5988,1.67,1.75,1.59,-0.0467,1.023,1.50-1.65
 BKN @ POR,Danny Wolf 3pm under 1.5 + Donovan Clingan 5+ pa,2,0.6445,0.5167,1.94,2.03,1.84,-0.0474,1.001,1.65-1.85
-BKN @ POR,POR win + Toumani Camara 10+ pa,2,0.583,0.5983,1.67,1.76,1.59,-0.0476,1.023,1.50-1.65
+BKN @ POR,POR win + Deni Avdija 4+ ast,2,0.5989,0.601,1.66,1.75,1.58,-0.0483,1.012,1.50-1.65
 BKN @ POR,Danny Wolf 3pm under 1.5 + Toumani Camara 10+ pra,2,0.6444,0.5158,1.94,2.04,1.84,-0.0491,0.999,1.65-1.85
-BKN @ POR,POR win + Deni Avdija 4+ ast,2,0.5989,0.6004,1.67,1.75,1.58,-0.0492,1.012,1.50-1.65
-BKN @ POR,POR win + Deni Avdija 4+ ast + Ja Morant 4+ ast,3,0.5242,0.4975,2.01,2.11,1.85,-0.0802,1.027,1.65-1.85
+BKN @ POR,POR win + Deni Avdija 4+ ast + Ja Morant 4+ ast,3,0.5242,0.498,2.01,2.11,1.85,-0.0794,1.027,1.65-1.85
 PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 15+ pra,2,0.5589,0.4256,2.35,2.47,2.46,0.0489,0.995,2.10-2.50
-PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 10+ pr,2,0.6286,0.4891,2.04,2.15,2.14,0.0455,1.0,2.10-2.50
+PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 10+ pr,2,0.6286,0.4882,2.05,2.15,2.14,0.0462,1.0,2.10-2.50
 PHI @ SAC,Tyrese Maxey pts under 27.5 + De'Andre Hunter 1+ 3pm,2,0.5642,0.4441,2.25,2.36,2.34,0.0399,0.999,2.10-2.50
 PHI @ SAC,Tyrese Maxey pts under 27.5 + Domantas Sabonis 15+ pr,2,0.6292,0.4987,2.01,2.11,2.08,0.037,0.999,1.85-2.10
+PHI @ SAC,Anfernee Simons pts under 10.5 + Domantas Sabonis 10+ pa,2,0.6169,0.4908,2.04,2.14,2.08,0.0212,0.999,1.85-2.10
 PHI @ SAC,Anfernee Simons pts under 10.5 + Domantas Sabonis 15+ pr,2,0.6259,0.4978,2.01,2.11,2.05,0.0205,0.999,1.85-2.10
-PHI @ SAC,Anfernee Simons pts under 10.5 + Domantas Sabonis 10+ pa,2,0.6169,0.4919,2.03,2.13,2.07,0.0203,0.999,1.85-2.10
-PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.8098,0.5787,1.73,1.81,1.73,0.0008,1.0,1.65-1.85
+PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + De'Andre Hunter 10+ pr,2,0.8098,0.5776,1.73,1.82,1.73,0.0015,1.0,1.65-1.85
 PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + Zach LaVine 15+ pra,2,0.7812,0.5612,1.78,1.87,1.78,-0.0007,1.0,1.65-1.85
 PHI @ SAC,Kentavious Caldwell-Pope 3pm under 1.5 + Domantas Sabonis 20+ pra,2,0.7853,0.5663,1.77,1.85,1.76,-0.0037,0.999,1.65-1.85
 PHI @ SAC,De'Andre Hunter 15+ pra + Domantas Sabonis 20+ pr,2,0.7064,0.6052,1.65,1.73,1.53,-0.0712,1.005,1.50-1.65
