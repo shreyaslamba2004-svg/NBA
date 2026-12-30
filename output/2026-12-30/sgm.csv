@@ -1,44 +1,44 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NOP @ DET,DET win + Zion Williamson pa under 24.5,2,0.4482,0.4044,2.47,2.6,2.48,0.0034,1.054,2.10-2.50
-NOP @ DET,Kevin Huerter 11+ pts + DET win,2,0.4396,0.396,2.53,2.65,2.49,-0.013,1.034,2.10-2.50
-NOP @ DET,DET win + Kevin Huerter 18+ pra,2,0.4422,0.4071,2.46,2.58,2.41,-0.0191,1.039,2.10-2.50
+NOP @ DET,DET win + Zion Williamson pts under 21.5,2,0.4515,0.4062,2.46,2.59,2.46,-0.0009,1.048,2.10-2.50
+NOP @ DET,DET win + Zion Williamson pa under 24.5,2,0.4482,0.4141,2.41,2.54,2.4,-0.006,1.054,2.10-2.50
+NOP @ DET,DET win + Kevin Huerter 11+ pts,2,0.4396,0.3966,2.52,2.65,2.48,-0.0158,1.034,2.10-2.50
 NOP @ DET,DET win + Kevin Huerter 10+ pa,2,0.6423,0.6056,1.65,1.73,1.57,-0.0492,1.016,1.50-1.65
 NOP @ DET,DET win + Jeremiah Fears 1+ stl,2,0.549,0.5082,1.97,2.07,1.86,-0.0526,1.003,1.85-2.10
 NOP @ DET,DET win + Daniss Jenkins 10+ pts,2,0.6255,0.6006,1.66,1.75,1.57,-0.0563,1.015,1.50-1.65
 NOP @ DET,DET win + Ausar Thompson 4+ ast,2,0.6163,0.5877,1.7,1.79,1.6,-0.0579,1.011,1.50-1.65
 NOP @ DET,Zion Williamson 8+ ra + Kevin Huerter 10+ pa,2,0.5378,0.4563,2.19,2.3,2.05,-0.0646,1.007,1.85-2.10
-NOP @ DET,NOP +9.5 + Jeremiah Fears 10+ pa,2,0.477,0.4675,2.14,2.25,2.0,-0.0661,1.017,1.85-2.10
+NOP @ DET,NOP +9.5 + Jeremiah Fears 10+ pa,2,0.477,0.4678,2.14,2.24,2.0,-0.0663,1.017,1.85-2.10
 NOP @ DET,Jeremiah Fears 1+ stl + Kevin Huerter 10+ pa,2,0.6219,0.5322,1.88,1.97,1.75,-0.0699,1.004,1.65-1.85
 NOP @ DET,Jeremiah Fears 1+ stl + Derik Queen 4+ reb,2,0.5859,0.5081,1.97,2.07,1.82,-0.074,1.005,1.65-1.85
-NOP @ DET,Zion Williamson 8+ ra + Michael Porter Jr. 15+ pra,2,0.5834,0.5077,1.97,2.07,1.82,-0.0741,1.006,1.65-1.85
-WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5231,0.3998,2.5,2.63,2.43,-0.0266,1.006,2.10-2.50
-WAS @ TOR,WAS +7.5 + Trae Young 6+ ast,2,0.4451,0.4212,2.37,2.49,2.3,-0.0319,1.022,2.10-2.50
+NOP @ DET,Jeremiah Fears 1+ stl + Ausar Thompson 4+ ast,2,0.5993,0.5188,1.93,2.02,1.78,-0.0744,1.004,1.65-1.85
+WAS @ TOR,Alex Sarr 2+ ast + Trae Young 6+ ast,2,0.5231,0.4013,2.49,2.62,2.42,-0.028,1.006,2.10-2.50
 WAS @ TOR,WAS +7.5 + Trae Young 20+ pa,2,0.4439,0.4326,2.31,2.43,2.24,-0.0326,1.033,2.10-2.50
+WAS @ TOR,WAS +7.5 + Trae Young 6+ ast,2,0.4451,0.4228,2.37,2.48,2.29,-0.0333,1.022,2.10-2.50
 WAS @ TOR,Trae Young 8+ ast + Alex Sarr 1+ blk,2,0.6273,0.4911,2.04,2.14,1.96,-0.0368,1.004,1.85-2.10
 WAS @ TOR,Trae Young 11+ ra + Alex Sarr 1+ blk,2,0.5997,0.4697,2.13,2.24,2.05,-0.0371,1.003,1.85-2.10
 WAS @ TOR,Trae Young 8+ ast + Alex Sarr 1+ 3pm,2,0.5798,0.4614,2.17,2.28,2.08,-0.0414,1.005,1.85-2.10
-WAS @ TOR,Trae Young 8+ ast + Ja'Kobe Walter 10+ pra,2,0.6398,0.5167,1.94,2.03,1.84,-0.0493,1.002,1.65-1.85
-WAS @ TOR,Trae Young 11+ ra + Ja'Kobe Walter 5+ pa,2,0.6569,0.5309,1.88,1.98,1.79,-0.0506,1.001,1.65-1.85
-WAS @ TOR,Trae Young 8+ ast + Ja'Kobe Walter 5+ pa,2,0.6863,0.5546,1.8,1.89,1.71,-0.0514,1.0,1.65-1.85
+WAS @ TOR,Trae Young 8+ ast + Ja'Kobe Walter 10+ pra,2,0.6398,0.516,1.94,2.03,1.84,-0.0489,1.002,1.65-1.85
+WAS @ TOR,Trae Young 11+ ra + Ja'Kobe Walter 5+ pa,2,0.6569,0.5301,1.89,1.98,1.79,-0.0502,1.001,1.65-1.85
+WAS @ TOR,Trae Young 8+ ast + Ja'Kobe Walter 5+ pa,2,0.6863,0.5538,1.81,1.9,1.71,-0.0509,1.0,1.65-1.85
 WAS @ TOR,TOR win + Alex Sarr 1+ blk,2,0.6243,0.5903,1.69,1.78,1.58,-0.066,1.002,1.50-1.65
 WAS @ TOR,TOR win + RJ Barrett 1+ 3pm,2,0.5896,0.5744,1.74,1.83,1.62,-0.0707,1.008,1.50-1.65
-WAS @ TOR,TOR win + Trae Young 6+ ast,2,0.6144,0.5741,1.74,1.83,1.61,-0.0738,0.989,1.50-1.65
+WAS @ TOR,TOR win + Ja'Kobe Walter 1+ 3pm,2,0.6125,0.601,1.66,1.75,1.54,-0.0731,1.008,1.50-1.65
 BOS @ CHI,Nic Claxton pra under 18.5 + BOS win,2,0.489,0.4453,2.25,2.36,2.29,0.0208,1.027,2.10-2.50
 BOS @ CHI,Nic Claxton ra under 8.5 + BOS win,2,0.4614,0.4124,2.42,2.55,2.46,0.0159,1.011,2.10-2.50
 BOS @ CHI,Nic Claxton pr under 16.5 + BOS win,2,0.4934,0.4541,2.2,2.31,2.23,0.0145,1.026,2.10-2.50
 BOS @ CHI,Nic Claxton pra under 18.5 + Jayson Tatum 4+ reb,2,0.6282,0.4757,2.1,2.21,2.05,-0.0244,0.999,1.85-2.10
 BOS @ CHI,Nic Claxton pr under 16.5 + Jayson Tatum 4+ reb,2,0.6344,0.4855,2.06,2.16,2.0,-0.0294,0.999,1.85-2.10
 BOS @ CHI,Nic Claxton pra under 18.5 + Josh Giddey 15+ pra,2,0.6218,0.4726,2.12,2.22,2.05,-0.0299,0.995,1.85-2.10
-BOS @ CHI,Matas Buzelis pts under 14.5 + Mitchell Robinson 5+ pr,2,0.5917,0.5023,1.99,2.09,1.84,-0.0743,0.996,1.65-1.85
-PHI @ PHX,Tyrese Maxey pa under 31.5 + Miles Bridges 4+ reb,2,0.6205,0.4553,2.2,2.31,2.17,-0.0107,0.997,2.10-2.50
-PHI @ PHX,Tyrese Maxey pa under 31.5 + Devin Booker 1+ 3pm,2,0.6544,0.4831,2.07,2.17,2.04,-0.0121,0.998,1.85-2.10
-PHI @ PHX,Tyrese Maxey pa under 31.5 + Dejounte Murray 10+ pr,2,0.65,0.4838,2.07,2.17,2.04,-0.0127,1.0,1.85-2.10
-PHI @ PHX,Tyrese Maxey pa under 31.5 + Jordan Goodwin 10+ pra,2,0.5859,0.4311,2.32,2.44,2.29,-0.0131,0.996,2.10-2.50
+BOS @ CHI,Matas Buzelis pts under 14.5 + Mitchell Robinson 5+ pr,2,0.5917,0.5025,1.99,2.09,1.84,-0.0745,0.996,1.65-1.85
+PHI @ PHX,Tyrese Maxey pa under 31.5 + Miles Bridges 4+ reb,2,0.6205,0.4538,2.2,2.31,2.18,-0.0095,0.997,2.10-2.50
+PHI @ PHX,Tyrese Maxey pa under 31.5 + Jordan Goodwin 5+ pa,2,0.6505,0.4811,2.08,2.18,2.05,-0.0125,0.998,1.85-2.10
+PHI @ PHX,Tyrese Maxey pr under 29.5 + Miles Bridges 4+ reb,2,0.6218,0.4583,2.18,2.29,2.15,-0.0127,0.998,2.10-2.50
+PHI @ PHX,Tyrese Maxey pa under 31.5 + Devin Booker 1+ 3pm,2,0.6544,0.4842,2.07,2.17,2.04,-0.0127,0.998,1.85-2.10
 PHI @ PHX,Tyrese Maxey pa under 31.5 + Miles Bridges 1+ 3pm,2,0.6024,0.45,2.22,2.33,2.19,-0.0131,1.001,2.10-2.50
 PHI @ PHX,Tyrese Maxey pa under 31.5 + Miles Bridges 10+ pa,2,0.6718,0.4973,2.01,2.11,1.98,-0.0133,0.998,1.85-2.10
-PHI @ PHX,VJ Edgecombe pa under 19.5 + Miles Bridges 10+ pa,2,0.6759,0.5263,1.9,2.0,1.84,-0.0342,1.001,1.65-1.85
-PHI @ PHX,VJ Edgecombe pa under 19.5 + Devin Booker 20+ pa,2,0.6718,0.528,1.89,1.99,1.82,-0.0385,1.0,1.65-1.85
-PHI @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.6371,0.5138,1.95,2.04,1.84,-0.0534,0.997,1.65-1.85
+PHI @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.6371,0.5126,1.95,2.05,1.85,-0.0522,0.997,1.65-1.85
+PHI @ PHX,Collin Gillespie 3pm under 2.5 + Miles Bridges 10+ pa,2,0.6534,0.526,1.9,2.0,1.8,-0.0536,0.996,1.65-1.85
+PHI @ PHX,VJ Edgecombe reb under 5.5 + Miles Bridges 10+ pa,2,0.6081,0.5133,1.95,2.05,1.81,-0.0705,0.999,1.65-1.85
 NYK @ UTA,Brice Sensabaugh 7+ pts + Ace Bailey 15+ pra,2,0.5648,0.4428,2.26,2.37,2.19,-0.0315,1.007,2.10-2.50
 NYK @ UTA,Brice Sensabaugh 7+ pts + Jaren Jackson Jr. 10+ pr,2,0.6012,0.4707,2.12,2.23,2.06,-0.0316,1.007,1.85-2.10
 NYK @ UTA,Brice Sensabaugh 7+ pts + Ace Bailey 10+ pr,2,0.6433,0.5009,2.0,2.1,1.93,-0.0325,1.004,1.85-2.10
@@ -46,14 +46,15 @@ NYK @ UTA,Brice Sensabaugh 7+ pts + Josh Hart 10+ pr,2,0.6131,0.4716,2.12,2.23,2
 NYK @ UTA,Brice Sensabaugh 7+ pts + Josh Hart 10+ pa,2,0.5586,0.4397,2.27,2.39,2.19,-0.0373,1.003,2.10-2.50
 NYK @ UTA,Brice Sensabaugh 7+ pts + Josh Hart 15+ pra,2,0.5795,0.4574,2.19,2.3,2.1,-0.0376,1.003,2.10-2.50
 NYK @ UTA,Lauri Markkanen 3pm under 3.5 + Jalen Brunson 1+ 3pm,2,0.6218,0.5122,1.95,2.05,1.84,-0.0587,1.001,1.65-1.85
+NYK @ UTA,Lauri Markkanen 3pm under 3.5 + Keyonte George 1+ 3pm,2,0.6166,0.5104,1.96,2.06,1.84,-0.0606,1.001,1.65-1.85
 NYK @ UTA,Lauri Markkanen 3pm under 3.5 + Ace Bailey 10+ pr,2,0.6475,0.5317,1.88,1.97,1.77,-0.0608,0.998,1.65-1.85
-NYK @ UTA,Lauri Markkanen 3pm under 3.5 + Keyonte George 1+ 3pm,2,0.6166,0.5109,1.96,2.06,1.84,-0.061,1.001,1.65-1.85
-HOU @ GSW,Marcus Smart ast under 3.5 + Gui Santos 10+ pr,2,0.6866,0.4543,2.2,2.31,2.28,0.0374,0.999,2.10-2.50
-HOU @ GSW,Marcus Smart ast under 3.5 + Brandon Williams 10+ pa,2,0.6944,0.473,2.11,2.22,2.17,0.0279,1.001,2.10-2.50
-HOU @ GSW,Marcus Smart ast under 3.5 + Brandon Williams 10+ pra,2,0.7292,0.5025,1.99,2.09,2.03,0.0223,1.0,1.85-2.10
-HOU @ GSW,Marcus Smart ra under 6.5 + Gui Santos 10+ pr,2,0.7229,0.4956,2.02,2.12,2.06,0.021,1.0,1.85-2.10
-HOU @ GSW,Marcus Smart ast under 3.5 + Georges Niang 5+ pr,2,0.6983,0.4797,2.08,2.19,2.13,0.0209,0.997,2.10-2.50
-HOU @ GSW,Marcus Smart ast under 3.5 + Brandin Podziemski 1+ 3pm,2,0.7273,0.5006,2.0,2.1,2.04,0.0206,0.998,1.85-2.10
-HOU @ GSW,Marcus Smart ra under 6.5 + Brandon Williams 10+ pra,2,0.7666,0.5474,1.83,1.92,1.84,0.0046,1.0,1.65-1.85
-HOU @ GSW,Marcus Smart ra under 6.5 + Brandin Podziemski 1+ 3pm,2,0.7657,0.546,1.83,1.92,1.84,0.0043,0.999,1.65-1.85
-HOU @ GSW,Marcus Smart ra under 6.5 + Kevin Durant 15+ pr,2,0.7535,0.5565,1.8,1.89,1.78,-0.0098,0.997,1.65-1.85
+HOU @ GSW,Marcus Smart ast under 3.5 + Gui Santos 10+ pr,2,0.6866,0.451,2.22,2.33,2.31,0.0419,0.999,2.10-2.50
+HOU @ GSW,Marcus Smart ast under 3.5 + Georges Niang 5+ pr,2,0.6983,0.4674,2.14,2.25,2.21,0.0327,0.997,2.10-2.50
+HOU @ GSW,Marcus Smart ast under 3.5 + Brandon Williams 10+ pa,2,0.6944,0.4695,2.13,2.24,2.2,0.0324,1.001,2.10-2.50
+HOU @ GSW,Marcus Smart ra under 6.5 + Gui Santos 10+ pr,2,0.7229,0.4904,2.04,2.14,2.1,0.0279,1.0,1.85-2.10
+HOU @ GSW,Marcus Smart ast under 3.5 + Brandon Williams 10+ pra,2,0.7292,0.4987,2.01,2.11,2.06,0.0268,1.0,1.85-2.10
+HOU @ GSW,Marcus Smart ast under 3.5 + Brandin Podziemski 1+ 3pm,2,0.7273,0.496,2.02,2.12,2.07,0.0257,0.998,1.85-2.10
+HOU @ GSW,Marcus Smart ra under 6.5 + Kevin Durant 15+ pr,2,0.7535,0.5502,1.82,1.91,1.81,-0.0028,0.997,1.65-1.85
+HOU @ GSW,Reed Sheppard pa under 12.5 + Kevin Durant 15+ pr,2,0.6463,0.5164,1.94,2.03,1.85,-0.0446,1.001,1.65-1.85
+HOU @ GSW,Georges Niang 5+ pr + Brandon Williams 10+ pa + Yaxel Lendeborg 1+ 3pm,3,0.6675,0.5726,1.75,1.83,1.52,-0.1314,1.007,1.50-1.65
+HOU @ GSW,Gui Santos 10+ pr + Georges Niang 5+ pr + Brandon Williams 10+ pa + Brandin Podziemski 1+ 3pm,4,0.6939,0.5231,1.91,2.01,1.63,-0.1487,1.007,1.50-1.65
