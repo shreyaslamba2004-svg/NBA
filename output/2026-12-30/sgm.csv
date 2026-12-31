@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ GSW,Charles Bassey pts under 11.5 + Georges Niang 5+ pr,2,0.6239,0.4689,2.13,2.24,2.16,0.0131,1.0,2.10-2.50
-HOU @ GSW,Charles Bassey pts under 11.5 + Brandon Williams 15+ pra,2,0.559,0.4175,2.4,2.52,2.41,0.0081,0.993,2.10-2.50
-HOU @ GSW,Brandon Williams 14+ pts + Georges Niang 5+ pr,2,0.5611,0.4486,2.23,2.34,2.24,0.0066,1.005,2.10-2.50
-HOU @ GSW,Charles Bassey pts under 11.5 + Amen Thompson 10+ pts,2,0.6214,0.488,2.05,2.15,2.04,-0.0028,1.001,1.85-2.10
-HOU @ GSW,Charles Bassey pts under 11.5 + Jabari Smith Jr. 10+ pa,2,0.6315,0.4922,2.03,2.13,2.03,-0.0032,0.998,1.85-2.10
-HOU @ GSW,Charles Bassey pts under 11.5 + Jabari Smith Jr. 1+ 3pm,2,0.6101,0.4771,2.1,2.2,2.09,-0.0033,0.999,1.85-2.10
-HOU @ GSW,Charles Bassey pr under 20.5 + Reed Sheppard 1+ 3pm,2,0.6456,0.5155,1.94,2.04,1.85,-0.0479,0.999,1.65-1.85
-HOU @ GSW,Al Horford 5+ pts + Brandin Podziemski 1+ 3pm,2,0.6343,0.5235,1.91,2.01,1.8,-0.0589,1.002,1.65-1.85
-HOU @ GSW,Gui Santos 3+ ast + Brandin Podziemski 1+ 3pm,2,0.6575,0.5425,1.84,1.94,1.73,-0.0597,1.002,1.65-1.85
-HOU @ GSW,Georges Niang 5+ pr + Marcus Smart 1+ 3pm + Yaxel Lendeborg 4+ ast,3,0.6229,0.5304,1.89,1.98,1.64,-0.1305,1.005,1.50-1.65
-HOU @ GSW,Georges Niang 5+ pr + Yaxel Lendeborg 4+ ast + Amen Thompson 10+ pts,3,0.6753,0.5784,1.73,1.82,1.5,-0.1317,1.006,1.50-1.65
-HOU @ GSW,Georges Niang 5+ pr + Jabari Smith Jr. 1+ 3pm + Yaxel Lendeborg 4+ ast,3,0.6626,0.5651,1.77,1.86,1.53,-0.1327,1.003,1.50-1.65
+HOU @ GSW,Georges Niang 7+ pts + Brandon Williams 15+ pra,2,0.525,0.4131,2.42,2.54,2.41,-0.0032,1.011,2.10-2.50
+HOU @ GSW,Georges Niang 7+ pts + Marcus Smart 10+ pa,2,0.5616,0.4357,2.3,2.41,2.28,-0.0073,1.002,2.10-2.50
+HOU @ GSW,Charles Bassey pts under 11.5 + Marcus Smart 10+ pa,2,0.5529,0.4317,2.32,2.43,2.3,-0.0077,0.998,2.10-2.50
+HOU @ GSW,Georges Niang 7+ pts + Alperen Sengun 4+ ast,2,0.5948,0.4778,2.09,2.2,2.05,-0.0188,1.003,1.85-2.10
+HOU @ GSW,Charles Bassey pts under 11.5 + Alperen Sengun 25+ pra,2,0.5988,0.4862,2.06,2.16,2.01,-0.0211,0.999,1.85-2.10
+HOU @ GSW,Charles Bassey pts under 11.5 + Alperen Sengun 4+ ast,2,0.5844,0.4724,2.12,2.22,2.07,-0.0212,0.997,1.85-2.10
+HOU @ GSW,Al Horford 5+ pts + Alperen Sengun 4+ ast,2,0.6134,0.5076,1.97,2.07,1.85,-0.061,1.001,1.65-1.85
+HOU @ GSW,Gui Santos 3+ ast + Alperen Sengun 4+ ast,2,0.6335,0.5268,1.9,1.99,1.78,-0.0629,1.0,1.65-1.85
+HOU @ GSW,Marcus Smart 10+ pa + Brandon Williams 15+ pra,2,0.714,0.6124,1.63,1.71,1.51,-0.0764,1.0,1.50-1.65
+HOU @ GSW,Brandon Williams 15+ pra + Gui Santos 10+ pa,2,0.6839,0.6032,1.66,1.74,1.53,-0.0797,1.007,1.50-1.65
+HOU @ GSW,Brandon Williams 15+ pra + Reed Sheppard 2+ 3pm,2,0.6669,0.5914,1.69,1.78,1.55,-0.0845,1.004,1.50-1.65
+HOU @ GSW,Marcus Smart 10+ pa + Georges Niang 5+ pr + Brandon Williams 15+ pra,3,0.6615,0.526,1.9,2.0,1.69,-0.1099,1.003,1.65-1.85
