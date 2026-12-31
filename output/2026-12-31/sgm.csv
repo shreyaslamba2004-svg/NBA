@@ -66,11 +66,11 @@ LAL @ NOP,Jalen Green ra under 6.5 + LAL win,2,0.4867,0.4643,2.15,2.26,2.08,-0.0
 LAL @ NOP,Jalen Green pra under 21.5 + Walker Kessler 1+ blk,2,0.5965,0.4735,2.11,2.22,2.02,-0.0432,1.003,1.85-2.10
 LAL @ NOP,Jalen Green pr under 18.5 + Walker Kessler 1+ blk,2,0.598,0.475,2.11,2.21,2.01,-0.0442,1.002,1.85-2.10
 LAL @ NOP,LAL win + Quentin Grimes 10+ pr,2,0.6187,0.6215,1.61,1.69,1.52,-0.0575,1.013,1.50-1.65
+LAL @ NOP,LAL win + Ziaire Williams 5+ pr,2,0.6128,0.6202,1.61,1.69,1.51,-0.0659,1.007,1.50-1.65
 LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.602,0.6108,1.64,1.72,1.52,-0.0725,1.001,1.50-1.65
-LAL @ NOP,Quentin Grimes 1+ 3pm + Luka Doncic 1+ stl,2,0.6903,0.5942,1.68,1.77,1.55,-0.077,1.001,1.50-1.65
-LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Austin Reaves 1+ 3pm,3,0.56,0.5422,1.84,1.94,1.65,-0.1043,1.017,1.65-1.85
-LAL @ NOP,LAL win + Quentin Grimes 10+ pra + Luka Doncic 1+ stl,3,0.5548,0.5279,1.89,1.99,1.69,-0.1052,1.009,1.65-1.85
-LAL @ NOP,LAL win + Luka Doncic 1+ stl + Austin Reaves 1+ 3pm,3,0.5444,0.5325,1.88,1.97,1.65,-0.1193,1.004,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Ziaire Williams 5+ pr,3,0.5321,0.4916,2.03,2.14,1.85,-0.0909,1.014,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Jake LaRavia 5+ pa,3,0.5354,0.5068,1.97,2.07,1.79,-0.0935,1.02,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Jake LaRavia 5+ pa,3,0.507,0.4906,2.04,2.14,1.84,-0.0966,1.025,1.65-1.85
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6721,0.4584,2.18,2.29,2.23,0.0211,1.001,2.10-2.50
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pa,2,0.7688,0.5454,1.83,1.93,1.84,0.0047,1.001,1.65-1.85
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pr,2,0.7705,0.5483,1.82,1.92,1.83,0.0034,1.0,1.65-1.85
