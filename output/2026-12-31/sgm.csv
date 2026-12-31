@@ -11,18 +11,18 @@ SAS @ CHA,Moussa Diabate 9+ reb + Christian Anderson 5+ pa,2,0.5945,0.5051,1.98,
 SAS @ CHA,SAS win + Moussa Diabate 15+ pra,2,0.5719,0.6044,1.65,1.74,1.52,-0.0796,0.987,1.50-1.65
 SAS @ CHA,SAS win + Carter Bryant 5+ pr + Devin Vassell 10+ pr,3,0.4885,0.4941,2.02,2.12,1.84,-0.0914,1.026,1.65-1.85
 SAS @ CHA,SAS win + Moussa Diabate 6+ reb + Devin Vassell 10+ pr,3,0.5093,0.519,1.93,2.02,1.73,-0.1013,1.018,1.65-1.85
-MIL @ ATL,Nate Ament pts under 10.5 + ATL win,2,0.5444,0.451,2.22,2.33,2.22,0.0004,1.03,2.10-2.50
-MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4372,2.29,2.4,2.29,-0.0005,1.026,2.10-2.50
-MIL @ ATL,CJ McCollum 17+ pra + ATL win,2,0.5009,0.4222,2.37,2.49,2.34,-0.0103,1.027,2.10-2.50
-MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6842,0.5189,1.93,2.02,1.89,-0.0208,1.003,1.85-2.10
+MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4855,0.4073,2.45,2.58,2.46,0.0003,1.035,2.10-2.50
+MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4419,2.26,2.38,2.25,-0.0052,1.026,2.10-2.50
+MIL @ ATL,CJ McCollum 17+ pra + ATL win,2,0.5009,0.421,2.38,2.49,2.35,-0.0089,1.027,2.10-2.50
+MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6842,0.5183,1.93,2.03,1.89,-0.0204,1.003,1.85-2.10
 MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pr,2,0.6882,0.5231,1.91,2.01,1.87,-0.0239,1.001,1.85-2.10
-MIL @ ATL,Kel'el Ware 2+ ast + Onyeka Okongwu 1+ 3pm,2,0.6261,0.4919,2.03,2.13,1.96,-0.0334,1.003,1.85-2.10
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.6483,0.6024,1.66,1.74,1.55,-0.0662,1.008,1.50-1.65
-MIL @ ATL,AJ Green 10+ pra + CJ McCollum 1+ 3pm,2,0.7055,0.6093,1.64,1.72,1.51,-0.0794,0.999,1.50-1.65
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + AJ Green 5+ pa,3,0.6254,0.5431,1.84,1.93,1.64,-0.1081,1.005,1.50-1.65
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Kingston Flemings 4+ ast,3,0.561,0.5044,1.98,2.08,1.76,-0.1111,1.014,1.65-1.85
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Onyeka Okongwu 1+ 3pm,3,0.5777,0.5198,1.92,2.02,1.71,-0.1113,1.015,1.65-1.85
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Nickeil Alexander-Walker 2+ 3pm,3,0.5406,0.4914,2.04,2.14,1.8,-0.1135,1.016,1.65-1.85
+MIL @ ATL,Kel'el Ware 2+ ast + Kingston Flemings 4+ ast,2,0.6078,0.4772,2.1,2.2,2.03,-0.0336,1.003,1.85-2.10
+MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.6483,0.6022,1.66,1.74,1.55,-0.066,1.008,1.50-1.65
+MIL @ ATL,AJ Green 10+ pra + CJ McCollum 1+ 3pm,2,0.7055,0.6056,1.65,1.73,1.52,-0.0773,0.999,1.50-1.65
+MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + AJ Green 5+ pa,3,0.6254,0.5423,1.84,1.94,1.65,-0.1076,1.005,1.50-1.65
+MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Kingston Flemings 4+ ast,3,0.561,0.5042,1.98,2.08,1.76,-0.111,1.014,1.65-1.85
+MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Onyeka Okongwu 1+ 3pm,3,0.5777,0.5213,1.92,2.01,1.7,-0.1122,1.015,1.65-1.85
+MIL @ ATL,AJ Green 10+ pra + CJ McCollum 1+ 3pm + Onyeka Okongwu 1+ 3pm,3,0.6281,0.5237,1.91,2.0,1.67,-0.1238,1.005,1.65-1.85
 LAC @ CLE,Brandon Ingram pr under 23.5 + CLE win,2,0.4217,0.4236,2.36,2.48,2.31,-0.0203,1.047,2.10-2.50
 LAC @ CLE,Brandon Ingram pts under 19.5 + CLE win,2,0.448,0.4531,2.21,2.32,2.16,-0.0224,1.048,2.10-2.50
 LAC @ CLE,Brandon Ingram pra under 28.5 + CLE win,2,0.4468,0.4522,2.21,2.32,2.16,-0.0243,1.046,2.10-2.50
