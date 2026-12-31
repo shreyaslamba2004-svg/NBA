@@ -1,16 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 1+ 3pm,2,0.6208,0.4758,2.1,2.21,2.04,-0.028,1.002,1.85-2.10
-BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 1+ 3pm,2,0.6115,0.4697,2.13,2.24,2.07,-0.028,1.003,1.85-2.10
-BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 10+ pa,2,0.6415,0.4919,2.03,2.13,1.98,-0.0284,1.002,1.85-2.10
-BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 10+ pts,2,0.6011,0.4623,2.16,2.27,2.1,-0.0289,1.003,2.10-2.50
-BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Zach LaVine 1+ 3pm,2,0.5926,0.4573,2.19,2.3,2.12,-0.0317,1.001,2.10-2.50
-BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 10+ pts,2,0.5887,0.4537,2.2,2.31,2.13,-0.0345,0.998,2.10-2.50
-BKN @ SAC,Maxime Raynaud 4+ reb + Zach LaVine 1+ 3pm,2,0.6777,0.5527,1.81,1.9,1.71,-0.0546,1.002,1.65-1.85
-BKN @ SAC,Maxime Raynaud 4+ reb + Zach LaVine 10+ pa,2,0.6986,0.5701,1.75,1.84,1.65,-0.0573,1.0,1.65-1.85
-BKN @ SAC,Maxime Raynaud 4+ reb + Zach LaVine 10+ pts,2,0.6546,0.5357,1.87,1.96,1.76,-0.0578,1.0,1.65-1.85
-BKN @ SAC,Jordan Poole 3pm under 1.5 + Zach LaVine 10+ pa,2,0.6618,0.5638,1.77,1.86,1.65,-0.0716,1.002,1.50-1.65
-BKN @ SAC,BKN win + Danny Wolf 5+ pa,2,0.5848,0.5709,1.75,1.84,1.63,-0.0718,1.009,1.50-1.65
-BKN @ SAC,BKN win + Trey Murphy III 1+ 3pm,2,0.5867,0.5748,1.74,1.83,1.61,-0.0758,1.006,1.50-1.65
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 1+ 3pm,2,0.6115,0.4779,2.09,2.2,2.07,-0.0108,1.003,1.85-2.10
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 10+ pa,2,0.6308,0.4933,2.03,2.13,2.0,-0.013,1.001,1.85-2.10
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 10+ pts,2,0.5887,0.4617,2.17,2.27,2.13,-0.0175,0.998,2.10-2.50
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Precious Achiuwa 10+ pr,2,0.6148,0.4881,2.05,2.15,2.0,-0.0215,0.998,1.85-2.10
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Julius Randle 1+ 3pm,2,0.5404,0.429,2.33,2.45,2.28,-0.0231,0.996,2.10-2.50
+BKN @ SAC,Zach LaVine pts under 17.5 + Danny Wolf 5+ pa,2,0.4791,0.4474,2.24,2.35,2.18,-0.0248,1.0,2.10-2.50
+BKN @ SAC,Keegan Murray 10+ pts + Zach LaVine 10+ pa,2,0.5519,0.5187,1.93,2.02,1.83,-0.0488,1.002,1.65-1.85
+BKN @ SAC,Keegan Murray 10+ pts + Precious Achiuwa 10+ pr,2,0.5402,0.5154,1.94,2.04,1.84,-0.053,1.003,1.65-1.85
+BKN @ SAC,Keegan Murray 10+ pts + Trey Murphy III 1+ 3pm,2,0.5382,0.5117,1.95,2.05,1.85,-0.0542,1.001,1.65-1.85
 LAL @ NOP,Quentin Grimes 17+ pra + LAL win,2,0.5054,0.4274,2.34,2.46,2.32,-0.0078,1.025,2.10-2.50
 LAL @ NOP,Quentin Grimes 14+ pa + LAL win,2,0.4947,0.4274,2.34,2.46,2.3,-0.0167,1.027,2.10-2.50
 LAL @ NOP,Quentin Grimes 15+ pr + LAL win,2,0.4584,0.3945,2.54,2.66,2.48,-0.0201,1.022,2.10-2.50
@@ -35,14 +32,15 @@ MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra + Jared McCain 10
 MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pa,2,0.6948,0.5732,1.74,1.83,1.64,-0.0609,1.001,1.50-1.65
 MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pr,2,0.6957,0.5756,1.74,1.82,1.63,-0.0628,1.0,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Bam Adebayo 6+ reb,2,0.7168,0.6074,1.65,1.73,1.53,-0.0703,1.002,1.50-1.65
-NYK @ PHX,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pr,2,0.6583,0.525,1.9,2.0,1.83,-0.0373,1.005,1.65-1.85
-NYK @ PHX,Karl-Anthony Towns 4+ ast + Miles Bridges 1+ 3pm,2,0.5961,0.4792,2.09,2.19,1.99,-0.0471,0.998,1.85-2.10
-NYK @ PHX,Karl-Anthony Towns 4+ ast + Collin Gillespie 10+ pa,2,0.5412,0.4399,2.27,2.39,2.16,-0.0489,1.0,2.10-2.50
-NYK @ PHX,Karl-Anthony Towns 4+ ast + Miles Bridges 10+ pa,2,0.6407,0.526,1.9,2.0,1.8,-0.0518,1.0,1.65-1.85
-NYK @ PHX,Karl-Anthony Towns 4+ ast + Collin Gillespie 1+ 3pm,2,0.6041,0.4976,2.01,2.11,1.91,-0.0522,1.001,1.85-2.10
-NYK @ PHX,NYK -2.5 + Karl-Anthony Towns 25+ pr,2,0.372,0.4238,2.36,2.48,2.24,-0.0526,1.021,2.10-2.50
-NYK @ PHX,NYK -2.5 + Karl-Anthony Towns 15+ pa,2,0.3976,0.4505,2.22,2.33,2.1,-0.0549,1.016,1.85-2.10
-NYK @ PHX,Karl-Anthony Towns 4+ ast + Dejounte Murray 10+ pra,2,0.6357,0.5231,1.91,2.01,1.81,-0.0551,0.998,1.65-1.85
-NYK @ PHX,Karl-Anthony Towns 25+ pa + Miles Bridges 1+ 3pm,2,0.5254,0.4374,2.29,2.4,2.15,-0.061,1.004,2.10-2.50
-NYK @ PHX,Karl-Anthony Towns 15+ pa + Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa,3,0.6486,0.5666,1.77,1.85,1.52,-0.1415,1.002,1.50-1.65
-NYK @ PHX,Karl-Anthony Towns 25+ pr + Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa,3,0.6051,0.5316,1.88,1.98,1.61,-0.1419,1.004,1.50-1.65
+NYK @ PHX,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pr,2,0.6583,0.5171,1.93,2.03,1.87,-0.0317,1.005,1.85-2.10
+NYK @ PHX,Karl-Anthony Towns 4+ ast + Miles Bridges 1+ 3pm,2,0.5961,0.4674,2.14,2.25,2.06,-0.038,0.998,1.85-2.10
+NYK @ PHX,Karl-Anthony Towns 4+ ast + Josh Hart 1+ 3pm,2,0.5532,0.4401,2.27,2.39,2.19,-0.0382,1.003,2.10-2.50
+NYK @ PHX,Karl-Anthony Towns 4+ ast + Josh Hart 4+ reb,2,0.6217,0.4992,2.0,2.1,1.92,-0.0422,1.002,1.85-2.10
+NYK @ PHX,Karl-Anthony Towns 4+ ast + Collin Gillespie 10+ pa,2,0.5412,0.4335,2.31,2.42,2.21,-0.0436,1.0,2.10-2.50
+NYK @ PHX,Karl-Anthony Towns 25+ pa + Josh Hart 1+ 3pm,2,0.4878,0.3975,2.52,2.64,2.4,-0.0467,1.01,2.10-2.50
+NYK @ PHX,Khaman Maluach reb under 7.5 + Mikal Bridges 10+ pr,2,0.6377,0.5234,1.91,2.01,1.8,-0.0601,0.999,1.65-1.85
+NYK @ PHX,Collin Gillespie 3pm under 2.5 + Karl-Anthony Towns 15+ pa,2,0.6268,0.517,1.93,2.03,1.82,-0.0615,1.0,1.65-1.85
+NYK @ PHX,Collin Gillespie 3pm under 2.5 + Mikal Bridges 10+ pr,2,0.6422,0.5332,1.88,1.97,1.76,-0.064,1.0,1.65-1.85
+NYK @ PHX,Josh Hart 1+ 3pm + Collin Gillespie 10+ pa,2,0.6377,0.5927,1.69,1.77,1.51,-0.1056,0.998,1.50-1.65
+NYK @ PHX,Karl-Anthony Towns 15+ pa + Miles Bridges 1+ 3pm + Josh Hart 1+ 3pm,3,0.6634,0.5687,1.76,1.85,1.53,-0.1326,1.006,1.50-1.65
+NYK @ PHX,Karl-Anthony Towns 15+ pa + Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa,3,0.6486,0.56,1.79,1.88,1.54,-0.1379,1.002,1.50-1.65
