@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 09:22 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 09:27 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -18,7 +18,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Maxime Raynaud REB over 7.5 (8+) | BKN @ SAC | draftkings | 6.96 | 6.24 | 4.25 | 23.5% | 13.4% | 16.0% | +11.5% | +63.9% | 0.5% |
+| Maxime Raynaud REB over 7.5 (8+) | BKN @ SAC | draftkings | 6.94 | 6.23 | 4.25 | 23.5% | 13.5% | 16.1% | +11.4% | +63.4% | 0.5% |
 | Maxime Raynaud REB over 9.5 (10+) | BKN @ SAC | draftkings | 16.40 | 14.84 | 10.23 | 9.8% | 5.7% | 6.7% | +10.5% | +60.2% | 0.2% |
 | Bennett Stirtz PRA over 24.5 (25+) | MIA @ OKC | draftkings | 14.20 | 13.02 | 9.18 | 10.9% | 6.6% | 7.7% | +9.1% | +54.6% | 0.2% |
 | Zach LaVine AST over 5.5 (6+) | BKN @ SAC | draftkings | 17.40 | 16.16 | 11.65 | 8.6% | 5.4% | 6.2% | +7.8% | +49.3% | 0.1% |
@@ -72,8 +72,8 @@ Out: Leaky Black (SAC), De'Andre Hunter (SAC), Ben Simmons (SAC), Gabe Vincent (
 | Trey Murphy III PTS under 16.5 | BKN @ SAC | pointsbetau | 2.00 | 1.97 | 1.79 | 55.9% | 49.2% | 50.9% | +1.8% | +11.8% | 0.4% |
 | Julius Randle PTS under 23.5 | BKN @ SAC | tab | 1.90 | 1.87 | 1.66 | 60.2% | 51.1% | 53.5% | +1.6% | +14.4% | 0.4% |
 | Mikel Brown Jr. PRA under 24.5 | BKN @ SAC | draftkings | 1.86 | 1.85 | 1.54 | 64.9% | 50.2% | 53.9% | +0.4% | +20.8% | 0.1% |
+| Maxime Raynaud PTS over 7.5 (8+) | BKN @ SAC | draftkings | 2.00 | 1.99 | 1.66 | 60.2% | 46.7% | 50.2% | +0.3% | +20.3% | 0.1% |
 | Mikel Brown Jr. 3PM under 2.5 | BKN @ SAC | draftkings | 2.09 | 2.09 | 1.74 | 57.4% | 44.7% | 48.0% | +0.2% | +20.0% | 0.1% |
-| Maxime Raynaud PTS over 7.5 (8+) | BKN @ SAC | draftkings | 1.99 | 1.99 | 1.66 | 60.2% | 47.0% | 50.3% | +0.2% | +19.7% | 0.1% |
 | Keegan Murray PTS under 10.5 | BKN @ SAC | pointsbetau | 2.00 | 2.00 | 1.98 | 50.4% | 49.9% | 50.0% | +0.1% | +0.8% | 0.0% |
 
 <details><summary>BKN players (confirmed only)</summary>
