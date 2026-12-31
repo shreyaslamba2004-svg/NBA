@@ -1,43 +1,43 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910220,DET,1628381,John Collins,Out,Injury/Illness-LeftAnkleSprain,0.0,"Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",,
 401910220,DET,1630595,Cade Cunningham,Out,,0.0,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,
-401910220,DET,1631105,Jalen Duren,Starting,,1.0,,,1.0
+401910220,DET,1631105,Jalen Duren,Available,,1.0,,,
 401910220,DET,1629750,Javonte Green,,,1.0,,,
 401910220,DET,904397449,Elijah Harkless,,,1.0,,,
 401910220,DET,1641842,Ronald Holland II,,,1.0,,,
 401910220,DET,1628989,Kevin Huerter,,,1.0,,,
-401910220,DET,1642450,Daniss Jenkins,Starting,,1.0,,,1.0
-401910220,DET,1630198,Isaiah Joe,Starting,,1.0,,,1.0
+401910220,DET,1642450,Daniss Jenkins,,,1.0,,,
+401910220,DET,1630198,Isaiah Joe,,,1.0,,,
 401910220,DET,905107818,Isaac Jones,,,1.0,,,
 401910220,DET,1642404,Chaz Lanier,,,1.0,,,
 401910220,DET,905258459,Ebuka Okorie,,,1.0,,,
 401910220,DET,905037878,Ugonna Onyenso,Out,GLeague-Two-Way,0.0,Onyenso agreed to a two-way contract with the Pistons on Thursday.,,
 401910220,DET,1627752,Taurean Prince,Out,,0.0,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,,
 401910220,DET,1630194,Paul Reed,,,1.0,,,
-401910220,DET,1629130,Duncan Robinson,Starting,,1.0,,,1.0
+401910220,DET,1629130,Duncan Robinson,,,1.0,,,
 401910220,DET,1642449,Tolu Smith,Available,Injury/Illness-RightKneeSprain,1.0,,,
-401910220,DET,1641709,Ausar Thompson,Starting,,1.0,,,1.0
+401910220,DET,1641709,Ausar Thompson,,,1.0,,,
 401910220,NOP,1630180,Saddiq Bey,Out,Injury/Illness-Illness,0.0,Bey (illness) has been ruled out for Wednesday's game against Detroit.,,
 401910220,NOP,904712862,Malik Dia,Out,GLeague-Two-Way,0.0,,,
-401910220,NOP,1642847,Jeremiah Fears,Starting,,1.0,,,1.0
-401910220,NOP,1630224,Jalen Green,Starting,,1.0,,,1.0
+401910220,NOP,1642847,Jeremiah Fears,,,1.0,,,
+401910220,NOP,1630224,Jalen Green,,,1.0,,,
 401910220,NOP,905170947,AJ Johnson,Out,GLeague-OnAssignment,0.0,,,
 401910220,NOP,1630529,Herbert Jones,,,1.0,,,
-401910220,NOP,201599,DeAndre Jordan,Starting,,1.0,,,1.0
+401910220,NOP,201599,DeAndre Jordan,,,1.0,,,
 401910220,NOP,1629611,Terance Mann,,,1.0,,,
 401910220,NOP,1631097,Bennedict Mathurin,,,1.0,,,
 401910220,NOP,1631255,Karlo Matkovic,,,1.0,,,
-401910220,NOP,1631121,Bryce McGowens,Starting,,1.0,,,1.0
+401910220,NOP,1631121,Bryce McGowens,,,1.0,,,
 401910220,NOP,1642274,Yves Missi,,,1.0,,,
 401910220,NOP,904703115,Jaron Pierre Jr.,Out,GLeague-Two-Way,0.0,,,
 401910220,NOP,1629008,Michael Porter Jr.,Out,Injury/Illness-Illness,0.0,Porter (illness) has been ruled out for Wednesday's game against the Pistons.,,
 401910220,NOP,1642852,Derik Queen,,,1.0,,,
 401910220,NOP,904683742,Julian Reese,Out,GLeague-Two-Way,0.0,,,
 401910220,NOP,1630570,Trendon Watford,,,1.0,,,
-401910220,NOP,1629627,Zion Williamson,Starting,,1.0,,,1.0
+401910220,NOP,1629627,Zion Williamson,,,1.0,,,
 401910221,TOR,203937,Kyle Anderson,,,1.0,,,
 401910221,TOR,1630567,Scottie Barnes,Out,Injury/Illness-RightKneeStrain,0.0,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",,
-401910221,TOR,1629628,RJ Barrett,,,1.0,,,
+401910221,TOR,1629628,RJ Barrett,Starting,,1.0,,,1.0
 401910221,TOR,1642419,Jamison Battle,,,1.0,,,
 401910221,TOR,904432586,Nate Bittle,Available,,1.0,,,
 401910221,TOR,904432737,Jaden Bradley,,,1.0,,,
@@ -47,32 +47,32 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910221,TOR,202695,Kawhi Leonard,Out,Injury/Illness-LeftKneeSurgery,0.0,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,
 401910221,TOR,1642918,Alijah Martin,,,1.0,,,
 401910221,TOR,1641755,Kevin McCullar Jr.,Day-To-Day,,0.7,,,
-401910221,TOR,1642867,Collin Murray-Boyles,,,1.0,,,
-401910221,TOR,1627751,Jakob Poeltl,,,1.0,,,
+401910221,TOR,1642867,Collin Murray-Boyles,Starting,,1.0,,,1.0
+401910221,TOR,1627751,Jakob Poeltl,Starting,,1.0,,,1.0
 401910221,TOR,1630193,Immanuel Quickley,Out,Injury/Illness-RightFingerSprain,0.0,"Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",,
-401910221,TOR,1642347,Jamal Shead,,,1.0,,,
+401910221,TOR,1642347,Jamal Shead,Starting,,1.0,,,1.0
 401910221,TOR,1641869,Malachi Smith,Available,GLeague-Two-Way,1.0,,,
-401910221,TOR,1642266,Ja'Kobe Walter,,,1.0,,,
+401910221,TOR,1642266,Ja'Kobe Walter,Starting,,1.0,,,1.0
 401910221,WAS,1629028,Deandre Ayton,,,1.0,,,
 401910221,WAS,1642267,Bub Carrington,,,1.0,,,
 401910221,WAS,1630551,Justin Champagnie,Out,Injury/Illness-RightFootSurgery,0.0,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,
-401910221,WAS,1641731,Bilal Coulibaly,,,1.0,,,
-401910221,WAS,905142718,AJ Dybantsa,,,1.0,,,
+401910221,WAS,1641731,Bilal Coulibaly,Starting,,1.0,,,1.0
+401910221,WAS,905142718,AJ Dybantsa,Starting,,1.0,,,1.0
 401910221,WAS,1642273,Kyshawn George,Out,Injury/Illness-RightGroinStrain,0.0,George (groin) has been ruled out for Wednesday's game against Toronto.,,
 401910221,WAS,1630264,Anthony Gill,,,1.0,,,
 401910221,WAS,203110,Draymond Green,Out,NotWithTeam,0.0,"Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",,
-401910221,WAS,905238230,Tre Johnson,,,1.0,,,
+401910221,WAS,905238230,Tre Johnson,Starting,,1.0,,,1.0
 401910221,WAS,1630544,Tre Mann,,,1.0,,,
 401910221,WAS,203114,Khris Middleton,,,1.0,,,
 401910221,WAS,1630541,Moses Moody,Out,NotWithTeam,0.0,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",,
 401910221,WAS,905105841,Felix Okpara,Day-To-Day,Okpara (illness) is available for Friday's game against Toronto.,0.7,Okpara (illness) is available for Friday's game against Toronto.,,
 401910221,WAS,204001,Kristaps Porzingis,Out,NotWithTeam,0.0,"Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",,
 401910221,WAS,1642860,Will Riley,Out,Injury/Illness-Migraine,0.0,Riley (migraine) has been ruled out for Wednesday's game at Toronto.,,
-401910221,WAS,1642259,Alex Sarr,,,1.0,,,
+401910221,WAS,1642259,Alex Sarr,Starting,,1.0,,,1.0
 401910221,WAS,905106708,John Ukomadu,,,1.0,,,
 401910221,WAS,1641774,Tristan Vukcevic,Out,Injury/Illness-LeftHipImpingement,0.0,Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.,,
 401910221,WAS,1642364,Jamir Watkins,Out,,0.0,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,
-401910221,WAS,1629027,Trae Young,,,1.0,,,
+401910221,WAS,1629027,Trae Young,Starting,,1.0,,,1.0
 401910222,CHI,905105555,Tobe Awaka,Out,GLeague-Two-Way,0.0,,,
 401910222,CHI,1641824,Matas Buzelis,,,1.0,,,
 401910222,CHI,1629651,Nic Claxton,Available,Injury/Illness-LeftMidfootSprain,1.0,,,
@@ -187,7 +187,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910225,GSW,1642502,Malevy Leons,,,1.0,,,
 401910225,GSW,1629001,De'Anthony Melton,Out,,0.0,Melton (knee) has been ruled out for Wednesday's game against the Rockets.,,
 401910225,GSW,1627777,Georges Niang,,,1.0,,,
-401910225,GSW,1627780,Gary Payton II,Out,,0.0,Payton (knee) is questionable for Wednesday's game against Houston.,,
+401910225,GSW,1627780,Gary Payton II,Out,,0.0,Payton (knee) is out for Wednesday's game against the Rockets.,,
 401910225,GSW,1641764,Brandin Podziemski,,,1.0,,,
 401910225,GSW,1642954,Will Richard,Questionable,,0.55,Richard (back) is listed as questionable for Wednesday's game against the Rockets.,,
 401910225,GSW,1630611,Gui Santos,,,1.0,,,
