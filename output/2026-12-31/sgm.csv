@@ -1,50 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-MIL @ ATL,CJ McCollum 12+ pts + ATL win,2,0.4816,0.4205,2.38,2.5,2.47,0.0378,1.026,2.10-2.50
-MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4877,0.4218,2.37,2.49,2.46,0.0358,1.03,2.10-2.50
-MIL @ ATL,CJ McCollum 12+ pts + AJ Green 10+ pra,2,0.523,0.4115,2.43,2.55,2.46,0.0135,1.002,2.10-2.50
-MIL @ ATL,Nate Ament pts under 9.5 + Kel'el Ware 15+ pra,2,0.5856,0.4795,2.09,2.19,2.05,-0.0151,0.997,1.85-2.10
-MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pr,2,0.6868,0.5205,1.92,2.02,1.88,-0.0229,1.001,1.85-2.10
-MIL @ ATL,Kingston Flemings pts under 13.5 + AJ Green 5+ pr,2,0.6478,0.4962,2.02,2.12,1.95,-0.0306,0.999,1.85-2.10
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.65,0.6039,1.66,1.74,1.55,-0.0624,1.006,1.50-1.65
-MIL @ ATL,AJ Green 10+ pra + CJ McCollum 1+ 3pm,2,0.7179,0.6009,1.66,1.75,1.55,-0.069,0.999,1.50-1.65
-MIL @ ATL,AJ Green 10+ pra + ATL win,2,0.6612,0.6112,1.64,1.72,1.5,-0.0805,0.985,1.50-1.65
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Onyeka Okongwu 1+ 3pm,3,0.587,0.5194,1.93,2.02,1.73,-0.1039,1.011,1.65-1.85
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm + Corey Kispert 1+ 3pm,3,0.5786,0.5184,1.93,2.03,1.73,-0.1056,1.014,1.65-1.85
-MIL @ ATL,AJ Green 10+ pra + CJ McCollum 1+ 3pm + Nate Ament 5+ pa,3,0.6404,0.5139,1.95,2.04,1.73,-0.1122,1.004,1.65-1.85
-LAC @ CLE,Aaron Gordon pts under 13.5 + CLE win,2,0.4419,0.4382,2.28,2.4,2.43,0.065,1.05,2.10-2.50
-LAC @ CLE,Brandon Ingram pts under 18.5 + CLE win,2,0.4254,0.4371,2.29,2.4,2.38,0.0417,1.056,2.10-2.50
-LAC @ CLE,Keaton Wagler pts under 15.5 + CLE win,2,0.535,0.4876,2.05,2.15,2.13,0.0379,1.034,2.10-2.50
-LAC @ CLE,Evan Mobley pts under 17.5 + Brook Lopez 5+ pa,2,0.5631,0.4845,2.06,2.17,2.06,-0.0037,1.0,1.85-2.10
-LAC @ CLE,Evan Mobley pts under 17.5 + Max Strus 5+ pr,2,0.5728,0.4954,2.02,2.12,2.01,-0.0059,0.999,1.85-2.10
-LAC @ CLE,Aaron Gordon pts under 13.5 + Max Strus 5+ pr,2,0.5827,0.4789,2.09,2.19,2.06,-0.0156,0.999,1.85-2.10
-LAC @ CLE,Keaton Wagler pts under 15.5 + Max Strus 5+ pr,2,0.7173,0.5418,1.85,1.94,1.8,-0.0246,1.001,1.65-1.85
-LAC @ CLE,Keaton Wagler pts under 15.5 + Brook Lopez 5+ pa,2,0.7035,0.5286,1.89,1.99,1.85,-0.0247,0.999,1.65-1.85
-LAC @ CLE,CLE win + Donovan Mitchell 2+ 3pm,2,0.5828,0.6171,1.62,1.7,1.55,-0.0425,1.016,1.50-1.65
-LAC @ CLE,CLE win + James Harden 2+ 3pm,2,0.5745,0.6221,1.61,1.69,1.53,-0.0503,1.016,1.50-1.65
-LAC @ CLE,Jarrett Allen pts under 14.5 + Max Strus 5+ pr,2,0.609,0.5065,1.97,2.07,1.85,-0.0629,1.0,1.65-1.85
-LAC @ CLE,Brook Lopez 10+ pr + Donovan Mitchell 2+ 3pm,2,0.7119,0.6109,1.64,1.72,1.51,-0.0753,1.001,1.50-1.65
-ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Wendell Carter Jr. 6+ reb,2,0.4995,0.3953,2.53,2.66,2.48,-0.019,0.993,2.10-2.50
-ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 15+ pra,2,0.5149,0.3958,2.53,2.65,2.47,-0.0207,1.011,2.10-2.50
-ORL @ IND,Pascal Siakam 21+ pts + Tristan da Silva 10+ pa,2,0.4645,0.4162,2.4,2.52,2.35,-0.0229,1.006,2.10-2.50
-ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Tristan da Silva 10+ pra,2,0.5871,0.4815,2.08,2.18,2.02,-0.0263,0.999,1.85-2.10
-ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Desmond Bane 10+ pts,2,0.5673,0.471,2.12,2.23,2.06,-0.0292,1.0,1.85-2.10
-ORL @ IND,Pascal Siakam 21+ pts + Tristan da Silva 10+ pra,2,0.5171,0.4682,2.14,2.24,2.07,-0.0302,1.002,1.85-2.10
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts,2,0.6876,0.6073,1.65,1.73,1.51,-0.082,1.005,1.50-1.65
-ORL @ IND,Wendell Carter Jr. 6+ reb + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6084,0.4968,2.01,2.11,1.78,-0.116,1.006,1.65-1.85
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts + Desmond Bane 10+ pts,3,0.6479,0.5495,1.82,1.91,1.6,-0.1232,1.013,1.50-1.65
-ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 4+ reb + Jalen Suggs 10+ pts,3,0.6577,0.5495,1.82,1.91,1.59,-0.1247,1.005,1.50-1.65
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4133,2.42,2.54,2.36,-0.0245,1.004,2.10-2.50
-DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.4024,2.49,2.61,2.42,-0.0257,1.006,2.10-2.50
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4446,2.25,2.36,2.19,-0.026,1.006,2.10-2.50
-DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4878,2.05,2.15,1.97,-0.0372,1.003,1.85-2.10
-DEN @ MIN,Marvin Bagley III 11+ pr + Christian Braun 10+ pr,2,0.5827,0.4625,2.16,2.27,2.07,-0.0414,1.004,1.85-2.10
-DEN @ MIN,Trey Lyles 7+ ra + Marvin Bagley III 5+ pr,2,0.634,0.5002,2.0,2.1,1.91,-0.0427,1.001,1.85-2.10
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.5143,1.94,2.04,1.84,-0.0547,1.001,1.65-1.85
-DEN @ MIN,Marvin Bagley III 4+ reb + Jaden McDaniels 15+ pr,2,0.6548,0.5304,1.89,1.98,1.78,-0.0553,0.997,1.65-1.85
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Jaden McDaniels 4+ reb,3,0.6817,0.5325,1.88,1.97,1.68,-0.1064,1.0,1.65-1.85
-DEN @ MIN,Trey Lyles 10+ pr + Marvin Bagley III 5+ pr + Jaden McDaniels 4+ reb,3,0.7254,0.5723,1.75,1.83,1.56,-0.1086,1.002,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Christian Braun 10+ pr,3,0.7116,0.5654,1.77,1.86,1.57,-0.1104,1.002,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5451,1.83,1.93,1.63,-0.1108,1.003,1.50-1.65
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4152,2.41,2.53,2.35,-0.0245,1.004,2.10-2.50
+DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.4033,2.48,2.6,2.41,-0.0265,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4474,2.24,2.35,2.18,-0.0266,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4915,2.03,2.14,1.95,-0.0403,1.003,1.85-2.10
+DEN @ MIN,Marvin Bagley III 11+ pr + Christian Braun 10+ pr,2,0.5827,0.464,2.16,2.26,2.07,-0.0408,1.004,1.85-2.10
+DEN @ MIN,Christian Braun ast under 2.5 + Marvin Bagley III 5+ pr,2,0.591,0.4612,2.17,2.28,2.08,-0.041,1.0,1.85-2.10
+DEN @ MIN,Trey Lyles 7+ ra + Rudy Gobert 15+ pr,2,0.6323,0.5185,1.93,2.03,1.82,-0.0561,1.001,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5391,1.85,1.95,1.75,-0.0566,0.999,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.5167,1.94,2.03,1.83,-0.0568,1.001,1.65-1.85
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Christian Braun 10+ pr,3,0.7116,0.5647,1.77,1.86,1.58,-0.11,1.002,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5449,1.84,1.93,1.63,-0.1107,1.003,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Jaden McDaniels 4+ reb + Rudy Gobert 15+ pr,3,0.6818,0.5523,1.81,1.9,1.6,-0.1164,1.003,1.50-1.65
 BKN @ SAC,Keegan Murray 4+ reb + Zach LaVine 1+ 3pm,2,0.5974,0.4426,2.26,2.37,2.23,-0.011,1.001,2.10-2.50
 BKN @ SAC,Keegan Murray 13+ pr + Zach LaVine 15+ pr,2,0.5532,0.4174,2.4,2.52,2.37,-0.0122,1.012,2.10-2.50
 BKN @ SAC,Keegan Murray 4+ reb + Zach LaVine 10+ pr,2,0.6221,0.4616,2.17,2.27,2.14,-0.0124,1.0,2.10-2.50
@@ -57,18 +23,18 @@ BKN @ SAC,Keegan Murray 10+ pa + Day'Ron Sharpe 10+ pr,2,0.6404,0.5375,1.86,1.95
 BKN @ SAC,Zach LaVine 15+ pr + Julius Randle 1+ 3pm + Darius Acuff Jr. 4+ ast,3,0.6192,0.5498,1.82,1.91,1.56,-0.1433,1.006,1.50-1.65
 BKN @ SAC,Zach LaVine 15+ pr + Julius Randle 1+ 3pm + Darius Acuff Jr. 1+ 3pm,3,0.6155,0.5456,1.83,1.92,1.57,-0.1435,1.005,1.50-1.65
 BKN @ SAC,Zach LaVine 15+ pr + Danny Wolf 5+ pa + Julius Randle 1+ 3pm,3,0.6168,0.5443,1.84,1.93,1.57,-0.1437,1.004,1.50-1.65
-LAL @ NOP,Jeremiah Fears pa under 23.5 + LAL win,2,0.4973,0.4291,2.33,2.45,2.3,-0.0128,1.031,2.10-2.50
-LAL @ NOP,Jalen Green pa under 20.5 + LAL win,2,0.4796,0.4177,2.39,2.51,2.35,-0.0167,1.031,2.10-2.50
-LAL @ NOP,Jalen Green pts under 17.5 + LAL win,2,0.4951,0.4271,2.34,2.46,2.3,-0.0172,1.026,2.10-2.50
-LAL @ NOP,Quentin Grimes 3+ reb + Austin Reaves 1+ 3pm,2,0.5654,0.4533,2.21,2.32,2.09,-0.0513,0.998,1.85-2.10
-LAL @ NOP,LAL win + Quentin Grimes 10+ pa,2,0.6876,0.6275,1.59,1.67,1.51,-0.053,1.012,1.50-1.65
-LAL @ NOP,Jeremiah Fears pra under 28.5 + Quentin Grimes 10+ pra,2,0.5777,0.4637,2.16,2.26,2.04,-0.0546,0.997,1.85-2.10
-LAL @ NOP,Jalen Green pr under 21.5 + Quentin Grimes 10+ pra,2,0.5667,0.46,2.17,2.28,2.05,-0.0585,0.998,1.85-2.10
+LAL @ NOP,Jeremiah Fears pa under 23.5 + LAL win,2,0.4973,0.4343,2.3,2.42,2.26,-0.0177,1.031,2.10-2.50
+LAL @ NOP,Jalen Green pts under 17.5 + LAL win,2,0.4951,0.4284,2.33,2.45,2.29,-0.0185,1.026,2.10-2.50
+LAL @ NOP,Jeremiah Fears pra under 28.5 + LAL win,2,0.5186,0.4493,2.23,2.34,2.18,-0.0189,1.026,2.10-2.50
+LAL @ NOP,Jeremiah Fears ra under 10.5 + LAL win,2,0.5112,0.4603,2.17,2.28,2.08,-0.0414,1.015,1.85-2.10
+LAL @ NOP,LAL win + Quentin Grimes 10+ pr,2,0.7,0.6279,1.59,1.67,1.51,-0.0493,1.009,1.50-1.65
+LAL @ NOP,LAL win + Quentin Grimes 10+ pa,2,0.6876,0.6279,1.59,1.67,1.51,-0.0533,1.012,1.50-1.65
+LAL @ NOP,Jeremiah Fears pra under 28.5 + Quentin Grimes 10+ pra,2,0.5777,0.4649,2.15,2.26,2.03,-0.0556,0.997,1.85-2.10
+LAL @ NOP,Jalen Green pr under 21.5 + Quentin Grimes 10+ pra,2,0.5667,0.4601,2.17,2.28,2.05,-0.0585,0.998,1.85-2.10
 LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6542,0.6111,1.64,1.72,1.52,-0.0727,0.999,1.50-1.65
-LAL @ NOP,Quentin Grimes 10+ pr + Luka Doncic 1+ stl,2,0.6841,0.5769,1.73,1.82,1.61,-0.0727,0.997,1.50-1.65
-LAL @ NOP,Quentin Grimes 10+ pr + LAL win + Ziaire Williams 5+ pr,3,0.591,0.5055,1.98,2.08,1.81,-0.0851,1.021,1.65-1.85
-LAL @ NOP,Quentin Grimes 10+ pr + LAL win + Jake LaRavia 5+ pa,3,0.5867,0.5003,2.0,2.1,1.83,-0.0852,1.02,1.65-1.85
-LAL @ NOP,LAL win + Quentin Grimes 10+ pa + Jake LaRavia 5+ pa,3,0.5785,0.5045,1.98,2.08,1.81,-0.0871,1.027,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Jake LaRavia 5+ pa,3,0.5867,0.5029,1.99,2.09,1.82,-0.0871,1.02,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Ziaire Williams 5+ pr,3,0.591,0.5086,1.97,2.06,1.79,-0.0872,1.021,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 10+ pa + Jake LaRavia 5+ pa,3,0.5785,0.5049,1.98,2.08,1.81,-0.0875,1.027,1.65-1.85
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6721,0.4586,2.18,2.29,2.23,0.021,1.001,2.10-2.50
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pr,2,0.7705,0.548,1.82,1.92,1.83,0.0037,1.0,1.65-1.85
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pa,2,0.7688,0.5473,1.83,1.92,1.83,0.0034,1.001,1.65-1.85
@@ -81,12 +47,12 @@ MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra + Jared McCain 10
 MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pr,2,0.6957,0.5704,1.75,1.84,1.65,-0.0593,1.0,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Jared McCain 15+ pa,2,0.6697,0.5779,1.73,1.82,1.61,-0.0713,1.007,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Bam Adebayo 6+ reb,2,0.7168,0.61,1.64,1.72,1.52,-0.072,1.002,1.50-1.65
-NYK @ PHX,game over 213.5 + Collin Gillespie 10+ pa,2,0.4757,0.404,2.48,2.6,2.34,-0.0551,1.045,2.10-2.50
-NYK @ PHX,PHX +2.5 + Collin Gillespie 10+ pa,2,0.4772,0.3978,2.51,2.64,2.37,-0.0572,1.036,2.10-2.50
-NYK @ PHX,Khaman Maluach pr under 14.5 + Miles Bridges 1+ 3pm,2,0.5368,0.4384,2.28,2.39,2.15,-0.0595,0.998,2.10-2.50
+NYK @ PHX,NYK win + Miles Bridges 1+ 3pm,2,0.413,0.4584,2.18,2.29,2.28,0.0443,0.987,2.10-2.50
+NYK @ PHX,NYK win + Collin Gillespie 1+ 3pm,2,0.4188,0.4766,2.1,2.2,2.18,0.0392,0.991,2.10-2.50
+NYK @ PHX,NYK win + Dejounte Murray 10+ pra,2,0.441,0.5001,2.0,2.1,2.07,0.0376,0.988,1.85-2.10
+NYK @ PHX,NYK win + Devin Booker 1+ 3pm,2,0.4211,0.4796,2.09,2.19,2.16,0.0359,0.988,2.10-2.50
+NYK @ PHX,NYK win + Miles Bridges 10+ pa,2,0.4408,0.4986,2.01,2.11,2.07,0.0326,0.983,1.85-2.10
 NYK @ PHX,Khaman Maluach reb under 7.5 + Miles Bridges 1+ 3pm,2,0.5823,0.4806,2.08,2.18,1.95,-0.0606,1.001,1.85-2.10
-NYK @ PHX,Khaman Maluach pr under 14.5 + Collin Gillespie 1+ 3pm,2,0.5435,0.4551,2.2,2.31,2.05,-0.0655,1.0,1.85-2.10
-NYK @ PHX,Khaman Maluach pr under 14.5 + Miles Bridges 10+ pa,2,0.5747,0.4784,2.09,2.19,1.95,-0.067,0.996,1.85-2.10
 NYK @ PHX,Khaman Maluach reb under 7.5 + Miles Bridges 10+ pa,2,0.6227,0.5238,1.91,2.0,1.78,-0.0693,0.998,1.65-1.85
 NYK @ PHX,Khaman Maluach reb under 7.5 + Dejounte Murray 10+ pra,2,0.6194,0.5222,1.91,2.01,1.78,-0.0703,0.998,1.65-1.85
 NYK @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pra,2,0.6231,0.5317,1.88,1.97,1.74,-0.0752,0.998,1.65-1.85
