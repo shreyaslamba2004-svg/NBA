@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 10+ pts,2,0.6011,0.4571,2.19,2.3,2.14,-0.0239,1.003,2.10-2.50
-BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 1+ 3pm,2,0.6208,0.472,2.12,2.22,2.07,-0.0242,1.002,1.85-2.10
-BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 10+ pa,2,0.6415,0.4876,2.05,2.15,2.0,-0.0243,1.002,1.85-2.10
-BKN @ SAC,Maxime Raynaud 12+ pr + Danny Wolf 5+ pa,2,0.6225,0.4771,2.1,2.2,2.04,-0.0272,1.002,1.85-2.10
-BKN @ SAC,Maxime Raynaud 12+ pr + Julius Randle 1+ 3pm,2,0.5512,0.4253,2.35,2.47,2.28,-0.0314,1.0,2.10-2.50
-BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Zach LaVine 1+ 3pm,2,0.5926,0.4577,2.18,2.29,2.11,-0.032,1.001,2.10-2.50
-BKN @ SAC,Jordan Poole 3pm under 1.5 + Zach LaVine 10+ pa,2,0.6618,0.563,1.78,1.86,1.65,-0.0709,1.002,1.65-1.85
+BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 1+ 3pm,2,0.6208,0.4758,2.1,2.21,2.04,-0.028,1.002,1.85-2.10
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 1+ 3pm,2,0.6115,0.4697,2.13,2.24,2.07,-0.028,1.003,1.85-2.10
+BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 10+ pa,2,0.6415,0.4919,2.03,2.13,1.98,-0.0284,1.002,1.85-2.10
+BKN @ SAC,Maxime Raynaud 12+ pr + Zach LaVine 10+ pts,2,0.6011,0.4623,2.16,2.27,2.1,-0.0289,1.003,2.10-2.50
+BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Zach LaVine 1+ 3pm,2,0.5926,0.4573,2.19,2.3,2.12,-0.0317,1.001,2.10-2.50
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 10+ pts,2,0.5887,0.4537,2.2,2.31,2.13,-0.0345,0.998,2.10-2.50
+BKN @ SAC,Maxime Raynaud 4+ reb + Zach LaVine 1+ 3pm,2,0.6777,0.5527,1.81,1.9,1.71,-0.0546,1.002,1.65-1.85
+BKN @ SAC,Maxime Raynaud 4+ reb + Zach LaVine 10+ pa,2,0.6986,0.5701,1.75,1.84,1.65,-0.0573,1.0,1.65-1.85
+BKN @ SAC,Maxime Raynaud 4+ reb + Zach LaVine 10+ pts,2,0.6546,0.5357,1.87,1.96,1.76,-0.0578,1.0,1.65-1.85
+BKN @ SAC,Jordan Poole 3pm under 1.5 + Zach LaVine 10+ pa,2,0.6618,0.5638,1.77,1.86,1.65,-0.0716,1.002,1.50-1.65
 BKN @ SAC,BKN win + Danny Wolf 5+ pa,2,0.5848,0.5709,1.75,1.84,1.63,-0.0718,1.009,1.50-1.65
-BKN @ SAC,BKN win + Julius Randle 1+ 3pm,2,0.5196,0.5107,1.96,2.06,1.82,-0.0726,1.011,1.65-1.85
-BKN @ SAC,Jordan Poole 3pm under 1.5 + Zach LaVine 10+ pts,2,0.6187,0.5265,1.9,1.99,1.76,-0.0727,1.0,1.65-1.85
-BKN @ SAC,BKN win + Day'Ron Sharpe 10+ pr,2,0.586,0.578,1.73,1.82,1.6,-0.076,1.008,1.50-1.65
-BKN @ SAC,BKN win + Trey Murphy III 1+ 3pm,2,0.5867,0.5763,1.74,1.82,1.6,-0.0768,1.006,1.50-1.65
+BKN @ SAC,BKN win + Trey Murphy III 1+ 3pm,2,0.5867,0.5748,1.74,1.83,1.61,-0.0758,1.006,1.50-1.65
 LAL @ NOP,Quentin Grimes 17+ pra + LAL win,2,0.5054,0.4274,2.34,2.46,2.32,-0.0078,1.025,2.10-2.50
 LAL @ NOP,Quentin Grimes 14+ pa + LAL win,2,0.4947,0.4274,2.34,2.46,2.3,-0.0167,1.027,2.10-2.50
 LAL @ NOP,Quentin Grimes 15+ pr + LAL win,2,0.4584,0.3945,2.54,2.66,2.48,-0.0201,1.022,2.10-2.50
