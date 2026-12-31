@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ CHA,Grayson Allen pts under 14.5 + SAS win,2,0.438,0.4298,2.33,2.44,2.37,0.0206,1.06,2.10-2.50
-SAS @ CHA,Ryan Kalkbrenner 5+ pts + Dennis Schroder 10+ pr,2,0.4958,0.4076,2.45,2.58,2.5,0.0187,1.009,2.10-2.50
-SAS @ CHA,Ryan Kalkbrenner 5+ pts + Moussa Diabate 15+ pra,2,0.5093,0.4252,2.35,2.47,2.38,0.0101,1.007,2.10-2.50
-SAS @ CHA,Ryan Kalkbrenner 5+ pts + Moussa Diabate 5+ pa,2,0.5609,0.4797,2.08,2.19,2.08,-0.0039,1.002,1.85-2.10
-SAS @ CHA,Ryan Kalkbrenner 5+ pts + Naz Reid 10+ pa,2,0.5599,0.4792,2.09,2.19,2.08,-0.0048,1.001,1.85-2.10
+SAS @ CHA,Grayson Allen pts under 14.5 + SAS win,2,0.438,0.4287,2.33,2.45,2.37,0.0179,1.06,2.10-2.50
+SAS @ CHA,Tobias Harris 9+ pts + SAS win,2,0.4104,0.4335,2.31,2.42,2.31,0.0029,1.052,2.10-2.50
+SAS @ CHA,Grayson Allen 3pm under 2.5 + SAS win,2,0.4226,0.4155,2.41,2.53,2.4,-0.0016,1.044,2.10-2.50
+SAS @ CHA,Dylan Harper ast under 5.5 + Ryan Kalkbrenner 5+ pr,2,0.6194,0.4708,2.12,2.23,2.06,-0.0297,0.998,1.85-2.10
 SAS @ CHA,Julian Champagnie 3pm under 2.5 + Dennis Schroder 10+ pr,2,0.62,0.4689,2.13,2.24,2.07,-0.0313,0.996,1.85-2.10
+SAS @ CHA,Dylan Harper ast under 5.5 + Moussa Diabate 5+ pa,2,0.6484,0.4996,2.0,2.1,1.94,-0.0331,1.0,1.85-2.10
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Ryan Kalkbrenner 5+ pr,2,0.6779,0.5261,1.9,2.0,1.83,-0.0382,0.999,1.65-1.85
 SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 5+ pa,2,0.7088,0.5576,1.79,1.88,1.72,-0.0427,0.999,1.65-1.85
-SAS @ CHA,SAS win + Devin Vassell 10+ pr,2,0.5712,0.6089,1.64,1.72,1.55,-0.056,1.016,1.50-1.65
-SAS @ CHA,SAS win + Carter Bryant 5+ pr,2,0.5684,0.6006,1.67,1.75,1.56,-0.061,1.007,1.50-1.65
-SAS @ CHA,SAS win + Naz Reid 6+ reb,2,0.5562,0.596,1.68,1.76,1.56,-0.0703,1.002,1.50-1.65
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 5+ pa + Naz Reid 10+ pa,3,0.6811,0.5091,1.96,2.06,1.79,-0.088,1.0,1.65-1.85
-SAS @ CHA,SAS win + Devin Vassell 10+ pr + Moussa Diabate 6+ reb,3,0.5093,0.5104,1.96,2.06,1.77,-0.0957,1.018,1.65-1.85
+SAS @ CHA,SAS win + Devin Vassell 10+ pr,2,0.5712,0.6064,1.65,1.73,1.55,-0.0579,1.016,1.50-1.65
+SAS @ CHA,Ryan Kalkbrenner 10+ pra + Moussa Diabate 6+ reb,2,0.6142,0.5088,1.97,2.06,1.85,-0.0602,1.004,1.65-1.85
+SAS @ CHA,SAS win + Carter Bryant 5+ pr,2,0.5684,0.6049,1.65,1.74,1.54,-0.067,1.007,1.50-1.65
+SAS @ CHA,Dennis Schroder 10+ pr + Moussa Diabate 15+ pra,2,0.7358,0.622,1.61,1.69,1.5,-0.067,1.005,1.50-1.65
 MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4855,0.4073,2.45,2.58,2.46,0.0003,1.035,2.10-2.50
 MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4419,2.26,2.38,2.25,-0.0052,1.026,2.10-2.50
 MIL @ ATL,CJ McCollum 17+ pra + ATL win,2,0.5009,0.421,2.38,2.49,2.35,-0.0089,1.027,2.10-2.50
@@ -47,30 +47,30 @@ ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts,2,0.6827,0.6025,1.66,1.
 ORL @ IND,Wendell Carter Jr. 15+ pra + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6434,0.5219,1.92,2.01,1.71,-0.1074,1.014,1.65-1.85
 ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 4+ reb + Jalen Suggs 10+ pts,3,0.6546,0.5429,1.84,1.93,1.62,-0.1199,1.008,1.50-1.65
 ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 10+ pra + Jalen Suggs 10+ pts,3,0.6742,0.5624,1.78,1.87,1.56,-0.122,1.008,1.50-1.65
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4141,2.41,2.54,2.35,-0.0254,1.004,2.10-2.50
-DEN @ MIN,Christian Braun ast under 2.5 + Trey Lyles 4+ reb,2,0.5213,0.3937,2.54,2.67,2.46,-0.0297,0.998,2.10-2.50
-DEN @ MIN,Jaden McDaniels 10+ ra + Marvin Bagley III 5+ pr,2,0.5552,0.4224,2.37,2.49,2.3,-0.03,0.999,2.10-2.50
-DEN @ MIN,Trey Lyles 7+ ra + Marvin Bagley III 5+ pr,2,0.634,0.4983,2.01,2.11,1.92,-0.0423,1.001,1.85-2.10
-DEN @ MIN,Christian Braun ast under 2.5 + Jaden McDaniels 15+ pr,2,0.5853,0.4639,2.16,2.26,2.06,-0.0457,0.999,1.85-2.10
-DEN @ MIN,Trey Lyles 7+ ra + Jaden McDaniels 4+ reb,2,0.5755,0.4603,2.17,2.28,2.07,-0.0458,1.004,1.85-2.10
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.512,1.95,2.05,1.85,-0.0528,1.001,1.65-1.85
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5354,1.87,1.96,1.77,-0.0535,0.999,1.65-1.85
-DEN @ MIN,Marvin Bagley III 4+ reb + Jaden McDaniels 15+ pr,2,0.6548,0.5293,1.89,1.98,1.79,-0.0544,0.997,1.65-1.85
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5454,1.83,1.93,1.63,-0.111,1.003,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Rudy Gobert 8+ reb,3,0.715,0.5715,1.75,1.84,1.55,-0.1149,0.999,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Jaden McDaniels 4+ reb + Rudy Gobert 15+ pr,3,0.6818,0.5532,1.81,1.9,1.6,-0.117,1.003,1.50-1.65
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4123,2.43,2.55,2.37,-0.0235,1.004,2.10-2.50
+DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.4028,2.48,2.61,2.42,-0.0261,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.445,2.25,2.36,2.19,-0.0264,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4845,2.06,2.17,1.99,-0.0343,1.003,1.85-2.10
+DEN @ MIN,Trey Lyles 7+ ra + Marvin Bagley III 5+ pr,2,0.634,0.4986,2.01,2.11,1.92,-0.0425,1.001,1.85-2.10
+DEN @ MIN,Marvin Bagley III 4+ reb + Jaden McDaniels 4+ reb,2,0.5993,0.474,2.11,2.22,2.01,-0.0451,0.999,1.85-2.10
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5333,1.87,1.97,1.78,-0.0519,0.999,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Jaden McDaniels 15+ pr,2,0.6548,0.5272,1.9,1.99,1.8,-0.0528,0.997,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Jaden McDaniels 10+ pts,2,0.6531,0.5311,1.88,1.98,1.78,-0.0544,0.999,1.65-1.85
+DEN @ MIN,Trey Lyles 10+ pr + Marvin Bagley III 5+ pr + Jaden McDaniels 4+ reb,3,0.7254,0.5739,1.74,1.83,1.55,-0.1097,1.002,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5449,1.84,1.93,1.63,-0.1106,1.003,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Rudy Gobert 8+ reb,3,0.715,0.5709,1.75,1.84,1.55,-0.1146,0.999,1.50-1.65
 BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 10+ pa,2,0.6189,0.4798,2.08,2.19,2.01,-0.0362,0.999,1.85-2.10
 BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Zach LaVine 10+ pa,2,0.602,0.4666,2.14,2.25,2.06,-0.0365,0.998,1.85-2.10
 BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Darius Acuff Jr. 1+ 3pm,2,0.6081,0.4771,2.1,2.2,2.02,-0.0366,1.003,1.85-2.10
-BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Zach LaVine 10+ pts,2,0.5621,0.4349,2.3,2.41,2.21,-0.0371,0.997,2.10-2.50
-BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Zach LaVine 10+ pts,2,0.5776,0.447,2.24,2.35,2.15,-0.0371,0.997,2.10-2.50
 BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Zach LaVine 1+ 3pm,2,0.5806,0.4541,2.2,2.31,2.11,-0.0411,0.997,2.10-2.50
+BKN @ SAC,Mikel Brown Jr. pts under 17.5 + Julius Randle 1+ 3pm,2,0.5348,0.4205,2.38,2.5,2.28,-0.0428,0.997,2.10-2.50
+BKN @ SAC,Mikel Brown Jr. pa under 21.5 + Julius Randle 1+ 3pm,2,0.5198,0.4086,2.45,2.57,2.34,-0.044,0.996,2.10-2.50
 BKN @ SAC,BKN win + Danny Wolf 5+ pa,2,0.5951,0.5733,1.74,1.83,1.62,-0.0723,1.009,1.50-1.65
 BKN @ SAC,BKN win + Egor Demin 5+ pa,2,0.5712,0.5582,1.79,1.88,1.66,-0.0741,1.012,1.65-1.85
 BKN @ SAC,BKN win + Trey Murphy III 1+ 3pm,2,0.5953,0.5761,1.74,1.82,1.61,-0.0746,1.008,1.50-1.65
 BKN @ SAC,BKN win + Day'Ron Sharpe 10+ pr,2,0.5967,0.5776,1.73,1.82,1.6,-0.0766,1.006,1.50-1.65
+BKN @ SAC,BKN win + Egor Demin 5+ pr,2,0.5615,0.5496,1.82,1.91,1.68,-0.0772,1.01,1.65-1.85
 BKN @ SAC,BKN win + Julius Randle 1+ 3pm,2,0.524,0.5079,1.97,2.07,1.82,-0.078,1.005,1.65-1.85
-BKN @ SAC,Jordan Poole 3pm under 1.5 + Zach LaVine 10+ pts,2,0.6061,0.5236,1.91,2.01,1.75,-0.0813,0.997,1.65-1.85
 LAL @ NOP,Jalen Green pra under 21.5 + LAL win,2,0.4974,0.4454,2.25,2.36,2.27,0.0117,1.038,2.10-2.50
 LAL @ NOP,Jalen Green pr under 18.5 + LAL win,2,0.4982,0.4463,2.24,2.35,2.26,0.0094,1.035,2.10-2.50
 LAL @ NOP,Jeremiah Fears pra under 24.5 + LAL win,2,0.5013,0.45,2.22,2.33,2.23,0.0054,1.032,2.10-2.50
