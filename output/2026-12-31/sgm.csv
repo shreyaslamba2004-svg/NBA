@@ -23,30 +23,28 @@ LAC @ CLE,Max Strus 10+ pr + James Harden 2+ 3pm,2,0.6424,0.5761,1.74,1.82,1.58,
 LAC @ CLE,CLE win + Max Strus 10+ pr,2,0.565,0.6028,1.66,1.74,1.5,-0.0953,0.982,1.50-1.65
 LAC @ CLE,CLE win + Donovan Mitchell 2+ 3pm + Darius Garland 1+ 3pm,3,0.518,0.5144,1.94,2.04,1.73,-0.1123,1.005,1.65-1.85
 LAC @ CLE,Donovan Mitchell 2+ 3pm + Max Strus 10+ pr + Darius Garland 1+ 3pm,3,0.5896,0.4812,2.08,2.18,1.83,-0.1201,1.002,1.65-1.85
-ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Wendell Carter Jr. 6+ reb,2,0.4858,0.3951,2.53,2.66,2.47,-0.0252,0.998,2.10-2.50
+ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Wendell Carter Jr. 6+ reb,2,0.4858,0.3934,2.54,2.67,2.48,-0.0237,0.998,2.10-2.50
+ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 15+ pra,2,0.5068,0.3926,2.55,2.67,2.47,-0.0287,1.006,2.10-2.50
 ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Tristan da Silva 15+ pra,2,0.4751,0.392,2.55,2.68,2.47,-0.03,0.998,2.10-2.50
-ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Tristan da Silva 10+ pr,2,0.5504,0.4596,2.18,2.28,2.1,-0.0325,1.0,2.10-2.50
-ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Jalen Suggs 10+ pr,2,0.5624,0.4754,2.1,2.21,2.02,-0.0386,0.998,1.85-2.10
+ORL @ IND,Pascal Siakam 21+ pts + Tristan da Silva 10+ pra,2,0.5025,0.4648,2.15,2.26,2.07,-0.0372,1.002,1.85-2.10
 ORL @ IND,Andrew Nembhard pts under 13.5 + Tristan da Silva 10+ pr,2,0.6145,0.4822,2.07,2.18,1.99,-0.0395,1.0,1.85-2.10
-ORL @ IND,Pascal Siakam 21+ pts + Tristan da Silva 10+ pra,2,0.5025,0.4634,2.16,2.27,2.07,-0.0401,1.002,1.85-2.10
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts,2,0.6828,0.603,1.66,1.74,1.53,-0.0799,1.007,1.50-1.65
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 15+ pr,2,0.6548,0.5812,1.72,1.81,1.58,-0.0811,1.008,1.50-1.65
-ORL @ IND,Wendell Carter Jr. 6+ reb + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6041,0.4949,2.02,2.12,1.79,-0.1159,1.008,1.65-1.85
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts + Wendell Carter Jr. 4+ reb,3,0.6534,0.5462,1.83,1.92,1.61,-0.1227,1.008,1.50-1.65
-ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 4+ reb + Jalen Suggs 15+ pr,3,0.6266,0.5265,1.9,1.99,1.66,-0.1238,1.008,1.65-1.85
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 15+ pr + Obi Toppin 5+ pa,3,0.6031,0.5139,1.95,2.04,1.7,-0.126,1.011,1.65-1.85
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4132,2.42,2.54,2.36,-0.0246,1.004,2.10-2.50
+ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Nikola Vucevic 10+ pra,2,0.5622,0.4754,2.1,2.21,2.02,-0.0398,0.997,1.85-2.10
+ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts,2,0.6828,0.6072,1.65,1.73,1.51,-0.0822,1.007,1.50-1.65
+ORL @ IND,Wendell Carter Jr. 6+ reb + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6041,0.4963,2.01,2.12,1.78,-0.1168,1.008,1.65-1.85
+ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 4+ reb + Jalen Suggs 10+ pts,3,0.6534,0.5495,1.82,1.91,1.59,-0.1247,1.008,1.50-1.65
+ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts + Desmond Bane 10+ pts,3,0.64,0.5475,1.83,1.92,1.6,-0.1264,1.012,1.50-1.65
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4121,2.43,2.55,2.37,-0.0234,1.004,2.10-2.50
 DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.403,2.48,2.61,2.42,-0.0262,1.006,2.10-2.50
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4465,2.24,2.35,2.18,-0.0276,1.006,2.10-2.50
-DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4885,2.05,2.15,1.97,-0.0376,1.003,1.85-2.10
-DEN @ MIN,Christian Braun ast under 2.5 + Marvin Bagley III 5+ pr,2,0.591,0.4626,2.16,2.27,2.07,-0.0421,1.0,1.85-2.10
-DEN @ MIN,Marvin Bagley III 11+ pr + Christian Braun 10+ pr,2,0.5827,0.4637,2.16,2.26,2.06,-0.0425,1.004,1.85-2.10
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.5139,1.95,2.04,1.84,-0.0544,1.001,1.65-1.85
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5368,1.86,1.96,1.76,-0.0547,0.999,1.65-1.85
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4453,2.25,2.36,2.19,-0.0265,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4876,2.05,2.15,1.98,-0.0368,1.003,1.85-2.10
+DEN @ MIN,Marvin Bagley III 11+ pr + Christian Braun 10+ pr,2,0.5827,0.4621,2.16,2.27,2.08,-0.041,1.004,1.85-2.10
+DEN @ MIN,Christian Braun ast under 2.5 + Marvin Bagley III 5+ pr,2,0.591,0.4623,2.16,2.27,2.07,-0.0418,1.0,1.85-2.10
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.5129,1.95,2.05,1.84,-0.0536,1.001,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5358,1.87,1.96,1.77,-0.0539,0.999,1.65-1.85
 DEN @ MIN,Trey Lyles 7+ ra + Rudy Gobert 15+ pr,2,0.6323,0.5151,1.94,2.04,1.83,-0.0551,1.001,1.65-1.85
-DEN @ MIN,Trey Lyles 10+ pr + Marvin Bagley III 5+ pr + Jaden McDaniels 4+ reb,3,0.7254,0.5742,1.74,1.83,1.55,-0.1097,1.002,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Christian Braun 10+ pr,3,0.7116,0.5649,1.77,1.86,1.58,-0.1101,1.002,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5446,1.84,1.93,1.63,-0.1105,1.003,1.50-1.65
+DEN @ MIN,Trey Lyles 10+ pr + Marvin Bagley III 5+ pr + Jaden McDaniels 4+ reb,3,0.7254,0.5738,1.74,1.83,1.55,-0.1095,1.002,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Christian Braun 10+ pr,3,0.7116,0.564,1.77,1.86,1.58,-0.1095,1.002,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5442,1.84,1.93,1.63,-0.1103,1.003,1.50-1.65
 BKN @ SAC,Keegan Murray 4+ reb + Zach LaVine 1+ 3pm,2,0.5974,0.4426,2.26,2.37,2.23,-0.011,1.001,2.10-2.50
 BKN @ SAC,Keegan Murray 13+ pr + Zach LaVine 15+ pr,2,0.5532,0.4174,2.4,2.52,2.37,-0.0122,1.012,2.10-2.50
 BKN @ SAC,Keegan Murray 4+ reb + Zach LaVine 10+ pr,2,0.6221,0.4616,2.17,2.27,2.14,-0.0124,1.0,2.10-2.50
