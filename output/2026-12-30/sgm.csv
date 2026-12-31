@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 WAS @ TOR,Collin Murray-Boyles pts under 16.5 + Bilal Coulibaly 10+ pra,2,0.531,0.4261,2.35,2.46,2.38,0.0156,0.999,2.10-2.50
 WAS @ TOR,Bilal Coulibaly 9+ pts + Trae Young 25+ pra,2,0.5068,0.4118,2.43,2.55,2.46,0.0117,1.017,2.10-2.50
-WAS @ TOR,Collin Murray-Boyles pts under 16.5 + Bilal Coulibaly 5+ pa,2,0.5684,0.4659,2.15,2.25,2.16,0.0074,0.999,2.10-2.50
-WAS @ TOR,Alex Sarr 2+ ast + Bilal Coulibaly 5+ pa,2,0.6415,0.477,2.1,2.2,2.06,-0.0162,1.002,1.85-2.10
-WAS @ TOR,Bilal Coulibaly 10+ pa + Trae Young 6+ ast,2,0.607,0.4698,2.13,2.23,2.08,-0.0216,1.009,1.85-2.10
-WAS @ TOR,Jamal Shead pra under 23.5 + Bilal Coulibaly 5+ pa,2,0.638,0.4757,2.1,2.21,2.05,-0.0229,0.999,1.85-2.10
+WAS @ TOR,Collin Murray-Boyles pts under 16.5 + Bilal Coulibaly 5+ pa,2,0.5684,0.4669,2.14,2.25,2.16,0.0066,0.999,2.10-2.50
+WAS @ TOR,Alex Sarr 2+ ast + Bilal Coulibaly 5+ pa,2,0.6415,0.4781,2.09,2.2,2.06,-0.017,1.002,1.85-2.10
+WAS @ TOR,Bilal Coulibaly 10+ pa + Trae Young 6+ ast,2,0.607,0.4692,2.13,2.24,2.08,-0.0228,1.009,1.85-2.10
+WAS @ TOR,Jamal Shead ast under 9.5 + Bilal Coulibaly 10+ pra,2,0.642,0.4774,2.09,2.2,2.05,-0.0234,0.998,1.85-2.10
 WAS @ TOR,Jamal Shead ast under 9.5 + Trae Young 1+ 3pm,2,0.6606,0.5213,1.92,2.01,1.83,-0.0441,1.0,1.65-1.85
-WAS @ TOR,Bilal Coulibaly 10+ pra + Alex Sarr 10+ pa + Trae Young 25+ pra,3,0.6869,0.5294,1.89,1.98,1.72,-0.0904,1.013,1.65-1.85
+WAS @ TOR,Bilal Coulibaly 10+ pra + Alex Sarr 10+ pa + Trae Young 25+ pra,3,0.6869,0.5287,1.89,1.99,1.72,-0.0899,1.013,1.65-1.85
 WAS @ TOR,Bilal Coulibaly 10+ pra + Alex Sarr 1+ 3pm + Trae Young 25+ pra,3,0.641,0.4975,2.01,2.11,1.82,-0.0936,1.012,1.65-1.85
-WAS @ TOR,Bilal Coulibaly 5+ pa + Alex Sarr 10+ pa + Trae Young 25+ pra,3,0.7323,0.5765,1.73,1.82,1.56,-0.1014,1.009,1.50-1.65
-WAS @ TOR,Bilal Coulibaly 5+ pa + Trae Young 25+ pra + Tre Johnson 10+ pr,3,0.7111,0.5734,1.74,1.83,1.56,-0.108,1.011,1.50-1.65
-WAS @ TOR,Alex Sarr 10+ pa + Trae Young 25+ pra + Tre Johnson 10+ pr,3,0.6734,0.5511,1.81,1.91,1.62,-0.1086,1.016,1.50-1.65
+WAS @ TOR,Bilal Coulibaly 5+ pa + Alex Sarr 10+ pa + Trae Young 25+ pra,3,0.7323,0.5769,1.73,1.82,1.56,-0.1016,1.009,1.50-1.65
+WAS @ TOR,Bilal Coulibaly 5+ pa + Alex Sarr 1+ 3pm + Trae Young 25+ pra,3,0.6841,0.5435,1.84,1.93,1.65,-0.1043,1.009,1.50-1.65
+WAS @ TOR,Alex Sarr 10+ pa + Trae Young 25+ pra + Tre Johnson 10+ pr,3,0.6734,0.5488,1.82,1.91,1.63,-0.107,1.016,1.50-1.65
 BOS @ CHI,Nic Claxton pts under 8.5 + BOS win,2,0.3875,0.4257,2.35,2.47,2.38,0.0153,1.046,2.10-2.50
 BOS @ CHI,Norman Powell pts under 19.5 + BOS win,2,0.4477,0.4593,2.18,2.29,2.18,0.0019,1.049,2.10-2.50
 BOS @ CHI,Tre Jones pts under 10.5 + BOS win,2,0.3521,0.4242,2.36,2.48,2.36,0.0016,1.052,2.10-2.50

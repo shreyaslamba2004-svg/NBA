@@ -1,6 +1,6 @@
 # NBA model · Wed 30 Dec 2026 (US date)
 
-Updated **Thu 31 Dec, 11:23 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 31 Dec, 11:28 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -45,10 +45,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Khris Middleton REB over 3.5 (4+) | WAS @ TOR | draftkings | 4.51 | 4.07 | 2.80 | 35.7% | 20.7% | 24.6% | +10.7% | +60.8% | 0.8% |
 | Brandon Williams PRA over 39.5 (40+) | HOU @ GSW | draftkings | 26.00 | 23.58 | 16.38 | 6.1% | 3.6% | 4.2% | +10.2% | +58.8% | 0.1% |
 | Khris Middleton PRA over 19.5 (20+) | WAS @ TOR | draftkings | 19.40 | 17.67 | 12.34 | 8.1% | 4.8% | 5.7% | +9.8% | +57.3% | 0.1% |
-| Jakob Poeltl PA over 24.5 (25+) | WAS @ TOR | draftkings | 11.20 | 10.27 | 7.24 | 13.8% | 8.3% | 9.7% | +9.1% | +54.7% | 0.2% |
+| Khris Middleton PA over 9.5 (10+) | WAS @ TOR | draftkings | 4.30 | 3.94 | 2.77 | 36.1% | 21.7% | 25.4% | +9.3% | +55.2% | 0.7% |
+| AJ Dybantsa PRA over 44.5 (45+) | WAS @ TOR | draftkings | 12.60 | 11.59 | 8.24 | 12.1% | 7.4% | 8.6% | +8.7% | +53.0% | 0.2% |
 | AJ Dybantsa AST over 7.5 (8+) | WAS @ TOR | draftkings | 19.80 | 18.32 | 13.15 | 7.6% | 4.7% | 5.5% | +8.1% | +50.6% | 0.1% |
-| AJ Dybantsa PRA over 44.5 (45+) | WAS @ TOR | draftkings | 12.40 | 11.47 | 8.24 | 12.1% | 7.5% | 8.7% | +8.1% | +50.5% | 0.2% |
-| RJ Barrett PA over 44.5 (45+) | WAS @ TOR | draftkings | 15.60 | 14.47 | 10.42 | 9.6% | 6.0% | 6.9% | +7.9% | +49.8% | 0.1% |
+| Jakob Poeltl PA over 24.5 (25+) | WAS @ TOR | draftkings | 10.80 | 10.03 | 7.24 | 13.8% | 8.6% | 10.0% | +7.7% | +49.2% | 0.2% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -73,7 +73,7 @@ The model and the no-vig market disagree by more than 15 points on these. That's
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Khris Middleton PR over 9.5 (10+) | WAS @ TOR | draftkings | 3.35 | 3.05 | 2.12 | 47.2% | 27.9% | 32.8% | +10.0% | +58.1% | 1.1% |
+| Khris Middleton PR over 9.5 (10+) | WAS @ TOR | draftkings | 3.26 | 2.99 | 2.12 | 47.2% | 28.7% | 33.4% | +8.9% | +53.9% | 1.0% |
 | Khris Middleton PRA over 9.5 (10+) | WAS @ TOR | draftkings | 2.51 | 2.31 | 1.64 | 61.0% | 37.2% | 43.3% | +8.7% | +53.2% | 1.5% |
 
 ## Projections
