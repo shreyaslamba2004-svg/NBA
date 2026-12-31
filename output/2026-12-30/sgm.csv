@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Adem Bona reb under 6.5,2,0.603,0.41,2.44,2.56,2.49,0.0208,1.004,2.10-2.50
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Collin Gillespie 3pm under 2.5,2,0.5929,0.4079,2.45,2.57,2.49,0.0155,1.004,2.10-2.50
-PHI @ PHX,VJ Edgecombe pts under 15.5 + Devin Booker 1+ 3pm,2,0.4919,0.4487,2.23,2.34,2.18,-0.0196,0.999,2.10-2.50
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Jaylen Brown 1+ 3pm,2,0.6886,0.5333,1.88,1.97,1.81,-0.0327,1.002,1.65-1.85
-PHI @ PHX,Khaman Maluach pts under 8.5 + VJ Edgecombe 15+ pra,2,0.6018,0.4951,2.02,2.12,1.94,-0.0374,0.997,1.85-2.10
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 1+ 3pm,2,0.7189,0.5581,1.79,1.88,1.72,-0.0388,0.997,1.65-1.85
-PHI @ PHX,Khaman Maluach pts under 8.5 + Devin Booker 1+ 3pm,2,0.5838,0.4824,2.07,2.18,1.99,-0.0388,0.997,1.85-2.10
-PHI @ PHX,Khaman Maluach pts under 8.5 + Miles Bridges 4+ reb,2,0.5545,0.4596,2.18,2.28,2.09,-0.0396,0.998,1.85-2.10
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Tyrese Maxey 4+ ast,2,0.7084,0.5545,1.8,1.89,1.73,-0.0407,0.998,1.65-1.85
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Devin Booker 1+ 3pm,2,0.7833,0.6161,1.62,1.7,1.56,-0.0407,0.999,1.50-1.65
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 15+ pra,2,0.8057,0.631,1.58,1.66,1.52,-0.0414,0.997,1.50-1.65
-PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Miles Bridges 15+ pra,2,0.8072,0.6363,1.57,1.65,1.51,-0.0422,0.999,1.50-1.65
 NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 15+ pra,2,0.6096,0.4548,2.2,2.31,2.2,0.0005,1.006,2.10-2.50
 NYK @ UTA,OG Anunoby pts under 15.5 + Brice Sensabaugh 5+ pa,2,0.5576,0.4438,2.25,2.37,2.25,-0.0006,1.001,2.10-2.50
 NYK @ UTA,Brice Sensabaugh 8+ pts + Jaren Jackson Jr. 10+ pa,2,0.5972,0.4473,2.24,2.35,2.23,-0.001,1.006,2.10-2.50
