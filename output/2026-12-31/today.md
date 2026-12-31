@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 03:53 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 03:58 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -19,10 +19,10 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Pascal Siakam PRA over 44.5 (45+) | ORL @ IND | draftkings | 14.00 | 12.33 | 8.15 | 12.3% | 6.7% | 8.1% | +13.5% | +71.8% | 0.3% |
-| Kel'el Ware AST over 3.5 (4+) | MIL @ ATL | draftkings | 6.24 | 5.58 | 3.77 | 26.5% | 15.0% | 17.9% | +11.9% | +65.3% | 0.6% |
+| Kel'el Ware AST over 3.5 (4+) | MIL @ ATL | draftkings | 6.42 | 5.68 | 3.77 | 26.5% | 14.6% | 17.6% | +13.1% | +70.1% | 0.6% |
+| Kel'el Ware AST over 5.5 (6+) | MIL @ ATL | draftkings | 26.00 | 23.42 | 15.99 | 6.2% | 3.6% | 4.3% | +11.2% | +62.6% | 0.1% |
 | Pascal Siakam PRA over 49.5 (50+) | ORL @ IND | draftkings | 24.00 | 21.69 | 14.94 | 6.7% | 3.9% | 4.6% | +10.7% | +60.6% | 0.1% |
 | Domantas Sabonis AST over 7.5 (8+) | BKN @ SAC | draftkings | 14.20 | 12.87 | 8.90 | 11.2% | 6.6% | 7.8% | +10.4% | +59.6% | 0.2% |
-| Kel'el Ware AST over 5.5 (6+) | MIL @ ATL | draftkings | 25.00 | 22.83 | 15.99 | 6.2% | 3.7% | 4.4% | +9.6% | +56.3% | 0.1% |
 | NOP to win | LAL @ NOP | unibet | 6.40 | 5.84 | 4.05 | 24.7% | 17.1% | 17.1% | +9.5% | +57.9% | 0.4% |
 | Bennett Stirtz PRA over 24.5 (25+) | MIA @ OKC | draftkings | 13.80 | 12.67 | 8.98 | 11.1% | 6.8% | 7.9% | +8.9% | +53.8% | 0.2% |
 | Trey Lyles REB over 9.5 (10+) | DEN @ MIN | draftkings | 10.00 | 9.22 | 6.58 | 15.2% | 9.3% | 10.8% | +8.5% | +52.1% | 0.2% |
@@ -150,9 +150,9 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), Asa Newell (ATL), Aaron Wiggins 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| AJ Green 3PM under 2.5 | MIL @ ATL | draftkings | 2.08 | 2.07 | 1.71 | 58.5% | 44.9% | 48.4% | +0.7% | +21.7% | 0.2% |
 | Kingston Flemings PTS under 12.5 | MIL @ ATL | draftkings | 1.91 | 1.90 | 1.58 | 63.3% | 48.9% | 52.6% | +0.5% | +20.9% | 0.1% |
 | Nate Ament PR under 14.5 | MIL @ ATL | draftkings | 1.83 | 1.82 | 1.52 | 65.7% | 51.2% | 54.9% | +0.3% | +20.1% | 0.1% |
-| AJ Green 3PM under 2.5 | MIL @ ATL | draftkings | 2.04 | 2.04 | 1.71 | 58.5% | 45.8% | 49.1% | +0.1% | +19.3% | 0.0% |
 | Nate Ament PTS under 9.5 | MIL @ ATL | draftkings | 2.00 | 2.00 | 1.68 | 59.6% | 46.7% | 50.0% | +0.0% | +19.1% | 0.0% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
