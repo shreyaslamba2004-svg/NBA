@@ -90,7 +90,7 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910225,HOU,904683860,Quadir Copeland,,,1.0,,,
 401910225,HOU,1642384,Isaiah Crawford,,,1.0,,,
 401910225,HOU,201142,Kevin Durant,Out,Rest,0.0,Durant (rest) is out for Wednesday's game against the Warriors.,,
-401910225,HOU,1631106,Tari Eason,Questionable,Injury/Illness-LeftITBandTightness,0.55,Eason (thigh) is questionable to play Wednesday against the Warriors.,,
+401910225,HOU,1631106,Tari Eason,Out,Injury/Illness-LeftITBandTightness,0.0,Eason (thigh) is questionable to play Wednesday against the Warriors.,,
 401910225,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,"Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",,
 401910225,HOU,1630578,Alperen Sengun,Questionable,Injury/Illness-RightHandSprain,0.55,Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.,,
 401910225,HOU,1642263,Reed Sheppard,,,1.0,,,
