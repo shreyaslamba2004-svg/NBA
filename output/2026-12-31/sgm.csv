@@ -1,29 +1,29 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Carter Bryant 3pm under 1.5,2,0.5925,0.4256,2.35,2.47,2.35,0.0023,1.01,2.10-2.50
-SAS @ CHA,Dylan Harper pa under 24.5 + Victor Wembanyama 8+ reb,2,0.5691,0.4329,2.31,2.43,2.25,-0.0278,0.998,2.10-2.50
-SAS @ CHA,Dylan Harper pa under 24.5 + Devin Vassell 10+ pr,2,0.5485,0.407,2.46,2.58,2.39,-0.0291,0.987,2.10-2.50
-SAS @ CHA,Dylan Harper pa under 24.5 + Julian Champagnie 5+ pa,2,0.6149,0.4659,2.15,2.25,2.08,-0.0305,0.994,1.85-2.10
-SAS @ CHA,Dylan Harper ast under 5.5 + Julian Champagnie 5+ pa,2,0.628,0.485,2.06,2.17,1.99,-0.0341,0.999,1.85-2.10
-SAS @ CHA,Dylan Harper pa under 24.5 + Tobias Harris 5+ pa,2,0.6107,0.4695,2.13,2.24,2.05,-0.0353,0.994,1.85-2.10
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Victor Wembanyama 6+ reb,2,0.7206,0.5795,1.73,1.81,1.64,-0.05,1.0,1.50-1.65
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Devin Vassell 10+ pra,2,0.6942,0.5552,1.8,1.89,1.71,-0.051,0.997,1.65-1.85
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Tobias Harris 5+ pa,2,0.6996,0.5671,1.76,1.85,1.67,-0.0523,1.001,1.65-1.85
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Victor Wembanyama 1+ 3pm,2,0.6508,0.5271,1.9,1.99,1.79,-0.0541,0.998,1.65-1.85
-SAS @ CHA,Carter Bryant 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.7257,0.5989,1.67,1.75,1.57,-0.062,0.999,1.50-1.65
-SAS @ CHA,Carter Bryant 3pm under 1.5 + Devin Vassell 10+ pra,2,0.7178,0.593,1.69,1.77,1.58,-0.0621,0.999,1.50-1.65
+SAS @ CHA,Grayson Allen pa under 16.5 + SAS win,2,0.4145,0.4123,2.43,2.55,2.45,0.0115,1.062,2.10-2.50
+SAS @ CHA,Grayson Allen pts under 13.5 + SAS win,2,0.4129,0.4059,2.46,2.59,2.49,0.0096,1.054,2.10-2.50
+SAS @ CHA,Dennis Schroder pa under 16.5 + SAS win,2,0.4285,0.4176,2.39,2.51,2.41,0.007,1.048,2.10-2.50
+SAS @ CHA,Dylan Harper pra under 30.5 + Grant Williams 5+ pr,2,0.6282,0.4756,2.1,2.21,2.04,-0.0277,0.998,1.85-2.10
+SAS @ CHA,Dylan Harper pa under 24.5 + Julian Champagnie 5+ pa,2,0.6149,0.4661,2.15,2.25,2.08,-0.0306,0.994,1.85-2.10
+SAS @ CHA,Dylan Harper ast under 5.5 + Grant Williams 5+ pr,2,0.6112,0.4669,2.14,2.25,2.08,-0.0309,0.999,1.85-2.10
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Grant Williams 5+ pr,2,0.6863,0.5414,1.85,1.94,1.77,-0.0422,1.002,1.65-1.85
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Victor Wembanyama 6+ reb,2,0.7206,0.5853,1.71,1.79,1.62,-0.0541,1.0,1.50-1.65
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Naz Reid 10+ pts,2,0.675,0.5479,1.83,1.92,1.73,-0.0543,1.0,1.65-1.85
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Devin Vassell 10+ pra,2,0.6942,0.5598,1.79,1.88,1.69,-0.0546,0.997,1.65-1.85
+SAS @ CHA,SAS win + Devin Vassell 10+ pr,2,0.5547,0.6042,1.66,1.74,1.55,-0.0626,1.02,1.50-1.65
+SAS @ CHA,SAS win + Devin Vassell 10+ pr + Julian Champagnie 5+ pa,3,0.5244,0.5474,1.83,1.92,1.64,-0.0995,1.033,1.50-1.65
+MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.5395,0.4416,2.26,2.38,2.25,-0.0065,1.028,2.10-2.50
 MIL @ ATL,Nate Ament pts under 10.5 + ATL win,2,0.5532,0.4541,2.2,2.31,2.19,-0.0066,1.029,2.10-2.50
-MIL @ ATL,ATL win + Onyeka Okongwu 16+ pts,2,0.4368,0.4082,2.45,2.57,2.32,-0.0525,1.035,2.10-2.50
-MIL @ ATL,Nate Ament pts under 10.5 + Onyeka Okongwu 1+ 3pm,2,0.6063,0.4899,2.04,2.14,1.93,-0.0531,0.998,1.85-2.10
-MIL @ ATL,Nate Ament 3pm under 1.5 + ATL win,2,0.5787,0.5228,1.91,2.01,1.8,-0.0584,1.015,1.65-1.85
-MIL @ ATL,Nate Ament pts under 10.5 + AJ Green 1+ 3pm,2,0.629,0.5142,1.94,2.04,1.83,-0.0589,0.997,1.65-1.85
-MIL @ ATL,Nate Ament pts under 10.5 + ATL win + Onyeka Okongwu 1+ 3pm,3,0.4926,0.3928,2.55,2.67,2.39,-0.0612,1.03,2.10-2.50
-MIL @ ATL,Nate Ament pts under 10.5 + Brayden Burries 1+ 3pm,2,0.5523,0.4516,2.21,2.32,2.08,-0.0625,0.993,1.85-2.10
-MIL @ ATL,Nickeil Alexander-Walker pts under 22.5 + Onyeka Okongwu 1+ 3pm,2,0.5384,0.4569,2.19,2.3,2.03,-0.0741,0.997,1.85-2.10
-MIL @ ATL,Nate Ament 3pm under 1.5 + Onyeka Okongwu 1+ 3pm,2,0.6446,0.5731,1.74,1.83,1.59,-0.088,1.001,1.50-1.65
-MIL @ ATL,ATL win + Onyeka Okongwu 2+ 3pm,2,0.5166,0.5024,1.99,2.09,1.81,-0.09,1.008,1.65-1.85
-MIL @ ATL,Nate Ament 3pm under 1.5 + AJ Green 1+ 3pm,2,0.6671,0.6001,1.67,1.75,1.51,-0.0957,0.996,1.50-1.65
-MIL @ ATL,AJ Green 1+ 3pm + Onyeka Okongwu 2+ 3pm,2,0.603,0.5839,1.71,1.8,1.52,-0.115,1.002,1.50-1.65
+MIL @ ATL,Nate Ament pa under 11.5 + ATL win,2,0.5374,0.4508,2.22,2.33,2.19,-0.0105,1.035,2.10-2.50
+MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pr,2,0.689,0.5296,1.89,1.98,1.83,-0.032,1.001,1.65-1.85
+MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6831,0.5257,1.9,2.0,1.84,-0.032,1.001,1.65-1.85
+MIL @ ATL,Kel'el Ware 2+ ast + Brayden Burries 15+ pra,2,0.6764,0.5281,1.89,1.99,1.83,-0.0348,1.004,1.65-1.85
+MIL @ ATL,Kel'el Ware 2+ ast + Brayden Burries 15+ pr,2,0.6224,0.4872,2.05,2.16,1.98,-0.0353,1.004,1.85-2.10
+MIL @ ATL,Nate Ament pr under 14.5 + AJ Green 5+ pr,2,0.6496,0.5072,1.97,2.07,1.89,-0.0402,0.999,1.85-2.10
+MIL @ ATL,Kel'el Ware 2+ ast + Brayden Burries 1+ 3pm,2,0.5765,0.4568,2.19,2.3,2.1,-0.0415,1.002,1.85-2.10
+MIL @ ATL,Nate Ament 3pm under 1.5 + AJ Green 5+ pr,2,0.7057,0.6063,1.65,1.73,1.52,-0.0775,1.0,1.50-1.65
+MIL @ ATL,Nate Ament 3pm under 1.5 + AJ Green 5+ pa,2,0.6989,0.6012,1.66,1.75,1.53,-0.0786,0.999,1.50-1.65
+MIL @ ATL,Nate Ament 3pm under 1.5 + Brayden Burries 15+ pra,2,0.6906,0.6026,1.66,1.74,1.52,-0.0832,0.999,1.50-1.65
 LAC @ CLE,CLE win + game under 229.5,2,0.4475,0.3992,2.5,2.63,2.31,-0.0759,1.007,2.10-2.50
 LAC @ CLE,CLE win + game over 229.5,2,0.2792,0.4095,2.44,2.56,2.22,-0.0924,0.989,2.10-2.50
-LAL @ NOP,LAL win + game under 226.5,2,0.3192,0.4142,2.41,2.54,2.22,-0.0809,1.002,2.10-2.50
-LAL @ NOP,LAL win + game over 226.5,2,0.3975,0.4238,2.36,2.48,2.16,-0.0836,0.999,2.10-2.50
+LAL @ NOP,LAL win + game under 226.5,2,0.3192,0.4123,2.43,2.55,2.23,-0.0815,1.002,2.10-2.50
+LAL @ NOP,LAL win + game over 226.5,2,0.3975,0.4219,2.37,2.49,2.17,-0.0842,0.999,2.10-2.50
