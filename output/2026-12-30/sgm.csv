@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-HOU @ GSW,Charles Bassey pts under 11.5 + Georges Niang 5+ pr,2,0.6184,0.4677,2.14,2.25,2.16,0.0105,1.001,2.10-2.50
-HOU @ GSW,Brandon Williams 14+ pts + Georges Niang 5+ pr,2,0.5637,0.4498,2.22,2.33,2.24,0.0092,1.007,2.10-2.50
-HOU @ GSW,Georges Niang 7+ pts + Brandon Williams 15+ pra,2,0.5485,0.42,2.38,2.5,2.39,0.0053,1.009,2.10-2.50
-HOU @ GSW,Charles Bassey pts under 11.5 + Jabari Smith Jr. 10+ pa,2,0.6297,0.4925,2.03,2.13,2.03,-0.0027,1.0,1.85-2.10
-HOU @ GSW,Charles Bassey pts under 11.5 + Brandin Podziemski 1+ 3pm,2,0.6275,0.4929,2.03,2.13,2.01,-0.0076,0.997,1.85-2.10
-HOU @ GSW,Charles Bassey pts under 11.5 + Jabari Smith Jr. 1+ 3pm,2,0.5995,0.4739,2.11,2.22,2.09,-0.01,0.997,1.85-2.10
-HOU @ GSW,Brandon Williams 15+ pra + Georges Niang 5+ pr + Yaxel Lendeborg 4+ ast,3,0.6159,0.5008,2.0,2.1,1.77,-0.1116,1.01,1.65-1.85
-HOU @ GSW,Georges Niang 5+ pr + Marcus Smart 10+ pa + Yaxel Lendeborg 4+ ast,3,0.6212,0.523,1.91,2.01,1.67,-0.1267,1.006,1.65-1.85
-HOU @ GSW,Brandon Williams 15+ pra + Marcus Smart 1+ 3pm + Yaxel Lendeborg 4+ ast,3,0.5645,0.4759,2.1,2.21,1.83,-0.1281,1.004,1.65-1.85
-HOU @ GSW,Georges Niang 5+ pr + Marcus Smart 1+ 3pm + Yaxel Lendeborg 4+ ast,3,0.6222,0.5288,1.89,1.99,1.64,-0.1331,1.002,1.50-1.65
-HOU @ GSW,Georges Niang 5+ pr + Yaxel Lendeborg 4+ ast + Amen Thompson 10+ pts,3,0.6752,0.5774,1.73,1.82,1.5,-0.1332,1.004,1.50-1.65
-HOU @ GSW,Georges Niang 5+ pr + Yaxel Lendeborg 4+ ast + Jabari Smith Jr. 1+ 3pm,3,0.6583,0.564,1.77,1.86,1.53,-0.1343,1.003,1.50-1.65
+HOU @ GSW,Charles Bassey pts under 11.5 + Georges Niang 5+ pr,2,0.6239,0.4689,2.13,2.24,2.16,0.0131,1.0,2.10-2.50
+HOU @ GSW,Charles Bassey pts under 11.5 + Brandon Williams 15+ pra,2,0.559,0.4175,2.4,2.52,2.41,0.0081,0.993,2.10-2.50
+HOU @ GSW,Brandon Williams 14+ pts + Georges Niang 5+ pr,2,0.5611,0.4486,2.23,2.34,2.24,0.0066,1.005,2.10-2.50
+HOU @ GSW,Charles Bassey pts under 11.5 + Amen Thompson 10+ pts,2,0.6214,0.488,2.05,2.15,2.04,-0.0028,1.001,1.85-2.10
+HOU @ GSW,Charles Bassey pts under 11.5 + Jabari Smith Jr. 10+ pa,2,0.6315,0.4922,2.03,2.13,2.03,-0.0032,0.998,1.85-2.10
+HOU @ GSW,Charles Bassey pts under 11.5 + Jabari Smith Jr. 1+ 3pm,2,0.6101,0.4771,2.1,2.2,2.09,-0.0033,0.999,1.85-2.10
+HOU @ GSW,Charles Bassey pr under 20.5 + Reed Sheppard 1+ 3pm,2,0.6456,0.5155,1.94,2.04,1.85,-0.0479,0.999,1.65-1.85
+HOU @ GSW,Al Horford 5+ pts + Brandin Podziemski 1+ 3pm,2,0.6343,0.5235,1.91,2.01,1.8,-0.0589,1.002,1.65-1.85
+HOU @ GSW,Gui Santos 3+ ast + Brandin Podziemski 1+ 3pm,2,0.6575,0.5425,1.84,1.94,1.73,-0.0597,1.002,1.65-1.85
+HOU @ GSW,Georges Niang 5+ pr + Marcus Smart 1+ 3pm + Yaxel Lendeborg 4+ ast,3,0.6229,0.5304,1.89,1.98,1.64,-0.1305,1.005,1.50-1.65
+HOU @ GSW,Georges Niang 5+ pr + Yaxel Lendeborg 4+ ast + Amen Thompson 10+ pts,3,0.6753,0.5784,1.73,1.82,1.5,-0.1317,1.006,1.50-1.65
+HOU @ GSW,Georges Niang 5+ pr + Jabari Smith Jr. 1+ 3pm + Yaxel Lendeborg 4+ ast,3,0.6626,0.5651,1.77,1.86,1.53,-0.1327,1.003,1.50-1.65
