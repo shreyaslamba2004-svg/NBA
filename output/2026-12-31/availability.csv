@@ -34,15 +34,15 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910227,MIL,1630579,Jericho Sims,,,1.0,,,
 401910227,MIL,1626167,Myles Turner,Out,Injury/Illness-RightMCLSprain,0.0,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,
 401910227,MIL,905105623,Kel'el Ware,Starting,,1.0,,,1.0
-401910228,CLE,1628386,Jarrett Allen,,,1.0,,,
+401910228,CLE,1628386,Jarrett Allen,Starting,,1.0,,,1.0
 401910228,CLE,904702099,Zack Austin,Out,GLeague-Two-Way,0.0,,,
 401910228,CLE,1628418,Thomas Bryant,,,1.0,,,
 401910228,CLE,904997530,Khalifa Diop,,,1.0,,,
-401910228,CLE,201935,James Harden,,,1.0,,,
+401910228,CLE,201935,James Harden,Starting,,1.0,,,1.0
 401910228,CLE,1626209,Mario Hezonja,,,1.0,,,
-401910228,CLE,1630241,Sam Merrill,,,1.0,,,
-401910228,CLE,1628378,Donovan Mitchell,,,1.0,,,
-401910228,CLE,1630596,Evan Mobley,,,1.0,,,
+401910228,CLE,1630241,Sam Merrill,Starting,,1.0,,,1.0
+401910228,CLE,1628378,Donovan Mitchell,Starting,,1.0,,,1.0
+401910228,CLE,1630596,Evan Mobley,Starting,,1.0,,,1.0
 401910228,CLE,1641807,Norchad Omier,Out,GLeague-Two-Way,0.0,,,
 401910228,CLE,1641854,Craig Porter Jr.,,,1.0,,,
 401910228,CLE,1642878,Tyrese Proctor,,,1.0,,,
@@ -54,17 +54,17 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910228,LAC,203078,Bradley Beal,Out,,0.0,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,
 401910228,LAC,1642353,Cam Christie,,,1.0,,,
 401910228,LAC,1641711,Gradey Dick,,,1.0,,,
-401910228,LAC,1629636,Darius Garland,Questionable,Injury/Illness-LeftAnkleSprain,0.55,Garland (ankle) is questionable for Thursday's game in Cleveland.,,
-401910228,LAC,203932,Aaron Gordon,,,1.0,,,
-401910228,LAC,1627742,Brandon Ingram,,,1.0,,,
+401910228,LAC,1629636,Darius Garland,Starting,Injury/Illness-LeftAnkleSprain,1.0,Garland (ankle) is questionable for Thursday's game in Cleveland.,,1.0
+401910228,LAC,203932,Aaron Gordon,Starting,,1.0,,,1.0
+401910228,LAC,1627742,Brandon Ingram,Starting,,1.0,,,1.0
 401910228,LAC,1630543,Isaiah Jackson,,,1.0,,,
-401910228,LAC,201572,Brook Lopez,,,1.0,,,
+401910228,LAC,201572,Brook Lopez,Starting,,1.0,,,1.0
 401910228,LAC,905105832,Nick Martinelli,Out,GLeague-Two-Way,0.0,,,
 401910228,LAC,1641757,Baba Miller,Out,,0.0,"Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",,
 401910228,LAC,905108024,Yanic Konan Niederhauser,,,1.0,,,
 401910228,LAC,1630192,Zeke Nnaji,,,1.0,,,
 401910228,LAC,1629618,Jalen Pickett,,,1.0,,,
-401910228,LAC,1642920,Kobe Sanders,,,1.0,,,
+401910228,LAC,1642920,Kobe Sanders,Starting,,1.0,,,1.0
 401910228,LAC,1629622,Max Strus,,,1.0,,,
 401910228,LAC,905254165,Keaton Wagler,Available,Injury/Illness-LeftShoulder,1.0,,,
 401910229,IND,1641738,Kobe Brown,,,1.0,,,
