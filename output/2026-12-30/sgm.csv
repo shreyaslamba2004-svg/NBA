@@ -1,16 +1,4 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 15+ pra,2,0.6096,0.4548,2.2,2.31,2.2,0.0005,1.006,2.10-2.50
-NYK @ UTA,OG Anunoby pts under 15.5 + Brice Sensabaugh 5+ pa,2,0.5576,0.4438,2.25,2.37,2.25,-0.0006,1.001,2.10-2.50
-NYK @ UTA,Brice Sensabaugh 8+ pts + Jaren Jackson Jr. 10+ pa,2,0.5972,0.4473,2.24,2.35,2.23,-0.001,1.006,2.10-2.50
-NYK @ UTA,Brice Sensabaugh 8+ pts + Jaren Jackson Jr. 10+ pr,2,0.6544,0.4891,2.04,2.15,2.04,-0.0037,1.003,1.85-2.10
-NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 10+ pr,2,0.6806,0.514,1.95,2.04,1.93,-0.0086,1.002,1.85-2.10
-NYK @ UTA,OG Anunoby pts under 15.5 + Brice Sensabaugh 5+ pra,2,0.5807,0.4777,2.09,2.2,2.07,-0.0112,1.003,1.85-2.10
-NYK @ UTA,Brice Sensabaugh 10+ pr + Jaren Jackson Jr. 10+ pr,2,0.7049,0.5492,1.82,1.91,1.75,-0.0371,1.002,1.65-1.85
-NYK @ UTA,Brice Sensabaugh 10+ pr + Ace Bailey 10+ pr,2,0.7344,0.5781,1.73,1.82,1.66,-0.0402,1.003,1.65-1.85
-NYK @ UTA,Brice Sensabaugh 10+ pr + Ace Bailey 1+ 3pm,2,0.6699,0.5286,1.89,1.99,1.81,-0.0431,1.0,1.65-1.85
-NYK @ UTA,Brice Sensabaugh 1+ 3pm + Ace Bailey 15+ pra,2,0.7071,0.6142,1.63,1.71,1.5,-0.0778,1.003,1.50-1.65
-NYK @ UTA,Brice Sensabaugh 1+ 3pm + Jaren Jackson Jr. 10+ pa,2,0.6925,0.6038,1.66,1.74,1.52,-0.0795,1.003,1.50-1.65
-NYK @ UTA,Brice Sensabaugh 5+ pa + Jaren Jackson Jr. 10+ pa + Ace Bailey 1+ 3pm,3,0.6883,0.5582,1.79,1.88,1.58,-0.1172,1.002,1.50-1.65
 HOU @ GSW,Brandon Williams 6+ ra + Georges Niang 5+ pr,2,0.6165,0.4689,2.13,2.24,2.08,-0.024,1.005,1.85-2.10
 HOU @ GSW,Gui Santos 8+ ra + Brandon Williams 15+ pra,2,0.5079,0.3919,2.55,2.68,2.49,-0.0255,1.009,2.10-2.50
 HOU @ GSW,Gui Santos 19+ pra + Brandon Williams 15+ pra,2,0.5157,0.4041,2.47,2.6,2.41,-0.027,1.016,2.10-2.50

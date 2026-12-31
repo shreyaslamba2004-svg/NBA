@@ -1,6 +1,6 @@
 # NBA model · Wed 30 Dec 2026 (US date)
 
-Updated **Thu 31 Dec, 01:13 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Thu 31 Dec, 01:18 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-30/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -30,34 +30,15 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Brandon Williams PRA over 29.5 (30+) | HOU @ GSW | draftkings | 7.40 | 6.39 | 4.10 | 24.4% | 12.6% | 15.6% | +15.7% | +80.4% | 0.6% |
 | Brandon Williams AST over 5.5 (6+) | HOU @ GSW | draftkings | 7.20 | 6.27 | 4.08 | 24.5% | 13.0% | 15.9% | +14.7% | +76.6% | 0.6% |
 | Gui Santos AST over 5.5 (6+) | HOU @ GSW | draftkings | 8.60 | 7.62 | 5.08 | 19.7% | 10.9% | 13.1% | +12.9% | +69.3% | 0.4% |
-| Brice Sensabaugh PTS over 19.5 (20+) | NYK @ UTA | draftkings | 18.20 | 16.39 | 11.21 | 8.9% | 5.1% | 6.1% | +11.1% | +62.4% | 0.2% |
-| Brice Sensabaugh PTS over 14.5 (15+) | NYK @ UTA | draftkings | 6.32 | 5.76 | 4.04 | 24.8% | 14.8% | 17.3% | +9.6% | +56.6% | 0.4% |
-| Brice Sensabaugh PR over 19.5 (20+) | NYK @ UTA | draftkings | 7.40 | 6.76 | 4.74 | 21.1% | 12.6% | 14.8% | +9.5% | +56.1% | 0.4% |
-| Brice Sensabaugh PRA over 24.5 (25+) | NYK @ UTA | draftkings | 12.00 | 11.09 | 7.93 | 12.6% | 7.8% | 9.0% | +8.3% | +51.3% | 0.2% |
-| Brice Sensabaugh PA over 19.5 (20+) | NYK @ UTA | draftkings | 10.90 | 10.08 | 7.22 | 13.9% | 8.6% | 9.9% | +8.2% | +50.9% | 0.2% |
 | Amen Thompson PTS over 29.5 (30+) | HOU @ GSW | draftkings | 11.80 | 10.98 | 7.95 | 12.6% | 7.9% | 9.1% | +7.5% | +48.4% | 0.2% |
-| Cam Thomas AST over 5.5 (6+) | NYK @ UTA | draftkings | 8.80 | 8.22 | 5.99 | 16.7% | 10.6% | 12.2% | +7.1% | +46.8% | 0.2% |
-| Brice Sensabaugh PRA over 19.5 (20+) | NYK @ UTA | draftkings | 5.07 | 4.75 | 3.48 | 28.7% | 18.4% | 21.1% | +6.8% | +45.7% | 0.4% |
-| Brice Sensabaugh PR over 24.5 (25+) | NYK @ UTA | draftkings | 17.60 | 16.47 | 12.10 | 8.3% | 5.3% | 6.1% | +6.8% | +45.5% | 0.1% |
 | Gui Santos AST over 7.5 (8+) | HOU @ GSW | draftkings | 26.00 | 24.39 | 17.90 | 5.6% | 3.6% | 4.1% | +6.7% | +45.3% | 0.1% |
-| Brice Sensabaugh PA over 14.5 (15+) | NYK @ UTA | draftkings | 4.10 | 3.89 | 2.92 | 34.2% | 22.8% | 25.7% | +5.4% | +40.3% | 0.4% |
 | Jabari Smith Jr. PA over 34.5 (35+) | HOU @ GSW | draftkings | 22.00 | 20.88 | 15.71 | 6.4% | 4.2% | 4.8% | +5.4% | +40.0% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
 Bets that pass the best-bets rules but that Sportsbet doesn't list as far as we know (e.g. odd-number assist milestones like 7+, alt-line unders, turnovers). Ladbrokes, TAB and others sometimes do. Graded in HEALTH.md.
 
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Brice Sensabaugh PTS over 11.5 (12+) | NYK @ UTA | draftkings | 3.46 | 3.25 | 2.40 | 41.6% | 27.0% | 30.8% | +6.4% | +44.1% | 0.7% |
-
-## Check news first
-
-The model and the no-vig market disagree by more than 15 points on these. That's usually late team news the model hasn't seen yet, so confirm before betting.
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Brice Sensabaugh PR over 14.5 (15+) | NYK @ UTA | draftkings | 3.10 | 2.93 | 2.20 | 45.5% | 30.1% | 34.1% | +5.7% | +41.2% | 0.7% |
+_Nothing clears the edge threshold right now._
 
 ## Projections
 
@@ -67,70 +48,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| NYK @ UTA | Thu 31 Dec 13:00 | 117.5–110.1 | NYK 70% | 1.43 / 3.31 | UTA +7.5 | 227.5 | UTA +5.5 covers 44%; o224.5 56% |
-| HOU @ GSW | Thu 31 Dec 14:00 | 108.3–110.9 | HOU 43% | 2.33 / 1.75 | GSW -2.5 | 219.5 | GSW +4.5 covers 69%; o220.5 47% |
-
-### NYK @ UTA
-Out: Josh Green (UTA), Jaxson Hayes (UTA), Jusuf Nurkic (UTA), Darryn Peterson (UTA), Mohamed Diawara (NYK), Miles McBride (NYK)
-
-**Best player props (main lines)**
-
-| Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| OG Anunoby PTS under 15.5 | NYK @ UTA | draftkings | 1.99 | 1.93 | 1.69 | 59.2% | 49.3% | 51.8% | +3.1% | +17.9% | 0.8% |
-| Karl-Anthony Towns PTS under 20.5 | NYK @ UTA | betright | 1.92 | 1.90 | 1.63 | 61.4% | 49.7% | 52.7% | +1.1% | +17.7% | 0.3% |
-| Karl-Anthony Towns PRA under 38.5 | NYK @ UTA | draftkings | 1.84 | 1.84 | 1.55 | 64.7% | 50.8% | 54.3% | +0.0% | +19.0% | 0.0% |
-
-| Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
-|---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 117.5–110.1 | NYK 70% | 1.43 / 3.31 | UTA +7.5 | 227.5 | UTA +5.5 covers 44%; o224.5 56% |
-| Expected (weighted by chance each plays) | 117.3–110.2 | NYK 69% | 1.44 / 3.25 | UTA +7.5 | 227.5 | UTA +5.5 covers 45%; o224.5 56% |
-
-**Questionable players: chance to play, and their projection if they do**
-
-| Player | Status | Chance | Min | PTS | REB | AST | 3PM | STL | BLK | TOV | PRA | Effect on others |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Tyler Nickel (NYK) | Day-To-Day | 70% | 5.6 | 2.5 | 0.2 | 0.4 | 0.2 | 0.2 | 0.1 | 0.3 | 3.1 | small |
-
-<details><summary>NYK players (confirmed only)</summary>
-
-| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jalen Brunson | 99% | 33.9<br><sub>37,-,38,38,36</sub> | 27.3<br><sub>28,-,29,32,27</sub> | 27.5 · 27.5<br><sub>o 48% · u 52%</sub> | 3.0<br><sub>1,-,2,7,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 6.2<br><sub>4,-,7,5,7</sub> | 6.5<br><sub>o 47% · u 53%</sub> | 2.4<br><sub>2,-,2,1,1</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.1 | 0.2 | 2.2 | 36.5 |
-| Mikal Bridges | 99% | 31.9<br><sub>35,36,40,38,36</sub> | 15.2<br><sub>18,14,27,0,27</sub> | 14.5 · 14.5<br><sub>o 49% · u 51%</sub> | 3.5<br><sub>5,6,1,6,0</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 3.5<br><sub>4,5,4,5,2</sub> | 2.5<br><sub>o 60% · u 40%</sub> | 2.1<br><sub>4,2,7,0,3</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 1.3 | 0.6 | 1.1 | 22.2 |
-| Karl-Anthony Towns | 99% | 30.9<br><sub>33,36,38,35,35</sub> | 19.5<br><sub>23,22,22,15,24</sub> | 21.5 · 20.5<br><sub>o 47% · u 53%</sub> | 12.1<br><sub>15,19,15,11,13</sub> | 13.5<br><sub>o 43% · u 57%</sub> | 4.0<br><sub>4,6,3,2,4</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.4<br><sub>2,2,0,1,2</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.1 | 0.7 | 2.4 | 35.6 |
-| Josh Hart | 99% | 30.6<br><sub>32,35,41,33,35</sub> | 9.9<br><sub>5,9,11,17,3</sub> | 8.5 · 8.5<br><sub>o 53% · u 47%</sub> | 6.9<br><sub>7,8,7,10,11</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 4.8<br><sub>8,4,9,3,6</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 1.3<br><sub>1,2,1,3,1</sub> | 1.5<br><sub>o 42% · u 58%</sub> | 1.3 | 0.3 | 1.4 | 21.7 |
-| OG Anunoby | 99% | 29.9<br><sub>33,34,31,36,26</sub> | 15.0<br><sub>10,15,12,8,14</sub> | 15.5 · 15.5<br><sub>o 48% · u 52%</sub> | 4.8<br><sub>2,5,4,6,2</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 2.0<br><sub>2,3,3,3,1</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 2.0<br><sub>1,3,2,0,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 1.4 | 0.8 | 1.3 | 21.8 |
-| Landry Shamet | 84% | 25.6<br><sub>-,-,-,-,23</sub> | 10.1<br><sub>-,-,-,-,6</sub> | 9.5 · 9.5<br><sub>o 48% · u 52%</sub> | 2.2<br><sub>-,-,-,-,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 1.6<br><sub>-,-,-,-,2</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 1.8<br><sub>-,-,-,-,2</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 0.9 | 0.2 | 0.7 | 13.9 |
-| Jose Alvarado | 91% | 15.8<br><sub>17,29,16,24,16</sub> | 6.3<br><sub>8,10,6,9,7</sub> | 5.5 · –<br><sub>o 49% · u 51%</sub> | 1.8<br><sub>1,3,1,3,2</sub> |  | 2.2<br><sub>1,5,0,1,4</sub> |  | 0.9<br><sub>2,2,2,1,1</sub> |  | 0.7 | 0.1 | 0.8 | 10.3 |
-| Jordan Clarkson | 86% | 13.4<br><sub>-,-,-,15,14</sub> | 6.5<br><sub>-,-,-,4,3</sub> |  | 1.9<br><sub>-,-,-,2,2</sub> |  | 1.0<br><sub>-,-,-,0,2</sub> |  | 0.5<br><sub>-,-,-,0,1</sub> |  | 0.4 | 0.1 | 0.7 | 9.3 |
-| James Wiseman | 91% | 11.7<br><sub>15,12,8,10,13</sub> | 3.9<br><sub>4,2,5,2,2</sub> |  | 3.8<br><sub>8,2,2,2,5</sub> |  | 0.5<br><sub>1,0,0,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.5 | 0.7 | 8.2 |
-| Pacome Dadiet | 80% | 9.1<br><sub>4,14,17,10,6</sub> | 3.7<br><sub>0,12,2,4,2</sub> |  | 1.2<br><sub>0,0,1,1,1</sub> |  | 0.6<br><sub>0,1,1,0,0</sub> |  | 0.4<br><sub>0,3,0,0,0</sub> |  | 0.3 | 0.1 | 0.3 | 5.5 |
-| Tyler Kolek | 91% | 8.9<br><sub>17,20,10,2,1</sub> | 3.5<br><sub>6,13,0,0,0</sub> |  | 1.2<br><sub>2,1,2,1,0</sub> |  | 2.2<br><sub>4,2,2,1,0</sub> |  | 0.3<br><sub>2,3,0,0,0</sub> |  | 0.3 | 0.1 | 0.5 | 6.8 |
-| Andre Drummond | 48% | 8.2<br><sub>-,-,2,-,-</sub> | 2.4<br><sub>-,-,0,-,-</sub> |  | 3.5<br><sub>-,-,0,-,-</sub> |  | 0.5<br><sub>-,-,0,-,-</sub> |  | 0.1<br><sub>-,-,0,-,-</sub> |  | 0.3 | 0.3 | 0.4 | 6.4 |
-| Dalton Knecht | 58% | 7.4<br><sub>17,17,-,-,1</sub> | 3.1<br><sub>3,3,-,-,0</sub> |  | 1.2<br><sub>3,3,-,-,0</sub> |  | 0.4<br><sub>0,0,-,-,0</sub> |  | 0.3<br><sub>1,1,-,-,0</sub> |  | 0.2 | 0.1 | 0.3 | 4.7 |
-| Jaden Akins | 38% | 5.7<br><sub>-,6,-,-,-</sub> | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.2<br><sub>-,0,-,-,-</sub> |  | 0.4<br><sub>-,0,-,-,-</sub> |  | 0.0<br><sub>-,0,-,-,-</sub> |  | 0.2 | 0.1 | 0.3 | 0.8 |
-
-</details>
-
-<details><summary>UTA players (confirmed only)</summary>
-
-| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Keyonte George | 99% | 35.9<br><sub>27,36,37,35,38</sub> | 19.6<br><sub>9,21,17,17,21</sub> | 18.5 · 18.5<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>1,6,6,3,1</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 8.3<br><sub>5,12,17,8,14</sub> | 8.5<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>0,2,1,2,1</sub> | 2.5<br><sub>o 42% · u 58%</sub> | 1.0 | 0.2 | 3.3 | 31.5 |
-| Lauri Markkanen | 99% | 35.6<br><sub>27,35,40,37,38</sub> | 20.3<br><sub>13,20,30,19,25</sub> | 19.5 · 19.5<br><sub>o 50% · u 50%</sub> | 6.8<br><sub>4,9,5,8,4</sub> | 6.5<br><sub>o 53% · u 47%</sub> | 2.0<br><sub>3,2,1,2,3</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 3.0<br><sub>3,3,7,3,6</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 0.8 | 0.6 | 1.6 | 29.1 |
-| Ace Bailey | 99% | 32.6<br><sub>30,34,31,33,32</sub> | 15.3<br><sub>18,24,22,13,19</sub> | 13.5 · 13.5<br><sub>o 52% · u 48%</sub> | 5.0<br><sub>3,4,3,9,6</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 2.0<br><sub>5,0,1,2,0</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 2.1<br><sub>3,5,2,1,3</sub> | 1.5<br><sub>o 57% · u 43%</sub> | 1.0 | 0.7 | 1.5 | 22.3 |
-| Jaren Jackson Jr. | 98% | 25.3<br><sub>17,21,19,22,21</sub> | 14.5<br><sub>17,10,8,15,7</sub> | 12.5 · 12.5<br><sub>o 52% · u 48%</sub> | 5.1<br><sub>2,7,5,4,7</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 2.1<br><sub>0,2,1,1,5</sub> |  | 1.3<br><sub>1,0,0,2,1</sub> | 0.5<br><sub>o 67% · u 33%</sub> | 0.9 | 1.1 | 1.9 | 21.7 |
-| Svi Mykhailiuk | 91% | 24.7<br><sub>18,22,22,21,28</sub> | 8.1<br><sub>6,3,6,6,10</sub> | 7.5 · 7.5<br><sub>o 50% · u 50%</sub> | 2.5<br><sub>0,3,1,0,3</sub> | 2.5<br><sub>o 47% · u 53%</sub> | 2.0<br><sub>0,3,3,0,1</sub> |  | 1.6<br><sub>2,1,2,2,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 0.5 | 0.2 | 0.8 | 12.6 |
-| Brice Sensabaugh | 99% | 21.8<br><sub>21,19,24,21,10</sub> | 11.2<br><sub>20,9,8,7,0</sub> | 7.5 · 7.5<br><sub>o 57% · u 43%</sub> | 3.4<br><sub>1,2,2,1,2</sub> |  | 1.6<br><sub>3,0,0,3,0</sub> |  | 1.8<br><sub>3,1,2,1,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.6 | 0.2 | 1.2 | 16.2 |
-| Cam Thomas | 98% | 21.1<br><sub>23,12,13,24,24</sub> | 11.7<br><sub>19,5,16,18,18</sub> | 10.5 · 11.5<br><sub>o 49% · u 51%</sub> | 2.2<br><sub>4,1,4,2,2</sub> |  | 3.5<br><sub>5,0,1,5,4</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.2<br><sub>3,1,2,2,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.5 | 0.2 | 1.4 | 17.4 |
-| Josh Okogie | 99% | 15.7<br><sub>13,14,17,15,10</sub> | 3.9<br><sub>9,0,3,3,5</sub> |  | 2.7<br><sub>4,4,3,5,4</sub> |  | 0.9<br><sub>0,0,1,1,1</sub> |  | 0.4<br><sub>1,0,1,1,1</sub> |  | 0.8 | 0.3 | 0.6 | 7.5 |
-| Mo Bamba | 36% | 15.5<br><sub>-,-,-,-,-</sub> | 4.8<br><sub>-,-,-,-,-</sub> |  | 5.0<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.3<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.9 | 0.6 | 10.6 |
-| Isaiah Collier | 63% | 14.8<br><sub>21,-,-,6,10</sub> | 5.8<br><sub>8,-,-,4,7</sub> |  | 2.0<br><sub>2,-,-,1,2</sub> |  | 3.7<br><sub>1,-,-,1,4</sub> |  | 0.3<br><sub>2,-,-,0,0</sub> |  | 0.5 | 0.2 | 1.1 | 11.4 |
-| Kyle Filipowski | 52% | 13.2<br><sub>-,-,-,-,4</sub> | 6.3<br><sub>-,-,-,-,0</sub> |  | 4.1<br><sub>-,-,-,-,1</sub> |  | 1.3<br><sub>-,-,-,-,0</sub> |  | 0.6<br><sub>-,-,-,-,0</sub> |  | 0.5 | 0.3 | 0.7 | 11.8 |
-
-</details>
-
+| HOU @ GSW | Thu 31 Dec 14:00 | 108.3–110.9 | HOU 43% | 2.33 / 1.75 | GSW -2.5 | 219.5 | GSW +4.5 covers 69%; o219.5 49% |
 
 ### HOU @ GSW
 Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Anthony Davis (GSW), De'Anthony Melton (GSW), Gary Payton II (GSW), Kevin Durant (HOU), Tari Eason (HOU), Fred VanVleet (HOU)
@@ -143,9 +61,9 @@ Out: Jimmy Butler III (GSW), Stephen Curry (GSW), Anthony Davis (GSW), De'Anthon
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 108.3–110.9 | HOU 43% | 2.33 / 1.75 | GSW -2.5 | 219.5 | GSW +4.5 covers 69%; o220.5 47% |
-| Expected (weighted by chance each plays) | 109.1–109.4 | HOU 49% | 2.03 / 1.97 | GSW +0.5 | 218.5 | GSW +4.5 covers 63%; o220.5 45% |
-| if Alperen Sengun plays | 109.6–108.3 | HOU 54% | 1.86 / 2.17 | GSW +1.5 | 217.5 | GSW +4.5 covers 58%; o220.5 44% |
+| Confirmed players only | 108.3–110.9 | HOU 43% | 2.33 / 1.75 | GSW -2.5 | 219.5 | GSW +4.5 covers 69%; o219.5 49% |
+| Expected (weighted by chance each plays) | 109.1–109.4 | HOU 49% | 2.03 / 1.97 | GSW +0.5 | 218.5 | GSW +4.5 covers 63%; o219.5 48% |
+| if Alperen Sengun plays | 109.6–108.3 | HOU 54% | 1.86 / 2.17 | GSW +1.5 | 217.5 | GSW +4.5 covers 58%; o219.5 46% |
 
 **Questionable players: chance to play, and their projection if they do**
 
