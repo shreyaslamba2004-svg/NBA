@@ -1,19 +1,19 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910225,GSW,1629646,Charles Bassey,Starting,,1.0,,,1.0
+401910225,GSW,1629646,Charles Bassey,,,1.0,,,
 401910225,GSW,202710,Jimmy Butler III,Out,,0.0,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,
 401910225,GSW,1643018,LJ Cryer,,,1.0,,,
 401910225,GSW,201939,Stephen Curry,Out,,0.0,"Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a ""possibility"" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",,
 401910225,GSW,203076,Anthony Davis,Out,NotWithTeam,0.0,"Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",,
 401910225,GSW,201143,Al Horford,,,1.0,,,
 401910225,GSW,904703396,Graham Ike,,,1.0,,,
-401910225,GSW,905175737,Yaxel Lendeborg,Starting,,1.0,,,1.0
-401910225,GSW,1642502,Malevy Leons,Starting,,1.0,,,1.0
+401910225,GSW,905175737,Yaxel Lendeborg,,,1.0,,,
+401910225,GSW,1642502,Malevy Leons,,,1.0,,,
 401910225,GSW,1629001,De'Anthony Melton,Out,,0.0,Melton (knee) has been ruled out for Wednesday's game against the Rockets.,,
 401910225,GSW,1627777,Georges Niang,,,1.0,,,
 401910225,GSW,1627780,Gary Payton II,Out,,0.0,Payton (knee) is out for Wednesday's game against the Rockets.,,
-401910225,GSW,1641764,Brandin Podziemski,Starting,,1.0,,,1.0
+401910225,GSW,1641764,Brandin Podziemski,,,1.0,,,
 401910225,GSW,1642954,Will Richard,Available,,1.0,,,
-401910225,GSW,1630611,Gui Santos,Starting,,1.0,,,1.0
+401910225,GSW,1630611,Gui Santos,,,1.0,,,
 401910225,GSW,1630314,Brandon Williams,,,1.0,,,
 401910225,HOU,203500,Steven Adams,,,1.0,,,
 401910225,HOU,203992,Bogdan Bogdanovic,,,1.0,,,
@@ -23,12 +23,12 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910225,HOU,201142,Kevin Durant,Out,Rest,0.0,Durant (rest) is out for Wednesday's game against the Warriors.,,
 401910225,HOU,1631106,Tari Eason,Out,Injury/Illness-LeftITBandTightness,0.0,"Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",,
 401910225,HOU,1641763,Julian Phillips,Out,GLeague-Two-Way,0.0,"Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",,
-401910225,HOU,1630578,Alperen Sengun,Starting,Injury/Illness-RightHandSprain,1.0,,,1.0
-401910225,HOU,1642263,Reed Sheppard,Starting,,1.0,,,1.0
-401910225,HOU,203935,Marcus Smart,Starting,,1.0,,,1.0
-401910225,HOU,1631095,Jabari Smith Jr.,Starting,,1.0,,,1.0
+401910225,HOU,1630578,Alperen Sengun,Available,Injury/Illness-RightHandSprain,1.0,,,
+401910225,HOU,1642263,Reed Sheppard,,,1.0,,,
+401910225,HOU,203935,Marcus Smart,,,1.0,,,
+401910225,HOU,1631095,Jabari Smith Jr.,,,1.0,,,
 401910225,HOU,1630256,Jae'Sean Tate,,,1.0,,,
-401910225,HOU,1641708,Amen Thompson,Starting,,1.0,,,1.0
+401910225,HOU,1641708,Amen Thompson,,,1.0,,,
 401910225,HOU,905105837,Bruce Thornton,,,1.0,,,
 401910225,HOU,1631131,Oscar Tshiebwe,,,1.0,,,
 401910225,HOU,1627832,Fred VanVleet,Out,,0.0,VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.,,
