@@ -22,7 +22,7 @@ LAC @ CLE,Keaton Wagler pts under 15.5 + Brook Lopez 5+ pa,2,0.7222,0.536,1.87,1
 LAC @ CLE,CLE win + Donovan Mitchell 2+ 3pm,2,0.5822,0.6146,1.63,1.71,1.56,-0.0437,1.013,1.50-1.65
 LAC @ CLE,Jarrett Allen pts under 14.5 + Max Strus 5+ pr,2,0.6181,0.5097,1.96,2.06,1.85,-0.059,1.001,1.65-1.85
 LAC @ CLE,Donovan Mitchell 2+ 3pm + Brook Lopez 1+ 3pm,2,0.6852,0.5996,1.67,1.75,1.53,-0.0845,0.999,1.50-1.65
-LAC @ CLE,CLE win + Donovan Mitchell 2+ 3pm + Max Strus 5+ pr,3,0.5719,0.5706,1.75,1.84,1.6,-0.0893,1.012,1.50-1.65
+LAC @ CLE,Donovan Mitchell 2+ 3pm + Keaton Wagler 10+ pr,2,0.6627,0.5861,1.71,1.79,1.56,-0.0848,1.003,1.50-1.65
 ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Wendell Carter Jr. 6+ reb,2,0.4858,0.3934,2.54,2.67,2.48,-0.0237,0.998,2.10-2.50
 ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 15+ pra,2,0.5068,0.3926,2.55,2.67,2.47,-0.0287,1.006,2.10-2.50
 ORL @ IND,Kelly Oubre Jr. pts under 13.5 + Tristan da Silva 15+ pra,2,0.4751,0.392,2.55,2.68,2.47,-0.03,0.998,2.10-2.50
@@ -33,18 +33,18 @@ ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts,2,0.6828,0.6072,1.65,1.
 ORL @ IND,Wendell Carter Jr. 6+ reb + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6041,0.4963,2.01,2.12,1.78,-0.1168,1.008,1.65-1.85
 ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 4+ reb + Jalen Suggs 10+ pts,3,0.6534,0.5495,1.82,1.91,1.59,-0.1247,1.008,1.50-1.65
 ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts + Desmond Bane 10+ pts,3,0.64,0.5475,1.83,1.92,1.6,-0.1264,1.012,1.50-1.65
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4121,2.43,2.55,2.37,-0.0234,1.004,2.10-2.50
-DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.403,2.48,2.61,2.42,-0.0262,1.006,2.10-2.50
-DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4453,2.25,2.36,2.19,-0.0265,1.006,2.10-2.50
-DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4876,2.05,2.15,1.98,-0.0368,1.003,1.85-2.10
-DEN @ MIN,Marvin Bagley III 11+ pr + Christian Braun 10+ pr,2,0.5827,0.4621,2.16,2.27,2.08,-0.041,1.004,1.85-2.10
-DEN @ MIN,Christian Braun ast under 2.5 + Marvin Bagley III 5+ pr,2,0.591,0.4623,2.16,2.27,2.07,-0.0418,1.0,1.85-2.10
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.5129,1.95,2.05,1.84,-0.0536,1.001,1.65-1.85
-DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5358,1.87,1.96,1.77,-0.0539,0.999,1.65-1.85
-DEN @ MIN,Trey Lyles 7+ ra + Rudy Gobert 15+ pr,2,0.6323,0.5151,1.94,2.04,1.83,-0.0551,1.001,1.65-1.85
-DEN @ MIN,Trey Lyles 10+ pr + Marvin Bagley III 5+ pr + Jaden McDaniels 4+ reb,3,0.7254,0.5738,1.74,1.83,1.55,-0.1095,1.002,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Christian Braun 10+ pr,3,0.7116,0.564,1.77,1.86,1.58,-0.1095,1.002,1.50-1.65
-DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5442,1.84,1.93,1.63,-0.1103,1.003,1.50-1.65
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.4152,2.41,2.53,2.35,-0.0245,1.004,2.10-2.50
+DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.4033,2.48,2.6,2.41,-0.0265,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4474,2.24,2.35,2.18,-0.0266,1.006,2.10-2.50
+DEN @ MIN,Marvin Bagley III 4+ reb + Trey Lyles 10+ pr,2,0.6243,0.4915,2.03,2.14,1.95,-0.0403,1.003,1.85-2.10
+DEN @ MIN,Marvin Bagley III 11+ pr + Christian Braun 10+ pr,2,0.5827,0.464,2.16,2.26,2.07,-0.0408,1.004,1.85-2.10
+DEN @ MIN,Christian Braun ast under 2.5 + Marvin Bagley III 5+ pr,2,0.591,0.4612,2.17,2.28,2.08,-0.041,1.0,1.85-2.10
+DEN @ MIN,Trey Lyles 7+ ra + Rudy Gobert 15+ pr,2,0.6323,0.5185,1.93,2.03,1.82,-0.0561,1.001,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 15+ pr,2,0.6607,0.5391,1.85,1.95,1.75,-0.0566,0.999,1.65-1.85
+DEN @ MIN,Marvin Bagley III 4+ reb + Rudy Gobert 8+ reb,2,0.6304,0.5167,1.94,2.03,1.83,-0.0568,1.001,1.65-1.85
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Christian Braun 10+ pr,3,0.7116,0.5647,1.77,1.86,1.58,-0.11,1.002,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Marvin Bagley III 5+ pr + Kris Dunn 1+ stl,3,0.6844,0.5449,1.84,1.93,1.63,-0.1107,1.003,1.50-1.65
+DEN @ MIN,Trey Lyles 4+ reb + Jaden McDaniels 4+ reb + Rudy Gobert 15+ pr,3,0.6818,0.5523,1.81,1.9,1.6,-0.1164,1.003,1.50-1.65
 BKN @ SAC,Keegan Murray 4+ reb + Zach LaVine 1+ 3pm,2,0.5974,0.4426,2.26,2.37,2.23,-0.011,1.001,2.10-2.50
 BKN @ SAC,Keegan Murray 13+ pr + Zach LaVine 15+ pr,2,0.5532,0.4174,2.4,2.52,2.37,-0.0122,1.012,2.10-2.50
 BKN @ SAC,Keegan Murray 4+ reb + Zach LaVine 10+ pr,2,0.6221,0.4616,2.17,2.27,2.14,-0.0124,1.0,2.10-2.50
@@ -81,15 +81,3 @@ MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra + Jared McCain 10
 MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pr,2,0.6957,0.5704,1.75,1.84,1.65,-0.0593,1.0,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Jared McCain 15+ pa,2,0.6697,0.5779,1.73,1.82,1.61,-0.0713,1.007,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Bam Adebayo 6+ reb,2,0.7168,0.61,1.64,1.72,1.52,-0.072,1.002,1.50-1.65
-NYK @ PHX,OG Anunoby ra under 7.5 + Josh Hart 10+ pr,2,0.5613,0.4596,2.18,2.28,2.05,-0.059,0.998,1.85-2.10
-NYK @ PHX,Khaman Maluach reb under 6.5 + Miles Bridges 1+ 3pm,2,0.4822,0.3964,2.52,2.65,2.37,-0.0594,1.0,2.10-2.50
-NYK @ PHX,Khaman Maluach reb under 6.5 + Josh Hart 10+ pr,2,0.4899,0.3989,2.51,2.63,2.36,-0.0596,0.997,2.10-2.50
-NYK @ PHX,OG Anunoby ra under 7.5 + Collin Gillespie 10+ pa,2,0.5037,0.419,2.39,2.51,2.24,-0.0608,1.002,2.10-2.50
-NYK @ PHX,OG Anunoby ra under 7.5 + Miles Bridges 1+ 3pm,2,0.5504,0.455,2.2,2.31,2.06,-0.0622,0.998,1.85-2.10
-NYK @ PHX,Josh Hart ra under 12.5 + Miles Bridges 1+ 3pm,2,0.5523,0.4583,2.18,2.29,2.05,-0.0622,1.001,1.85-2.10
-NYK @ PHX,Josh Hart ra under 12.5 + OG Anunoby 10+ pr,2,0.601,0.5065,1.97,2.07,1.84,-0.0687,1.0,1.65-1.85
-NYK @ PHX,Collin Gillespie 3pm under 2.5 + OG Anunoby 10+ pr,2,0.64,0.5402,1.85,1.94,1.72,-0.0697,0.999,1.65-1.85
-NYK @ PHX,Collin Gillespie 3pm under 2.5 + Jalen Brunson 1+ 3pm,2,0.6054,0.509,1.96,2.06,1.83,-0.0697,0.998,1.65-1.85
-NYK @ PHX,Josh Hart 10+ pr + Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa,3,0.6121,0.5354,1.87,1.96,1.6,-0.141,1.004,1.50-1.65
-NYK @ PHX,Josh Hart 10+ pr + Collin Gillespie 10+ pa + Jalen Brunson 1+ 3pm,3,0.6328,0.56,1.79,1.88,1.53,-0.1434,1.005,1.50-1.65
-NYK @ PHX,Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa + Jalen Brunson 1+ 3pm,3,0.6203,0.5542,1.8,1.89,1.54,-0.1466,1.005,1.50-1.65
