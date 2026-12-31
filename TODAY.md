@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 03:03 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 03:13 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -41,7 +41,6 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jaden McDaniels AST over 7.5 (8+) | DEN @ MIN | draftkings | 19.40 | 18.38 | 13.78 | 7.3% | 4.8% | 5.4% | +5.6% | +40.8% | 0.1% |
 | Bennett Stirtz PA over 19.5 (20+) | MIA @ OKC | draftkings | 9.10 | 8.64 | 6.50 | 15.4% | 10.3% | 11.6% | +5.4% | +40.0% | 0.2% |
 | Marvin Bagley III REB over 7.5 (8+) | DEN @ MIN | draftkings | 6.74 | 6.41 | 4.83 | 20.7% | 13.9% | 15.6% | +5.2% | +39.4% | 0.2% |
-| LAC to win | LAC @ CLE | betfair_ex_au | 5.46 | 5.19 | 3.64 | 27.4% | 19.2% | 19.2% | +5.2% | +50.0% | 0.3% |
 | Kingston Flemings AST over 11.5 (12+) | MIL @ ATL | draftkings | 18.00 | 17.12 | 12.97 | 7.7% | 5.2% | 5.8% | +5.1% | +38.8% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
