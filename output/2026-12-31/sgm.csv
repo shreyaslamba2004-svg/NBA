@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ CHA,Grayson Allen pa under 16.5 + SAS win,2,0.3909,0.4,2.5,2.62,2.5,-0.0017,1.057,2.10-2.50
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Carter Bryant 3pm under 1.5,2,0.5882,0.4268,2.34,2.46,2.33,-0.0038,1.008,2.10-2.50
-SAS @ CHA,Grayson Allen pr under 17.5 + SAS win,2,0.4124,0.4153,2.41,2.53,2.39,-0.0064,1.045,2.10-2.50
-SAS @ CHA,Dylan Harper ast under 5.5 + Christian Anderson 5+ pa,2,0.6379,0.4766,2.1,2.2,2.06,-0.0164,1.002,1.85-2.10
-SAS @ CHA,Dylan Harper ast under 5.5 + Naz Reid 10+ pa,2,0.643,0.4788,2.09,2.19,2.05,-0.0181,0.999,1.85-2.10
-SAS @ CHA,Dylan Harper ast under 5.5 + Moussa Diabate 5+ pa,2,0.6417,0.478,2.09,2.2,2.05,-0.0197,0.998,1.85-2.10
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 5+ pa,2,0.7185,0.5631,1.78,1.86,1.7,-0.041,1.0,1.65-1.85
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Naz Reid 1+ 3pm,2,0.6826,0.5398,1.85,1.95,1.77,-0.0423,1.001,1.65-1.85
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Christian Anderson 5+ pa,2,0.7101,0.5582,1.79,1.88,1.71,-0.0434,0.998,1.65-1.85
-SAS @ CHA,Carter Bryant 3pm under 1.5 + Christian Anderson 5+ pa,2,0.7412,0.6194,1.61,1.7,1.51,-0.0663,1.0,1.50-1.65
-SAS @ CHA,SAS win + Carter Bryant 5+ pr,2,0.5602,0.6109,1.64,1.72,1.53,-0.0663,1.013,1.50-1.65
-SAS @ CHA,Carter Bryant 3pm under 1.5 + Naz Reid 1+ 3pm,2,0.7105,0.5973,1.67,1.76,1.56,-0.0677,1.001,1.50-1.65
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Carter Bryant 3pm under 1.5,2,0.5882,0.4236,2.36,2.48,2.36,-0.0006,1.008,2.10-2.50
+SAS @ CHA,Grayson Allen 3pm under 2.5 + SAS win,2,0.4197,0.4159,2.4,2.52,2.4,-0.0012,1.041,2.10-2.50
+SAS @ CHA,Dylan Harper ast under 5.5 + Naz Reid 10+ pa,2,0.643,0.4727,2.12,2.22,2.09,-0.0123,0.999,1.85-2.10
+SAS @ CHA,Dylan Harper ast under 5.5 + Dennis Schroder 10+ pr,2,0.551,0.4062,2.46,2.58,2.43,-0.0147,0.998,2.10-2.50
+SAS @ CHA,Dylan Harper ast under 5.5 + Moussa Diabate 5+ pa,2,0.6417,0.4774,2.09,2.2,2.06,-0.0182,0.998,1.85-2.10
+SAS @ CHA,Dylan Harper pa under 24.5 + Naz Reid 10+ pa,2,0.641,0.4912,2.04,2.14,1.97,-0.0319,0.999,1.85-2.10
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Naz Reid 10+ pa,2,0.7199,0.5622,1.78,1.87,1.71,-0.0384,1.001,1.65-1.85
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 5+ pa,2,0.7185,0.568,1.76,1.85,1.68,-0.044,1.0,1.65-1.85
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 6+ reb,2,0.663,0.5216,1.92,2.01,1.83,-0.0441,0.998,1.65-1.85
+SAS @ CHA,SAS win + Devin Vassell 10+ pr,2,0.5598,0.6088,1.64,1.72,1.54,-0.0611,1.015,1.50-1.65
+SAS @ CHA,Carter Bryant 3pm under 1.5 + Naz Reid 10+ pa,2,0.749,0.6171,1.62,1.7,1.52,-0.0614,1.0,1.50-1.65
+SAS @ CHA,SAS win + Carter Bryant 5+ pr,2,0.5602,0.6138,1.63,1.71,1.52,-0.0657,1.013,1.50-1.65
 MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4855,0.4049,2.47,2.59,2.48,0.004,1.035,2.10-2.50
 MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4404,2.27,2.38,2.26,-0.0027,1.026,2.10-2.50
 MIL @ ATL,Kel'el Ware pts under 16.5 + ATL win,2,0.4814,0.4161,2.4,2.52,2.39,-0.0064,1.04,2.10-2.50
@@ -94,15 +94,15 @@ MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra + Kenrich William
 MIA @ OKC,Bennett Stirtz 10+ pr + Kenrich Williams 5+ pa,2,0.6879,0.5742,1.74,1.83,1.63,-0.0635,1.002,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Jared McCain 2+ 3pm,2,0.663,0.5757,1.74,1.82,1.6,-0.0776,1.003,1.50-1.65
 MIA @ OKC,Bennett Stirtz 10+ pra + Shai Gilgeous-Alexander 4+ ast + Kenrich Williams 5+ pa,3,0.6955,0.5704,1.75,1.84,1.54,-0.1208,1.002,1.50-1.65
+NYK @ PHX,OG Anunoby ra under 7.5 + Josh Hart 10+ pr,2,0.5613,0.4596,2.18,2.28,2.05,-0.059,0.998,1.85-2.10
 NYK @ PHX,Khaman Maluach reb under 6.5 + Miles Bridges 1+ 3pm,2,0.4822,0.3964,2.52,2.65,2.37,-0.0594,1.0,2.10-2.50
-NYK @ PHX,OG Anunoby ra under 7.5 + Collin Gillespie 10+ pa,2,0.5037,0.4178,2.39,2.51,2.25,-0.0598,1.002,2.10-2.50
-NYK @ PHX,OG Anunoby ra under 7.5 + Josh Hart 10+ pr,2,0.5613,0.4612,2.17,2.28,2.04,-0.0601,0.998,1.85-2.10
-NYK @ PHX,Khaman Maluach reb under 6.5 + Josh Hart 10+ pr,2,0.4899,0.4003,2.5,2.62,2.35,-0.0607,0.997,2.10-2.50
+NYK @ PHX,Khaman Maluach reb under 6.5 + Josh Hart 10+ pr,2,0.4899,0.3989,2.51,2.63,2.36,-0.0596,0.997,2.10-2.50
+NYK @ PHX,OG Anunoby ra under 7.5 + Collin Gillespie 10+ pa,2,0.5037,0.419,2.39,2.51,2.24,-0.0608,1.002,2.10-2.50
 NYK @ PHX,OG Anunoby ra under 7.5 + Miles Bridges 1+ 3pm,2,0.5504,0.455,2.2,2.31,2.06,-0.0622,0.998,1.85-2.10
 NYK @ PHX,Josh Hart ra under 12.5 + Miles Bridges 1+ 3pm,2,0.5523,0.4583,2.18,2.29,2.05,-0.0622,1.001,1.85-2.10
 NYK @ PHX,Josh Hart ra under 12.5 + OG Anunoby 10+ pr,2,0.601,0.5065,1.97,2.07,1.84,-0.0687,1.0,1.65-1.85
-NYK @ PHX,Josh Hart ast under 5.5 + Jalen Brunson 1+ 3pm,2,0.5965,0.5041,1.98,2.08,1.85,-0.0693,1.001,1.65-1.85
-NYK @ PHX,Josh Hart ast under 5.5 + OG Anunoby 10+ pr,2,0.6289,0.5321,1.88,1.97,1.75,-0.0706,0.999,1.65-1.85
-NYK @ PHX,Josh Hart 10+ pr + Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa,3,0.6121,0.5356,1.87,1.96,1.6,-0.1412,1.004,1.50-1.65
-NYK @ PHX,Josh Hart 10+ pr + Collin Gillespie 10+ pa + Jalen Brunson 1+ 3pm,3,0.6328,0.5619,1.78,1.87,1.52,-0.1444,1.005,1.50-1.65
-NYK @ PHX,Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa + Jalen Brunson 1+ 3pm,3,0.6203,0.5543,1.8,1.89,1.54,-0.1466,1.005,1.50-1.65
+NYK @ PHX,Collin Gillespie 3pm under 2.5 + OG Anunoby 10+ pr,2,0.64,0.5402,1.85,1.94,1.72,-0.0697,0.999,1.65-1.85
+NYK @ PHX,Collin Gillespie 3pm under 2.5 + Jalen Brunson 1+ 3pm,2,0.6054,0.509,1.96,2.06,1.83,-0.0697,0.998,1.65-1.85
+NYK @ PHX,Josh Hart 10+ pr + Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa,3,0.6121,0.5354,1.87,1.96,1.6,-0.141,1.004,1.50-1.65
+NYK @ PHX,Josh Hart 10+ pr + Collin Gillespie 10+ pa + Jalen Brunson 1+ 3pm,3,0.6328,0.56,1.79,1.88,1.53,-0.1434,1.005,1.50-1.65
+NYK @ PHX,Miles Bridges 1+ 3pm + Collin Gillespie 10+ pa + Jalen Brunson 1+ 3pm,3,0.6203,0.5542,1.8,1.89,1.54,-0.1466,1.005,1.50-1.65
