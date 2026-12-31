@@ -1,34 +1,37 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Collin Gillespie 3pm under 2.5,2,0.5943,0.4065,2.46,2.58,2.49,0.0135,0.999,2.10-2.50
 PHI @ PHX,VJ Edgecombe pts under 15.5 + Devin Booker 1+ 3pm,2,0.5152,0.45,2.22,2.33,2.18,-0.0168,1.002,2.10-2.50
-PHI @ PHX,VJ Edgecombe pts under 15.5 + Khaman Maluach 4+ reb,2,0.5058,0.4444,2.25,2.36,2.2,-0.0221,0.999,2.10-2.50
-PHI @ PHX,VJ Edgecombe pts under 15.5 + Miles Bridges 10+ pa,2,0.5262,0.4651,2.15,2.26,2.1,-0.0233,1.0,1.85-2.10
-PHI @ PHX,VJ Edgecombe pts under 15.5 + Dejounte Murray 10+ pr,2,0.5133,0.451,2.22,2.33,2.17,-0.0236,0.997,2.10-2.50
+PHI @ PHX,VJ Edgecombe pts under 15.5 + Khaman Maluach 4+ reb,2,0.5058,0.4453,2.25,2.36,2.19,-0.0229,0.999,2.10-2.50
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Jaylen Brown 1+ 3pm,2,0.6881,0.5327,1.88,1.97,1.82,-0.0329,1.002,1.65-1.85
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + VJ Edgecombe 1+ 3pm,2,0.7168,0.5579,1.79,1.88,1.72,-0.0378,0.999,1.65-1.85
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Devin Booker 1+ 3pm,2,0.7849,0.616,1.62,1.7,1.56,-0.0395,1.0,1.50-1.65
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Dejounte Murray 10+ pr,2,0.7859,0.6192,1.62,1.7,1.55,-0.0409,1.0,1.50-1.65
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Khaman Maluach 4+ reb,2,0.7733,0.6118,1.63,1.72,1.57,-0.042,1.0,1.50-1.65
+PHI @ PHX,Kentavious Caldwell-Pope 3pm under 1.5 + Tyrese Maxey 4+ ast,2,0.7052,0.5524,1.81,1.9,1.73,-0.0431,0.996,1.65-1.85
 PHI @ PHX,Khaman Maluach pts under 8.5 + Devin Booker 1+ 3pm,2,0.5586,0.4772,2.1,2.2,1.99,-0.0492,1.0,1.85-2.10
+PHI @ PHX,Khaman Maluach pts under 8.5 + Miles Bridges 15+ pra,2,0.5721,0.4923,2.03,2.13,1.92,-0.0533,0.999,1.85-2.10
 PHI @ PHX,Khaman Maluach pts under 8.5 + Miles Bridges 4+ reb,2,0.5275,0.4562,2.19,2.3,2.08,-0.0534,1.0,1.85-2.10
-PHI @ PHX,Collin Gillespie 3pm under 2.5 + Dejounte Murray 10+ pr,2,0.6373,0.5254,1.9,2.0,1.79,-0.0596,1.0,1.65-1.85
-PHI @ PHX,Collin Gillespie 3pm under 2.5 + Khaman Maluach 4+ reb,2,0.6267,0.5167,1.94,2.03,1.82,-0.0601,1.0,1.65-1.85
-PHI @ PHX,Collin Gillespie 3pm under 2.5 + Devin Booker 1+ 3pm,2,0.6343,0.52,1.92,2.02,1.81,-0.0609,0.997,1.65-1.85
-NYK @ UTA,Karl-Anthony Towns pts under 20.5 + Brice Sensabaugh 5+ pa,2,0.5739,0.448,2.23,2.34,2.23,-0.0009,0.998,2.10-2.50
-NYK @ UTA,Karl-Anthony Towns pts under 20.5 + Jaren Jackson Jr. 10+ pa,2,0.5342,0.4154,2.41,2.53,2.4,-0.0025,0.995,2.10-2.50
 NYK @ UTA,Brice Sensabaugh 8+ pts + Jaren Jackson Jr. 10+ pa,2,0.6008,0.4462,2.24,2.35,2.23,-0.0033,1.002,2.10-2.50
-NYK @ UTA,Brice Sensabaugh 8+ pts + Svi Mykhailiuk 5+ pr,2,0.6567,0.4909,2.04,2.14,2.02,-0.0063,1.002,1.85-2.10
+NYK @ UTA,Brice Sensabaugh 8+ pts + Svi Mykhailiuk 5+ pr,2,0.6567,0.4898,2.04,2.14,2.03,-0.0055,1.002,1.85-2.10
 NYK @ UTA,Brice Sensabaugh 8+ pts + Jaren Jackson Jr. 10+ pr,2,0.6484,0.4879,2.05,2.15,2.03,-0.0093,1.001,1.85-2.10
-NYK @ UTA,Brice Sensabaugh 8+ pts + Svi Mykhailiuk 5+ pa,2,0.6446,0.4877,2.05,2.15,2.03,-0.0107,1.002,1.85-2.10
-NYK @ UTA,Brice Sensabaugh 10+ pr + Svi Mykhailiuk 5+ pr,2,0.71,0.5522,1.81,1.9,1.74,-0.0379,1.001,1.65-1.85
-NYK @ UTA,Brice Sensabaugh 10+ pr + Jaren Jackson Jr. 10+ pr,2,0.7015,0.5492,1.82,1.91,1.75,-0.0402,1.002,1.65-1.85
-NYK @ UTA,Brice Sensabaugh 10+ pr + Svi Mykhailiuk 5+ pa,2,0.6972,0.5488,1.82,1.91,1.75,-0.0418,1.002,1.65-1.85
-NYK @ UTA,Jaren Jackson Jr. 10+ pa + Brice Sensabaugh 1+ 3pm,2,0.7114,0.6056,1.65,1.73,1.53,-0.073,1.001,1.50-1.65
-NYK @ UTA,Brice Sensabaugh 1+ 3pm + Ace Bailey 15+ pra,2,0.6895,0.6096,1.64,1.72,1.5,-0.0842,1.003,1.50-1.65
-NYK @ UTA,Jaren Jackson Jr. 10+ pa + Brice Sensabaugh 5+ pa + Svi Mykhailiuk 5+ pr,3,0.7697,0.5913,1.69,1.78,1.52,-0.0999,1.001,1.50-1.65
-HOU @ GSW,Brandon Williams 6+ ra + Jabari Smith Jr. 10+ pts,2,0.5969,0.4351,2.3,2.41,2.29,-0.0041,1.006,2.10-2.50
-HOU @ GSW,Brandon Williams 3+ ast + Jabari Smith Jr. 15+ pa,2,0.5656,0.4125,2.42,2.55,2.41,-0.0057,1.007,2.10-2.50
-HOU @ GSW,Jabari Smith Jr. 22+ pr + Brandon Williams 15+ pra,2,0.5349,0.3988,2.51,2.63,2.48,-0.0093,1.005,2.10-2.50
-HOU @ GSW,Brandon Williams 6+ ra + Jabari Smith Jr. 10+ pa,2,0.626,0.4705,2.13,2.23,2.08,-0.0196,1.002,1.85-2.10
-HOU @ GSW,Charles Bassey pts under 11.5 + Georges Niang 5+ pr,2,0.6184,0.4694,2.13,2.24,2.07,-0.0281,1.001,1.85-2.10
-HOU @ GSW,Jabari Smith Jr. 22+ pr + Reed Sheppard 1+ 3pm,2,0.6011,0.4699,2.13,2.23,2.06,-0.0297,1.002,1.85-2.10
-HOU @ GSW,Brandon Williams 3+ ast + Georges Niang 5+ pr,2,0.6744,0.5302,1.89,1.98,1.81,-0.0398,1.003,1.65-1.85
-HOU @ GSW,Jabari Smith Jr. 15+ pa + Georges Niang 5+ pr,2,0.7198,0.5672,1.76,1.85,1.68,-0.0444,1.0,1.65-1.85
-HOU @ GSW,Brandon Williams 3+ ast + Jabari Smith Jr. 1+ 3pm,2,0.6544,0.52,1.92,2.02,1.83,-0.0466,1.0,1.65-1.85
-HOU @ GSW,Jabari Smith Jr. 15+ pa + Reed Sheppard 1+ 3pm,2,0.7358,0.602,1.66,1.74,1.57,-0.0556,1.002,1.50-1.65
-HOU @ GSW,Jabari Smith Jr. 15+ pa + Brandin Podziemski 1+ 3pm,2,0.733,0.6012,1.66,1.75,1.57,-0.0588,1.0,1.50-1.65
-HOU @ GSW,Jabari Smith Jr. 15+ pa + Reed Sheppard 1+ 3pm + Brandin Podziemski 1+ 3pm,3,0.6959,0.5462,1.83,1.92,1.64,-0.1042,1.002,1.50-1.65
+NYK @ UTA,Brice Sensabaugh 8+ pts + Svi Mykhailiuk 5+ pa,2,0.6446,0.487,2.05,2.16,2.03,-0.0101,1.002,1.85-2.10
+NYK @ UTA,Brice Sensabaugh 8+ pts + Svi Mykhailiuk 1+ 3pm,2,0.5971,0.4566,2.19,2.3,2.16,-0.0128,1.004,2.10-2.50
+NYK @ UTA,Brice Sensabaugh 8+ pts + Ace Bailey 15+ pra,2,0.5822,0.4479,2.23,2.34,2.2,-0.0147,1.004,2.10-2.50
+NYK @ UTA,Brice Sensabaugh 10+ pr + Svi Mykhailiuk 5+ pr,2,0.71,0.5518,1.81,1.9,1.74,-0.0377,1.001,1.65-1.85
+NYK @ UTA,Brice Sensabaugh 10+ pr + Jaren Jackson Jr. 10+ pr,2,0.7015,0.55,1.82,1.91,1.74,-0.0407,1.002,1.65-1.85
+NYK @ UTA,Brice Sensabaugh 10+ pr + Svi Mykhailiuk 5+ pa,2,0.6972,0.5489,1.82,1.91,1.75,-0.0417,1.002,1.65-1.85
+NYK @ UTA,Jaren Jackson Jr. 10+ pa + Brice Sensabaugh 1+ 3pm,2,0.7114,0.6059,1.65,1.73,1.53,-0.0731,1.001,1.50-1.65
+NYK @ UTA,Brice Sensabaugh 1+ 3pm + Ace Bailey 15+ pra,2,0.6895,0.6082,1.64,1.73,1.51,-0.0834,1.003,1.50-1.65
+NYK @ UTA,Jaren Jackson Jr. 10+ pa + Svi Mykhailiuk 5+ pr + Brice Sensabaugh 5+ pa,3,0.7697,0.5907,1.69,1.78,1.52,-0.0995,1.001,1.50-1.65
+HOU @ GSW,Brandon Williams 6+ ra + Georges Niang 5+ pr,2,0.6165,0.4668,2.14,2.25,2.09,-0.0222,1.005,1.85-2.10
+HOU @ GSW,Gui Santos 8+ ra + Brandon Williams 15+ pra,2,0.5079,0.3911,2.56,2.68,2.49,-0.0247,1.009,2.10-2.50
+HOU @ GSW,Gui Santos 19+ pra + Brandon Williams 15+ pra,2,0.5157,0.4033,2.48,2.6,2.41,-0.0262,1.016,2.10-2.50
+HOU @ GSW,Gui Santos 14+ pa + Brandon Williams 15+ pra,2,0.5361,0.423,2.36,2.48,2.3,-0.0272,1.015,2.10-2.50
+HOU @ GSW,Charles Bassey pts under 11.5 + Georges Niang 5+ pr,2,0.6184,0.4767,2.1,2.2,2.02,-0.0347,1.001,1.85-2.10
+HOU @ GSW,Gui Santos 3+ ast + Brandon Williams 15+ pra,2,0.5873,0.462,2.16,2.27,2.09,-0.0357,1.009,1.85-2.10
+HOU @ GSW,Brandon Williams 3+ ast + Georges Niang 5+ pr,2,0.6744,0.5319,1.88,1.97,1.8,-0.0411,1.003,1.65-1.85
+HOU @ GSW,Brandon Williams 3+ ast + Jabari Smith Jr. 10+ pa,2,0.6861,0.5603,1.78,1.87,1.69,-0.0549,1.001,1.65-1.85
+HOU @ GSW,Brandon Williams 3+ ast + Amen Thompson 10+ pts,2,0.672,0.5532,1.81,1.9,1.7,-0.0575,1.002,1.65-1.85
+HOU @ GSW,Marcus Smart 10+ pa + Brandon Williams 10+ pra + Yaxel Lendeborg 4+ ast,3,0.6427,0.5581,1.79,1.88,1.54,-0.1398,1.002,1.50-1.65
+HOU @ GSW,Marcus Smart 10+ pa + Yaxel Lendeborg 4+ ast + Amen Thompson 10+ pts,3,0.6194,0.5433,1.84,1.93,1.58,-0.1405,1.005,1.50-1.65
+HOU @ GSW,Marcus Smart 10+ pa + Jabari Smith Jr. 10+ pa + Yaxel Lendeborg 4+ ast,3,0.6297,0.548,1.82,1.92,1.57,-0.1417,1.001,1.50-1.65
