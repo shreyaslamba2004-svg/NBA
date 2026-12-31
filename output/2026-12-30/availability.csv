@@ -1,51 +1,51 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910223,PHX,1626164,Devin Booker,Starting,,1.0,,,1.0
+401910223,PHX,1626164,Devin Booker,,,1.0,,,
 401910223,PHX,1631123,Jamaree Bouyea,,,1.0,,,
-401910223,PHX,1628970,Miles Bridges,Starting,,1.0,,,1.0
+401910223,PHX,1628970,Miles Bridges,,,1.0,,,
 401910223,PHX,1628415,Dillon Brooks,Out,,0.0,Brooks (knee) is out for Wednesday's game against the 76ers.,,
-401910223,PHX,1642346,Ryan Dunn,Starting,,1.0,,,1.0
+401910223,PHX,1642346,Ryan Dunn,,,1.0,,,
 401910223,PHX,1642853,Rasheer Fleming,,,1.0,,,
 401910223,PHX,1631221,Collin Gillespie,,,1.0,,,
 401910223,PHX,1630692,Jordan Goodwin,,,1.0,,,
 401910223,PHX,1642345,Oso Ighodaro,,,1.0,,,
 401910223,PHX,1628379,Luke Kennard,,,1.0,,,
-401910223,PHX,1642863,Khaman Maluach,Starting,,1.0,,,1.0
-401910223,PHX,1627749,Dejounte Murray,Starting,,1.0,,,1.0
+401910223,PHX,1642863,Khaman Maluach,,,1.0,,,
+401910223,PHX,1627749,Dejounte Murray,,,1.0,,,
 401910223,PHX,905041953,Koa Peat,Out,,0.0,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,,
 401910223,PHX,1641871,Duop Reath,Out,GLeague-Two-Way,0.0,,,
 401910223,PHX,1630311,Pat Spencer,,,1.0,,,
 401910223,PHX,1631166,Drew Timme,,,1.0,,,
 401910223,PHX,1631109,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery,0.0,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,
-401910223,PHI,1631230,Dominick Barlow,Starting,,1.0,,,1.0
-401910223,PHI,1641737,Adem Bona,Starting,,1.0,,,1.0
-401910223,PHI,1627759,Jaylen Brown,Starting,,1.0,,,1.0
+401910223,PHI,1631230,Dominick Barlow,,,1.0,,,
+401910223,PHI,1641737,Adem Bona,,,1.0,,,
+401910223,PHI,1627759,Jaylen Brown,,,1.0,,,
 401910223,PHI,203484,Kentavious Caldwell-Pope,,,1.0,,,
-401910223,PHI,1642845,VJ Edgecombe,Starting,,1.0,,,1.0
+401910223,PHI,1642845,VJ Edgecombe,,,1.0,,,
 401910223,PHI,1642348,Justin Edwards,,,1.0,,,
 401910223,PHI,203954,Joel Embiid,Out,Sprain/BoneBruiseInjury,0.0,"Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",,
 401910223,PHI,1629605,Tacko Fall,,,1.0,,,
 401910223,PHI,1630574,Ariel Hukporti,Out,,0.0,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,
 401910223,PHI,2544,LeBron James,Out,,0.0,"James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",,
 401910223,PHI,904433144,Caleb Love,,,1.0,,,
-401910223,PHI,1630178,Tyrese Maxey,Starting,,1.0,,,1.0
+401910223,PHI,1630178,Tyrese Maxey,,,1.0,,,
 401910223,PHI,904873090,Labaron Philon Jr.,,,1.0,,,
 401910223,PHI,1641712,Rayan Rupert,,,1.0,,,
 401910223,PHI,1629014,Anfernee Simons,,,1.0,,,
 401910223,PHI,1629731,Dean Wade,,,1.0,,,
 401910223,PHI,1631133,Jabari Walker,,,1.0,,,
 401910224,UTA,904684682,Jonas Aidoo,Out,GLeague-Two-Way,0.0,,,
-401910224,UTA,1642846,Ace Bailey,Starting,,1.0,,,1.0
+401910224,UTA,1642846,Ace Bailey,,,1.0,,,
 401910224,UTA,1628964,Mo Bamba,,,1.0,,,
 401910224,UTA,1642268,Isaiah Collier,,,1.0,,,
 401910224,UTA,1642271,Kyle Filipowski,,,1.0,,,
-401910224,UTA,1641718,Keyonte George,Starting,,1.0,,,1.0
+401910224,UTA,1641718,Keyonte George,,,1.0,,,
 401910224,UTA,1630182,Josh Green,Out,Injury/Illness-RightAnkleSprain,0.0,Green (ankle) was cleared to return to practice Saturday.,,
 401910224,UTA,1629637,Jaxson Hayes,Out,Injury/Illness-LeftKneeTendinitis,0.0,Hayes (knee) has been ruled out for Wednesday's game against the Knicks.,,
 401910224,UTA,1642935,Chucky Hepburn,Out,GLeague-Two-Way,0.0,,,
 401910224,UTA,904433618,Harrison Ingram,Out,GLeague-Two-Way,0.0,,,
-401910224,UTA,1628991,Jaren Jackson Jr.,Starting,,1.0,,,1.0
-401910224,UTA,1628374,Lauri Markkanen,Starting,,1.0,,,1.0
-401910224,UTA,1629004,Svi Mykhailiuk,Starting,,1.0,,,1.0
+401910224,UTA,1628991,Jaren Jackson Jr.,,,1.0,,,
+401910224,UTA,1628374,Lauri Markkanen,,,1.0,,,
+401910224,UTA,1629004,Svi Mykhailiuk,,,1.0,,,
 401910224,UTA,203994,Jusuf Nurkic,Out,,0.0,Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.,,
 401910224,UTA,1629006,Josh Okogie,,,1.0,,,
 401910224,UTA,905041955,Darryn Peterson,Out,Injury/Illness-RightAdductorStrain,0.0,Peterson (adductor) will be re-evaluated in one week.,,
@@ -53,20 +53,20 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910224,UTA,1630560,Cam Thomas,,,1.0,,,
 401910224,NYK,904683730,Jaden Akins,,,1.0,,,
 401910224,NYK,1630631,Jose Alvarado,,,1.0,,,
-401910224,NYK,1628384,OG Anunoby,Starting,,1.0,,,1.0
-401910224,NYK,1628969,Mikal Bridges,Starting,,1.0,,,1.0
-401910224,NYK,1628973,Jalen Brunson,Starting,,1.0,,,1.0
+401910224,NYK,1628384,OG Anunoby,,,1.0,,,
+401910224,NYK,1628969,Mikal Bridges,,,1.0,,,
+401910224,NYK,1628973,Jalen Brunson,,,1.0,,,
 401910224,NYK,203903,Jordan Clarkson,,,1.0,,,
 401910224,NYK,1642359,Pacome Dadiet,,,1.0,,,
 401910224,NYK,1642885,Mohamed Diawara,Out,Injury/Illness-LeftCalfStrain,0.0,Diawara (calf) has been ruled out for Wednesday's game against the Jazz.,,
 401910224,NYK,203083,Andre Drummond,,,1.0,,,
-401910224,NYK,1628404,Josh Hart,Starting,,1.0,,,1.0
+401910224,NYK,1628404,Josh Hart,,,1.0,,,
 401910224,NYK,1642261,Dalton Knecht,,,1.0,,,
 401910224,NYK,1642278,Tyler Kolek,,,1.0,,,
 401910224,NYK,1630540,Miles McBride,Out,Injury/Illness-LeftAthleticPubalgia,0.0,"McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",,
 401910224,NYK,904838721,Tyler Nickel,Day-To-Day,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",0.7,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",,
 401910224,NYK,1629013,Landry Shamet,Available,Injury/Illness-RightCalfStrain,1.0,,,
-401910224,NYK,1626157,Karl-Anthony Towns,Starting,,1.0,,,1.0
+401910224,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
 401910224,NYK,1630164,James Wiseman,,,1.0,,,
 401910225,GSW,1629646,Charles Bassey,,,1.0,,,
 401910225,GSW,202710,Jimmy Butler III,Out,,0.0,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,
