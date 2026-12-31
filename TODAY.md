@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 05:18 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 05:28 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -83,8 +83,8 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), Asa Newell (ATL), Aaron Wiggins 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Kingston Flemings PTS under 12.5 | MIL @ ATL | draftkings | 1.92 | 1.91 | 1.58 | 63.3% | 48.7% | 52.5% | +0.6% | +21.4% | 0.2% |
 | Nate Ament PR under 14.5 | MIL @ ATL | draftkings | 1.83 | 1.83 | 1.52 | 65.7% | 51.0% | 54.8% | +0.4% | +20.5% | 0.1% |
+| Kingston Flemings PTS under 12.5 | MIL @ ATL | draftkings | 1.88 | 1.88 | 1.58 | 63.3% | 49.6% | 53.1% | +0.1% | +19.4% | 0.0% |
 | Nate Ament PTS under 9.5 | MIL @ ATL | draftkings | 2.00 | 2.00 | 1.68 | 59.6% | 46.7% | 50.0% | +0.0% | +19.1% | 0.0% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
@@ -123,14 +123,14 @@ Out: Mouhamed Gueye (ATL), Jalen Johnson (ATL), Asa Newell (ATL), Aaron Wiggins 
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Dyson Daniels | 99% | 33.7<br><sub>34,31,35,26,36</sub> | 11.7<br><sub>6,2,22,13,18</sub> | 11.5 · –<br><sub>o 46% · u 54%</sub> | 8.8<br><sub>6,6,14,8,15</sub> | 8.5<br><sub>o 51% · u 49%</sub> | 6.7<br><sub>7,6,4,3,7</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 0.6<br><sub>0,0,2,1,0</sub> |  | 2.9 | 0.5 | 1.6 | 27.1 |
+| Dyson Daniels | 99% | 33.7<br><sub>34,31,35,26,36</sub> | 11.7<br><sub>6,2,22,13,18</sub> | 11.5 · –<br><sub>o 48% · u 52%</sub> | 8.8<br><sub>6,6,14,8,15</sub> | 8.5<br><sub>o 51% · u 49%</sub> | 6.7<br><sub>7,6,4,3,7</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 0.6<br><sub>0,0,2,1,0</sub> | 0.5<br><sub>o 40% · u 60%</sub> | 2.9 | 0.5 | 1.6 | 27.1 |
 | Nickeil Alexander-Walker | 99% | 32.6<br><sub>36,32,31,26,32</sub> | 22.6<br><sub>22,19,12,7,28</sub> | 23.5 · –<br><sub>o 44% · u 56%</sub> | 3.4<br><sub>3,2,4,1,3</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.9<br><sub>2,5,4,1,3</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 3.3<br><sub>3,1,1,1,6</sub> | 3.5<br><sub>o 42% · u 58%</sub> | 1.1 | 0.6 | 2.1 | 29.9 |
-| Kingston Flemings | 97% | 31.5<br><sub>36,26,35,30,30</sub> | 12.0<br><sub>14,11,12,13,16</sub> | 12.5 · –<br><sub>o 47% · u 53%</sub> | 3.7<br><sub>6,2,1,1,3</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 7.0<br><sub>8,5,8,5,5</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 0.8<br><sub>0,0,0,0,2</sub> | 0.5<br><sub>o 59% · u 41%</sub> | 1.2 | 0.2 | 2.4 | 22.8 |
-| Onyeka Okongwu | 99% | 31.5<br><sub>36,26,33,25,29</sub> | 17.6<br><sub>28,21,29,12,15</sub> | 15.5 · –<br><sub>o 51% · u 49%</sub> | 8.4<br><sub>10,5,8,9,8</sub> | 7.5<br><sub>o 54% · u 46%</sub> | 3.1<br><sub>5,2,3,3,0</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 2.3<br><sub>6,3,3,2,2</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.0 | 1.0 | 1.6 | 29.1 |
-| Luguentz Dort | 99% | 29.2<br><sub>33,29,33,23,29</sub> | 11.5<br><sub>15,27,19,2,8</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 4.0<br><sub>5,9,2,3,3</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.8<br><sub>2,4,0,1,1</sub> |  | 1.9<br><sub>3,4,4,0,0</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 1.3 | 0.3 | 1.1 | 17.2 |
-| Zuby Ejiofor | 98% | 24.0<br><sub>18,21,20,29,26</sub> | 9.5<br><sub>12,13,6,10,9</sub> | 9.5 · –<br><sub>o 45% · u 55%</sub> | 6.0<br><sub>1,9,3,10,5</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 1.6<br><sub>0,0,3,1,1</sub> |  | 1.0<br><sub>2,2,0,1,1</sub> |  | 0.6 | 0.6 | 0.9 | 17.1 |
+| Kingston Flemings | 97% | 31.5<br><sub>36,26,35,30,30</sub> | 12.0<br><sub>14,11,12,13,16</sub> | 12.5 · –<br><sub>o 46% · u 54%</sub> | 3.7<br><sub>6,2,1,1,3</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 7.0<br><sub>8,5,8,5,5</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 0.8<br><sub>0,0,0,0,2</sub> | 0.5<br><sub>o 59% · u 41%</sub> | 1.2 | 0.2 | 2.4 | 22.8 |
+| Onyeka Okongwu | 99% | 31.5<br><sub>36,26,33,25,29</sub> | 17.6<br><sub>28,21,29,12,15</sub> | 15.5 · –<br><sub>o 50% · u 50%</sub> | 8.4<br><sub>10,5,8,9,8</sub> | 7.5<br><sub>o 54% · u 46%</sub> | 3.1<br><sub>5,2,3,3,0</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 2.3<br><sub>6,3,3,2,2</sub> | 2.5<br><sub>o 38% · u 62%</sub> | 1.0 | 1.0 | 1.6 | 29.1 |
+| Luguentz Dort | 99% | 29.2<br><sub>33,29,33,23,29</sub> | 11.5<br><sub>15,27,19,2,8</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 4.0<br><sub>5,9,2,3,3</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.8<br><sub>2,4,0,1,1</sub> |  | 1.9<br><sub>3,4,4,0,0</sub> | 1.5<br><sub>o 58% · u 42%</sub> | 1.3 | 0.3 | 1.1 | 17.2 |
+| Zuby Ejiofor | 98% | 24.0<br><sub>18,21,20,29,26</sub> | 9.5<br><sub>12,13,6,10,9</sub> | 9.5 · –<br><sub>o 44% · u 56%</sub> | 6.0<br><sub>1,9,3,10,5</sub> | 5.5<br><sub>o 44% · u 56%</sub> | 1.6<br><sub>0,0,3,1,1</sub> |  | 1.0<br><sub>2,2,0,1,1</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 0.6 | 0.6 | 0.9 | 17.1 |
 | Corey Kispert | 98% | 24.0<br><sub>21,29,18,-,23</sub> | 12.2<br><sub>9,16,0,-,11</sub> |  | 3.9<br><sub>2,5,2,-,6</sub> |  | 2.1<br><sub>2,0,2,-,2</sub> |  | 2.1<br><sub>1,4,0,-,3</sub> |  | 0.4 | 0.2 | 1.0 | 18.1 |
-| CJ McCollum | 99% | 23.9<br><sub>-,-,-,-,18</sub> | 14.1<br><sub>-,-,-,-,2</sub> | 10.5 · –<br><sub>o 55% · u 45%</sub> | 2.9<br><sub>-,-,-,-,3</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 3.6<br><sub>-,-,-,-,1</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.8<br><sub>-,-,-,-,0</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.9 | 0.4 | 1.8 | 20.6 |
+| CJ McCollum | 99% | 23.9<br><sub>-,-,-,-,18</sub> | 14.1<br><sub>-,-,-,-,2</sub> | 10.5 · –<br><sub>o 55% · u 45%</sub> | 2.9<br><sub>-,-,-,-,3</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 3.6<br><sub>-,-,-,-,1</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.8<br><sub>-,-,-,-,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.9 | 0.4 | 1.8 | 20.6 |
 | Jock Landale | 88% | 17.0<br><sub>12,21,15,19,18</sub> | 7.6<br><sub>0,11,5,11,5</sub> |  | 4.8<br><sub>3,6,3,6,3</sub> |  | 1.8<br><sub>2,2,1,2,5</sub> |  | 0.6<br><sub>0,0,0,1,1</sub> |  | 0.5 | 0.5 | 0.7 | 14.2 |
 | Dorian Finney-Smith | 52% | 9.0<br><sub>4,-,8,9,-</sub> | 2.2<br><sub>2,-,0,0,-</sub> |  | 1.3<br><sub>1,-,0,0,-</sub> |  | 0.6<br><sub>0,-,0,1,-</sub> |  | 0.2<br><sub>0,-,0,0,-</sub> |  | 0.3 | 0.1 | 0.3 | 4.2 |
 
