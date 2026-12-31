@@ -11,30 +11,30 @@ SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 6+ reb,2,0.663,0.5227
 SAS @ CHA,Carter Bryant 3pm under 1.5 + Naz Reid 10+ pa,2,0.749,0.6102,1.64,1.72,1.55,-0.057,1.0,1.50-1.65
 SAS @ CHA,Carter Bryant 3pm under 1.5 + Julian Champagnie 5+ pa,2,0.7292,0.6019,1.66,1.74,1.56,-0.0614,1.0,1.50-1.65
 SAS @ CHA,Carter Bryant 3pm under 1.5 + Dennis Schroder 10+ pra,2,0.7443,0.6162,1.62,1.7,1.52,-0.0618,1.001,1.50-1.65
-MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4855,0.4049,2.47,2.59,2.48,0.004,1.035,2.10-2.50
-MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4404,2.27,2.38,2.26,-0.0027,1.026,2.10-2.50
-MIL @ ATL,Kel'el Ware pts under 16.5 + ATL win,2,0.4814,0.4161,2.4,2.52,2.39,-0.0064,1.04,2.10-2.50
+MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4855,0.4061,2.46,2.59,2.48,0.007,1.035,2.10-2.50
+MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4417,2.26,2.38,2.26,0.0002,1.026,2.10-2.50
+MIL @ ATL,Kel'el Ware pts under 16.5 + ATL win,2,0.4814,0.4173,2.4,2.52,2.39,-0.0035,1.04,2.10-2.50
 MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 10+ pra,2,0.6135,0.4777,2.09,2.2,2.02,-0.0329,1.007,1.85-2.10
 MIL @ ATL,Kingston Flemings pts under 12.5 + AJ Green 5+ pa,2,0.6127,0.4736,2.11,2.22,2.04,-0.0357,1.0,1.85-2.10
 MIL @ ATL,Kel'el Ware 2+ ast + CJ McCollum 10+ pa,2,0.5984,0.463,2.16,2.27,2.08,-0.0365,1.001,1.85-2.10
 MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6842,0.5403,1.85,1.94,1.77,-0.042,1.003,1.65-1.85
 MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pr,2,0.6882,0.5461,1.83,1.92,1.75,-0.046,1.001,1.65-1.85
-MIL @ ATL,ATL win + CJ McCollum 10+ pa,2,0.6758,0.6116,1.64,1.72,1.55,-0.0508,1.013,1.50-1.65
+MIL @ ATL,ATL win + CJ McCollum 10+ pa,2,0.6758,0.6134,1.63,1.71,1.55,-0.048,1.013,1.50-1.65
 MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 1+ 3pm,2,0.6569,0.5378,1.86,1.95,1.76,-0.0558,1.002,1.65-1.85
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.6483,0.6014,1.66,1.75,1.56,-0.0642,1.008,1.50-1.65
-MIL @ ATL,AJ Green 10+ pra + CJ McCollum 1+ 3pm,2,0.7055,0.6042,1.66,1.74,1.53,-0.0765,0.999,1.50-1.65
+MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.6483,0.6031,1.66,1.74,1.56,-0.0615,1.008,1.50-1.65
+MIL @ ATL,ATL win + AJ Green 10+ pra,2,0.6702,0.612,1.63,1.72,1.51,-0.0759,0.985,1.50-1.65
 LAC @ CLE,Brandon Ingram pra under 28.5 + CLE win,2,0.4468,0.4462,2.24,2.35,2.22,-0.0109,1.046,2.10-2.50
 LAC @ CLE,CLE win + Brandon Ingram pts under 19.5,2,0.448,0.4531,2.21,2.32,2.18,-0.0143,1.048,2.10-2.50
 LAC @ CLE,Brandon Ingram pr under 24.5 + CLE win,2,0.4552,0.4559,2.19,2.3,2.16,-0.0152,1.043,2.10-2.50
-LAC @ CLE,CLE win + Aaron Gordon 3pm under 1.5,2,0.4981,0.5028,1.99,2.09,1.9,-0.0459,1.014,1.85-2.10
-LAC @ CLE,Sam Merrill 3pm under 2.5 + Brook Lopez 5+ pa,2,0.6253,0.5033,1.99,2.09,1.88,-0.0515,1.0,1.85-2.10
-LAC @ CLE,Sam Merrill 3pm under 2.5 + Brook Lopez 10+ pra,2,0.5933,0.4744,2.11,2.21,2.0,-0.0521,0.997,1.85-2.10
-LAC @ CLE,CLE win + Donovan Mitchell 2+ 3pm,2,0.5958,0.6169,1.62,1.7,1.53,-0.0563,1.012,1.50-1.65
+LAC @ CLE,Aaron Gordon 3pm under 1.5 + CLE win,2,0.4981,0.498,2.01,2.11,1.92,-0.0424,1.014,1.85-2.10
+LAC @ CLE,Sam Merrill 3pm under 2.5 + Brook Lopez 5+ pa,2,0.6253,0.5017,1.99,2.09,1.89,-0.0505,1.0,1.85-2.10
+LAC @ CLE,Sam Merrill 3pm under 2.5 + Brook Lopez 10+ pra,2,0.5933,0.4725,2.12,2.22,2.01,-0.0507,0.997,1.85-2.10
+LAC @ CLE,CLE win + Donovan Mitchell 2+ 3pm,2,0.5958,0.615,1.63,1.71,1.54,-0.0552,1.012,1.50-1.65
+LAC @ CLE,Brook Lopez 15+ pra + Max Strus 10+ pr,2,0.6098,0.526,1.9,2.0,1.78,-0.0627,1.017,1.65-1.85
 LAC @ CLE,CLE win + James Harden 2+ 3pm,2,0.5784,0.6155,1.62,1.71,1.51,-0.0681,1.01,1.50-1.65
-LAC @ CLE,Aaron Gordon 3pm under 1.5 + Brook Lopez 10+ pra,2,0.6213,0.5307,1.88,1.98,1.74,-0.0784,0.996,1.65-1.85
-LAC @ CLE,Aaron Gordon 3pm under 1.5 + Brook Lopez 5+ pa,2,0.6544,0.5627,1.78,1.87,1.64,-0.0784,0.999,1.50-1.65
-LAC @ CLE,Aaron Gordon 3pm under 1.5 + James Harden 1+ 3pm,2,0.641,0.5573,1.79,1.88,1.65,-0.0803,1.001,1.65-1.85
-LAC @ CLE,Jarrett Allen 2+ ast + Brook Lopez 5+ pa,2,0.5705,0.4972,2.01,2.11,1.84,-0.0827,0.999,1.65-1.85
+LAC @ CLE,Aaron Gordon 3pm under 1.5 + Brook Lopez 5+ pa,2,0.6544,0.5556,1.8,1.89,1.67,-0.074,0.999,1.65-1.85
+LAC @ CLE,Aaron Gordon 3pm under 1.5 + James Harden 1+ 3pm,2,0.641,0.5521,1.81,1.9,1.67,-0.0769,1.001,1.65-1.85
+LAC @ CLE,Brook Lopez 15+ pra + Aaron Gordon 10+ pr,2,0.6665,0.5945,1.68,1.77,1.54,-0.0843,1.006,1.50-1.65
 ORL @ IND,game over 218.5 + Tristan da Silva 15+ pra,2,0.4627,0.3983,2.51,2.64,2.47,-0.0151,1.052,2.10-2.50
 ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pa,2,0.5454,0.4134,2.42,2.54,2.38,-0.0178,1.006,2.10-2.50
 ORL @ IND,Wendell Carter Jr. 10+ ra + Jalen Suggs 10+ pts,2,0.526,0.4001,2.5,2.62,2.45,-0.0188,1.006,2.10-2.50
