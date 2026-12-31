@@ -24,17 +24,17 @@ LAC @ CLE,Aaron Gordon 3pm under 1.5 + James Harden 1+ 3pm,2,0.641,0.5572,1.79,1
 LAC @ CLE,Aaron Gordon 3pm under 1.5 + James Harden 15+ pr,2,0.6174,0.5402,1.85,1.94,1.7,-0.0809,1.002,1.65-1.85
 LAC @ CLE,Max Strus 10+ pr + James Harden 2+ 3pm,2,0.6678,0.6024,1.66,1.74,1.51,-0.0894,1.005,1.50-1.65
 ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pa,2,0.5454,0.4125,2.42,2.55,2.38,-0.0169,1.006,2.10-2.50
-ORL @ IND,Wendell Carter Jr. 10+ ra + Jalen Suggs 10+ pts,2,0.526,0.3992,2.5,2.63,2.46,-0.0179,1.006,2.10-2.50
-ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pr,2,0.5904,0.4482,2.23,2.34,2.18,-0.0212,1.003,2.10-2.50
-ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pra,2,0.6087,0.4652,2.15,2.26,2.1,-0.0241,1.003,1.85-2.10
-ORL @ IND,Wendell Carter Jr. 8+ reb + Tristan da Silva 10+ pr,2,0.5887,0.4662,2.15,2.25,2.05,-0.0426,1.003,1.85-2.10
-ORL @ IND,Wendell Carter Jr. 8+ reb + Jalen Suggs 10+ pr,2,0.5998,0.4802,2.08,2.19,1.98,-0.0479,1.001,1.85-2.10
-ORL @ IND,Tristan da Silva 15+ pra + Jalen Suggs 10+ pts,2,0.6827,0.6,1.67,1.75,1.53,-0.0795,1.006,1.50-1.65
-ORL @ IND,Tristan da Silva 15+ pra + Aaron Nesmith 15+ pra,2,0.6656,0.5932,1.69,1.77,1.54,-0.085,1.005,1.50-1.65
-ORL @ IND,Wendell Carter Jr. 15+ pra + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6434,0.5193,1.93,2.02,1.72,-0.1059,1.014,1.65-1.85
-ORL @ IND,Wendell Carter Jr. 6+ reb + Tristan da Silva 10+ pa + Jalen Suggs 10+ pts,3,0.6053,0.484,2.07,2.17,1.85,-0.1064,1.009,1.65-1.85
-ORL @ IND,Wendell Carter Jr. 6+ reb + Tristan da Silva 10+ pr + Aaron Nesmith 15+ pra,3,0.6396,0.5207,1.92,2.02,1.7,-0.1145,1.007,1.65-1.85
-ORL @ IND,Tristan da Silva 15+ pra + Wendell Carter Jr. 4+ reb + Jalen Suggs 10+ pts,3,0.6546,0.5419,1.85,1.94,1.63,-0.1192,1.008,1.50-1.65
+ORL @ IND,Wendell Carter Jr. 10+ ra + Jalen Suggs 10+ pts,2,0.526,0.4011,2.49,2.62,2.44,-0.0196,1.006,2.10-2.50
+ORL @ IND,Wendell Carter Jr. 10+ ra + Tristan da Silva 10+ pr,2,0.5904,0.4463,2.24,2.35,2.2,-0.0197,1.003,2.10-2.50
+ORL @ IND,Wendell Carter Jr. 8+ reb + Tristan da Silva 10+ pr,2,0.5887,0.4642,2.15,2.26,2.07,-0.0411,1.003,1.85-2.10
+ORL @ IND,Wendell Carter Jr. 8+ reb + Jalen Suggs 10+ pr,2,0.5998,0.4807,2.08,2.18,1.98,-0.0483,1.001,1.85-2.10
+ORL @ IND,Wendell Carter Jr. 8+ reb + Obi Toppin 5+ pa,2,0.5776,0.4629,2.16,2.27,2.05,-0.0493,1.0,1.85-2.10
+ORL @ IND,Nikola Vucevic 3pm under 1.5 + Wendell Carter Jr. 15+ pra,2,0.6383,0.5231,1.91,2.01,1.79,-0.0627,0.997,1.65-1.85
+ORL @ IND,Nikola Vucevic 3pm under 1.5 + Tristan da Silva 10+ pr,2,0.6824,0.5787,1.73,1.81,1.6,-0.0728,1.0,1.50-1.65
+ORL @ IND,Nikola Vucevic 3pm under 1.5 + Wendell Carter Jr. 4+ reb,2,0.6948,0.5902,1.69,1.78,1.57,-0.0741,0.999,1.50-1.65
+ORL @ IND,Nikola Vucevic 3pm under 1.5 + Jalen Suggs 10+ pr,2,0.698,0.6016,1.66,1.75,1.54,-0.0762,1.002,1.50-1.65
+ORL @ IND,Nikola Vucevic 3pm under 1.5 + Tristan da Silva 10+ pa,2,0.6261,0.5312,1.88,1.98,1.74,-0.0766,0.996,1.65-1.85
+ORL @ IND,Nikola Vucevic 3pm under 1.5 + Jalen Suggs 10+ pts,2,0.6034,0.5161,1.94,2.03,1.78,-0.0797,0.995,1.65-1.85
 DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 4+ reb,2,0.5458,0.41,2.44,2.56,2.39,-0.0211,1.004,2.10-2.50
 DEN @ MIN,Marvin Bagley III 11+ pr + Trey Lyles 10+ pr,2,0.5813,0.4428,2.26,2.37,2.2,-0.0241,1.006,2.10-2.50
 DEN @ MIN,Jaden McDaniels 10+ ra + Trey Lyles 10+ pr,2,0.5248,0.403,2.48,2.61,2.42,-0.0262,1.006,2.10-2.50
@@ -71,18 +71,18 @@ LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.602,0.6108,1.64,1.72,1.52,-0.0725,1.0
 LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Ziaire Williams 5+ pr,3,0.5321,0.4916,2.03,2.14,1.85,-0.0909,1.014,1.65-1.85
 LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Jake LaRavia 5+ pa,3,0.5354,0.5068,1.97,2.07,1.79,-0.0935,1.02,1.65-1.85
 LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Jake LaRavia 5+ pa,3,0.507,0.4906,2.04,2.14,1.84,-0.0966,1.025,1.65-1.85
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6721,0.4584,2.18,2.29,2.23,0.0211,1.001,2.10-2.50
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pa,2,0.7688,0.5454,1.83,1.93,1.84,0.0047,1.001,1.65-1.85
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pr,2,0.7705,0.5483,1.82,1.92,1.83,0.0034,1.0,1.65-1.85
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Jared McCain 2+ 3pm,2,0.6384,0.4638,2.16,2.26,2.15,-0.0042,1.0,2.10-2.50
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Kenrich Williams 5+ pa,2,0.7546,0.5492,1.82,1.91,1.81,-0.005,1.0,1.65-1.85
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Shai Gilgeous-Alexander 4+ ast,2,0.6998,0.5123,1.95,2.05,1.94,-0.0063,1.001,1.85-2.10
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Jared McCain 10+ pts,2,0.7285,0.5337,1.87,1.97,1.86,-0.0076,1.0,1.85-2.10
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Jared McCain 15+ pr,2,0.664,0.4899,2.04,2.14,2.02,-0.0105,1.0,1.85-2.10
-MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra + Kenrich Williams 5+ pa,3,0.6346,0.413,2.42,2.54,2.35,-0.0278,1.003,2.10-2.50
-MIA @ OKC,Bennett Stirtz 10+ pr + Kenrich Williams 5+ pa,2,0.6858,0.5697,1.76,1.84,1.65,-0.0615,1.003,1.50-1.65
-MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pa,2,0.6948,0.5749,1.74,1.83,1.63,-0.0621,1.001,1.50-1.65
-MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pr,2,0.6957,0.5775,1.73,1.82,1.62,-0.0641,1.0,1.50-1.65
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6721,0.4589,2.18,2.29,2.22,0.0208,1.001,2.10-2.50
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pa,2,0.7688,0.5466,1.83,1.92,1.84,0.0039,1.001,1.65-1.85
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pr,2,0.7705,0.5486,1.82,1.91,1.83,0.0032,1.0,1.65-1.85
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Kenrich Williams 5+ pa,2,0.7546,0.5482,1.82,1.92,1.82,-0.0043,1.0,1.65-1.85
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Jared McCain 10+ pts,2,0.7285,0.5315,1.88,1.98,1.87,-0.0061,1.0,1.85-2.10
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Shai Gilgeous-Alexander 4+ ast,2,0.6998,0.5129,1.95,2.05,1.94,-0.0066,1.001,1.85-2.10
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Jared McCain 2+ 3pm,2,0.6384,0.4672,2.14,2.25,2.13,-0.007,1.0,2.10-2.50
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6802,0.4923,2.03,2.13,2.02,-0.0079,0.995,1.85-2.10
+MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra + Kenrich Williams 5+ pa,3,0.6346,0.4127,2.42,2.54,2.36,-0.0274,1.003,2.10-2.50
+MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pa,2,0.6948,0.5762,1.74,1.82,1.63,-0.0628,1.001,1.50-1.65
+MIA @ OKC,Giannis Antetokounmpo blk under 1.5 + Bennett Stirtz 5+ pr,2,0.6957,0.5778,1.73,1.82,1.62,-0.0643,1.0,1.50-1.65
+MIA @ OKC,Bennett Stirtz 10+ pa + Jared McCain 10+ pa,2,0.6766,0.5687,1.76,1.85,1.64,-0.0647,1.004,1.50-1.65
 NYK @ PHX,OG Anunoby ra under 7.5 + Josh Hart 10+ pr,2,0.5613,0.4596,2.18,2.28,2.05,-0.059,0.998,1.85-2.10
 NYK @ PHX,Khaman Maluach reb under 6.5 + Miles Bridges 1+ 3pm,2,0.4822,0.3964,2.52,2.65,2.37,-0.0594,1.0,2.10-2.50
 NYK @ PHX,Khaman Maluach reb under 6.5 + Josh Hart 10+ pr,2,0.4899,0.3989,2.51,2.63,2.36,-0.0596,0.997,2.10-2.50
