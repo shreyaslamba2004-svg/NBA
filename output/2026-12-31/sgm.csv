@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ CHA,Grayson Allen pts under 14.5 + SAS win,2,0.4513,0.4316,2.32,2.43,2.37,0.0249,1.053,2.10-2.50
-SAS @ CHA,Grayson Allen 3pm under 2.5 + SAS win,2,0.428,0.4183,2.39,2.51,2.39,0.0011,1.04,2.10-2.50
-SAS @ CHA,Tobias Harris 9+ pts + SAS win,2,0.4116,0.4318,2.32,2.43,2.31,-0.0011,1.042,2.10-2.50
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Christian Anderson 5+ pa,2,0.6981,0.5203,1.92,2.02,1.89,-0.0186,0.999,1.85-2.10
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 6+ reb,2,0.6546,0.4869,2.05,2.16,2.02,-0.0188,0.999,1.85-2.10
-SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 5+ pa,2,0.7079,0.5303,1.89,1.98,1.85,-0.021,0.999,1.65-1.85
-SAS @ CHA,Dylan Harper ast under 5.5 + Christian Anderson 5+ pa,2,0.6401,0.4913,2.04,2.14,1.97,-0.0319,1.0,1.85-2.10
-SAS @ CHA,SAS win + Devin Vassell 10+ pr,2,0.5709,0.6157,1.62,1.71,1.53,-0.0607,1.015,1.50-1.65
-SAS @ CHA,SAS win + Carter Bryant 5+ pr,2,0.5699,0.6059,1.65,1.73,1.55,-0.0614,1.009,1.50-1.65
-SAS @ CHA,Moussa Diabate 9+ reb + Christian Anderson 5+ pa,2,0.6007,0.5069,1.97,2.07,1.85,-0.0624,1.002,1.65-1.85
-SAS @ CHA,Dylan Harper ra under 10.5 + Moussa Diabate 5+ pa,2,0.607,0.5106,1.96,2.06,1.82,-0.0696,0.998,1.65-1.85
-SAS @ CHA,Naz Reid 15+ pa + Dennis Schroder 10+ pr,2,0.681,0.6036,1.66,1.74,1.53,-0.078,1.011,1.50-1.65
+SAS @ CHA,Grayson Allen pts under 14.5 + SAS win,2,0.438,0.4298,2.33,2.44,2.37,0.0206,1.06,2.10-2.50
+SAS @ CHA,Tobias Harris 9+ pts + SAS win,2,0.4104,0.4346,2.3,2.42,2.31,0.0055,1.052,2.10-2.50
+SAS @ CHA,Grayson Allen 3pm under 2.5 + SAS win,2,0.4226,0.4178,2.39,2.51,2.39,-0.0001,1.044,2.10-2.50
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Moussa Diabate 6+ reb,2,0.6567,0.4882,2.05,2.15,2.02,-0.0162,1.001,1.85-2.10
+SAS @ CHA,Julian Champagnie 3pm under 2.5 + Christian Anderson 5+ pa,2,0.696,0.5195,1.92,2.02,1.89,-0.0201,0.998,1.85-2.10
+SAS @ CHA,Dylan Harper ast under 5.5 + Christian Anderson 5+ pa,2,0.6362,0.4899,2.04,2.14,1.97,-0.0346,0.998,1.85-2.10
+SAS @ CHA,SAS win + Devin Vassell 10+ pr,2,0.5712,0.6161,1.62,1.7,1.53,-0.06,1.016,1.50-1.65
+SAS @ CHA,SAS win + Carter Bryant 5+ pr,2,0.5684,0.6046,1.65,1.74,1.55,-0.0633,1.007,1.50-1.65
+SAS @ CHA,Moussa Diabate 9+ reb + Christian Anderson 5+ pa,2,0.5945,0.5051,1.98,2.08,1.85,-0.0658,1.001,1.65-1.85
+SAS @ CHA,SAS win + Moussa Diabate 15+ pra,2,0.5719,0.6044,1.65,1.74,1.52,-0.0796,0.987,1.50-1.65
+SAS @ CHA,SAS win + Carter Bryant 5+ pr + Devin Vassell 10+ pr,3,0.4885,0.4941,2.02,2.12,1.84,-0.0914,1.026,1.65-1.85
+SAS @ CHA,SAS win + Moussa Diabate 6+ reb + Devin Vassell 10+ pr,3,0.5093,0.519,1.93,2.02,1.73,-0.1013,1.018,1.65-1.85
 MIL @ ATL,Nate Ament pts under 10.5 + ATL win,2,0.5444,0.451,2.22,2.33,2.22,0.0004,1.03,2.10-2.50
 MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.531,0.4372,2.29,2.4,2.29,-0.0005,1.026,2.10-2.50
 MIL @ ATL,CJ McCollum 17+ pra + ATL win,2,0.5009,0.4222,2.37,2.49,2.34,-0.0103,1.027,2.10-2.50
