@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 MIL @ ATL,CJ McCollum 17+ pra + ATL win,2,0.5201,0.4278,2.34,2.45,2.35,0.0072,1.027,2.10-2.50
+MIL @ ATL,CJ McCollum 14+ pa + ATL win,2,0.5381,0.4489,2.23,2.34,2.23,0.0029,1.027,2.10-2.50
 MIL @ ATL,Nate Ament pts under 9.5 + ATL win,2,0.4877,0.4082,2.45,2.57,2.46,0.0024,1.03,2.10-2.50
-MIL @ ATL,Nate Ament pr under 14.5 + ATL win,2,0.5305,0.4438,2.25,2.37,2.25,-0.001,1.026,2.10-2.50
-MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6806,0.5167,1.94,2.03,1.89,-0.0236,1.001,1.85-2.10
-MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pr,2,0.6868,0.5229,1.91,2.01,1.87,-0.0243,1.001,1.85-2.10
-MIL @ ATL,CJ McCollum 17+ pra + AJ Green 5+ pa,2,0.6304,0.4776,2.09,2.2,2.03,-0.0284,0.999,1.85-2.10
-MIL @ ATL,Nate Ament reb under 4.5 + AJ Green 5+ pr,2,0.651,0.5395,1.85,1.95,1.74,-0.063,1.001,1.65-1.85
-MIL @ ATL,Nate Ament reb under 4.5 + AJ Green 5+ pa,2,0.6444,0.5325,1.88,1.97,1.76,-0.0633,1.0,1.65-1.85
-MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.65,0.606,1.65,1.73,1.55,-0.0637,1.006,1.50-1.65
-MIL @ ATL,Nate Ament reb under 4.5 + Onyeka Okongwu 1+ 3pm,2,0.5992,0.5098,1.96,2.06,1.82,-0.0719,1.001,1.65-1.85
-MIL @ ATL,CJ McCollum 1+ 3pm + AJ Green 10+ pra,2,0.7179,0.6099,1.64,1.72,1.52,-0.0743,0.999,1.50-1.65
-MIL @ ATL,CJ McCollum 1+ 3pm + Zuby Ejiofor 10+ pr,2,0.6844,0.602,1.66,1.74,1.52,-0.0849,1.0,1.50-1.65
+MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pr,2,0.6868,0.5235,1.91,2.01,1.86,-0.0265,1.001,1.85-2.10
+MIL @ ATL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6806,0.519,1.93,2.02,1.87,-0.0269,1.001,1.85-2.10
+MIL @ ATL,CJ McCollum 5+ ra + ATL win,2,0.5517,0.4779,2.09,2.2,2.04,-0.0272,1.013,1.85-2.10
+MIL @ ATL,CJ McCollum 5+ ra + AJ Green 5+ pa,2,0.6786,0.5432,1.84,1.93,1.75,-0.0488,1.0,1.65-1.85
+MIL @ ATL,CJ McCollum 5+ ra + AJ Green 5+ pr,2,0.6842,0.5474,1.83,1.92,1.74,-0.0492,0.999,1.65-1.85
+MIL @ ATL,CJ McCollum 11+ pts + Kel'el Ware 15+ pra,2,0.6423,0.5184,1.93,2.03,1.83,-0.0519,1.0,1.65-1.85
+MIL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.65,0.6039,1.66,1.74,1.55,-0.0624,1.006,1.50-1.65
+MIL @ ATL,CJ McCollum 1+ 3pm + AJ Green 10+ pra,2,0.7179,0.611,1.64,1.72,1.51,-0.0749,0.999,1.50-1.65
+MIL @ ATL,CJ McCollum 1+ 3pm + Onyeka Okongwu 6+ reb,2,0.6733,0.5936,1.68,1.77,1.54,-0.0829,1.003,1.50-1.65
 LAC @ CLE,Aaron Gordon pts under 13.5 + CLE win,2,0.4097,0.4143,2.41,2.53,2.36,-0.0235,1.047,2.10-2.50
 LAC @ CLE,Aaron Gordon pr under 19.5 + CLE win,2,0.4175,0.4176,2.39,2.51,2.33,-0.0252,1.04,2.10-2.50
 LAC @ CLE,Aaron Gordon pra under 23.5 + CLE win,2,0.4418,0.4467,2.24,2.35,2.17,-0.0289,1.041,2.10-2.50
@@ -59,18 +59,18 @@ BKN @ SAC,Keegan Murray 10+ pa + Day'Ron Sharpe 10+ pr,2,0.6404,0.5375,1.86,1.95
 BKN @ SAC,Zach LaVine 15+ pr + Julius Randle 1+ 3pm + Darius Acuff Jr. 4+ ast,3,0.6192,0.5498,1.82,1.91,1.56,-0.1433,1.006,1.50-1.65
 BKN @ SAC,Zach LaVine 15+ pr + Julius Randle 1+ 3pm + Darius Acuff Jr. 1+ 3pm,3,0.6155,0.5456,1.83,1.92,1.57,-0.1435,1.005,1.50-1.65
 BKN @ SAC,Zach LaVine 15+ pr + Danny Wolf 5+ pa + Julius Randle 1+ 3pm,3,0.6168,0.5443,1.84,1.93,1.57,-0.1437,1.004,1.50-1.65
-LAL @ NOP,Quentin Grimes 2+ 3pm + LAL win,2,0.4815,0.4101,2.44,2.56,2.38,-0.0255,1.019,2.10-2.50
-LAL @ NOP,Walker Kessler pts under 11.5 + Quentin Grimes 1+ 3pm,2,0.5199,0.394,2.54,2.66,2.46,-0.0324,0.996,2.10-2.50
-LAL @ NOP,Walker Kessler pts under 11.5 + Jeremiah Fears 10+ pts,2,0.5223,0.4039,2.48,2.6,2.39,-0.0337,1.002,2.10-2.50
-LAL @ NOP,Luka Doncic 3pm under 4.5 + Jeremiah Fears 10+ pr,2,0.5525,0.4513,2.22,2.33,2.09,-0.0567,1.001,1.85-2.10
-LAL @ NOP,LAL win + Quentin Grimes 10+ pa,2,0.6761,0.6146,1.63,1.71,1.53,-0.0576,1.012,1.50-1.65
-LAL @ NOP,Quentin Grimes 2+ 3pm + Jeremiah Fears 10+ pr,2,0.5478,0.4507,2.22,2.33,2.09,-0.058,1.003,1.85-2.10
-LAL @ NOP,Walker Kessler pr under 23.5 + Jeremiah Fears 10+ pr,2,0.561,0.4585,2.18,2.29,2.05,-0.0594,0.999,1.85-2.10
-LAL @ NOP,LAL win + Quentin Grimes 10+ pr,2,0.684,0.6196,1.61,1.69,1.52,-0.0603,1.007,1.50-1.65
-LAL @ NOP,LAL win + Ziaire Williams 5+ pr,2,0.6738,0.6207,1.61,1.69,1.51,-0.0651,1.009,1.50-1.65
-LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Ziaire Williams 5+ pr,3,0.5838,0.4926,2.03,2.13,1.85,-0.0891,1.018,1.65-1.85
-LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Jake LaRavia 5+ pa,3,0.5676,0.4915,2.03,2.14,1.84,-0.0949,1.022,1.65-1.85
-LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Jake LaRavia 5+ pa,3,0.5907,0.5057,1.98,2.08,1.79,-0.0955,1.016,1.65-1.85
+LAL @ NOP,Jeremiah Fears pa under 23.5 + LAL win,2,0.5076,0.4284,2.33,2.45,2.3,-0.0142,1.027,2.10-2.50
+LAL @ NOP,Jalen Green pts under 17.5 + LAL win,2,0.5043,0.4278,2.34,2.45,2.3,-0.0156,1.028,2.10-2.50
+LAL @ NOP,Quentin Grimes 2+ 3pm + LAL win,2,0.4815,0.4051,2.47,2.59,2.42,-0.0181,1.019,2.10-2.50
+LAL @ NOP,Jeremiah Fears pra under 28.5 + Quentin Grimes 10+ pra,2,0.5717,0.4652,2.15,2.26,2.03,-0.0573,0.999,1.85-2.10
+LAL @ NOP,Jake LaRavia pr under 11.5 + Walker Kessler 1+ blk,2,0.5592,0.4572,2.19,2.3,2.06,-0.0599,0.998,1.85-2.10
+LAL @ NOP,Walker Kessler pts under 11.5 + Quentin Grimes 10+ pra,2,0.556,0.4534,2.21,2.32,2.07,-0.0599,0.997,1.85-2.10
+LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6646,0.6141,1.63,1.71,1.51,-0.0737,1.0,1.50-1.65
+LAL @ NOP,Quentin Grimes 1+ 3pm + Luka Doncic 1+ stl,2,0.6884,0.5916,1.69,1.77,1.56,-0.0781,0.999,1.50-1.65
+LAL @ NOP,Quentin Grimes 10+ pr + Luka Doncic 1+ stl,2,0.658,0.582,1.72,1.8,1.57,-0.0882,0.999,1.50-1.65
+LAL @ NOP,LAL win + Quentin Grimes 10+ pra + Luka Doncic 1+ stl,3,0.6112,0.5292,1.89,1.98,1.68,-0.1109,1.004,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Jalen Green 1+ 3pm,3,0.5909,0.5091,1.96,2.06,1.75,-0.1111,1.001,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 10+ pr + Jalen Green 1+ 3pm,3,0.5657,0.5016,1.99,2.09,1.76,-0.1195,1.003,1.65-1.85
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6721,0.4571,2.19,2.3,2.24,0.0224,1.001,2.10-2.50
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pa,2,0.7688,0.5454,1.83,1.93,1.84,0.0047,1.001,1.65-1.85
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 5+ pr,2,0.7705,0.5483,1.82,1.92,1.83,0.0034,1.0,1.65-1.85
