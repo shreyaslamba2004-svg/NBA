@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ WAS,Victor Wembanyama 35+ pa + SAS win,2,0.4942,0.4303,2.32,2.44,2.45,0.0525,1.038,2.10-2.50
-SAS @ WAS,Victor Wembanyama 31+ pts + SAS win,2,0.4961,0.4466,2.24,2.35,2.32,0.0353,1.034,2.10-2.50
-SAS @ WAS,Victor Wembanyama 46+ pra + SAS win,2,0.5249,0.4611,2.17,2.28,2.24,0.0319,1.029,2.10-2.50
-SAS @ WAS,Victor Wembanyama 3+ ast + SAS win,2,0.5885,0.5235,1.91,2.01,1.94,0.0175,1.015,1.85-2.10
-SAS @ WAS,Dylan Harper ast under 7.5 + SAS win,2,0.5703,0.4964,2.01,2.12,2.02,0.0016,0.988,1.85-2.10
-SAS @ WAS,Trae Young 8+ ast + AJ Dybantsa 20+ pra,2,0.6622,0.4848,2.06,2.17,2.05,-0.0044,1.006,1.85-2.10
-SAS @ WAS,Dylan Harper ast under 7.5 + Trae Young 10+ pts,2,0.6857,0.5247,1.91,2.0,1.84,-0.0328,0.998,1.65-1.85
-SAS @ WAS,Dylan Harper ast under 7.5 + AJ Dybantsa 10+ pts,2,0.6854,0.5275,1.9,1.99,1.83,-0.0336,0.999,1.65-1.85
-SAS @ WAS,Victor Wembanyama 3+ ast + Trae Young 1+ 3pm,2,0.6723,0.5272,1.9,1.99,1.82,-0.0412,1.001,1.65-1.85
-SAS @ WAS,SAS win + Trae Young 6+ ast + AJ Dybantsa 4+ reb,3,0.6386,0.5749,1.74,1.83,1.61,-0.077,0.992,1.50-1.65
-SAS @ WAS,SAS win + Trae Young 6+ ast + Victor Wembanyama 8+ reb,3,0.6277,0.5639,1.77,1.86,1.63,-0.079,0.99,1.50-1.65
-SAS @ WAS,SAS win + Trae Young 6+ ast + AJ Dybantsa 10+ pts,3,0.6473,0.5823,1.72,1.8,1.57,-0.0837,0.985,1.50-1.65
+SAS @ WAS,Victor Wembanyama 35+ pa + SAS win,2,0.4942,0.4332,2.31,2.42,2.42,0.0492,1.038,2.10-2.50
+SAS @ WAS,Victor Wembanyama 46+ pra + SAS win,2,0.5249,0.4637,2.16,2.26,2.24,0.0378,1.029,2.10-2.50
+SAS @ WAS,Victor Wembanyama 43+ pr + SAS win,2,0.5081,0.4548,2.2,2.31,2.27,0.0309,1.03,2.10-2.50
+SAS @ WAS,Victor Wembanyama 3+ ast + SAS win,2,0.5885,0.5262,1.9,2.0,1.94,0.0226,1.015,1.85-2.10
+SAS @ WAS,Trae Young 11+ ra + AJ Dybantsa 15+ pr,2,0.6676,0.4847,2.06,2.17,2.06,0.0003,1.003,1.85-2.10
+SAS @ WAS,Trae Young 11+ ra + AJ Dybantsa 10+ pts,2,0.656,0.4792,2.09,2.19,2.09,-0.0006,1.005,1.85-2.10
+SAS @ WAS,Victor Wembanyama 3+ ast + AJ Dybantsa 15+ pr,2,0.7028,0.5522,1.81,1.9,1.75,-0.0358,1.001,1.65-1.85
+SAS @ WAS,Victor Wembanyama 3+ ast + Trae Young 10+ pts,2,0.6903,0.543,1.84,1.93,1.77,-0.037,1.0,1.65-1.85
+SAS @ WAS,Victor Wembanyama 3+ ast + Trae Young 1+ 3pm,2,0.6723,0.5311,1.88,1.98,1.81,-0.0371,1.001,1.65-1.85
+SAS @ WAS,SAS win + Trae Young 6+ ast + AJ Dybantsa 4+ reb,3,0.6386,0.5699,1.75,1.84,1.63,-0.0738,0.992,1.50-1.65
+SAS @ WAS,SAS win + Trae Young 6+ ast + Victor Wembanyama 8+ reb,3,0.6277,0.5615,1.78,1.87,1.64,-0.0774,0.99,1.50-1.65
+SAS @ WAS,SAS win + Trae Young 6+ ast + AJ Dybantsa 15+ pr,3,0.6608,0.5873,1.7,1.79,1.57,-0.0778,0.987,1.50-1.65
 ORL @ DET,Isaiah Joe 3pm under 3.5 + Nikola Vucevic 3pm under 1.5,2,0.5429,0.4097,2.44,2.56,2.37,-0.0296,0.998,2.10-2.50
 ORL @ DET,Isaiah Joe 3pm under 3.5 + Wendell Carter Jr. 6+ reb,2,0.5948,0.4508,2.22,2.33,2.15,-0.0322,0.997,2.10-2.50
 ORL @ DET,DET win + Nikola Vucevic 3pm under 1.5,2,0.5021,0.46,2.17,2.28,2.09,-0.037,1.019,1.85-2.10
@@ -20,9 +20,9 @@ ORL @ DET,Tristan da Silva 3pm under 2.5 + Wendell Carter Jr. 10+ pra,2,0.5998,0
 ORL @ DET,Isaiah Joe 3pm under 3.5 + Kevin Huerter 10+ pra,2,0.6835,0.5366,1.86,1.96,1.78,-0.0433,0.999,1.65-1.85
 ORL @ DET,Isaiah Joe 3pm under 3.5 + Kevin Huerter 5+ pr,2,0.7422,0.5884,1.7,1.78,1.62,-0.0455,1.0,1.50-1.65
 ORL @ DET,Isaiah Joe 3pm under 3.5 + Kevin Huerter 5+ pa,2,0.744,0.5926,1.69,1.77,1.61,-0.0468,1.001,1.50-1.65
+ORL @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 10+ pr,2,0.703,0.5577,1.79,1.88,1.71,-0.0474,0.998,1.65-1.85
 ORL @ DET,Isaiah Joe 3pm under 3.5 + Daniss Jenkins 1+ 3pm,2,0.6699,0.5322,1.88,1.97,1.79,-0.0478,0.999,1.65-1.85
-ORL @ DET,Isaiah Joe 3pm under 3.5 + Wendell Carter Jr. 5+ pa,2,0.7393,0.5902,1.69,1.78,1.61,-0.0481,1.0,1.50-1.65
-ORL @ DET,Isaiah Joe 3pm under 3.5 + Duncan Robinson 10+ pa,2,0.6635,0.5282,1.89,1.99,1.8,-0.0498,0.997,1.65-1.85
+ORL @ DET,DET win + Duncan Robinson 10+ pa,2,0.6112,0.5907,1.69,1.78,1.59,-0.0609,1.015,1.50-1.65
 LAC @ TOR,Keaton Wagler pts under 15.5 + TOR win,2,0.521,0.4267,2.34,2.46,2.41,0.0291,1.038,2.10-2.50
 LAC @ TOR,Keaton Wagler pr under 19.5 + TOR win,2,0.5171,0.4228,2.37,2.48,2.42,0.0236,1.032,2.10-2.50
 LAC @ TOR,Keaton Wagler pra under 22.5 + TOR win,2,0.5072,0.4206,2.38,2.5,2.43,0.022,1.037,2.10-2.50
@@ -59,15 +59,15 @@ DAL @ HOU,Morez Johnson Jr. 15+ pr + Jabari Smith Jr. 15+ pr,2,0.6933,0.6063,1.6
 DAL @ HOU,Santi Aldama 10+ pts + Jabari Smith Jr. 15+ pr,2,0.6924,0.6048,1.65,1.74,1.52,-0.0792,1.004,1.50-1.65
 DAL @ HOU,Max Christie 10+ pr + Morez Johnson Jr. 10+ pa + Zaccharie Risacher 10+ pa,3,0.6552,0.5102,1.96,2.06,1.8,-0.0798,1.029,1.65-1.85
 DAL @ HOU,Max Christie 10+ pr + Zaccharie Risacher 10+ pa + Santi Aldama 15+ pr,3,0.6313,0.4986,2.01,2.11,1.84,-0.0849,1.029,1.65-1.85
-BOS @ UTA,BOS win + Cam Thomas pts under 12.5,2,0.5264,0.42,2.38,2.5,2.49,0.044,1.038,2.10-2.50
-BOS @ UTA,BOS win + Cam Thomas pa under 15.5,2,0.5139,0.4217,2.37,2.49,2.44,0.0293,1.036,2.10-2.50
-BOS @ UTA,BOS win + Brice Sensabaugh pra under 19.5,2,0.4926,0.4163,2.4,2.52,2.43,0.0128,1.031,2.10-2.50
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pts,2,0.5841,0.4857,2.06,2.16,1.99,-0.0316,0.979,1.85-2.10
+BOS @ UTA,Cam Thomas pts under 12.5 + BOS win,2,0.5264,0.42,2.38,2.5,2.44,0.0245,1.038,2.10-2.50
+BOS @ UTA,BOS win + Cam Thomas pa under 15.5,2,0.5139,0.4217,2.37,2.49,2.4,0.0101,1.036,2.10-2.50
+BOS @ UTA,BOS win + Brice Sensabaugh pra under 19.5,2,0.4926,0.4163,2.4,2.52,2.39,-0.0062,1.031,2.10-2.50
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6372,0.4861,2.06,2.16,1.99,-0.0324,0.998,1.85-2.10
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pa,2,0.6503,0.5575,1.79,1.88,1.73,-0.0373,0.986,1.65-1.85
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Keyonte George 1+ 3pm,2,0.6315,0.4942,2.02,2.12,1.94,-0.0399,1.0,1.85-2.10
-BOS @ UTA,BOS win + Keyonte George 6+ ast,2,0.6079,0.5496,1.82,1.91,1.71,-0.0587,0.983,1.65-1.85
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Lauri Markkanen 10+ pts,2,0.6495,0.5119,1.95,2.05,1.87,-0.0416,1.001,1.85-2.10
+BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pa,2,0.6503,0.5575,1.79,1.88,1.69,-0.0553,0.986,1.65-1.85
 BOS @ UTA,Brice Sensabaugh reb under 4.5 + Keyonte George 1+ 3pm,2,0.6049,0.5133,1.95,2.05,1.81,-0.0728,0.999,1.65-1.85
-BOS @ UTA,BOS win + Derrick White 10+ pts + Neemias Queta 15+ pra,3,0.6375,0.5784,1.73,1.82,1.57,-0.0896,1.019,1.50-1.65
-BOS @ UTA,BOS win + Keyonte George 1+ 3pm + Derrick White 10+ pts,3,0.6372,0.5595,1.79,1.88,1.63,-0.0906,1.006,1.50-1.65
-BOS @ UTA,BOS win + Lauri Markkanen 10+ pts + Derrick White 10+ pts,3,0.6537,0.578,1.73,1.82,1.57,-0.0946,1.004,1.50-1.65
+BOS @ UTA,Brice Sensabaugh reb under 4.5 + Lauri Markkanen 10+ pts,2,0.6221,0.5316,1.88,1.98,1.74,-0.0746,1.0,1.65-1.85
+BOS @ UTA,BOS win + Derrick White 10+ pts + Neemias Queta 15+ pra,3,0.6375,0.5784,1.73,1.82,1.54,-0.1066,1.019,1.50-1.65
+BOS @ UTA,BOS win + Keyonte George 1+ 3pm + Derrick White 10+ pts,3,0.6372,0.5595,1.79,1.88,1.6,-0.1076,1.006,1.50-1.65
+BOS @ UTA,BOS win + Lauri Markkanen 10+ pts + Derrick White 10+ pts,3,0.6537,0.578,1.73,1.82,1.54,-0.1115,1.004,1.50-1.65
