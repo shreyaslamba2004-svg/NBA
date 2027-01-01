@@ -1,6 +1,6 @@
 # NBA model · Fri 01 Jan 2027 (US date)
 
-Updated **Sat 02 Jan, 09:33 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 02 Jan, 09:38 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -66,7 +66,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | ORL @ DET | Sat 02 Jan 11:30 | 106.5–113.4 | ORL 31% | 3.21 / 1.45 | DET -6.5 | 219.5 | DET -6.5 covers 51%; o213.5 63% |
-| LAC @ TOR | Sat 02 Jan 11:30 | 104.4–110.7 | LAC 33% | 3.07 / 1.48 | TOR -6.5 | 214.5 | TOR -9.5 covers 41%; o217.5 44% |
+| LAC @ TOR | Sat 02 Jan 11:30 | 104.4–110.7 | LAC 33% | 3.07 / 1.48 | TOR -6.5 | 214.5 | TOR -9.5 covers 41%; o218.5 42% |
 | PHI @ MIL | Sat 02 Jan 12:00 | 115.7–104.6 | PHI 78% | 1.28 / 4.61 | MIL +11.5 | 220.5 | MIL +11.5 covers 51%; o229.5 31% |
 | DAL @ HOU | Sat 02 Jan 12:30 | 109.4–115.9 | DAL 32% | 3.11 / 1.47 | HOU -6.5 | 225.5 | HOU -13.5 covers 31%; o219.5 62% |
 | BOS @ UTA | Sat 02 Jan 13:30 | 117.8–107.0 | BOS 78% | 1.28 / 4.56 | UTA +10.5 | 224.5 | UTA +8.5 covers 43%; o224.5 51% |
@@ -132,10 +132,10 @@ Out: Scottie Barnes (TOR), Trayce Jackson-Davis (TOR), Tyreke Key (TOR), Kawhi L
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 104.4–110.7 | LAC 33% | 3.07 / 1.48 | TOR -6.5 | 214.5 | TOR -9.5 covers 41%; o217.5 44% |
-| Expected (weighted by chance each plays) | 103.3–113.2 | LAC 25% | 3.97 / 1.34 | TOR -10.5 | 216.5 | TOR -9.5 covers 52%; o217.5 48% |
-| if Immanuel Quickley plays | 103.3–113.4 | LAC 24% | 4.22 / 1.31 | TOR -10.5 | 216.5 | TOR -9.5 covers 52%; o217.5 48% |
-| if Jakob Poeltl plays | 103.0–112.9 | LAC 24% | 4.09 / 1.32 | TOR -9.5 | 215.5 | TOR -9.5 covers 51%; o217.5 46% |
+| Confirmed players only | 104.4–110.7 | LAC 33% | 3.07 / 1.48 | TOR -6.5 | 214.5 | TOR -9.5 covers 41%; o218.5 42% |
+| Expected (weighted by chance each plays) | 103.3–113.2 | LAC 25% | 3.97 / 1.34 | TOR -10.5 | 216.5 | TOR -9.5 covers 52%; o218.5 45% |
+| if Immanuel Quickley plays | 103.3–113.4 | LAC 24% | 4.22 / 1.31 | TOR -10.5 | 216.5 | TOR -9.5 covers 52%; o218.5 46% |
+| if Jakob Poeltl plays | 103.0–112.9 | LAC 24% | 4.09 / 1.32 | TOR -9.5 | 215.5 | TOR -9.5 covers 51%; o218.5 44% |
 
 **Questionable players: chance to play, and their projection if they do**
 
