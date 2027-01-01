@@ -1,6 +1,6 @@
 # NBA model · Fri 01 Jan 2027 (US date)
 
-Updated **Sat 02 Jan, 06:18 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 02 Jan, 06:23 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -90,7 +90,7 @@ Game lines below assume every questionable player sits; each game's section show
 | LAC @ TOR | Sat 02 Jan 11:30 | 104.4–110.7 | LAC 33% | 3.07 / 1.48 | TOR -6.5 | 214.5 | TOR -9.5 covers 41%; o218.5 42% |
 | PHI @ MIL | Sat 02 Jan 12:00 | 115.7–104.6 | PHI 78% | 1.28 / 4.61 | MIL +11.5 | 220.5 | MIL +13.5 covers 57%; o229.5 31% |
 | DAL @ HOU | Sat 02 Jan 12:30 | 109.4–115.9 | DAL 32% | 3.11 / 1.47 | HOU -6.5 | 225.5 | HOU -13.5 covers 31%; o219.5 62% |
-| BOS @ UTA | Sat 02 Jan 13:30 | 117.8–107.0 | BOS 78% | 1.28 / 4.56 | UTA +10.5 | 224.5 | UTA +8.5 covers 43%; o225.5 48% |
+| BOS @ UTA | Sat 02 Jan 13:30 | 117.8–107.0 | BOS 78% | 1.28 / 4.56 | UTA +10.5 | 224.5 | UTA +7.5 covers 40%; o224.5 51% |
 
 ### SAS @ WAS
 Out: Justin Champagnie (WAS), Kyshawn George (WAS), Anthony Gill (WAS), Draymond Green (WAS), Moses Moody (WAS), Kristaps Porzingis (WAS), Tristan Vukcevic (WAS), Jamir Watkins (WAS), Stephon Castle (SAS), Julian Champagnie (SAS), De'Aaron Fox (SAS), Keldon Johnson (SAS)
@@ -744,8 +744,8 @@ Out: Ace Bailey (UTA), Josh Green (UTA), Jaxson Hayes (UTA), Jusuf Nurkic (UTA),
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 117.8–107.0 | BOS 78% | 1.28 / 4.56 | UTA +10.5 | 224.5 | UTA +8.5 covers 43%; o225.5 48% |
-| Expected (weighted by chance each plays) | 117.8–107.0 | BOS 78% | 1.28 / 4.60 | UTA +10.5 | 224.5 | UTA +8.5 covers 43%; o225.5 48% |
+| Confirmed players only | 117.8–107.0 | BOS 78% | 1.28 / 4.56 | UTA +10.5 | 224.5 | UTA +7.5 covers 40%; o224.5 51% |
+| Expected (weighted by chance each plays) | 117.8–107.0 | BOS 78% | 1.28 / 4.60 | UTA +10.5 | 224.5 | UTA +7.5 covers 41%; o224.5 50% |
 
 **Questionable players: chance to play, and their projection if they do**
 

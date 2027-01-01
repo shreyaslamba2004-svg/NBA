@@ -1,6 +1,6 @@
 # Line ladders · Fri 01 Jan 2027 (US date)
 
-Updated **Sat 02 Jan, 06:18 AM** Sydney time. Back to [TODAY.md](../../TODAY.md).
+Updated **Sat 02 Jan, 06:23 AM** Sydney time. Back to [TODAY.md](../../TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -1456,15 +1456,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 | PRA | 25.5 | 39% | 2.55 | 61% | 1.64 | est |
 | PRA | 26.5 | 35% | 2.89 | 65% | 1.53 | est |
 | PRA | 27.5 | 31% | 3.28 | 69% | 1.44 | est |
-| PR | 13.5 | 75% | 1.33 | 25% | 4.03 | est |
-| PR | 14.5 | 69% | 1.44 | 31% | 3.28 | est |
-| PR | 15.5 | 64% | 1.57 | 36% | 2.74 | est |
-| PR | 16.5 | 58% | 1.73 | 42% | 2.37 | est |
-| PR | 17.5 ★ | 52% | 1.92 | 48% | 2.08 | book |
-| PR | 18.5 | 46% | 2.17 | 54% | 1.86 | est |
-| PR | 19.5 | 41% | 2.46 | 59% | 1.69 | est |
-| PR | 20.5 | 36% | 2.79 | 64% | 1.56 | est |
-| PR | 21.5 | 31% | 3.20 | 69% | 1.45 | est |
+| PR | 13.5 | 75% | 1.33 | 25% | 4.06 | est |
+| PR | 14.5 | 70% | 1.43 | 30% | 3.30 | est |
+| PR | 15.5 | 64% | 1.57 | 36% | 2.76 | est |
+| PR | 16.5 | 58% | 1.72 | 42% | 2.39 | est |
+| PR | 17.5 ★ | 52% | 1.91 | 48% | 2.10 | book |
+| PR | 18.5 | 46% | 2.15 | 54% | 1.87 | est |
+| PR | 19.5 | 41% | 2.44 | 59% | 1.69 | est |
+| PR | 20.5 | 36% | 2.77 | 64% | 1.57 | est |
+| PR | 21.5 | 32% | 3.17 | 68% | 1.46 | est |
 | PA | 14.5 | 73% | 1.37 | 27% | 3.67 | est |
 | PA | 15.5 | 67% | 1.48 | 33% | 3.07 | est |
 | PA | 16.5 | 62% | 1.62 | 38% | 2.62 | est |
