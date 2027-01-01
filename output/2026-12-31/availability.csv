@@ -1,15 +1,15 @@
 game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
-401910234,PHX,1626164,Devin Booker,Starting,,1.0,,,1.0
+401910234,PHX,1626164,Devin Booker,,,1.0,,,
 401910234,PHX,1631123,Jamaree Bouyea,,,1.0,,,
-401910234,PHX,1628970,Miles Bridges,Starting,,1.0,,,1.0
+401910234,PHX,1628970,Miles Bridges,,,1.0,,,
 401910234,PHX,1628415,Dillon Brooks,Out,,0.0,Brooks (knee) is out for Wednesday's game against the 76ers.,,
-401910234,PHX,1642346,Ryan Dunn,Starting,,1.0,,,1.0
+401910234,PHX,1642346,Ryan Dunn,,,1.0,,,
 401910234,PHX,1642853,Rasheer Fleming,,,1.0,,,
-401910234,PHX,1631221,Collin Gillespie,Starting,,1.0,,,1.0
+401910234,PHX,1631221,Collin Gillespie,,,1.0,,,
 401910234,PHX,1630692,Jordan Goodwin,,,1.0,,,
 401910234,PHX,1642345,Oso Ighodaro,,,1.0,,,
 401910234,PHX,1628379,Luke Kennard,,,1.0,,,
-401910234,PHX,1642863,Khaman Maluach,Starting,,1.0,,,1.0
+401910234,PHX,1642863,Khaman Maluach,,,1.0,,,
 401910234,PHX,1627749,Dejounte Murray,Out,Injury/Illness-Illness,0.0,"Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",,
 401910234,PHX,905041953,Koa Peat,Out,,0.0,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,,
 401910234,PHX,1641871,Duop Reath,,,1.0,,,
@@ -19,17 +19,17 @@ game_id,team,player_id,player_name,status,reason,play_prob,note,min_cap,starting
 401910234,NYK,904683730,Jaden Akins,,,1.0,,,
 401910234,NYK,1630631,Jose Alvarado,,,1.0,,,
 401910234,NYK,1628384,OG Anunoby,Out,Injury/Illness-LeftToeSprain,0.0,Anunoby (left toe sprain) is out for Thursday's game against the Suns.,,
-401910234,NYK,1628969,Mikal Bridges,Starting,,1.0,,,1.0
-401910234,NYK,1628973,Jalen Brunson,Starting,,1.0,,,1.0
+401910234,NYK,1628969,Mikal Bridges,,,1.0,,,
+401910234,NYK,1628973,Jalen Brunson,Available,,1.0,,,
 401910234,NYK,203903,Jordan Clarkson,,,1.0,,,
-401910234,NYK,1642359,Pacome Dadiet,Starting,,1.0,,,1.0
+401910234,NYK,1642359,Pacome Dadiet,,,1.0,,,
 401910234,NYK,1642885,Mohamed Diawara,Out,Injury/Illness-LeftCalfStrain,0.0,Diawara (calf) has been ruled out for Wednesday's game against the Jazz.,,
 401910234,NYK,203083,Andre Drummond,,,1.0,,,
-401910234,NYK,1628404,Josh Hart,Starting,,1.0,,,1.0
+401910234,NYK,1628404,Josh Hart,,,1.0,,,
 401910234,NYK,1642261,Dalton Knecht,,,1.0,,,
 401910234,NYK,1642278,Tyler Kolek,,,1.0,,,
 401910234,NYK,1630540,Miles McBride,Out,Injury/Illness-LeftAthleticPubalgia,0.0,"McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",,
 401910234,NYK,904838721,Tyler Nickel,Day-To-Day,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",0.7,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",,
 401910234,NYK,1629013,Landry Shamet,Out,,0.0,Shamet (calf) has been ruled out for Thursday's game at Phoenix.,,
-401910234,NYK,1626157,Karl-Anthony Towns,Starting,,1.0,,,1.0
+401910234,NYK,1626157,Karl-Anthony Towns,,,1.0,,,
 401910234,NYK,1630164,James Wiseman,,,1.0,,,

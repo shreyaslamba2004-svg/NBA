@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NYK @ PHX,Jalen Brunson 26+ pts + Karl-Anthony Towns 30+ pra,2,0.4835,0.4191,2.39,2.51,2.42,0.0125,1.021,2.10-2.50
-NYK @ PHX,Jalen Brunson 26+ pts + Josh Hart 10+ pa,2,0.5232,0.4496,2.22,2.34,2.25,0.0109,1.016,2.10-2.50
-NYK @ PHX,Jalen Brunson 26+ pts + Josh Hart 1+ 3pm,2,0.4816,0.4103,2.44,2.56,2.46,0.0096,1.012,2.10-2.50
-NYK @ PHX,Jalen Brunson 26+ pts + Mikal Bridges 10+ pr,2,0.5574,0.4836,2.07,2.17,2.06,-0.004,1.005,1.85-2.10
-NYK @ PHX,NYK win + Pacome Dadiet 5+ pr,2,0.5448,0.4841,2.07,2.17,2.04,-0.0123,1.007,1.85-2.10
-NYK @ PHX,NYK win + Mikal Bridges 10+ pr,2,0.5512,0.5039,1.98,2.08,1.94,-0.0218,1.008,1.85-2.10
-NYK @ PHX,Luke Kennard 3pm under 1.5 + Pacome Dadiet 5+ pr,2,0.6757,0.5367,1.86,1.96,1.77,-0.0487,0.999,1.65-1.85
-NYK @ PHX,Luke Kennard 3pm under 1.5 + Miles Bridges 1+ 3pm,2,0.6447,0.5151,1.94,2.04,1.84,-0.0518,0.998,1.65-1.85
-NYK @ PHX,Luke Kennard 3pm under 1.5 + Oso Ighodaro 5+ pr,2,0.664,0.533,1.88,1.97,1.78,-0.0521,0.999,1.65-1.85
-NYK @ PHX,Oso Ighodaro 5+ pa + Jalen Brunson 4+ ast,2,0.6921,0.6114,1.64,1.72,1.5,-0.0829,1.004,1.50-1.65
-NYK @ PHX,Josh Hart 1+ 3pm + Oso Ighodaro 5+ pa,2,0.6496,0.5708,1.75,1.84,1.6,-0.0856,0.999,1.50-1.65
-NYK @ PHX,Josh Hart 1+ 3pm + Karl-Anthony Towns 30+ pra,2,0.6568,0.5846,1.71,1.8,1.56,-0.0882,1.001,1.50-1.65
+NYK @ PHX,Jalen Brunson 26+ pts + Josh Hart 10+ pa,2,0.5416,0.451,2.22,2.33,2.25,0.0159,1.009,2.10-2.50
+NYK @ PHX,Jalen Brunson 26+ pts + Miles Bridges 1+ 3pm,2,0.5432,0.457,2.19,2.3,2.21,0.0081,1.005,2.10-2.50
+NYK @ PHX,Jalen Brunson 26+ pts + Josh Hart 1+ 3pm,2,0.4911,0.4137,2.42,2.54,2.43,0.0056,1.003,2.10-2.50
+NYK @ PHX,Jalen Brunson 26+ pts + Josh Hart 4+ reb,2,0.5554,0.4767,2.1,2.2,2.1,0.0002,1.004,1.85-2.10
+NYK @ PHX,Jalen Brunson 26+ pts + Mikal Bridges 10+ pr,2,0.5757,0.4909,2.04,2.14,2.04,0.0,1.002,1.85-2.10
+NYK @ PHX,NYK win + Mikal Bridges 10+ pr,2,0.5526,0.508,1.97,2.07,1.92,-0.0245,1.007,1.85-2.10
+NYK @ PHX,Luke Kennard 3pm under 1.5 + Jalen Brunson 1+ 3pm,2,0.6364,0.513,1.95,2.05,1.85,-0.053,0.999,1.65-1.85
+NYK @ PHX,Luke Kennard 3pm under 1.5 + Josh Hart 4+ reb,2,0.6425,0.5211,1.92,2.02,1.82,-0.0539,1.0,1.65-1.85
+NYK @ PHX,Luke Kennard 3pm under 1.5 + Mikal Bridges 10+ pr,2,0.6654,0.536,1.87,1.96,1.76,-0.0549,0.996,1.65-1.85
+NYK @ PHX,Josh Hart 1+ 3pm + Karl-Anthony Towns 1+ 3pm,2,0.6377,0.5769,1.73,1.82,1.57,-0.0917,1.003,1.50-1.65
+NYK @ PHX,Josh Hart 1+ 3pm + Miles Bridges 15+ pa,2,0.6541,0.5958,1.68,1.76,1.52,-0.0958,1.001,1.50-1.65
+NYK @ PHX,Karl-Anthony Towns 1+ 3pm + Miles Bridges 15+ pa,2,0.6356,0.585,1.71,1.8,1.54,-0.0984,1.002,1.50-1.65
