@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 11:07 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 11:12 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -24,9 +24,9 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Jalen Brunson PR over 49.5 (50+) | NYK @ PHX | draftkings | 25.00 | 19.27 | 10.61 | 9.4% | 3.7% | 5.2% | +29.9% | +135.7% | 0.3% |
 | Jalen Brunson PRA over 49.5 (50+) | NYK @ PHX | draftkings | 11.40 | 8.84 | 4.91 | 20.4% | 8.2% | 11.3% | +28.9% | +132.1% | 0.7% |
 | Karl-Anthony Towns PA over 39.5 (40+) | NYK @ PHX | draftkings | 17.80 | 15.36 | 9.84 | 10.2% | 5.2% | 6.5% | +15.8% | +80.9% | 0.2% |
+| Quentin Grimes REB over 5.5 (6+) | LAL @ NOP | draftkings | 10.20 | 8.93 | 5.84 | 17.1% | 9.2% | 11.2% | +14.2% | +74.7% | 0.4% |
 | Jalen Brunson PRA over 44.5 (45+) | NYK @ PHX | draftkings | 5.54 | 4.85 | 3.17 | 31.5% | 16.9% | 20.6% | +14.2% | +74.7% | 0.8% |
 | Karl-Anthony Towns AST over 7.5 (8+) | NYK @ PHX | draftkings | 16.00 | 14.03 | 9.21 | 10.9% | 5.8% | 7.1% | +14.0% | +73.8% | 0.2% |
-| Quentin Grimes REB over 5.5 (6+) | LAL @ NOP | draftkings | 10.10 | 8.87 | 5.84 | 17.1% | 9.2% | 11.3% | +13.8% | +73.0% | 0.4% |
 | Quentin Grimes AST over 5.5 (6+) | LAL @ NOP | draftkings | 13.80 | 12.42 | 8.49 | 11.8% | 6.8% | 8.1% | +11.2% | +62.6% | 0.2% |
 | Austin Reaves PA over 44.5 (45+) | LAL @ NOP | draftkings | 15.00 | 13.66 | 9.52 | 10.5% | 6.2% | 7.3% | +9.9% | +57.5% | 0.2% |
 | Karl-Anthony Towns AST over 5.5 (6+) | NYK @ PHX | draftkings | 5.05 | 4.60 | 3.22 | 31.1% | 18.5% | 21.7% | +9.7% | +57.0% | 0.6% |
@@ -74,8 +74,8 @@ Out: Zion Williamson (NOP), Walker Kessler (LAL)
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Quentin Grimes AST over 2.5 (3+) | LAL @ NOP | draftkings | 2.13 | 2.10 | 1.71 | 58.4% | 44.0% | 47.7% | +1.5% | +24.3% | 0.3% |
-| Quentin Grimes PA over 13.5 (14+) | LAL @ NOP | draftkings | 1.85 | 1.85 | 1.56 | 64.3% | 50.4% | 53.9% | +0.1% | +19.2% | 0.0% |
+| Quentin Grimes AST over 2.5 (3+) | LAL @ NOP | draftkings | 2.12 | 2.09 | 1.71 | 58.4% | 44.1% | 47.7% | +1.2% | +23.8% | 0.3% |
+| Quentin Grimes PA over 13.5 (14+) | LAL @ NOP | draftkings | 1.86 | 1.86 | 1.56 | 64.3% | 50.3% | 53.9% | +0.3% | +19.7% | 0.1% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
@@ -195,7 +195,7 @@ Out: Zion Williamson (NOP), Walker Kessler (LAL)
 | Bronny James (LAL) | 52% | 6.0<br><sub>-,9,6,-,2</sub> | 1.9<br><sub>-,0,7,-,0</sub> |  | 0.5<br><sub>-,0,1,-,0</sub> |  | 0.3<br><sub>-,0,0,-,0</sub> |  | 0.1<br><sub>-,0,1,-,0</sub> |  | 0.2 | 0.1 | 0.3 | 2.6 |
 | Jeremiah Fears (NOP) | 99% | 33.4<br><sub>36,39,32,29,30</sub> | 18.0<br><sub>16,24,15,14,8</sub> | 16.5 · –<br><sub>o 50% · u 50%</sub> | 4.2<br><sub>3,5,5,4,3</sub> | 4.5<br><sub>o 41% · u 59%</sub> | 5.6<br><sub>5,6,4,6,3</sub> | 5.5<br><sub>o 43% · u 57%</sub> | 1.3<br><sub>0,2,0,0,0</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 1.4 | 0.5 | 3.0 | 27.8 |
 | Jalen Green (NOP) | 99% | 30.9<br><sub>34,35,19,27,28</sub> | 17.8<br><sub>16,19,11,14,19</sub> | 16.5 · –<br><sub>o 50% · u 50%</sub> | 3.5<br><sub>4,0,1,1,2</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 3.4<br><sub>5,1,0,1,1</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 1.9<br><sub>2,2,1,1,2</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.1 | 0.3 | 2.4 | 24.7 |
-| Saddiq Bey (NOP) | 100% | 29.3<br><sub>26,31,25,23,-</sub> | 16.0<br><sub>13,16,17,16,-</sub> | 14.5 · – | 4.6<br><sub>4,6,8,3,-</sub> | 3.5 | 2.2<br><sub>1,2,2,2,-</sub> | 2.5 | 2.1<br><sub>3,2,2,2,-</sub> | 1.5 | 1.1 | 0.2 | 1.1 | 22.8 |
+| Saddiq Bey (NOP) | 100% | 29.3<br><sub>26,31,25,23,-</sub> | 16.0<br><sub>13,16,17,16,-</sub> | 14.5 · – | 4.6<br><sub>4,6,8,3,-</sub> | 3.5 | 2.2<br><sub>1,2,2,2,-</sub> | 2.5 | 2.1<br><sub>3,2,2,2,-</sub> | 2.5 | 1.1 | 0.2 | 1.1 | 22.8 |
 | Bryce McGowens (NOP) | 91% | 26.0<br><sub>14,23,18,7,27</sub> | 9.5<br><sub>2,9,0,0,2</sub> |  | 2.9<br><sub>3,1,2,0,3</sub> |  | 1.7<br><sub>1,1,0,0,1</sub> |  | 1.0<br><sub>0,0,0,0,0</sub> |  | 1.2 | 0.3 | 1.0 | 14.0 |
 | Derik Queen (NOP) | 99% | 25.5<br><sub>16,25,15,20,21</sub> | 12.3<br><sub>2,7,8,6,15</sub> |  | 7.8<br><sub>4,6,5,9,10</sub> |  | 3.0<br><sub>3,3,2,5,6</sub> |  | 0.4<br><sub>0,1,0,0,0</sub> |  | 1.2 | 1.1 | 2.5 | 23.2 |
 | Bennedict Mathurin (NOP) | 88% | 23.6<br><sub>-,-,-,10,25</sub> | 11.2<br><sub>-,-,-,6,20</sub> |  | 3.5<br><sub>-,-,-,1,3</sub> |  | 1.8<br><sub>-,-,-,1,1</sub> |  | 0.9<br><sub>-,-,-,1,2</sub> |  | 0.6 | 0.2 | 1.5 | 16.6 |
