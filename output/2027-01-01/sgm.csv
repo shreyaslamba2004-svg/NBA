@@ -44,9 +44,9 @@ PHI @ MIL,Brayden Burries reb under 6.5 + PHI win,2,0.4857,0.4611,2.17,2.28,2.05
 PHI @ MIL,Joel Embiid 12+ ra + AJ Green 5+ pa,2,0.5817,0.501,2.0,2.1,1.85,-0.0734,1.004,1.65-1.85
 PHI @ MIL,Tyrese Maxey 5+ ast + AJ Green 5+ pa,2,0.6103,0.5274,1.9,1.99,1.75,-0.076,1.001,1.65-1.85
 PHI @ MIL,Tyrese Maxey 5+ ast + Kel'el Ware 6+ reb,2,0.5944,0.5205,1.92,2.02,1.77,-0.0804,1.001,1.65-1.85
-PHI @ MIL,LeBron James 1+ 3pm + Jaylen Brown 1+ 3pm,2,0.6608,0.5982,1.67,1.76,1.52,-0.0937,1.001,1.50-1.65
+PHI @ MIL,LeBron James 1+ 3pm + Jaylen Brown 1+ 3pm,2,0.6608,0.5976,1.67,1.76,1.52,-0.0934,1.001,1.50-1.65
 PHI @ MIL,PHI win + LeBron James 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5975,0.5771,1.73,1.82,1.53,-0.1182,1.011,1.50-1.65
-PHI @ MIL,PHI win + Jaylen Brown 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5709,0.5641,1.77,1.86,1.55,-0.1229,1.014,1.50-1.65
+PHI @ MIL,PHI win + Jaylen Brown 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5709,0.5635,1.77,1.86,1.56,-0.1226,1.014,1.50-1.65
 DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4614,2.17,2.28,2.23,0.0277,1.033,2.10-2.50
 DAL @ HOU,Jabari Smith Jr. 2+ ast + HOU win,2,0.3867,0.4315,2.32,2.43,2.29,-0.0104,1.022,2.10-2.50
 DAL @ HOU,Morez Johnson Jr. 3+ ast + Max Christie 10+ pr,2,0.5228,0.4026,2.48,2.61,2.46,-0.0105,1.021,2.10-2.50
@@ -59,15 +59,15 @@ DAL @ HOU,Zaccharie Risacher 10+ pa + Morez Johnson Jr. 15+ pr,2,0.7109,0.6159,1
 DAL @ HOU,Zaccharie Risacher 10+ pa + Santi Aldama 10+ pts,2,0.7099,0.618,1.62,1.7,1.5,-0.0717,1.011,1.50-1.65
 DAL @ HOU,HOU win + Max Christie 10+ pr + Jabari Smith Jr. 15+ pr,3,0.4745,0.5233,1.91,2.01,1.76,-0.0793,1.016,1.65-1.85
 DAL @ HOU,Max Christie 10+ pr + Morez Johnson Jr. 10+ pa + Zaccharie Risacher 10+ pa,3,0.6552,0.5103,1.96,2.06,1.8,-0.0798,1.029,1.65-1.85
-BOS @ UTA,Cam Thomas pts under 12.5 + BOS win,2,0.5264,0.4189,2.39,2.51,2.45,0.0257,1.038,2.10-2.50
-BOS @ UTA,Cam Thomas pa under 15.5 + BOS win,2,0.5139,0.4185,2.39,2.51,2.42,0.0134,1.036,2.10-2.50
-BOS @ UTA,Cam Thomas pra under 17.5 + BOS win,2,0.5,0.4056,2.47,2.59,2.5,0.0128,1.033,2.10-2.50
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6372,0.4816,2.08,2.18,2.02,-0.0283,0.998,1.85-2.10
+BOS @ UTA,Cam Thomas pts under 12.5 + BOS win,2,0.5264,0.4211,2.37,2.49,2.43,0.0233,1.038,2.10-2.50
+BOS @ UTA,Cam Thomas pra under 17.5 + BOS win,2,0.5,0.4068,2.46,2.58,2.49,0.0116,1.033,2.10-2.50
+BOS @ UTA,BOS win + Cam Thomas pa under 15.5,2,0.5139,0.4217,2.37,2.49,2.4,0.0101,1.036,2.10-2.50
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6372,0.4796,2.09,2.19,2.03,-0.0267,0.998,1.85-2.10
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Keyonte George 1+ 3pm,2,0.6315,0.4902,2.04,2.14,1.97,-0.0363,1.0,1.85-2.10
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Lauri Markkanen 10+ pts,2,0.6495,0.5061,1.98,2.07,1.9,-0.0368,1.001,1.85-2.10
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr,2,0.7187,0.6287,1.59,1.67,1.5,-0.0553,0.994,1.50-1.65
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pa,2,0.6503,0.5579,1.79,1.88,1.69,-0.0557,0.986,1.65-1.85
-BOS @ UTA,BOS win + Neemias Queta 15+ pr,2,0.6617,0.6133,1.63,1.71,1.53,-0.0587,1.011,1.50-1.65
-BOS @ UTA,Jaren Jackson Jr. 6+ ra + Lauri Markkanen 10+ pts,2,0.616,0.5231,1.91,2.01,1.78,-0.0675,1.002,1.65-1.85
-BOS @ UTA,Brice Sensabaugh ra under 6.5 + Lauri Markkanen 10+ pts,2,0.6107,0.5135,1.95,2.04,1.81,-0.0687,0.998,1.65-1.85
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr + Neemias Queta 15+ pra,3,0.6541,0.5565,1.8,1.89,1.61,-0.1014,1.001,1.50-1.65
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Lauri Markkanen 10+ pts,2,0.6495,0.5095,1.96,2.06,1.89,-0.0391,1.001,1.85-2.10
+BOS @ UTA,BOS win + Jaren Jackson Jr. 15+ pra,2,0.6192,0.5168,1.94,2.03,1.85,-0.0444,0.986,1.65-1.85
+BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pa,2,0.6503,0.5549,1.8,1.89,1.71,-0.0536,0.986,1.65-1.85
+BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr,2,0.7187,0.6261,1.6,1.68,1.51,-0.0538,0.994,1.50-1.65
+BOS @ UTA,Jaren Jackson Jr. 6+ ra + Lauri Markkanen 10+ pts,2,0.616,0.5265,1.9,1.99,1.77,-0.0697,1.002,1.65-1.85
+BOS @ UTA,BOS win + Lauri Markkanen 20+ pr,2,0.6243,0.567,1.76,1.85,1.63,-0.0771,0.984,1.50-1.65
+BOS @ UTA,BOS win + Lauri Markkanen 15+ pa,2,0.6464,0.5888,1.7,1.78,1.57,-0.0785,0.984,1.50-1.65
