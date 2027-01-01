@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-SAS @ WAS,Tobias Harris 12+ pts + SAS win,2,0.4809,0.4361,2.29,2.41,2.48,0.0833,1.027,2.10-2.50
-SAS @ WAS,Tobias Harris 12+ pts + Alex Sarr 10+ pa,2,0.5483,0.4298,2.33,2.44,2.43,0.0464,1.001,2.10-2.50
-SAS @ WAS,Tobias Harris 12+ pts + Alex Sarr 15+ pr,2,0.5323,0.4196,2.38,2.5,2.49,0.0454,1.003,2.10-2.50
-SAS @ WAS,Trae Young 8+ ast + AJ Dybantsa 20+ pra,2,0.6695,0.49,2.04,2.14,2.04,0.0001,1.009,1.85-2.10
-SAS @ WAS,Luke Kornet 4+ reb + SAS win,2,0.5798,0.4891,2.04,2.15,2.04,-0.0027,1.0,1.85-2.10
-SAS @ WAS,Trae Young 8+ ast + Alex Sarr 15+ pra,2,0.6685,0.4871,2.05,2.16,2.05,-0.0028,1.004,1.85-2.10
-SAS @ WAS,SAS win + Tobias Harris 10+ pa,2,0.6586,0.6231,1.6,1.69,1.54,-0.0387,1.012,1.50-1.65
-SAS @ WAS,SAS win + Tobias Harris 15+ pra,2,0.661,0.6318,1.58,1.66,1.51,-0.046,1.008,1.50-1.65
-SAS @ WAS,AJ Dybantsa 20+ pr + Alex Sarr 10+ pa,2,0.7726,0.6264,1.6,1.68,1.51,-0.0528,1.003,1.50-1.65
-SAS @ WAS,AJ Dybantsa 20+ pr + Tobias Harris 10+ pa,2,0.7045,0.5724,1.75,1.83,1.65,-0.0538,1.003,1.65-1.85
-SAS @ WAS,SAS win + Alex Sarr 10+ pa + Tobias Harris 10+ pa,3,0.5976,0.5108,1.96,2.06,1.81,-0.0732,1.006,1.65-1.85
-SAS @ WAS,Trae Young 6+ ast + AJ Dybantsa 20+ pr + Alex Sarr 15+ pra,3,0.7033,0.5149,1.94,2.04,1.8,-0.0737,1.011,1.65-1.85
+SAS @ WAS,Tobias Harris 12+ pts + SAS win,2,0.4779,0.4372,2.29,2.4,2.48,0.0859,1.033,2.10-2.50
+SAS @ WAS,Tobias Harris 12+ pts + Bub Carrington 5+ pr,2,0.5785,0.455,2.2,2.31,2.3,0.0442,1.001,2.10-2.50
+SAS @ WAS,Tobias Harris 12+ pts + Bub Carrington 5+ pa,2,0.5775,0.4573,2.19,2.3,2.28,0.0414,1.001,2.10-2.50
+SAS @ WAS,Trae Young 11+ ra + Bub Carrington 5+ pa,2,0.6825,0.4804,2.08,2.19,2.1,0.0088,1.001,1.85-2.10
+SAS @ WAS,Trae Young 26+ pa + Bub Carrington 5+ pa,2,0.6595,0.4776,2.09,2.2,2.09,-0.0013,1.003,1.85-2.10
+SAS @ WAS,Alex Sarr 22+ pra + Bub Carrington 5+ pa,2,0.6484,0.4738,2.11,2.22,2.1,-0.005,1.004,1.85-2.10
+SAS @ WAS,Alex Sarr 15+ pr + Trae Young 15+ pr,2,0.7724,0.6142,1.63,1.71,1.56,-0.0431,1.006,1.50-1.65
+SAS @ WAS,Alex Sarr 15+ pr + Trae Young 6+ ast,2,0.7716,0.6129,1.63,1.71,1.56,-0.0458,1.003,1.50-1.65
+SAS @ WAS,Alex Sarr 15+ pr + AJ Dybantsa 20+ pr,2,0.7355,0.589,1.7,1.78,1.62,-0.0478,1.004,1.50-1.65
+SAS @ WAS,Alex Sarr 15+ pr + Bub Carrington 5+ pr + Trae Young 15+ pr,3,0.7549,0.5394,1.85,1.95,1.73,-0.0681,1.007,1.65-1.85
+SAS @ WAS,Alex Sarr 15+ pr + Trae Young 15+ pr + Bub Carrington 5+ pa,3,0.754,0.5426,1.84,1.94,1.71,-0.0701,1.008,1.65-1.85
+SAS @ WAS,Alex Sarr 10+ pa + Bub Carrington 5+ pr + Trae Young 15+ pr,3,0.78,0.5572,1.79,1.88,1.67,-0.0705,1.005,1.65-1.85
 ORL @ DET,Paul Reed 15+ pr + Kevin Huerter 10+ pa,2,0.4722,0.3845,2.6,2.73,2.49,-0.0414,1.012,2.10-2.50
 ORL @ DET,Wendell Carter Jr. 9+ ra + Kevin Huerter 10+ pr,2,0.4936,0.3922,2.55,2.68,2.44,-0.0419,1.004,2.10-2.50
 ORL @ DET,Kevin Porter Jr. 6+ ra + Kevin Huerter 10+ pr,2,0.5125,0.4083,2.45,2.57,2.34,-0.0425,1.005,2.10-2.50
