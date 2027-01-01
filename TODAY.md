@@ -1,6 +1,6 @@
 # NBA model · Fri 01 Jan 2027 (US date)
 
-Updated **Sat 02 Jan, 07:43 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 02 Jan, 07:48 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -33,13 +33,12 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Joel Embiid AST over 7.5 (8+) | PHI @ MIL | draftkings | 16.80 | 13.95 | 8.45 | 11.8% | 5.6% | 7.2% | +20.4% | +98.9% | 0.3% |
 | Kevin Durant AST over 7.5 (8+) | DAL @ HOU | draftkings | 18.20 | 15.27 | 9.38 | 10.7% | 5.1% | 6.6% | +19.2% | +94.0% | 0.3% |
 | AJ Dybantsa PA over 39.5 (40+) | SAS @ WAS | draftkings | 26.00 | 22.08 | 13.79 | 7.2% | 3.6% | 4.5% | +17.8% | +88.5% | 0.2% |
-| Kevin Durant PA over 39.5 (40+) | DAL @ HOU | draftkings | 19.40 | 16.58 | 10.46 | 9.6% | 4.8% | 6.0% | +17.0% | +85.4% | 0.2% |
 | Trae Young PTS over 34.5 (35+) | SAS @ WAS | draftkings | 23.00 | 20.04 | 13.02 | 7.7% | 4.1% | 5.0% | +14.8% | +76.7% | 0.2% |
 | Victor Wembanyama REB over 17.5 (18+) | SAS @ WAS | draftkings | 10.30 | 8.98 | 5.85 | 17.1% | 9.1% | 11.1% | +14.6% | +76.1% | 0.4% |
 | Victor Wembanyama REB over 19.5 (20+) | SAS @ WAS | draftkings | 19.20 | 16.84 | 11.05 | 9.0% | 4.9% | 5.9% | +14.0% | +73.7% | 0.2% |
 | Kevin Durant AST over 5.5 (6+) | DAL @ HOU | draftkings | 5.63 | 4.95 | 3.25 | 30.7% | 16.6% | 20.2% | +13.8% | +73.0% | 0.8% |
-| Joel Embiid AST over 5.5 (6+) | PHI @ MIL | draftkings | 5.39 | 4.76 | 3.16 | 31.7% | 17.3% | 21.0% | +13.3% | +70.8% | 0.8% |
 | Jaren Jackson Jr. PRA over 29.5 (30+) | BOS @ UTA | draftkings | 9.80 | 8.65 | 5.74 | 17.4% | 9.5% | 11.6% | +13.3% | +70.8% | 0.4% |
+| Joel Embiid AST over 5.5 (6+) | PHI @ MIL | draftkings | 5.39 | 4.76 | 3.16 | 31.7% | 17.3% | 21.0% | +13.3% | +70.8% | 0.8% |
 | Jaren Jackson Jr. PTS over 24.5 (25+) | BOS @ UTA | draftkings | 18.40 | 16.26 | 10.81 | 9.2% | 5.1% | 6.2% | +13.1% | +70.3% | 0.2% |
 | Jaren Jackson Jr. PA over 24.5 (25+) | BOS @ UTA | draftkings | 11.60 | 10.28 | 6.85 | 14.6% | 8.1% | 9.7% | +12.9% | +69.4% | 0.3% |
 | Trae Young PTS over 29.5 (30+) | SAS @ WAS | draftkings | 10.30 | 9.17 | 6.15 | 16.3% | 9.1% | 10.9% | +12.4% | +67.5% | 0.3% |
@@ -49,6 +48,7 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Alperen Sengun AST over 11.5 (12+) | DAL @ HOU | draftkings | 14.20 | 12.77 | 8.72 | 11.5% | 6.6% | 7.8% | +11.2% | +62.8% | 0.2% |
 | Jaren Jackson Jr. PRA over 34.5 (35+) | BOS @ UTA | draftkings | 19.80 | 17.99 | 12.48 | 8.0% | 4.7% | 5.6% | +10.2% | +58.6% | 0.1% |
 | Jaren Jackson Jr. PTS over 19.5 (20+) | BOS @ UTA | draftkings | 7.10 | 6.45 | 4.48 | 22.3% | 13.2% | 15.5% | +10.1% | +58.5% | 0.4% |
+| Kevin Durant PTS over 34.5 (35+) | DAL @ HOU | draftkings | 17.60 | 15.97 | 11.11 | 9.0% | 5.3% | 6.3% | +10.1% | +58.5% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -86,7 +86,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| SAS @ WAS | Sat 02 Jan 09:00 | 116.1–103.2 | SAS 82% | 1.22 / 5.56 | WAS +12.5 | 219.5 | WAS +12.5 covers 49%; o216.5 56% |
+| SAS @ WAS | Sat 02 Jan 09:00 | 116.1–103.2 | SAS 82% | 1.22 / 5.56 | WAS +12.5 | 219.5 | WAS +11.5 covers 46%; o216.5 56% |
 | ORL @ DET | Sat 02 Jan 11:30 | 106.5–113.4 | ORL 31% | 3.21 / 1.45 | DET -6.5 | 219.5 | DET -6.5 covers 51%; o213.5 63% |
 | LAC @ TOR | Sat 02 Jan 11:30 | 104.4–110.7 | LAC 33% | 3.07 / 1.48 | TOR -6.5 | 214.5 | TOR -9.5 covers 41%; o217.5 44% |
 | PHI @ MIL | Sat 02 Jan 12:00 | 115.7–104.6 | PHI 78% | 1.28 / 4.61 | MIL +11.5 | 220.5 | MIL +12.5 covers 54%; o229.5 31% |
@@ -107,10 +107,10 @@ Out: Justin Champagnie (WAS), Kyshawn George (WAS), Anthony Gill (WAS), Draymond
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 116.1–103.2 | SAS 82% | 1.22 / 5.56 | WAS +12.5 | 219.5 | WAS +12.5 covers 49%; o216.5 56% |
-| Expected (weighted by chance each plays) | 115.5–103.9 | SAS 79% | 1.27 / 4.75 | WAS +11.5 | 219.5 | WAS +12.5 covers 53%; o216.5 56% |
-| if Alex Sarr plays | 115.2–104.3 | SAS 78% | 1.28 / 4.55 | WAS +10.5 | 219.5 | WAS +12.5 covers 55%; o216.5 56% |
-| if Will Riley plays | 115.6–103.7 | SAS 80% | 1.25 / 5.06 | WAS +11.5 | 219.5 | WAS +12.5 covers 52%; o216.5 56% |
+| Confirmed players only | 116.1–103.2 | SAS 82% | 1.22 / 5.56 | WAS +12.5 | 219.5 | WAS +11.5 covers 46%; o216.5 56% |
+| Expected (weighted by chance each plays) | 115.5–103.9 | SAS 79% | 1.27 / 4.75 | WAS +11.5 | 219.5 | WAS +11.5 covers 50%; o216.5 56% |
+| if Alex Sarr plays | 115.2–104.3 | SAS 78% | 1.28 / 4.55 | WAS +10.5 | 219.5 | WAS +11.5 covers 52%; o216.5 56% |
+| if Will Riley plays | 115.6–103.7 | SAS 80% | 1.25 / 5.06 | WAS +11.5 | 219.5 | WAS +11.5 covers 49%; o216.5 56% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -585,7 +585,7 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Amen Thompson | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.3<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.5<br><sub>8,4,10,8,7</sub> | 6.5<br><sub>o 57% · u 43%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.1 | 29.4 |
+| Amen Thompson | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.3<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.5<br><sub>8,4,10,8,7</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.1 | 29.4 |
 | Kevin Durant | 99% | 36.8<br><sub>35,30,36,33,-</sub> | 22.9<br><sub>21,26,18,16,-</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 4.8<br><sub>1,6,4,3,-</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 4.6<br><sub>2,3,3,5,-</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.9<br><sub>1,3,0,0,-</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.8 | 3.1 | 32.4 |
 | Alperen Sengun | 93% | 36.5<br><sub>36,32,40,38,34</sub> | 22.4<br><sub>26,27,36,28,17</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.8<br><sub>10,11,18,8,10</sub> | 8.5<br><sub>o 55% · u 45%</sub> | 7.7<br><sub>7,7,4,6,9</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>2,1,1,1,0</sub> |  | 1.3 | 0.8 | 3.4 | 39.9 |
 | Jabari Smith Jr. | 99% | 34.9<br><sub>12,-,29,33,38</sub> | 16.1<br><sub>6,-,13,13,28</sub> | 13.5 · –<br><sub>o 51% · u 49%</sub> | 6.5<br><sub>4,-,3,5,2</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 2.1<br><sub>1,-,1,0,3</sub> |  | 2.3<br><sub>0,-,2,3,4</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.9 | 1.2 | 24.7 |
@@ -617,7 +617,7 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 | Marcus Sasser (DAL) | 52% | 18.0<br><sub>2,-,2,-,-</sub> | 7.8<br><sub>0,-,0,-,-</sub> |  | 1.4<br><sub>0,-,0,-,-</sub> |  | 2.0<br><sub>0,-,0,-,-</sub> |  | 1.1<br><sub>0,-,0,-,-</sub> |  | 0.6 | 0.1 | 1.1 | 11.3 |
 | Moussa Cisse (DAL) | 64% | 14.6<br><sub>10,5,4,2,-</sub> | 4.3<br><sub>3,0,0,0,-</sub> |  | 5.2<br><sub>6,5,0,0,-</sub> |  | 0.4<br><sub>1,0,0,0,-</sub> |  | 0.0<br><sub>0,0,0,0,-</sub> |  | 0.5 | 0.9 | 0.8 | 9.9 |
 | Tarik Biberovic (DAL) | 30% | 8.5<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 5.9 |
-| Amen Thompson (HOU) | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.4<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.6<br><sub>8,4,10,8,7</sub> | 6.5<br><sub>o 57% · u 43%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.1 | 29.5 |
+| Amen Thompson (HOU) | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.4<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.6<br><sub>8,4,10,8,7</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.1 | 29.5 |
 | Kevin Durant (HOU) | 99% | 36.9<br><sub>35,30,36,33,-</sub> | 22.9<br><sub>21,26,18,16,-</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 4.8<br><sub>1,6,4,3,-</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>2,3,3,5,-</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.9<br><sub>1,3,0,0,-</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.8 | 3.1 | 32.4 |
 | Alperen Sengun (HOU) | 93% | 36.5<br><sub>36,32,40,38,34</sub> | 22.3<br><sub>26,27,36,28,17</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.8<br><sub>10,11,18,8,10</sub> | 8.5<br><sub>o 55% · u 45%</sub> | 7.6<br><sub>7,7,4,6,9</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>2,1,1,1,0</sub> |  | 1.3 | 0.9 | 3.4 | 39.7 |
 | Jabari Smith Jr. (HOU) | 99% | 34.8<br><sub>12,-,29,33,38</sub> | 16.0<br><sub>6,-,13,13,28</sub> | 13.5 · –<br><sub>o 51% · u 49%</sub> | 6.5<br><sub>4,-,3,5,2</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 2.0<br><sub>1,-,1,0,3</sub> |  | 2.2<br><sub>0,-,2,3,4</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.9 | 1.2 | 24.6 |
@@ -649,7 +649,7 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 | Marcus Sasser (DAL) | 52% | 18.0<br><sub>2,-,2,-,-</sub> | 7.6<br><sub>0,-,0,-,-</sub> |  | 1.4<br><sub>0,-,0,-,-</sub> |  | 2.0<br><sub>0,-,0,-,-</sub> |  | 1.1<br><sub>0,-,0,-,-</sub> |  | 0.6 | 0.1 | 1.1 | 11.0 |
 | Moussa Cisse (DAL) | 64% | 14.1<br><sub>10,5,4,2,-</sub> | 4.1<br><sub>3,0,0,0,-</sub> |  | 5.1<br><sub>6,5,0,0,-</sub> |  | 0.4<br><sub>1,0,0,0,-</sub> |  | 0.0<br><sub>0,0,0,0,-</sub> |  | 0.5 | 0.9 | 0.8 | 9.6 |
 | Tarik Biberovic (DAL) | 30% | 8.7<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.2 | 0.4 | 6.0 |
-| Amen Thompson (HOU) | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.3<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.6<br><sub>8,4,10,8,7</sub> | 6.5<br><sub>o 57% · u 43%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.1 | 29.5 |
+| Amen Thompson (HOU) | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.3<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.6<br><sub>8,4,10,8,7</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.1 | 29.5 |
 | Kevin Durant (HOU) | 99% | 36.8<br><sub>35,30,36,33,-</sub> | 22.7<br><sub>21,26,18,16,-</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 4.8<br><sub>1,6,4,3,-</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>2,3,3,5,-</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.9<br><sub>1,3,0,0,-</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.8 | 3.1 | 32.2 |
 | Alperen Sengun (HOU) | 93% | 36.5<br><sub>36,32,40,38,34</sub> | 22.2<br><sub>26,27,36,28,17</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.8<br><sub>10,11,18,8,10</sub> | 8.5<br><sub>o 55% · u 45%</sub> | 7.7<br><sub>7,7,4,6,9</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>2,1,1,1,0</sub> |  | 1.3 | 0.8 | 3.4 | 39.6 |
 | Jabari Smith Jr. (HOU) | 99% | 34.9<br><sub>12,-,29,33,38</sub> | 16.1<br><sub>6,-,13,13,28</sub> | 13.5 · –<br><sub>o 51% · u 49%</sub> | 6.5<br><sub>4,-,3,5,2</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 2.0<br><sub>1,-,1,0,3</sub> |  | 2.3<br><sub>0,-,2,3,4</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.9 | 1.2 | 24.6 |
@@ -682,7 +682,7 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 | Tarik Biberovic (DAL) | 30% | 8.6<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.2 | 0.2 | 0.4 | 5.9 |
 | Kevin Durant (HOU) | 99% | 35.5<br><sub>35,30,36,33,-</sub> | 21.4<br><sub>21,26,18,16,-</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 4.7<br><sub>1,6,4,3,-</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 4.4<br><sub>2,3,3,5,-</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.8<br><sub>1,3,0,0,-</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.8 | 2.8 | 30.5 |
 | Alperen Sengun (HOU) | 93% | 35.5<br><sub>36,32,40,38,34</sub> | 21.5<br><sub>26,27,36,28,17</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.5<br><sub>10,11,18,8,10</sub> | 8.5<br><sub>o 55% · u 45%</sub> | 7.5<br><sub>7,7,4,6,9</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>2,1,1,1,0</sub> |  | 1.2 | 0.8 | 3.2 | 38.6 |
-| Amen Thompson (HOU) | 98% | 35.3<br><sub>31,30,32,37,38</sub> | 16.2<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.1<br><sub>8,4,10,8,7</sub> | 6.5<br><sub>o 57% · u 43%</sub> | 4.3<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.0 | 27.5 |
+| Amen Thompson (HOU) | 98% | 35.3<br><sub>31,30,32,37,38</sub> | 16.2<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.1<br><sub>8,4,10,8,7</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 4.3<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.7<br><sub>1,2,0,0,0</sub> |  | 1.4 | 0.6 | 2.0 | 27.5 |
 | Jabari Smith Jr. (HOU) | 99% | 32.7<br><sub>12,-,29,33,38</sub> | 14.4<br><sub>6,-,13,13,28</sub> | 13.5 · –<br><sub>o 51% · u 49%</sub> | 6.0<br><sub>4,-,3,5,2</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 1.9<br><sub>1,-,1,0,3</sub> |  | 2.0<br><sub>0,-,2,3,4</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.9 | 1.1 | 22.3 |
 | Fred VanVleet (HOU) | 91% | 31.5<br><sub>34,24,31,30,-</sub> | 12.1<br><sub>22,2,8,8,-</sub> | 10.5 · –<br><sub>o 50% · u 50%</sub> | 2.8<br><sub>3,3,0,2,-</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 5.6<br><sub>3,2,5,3,-</sub> | 4.5<br><sub>o 56% · u 44%</sub> | 2.2<br><sub>6,0,2,2,-</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.4 | 0.4 | 1.4 | 20.4 |
 | Tari Eason (HOU) | 100% | 24.1<br><sub>28,28,25,-,-</sub> | 9.9<br><sub>13,12,11,-,-</sub> | 8.5 · – | 5.2<br><sub>3,7,7,-,-</sub> | 5.5 | 1.6<br><sub>2,1,1,-,-</sub> |  | 1.1<br><sub>3,3,0,-,-</sub> | 1.5 | 1.2 | 0.9 | 1.3 | 16.7 |
@@ -713,7 +713,7 @@ Out: Kyrie Irving (DAL), Dereck Lively II (DAL), P.J. Washington (DAL)
 | Marcus Sasser (DAL) | 52% | 16.9<br><sub>2,-,2,-,-</sub> | 6.4<br><sub>0,-,0,-,-</sub> |  | 1.4<br><sub>0,-,0,-,-</sub> |  | 1.7<br><sub>0,-,0,-,-</sub> |  | 0.9<br><sub>0,-,0,-,-</sub> |  | 0.5 | 0.1 | 0.8 | 9.5 |
 | Moussa Cisse (DAL) | 64% | 13.9<br><sub>10,5,4,2,-</sub> | 3.5<br><sub>3,0,0,0,-</sub> |  | 5.0<br><sub>6,5,0,0,-</sub> |  | 0.4<br><sub>1,0,0,0,-</sub> |  | 0.0<br><sub>0,0,0,0,-</sub> |  | 0.5 | 0.9 | 0.6 | 8.9 |
 | Tarik Biberovic (DAL) | 30% | 8.6<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 5.9 |
-| Amen Thompson (HOU) | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.3<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.5<br><sub>8,4,10,8,7</sub> | 6.5<br><sub>o 57% · u 43%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.5 | 0.6 | 2.1 | 29.5 |
+| Amen Thompson (HOU) | 98% | 37.0<br><sub>31,30,32,37,38</sub> | 17.3<br><sub>4,20,11,15,15</sub> | 15.5 · –<br><sub>o 49% · u 51%</sub> | 7.5<br><sub>8,4,10,8,7</sub> | 7.5<br><sub>o 44% · u 56%</sub> | 4.6<br><sub>1,3,2,8,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>1,2,0,0,0</sub> |  | 1.5 | 0.6 | 2.1 | 29.5 |
 | Kevin Durant (HOU) | 99% | 36.9<br><sub>35,30,36,33,-</sub> | 22.8<br><sub>21,26,18,16,-</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 4.8<br><sub>1,6,4,3,-</sub> | 4.5<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>2,3,3,5,-</sub> | 3.5<br><sub>o 52% · u 48%</sub> | 1.9<br><sub>1,3,0,0,-</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.8 | 3.1 | 32.2 |
 | Alperen Sengun (HOU) | 93% | 36.5<br><sub>36,32,40,38,34</sub> | 22.1<br><sub>26,27,36,28,17</sub> | 21.5 · –<br><sub>o 50% · u 50%</sub> | 9.7<br><sub>10,11,18,8,10</sub> | 8.5<br><sub>o 55% · u 45%</sub> | 7.7<br><sub>7,7,4,6,9</sub> | 6.5<br><sub>o 54% · u 46%</sub> | 0.8<br><sub>2,1,1,1,0</sub> |  | 1.3 | 0.8 | 3.4 | 39.5 |
 | Jabari Smith Jr. (HOU) | 99% | 34.8<br><sub>12,-,29,33,38</sub> | 16.0<br><sub>6,-,13,13,28</sub> | 13.5 · –<br><sub>o 51% · u 49%</sub> | 6.5<br><sub>4,-,3,5,2</sub> | 5.5<br><sub>o 54% · u 46%</sub> | 2.1<br><sub>1,-,1,0,3</sub> |  | 2.2<br><sub>0,-,2,3,4</sub> | 1.5<br><sub>o 61% · u 39%</sub> | 0.7 | 0.9 | 1.2 | 24.6 |
