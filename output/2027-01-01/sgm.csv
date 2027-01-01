@@ -1,52 +1,52 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 ORL @ DET,Kevin Huerter 15+ pra + DET win,2,0.4539,0.4056,2.47,2.59,2.4,-0.0282,1.031,2.10-2.50
 ORL @ DET,Tristan da Silva 3pm under 2.5 + Kevin Huerter 10+ pra,2,0.5516,0.4256,2.35,2.47,2.26,-0.0368,0.998,2.10-2.50
-ORL @ DET,Tristan da Silva 3pm under 2.5 + Daniss Jenkins 10+ pts,2,0.5032,0.3938,2.54,2.67,2.44,-0.0383,1.002,2.10-2.50
+ORL @ DET,Nikola Vucevic 3pm under 1.5 + DET win,2,0.5021,0.4505,2.22,2.33,2.13,-0.0409,1.019,2.10-2.50
 ORL @ DET,Tristan da Silva 3pm under 2.5 + Kevin Huerter 5+ pr,2,0.5984,0.4689,2.13,2.24,2.04,-0.042,0.999,1.85-2.10
 ORL @ DET,Kevin Huerter 10+ pr + DET win,2,0.5396,0.4793,2.09,2.19,2.0,-0.0428,1.013,1.85-2.10
 ORL @ DET,Kevin Huerter 10+ pa + DET win,2,0.5505,0.4967,2.01,2.11,1.93,-0.0432,1.019,1.85-2.10
-ORL @ DET,DET win + Daniss Jenkins 10+ pts,2,0.577,0.5402,1.85,1.94,1.76,-0.0517,1.025,1.65-1.85
-ORL @ DET,DET win + Paul Reed 10+ pr,2,0.5983,0.5614,1.78,1.87,1.67,-0.0641,1.012,1.65-1.85
 ORL @ DET,DET win + Kevin Huerter 10+ pra,2,0.623,0.5751,1.74,1.83,1.63,-0.0644,1.005,1.50-1.65
+ORL @ DET,DET win + Paul Reed 10+ pr,2,0.5983,0.5625,1.78,1.87,1.66,-0.0649,1.012,1.65-1.85
 ORL @ DET,Nikola Vucevic 3pm under 1.5 + Kevin Huerter 10+ pra,2,0.6434,0.536,1.87,1.96,1.74,-0.066,1.0,1.65-1.85
+ORL @ DET,DET win + Duncan Robinson 10+ pa,2,0.6112,0.5828,1.72,1.8,1.6,-0.0673,1.015,1.50-1.65
+ORL @ DET,Paul Reed 1+ blk + Kevin Huerter 10+ pra,2,0.6222,0.5217,1.92,2.01,1.78,-0.0691,0.999,1.65-1.85
 ORL @ DET,DET win + Daniss Jenkins 1+ 3pm,2,0.6115,0.5783,1.73,1.82,1.61,-0.0715,1.007,1.50-1.65
-ORL @ DET,Nikola Vucevic 3pm under 1.5 + Kevin Huerter 5+ pr,2,0.6972,0.5898,1.7,1.78,1.57,-0.0721,0.999,1.50-1.65
-LAC @ TOR,Keaton Wagler pa under 18.5 + TOR win,2,0.5087,0.4233,2.36,2.48,2.43,0.0301,1.042,2.10-2.50
-LAC @ TOR,Keaton Wagler pts under 15.5 + TOR win,2,0.521,0.4315,2.32,2.43,2.38,0.0286,1.038,2.10-2.50
-LAC @ TOR,Keaton Wagler pr under 19.5 + TOR win,2,0.5171,0.4275,2.34,2.46,2.39,0.0232,1.032,2.10-2.50
-LAC @ TOR,Keaton Wagler pr under 19.5 + Brook Lopez 5+ pa,2,0.6496,0.4967,2.01,2.11,1.95,-0.0293,1.001,1.85-2.10
-LAC @ TOR,Keaton Wagler pts under 15.5 + Brook Lopez 5+ pa,2,0.6502,0.498,2.01,2.11,1.95,-0.0306,1.0,1.85-2.10
-LAC @ TOR,Keaton Wagler pa under 18.5 + Brook Lopez 5+ pa,2,0.6319,0.4863,2.06,2.16,1.99,-0.0336,0.999,1.85-2.10
-LAC @ TOR,TOR win + Ja'Kobe Walter 10+ pa,2,0.6223,0.6202,1.61,1.69,1.51,-0.0638,1.018,1.50-1.65
-LAC @ TOR,TOR win + Brook Lopez 1+ 3pm,2,0.6124,0.5697,1.76,1.84,1.64,-0.0642,0.992,1.50-1.65
-LAC @ TOR,TOR win + RJ Barrett 4+ reb,2,0.6371,0.6104,1.64,1.72,1.53,-0.0686,0.998,1.50-1.65
-LAC @ TOR,TOR win + RJ Barrett 4+ reb + Ja'Kobe Walter 10+ pa,3,0.5317,0.4981,2.01,2.11,1.8,-0.1038,1.02,1.65-1.85
-LAC @ TOR,TOR win + Ja'Kobe Walter 10+ pa + RJ Barrett 1+ 3pm,3,0.526,0.513,1.95,2.05,1.74,-0.1082,1.03,1.65-1.85
-LAC @ TOR,TOR win + Brook Lopez 1+ 3pm + Ja'Kobe Walter 1+ 3pm,3,0.5582,0.5097,1.96,2.06,1.74,-0.1147,0.998,1.65-1.85
-PHI @ MIL,AJ Green 3pm under 2.5 + PHI win,2,0.5327,0.4356,2.3,2.41,2.37,0.0317,1.026,2.10-2.50
-PHI @ MIL,Kel'el Ware pts under 16.5 + PHI win,2,0.4936,0.4503,2.22,2.33,2.22,-0.0021,1.042,2.10-2.50
-PHI @ MIL,Joel Embiid 4+ ast + PHI win,2,0.5094,0.4409,2.27,2.38,2.26,-0.0026,1.016,2.10-2.50
-PHI @ MIL,AJ Green 3pm under 2.5 + Kel'el Ware 6+ reb,2,0.6065,0.4634,2.16,2.27,2.09,-0.0317,0.993,1.85-2.10
-PHI @ MIL,Tyrese Maxey 5+ ast + PHI win,2,0.5148,0.4792,2.09,2.19,2.02,-0.0337,1.019,1.85-2.10
-PHI @ MIL,Joel Embiid 4+ ast + AJ Green 5+ pa,2,0.6056,0.4804,2.08,2.19,2.0,-0.0411,1.001,1.85-2.10
-PHI @ MIL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6498,0.5284,1.89,1.99,1.79,-0.0518,1.003,1.65-1.85
-PHI @ MIL,Kel'el Ware 2+ ast + Tyrese Maxey 1+ 3pm,2,0.6335,0.5209,1.92,2.02,1.81,-0.0584,1.0,1.65-1.85
-PHI @ MIL,Tyrese Maxey 5+ ast + AJ Green 5+ pa,2,0.6103,0.5206,1.92,2.02,1.78,-0.0737,1.001,1.65-1.85
-PHI @ MIL,PHI win + LeBron James 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5975,0.5771,1.73,1.82,1.53,-0.1165,1.011,1.50-1.65
-PHI @ MIL,PHI win + Jaylen Brown 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5709,0.5636,1.77,1.86,1.56,-0.1209,1.014,1.50-1.65
-PHI @ MIL,PHI win + LeBron James 1+ 3pm + AJ Green 5+ pa,3,0.6054,0.5782,1.73,1.82,1.52,-0.121,1.002,1.50-1.65
-DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4487,2.23,2.34,2.3,0.0321,1.033,2.10-2.50
+LAC @ TOR,Keaton Wagler pr under 19.5 + TOR win,2,0.526,0.4286,2.33,2.45,2.4,0.03,1.038,2.10-2.50
+LAC @ TOR,Aaron Gordon pra under 22.5 + TOR win,2,0.5025,0.4127,2.42,2.54,2.49,0.0267,1.038,2.10-2.50
+LAC @ TOR,Keaton Wagler pts under 15.5 + TOR win,2,0.5245,0.4306,2.32,2.44,2.38,0.0265,1.038,2.10-2.50
+LAC @ TOR,Keaton Wagler pr under 19.5 + Brook Lopez 5+ pa,2,0.6446,0.4922,2.03,2.13,1.97,-0.0321,0.997,1.85-2.10
+LAC @ TOR,Aaron Gordon pra under 22.5 + Brook Lopez 5+ pa,2,0.6162,0.4741,2.11,2.21,2.04,-0.0347,0.998,1.85-2.10
+LAC @ TOR,Keaton Wagler pts under 15.5 + Brook Lopez 5+ pa,2,0.643,0.4947,2.02,2.12,1.95,-0.035,0.998,1.85-2.10
+LAC @ TOR,TOR win + Brook Lopez 1+ 3pm,2,0.6184,0.5669,1.76,1.85,1.65,-0.0651,0.99,1.50-1.65
+LAC @ TOR,Brook Lopez 1+ 3pm + Kobe Sanders 1+ 3pm,2,0.6548,0.5773,1.73,1.82,1.59,-0.0813,1.005,1.50-1.65
+LAC @ TOR,TOR win + Kobe Sanders 1+ 3pm,2,0.5932,0.5774,1.73,1.82,1.58,-0.087,0.989,1.50-1.65
+LAC @ TOR,Brook Lopez 1+ 3pm + Max Strus 1+ 3pm + Kobe Sanders 1+ 3pm,3,0.5742,0.482,2.07,2.18,1.81,-0.1265,1.005,1.65-1.85
+LAC @ TOR,TOR win + Brook Lopez 5+ pa + Kobe Sanders 1+ 3pm,3,0.572,0.5247,1.91,2.0,1.66,-0.1308,0.986,1.65-1.85
+LAC @ TOR,Brook Lopez 1+ 3pm + Max Strus 1+ 3pm + Keaton Wagler 1+ 3pm,3,0.5746,0.4899,2.04,2.14,1.77,-0.1331,1.003,1.65-1.85
+PHI @ MIL,Joel Embiid 4+ ast + PHI win,2,0.5294,0.4415,2.27,2.38,2.26,-0.0013,1.017,2.10-2.50
+PHI @ MIL,AJ Green 3pm under 2.5 + PHI win,2,0.4869,0.42,2.38,2.5,2.37,-0.0052,1.03,2.10-2.50
+PHI @ MIL,Kel'el Ware pts under 16.5 + PHI win,2,0.488,0.4428,2.26,2.37,2.22,-0.0187,1.038,2.10-2.50
+PHI @ MIL,Kel'el Ware 2+ ast + AJ Green 10+ pra,2,0.6081,0.4738,2.11,2.22,2.05,-0.0298,1.009,1.85-2.10
+PHI @ MIL,Joel Embiid 4+ ast + AJ Green 5+ pa,2,0.6246,0.4842,2.07,2.17,2.0,-0.0335,1.001,1.85-2.10
+PHI @ MIL,Tyrese Maxey 5+ ast + PHI win,2,0.5312,0.4783,2.09,2.2,2.02,-0.0354,1.018,1.85-2.10
+PHI @ MIL,Kel'el Ware 2+ ast + AJ Green 5+ pa,2,0.6841,0.5364,1.86,1.96,1.79,-0.0374,1.004,1.65-1.85
+PHI @ MIL,Kel'el Ware 2+ ast + AJ Green 1+ 3pm,2,0.66,0.5326,1.88,1.97,1.79,-0.0483,1.003,1.65-1.85
+PHI @ MIL,Kel'el Ware 2+ ast + Tyrese Maxey 1+ 3pm,2,0.647,0.524,1.91,2.0,1.81,-0.0529,0.999,1.65-1.85
+PHI @ MIL,PHI win + AJ Green 5+ pa + LeBron James 1+ 3pm,3,0.6432,0.5824,1.72,1.8,1.52,-0.1147,1.002,1.50-1.65
+PHI @ MIL,PHI win + AJ Green 5+ pa + Jaylen Brown 1+ 3pm,3,0.6161,0.5683,1.76,1.85,1.55,-0.1199,1.003,1.50-1.65
+PHI @ MIL,PHI win + LeBron James 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.6144,0.5746,1.74,1.83,1.53,-0.1204,1.008,1.50-1.65
+DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4479,2.23,2.34,2.3,0.0304,1.033,2.10-2.50
+DAL @ HOU,Kevin Durant 8+ ra + HOU win,2,0.4562,0.4898,2.04,2.14,2.03,-0.0033,1.019,1.85-2.10
+DAL @ HOU,Kevin Durant 4+ ast + HOU win + Reed Sheppard 5+ pr,3,0.4244,0.4059,2.46,2.59,2.45,-0.0065,1.04,2.10-2.50
 DAL @ HOU,Amen Thompson 4+ ast + HOU win,2,0.4215,0.4582,2.18,2.29,2.16,-0.0089,1.017,2.10-2.50
-DAL @ HOU,Kevin Durant 8+ ra + HOU win,2,0.4562,0.5009,2.0,2.1,1.97,-0.0114,1.019,1.85-2.10
-DAL @ HOU,Kevin Durant 4+ ast + Jabari Smith Jr. 15+ pr,2,0.5309,0.3991,2.51,2.63,2.48,-0.0116,1.01,2.10-2.50
-DAL @ HOU,Kevin Durant 8+ ra + Max Christie 10+ pr,2,0.5781,0.46,2.17,2.28,2.09,-0.0406,1.005,1.85-2.10
-DAL @ HOU,Kevin Durant 8+ ra + Morez Johnson Jr. 10+ pa,2,0.6014,0.4783,2.09,2.2,2.0,-0.0416,1.004,1.85-2.10
-DAL @ HOU,HOU win + Reed Sheppard 10+ pra + Jabari Smith Jr. 15+ pr,3,0.4875,0.5342,1.87,1.97,1.76,-0.0581,1.044,1.65-1.85
-DAL @ HOU,HOU win + Reed Sheppard 10+ pra + Jabari Smith Jr. 10+ pa,3,0.5199,0.5748,1.74,1.83,1.63,-0.063,1.042,1.50-1.65
-DAL @ HOU,Max Christie 10+ pr + Morez Johnson Jr. 15+ pr,2,0.7221,0.6175,1.62,1.7,1.51,-0.0667,1.01,1.50-1.65
-DAL @ HOU,Max Christie 10+ pr + Jabari Smith Jr. 15+ pr,2,0.7062,0.6047,1.65,1.74,1.53,-0.0719,1.004,1.50-1.65
-DAL @ HOU,HOU win + Max Christie 10+ pr + Jabari Smith Jr. 15+ pr,3,0.4745,0.5156,1.94,2.04,1.78,-0.0808,1.016,1.65-1.85
-DAL @ HOU,HOU win + Jabari Smith Jr. 15+ pr + Santi Aldama 4+ reb,3,0.4775,0.5319,1.88,1.97,1.72,-0.0845,1.021,1.65-1.85
+DAL @ HOU,Kevin Durant 8+ ra + Morez Johnson Jr. 10+ pa,2,0.6014,0.4674,2.14,2.25,2.07,-0.0335,1.004,1.85-2.10
+DAL @ HOU,Kevin Durant 8+ ra + Reed Sheppard 5+ pr,2,0.648,0.5126,1.95,2.05,1.86,-0.0444,0.999,1.85-2.10
+DAL @ HOU,Morez Johnson Jr. 15+ pr + Zaccharie Risacher 10+ pa,2,0.7109,0.6175,1.62,1.7,1.51,-0.0704,1.011,1.50-1.65
+DAL @ HOU,Morez Johnson Jr. 15+ pr + Santi Aldama 10+ pts,2,0.7084,0.615,1.63,1.71,1.51,-0.0719,1.01,1.50-1.65
+DAL @ HOU,Reed Sheppard 10+ pra + Morez Johnson Jr. 15+ pr,2,0.716,0.612,1.63,1.72,1.51,-0.0738,1.002,1.50-1.65
+DAL @ HOU,HOU win + Reed Sheppard 10+ pra + Santi Aldama 4+ reb,3,0.4935,0.5358,1.87,1.96,1.72,-0.0775,1.019,1.65-1.85
+DAL @ HOU,HOU win + Max Christie 10+ pr + Reed Sheppard 10+ pra,3,0.4887,0.523,1.91,2.01,1.76,-0.0806,1.01,1.65-1.85
+DAL @ HOU,Max Christie 10+ pr + Santi Aldama 15+ pr + Morez Johnson Jr. 10+ pa,3,0.6654,0.5142,1.94,2.04,1.78,-0.0825,1.023,1.65-1.85
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 15+ pra,2,0.5526,0.3972,2.52,2.64,2.49,-0.0093,0.998,2.10-2.50
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pa,2,0.5804,0.4284,2.33,2.45,2.29,-0.0206,0.997,2.10-2.50
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6372,0.479,2.09,2.19,2.03,-0.0263,0.998,1.85-2.10
