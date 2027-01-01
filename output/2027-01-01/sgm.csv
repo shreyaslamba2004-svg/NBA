@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 SAS @ WAS,Victor Wembanyama 35+ pa + SAS win,2,0.4925,0.4331,2.31,2.42,2.43,0.0507,1.039,2.10-2.50
-SAS @ WAS,Victor Wembanyama 31+ pts + SAS win,2,0.4939,0.4502,2.22,2.33,2.3,0.0354,1.034,2.10-2.50
 SAS @ WAS,Victor Wembanyama 46+ pra + SAS win,2,0.5233,0.4633,2.16,2.27,2.22,0.0293,1.026,2.10-2.50
-SAS @ WAS,Victor Wembanyama 3+ ast + SAS win,2,0.5894,0.5269,1.9,1.99,1.94,0.0209,1.014,1.85-2.10
-SAS @ WAS,Dylan Harper ast under 7.5 + SAS win,2,0.5614,0.4903,2.04,2.14,2.03,-0.0022,0.984,1.85-2.10
-SAS @ WAS,Trae Young 8+ ast + AJ Dybantsa 20+ pra,2,0.6695,0.4924,2.03,2.13,2.03,-0.0027,1.009,1.85-2.10
-SAS @ WAS,Victor Wembanyama 3+ ast + Alex Sarr 15+ pra,2,0.6954,0.5291,1.89,1.98,1.84,-0.0243,1.002,1.65-1.85
-SAS @ WAS,Dylan Harper ast under 7.5 + AJ Dybantsa 15+ pr,2,0.699,0.5291,1.89,1.98,1.84,-0.0288,0.998,1.65-1.85
-SAS @ WAS,Victor Wembanyama 3+ ast + Trae Young 10+ pts,2,0.7028,0.543,1.84,1.93,1.78,-0.0318,1.0,1.65-1.85
-SAS @ WAS,SAS win + Trae Young 6+ ast + Alex Sarr 15+ pra,3,0.6348,0.5651,1.77,1.86,1.63,-0.0792,0.985,1.50-1.65
-SAS @ WAS,SAS win + Trae Young 6+ ast + AJ Dybantsa 20+ pra,3,0.6313,0.5595,1.79,1.88,1.64,-0.0798,0.983,1.50-1.65
-SAS @ WAS,SAS win + Alex Sarr 10+ pa + AJ Dybantsa 20+ pra,3,0.6531,0.5844,1.71,1.8,1.57,-0.0812,0.985,1.50-1.65
+SAS @ WAS,Trae Young 11+ ra + AJ Dybantsa 20+ pr,2,0.5995,0.4162,2.4,2.52,2.47,0.0273,1.013,2.10-2.50
+SAS @ WAS,Dylan Harper ast under 7.5 + SAS win,2,0.5614,0.482,2.07,2.18,2.09,0.0059,0.984,1.85-2.10
+SAS @ WAS,Trae Young 8+ ast + Alex Sarr 15+ pra,2,0.6685,0.4859,2.06,2.16,2.05,-0.0052,1.004,1.85-2.10
+SAS @ WAS,Dylan Harper ast under 7.5 + Alex Sarr 10+ pa,2,0.6649,0.4798,2.08,2.19,2.06,-0.01,0.997,1.85-2.10
+SAS @ WAS,SAS win + AJ Dybantsa 20+ pr,2,0.6471,0.628,1.59,1.67,1.52,-0.0474,0.983,1.50-1.65
+SAS @ WAS,SAS win + Alex Sarr 15+ pr + Tobias Harris 10+ pa,3,0.5794,0.518,1.93,2.03,1.81,-0.0617,1.005,1.65-1.85
+SAS @ WAS,Alex Sarr 15+ pr + Tobias Harris 10+ pa,2,0.7395,0.613,1.63,1.71,1.53,-0.0619,1.002,1.50-1.65
+SAS @ WAS,SAS win + Alex Sarr 10+ pa + Tobias Harris 10+ pa,3,0.5976,0.5352,1.87,1.96,1.75,-0.0622,1.006,1.65-1.85
+SAS @ WAS,SAS win + Trae Young 6+ ast + Tobias Harris 10+ pa,3,0.5762,0.5096,1.96,2.06,1.84,-0.0622,1.001,1.65-1.85
+SAS @ WAS,Alex Sarr 1+ 3pm + Tobias Harris 10+ pa,2,0.7128,0.5877,1.7,1.79,1.6,-0.0623,1.0,1.50-1.65
 ORL @ DET,DET win + Kevin Huerter 15+ pra,2,0.4539,0.4159,2.4,2.52,2.34,-0.0259,1.031,2.10-2.50
 ORL @ DET,DET win + Nikola Vucevic 3pm under 1.5,2,0.5021,0.46,2.17,2.28,2.09,-0.037,1.019,1.85-2.10
 ORL @ DET,Kevin Huerter 10+ pr + DET win,2,0.5396,0.4928,2.03,2.13,1.95,-0.0415,1.013,1.85-2.10
