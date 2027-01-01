@@ -1,6 +1,6 @@
 # Line ladders · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 11:47 AM** Sydney time. Back to [TODAY.md](../../TODAY.md).
+Updated **Fri 01 Jan, 11:52 AM** Sydney time. Back to [TODAY.md](../../TODAY.md).
 
 For price shopping when a book's line differs from DraftKings'. **Over / Under** are the blended chances (model 25%, market 75%, the same as the bets on TODAY.md) if he plays; **Min odds** is the break-even price, so any price at or above it is +EV. ★ marks DraftKings' main line. *Market*: *book* = a bookie prices that exact line; *est* = the main line's market-vs-model gap carried over. Stats with no DraftKings market for a player are left out. Use the [bet tracker](https://claude.ai/artifact/RBrHraqai6JDQ9iUtz2SKt) for the stake.
 
@@ -1725,15 +1725,15 @@ For price shopping when a book's line differs from DraftKings'. **Over / Under**
 
 | Stat | Line | Over | Min odds over | Under | Min odds under | Market |
 |---|--:|--:|--:|--:|--:|--:|
-| PTS | 11.5 | 72% | 1.38 | 28% | 3.62 | est |
-| PTS | 12.5 | 66% | 1.52 | 34% | 2.93 | est |
-| PTS | 13.5 | 60% | 1.67 | 40% | 2.49 | est |
-| PTS | 14.5 | 54% | 1.86 | 46% | 2.16 | est |
-| PTS | 15.5 ★ | 48% | 2.10 | 52% | 1.91 | book |
-| PTS | 16.5 | 42% | 2.40 | 58% | 1.71 | est |
-| PTS | 17.5 | 36% | 2.76 | 64% | 1.57 | est |
-| PTS | 18.5 | 31% | 3.18 | 69% | 1.46 | est |
-| PTS | 19.5 | 27% | 3.67 | 73% | 1.37 | est |
+| PTS | 10.5 | 78% | 1.29 | 22% | 4.46 | est |
+| PTS | 11.5 | 70% | 1.43 | 30% | 3.33 | book |
+| PTS | 12.5 | 65% | 1.53 | 35% | 2.89 | est |
+| PTS | 13.5 | 59% | 1.69 | 41% | 2.45 | est |
+| PTS | 14.5 ★ | 53% | 1.88 | 47% | 2.13 | book |
+| PTS | 15.5 | 47% | 2.13 | 53% | 1.89 | est |
+| PTS | 16.5 | 41% | 2.43 | 59% | 1.70 | est |
+| PTS | 17.5 | 37% | 2.72 | 63% | 1.58 | book |
+| PTS | 18.5 | 31% | 3.23 | 69% | 1.45 | est |
 | REB | 0.5 | 97% | 1.03 | 3% | 30.49 | est |
 | REB | 1.5 | 86% | 1.16 | 14% | 7.16 | est |
 | REB | 2.5 | 68% | 1.47 | 32% | 3.13 | book |

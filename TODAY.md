@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 11:47 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 11:52 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -60,7 +60,7 @@ Out: Herbert Jones (NOP), Michael Porter Jr. (NOP), Zion Williamson (NOP), Walke
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Quentin Grimes PTS over 10.5 (11+) | LAL @ NOP | neds | 1.88 | 1.83 | 1.60 | 62.5% | 52.1% | 54.8% | +2.9% | +17.3% | 0.8% |
+| Quentin Grimes PTS over 10.5 (11+) | LAL @ NOP | ladbrokes_au | 1.88 | 1.83 | 1.60 | 62.5% | 52.1% | 54.8% | +2.9% | +17.3% | 0.8% |
 | Quentin Grimes PRA over 16.5 (17+) | LAL @ NOP | draftkings | 1.91 | 1.89 | 1.57 | 63.9% | 48.9% | 52.8% | +0.8% | +22.0% | 0.2% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
@@ -195,7 +195,7 @@ Out: Dillon Brooks (PHX), Mark Williams (PHX), OG Anunoby (NYK), Mohamed Diawara
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Jalen Brunson | 99% | 37.8<br><sub>-,38,38,36,39</sub> | 30.0<br><sub>-,29,32,27,23</sub> | 26.5 · –<br><sub>o 51% · u 49%</sub> | 3.3<br><sub>-,2,7,3,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 6.5<br><sub>-,7,5,7,6</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 2.5<br><sub>-,2,1,1,1</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.9 | 0.2 | 3.1 | 39.8 |
-| Mikal Bridges | 99% | 36.6<br><sub>36,40,38,36,33</sub> | 16.5<br><sub>14,27,0,27,14</sub> | 15.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>6,1,6,0,1</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 3.5<br><sub>5,4,5,2,0</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.2<br><sub>2,7,0,3,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2 | 0.6 | 1.6 | 23.7 |
+| Mikal Bridges | 99% | 36.6<br><sub>36,40,38,36,33</sub> | 16.5<br><sub>14,27,0,27,14</sub> | 14.5 · –<br><sub>o 53% · u 47%</sub> | 3.7<br><sub>6,1,6,0,1</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 3.5<br><sub>5,4,5,2,0</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.2<br><sub>2,7,0,3,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2 | 0.6 | 1.6 | 23.7 |
 | Karl-Anthony Towns | 99% | 35.4<br><sub>36,38,35,35,37</sub> | 22.3<br><sub>22,22,15,24,20</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 13.1<br><sub>19,15,11,13,13</sub> | 13.5<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>6,3,2,4,8</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 1.6<br><sub>2,0,1,2,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.9 | 0.7 | 3.0 | 39.9 |
 | Josh Hart | 99% | 35.4<br><sub>35,41,33,35,35</sub> | 11.3<br><sub>9,11,17,3,15</sub> | 9.5 · –<br><sub>o 53% · u 47%</sub> | 7.5<br><sub>8,7,10,11,7</sub> | 7.5<br><sub>o 50% · u 50%</sub> | 5.2<br><sub>4,9,3,6,6</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 1.6<br><sub>2,1,3,1,3</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.4 | 0.3 | 1.8 | 24.0 |
 | Jose Alvarado | 91% | 21.0<br><sub>29,16,24,16,13</sub> | 7.8<br><sub>10,6,9,7,2</sub> | 7.5 · –<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>3,1,3,2,2</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 2.8<br><sub>5,0,1,4,5</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 1.2<br><sub>2,2,1,1,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.9 | 0.2 | 1.0 | 12.9 |
@@ -234,7 +234,7 @@ Out: Dillon Brooks (PHX), Mark Williams (PHX), OG Anunoby (NYK), Mohamed Diawara
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Jalen Brunson (NYK) | 99% | 37.7<br><sub>-,38,38,36,39</sub> | 29.9<br><sub>-,29,32,27,23</sub> | 26.5 · –<br><sub>o 51% · u 49%</sub> | 3.3<br><sub>-,2,7,3,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 6.5<br><sub>-,7,5,7,6</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 2.5<br><sub>-,2,1,1,1</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.9 | 0.2 | 3.1 | 39.8 |
-| Mikal Bridges (NYK) | 99% | 36.7<br><sub>36,40,38,36,33</sub> | 16.7<br><sub>14,27,0,27,14</sub> | 15.5 · –<br><sub>o 48% · u 52%</sub> | 3.7<br><sub>6,1,6,0,1</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 3.5<br><sub>5,4,5,2,0</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.2<br><sub>2,7,0,3,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2 | 0.6 | 1.6 | 23.9 |
+| Mikal Bridges (NYK) | 99% | 36.7<br><sub>36,40,38,36,33</sub> | 16.7<br><sub>14,27,0,27,14</sub> | 14.5 · –<br><sub>o 53% · u 47%</sub> | 3.7<br><sub>6,1,6,0,1</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 3.5<br><sub>5,4,5,2,0</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.2<br><sub>2,7,0,3,2</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.2 | 0.6 | 1.6 | 23.9 |
 | Karl-Anthony Towns (NYK) | 99% | 35.5<br><sub>36,38,35,35,37</sub> | 22.4<br><sub>22,22,15,24,20</sub> | 20.5 · –<br><sub>o 50% · u 50%</sub> | 13.1<br><sub>19,15,11,13,13</sub> | 13.5<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>6,3,2,4,8</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 1.6<br><sub>2,0,1,2,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 0.9 | 0.7 | 3.0 | 40.1 |
 | Josh Hart (NYK) | 99% | 35.4<br><sub>35,41,33,35,35</sub> | 11.3<br><sub>9,11,17,3,15</sub> | 9.5 · –<br><sub>o 53% · u 47%</sub> | 7.5<br><sub>8,7,10,11,7</sub> | 7.5<br><sub>o 50% · u 50%</sub> | 5.2<br><sub>4,9,3,6,6</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 1.6<br><sub>2,1,3,1,3</sub> | 1.5<br><sub>o 44% · u 56%</sub> | 1.4 | 0.3 | 1.8 | 24.0 |
 | Jose Alvarado (NYK) | 91% | 21.0<br><sub>29,16,24,16,13</sub> | 7.9<br><sub>10,6,9,7,2</sub> | 7.5 · –<br><sub>o 51% · u 49%</sub> | 2.3<br><sub>3,1,3,2,2</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 2.8<br><sub>5,0,1,4,5</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 1.2<br><sub>2,2,1,1,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 0.9 | 0.2 | 1.0 | 13.1 |
