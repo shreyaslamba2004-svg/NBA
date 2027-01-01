@@ -36,17 +36,17 @@ LAC @ TOR,Brook Lopez 1+ 3pm + RJ Barrett 4+ reb,2,0.7043,0.6113,1.64,1.72,1.51,
 LAC @ TOR,TOR win + RJ Barrett 4+ reb + Ja'Kobe Walter 10+ pa,3,0.5317,0.4879,2.05,2.15,1.85,-0.0992,1.02,1.65-1.85
 LAC @ TOR,TOR win + Ja'Kobe Walter 10+ pa + RJ Barrett 1+ 3pm,3,0.526,0.4974,2.01,2.11,1.81,-0.1002,1.03,1.65-1.85
 PHI @ MIL,Kel'el Ware pts under 16.5 + PHI win,2,0.4936,0.4577,2.18,2.29,2.16,-0.013,1.042,2.10-2.50
-PHI @ MIL,Brayden Burries pra under 27.5 + PHI win,2,0.4695,0.4412,2.27,2.38,2.23,-0.0181,1.043,2.10-2.50
-PHI @ MIL,Brayden Burries pa under 21.5 + PHI win,2,0.4759,0.4544,2.2,2.31,2.15,-0.0238,1.043,2.10-2.50
-PHI @ MIL,Tyrese Maxey 5+ ast + PHI win,2,0.5148,0.4838,2.07,2.17,1.98,-0.0428,1.019,1.85-2.10
-PHI @ MIL,MIL +12.5 + AJ Green 5+ pa,2,0.5243,0.4788,2.09,2.19,1.96,-0.062,1.015,1.85-2.10
-PHI @ MIL,Joel Embiid 12+ ra + AJ Green 5+ pa,2,0.5817,0.4963,2.01,2.12,1.88,-0.0678,1.004,1.85-2.10
-PHI @ MIL,Tyrese Maxey 5+ ast + AJ Green 5+ pa,2,0.6103,0.5266,1.9,1.99,1.75,-0.0792,1.001,1.65-1.85
-PHI @ MIL,Tyrese Maxey 5+ ast + Kel'el Ware 6+ reb,2,0.5944,0.516,1.94,2.03,1.78,-0.0813,1.001,1.65-1.85
-PHI @ MIL,PHI win + LeBron James 1+ 3pm + Jaylen Brown 1+ 3pm,3,0.5208,0.4957,2.02,2.12,1.8,-0.1102,1.018,1.65-1.85
-PHI @ MIL,PHI win + LeBron James 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5975,0.5781,1.73,1.82,1.52,-0.1209,1.011,1.50-1.65
-PHI @ MIL,PHI win + Jaylen Brown 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5709,0.5626,1.78,1.87,1.56,-0.1243,1.014,1.50-1.65
-PHI @ MIL,PHI win + LeBron James 1+ 3pm + AJ Green 5+ pa,3,0.6054,0.5816,1.72,1.81,1.5,-0.1267,1.002,1.50-1.65
+PHI @ MIL,Brayden Burries pra under 27.5 + PHI win,2,0.4695,0.4425,2.26,2.37,2.22,-0.0192,1.043,2.10-2.50
+PHI @ MIL,Brayden Burries pr under 23.5 + PHI win,2,0.4744,0.4431,2.26,2.37,2.21,-0.0219,1.036,2.10-2.50
+PHI @ MIL,Tyrese Maxey 5+ ast + PHI win,2,0.5148,0.4853,2.06,2.16,1.98,-0.04,1.019,1.85-2.10
+PHI @ MIL,Joel Embiid 12+ ra + PHI win,2,0.4836,0.4542,2.2,2.31,2.09,-0.0514,1.007,1.85-2.10
+PHI @ MIL,Brayden Burries reb under 6.5 + PHI win,2,0.4857,0.4611,2.17,2.28,2.04,-0.0583,1.004,1.85-2.10
+PHI @ MIL,Joel Embiid 12+ ra + AJ Green 5+ pa,2,0.5817,0.5017,1.99,2.09,1.85,-0.0739,1.004,1.65-1.85
+PHI @ MIL,Tyrese Maxey 5+ ast + AJ Green 5+ pa,2,0.6103,0.5282,1.89,1.99,1.75,-0.0765,1.001,1.65-1.85
+PHI @ MIL,Tyrese Maxey 5+ ast + Kel'el Ware 6+ reb,2,0.5944,0.5194,1.93,2.02,1.77,-0.0797,1.001,1.65-1.85
+PHI @ MIL,PHI win + LeBron James 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5975,0.5771,1.73,1.82,1.52,-0.1203,1.011,1.50-1.65
+PHI @ MIL,PHI win + Jaylen Brown 1+ 3pm + Tyrese Maxey 1+ 3pm,3,0.5709,0.5641,1.77,1.86,1.55,-0.1251,1.014,1.50-1.65
+PHI @ MIL,PHI win + LeBron James 1+ 3pm + AJ Green 5+ pa,3,0.6054,0.5811,1.72,1.81,1.5,-0.1264,1.002,1.50-1.65
 DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4569,2.19,2.3,2.26,0.0306,1.033,2.10-2.50
 DAL @ HOU,Kevin Durant 4+ ast + Max Christie 10+ pr,2,0.5473,0.4031,2.48,2.6,2.47,-0.0044,1.004,2.10-2.50
 DAL @ HOU,Kevin Durant 4+ ast + Morez Johnson Jr. 10+ pa,2,0.5699,0.4239,2.36,2.48,2.34,-0.0084,1.004,2.10-2.50
@@ -59,15 +59,15 @@ DAL @ HOU,Morez Johnson Jr. 15+ pr + Jabari Smith Jr. 15+ pr,2,0.6933,0.6063,1.6
 DAL @ HOU,Santi Aldama 10+ pts + Jabari Smith Jr. 15+ pr,2,0.6924,0.6048,1.65,1.74,1.52,-0.0792,1.004,1.50-1.65
 DAL @ HOU,Max Christie 10+ pr + Morez Johnson Jr. 10+ pa + Zaccharie Risacher 10+ pa,3,0.6552,0.5102,1.96,2.06,1.8,-0.0798,1.029,1.65-1.85
 DAL @ HOU,Max Christie 10+ pr + Zaccharie Risacher 10+ pa + Santi Aldama 15+ pr,3,0.6313,0.4986,2.01,2.11,1.84,-0.0849,1.029,1.65-1.85
-BOS @ UTA,Cam Thomas pts under 12.5 + BOS win,2,0.5264,0.4222,2.37,2.49,2.42,0.0222,1.038,2.10-2.50
+BOS @ UTA,Cam Thomas pts under 12.5 + BOS win,2,0.5264,0.42,2.38,2.5,2.44,0.0245,1.038,2.10-2.50
+BOS @ UTA,BOS win + Cam Thomas pa under 15.5,2,0.5139,0.4196,2.38,2.5,2.41,0.0124,1.036,2.10-2.50
 BOS @ UTA,Cam Thomas pra under 17.5 + BOS win,2,0.5,0.4068,2.46,2.58,2.49,0.0116,1.033,2.10-2.50
-BOS @ UTA,BOS win + Cam Thomas pa under 15.5,2,0.5139,0.4227,2.37,2.48,2.39,0.0092,1.036,2.10-2.50
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6372,0.4861,2.06,2.16,1.99,-0.0324,0.998,1.85-2.10
-BOS @ UTA,Jaren Jackson Jr. 17+ pr + Lauri Markkanen 10+ pts,2,0.5896,0.4641,2.15,2.26,2.07,-0.0386,1.004,1.85-2.10
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Keyonte George 1+ 3pm,2,0.6315,0.4948,2.02,2.12,1.94,-0.0403,1.0,1.85-2.10
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6372,0.4816,2.08,2.18,2.02,-0.0283,0.998,1.85-2.10
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Keyonte George 1+ 3pm,2,0.6315,0.4902,2.04,2.14,1.97,-0.0363,1.0,1.85-2.10
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Lauri Markkanen 10+ pts,2,0.6495,0.5061,1.98,2.07,1.9,-0.0368,1.001,1.85-2.10
 BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr,2,0.7187,0.6287,1.59,1.67,1.5,-0.0553,0.994,1.50-1.65
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pa,2,0.6503,0.5581,1.79,1.88,1.69,-0.0558,0.986,1.65-1.85
+BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pa,2,0.6503,0.5579,1.79,1.88,1.69,-0.0557,0.986,1.65-1.85
+BOS @ UTA,BOS win + Neemias Queta 15+ pr,2,0.6617,0.6133,1.63,1.71,1.53,-0.0587,1.011,1.50-1.65
 BOS @ UTA,Jaren Jackson Jr. 6+ ra + Lauri Markkanen 10+ pts,2,0.616,0.5231,1.91,2.01,1.78,-0.0675,1.002,1.65-1.85
 BOS @ UTA,Brice Sensabaugh ra under 6.5 + Lauri Markkanen 10+ pts,2,0.6107,0.5135,1.95,2.04,1.81,-0.0687,0.998,1.65-1.85
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr + Derrick White 10+ pts,3,0.6447,0.5518,1.81,1.9,1.63,-0.0981,1.007,1.50-1.65
-BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr + Neemias Queta 15+ pra,3,0.6541,0.5578,1.79,1.88,1.61,-0.1021,1.001,1.50-1.65
+BOS @ UTA,BOS win + Jaren Jackson Jr. 10+ pr + Neemias Queta 15+ pra,3,0.6541,0.5565,1.8,1.89,1.61,-0.1014,1.001,1.50-1.65
