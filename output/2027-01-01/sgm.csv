@@ -1,0 +1,18 @@
+matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+SAS @ WAS,SAS win + game under 218.5,2,0.3668,0.4366,2.29,2.4,2.14,-0.0649,1.02,2.10-2.50
+SAS @ WAS,SAS win + game over 218.5,2,0.4868,0.4217,2.37,2.49,2.14,-0.0967,0.985,2.10-2.50
+LAC @ TOR,TOR win + game under 217.5,2,0.3138,0.3723,2.69,2.82,2.49,-0.0713,1.013,2.10-2.50
+LAC @ TOR,TOR win + game over 217.5,2,0.2986,0.3624,2.76,2.9,2.49,-0.0959,0.986,2.10-2.50
+PHI @ MIL,PHI win + game under 226.5,2,0.4634,0.42,2.38,2.5,2.2,-0.0746,1.01,2.10-2.50
+PHI @ MIL,PHI win + game over 226.5,2,0.2846,0.4018,2.49,2.61,2.24,-0.0992,0.983,2.10-2.50
+DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4297,0.4824,2.07,2.18,2.01,-0.0295,1.028,1.85-2.10
+DAL @ HOU,Max Christie 3pm under 2.5 + HOU win,2,0.4208,0.4795,2.09,2.19,2.01,-0.0353,1.031,1.85-2.10
+DAL @ HOU,Morez Johnson Jr. 3+ ast + Santi Aldama 15+ pra,2,0.5561,0.4427,2.26,2.37,2.17,-0.0378,1.008,2.10-2.50
+DAL @ HOU,Morez Johnson Jr. 3+ ast + Zaccharie Risacher 10+ pr,2,0.5646,0.4458,2.24,2.36,2.15,-0.0399,1.003,2.10-2.50
+DAL @ HOU,Zaccharie Risacher 3pm under 1.5 + HOU win,2,0.4063,0.4642,2.15,2.26,2.06,-0.0416,1.025,1.85-2.10
+DAL @ HOU,Morez Johnson Jr. 3+ ast + Max Christie 1+ 3pm,2,0.5427,0.4386,2.28,2.39,2.18,-0.0446,1.007,2.10-2.50
+DAL @ HOU,Kevin Durant 4+ ast + Jabari Smith Jr. 10+ pr,2,0.5884,0.5035,1.99,2.09,1.85,-0.0692,1.002,1.65-1.85
+DAL @ HOU,Jabari Smith Jr. reb under 6.5 + Morez Johnson Jr. 10+ pr,2,0.6238,0.5337,1.87,1.97,1.73,-0.0765,0.999,1.65-1.85
+DAL @ HOU,Max Christie 3pm under 2.5 + Morez Johnson Jr. 10+ pr,2,0.5845,0.4994,2.0,2.1,1.85,-0.0768,0.998,1.65-1.85
+DAL @ HOU,HOU win + Max Christie 10+ pts,2,0.4616,0.5462,1.83,1.92,1.65,-0.1002,0.976,1.50-1.65
+DAL @ HOU,HOU win + Morez Johnson Jr. 15+ pr + Santi Aldama 4+ reb,3,0.473,0.5566,1.8,1.89,1.53,-0.1463,0.989,1.50-1.65

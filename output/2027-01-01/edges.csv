@@ -1,0 +1,26 @@
+game_id,matchup,market,selection,player,player_id,line,book,price,price_decimal,model_prob,fair_decimal,book_novig_prob,market_novig_prob,model_minus_market,book_margin_pct,ev,blend_prob,ev_blend,kelly_25,check_news,offered,main_line,depends_on,p_if_out,p_if_in
+401910239,DAL @ HOU,prop_ast,over,Morez Johnson Jr.,1642358.0,5.5,draftkings,1220.0,13.2,0.123,8.13,0.0708,0.0708,0.0522,,0.623,0.0842,0.1108,0.0023,False,True,False,Cooper Flagg,0.1493,0.0686
+401910239,DAL @ HOU,prop_ast,over,Morez Johnson Jr.,1642358.0,4.5,draftkings,583.0,6.83,0.231,4.33,0.1368,0.1368,0.0941,,0.5775,0.1609,0.0992,0.0043,False,False,False,Cooper Flagg,0.2694,0.1521
+401910239,DAL @ HOU,prop_ast,over,Kevin Durant,201142.0,7.5,draftkings,1440.0,15.4,0.0966,10.36,0.0607,0.0607,0.0359,,0.4869,0.0699,0.076,0.0013,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Kevin Durant,201142.0,6.5,draftkings,760.0,8.6,0.1724,5.8,0.1087,0.1087,0.0638,,0.4829,0.125,0.0749,0.0025,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,8.5,draftkings,1020.0,11.2,0.13,7.69,0.0834,0.0834,0.0466,,0.4563,0.0954,0.0681,0.0017,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,over,Morez Johnson Jr.,1642358.0,3.5,draftkings,257.0,3.57,0.3963,2.52,0.2618,0.2618,0.1345,,0.4148,0.2962,0.0575,0.0056,False,True,False,Cooper Flagg,0.4477,0.2904
+401910239,DAL @ HOU,prop_pa,over,Kevin Durant,201142.0,39.5,draftkings,1600.0,17.0,0.083,12.05,0.055,0.055,0.028,,0.4113,0.0622,0.0566,0.0009,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,7.5,draftkings,559.0,6.59,0.2094,4.77,0.1418,0.1418,0.0676,,0.3802,0.1591,0.0486,0.0022,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Kevin Durant,201142.0,5.5,draftkings,366.0,4.66,0.2914,3.43,0.2006,0.2006,0.0908,,0.3578,0.2238,0.0429,0.0029,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Morez Johnson Jr.,1642358.0,6.5,draftkings,2200.0,23.0,0.0588,17.0,0.0406,0.0406,0.0182,,0.3532,0.0453,0.0417,0.0005,False,False,False,Cooper Flagg,0.0755,0.0277
+401910239,DAL @ HOU,prop_pra,over,Kevin Durant,201142.0,44.5,draftkings,1420.0,15.2,0.0878,11.38,0.0615,0.0615,0.0264,,0.3353,0.0682,0.0372,0.0007,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Kevin Durant,201142.0,8.5,draftkings,2500.0,26.0,0.0513,19.5,0.0359,0.0359,0.0153,,0.333,0.0399,0.0366,0.0004,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,under,Naji Marshall,1630230.0,4.5,draftkings,-110.0,1.91,0.6971,1.43,0.4895,0.4895,0.2076,,0.3308,0.5427,0.036,0.0099,True,True,True,Cooper Flagg,0.6568,0.783
+401910239,DAL @ HOU,prop_pa,over,Kevin Durant,201142.0,34.5,draftkings,680.0,7.8,0.1687,5.93,0.1198,0.1198,0.0488,,0.3155,0.1323,0.0321,0.0012,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Alperen Sengun,1630578.0,11.5,draftkings,1220.0,13.2,0.0966,10.36,0.0708,0.0708,0.0258,,0.2745,0.0774,0.0216,0.0004,False,True,False,,,
+401910239,DAL @ HOU,prop_ast,over,Kevin Durant,201142.0,4.5,draftkings,179.0,2.79,0.4464,2.24,0.335,0.335,0.1114,,0.2454,0.3635,0.0142,0.002,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,over,Alperen Sengun,1630578.0,10.5,draftkings,720.0,8.2,0.1512,6.61,0.114,0.114,0.0372,,0.2399,0.1235,0.0127,0.0004,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,6.5,draftkings,296.0,3.96,0.3119,3.21,0.236,0.236,0.0759,,0.2351,0.2554,0.0115,0.001,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,over,Amen Thompson,1641708.0,6.5,draftkings,810.0,9.1,0.1351,7.4,0.1027,0.1027,0.0324,,0.2294,0.111,0.0101,0.0003,False,False,False,,,
+401910239,DAL @ HOU,prop_pra,over,Kevin Durant,201142.0,39.5,draftkings,620.0,7.2,0.1705,5.87,0.1298,0.1298,0.0407,,0.2274,0.1402,0.0095,0.0004,False,True,False,Tari Eason,0.194,0.153
+401910239,DAL @ HOU,prop_ast,over,Morez Johnson Jr.,1642358.0,2.5,draftkings,105.0,2.05,0.5968,1.68,0.4559,0.4559,0.1409,,0.2234,0.492,0.0085,0.002,False,True,True,Cooper Flagg,0.652,0.5025
+401910239,DAL @ HOU,prop_ast,over,Morez Johnson Jr.,1642358.0,2.5,draftkings,105.0,2.05,0.5968,1.68,0.4559,0.4559,0.1409,,0.2234,0.492,0.0085,0.002,False,True,True,Cooper Flagg,0.652,0.5025
+401910239,DAL @ HOU,prop_ast,over,Alperen Sengun,1630578.0,12.5,draftkings,1900.0,20.0,0.0604,16.55,0.0467,0.0467,0.0137,,0.2088,0.0502,0.0048,0.0001,False,False,False,,,
+401910239,DAL @ HOU,prop_ast,over,Fred VanVleet,1627832.0,10.5,draftkings,2700.0,28.0,0.0431,23.21,0.0334,0.0334,0.0097,,0.2064,0.0359,0.0042,0.0,False,False,False,,,
+401910239,DAL @ HOU,prop_ra,under,Naji Marshall,1630230.0,8.5,draftkings,-124.0,1.81,0.6607,1.51,0.5183,0.5183,0.1425,6.81,0.1935,0.5547,0.0021,0.0006,False,True,True,Cooper Flagg,0.6259,0.7257
