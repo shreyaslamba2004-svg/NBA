@@ -1,6 +1,6 @@
 # NBA model · Thu 31 Dec 2026 (US date)
 
-Updated **Fri 01 Jan, 11:27 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Fri 01 Jan, 11:32 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2026-12-31/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -47,7 +47,7 @@ Bets that pass the best-bets rules but that Sportsbet doesn't list as far as we 
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Bobby Portis PTS over 5.5 (6+) | MIA @ OKC | tab | 1.90 | 1.79 | 2.13 | 47.0% | 59.0% | 56.0% | +6.4% | -10.6% | 1.8% |
+| Bobby Portis PTS over 5.5 (6+) | MIA @ OKC | tab | 1.90 | 1.79 | 2.13 | 47.0% | 58.9% | 55.9% | +6.2% | -10.6% | 1.7% |
 
 ## Check news first
 
@@ -65,7 +65,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| LAL @ NOP | Fri 01 Jan 12:00 | 121.9–105.9 | LAL 87% | 1.15 / 7.79 | NOP +15.5 | 227.5 | NOP +10.5 covers 35%; o226.5 52% |
+| LAL @ NOP | Fri 01 Jan 12:00 | 121.9–105.9 | LAL 87% | 1.15 / 7.79 | NOP +15.5 | 227.5 | NOP +11.5 covers 38%; o225.5 54% |
 | MIA @ OKC | Fri 01 Jan 12:00 | 113.8–117.6 | MIA 39% | 2.59 / 1.63 | OKC -4.5 | 231.5 | OKC -2.5 covers 55%; o226.5 60% |
 | NYK @ PHX | Fri 01 Jan 13:00 | 108.8–106.3 | NYK 58% | 1.74 / 2.35 | PHX +2.5 | 214.5 | PHX +1.5 covers 46%; o214.5 51% |
 
@@ -77,16 +77,16 @@ Out: Herbert Jones (NOP), Michael Porter Jr. (NOP), Zion Williamson (NOP), Walke
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Ziaire Williams PTS over 7.5 (8+) | LAL @ NOP | draftkings | 2.51 | 2.41 | 2.63 | 38.0% | 42.6% | 41.4% | +4.0% | -4.6% | 0.7% |
-| Quentin Grimes PTS over 10.5 (11+) | LAL @ NOP | neds | 1.88 | 1.82 | 1.54 | 65.1% | 51.3% | 54.8% | +2.9% | +22.2% | 0.8% |
+| Quentin Grimes PTS over 10.5 (11+) | LAL @ NOP | ladbrokes_au | 1.88 | 1.82 | 1.54 | 65.1% | 51.3% | 54.8% | +2.9% | +22.2% | 0.8% |
 | Quentin Grimes AST over 2.5 (3+) | LAL @ NOP | draftkings | 2.10 | 2.08 | 1.71 | 58.4% | 44.5% | 48.1% | +0.9% | +22.7% | 0.2% |
 | Quentin Grimes 3PM over 1.5 (2+) | LAL @ NOP | draftkings | 1.93 | 1.93 | 1.62 | 61.7% | 48.3% | 51.7% | +0.1% | +19.3% | 0.0% |
 | Quentin Grimes PA over 13.5 (14+) | LAL @ NOP | draftkings | 1.85 | 1.85 | 1.55 | 64.3% | 50.4% | 54.0% | +0.1% | +19.3% | 0.0% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 121.9–105.9 | LAL 87% | 1.15 / 7.79 | NOP +15.5 | 227.5 | NOP +10.5 covers 35%; o226.5 52% |
-| Expected (weighted by chance each plays) | 120.9–106.8 | LAL 84% | 1.19 / 6.22 | NOP +14.5 | 227.5 | NOP +10.5 covers 40%; o226.5 52% |
-| if Saddiq Bey plays | 120.1–107.5 | LAL 81% | 1.23 / 5.40 | NOP +12.5 | 227.5 | NOP +10.5 covers 44%; o226.5 52% |
+| Confirmed players only | 121.9–105.9 | LAL 87% | 1.15 / 7.79 | NOP +15.5 | 227.5 | NOP +11.5 covers 38%; o225.5 54% |
+| Expected (weighted by chance each plays) | 120.9–106.8 | LAL 84% | 1.19 / 6.22 | NOP +14.5 | 227.5 | NOP +11.5 covers 42%; o225.5 54% |
+| if Saddiq Bey plays | 120.1–107.5 | LAL 81% | 1.23 / 5.40 | NOP +12.5 | 227.5 | NOP +11.5 covers 47%; o225.5 54% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -189,10 +189,10 @@ Out: Chet Holmgren (OKC), Ajay Mitchell (OKC), Cason Wallace (OKC), Jalen Willia
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Bam Adebayo | 99% | 35.5<br><sub>36,28,22,36,36</sub> | 19.2<br><sub>24,4,10,26,17</sub> | 18.5 · 18.5<br><sub>o 49% · u 51%</sub> | 9.4<br><sub>8,6,7,10,6</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.7<br><sub>0,7,2,6,3</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 1.2<br><sub>0,0,0,1,1</sub> | 1.5<br><sub>o 40% · u 60%</sub> | 1.2 | 0.6 | 2.1 | 32.2 |
-| Davion Mitchell | 91% | 35.0<br><sub>33,32,20,37,37</sub> | 13.3<br><sub>14,12,4,11,11</sub> | 11.5 · 12.5<br><sub>o 49% · u 51%</sub> | 2.8<br><sub>3,2,3,2,4</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 8.1<br><sub>9,9,2,6,9</sub> | 7.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>1,1,1,1,2</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 1.0 | 0.2 | 2.3 | 24.2 |
-| Giannis Antetokounmpo | 97% | 34.2<br><sub>29,25,28,35,34</sub> | 25.8<br><sub>24,28,21,27,12</sub> | 25.5 · 25.5<br><sub>o 49% · u 51%</sub> | 12.3<br><sub>9,9,7,10,9</sub> | 12.5<br><sub>o 47% · u 53%</sub> | 5.3<br><sub>4,3,1,5,4</sub> | 4.5<br><sub>o 58% · u 42%</sub> | 0.8<br><sub>1,2,2,3,0</sub> | 0.5<br><sub>o 52% · u 48%</sub> | 1.0 | 1.1 | 3.3 | 43.5 |
+| Davion Mitchell | 91% | 35.0<br><sub>33,32,20,37,37</sub> | 13.3<br><sub>14,12,4,11,11</sub> | 12.5 · 12.5<br><sub>o 49% · u 51%</sub> | 2.8<br><sub>3,2,3,2,4</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 8.1<br><sub>9,9,2,6,9</sub> | 7.5<br><sub>o 53% · u 47%</sub> | 1.7<br><sub>1,1,1,1,2</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 1.0 | 0.2 | 2.3 | 24.2 |
+| Giannis Antetokounmpo | 97% | 34.2<br><sub>29,25,28,35,34</sub> | 25.8<br><sub>24,28,21,27,12</sub> | 25.5 · 25.5<br><sub>o 49% · u 51%</sub> | 12.3<br><sub>9,9,7,10,9</sub> | 12.5<br><sub>o 47% · u 53%</sub> | 5.3<br><sub>4,3,1,5,4</sub> | 4.5<br><sub>o 58% · u 42%</sub> | 0.8<br><sub>1,2,2,3,0</sub> | 0.5<br><sub>o 51% · u 49%</sub> | 1.0 | 1.1 | 3.3 | 43.5 |
 | Klay Thompson | 99% | 25.2<br><sub>30,23,19,22,26</sub> | 12.7<br><sub>18,14,2,16,13</sub> | 12.5 · 13.5<br><sub>o 50% · u 50%</sub> | 2.0<br><sub>1,3,2,1,1</sub> |  | 1.7<br><sub>2,1,2,0,1</sub> |  | 2.5<br><sub>4,3,0,3,4</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 0.5 | 0.6 | 1.0 | 16.4 |
-| Pelle Larsson | 98% | 24.9<br><sub>33,24,18,25,18</sub> | 10.1<br><sub>20,11,4,13,10</sub> | 9.5 · 9.5<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>10,0,1,4,3</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 2.4<br><sub>2,4,0,2,1</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 0.9<br><sub>2,2,0,1,1</sub> | 0.5<br><sub>o 64% · u 36%</sub> | 0.7 | 0.2 | 1.5 | 15.4 |
+| Pelle Larsson | 98% | 24.9<br><sub>33,24,18,25,18</sub> | 10.1<br><sub>20,11,4,13,10</sub> | 9.5 · 9.5<br><sub>o 50% · u 50%</sub> | 2.9<br><sub>10,0,1,4,3</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 2.4<br><sub>2,4,0,2,1</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 0.9<br><sub>2,2,0,1,1</sub> | 0.5<br><sub>o 63% · u 37%</sub> | 0.7 | 0.2 | 1.5 | 15.4 |
 | Andrew Wiggins | 88% | 17.4<br><sub>18,14,27,24,6</sub> | 7.0<br><sub>5,7,9,8,0</sub> | 5.5 · 5.5<br><sub>o 53% · u 47%</sub> | 2.4<br><sub>1,1,3,2,0</sub> |  | 1.1<br><sub>3,1,0,0,1</sub> |  | 0.9<br><sub>1,1,1,2,0</sub> |  | 0.5 | 0.4 | 0.8 | 10.4 |
 | Nikola Jovic | 96% | 16.7<br><sub>22,17,18,12,22</sub> | 6.3<br><sub>10,4,5,2,6</sub> |  | 2.8<br><sub>2,2,0,2,4</sub> |  | 2.1<br><sub>4,0,2,3,4</sub> |  | 0.8<br><sub>2,1,1,0,1</sub> |  | 0.4 | 0.3 | 0.9 | 11.2 |
 | Ryan Conwell | 99% | 15.3<br><sub>15,13,18,26,4</sub> | 5.9<br><sub>3,8,3,9,0</sub> | 6.5 · 6.5<br><sub>o 44% · u 56%</sub> | 1.2<br><sub>1,1,2,1,0</sub> |  | 1.1<br><sub>4,0,4,2,0</sub> |  | 0.9<br><sub>1,2,1,2,0</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.5 | 0.1 | 0.7 | 8.2 |
