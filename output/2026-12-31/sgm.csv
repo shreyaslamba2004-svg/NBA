@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 LAL @ NOP,Quentin Grimes 11+ pts + LAL win,2,0.5572,0.4521,2.21,2.32,2.25,0.0185,1.019,2.10-2.50
-LAL @ NOP,Quentin Grimes 17+ pra + LAL win,2,0.567,0.4401,2.27,2.39,2.29,0.0082,1.019,2.10-2.50
-LAL @ NOP,Quentin Grimes 15+ pr + LAL win,2,0.5198,0.4112,2.43,2.55,2.44,0.0017,1.021,2.10-2.50
-LAL @ NOP,Quentin Grimes 5+ ra + LAL win,2,0.6436,0.5001,2.0,2.1,1.99,-0.0024,1.007,1.85-2.10
+LAL @ NOP,Quentin Grimes 17+ pra + LAL win,2,0.567,0.4388,2.28,2.39,2.3,0.0096,1.019,2.10-2.50
+LAL @ NOP,Quentin Grimes 15+ pr + LAL win,2,0.5198,0.4085,2.45,2.57,2.46,0.0048,1.021,2.10-2.50
+LAL @ NOP,Quentin Grimes 5+ ra + LAL win,2,0.6436,0.4971,2.01,2.11,2.02,0.0024,1.007,1.85-2.10
+LAL @ NOP,Derik Queen 12+ pts + Quentin Grimes 10+ pra,2,0.5413,0.4764,2.1,2.2,2.08,-0.0112,0.998,1.85-2.10
 LAL @ NOP,Yves Missi 5+ pts + Quentin Grimes 10+ pra,2,0.6511,0.4857,2.06,2.16,2.02,-0.0177,1.002,1.85-2.10
-LAL @ NOP,Quentin Grimes 5+ ra + Derik Queen 4+ reb,2,0.6961,0.5206,1.92,2.02,1.88,-0.0207,1.0,1.85-2.10
-LAL @ NOP,Derik Queen 6+ reb + LAL win,2,0.6365,0.5301,1.89,1.98,1.81,-0.0393,1.001,1.65-1.85
-LAL @ NOP,Derik Queen 6+ reb + Quentin Grimes 10+ pra,2,0.7212,0.5644,1.77,1.86,1.7,-0.0424,1.0,1.65-1.85
-LAL @ NOP,Derik Queen 6+ reb + Quentin Grimes 1+ 3pm,2,0.6666,0.5245,1.91,2.0,1.82,-0.0465,0.998,1.65-1.85
-LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Derik Queen 4+ reb,3,0.6818,0.5554,1.8,1.89,1.63,-0.0923,1.007,1.50-1.65
-LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Ziaire Williams 5+ pra,3,0.6699,0.5551,1.8,1.89,1.63,-0.0927,1.013,1.50-1.65
-LAL @ NOP,LAL win + Quentin Grimes 10+ pra + Ziaire Williams 5+ pra,3,0.7216,0.5947,1.68,1.77,1.53,-0.0928,1.01,1.50-1.65
+LAL @ NOP,Quentin Grimes 5+ ra + Austin Reaves 1+ 3pm,2,0.6945,0.5319,1.88,1.97,1.83,-0.025,1.002,1.65-1.85
+LAL @ NOP,LAL win + Luka Doncic 1+ stl,2,0.6784,0.6144,1.63,1.71,1.51,-0.0737,0.998,1.50-1.65
+LAL @ NOP,Quentin Grimes 10+ pa + LAL win + Ziaire Williams 5+ pra,3,0.6622,0.5342,1.87,1.97,1.72,-0.0792,1.017,1.65-1.85
+LAL @ NOP,Quentin Grimes 10+ pa + LAL win + Matisse Thybulle 5+ pra,3,0.6535,0.5321,1.88,1.97,1.72,-0.0829,1.016,1.65-1.85
+LAL @ NOP,LAL win + Quentin Grimes 10+ pra + Ziaire Williams 5+ pra,3,0.7216,0.594,1.68,1.77,1.53,-0.0925,1.01,1.50-1.65
+LAL @ NOP,LAL win + Quentin Grimes 1+ 3pm + Austin Reaves 1+ 3pm,3,0.6821,0.5683,1.76,1.85,1.59,-0.0956,1.011,1.50-1.65
 MIA @ OKC,Klay Thompson 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.648,0.4561,2.19,2.3,2.2,0.0013,0.997,2.10-2.50
 MIA @ OKC,Klay Thompson pts under 13.5 + Bennett Stirtz 10+ pra,2,0.509,0.4058,2.46,2.59,2.45,-0.0075,0.997,2.10-2.50
 MIA @ OKC,Ryan Conwell 3pm under 1.5 + Bennett Stirtz 10+ pra,2,0.6399,0.4597,2.18,2.28,2.15,-0.0121,0.994,2.10-2.50
