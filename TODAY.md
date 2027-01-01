@@ -1,6 +1,6 @@
 # NBA model · Fri 01 Jan 2027 (US date)
 
-Updated **Sat 02 Jan, 10:33 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 02 Jan, 10:38 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -45,8 +45,8 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Amen Thompson AST over 7.5 (8+) | DAL @ HOU | draftkings | 16.80 | 15.02 | 10.16 | 9.8% | 5.6% | 6.7% | +11.8% | +65.3% | 0.2% |
 | Gradey Dick REB over 7.5 (8+) | LAC @ TOR | draftkings | 27.00 | 24.21 | 16.43 | 6.1% | 3.5% | 4.1% | +11.6% | +64.3% | 0.1% |
 | Immanuel Quickley PA over 34.5 (35+) | LAC @ TOR | draftkings | 6.96 | 6.24 | 4.24 | 23.6% | 13.4% | 16.0% | +11.6% | +64.3% | 0.5% |
-| Alperen Sengun AST over 11.5 (12+) | DAL @ HOU | draftkings | 14.00 | 12.66 | 8.72 | 11.5% | 6.7% | 7.9% | +10.6% | +60.6% | 0.2% |
 | Kel'el Ware AST over 5.5 (6+) | PHI @ MIL | draftkings | 26.00 | 23.53 | 16.20 | 6.2% | 3.6% | 4.2% | +10.6% | +60.5% | 0.1% |
+| Alperen Sengun AST over 11.5 (12+) | DAL @ HOU | draftkings | 14.00 | 12.66 | 8.72 | 11.5% | 6.7% | 7.9% | +10.6% | +60.6% | 0.2% |
 | Jaren Jackson Jr. PTS over 19.5 (20+) | BOS @ UTA | draftkings | 7.10 | 6.43 | 4.44 | 22.5% | 13.2% | 15.6% | +10.4% | +59.8% | 0.4% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
