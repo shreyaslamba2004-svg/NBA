@@ -1,13 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-NYK @ PHX,NYK win + Josh Hart 10+ pa,2,0.5244,0.4667,2.14,2.25,2.15,0.003,1.023,2.10-2.50
-NYK @ PHX,NYK win + Mikal Bridges 10+ pts,2,0.5012,0.4535,2.2,2.32,2.2,-0.0014,1.025,2.10-2.50
-NYK @ PHX,NYK win + Jalen Brunson 4+ ast,2,0.5055,0.4599,2.17,2.28,2.16,-0.0071,1.021,2.10-2.50
-NYK @ PHX,NYK win + Mikal Bridges 15+ pra,2,0.5235,0.479,2.09,2.19,2.07,-0.0096,1.021,1.85-2.10
+NYK @ PHX,Jalen Brunson 26+ pts + Miles Bridges 1+ 3pm,2,0.5432,0.4442,2.25,2.36,2.29,0.0189,1.005,2.10-2.50
+NYK @ PHX,Jalen Brunson 26+ pts + Josh Hart 10+ pa,2,0.5416,0.4481,2.23,2.34,2.27,0.0183,1.009,2.10-2.50
+NYK @ PHX,Jalen Brunson 26+ pts + Mikal Bridges 10+ pts,2,0.5164,0.4339,2.3,2.42,2.33,0.012,1.008,2.10-2.50
+NYK @ PHX,Jalen Brunson 26+ pts + Karl-Anthony Towns 15+ pa,2,0.561,0.4795,2.09,2.19,2.1,0.005,1.007,1.85-2.10
+NYK @ PHX,Jalen Brunson 26+ pts + Mikal Bridges 10+ pr,2,0.5757,0.4866,2.06,2.16,2.06,0.0034,1.002,1.85-2.10
 NYK @ PHX,NYK win + Karl-Anthony Towns 15+ pa,2,0.5417,0.4992,2.0,2.1,1.98,-0.0139,1.019,1.85-2.10
-NYK @ PHX,NYK win + Mikal Bridges 10+ pr,2,0.5526,0.5044,1.98,2.08,1.94,-0.0219,1.007,1.85-2.10
-NYK @ PHX,Miles Bridges 2+ 3pm + Collin Gillespie 10+ pra,2,0.6259,0.5159,1.94,2.04,1.83,-0.0572,1.002,1.65-1.85
-NYK @ PHX,Miles Bridges 2+ 3pm + Mikal Bridges 10+ pr,2,0.6271,0.5151,1.94,2.04,1.83,-0.0581,1.0,1.65-1.85
-NYK @ PHX,Josh Hart 1+ 3pm + Mikal Bridges 10+ pts,2,0.686,0.6044,1.65,1.74,1.52,-0.084,1.002,1.50-1.65
-NYK @ PHX,Josh Hart 10+ pa + Miles Bridges 1+ 3pm + Mikal Bridges 10+ pts,3,0.6733,0.5462,1.83,1.92,1.62,-0.1156,1.005,1.50-1.65
-NYK @ PHX,Josh Hart 10+ pa + Miles Bridges 1+ 3pm + Jalen Brunson 4+ ast,3,0.6824,0.5568,1.8,1.89,1.59,-0.1163,1.006,1.50-1.65
-NYK @ PHX,Miles Bridges 1+ 3pm + Josh Hart 1+ 3pm + Mikal Bridges 10+ pts,3,0.6141,0.5021,1.99,2.09,1.76,-0.1184,1.004,1.65-1.85
+NYK @ PHX,Josh Hart 1+ 3pm + Mikal Bridges 10+ pts,2,0.686,0.6064,1.65,1.73,1.51,-0.085,1.002,1.50-1.65
+NYK @ PHX,Josh Hart 1+ 3pm + Miles Bridges 15+ pa,2,0.6541,0.5801,1.72,1.81,1.57,-0.0868,1.001,1.50-1.65
+NYK @ PHX,Josh Hart 1+ 3pm + Miles Bridges 20+ pra,2,0.6746,0.5997,1.67,1.75,1.52,-0.0895,0.999,1.50-1.65
+NYK @ PHX,Miles Bridges 1+ 3pm + Josh Hart 1+ 3pm + Mikal Bridges 10+ pts,3,0.6141,0.4987,2.01,2.11,1.77,-0.116,1.004,1.65-1.85
+NYK @ PHX,Josh Hart 10+ pa + Mikal Bridges 10+ pts + Miles Bridges 15+ pa,3,0.6117,0.5083,1.97,2.07,1.73,-0.1193,1.01,1.65-1.85
+NYK @ PHX,Miles Bridges 1+ 3pm + Josh Hart 1+ 3pm + Jalen Brunson 4+ ast,3,0.6211,0.5086,1.97,2.06,1.73,-0.1194,1.004,1.65-1.85
