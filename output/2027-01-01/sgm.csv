@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-PHI @ MIL,Jaylen Brown 21+ pts + PHI win,2,0.4046,0.4322,2.31,2.43,2.44,0.0546,1.05,2.10-2.50
-PHI @ MIL,Anfernee Simons 3pm under 2.5 + Dean Wade 3pm under 1.5,2,0.6649,0.4319,2.32,2.43,2.41,0.0413,1.003,2.10-2.50
-PHI @ MIL,Kel'el Ware pts under 16.5 + PHI win,2,0.5026,0.4473,2.24,2.35,2.32,0.0392,1.035,2.10-2.50
-PHI @ MIL,Anfernee Simons pts under 10.5 + AJ Green 5+ pa,2,0.6382,0.4981,2.01,2.11,2.03,0.0097,0.999,1.85-2.10
-PHI @ MIL,Anfernee Simons pts under 10.5 + Joel Embiid 20+ pra,2,0.6368,0.5018,1.99,2.09,2.0,0.0053,0.998,1.85-2.10
-PHI @ MIL,Anfernee Simons pts under 10.5 + Tyrese Maxey 1+ 3pm,2,0.6109,0.4829,2.07,2.17,2.07,0.0017,0.995,1.85-2.10
-PHI @ MIL,Dean Wade 3pm under 1.5 + PHI win,2,0.6827,0.5747,1.74,1.83,1.7,-0.0212,0.994,1.65-1.85
-PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 4+ ast,2,0.7188,0.5396,1.85,1.95,1.8,-0.0267,0.997,1.65-1.85
-PHI @ MIL,Anfernee Simons 3pm under 2.5 + AJ Green 5+ pa,2,0.73,0.5576,1.79,1.88,1.74,-0.0292,1.0,1.65-1.85
-PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 1+ 3pm,2,0.8148,0.6361,1.57,1.65,1.51,-0.0374,1.0,1.50-1.65
-PHI @ MIL,PHI win + Tyrese Maxey 4+ ast,2,0.6504,0.6269,1.6,1.67,1.5,-0.0596,1.011,1.50-1.65
-PHI @ MIL,Tyrese Maxey 4+ ast + Nate Ament 10+ pr,2,0.6796,0.5954,1.68,1.76,1.54,-0.0839,1.0,1.50-1.65
+PHI @ MIL,Jaylen Brown 21+ pts + PHI win,2,0.4132,0.4316,2.32,2.43,2.44,0.0529,1.041,2.10-2.50
+PHI @ MIL,Dean Wade 3pm under 1.5 + Anfernee Simons 3pm under 2.5,2,0.6887,0.4362,2.29,2.41,2.41,0.0517,1.001,2.10-2.50
+PHI @ MIL,Dean Wade 3pm under 1.5 + Kel'el Ware 2+ ast,2,0.6503,0.4281,2.34,2.45,2.42,0.035,1.001,2.10-2.50
+PHI @ MIL,Anfernee Simons pts under 10.5 + Joel Embiid 20+ pra,2,0.6385,0.5029,1.99,2.09,2.0,0.0075,1.0,1.85-2.10
+PHI @ MIL,Anfernee Simons pts under 10.5 + AJ Green 5+ pa,2,0.6328,0.4968,2.01,2.11,2.03,0.007,0.998,1.85-2.10
+PHI @ MIL,Anfernee Simons pts under 10.5 + Tyrese Maxey 1+ 3pm,2,0.6138,0.4845,2.06,2.17,2.07,0.0049,0.998,1.85-2.10
+PHI @ MIL,Dean Wade 3pm under 1.5 + PHI win,2,0.7112,0.5822,1.72,1.8,1.7,-0.0085,0.993,1.65-1.85
+PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 4+ ast,2,0.7509,0.5491,1.82,1.91,1.8,-0.0095,1.001,1.65-1.85
+PHI @ MIL,Dean Wade 3pm under 1.5 + LeBron James 1+ 3pm,2,0.7755,0.5783,1.73,1.82,1.7,-0.0197,0.998,1.65-1.85
+PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 25+ pra,2,0.8106,0.61,1.64,1.72,1.6,-0.0243,0.997,1.50-1.65
+PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 1+ 3pm,2,0.8513,0.6443,1.55,1.63,1.51,-0.025,0.999,1.50-1.65
+PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 6+ reb,2,0.786,0.5975,1.67,1.76,1.63,-0.0278,0.997,1.50-1.65
 DAL @ HOU,Fred VanVleet 11+ pts + HOU win,2,0.4272,0.4654,2.15,2.26,2.32,0.0812,1.057,2.10-2.50
 DAL @ HOU,Walter Clayton Jr. 12+ pts + Max Christie 10+ pr,2,0.6247,0.4177,2.39,2.51,2.48,0.0367,1.007,2.10-2.50
 DAL @ HOU,Walter Clayton Jr. 12+ pts + Morez Johnson Jr. 10+ pa,2,0.6604,0.44,2.27,2.39,2.36,0.0366,1.006,2.10-2.50
