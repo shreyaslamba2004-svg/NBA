@@ -16,8 +16,8 @@ NYK @ DEN,DEN win + Cameron Johnson 2+ 3pm,2,0.3916,0.4113,2.43,2.55,2.37,-0.023
 NYK @ DEN,DEN win + Cameron Johnson 15+ pra,2,0.46,0.4852,2.06,2.16,2.0,-0.0295,1.024,1.85-2.10
 NYK @ DEN,Trevon Brazile reb under 5.5 + Cameron Johnson 1+ 3pm,2,0.5425,0.4238,2.36,2.48,2.27,-0.0397,0.999,2.10-2.50
 NYK @ DEN,DEN win + Nikola Jokic 6+ ast,2,0.4814,0.5246,1.91,2.0,1.82,-0.0448,1.02,1.65-1.85
-NYK @ DEN,DEN -4.5 + Cameron Johnson 10+ pra,2,0.4224,0.4606,2.17,2.28,2.06,-0.0528,1.005,1.85-2.10
 NYK @ DEN,Julian Strawther pts under 13.5 + Cameron Johnson 10+ pra,2,0.5856,0.4802,2.08,2.19,1.96,-0.06,0.999,1.85-2.10
+NYK @ DEN,DEN win + Nikola Jokic 8+ reb,2,0.4395,0.4798,2.08,2.19,1.95,-0.0625,1.002,1.85-2.10
 NYK @ DEN,DEN win + Karl-Anthony Towns 20+ pr,2,0.5212,0.568,1.76,1.85,1.63,-0.0735,0.989,1.50-1.65
 NYK @ DEN,DEN win + Karl-Anthony Towns 25+ pra,2,0.5086,0.5516,1.81,1.9,1.68,-0.0742,0.987,1.65-1.85
 NYK @ DEN,Christian Braun 10+ pts + Nikola Jokic 6+ ast,2,0.5961,0.5212,1.92,2.01,1.77,-0.0769,1.007,1.65-1.85
@@ -26,15 +26,12 @@ NYK @ DEN,Jalen Brunson 4+ ast + Nikola Jokic 8+ reb + Karl-Anthony Towns 25+ pr
 MIN @ IND,Ivica Zubac pra under 26.5 + LaMelo Ball 15+ pts,2,0.5514,0.4113,2.43,2.55,2.37,-0.0242,0.997,2.10-2.50
 MIN @ IND,Ivica Zubac pra under 26.5 + LaMelo Ball 2+ 3pm,2,0.5848,0.4478,2.23,2.34,2.17,-0.0292,1.002,2.10-2.50
 MIN @ IND,Ivica Zubac ra under 13.5 + LaMelo Ball 15+ pts,2,0.5793,0.4384,2.28,2.39,2.21,-0.0297,0.996,2.10-2.50
+MIN @ IND,Ivica Zubac pra under 26.5 + LaMelo Ball 15+ pr,2,0.629,0.4824,2.07,2.18,2.01,-0.0307,1.001,1.85-2.10
 MIN @ IND,Ivica Zubac ra under 13.5 + LaMelo Ball 2+ 3pm,2,0.6149,0.4779,2.09,2.2,2.02,-0.0337,1.002,1.85-2.10
 MIN @ IND,Ivica Zubac ast under 2.5 + LaMelo Ball 15+ pts,2,0.6257,0.4794,2.09,2.19,2.01,-0.0343,0.999,1.85-2.10
-MIN @ IND,Ivica Zubac pra under 26.5 + LaMelo Ball 20+ pra,2,0.6318,0.4894,2.04,2.15,1.97,-0.0349,1.0,1.85-2.10
 MIN @ IND,Ivica Zubac ast under 2.5 + LaMelo Ball 2+ 3pm,2,0.6654,0.5234,1.91,2.01,1.84,-0.0365,1.006,1.65-1.85
-MIN @ IND,Ivica Zubac ra under 13.5 + LaMelo Ball 20+ pra,2,0.6635,0.5216,1.92,2.01,1.84,-0.0406,0.999,1.65-1.85
+MIN @ IND,Ivica Zubac ast under 2.5 + LaMelo Ball 15+ pr,2,0.711,0.5602,1.79,1.87,1.71,-0.0444,0.999,1.65-1.85
 MIN @ IND,Ivica Zubac ast under 2.5 + Ayo Dosunmu 10+ pts,2,0.6905,0.5461,1.83,1.92,1.75,-0.0465,0.998,1.65-1.85
-MIN @ IND,LaMelo Ball 2+ 3pm + Ayo Dosunmu 10+ pts + Jaden McDaniels 4+ reb,3,0.6588,0.5664,1.77,1.85,1.53,-0.1351,1.004,1.50-1.65
-MIN @ IND,LaMelo Ball 20+ pa + Ayo Dosunmu 10+ pts + Jaden McDaniels 4+ reb,3,0.6483,0.5576,1.79,1.88,1.55,-0.1354,1.004,1.50-1.65
-MIN @ IND,Ayo Dosunmu 10+ pts + LaMelo Ball 25+ pra + Jaden McDaniels 4+ reb,3,0.6309,0.5484,1.82,1.91,1.58,-0.1356,1.007,1.50-1.65
 MIA @ NOP,Ryan Conwell 3pm under 1.5 + Jalen Green 10+ pts,2,0.5756,0.419,2.39,2.51,2.36,-0.0092,0.999,2.10-2.50
 MIA @ NOP,Ryan Conwell 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6005,0.4439,2.25,2.37,2.22,-0.0155,0.999,2.10-2.50
 MIA @ NOP,Ryan Conwell 3pm under 1.5 + Giannis Antetokounmpo 8+ reb,2,0.6228,0.461,2.17,2.28,2.13,-0.0177,0.997,2.10-2.50

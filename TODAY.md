@@ -1,6 +1,6 @@
 # NBA model · Sat 02 Jan 2027 (US date)
 
-Updated **Sun 03 Jan, 02:34 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 03 Jan, 02:39 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -71,7 +71,7 @@ Game lines below assume every questionable player sits; each game's section show
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | CLE @ CHA | Sun 03 Jan 05:00 | 109.9–113.6 | CLE 40% | 2.52 / 1.66 | CHA -3.5 | 223.5 | CHA +2.5 covers 66%; o216.5 64% |
-| NYK @ DEN | Sun 03 Jan 09:00 | 111.1–114.3 | NYK 41% | 2.44 / 1.70 | DEN -3.5 | 225.5 | DEN -4.5 covers 47%; o226.5 47% |
+| NYK @ DEN | Sun 03 Jan 09:00 | 111.1–114.3 | NYK 41% | 2.44 / 1.70 | DEN -3.5 | 225.5 | DEN -3.5 covers 50%; o226.5 47% |
 | MIN @ IND | Sun 03 Jan 11:00 | 113.8–116.5 | MIN 42% | 2.36 / 1.73 | IND -2.5 | 230.5 | IND +2.5 covers 64%; o227.5 56% |
 | MIA @ NOP | Sun 03 Jan 11:00 | 119.6–113.3 | MIA 67% | 1.49 / 3.06 | NOP +6.5 | 232.5 | NOP +6.5 covers 50%; o231.5 52% |
 | DAL @ ATL | Sun 03 Jan 11:30 | 109.0–116.9 | DAL 29% | 3.49 / 1.40 | ATL -7.5 | 225.5 | ATL -6.5 covers 54%; o224.5 53% |
@@ -219,10 +219,10 @@ Out: Kris Dunn (DEN), Rui Hachimura (DEN), Spencer Jones (DEN), Derrick Jones Jr
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 111.1–114.3 | NYK 41% | 2.44 / 1.70 | DEN -3.5 | 225.5 | DEN -4.5 covers 47%; o226.5 47% |
-| Expected (weighted by chance each plays) | 112.2–114.2 | NYK 45% | 2.22 / 1.82 | DEN -2.5 | 226.5 | DEN -4.5 covers 43%; o226.5 49% |
-| if OG Anunoby plays | 112.5–114.0 | NYK 46% | 2.19 / 1.84 | DEN -1.5 | 226.5 | DEN -4.5 covers 42%; o226.5 50% |
-| if Landry Shamet plays | 112.4–114.5 | NYK 44% | 2.28 / 1.78 | DEN -2.5 | 226.5 | DEN -4.5 covers 44%; o226.5 50% |
+| Confirmed players only | 111.1–114.3 | NYK 41% | 2.44 / 1.70 | DEN -3.5 | 225.5 | DEN -3.5 covers 50%; o226.5 47% |
+| Expected (weighted by chance each plays) | 112.2–114.2 | NYK 45% | 2.22 / 1.82 | DEN -2.5 | 226.5 | DEN -3.5 covers 46%; o226.5 49% |
+| if OG Anunoby plays | 112.5–114.0 | NYK 46% | 2.19 / 1.84 | DEN -1.5 | 226.5 | DEN -3.5 covers 45%; o226.5 50% |
+| if Landry Shamet plays | 112.4–114.5 | NYK 44% | 2.28 / 1.78 | DEN -2.5 | 226.5 | DEN -3.5 covers 47%; o226.5 50% |
 
 **Questionable players: chance to play, and their projection if they do**
 
@@ -364,7 +364,7 @@ Out: Tyrese Haliburton (IND), Quenton Jackson (IND), Ben Sheppard (IND), Joan Be
 | Jaden McDaniels | 97% | 36.9<br><sub>36,36,33,34,37</sub> | 19.0<br><sub>9,22,22,25,16</sub> | 18.5 · –<br><sub>o 48% · u 52%</sub> | 6.3<br><sub>6,5,5,4,4</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 4.0<br><sub>2,3,4,4,5</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>0,2,2,1,1</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 1.4 | 0.9 | 2.1 | 29.3 |
 | Ayo Dosunmu | 99% | 36.1<br><sub>36,35,34,33,31</sub> | 20.0<br><sub>14,18,8,16,17</sub> | 17.5 · –<br><sub>o 48% · u 52%</sub> | 4.8<br><sub>2,7,2,9,7</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 4.4<br><sub>6,4,6,4,3</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 2.1<br><sub>0,3,1,2,1</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.3 | 0.6 | 2.2 | 29.2 |
 | Rudy Gobert | 97% | 35.8<br><sub>40,33,36,36,40</sub> | 13.0<br><sub>23,10,17,17,20</sub> | 12.5 · –<br><sub>o 48% · u 52%</sub> | 13.4<br><sub>18,13,14,20,16</sub> | 12.5<br><sub>o 49% · u 51%</sub> | 2.9<br><sub>3,5,0,6,4</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.9 | 1.4 | 1.6 | 29.3 |
-| LaMelo Ball | 99% | 33.8<br><sub>31,35,32,27,32</sub> | 24.4<br><sub>11,21,15,14,23</sub> | 19.5 · –<br><sub>o 54% · u 46%</sub> | 4.8<br><sub>5,6,5,3,3</sub> | 5.5<br><sub>o 41% · u 59%</sub> | 7.3<br><sub>8,4,6,7,4</sub> | 6.5<br><sub>o 55% · u 45%</sub> | 3.7<br><sub>1,3,2,2,4</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 1.3 | 0.3 | 3.5 | 36.5 |
+| LaMelo Ball | 99% | 33.8<br><sub>31,35,32,27,32</sub> | 24.4<br><sub>11,21,15,14,23</sub> | 19.5 · –<br><sub>o 54% · u 46%</sub> | 4.8<br><sub>5,6,5,3,3</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 7.3<br><sub>8,4,6,7,4</sub> | 6.5<br><sub>o 55% · u 45%</sub> | 3.7<br><sub>1,3,2,2,4</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 1.3 | 0.3 | 3.5 | 36.5 |
 | Donte DiVincenzo | 98% | 27.3<br><sub>-,24,-,21,24</sub> | 12.1<br><sub>-,13,-,8,3</sub> |  | 3.4<br><sub>-,0,-,5,1</sub> |  | 3.3<br><sub>-,3,-,3,4</sub> |  | 2.2<br><sub>-,4,-,2,1</sub> |  | 1.1 | 0.4 | 1.4 | 18.7 |
 | Trey Lyles | 99% | 24.7<br><sub>20,27,23,24,15</sub> | 8.5<br><sub>8,9,5,8,5</sub> |  | 5.9<br><sub>3,6,11,4,3</sub> |  | 1.6<br><sub>0,3,2,4,2</sub> |  | 1.2<br><sub>2,1,1,2,1</sub> |  | 0.6 | 0.4 | 0.8 | 16.0 |
 | Cody Williams | 58% | 22.5<br><sub>-,-,16,24,30</sub> | 7.3<br><sub>-,-,11,7,19</sub> |  | 3.1<br><sub>-,-,3,5,3</sub> |  | 1.2<br><sub>-,-,0,1,5</sub> |  | 0.7<br><sub>-,-,3,0,3</sub> |  | 0.7 | 0.5 | 1.0 | 11.5 |
@@ -419,7 +419,7 @@ Out: Tyrese Haliburton (IND), Quenton Jackson (IND), Ben Sheppard (IND), Joan Be
 | Jaden McDaniels (MIN) | 97% | 35.2<br><sub>36,36,33,34,37</sub> | 17.5<br><sub>9,22,22,25,16</sub> | 18.5 · –<br><sub>o 48% · u 52%</sub> | 6.0<br><sub>6,5,5,4,4</sub> | 5.5<br><sub>o 55% · u 45%</sub> | 3.5<br><sub>2,3,4,4,5</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>0,2,2,1,1</sub> | 1.5<br><sub>o 43% · u 57%</sub> | 1.3 | 0.9 | 1.9 | 27.1 |
 | Ayo Dosunmu (MIN) | 99% | 34.1<br><sub>36,35,34,33,31</sub> | 18.1<br><sub>14,18,8,16,17</sub> | 17.5 · –<br><sub>o 48% · u 52%</sub> | 4.5<br><sub>2,7,2,9,7</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 4.1<br><sub>6,4,6,4,3</sub> | 3.5<br><sub>o 53% · u 47%</sub> | 2.0<br><sub>0,3,1,2,1</sub> | 1.5<br><sub>o 56% · u 44%</sub> | 1.2 | 0.6 | 2.0 | 26.7 |
 | Rudy Gobert (MIN) | 97% | 33.9<br><sub>40,33,36,36,40</sub> | 11.9<br><sub>23,10,17,17,20</sub> | 12.5 · –<br><sub>o 48% · u 52%</sub> | 12.6<br><sub>18,13,14,20,16</sub> | 12.5<br><sub>o 49% · u 51%</sub> | 2.8<br><sub>3,5,0,6,4</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.8 | 1.4 | 1.5 | 27.4 |
-| LaMelo Ball (MIN) | 99% | 32.0<br><sub>31,35,32,27,32</sub> | 22.2<br><sub>11,21,15,14,23</sub> | 19.5 · –<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>5,6,5,3,3</sub> | 5.5<br><sub>o 41% · u 59%</sub> | 6.9<br><sub>8,4,6,7,4</sub> | 6.5<br><sub>o 55% · u 45%</sub> | 3.5<br><sub>1,3,2,2,4</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 1.3 | 0.2 | 3.0 | 33.8 |
+| LaMelo Ball (MIN) | 99% | 32.0<br><sub>31,35,32,27,32</sub> | 22.2<br><sub>11,21,15,14,23</sub> | 19.5 · –<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>5,6,5,3,3</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 6.9<br><sub>8,4,6,7,4</sub> | 6.5<br><sub>o 55% · u 45%</sub> | 3.5<br><sub>1,3,2,2,4</sub> | 3.5<br><sub>o 46% · u 54%</sub> | 1.3 | 0.2 | 3.0 | 33.8 |
 | Donte DiVincenzo (MIN) | 98% | 24.9<br><sub>-,24,-,21,24</sub> | 10.8<br><sub>-,13,-,8,3</sub> |  | 3.1<br><sub>-,0,-,5,1</sub> |  | 3.0<br><sub>-,3,-,3,4</sub> |  | 2.0<br><sub>-,4,-,2,1</sub> |  | 1.1 | 0.3 | 1.2 | 16.9 |
 | Terrence Shannon Jr. (MIN) | 100% | 24.1<br><sub>-,-,-,-,-</sub> | 13.5<br><sub>-,-,-,-,-</sub> |  | 2.8<br><sub>-,-,-,-,-</sub> |  | 2.5<br><sub>-,-,-,-,-</sub> |  | 1.3<br><sub>-,-,-,-,-</sub> |  | 0.6 | 0.1 | 1.4 | 18.8 |
 | Trey Lyles (MIN) | 99% | 21.5<br><sub>20,27,23,24,15</sub> | 7.1<br><sub>8,9,5,8,5</sub> |  | 5.2<br><sub>3,6,11,4,3</sub> |  | 1.3<br><sub>0,3,2,4,2</sub> |  | 1.0<br><sub>2,1,1,2,1</sub> |  | 0.5 | 0.4 | 0.6 | 13.7 |
