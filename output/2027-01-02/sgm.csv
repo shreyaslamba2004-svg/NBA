@@ -1,14 +1,14 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 CLE @ CHA,CLE win + James Harden 20+ pa,2,0.3687,0.4511,2.22,2.33,2.26,0.0193,1.059,2.10-2.50
 CLE @ CHA,CLE -2.5 + James Harden 20+ pa,2,0.3192,0.4045,2.47,2.6,2.42,-0.0202,1.065,2.10-2.50
-CLE @ CHA,CLE win + Sam Merrill 5+ pr + James Harden 20+ pa,3,0.3598,0.4208,2.38,2.5,2.32,-0.0241,1.068,2.10-2.50
-CLE @ CHA,CLE win + Sam Merrill 5+ pr,2,0.4304,0.5224,1.91,2.01,1.86,-0.0279,1.007,1.85-2.10
+CLE @ CHA,CLE win + James Harden 20+ pa + Donovan Mitchell 1+ 3pm,3,0.3476,0.41,2.44,2.56,2.38,-0.0254,1.069,2.10-2.50
 CLE @ CHA,CLE win + Donovan Mitchell 1+ 3pm,2,0.4164,0.5095,1.96,2.06,1.91,-0.0282,1.01,1.85-2.10
-CLE @ CHA,Dennis Schroder pra under 20.5 + Grant Williams 5+ pra,2,0.6436,0.4985,2.01,2.11,1.93,-0.0358,1.0,1.85-2.10
-CLE @ CHA,Dennis Schroder pra under 20.5 + Sam Merrill 5+ pr,2,0.6629,0.5199,1.92,2.02,1.85,-0.0396,1.001,1.65-1.85
-CLE @ CHA,Dennis Schroder ra under 8.5 + Sam Merrill 5+ pr,2,0.6538,0.5228,1.91,2.01,1.82,-0.0475,0.999,1.65-1.85
-CLE @ CHA,Dennis Schroder ast under 5.5 + Grant Williams 5+ pra,2,0.6295,0.5125,1.95,2.05,1.84,-0.0559,1.001,1.65-1.85
-CLE @ CHA,Dennis Schroder 3pm under 1.5 + Sam Merrill 5+ pr,2,0.6792,0.5818,1.72,1.8,1.59,-0.0766,0.999,1.50-1.65
+CLE @ CHA,CLE win + Grant Williams 5+ pra,2,0.4129,0.4945,2.02,2.12,1.95,-0.0356,0.994,1.85-2.10
+CLE @ CHA,CLE win + Christian Anderson 5+ pr,2,0.4097,0.4936,2.03,2.13,1.95,-0.0372,0.995,1.85-2.10
+CLE @ CHA,Dennis Schroder ra under 8.5 + Christian Anderson 5+ pa,2,0.6423,0.5216,1.92,2.01,1.81,-0.054,0.999,1.65-1.85
+CLE @ CHA,Dennis Schroder ast under 5.5 + Grant Williams 5+ pra,2,0.6295,0.5121,1.95,2.05,1.84,-0.0556,1.001,1.65-1.85
+CLE @ CHA,Dennis Schroder ra under 8.5 + Donovan Mitchell 1+ 3pm,2,0.6318,0.5199,1.92,2.02,1.81,-0.0566,1.001,1.65-1.85
+CLE @ CHA,Dennis Schroder 3pm under 1.5 + Christian Anderson 5+ pa,2,0.6684,0.5696,1.76,1.84,1.63,-0.0738,1.0,1.50-1.65
 CLE @ CHA,Dennis Schroder 3pm under 1.5 + Donovan Mitchell 1+ 3pm,2,0.6566,0.5671,1.76,1.85,1.63,-0.0773,1.001,1.50-1.65
 CLE @ CHA,Dennis Schroder 3pm under 1.5 + Naz Reid 1+ 3pm,2,0.652,0.5639,1.77,1.86,1.64,-0.0778,1.001,1.50-1.65
 NYK @ DEN,DEN win + Christian Braun 10+ pts,2,0.3949,0.4114,2.43,2.55,2.41,-0.0076,1.042,2.10-2.50
@@ -44,18 +44,18 @@ MIA @ NOP,Ryan Conwell 3pm under 1.5 + Jeremiah Fears 10+ pr,2,0.6555,0.4956,2.0
 MIA @ NOP,Klay Thompson 3pm under 3.5 + Jalen Green 10+ pr,2,0.706,0.5358,1.87,1.96,1.82,-0.027,0.999,1.65-1.85
 MIA @ NOP,Klay Thompson 3pm under 3.5 + Jeremiah Fears 10+ pr,2,0.7225,0.5575,1.79,1.88,1.74,-0.031,1.001,1.65-1.85
 MIA @ NOP,Klay Thompson 3pm under 3.5 + Derik Queen 4+ reb,2,0.6755,0.5306,1.88,1.98,1.81,-0.0376,1.001,1.65-1.85
-DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Kingston Flemings 4+ ast,2,0.6009,0.4501,2.22,2.33,2.18,-0.0188,1.001,2.10-2.50
-DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Dyson Daniels 10+ pr,2,0.6749,0.5072,1.97,2.07,1.93,-0.0214,1.0,1.85-2.10
+DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Kingston Flemings 4+ ast,2,0.6009,0.4493,2.23,2.34,2.18,-0.0182,1.001,2.10-2.50
+DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Dyson Daniels 10+ pr,2,0.6749,0.5075,1.97,2.07,1.93,-0.0216,1.0,1.85-2.10
 DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Kingston Flemings 10+ pa,2,0.6558,0.4995,2.0,2.1,1.95,-0.0263,1.0,1.85-2.10
-DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Dyson Daniels 4+ reb,2,0.6631,0.5043,1.98,2.08,1.93,-0.0263,0.999,1.85-2.10
-DAL @ ATL,Morez Johnson Jr. pr under 20.5 + CJ McCollum 1+ 3pm,2,0.5614,0.4242,2.36,2.48,2.28,-0.031,0.992,2.10-2.50
-DAL @ ATL,Morez Johnson Jr. pts under 12.5 + Kingston Flemings 4+ ast,2,0.5673,0.4366,2.29,2.41,2.22,-0.0321,1.0,2.10-2.50
-DAL @ ATL,Zaccharie Risacher 3pm under 1.5 + Dyson Daniels 10+ pr,2,0.627,0.5115,1.96,2.05,1.84,-0.0571,1.0,1.65-1.85
-DAL @ ATL,Corey Kispert 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6855,0.5677,1.76,1.85,1.65,-0.063,1.0,1.65-1.85
-DAL @ ATL,ATL win + Dyson Daniels 15+ pr,2,0.5186,0.5284,1.89,1.99,1.77,-0.0659,1.016,1.65-1.85
-DAL @ ATL,ATL win + Kingston Flemings 15+ pra,2,0.5584,0.5817,1.72,1.8,1.59,-0.0729,1.017,1.50-1.65
-DAL @ ATL,Luguentz Dort 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6929,0.5874,1.7,1.79,1.57,-0.0752,0.996,1.50-1.65
-DAL @ ATL,Luguentz Dort 3pm under 2.5 + Dyson Daniels 1+ stl,2,0.6658,0.5699,1.75,1.84,1.62,-0.0755,0.999,1.50-1.65
+DAL @ ATL,Morez Johnson Jr. pr under 20.5 + Dyson Daniels 1+ stl,2,0.6456,0.4899,2.04,2.14,1.99,-0.0263,0.998,1.85-2.10
+DAL @ ATL,Morez Johnson Jr. pr under 20.5 + CJ McCollum 1+ 3pm,2,0.5614,0.4221,2.37,2.49,2.3,-0.0293,0.992,2.10-2.50
+DAL @ ATL,Morez Johnson Jr. pts under 12.5 + Kingston Flemings 4+ ast,2,0.5673,0.4358,2.29,2.41,2.22,-0.0316,1.0,2.10-2.50
+DAL @ ATL,Corey Kispert 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6855,0.5689,1.76,1.85,1.65,-0.0638,1.0,1.50-1.65
+DAL @ ATL,Corey Kispert 3pm under 2.5 + Dyson Daniels 1+ stl,2,0.6567,0.5499,1.82,1.91,1.7,-0.067,1.0,1.65-1.85
+DAL @ ATL,Corey Kispert 3pm under 2.5 + Dyson Daniels 4+ reb,2,0.6725,0.5653,1.77,1.86,1.64,-0.0703,0.998,1.50-1.65
+DAL @ ATL,Luguentz Dort 3pm under 2.5 + Kingston Flemings 4+ ast,2,0.6182,0.5214,1.92,2.01,1.78,-0.0703,1.0,1.65-1.85
+DAL @ ATL,Corey Kispert 3pm under 2.5 + Kingston Flemings 10+ pa,2,0.6642,0.5583,1.79,1.88,1.66,-0.071,0.997,1.65-1.85
+DAL @ ATL,Luguentz Dort 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6929,0.5877,1.7,1.79,1.57,-0.0754,0.996,1.50-1.65
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Buddy Hield 3pm under 2.5,2,0.6298,0.4491,2.23,2.34,2.22,-0.002,1.002,2.10-2.50
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Jake LaRavia ra under 6.5,2,0.5594,0.4036,2.48,2.6,2.47,-0.0048,1.002,2.10-2.50
 LAL @ CHI,Buddy Hield ra under 5.5 + Quentin Grimes 5+ pa,2,0.586,0.455,2.2,2.31,2.12,-0.0346,1.0,2.10-2.50
@@ -104,13 +104,13 @@ SAC @ PHX,Miles Bridges 3+ ast + Jordan Goodwin 5+ pr,2,0.5949,0.5256,1.9,2.0,1.
 SAC @ PHX,Keegan Murray 3pm under 1.5 + Jordan Goodwin 5+ pr,2,0.6438,0.5627,1.78,1.87,1.63,-0.0832,1.0,1.50-1.65
 SAC @ PHX,PHX win + Miles Bridges 1+ 3pm + Keegan Murray 10+ pr,3,0.5953,0.5629,1.78,1.87,1.51,-0.1495,0.99,1.50-1.65
 BOS @ POR,Derrick White 3pm under 2.5 + Deni Avdija 1+ 3pm,2,0.5636,0.4399,2.27,2.39,2.19,-0.0381,1.001,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pr,2,0.6415,0.5023,1.99,2.09,1.91,-0.0409,0.999,1.85-2.10
-BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pa,2,0.5824,0.4562,2.19,2.3,2.1,-0.0417,0.999,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Donovan Clingan 5+ pa,2,0.6441,0.5064,1.97,2.07,1.89,-0.042,1.0,1.85-2.10
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pr,2,0.6415,0.5014,1.99,2.09,1.91,-0.0404,0.999,1.85-2.10
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pa,2,0.5824,0.4546,2.2,2.31,2.11,-0.0406,0.999,2.10-2.50
+BOS @ POR,Derrick White 3pm under 2.5 + Donovan Clingan 5+ pa,2,0.6441,0.505,1.98,2.08,1.9,-0.0409,1.0,1.85-2.10
 BOS @ POR,Derrick White 3pm under 2.5 + Deni Avdija 4+ ast,2,0.5779,0.4559,2.19,2.3,2.1,-0.0422,1.001,2.10-2.50
 BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.6324,0.5032,1.99,2.09,1.9,-0.0442,1.002,1.85-2.10
-BOS @ POR,Derrick White pts under 16.5 + Deni Avdija 20+ pra,2,0.6251,0.5118,1.95,2.05,1.84,-0.0587,0.999,1.65-1.85
-BOS @ POR,Derrick White pra under 25.5 + Deni Avdija 20+ pra,2,0.6216,0.5131,1.95,2.05,1.83,-0.063,0.998,1.65-1.85
-BOS @ POR,Deni Avdija 6+ ast + Toumani Camara 10+ pr,2,0.59,0.5093,1.96,2.06,1.82,-0.072,1.004,1.65-1.85
-BOS @ POR,Deni Avdija 1+ 3pm + Toumani Camara 10+ pa + Donovan Clingan 15+ pra,3,0.6448,0.5513,1.81,1.9,1.58,-0.1267,1.012,1.50-1.65
-BOS @ POR,Toumani Camara 10+ pa + Deni Avdija 4+ ast + Donovan Clingan 15+ pra,3,0.6612,0.5714,1.75,1.84,1.52,-0.1305,1.011,1.50-1.65
+BOS @ POR,Deni Avdija 6+ ast + Toumani Camara 10+ pr,2,0.59,0.5085,1.97,2.06,1.83,-0.0715,1.004,1.65-1.85
+BOS @ POR,Deni Avdija 6+ ast + Toumani Camara 1+ 3pm,2,0.581,0.5097,1.96,2.06,1.81,-0.0762,1.006,1.65-1.85
+BOS @ POR,Deni Avdija 6+ ast + Donovan Clingan 5+ pa,2,0.5897,0.5097,1.96,2.06,1.81,-0.0762,1.0,1.65-1.85
+BOS @ POR,Deni Avdija 1+ 3pm + Toumani Camara 10+ pa + Donovan Clingan 15+ pra,3,0.6448,0.5482,1.82,1.92,1.6,-0.1249,1.012,1.50-1.65
+BOS @ POR,Toumani Camara 10+ pa + Deni Avdija 4+ ast + Donovan Clingan 15+ pra,3,0.6612,0.5682,1.76,1.85,1.53,-0.1287,1.011,1.50-1.65
