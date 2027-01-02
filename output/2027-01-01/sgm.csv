@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-ORL @ DET,Isaiah Joe pts under 15.5 + Kevin Huerter 10+ pra,2,0.529,0.4421,2.26,2.38,2.25,-0.0041,0.996,2.10-2.50
-ORL @ DET,Isaiah Joe pts under 15.5 + Wendell Carter Jr. 15+ pra,2,0.4957,0.4149,2.41,2.53,2.4,-0.0046,0.996,2.10-2.50
-ORL @ DET,Isaiah Joe pts under 15.5 + Kevin Huerter 5+ pr,2,0.5759,0.4888,2.05,2.15,2.03,-0.0059,1.0,1.85-2.10
-ORL @ DET,Isaiah Joe pts under 15.5 + Wendell Carter Jr. 4+ reb,2,0.5552,0.475,2.11,2.21,2.09,-0.0082,1.001,1.85-2.10
-ORL @ DET,Isaiah Joe pts under 15.5 + Kevin Huerter 5+ pa,2,0.5771,0.493,2.03,2.13,2.01,-0.0082,1.0,1.85-2.10
-ORL @ DET,Duncan Robinson 14+ pts + Kevin Huerter 10+ pra,2,0.456,0.4126,2.42,2.55,2.4,-0.0098,1.003,2.10-2.50
-ORL @ DET,Kevin Huerter 10+ pr + Paul Reed 10+ pr + Wendell Carter Jr. 4+ reb,3,0.6252,0.4976,2.01,2.11,1.79,-0.1108,1.002,1.65-1.85
-ORL @ DET,Kevin Huerter 10+ pr + Daniss Jenkins 1+ 3pm + Duncan Robinson 10+ pa,3,0.5986,0.4837,2.07,2.17,1.83,-0.1142,1.004,1.65-1.85
-ORL @ DET,Kevin Huerter 10+ pra + Wendell Carter Jr. 15+ pra + Paul Reed 10+ pr,3,0.6522,0.5278,1.89,1.99,1.67,-0.1172,1.002,1.65-1.85
-ORL @ DET,Kevin Huerter 10+ pra + Wendell Carter Jr. 15+ pra + Duncan Robinson 10+ pa,3,0.6664,0.5471,1.83,1.92,1.61,-0.1194,1.005,1.50-1.65
-ORL @ DET,Kevin Huerter 10+ pra + Wendell Carter Jr. 15+ pra + Daniss Jenkins 1+ 3pm,3,0.6692,0.5448,1.84,1.93,1.61,-0.1202,1.001,1.50-1.65
-ORL @ DET,Wendell Carter Jr. 15+ pra + Kevin Huerter 5+ pr + Paul Reed 10+ pr,3,0.7067,0.5809,1.72,1.81,1.51,-0.123,1.001,1.50-1.65
+ORL @ DET,Isaiah Joe pts under 15.5 + Kevin Huerter 5+ pr,2,0.5821,0.4901,2.04,2.14,2.03,-0.0033,0.999,1.85-2.10
+ORL @ DET,Isaiah Joe pts under 15.5 + Wendell Carter Jr. 15+ pra,2,0.4976,0.415,2.41,2.53,2.4,-0.0044,0.995,2.10-2.50
+ORL @ DET,Isaiah Joe pts under 15.5 + Kevin Huerter 5+ pa,2,0.5846,0.4944,2.02,2.12,2.01,-0.0056,0.999,1.85-2.10
+ORL @ DET,Isaiah Joe pts under 15.5 + Kevin Huerter 10+ pra,2,0.5294,0.4414,2.27,2.38,2.25,-0.0056,0.993,2.10-2.50
+ORL @ DET,Isaiah Joe pts under 15.5 + Wendell Carter Jr. 4+ reb,2,0.5602,0.4748,2.11,2.21,2.09,-0.0086,0.996,1.85-2.10
+ORL @ DET,Isaiah Joe pts under 15.5 + Paul Reed 10+ pr,2,0.504,0.4283,2.33,2.45,2.3,-0.0137,0.992,2.10-2.50
+ORL @ DET,Isaiah Joe pra under 21.5 + Kevin Huerter 5+ pa,2,0.5908,0.5038,1.98,2.08,1.84,-0.0754,0.999,1.65-1.85
+ORL @ DET,Isaiah Joe pra under 21.5 + Wendell Carter Jr. 5+ pa,2,0.586,0.5038,1.98,2.08,1.83,-0.0789,0.998,1.65-1.85
+ORL @ DET,Kevin Huerter 10+ pra + Wendell Carter Jr. 15+ pra + Paul Reed 10+ pr,3,0.6312,0.5246,1.91,2.0,1.67,-0.1227,1.006,1.65-1.85
+ORL @ DET,Kevin Huerter 10+ pra + Wendell Carter Jr. 15+ pra + Daniss Jenkins 1+ 3pm,3,0.6486,0.5425,1.84,1.94,1.61,-0.124,1.007,1.50-1.65
+ORL @ DET,Wendell Carter Jr. 15+ pra + Kevin Huerter 5+ pr + Paul Reed 10+ pr,3,0.6883,0.5777,1.73,1.82,1.51,-0.1278,1.004,1.50-1.65
+ORL @ DET,Wendell Carter Jr. 15+ pra + Paul Reed 10+ pr + Tristan da Silva 10+ pra,3,0.6761,0.574,1.74,1.83,1.52,-0.1284,1.007,1.50-1.65
 LAC @ TOR,Isaiah Jackson 5+ reb + Brook Lopez 10+ pr,2,0.6234,0.4177,2.39,2.51,2.48,0.0369,1.001,2.10-2.50
 LAC @ TOR,Isaiah Jackson 5+ reb + Kobe Sanders 5+ pr,2,0.6683,0.4509,2.22,2.33,2.29,0.032,0.999,2.10-2.50
 LAC @ TOR,Keaton Wagler pts under 15.5 + TOR win,2,0.5055,0.4338,2.31,2.42,2.35,0.0181,1.042,2.10-2.50
@@ -25,16 +25,16 @@ LAC @ TOR,TOR win + RJ Barrett 4+ reb + Immanuel Quickley 20+ pa,3,0.5409,0.4944
 LAC @ TOR,TOR win + Brook Lopez 10+ pr + Kobe Sanders 5+ pr,3,0.6359,0.5281,1.89,1.99,1.71,-0.0949,0.989,1.65-1.85
 PHI @ MIL,Dean Wade 3pm under 1.5 + Anfernee Simons 3pm under 2.5,2,0.6887,0.4328,2.31,2.43,2.44,0.0555,1.001,2.10-2.50
 PHI @ MIL,Dean Wade 3pm under 1.5 + Kel'el Ware 2+ ast,2,0.6503,0.4203,2.38,2.5,2.48,0.0437,1.001,2.10-2.50
-PHI @ MIL,Joel Embiid 4+ ast + PHI win,2,0.5459,0.4599,2.17,2.28,2.18,0.0035,1.019,2.10-2.50
-PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 4+ ast,2,0.7509,0.5456,1.83,1.92,1.82,-0.0071,1.001,1.65-1.85
+PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 5+ ast,2,0.6279,0.4375,2.29,2.4,2.32,0.0149,1.003,2.10-2.50
 PHI @ MIL,Dean Wade 3pm under 1.5 + PHI win,2,0.7112,0.5822,1.72,1.8,1.7,-0.0085,0.993,1.65-1.85
-PHI @ MIL,Dean Wade 3pm under 1.5 + LeBron James 1+ 3pm,2,0.7755,0.5736,1.74,1.83,1.71,-0.0167,0.998,1.65-1.85
+PHI @ MIL,Dean Wade 3pm under 1.5 + LeBron James 1+ 3pm,2,0.7755,0.5791,1.73,1.81,1.69,-0.0201,0.998,1.65-1.85
+PHI @ MIL,Anfernee Simons pa under 12.5 + Joel Embiid 20+ pra,2,0.6444,0.4829,2.07,2.17,2.03,-0.0204,0.999,1.85-2.10
+PHI @ MIL,Anfernee Simons pa under 12.5 + AJ Green 5+ pa,2,0.639,0.478,2.09,2.2,2.05,-0.0207,0.998,1.85-2.10
 PHI @ MIL,Anfernee Simons 3pm under 2.5 + PHI win,2,0.5816,0.4826,2.07,2.18,2.03,-0.0213,0.987,1.85-2.10
-PHI @ MIL,Anfernee Simons 3pm under 2.5 + LeBron James 1+ 3pm,2,0.6389,0.479,2.09,2.19,2.04,-0.022,1.0,1.85-2.10
-PHI @ MIL,Anfernee Simons pr under 13.5 + Joel Embiid 20+ pra,2,0.6857,0.52,1.92,2.02,1.88,-0.025,1.0,1.85-2.10
-PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 25+ pra,2,0.8106,0.6111,1.64,1.72,1.6,-0.025,0.997,1.50-1.65
+PHI @ MIL,Dean Wade 3pm under 1.5 + Brayden Burries 1+ 3pm,2,0.768,0.5825,1.72,1.8,1.68,-0.022,1.002,1.65-1.85
+PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 25+ pra,2,0.8106,0.6089,1.64,1.72,1.6,-0.0237,0.997,1.50-1.65
+PHI @ MIL,Dean Wade 3pm under 1.5 + Tyrese Maxey 1+ 3pm,2,0.8513,0.644,1.55,1.63,1.51,-0.0248,0.999,1.50-1.65
 PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 6+ reb,2,0.786,0.596,1.68,1.76,1.63,-0.0269,0.997,1.50-1.65
-PHI @ MIL,PHI win + Tyrese Maxey 4+ ast,2,0.6494,0.623,1.61,1.69,1.51,-0.0571,1.011,1.50-1.65
 DAL @ HOU,HOU win + Jabari Smith Jr. 15+ pa,2,0.4226,0.4806,2.08,2.18,2.1,0.0084,1.05,1.85-2.10
 DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4781,2.09,2.2,2.1,0.0031,1.033,1.85-2.10
 DAL @ HOU,Morez Johnson Jr. 15+ pa + Max Christie 10+ pr,2,0.5481,0.4221,2.37,2.49,2.34,-0.0104,1.024,2.10-2.50
