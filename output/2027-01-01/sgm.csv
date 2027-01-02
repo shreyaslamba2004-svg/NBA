@@ -35,18 +35,18 @@ PHI @ MIL,Anfernee Simons pr under 13.5 + Joel Embiid 20+ pra,2,0.6857,0.52,1.92
 PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 25+ pra,2,0.8106,0.6111,1.64,1.72,1.6,-0.025,0.997,1.50-1.65
 PHI @ MIL,Dean Wade 3pm under 1.5 + Joel Embiid 6+ reb,2,0.786,0.596,1.68,1.76,1.63,-0.0269,0.997,1.50-1.65
 PHI @ MIL,PHI win + Tyrese Maxey 4+ ast,2,0.6494,0.623,1.61,1.69,1.51,-0.0571,1.011,1.50-1.65
-DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4522,2.21,2.32,2.28,0.0304,1.033,2.10-2.50
-DAL @ HOU,Reed Sheppard 12+ pa + HOU win,2,0.4361,0.4845,2.06,2.17,2.08,0.0094,1.047,1.85-2.10
-DAL @ HOU,Reed Sheppard 14+ pra + HOU win,2,0.438,0.4883,2.05,2.15,2.06,0.0069,1.044,1.85-2.10
-DAL @ HOU,Kevin Durant 8+ ra + HOU win,2,0.4562,0.486,2.06,2.16,2.06,0.0022,1.019,1.85-2.10
-DAL @ HOU,Jabari Smith Jr. 2+ ast + HOU win,2,0.3867,0.4213,2.37,2.49,2.37,-0.0016,1.022,2.10-2.50
-DAL @ HOU,Amen Thompson 4+ ast + HOU win,2,0.4215,0.4531,2.21,2.32,2.2,-0.0038,1.017,2.10-2.50
-DAL @ HOU,HOU win + Reed Sheppard 5+ pr + Jabari Smith Jr. 15+ pr,3,0.5408,0.598,1.67,1.76,1.55,-0.0752,1.027,1.50-1.65
-DAL @ HOU,HOU win + Max Christie 10+ pr + Jabari Smith Jr. 15+ pr,3,0.4745,0.5159,1.94,2.04,1.78,-0.0792,1.016,1.65-1.85
-DAL @ HOU,Jabari Smith Jr. 15+ pr + Zaccharie Risacher 15+ pra,2,0.6791,0.5966,1.68,1.76,1.54,-0.0803,1.005,1.50-1.65
-DAL @ HOU,HOU win + Max Christie 10+ pr + Jabari Smith Jr. 10+ pa,3,0.5056,0.5517,1.81,1.9,1.66,-0.0828,1.013,1.65-1.85
-DAL @ HOU,HOU win + Jabari Smith Jr. 15+ pr + Santi Aldama 4+ reb,3,0.4775,0.5327,1.88,1.97,1.72,-0.0832,1.021,1.65-1.85
-DAL @ HOU,HOU win + Jabari Smith Jr. 10+ pa + Santi Aldama 4+ reb,3,0.5103,0.5713,1.75,1.84,1.6,-0.0841,1.022,1.50-1.65
+DAL @ HOU,HOU win + Jabari Smith Jr. 15+ pa,2,0.4226,0.4806,2.08,2.18,2.1,0.0084,1.05,1.85-2.10
+DAL @ HOU,Kevin Durant 4+ ast + HOU win,2,0.4379,0.4781,2.09,2.2,2.1,0.0031,1.033,1.85-2.10
+DAL @ HOU,Morez Johnson Jr. 15+ pa + Max Christie 10+ pr,2,0.5481,0.4221,2.37,2.49,2.34,-0.0104,1.024,2.10-2.50
+DAL @ HOU,Jabari Smith Jr. 2+ ast + HOU win,2,0.3867,0.4295,2.33,2.44,2.3,-0.012,1.022,2.10-2.50
+DAL @ HOU,Amen Thompson 4+ ast + HOU win,2,0.4215,0.4669,2.14,2.25,2.11,-0.0132,1.017,2.10-2.50
+DAL @ HOU,Kevin Durant 8+ ra + HOU win,2,0.4562,0.506,1.98,2.08,1.95,-0.0151,1.019,1.85-2.10
+DAL @ HOU,HOU win + Reed Sheppard 10+ pra + Jabari Smith Jr. 15+ pr,3,0.4875,0.5343,1.87,1.97,1.77,-0.0562,1.044,1.65-1.85
+DAL @ HOU,Kevin Durant 8+ ra + Reed Sheppard 5+ pr,2,0.648,0.5296,1.89,1.98,1.78,-0.0577,0.999,1.65-1.85
+DAL @ HOU,HOU win + Reed Sheppard 10+ pra + Jabari Smith Jr. 10+ pa,3,0.5199,0.5709,1.75,1.84,1.65,-0.0586,1.042,1.50-1.65
+DAL @ HOU,Kevin Durant 8+ ra + Reed Sheppard 5+ pa,2,0.652,0.5376,1.86,1.95,1.75,-0.06,1.0,1.65-1.85
+DAL @ HOU,Reed Sheppard 10+ pra + Jabari Smith Jr. 15+ pr,2,0.7076,0.6103,1.64,1.72,1.52,-0.072,1.007,1.50-1.65
+DAL @ HOU,HOU win + Jabari Smith Jr. 15+ pr + Reed Sheppard 5+ pr,3,0.5408,0.5994,1.67,1.75,1.54,-0.076,1.027,1.50-1.65
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 15+ pra,2,0.5555,0.3989,2.51,2.63,2.49,-0.0086,0.998,2.10-2.50
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pa,2,0.5843,0.4306,2.32,2.44,2.28,-0.019,0.998,2.10-2.50
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6412,0.4793,2.09,2.19,2.04,-0.0244,0.998,1.85-2.10
