@@ -1,12 +1,9 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
+BOS @ UTA,Cam Thomas pts under 12.5 + Jaren Jackson Jr. 10+ pa,2,0.5407,0.4149,2.41,2.53,2.41,0.0014,0.99,2.10-2.50
+BOS @ UTA,Cam Thomas pts under 12.5 + Jaren Jackson Jr. 10+ pra,2,0.616,0.491,2.04,2.14,2.02,-0.0062,0.997,1.85-2.10
+BOS @ UTA,Cam Thomas pts under 12.5 + Keyonte George 1+ 3pm,2,0.5923,0.4792,2.09,2.19,2.06,-0.0122,0.996,1.85-2.10
 BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pa,2,0.5843,0.4238,2.36,2.48,2.33,-0.0122,0.998,2.10-2.50
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pra,2,0.6608,0.4979,2.01,2.11,1.95,-0.0268,0.998,1.85-2.10
-BOS @ UTA,Jaren Jackson Jr. 12+ pts + Lauri Markkanen 20+ pr,2,0.5284,0.4213,2.37,2.49,2.3,-0.0301,1.012,2.10-2.50
-BOS @ UTA,Jaren Jackson Jr. 12+ pts + Lauri Markkanen 15+ pa,2,0.5488,0.4364,2.29,2.41,2.22,-0.0307,1.01,2.10-2.50
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Lauri Markkanen 10+ pts,2,0.6537,0.5038,1.98,2.08,1.92,-0.0334,0.999,1.85-2.10
-BOS @ UTA,Jaren Jackson Jr. 12+ pts + Keyonte George 1+ 3pm,2,0.5921,0.4668,2.14,2.25,2.07,-0.0338,1.004,1.85-2.10
-BOS @ UTA,Brice Sensabaugh ra under 6.5 + Jaren Jackson Jr. 10+ pra,2,0.6146,0.5149,1.94,2.04,1.82,-0.0647,1.001,1.65-1.85
-BOS @ UTA,Jaren Jackson Jr. 6+ ra + Keyonte George 1+ 3pm,2,0.596,0.5053,1.98,2.08,1.85,-0.0677,1.004,1.65-1.85
-BOS @ UTA,Jaren Jackson Jr. 6+ ra + Lauri Markkanen 10+ pts,2,0.6121,0.523,1.91,2.01,1.78,-0.0701,1.004,1.65-1.85
+BOS @ UTA,Jaren Jackson Jr. 12+ pts + Lauri Markkanen 20+ pr,2,0.5284,0.4282,2.34,2.45,2.3,-0.0143,1.012,2.10-2.50
+BOS @ UTA,Cam Thomas pts under 12.5 + Lauri Markkanen 10+ pts,2,0.6084,0.496,2.02,2.12,1.99,-0.0148,0.997,1.85-2.10
 BOS @ UTA,Lauri Markkanen 20+ pr + Keyonte George 6+ ast,2,0.642,0.5909,1.69,1.78,1.53,-0.0985,1.002,1.50-1.65
-BOS @ UTA,Lauri Markkanen 15+ pa + Keyonte George 6+ ast + Brice Sensabaugh 1+ 3pm,3,0.5893,0.5276,1.9,1.99,1.61,-0.1486,1.003,1.50-1.65
+BOS @ UTA,Jaren Jackson Jr. 10+ pa + Keyonte George 6+ ast + Lauri Markkanen 4+ reb,3,0.589,0.4917,2.03,2.14,1.78,-0.1224,1.007,1.65-1.85
