@@ -8,9 +8,9 @@ NYK @ DEN,Karl-Anthony Towns 4+ ast + Mikal Bridges 10+ pts,2,0.5222,0.4348,2.3,
 NYK @ DEN,Trevon Brazile reb under 6.5 + Karl-Anthony Towns 25+ pra,2,0.6715,0.5372,1.86,1.95,1.77,-0.0487,1.0,1.65-1.85
 NYK @ DEN,DEN -3.5 + Christian Braun 10+ pa,2,0.3967,0.4144,2.41,2.53,2.29,-0.0491,1.027,2.10-2.50
 NYK @ DEN,Trevon Brazile reb under 6.5 + Karl-Anthony Towns 20+ pr,2,0.6869,0.5514,1.81,1.9,1.72,-0.0493,1.001,1.65-1.85
-NYK @ DEN,Mikal Bridges 10+ pts + Karl-Anthony Towns 1+ 3pm,2,0.6623,0.6003,1.67,1.75,1.52,-0.0883,1.008,1.50-1.65
 NYK @ DEN,Mikal Bridges 10+ pts + Nikola Jokic 8+ reb,2,0.6543,0.5909,1.69,1.78,1.54,-0.0921,1.002,1.50-1.65
-NYK @ DEN,Nikola Jokic 8+ reb + Karl-Anthony Towns 1+ 3pm,2,0.6433,0.5918,1.69,1.77,1.53,-0.0975,1.003,1.50-1.65
+NYK @ DEN,Mikal Bridges 10+ pts + Cameron Johnson 1+ 3pm + Karl-Anthony Towns 30+ pra,3,0.6317,0.5395,1.85,1.95,1.62,-0.1263,1.012,1.50-1.65
+NYK @ DEN,Mikal Bridges 10+ pts + Cameron Johnson 1+ 3pm + Christian Braun 10+ pa,3,0.627,0.5326,1.88,1.97,1.64,-0.1289,1.007,1.50-1.65
 MIN @ IND,game over 226.5 + Aaron Nesmith 10+ pts,2,0.4827,0.4082,2.45,2.57,2.4,-0.0224,1.031,2.10-2.50
 MIN @ IND,game over 226.5 + Andrew Nembhard 6+ ast,2,0.4509,0.3939,2.54,2.67,2.47,-0.0271,1.039,2.10-2.50
 MIN @ IND,game over 226.5 + LaMelo Ball 20+ pa,2,0.4823,0.4252,2.35,2.47,2.29,-0.0275,1.042,2.10-2.50
@@ -83,15 +83,17 @@ BKN @ GSW,GSW win + Anthony Davis 1+ blk,2,0.513,0.5493,1.82,1.91,1.73,-0.0512,0
 BKN @ GSW,GSW win + Anthony Davis 8+ reb,2,0.5004,0.549,1.82,1.91,1.71,-0.06,0.996,1.65-1.85
 BKN @ GSW,GSW win + Julius Randle 4+ reb,2,0.5356,0.5927,1.69,1.77,1.58,-0.0608,0.998,1.50-1.65
 BKN @ GSW,Anthony Davis 1+ blk + Brandon Williams 10+ pr,2,0.6501,0.5924,1.69,1.77,1.52,-0.0987,0.998,1.50-1.65
-SAC @ PHX,Domantas Sabonis pra under 28.5 + PHX win,2,0.5513,0.4617,2.17,2.27,2.14,-0.0135,1.023,2.10-2.50
-SAC @ PHX,Domantas Sabonis pr under 24.5 + PHX win,2,0.5495,0.4633,2.16,2.27,2.12,-0.0178,1.021,2.10-2.50
-SAC @ PHX,Domantas Sabonis pa under 17.5 + PHX win,2,0.5541,0.4787,2.09,2.19,2.05,-0.021,1.028,1.85-2.10
-SAC @ PHX,Domantas Sabonis pts under 12.5 + PHX win,2,0.4981,0.431,2.32,2.44,2.27,-0.0214,1.029,2.10-2.50
-SAC @ PHX,Domantas Sabonis ra under 15.5 + PHX win,2,0.5526,0.4764,2.1,2.2,2.02,-0.0355,1.009,1.85-2.10
-SAC @ PHX,Domantas Sabonis reb under 11.5 + PHX win,2,0.5516,0.4789,2.09,2.19,1.99,-0.0485,1.002,1.85-2.10
-SAC @ PHX,Keegan Murray 3pm under 1.5 + PHX win,2,0.5622,0.5145,1.94,2.04,1.84,-0.0545,1.017,1.65-1.85
-SAC @ PHX,Domantas Sabonis ra under 15.5 + Devin Booker 1+ 3pm,2,0.6135,0.5136,1.95,2.04,1.83,-0.0612,1.002,1.65-1.85
-SAC @ PHX,Domantas Sabonis ra under 15.5 + Keegan Murray 5+ pa,2,0.6209,0.5146,1.94,2.04,1.82,-0.0621,0.997,1.65-1.85
+SAC @ PHX,Domantas Sabonis pra under 28.5 + PHX win,2,0.5108,0.4516,2.21,2.33,2.14,-0.0351,1.026,2.10-2.50
+SAC @ PHX,Domantas Sabonis pa under 17.5 + PHX win,2,0.5216,0.4711,2.12,2.23,2.05,-0.0365,1.034,1.85-2.10
+SAC @ PHX,Domantas Sabonis pr under 24.5 + PHX win,2,0.5139,0.4544,2.2,2.31,2.12,-0.0367,1.025,2.10-2.50
+SAC @ PHX,Domantas Sabonis pts under 12.5 + PHX win,2,0.47,0.424,2.36,2.48,2.27,-0.0372,1.032,2.10-2.50
+SAC @ PHX,Domantas Sabonis ra under 15.5 + PHX win,2,0.5172,0.4668,2.14,2.25,2.02,-0.0548,1.01,1.85-2.10
+SAC @ PHX,Collin Gillespie 3pm under 2.5 + Keegan Murray 5+ pa,2,0.5825,0.4729,2.11,2.22,2.0,-0.0554,0.999,1.85-2.10
+SAC @ PHX,Domantas Sabonis ra under 15.5 + Keegan Murray 5+ pa,2,0.5853,0.5063,1.98,2.07,1.82,-0.0771,0.999,1.65-1.85
+SAC @ PHX,Domantas Sabonis reb under 11.5 + Keegan Murray 5+ pa,2,0.596,0.5151,1.94,2.04,1.79,-0.0787,1.0,1.65-1.85
+SAC @ PHX,Domantas Sabonis reb under 11.5 + Darius Acuff Jr. 1+ 3pm,2,0.5764,0.502,1.99,2.09,1.83,-0.0808,1.001,1.65-1.85
+SAC @ PHX,PHX win + Keegan Murray 10+ pr + Miles Bridges 1+ 3pm,3,0.6266,0.5712,1.75,1.84,1.51,-0.1378,0.994,1.50-1.65
+SAC @ PHX,PHX win + Keegan Murray 10+ pr + Darius Acuff Jr. 4+ ast,3,0.6363,0.5706,1.75,1.84,1.51,-0.1387,0.987,1.50-1.65
 BOS @ POR,POR win + Toumani Camara 10+ pa,2,0.3583,0.4087,2.45,2.57,2.41,-0.0143,1.038,2.10-2.50
 BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pa,2,0.5824,0.4464,2.24,2.35,2.16,-0.0339,0.999,2.10-2.50
 BOS @ POR,POR win + Deni Avdija 4+ ast,2,0.3513,0.4131,2.42,2.54,2.34,-0.0351,1.027,2.10-2.50
