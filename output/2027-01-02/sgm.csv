@@ -23,30 +23,30 @@ MIN @ IND,Ivica Zubac ra under 13.5 + Ayo Dosunmu 10+ pts,2,0.6392,0.5044,1.98,2
 MIN @ IND,Ivica Zubac ast under 2.5 + LaMelo Ball 20+ pra,2,0.7161,0.5773,1.73,1.82,1.64,-0.051,1.001,1.50-1.65
 MIN @ IND,Ivica Zubac ast under 2.5 + LaMelo Ball 15+ pa,2,0.7318,0.5897,1.7,1.78,1.61,-0.052,1.0,1.50-1.65
 MIN @ IND,Ivica Zubac ast under 2.5 + Rudy Gobert 15+ pr,2,0.7184,0.5818,1.72,1.8,1.63,-0.0539,0.999,1.50-1.65
-MIA @ NOP,Derik Queen ast under 3.5 + MIA win,2,0.461,0.4195,2.38,2.5,2.4,0.0065,1.024,2.10-2.50
-MIA @ NOP,Ryan Conwell 3pm under 1.5 + Giannis Antetokounmpo 8+ reb,2,0.6192,0.4653,2.15,2.26,2.1,-0.0225,1.0,2.10-2.50
-MIA @ NOP,Ryan Conwell 3pm under 1.5 + Jeremiah Fears 15+ pa,2,0.5485,0.4132,2.42,2.54,2.36,-0.0243,0.999,2.10-2.50
-MIA @ NOP,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6622,0.4994,2.0,2.1,1.95,-0.0244,0.999,1.85-2.10
-MIA @ NOP,Klay Thompson 3pm under 3.5 + Jalen Green 10+ pts,2,0.6312,0.4743,2.11,2.21,2.05,-0.0256,0.997,1.85-2.10
-MIA @ NOP,Klay Thompson 3pm under 3.5 + Giannis Antetokounmpo 8+ reb,2,0.6894,0.5196,1.92,2.02,1.88,-0.0256,0.998,1.85-2.10
-MIA @ NOP,Klay Thompson 3pm under 3.5 + Jalen Green 10+ pr,2,0.707,0.5359,1.87,1.96,1.82,-0.027,0.998,1.65-1.85
-MIA @ NOP,MIA win + Bam Adebayo 15+ pts,2,0.519,0.5355,1.87,1.96,1.8,-0.0367,1.032,1.65-1.85
-MIA @ NOP,Derik Queen ast under 3.5 + Jalen Green 10+ pr,2,0.6666,0.5264,1.9,1.99,1.82,-0.0442,0.999,1.65-1.85
-MIA @ NOP,MIA win + Bam Adebayo 6+ reb,2,0.5481,0.5673,1.76,1.85,1.64,-0.0684,0.999,1.50-1.65
-MIA @ NOP,MIA win + Giannis Antetokounmpo 8+ reb,2,0.5701,0.5897,1.7,1.78,1.58,-0.0704,0.997,1.50-1.65
-MIA @ NOP,MIA win + Jalen Green 10+ pr,2,0.58,0.6033,1.66,1.74,1.53,-0.0793,0.989,1.50-1.65
-DAL @ ATL,CJ McCollum 19+ pra + Onyeka Okongwu 10+ pts,2,0.552,0.4192,2.39,2.5,2.34,-0.019,1.01,2.10-2.50
-DAL @ ATL,Nickeil Alexander-Walker 4+ ast + CJ McCollum 10+ pr,2,0.5315,0.4057,2.46,2.59,2.41,-0.0217,1.008,2.10-2.50
-DAL @ ATL,CJ McCollum 13+ pts + Onyeka Okongwu 10+ pts,2,0.5387,0.4116,2.43,2.55,2.37,-0.0227,1.009,2.10-2.50
-DAL @ ATL,Zaccharie Risacher 3pm under 1.5 + Kingston Flemings 10+ pa,2,0.6359,0.4921,2.03,2.13,1.96,-0.0353,1.0,1.85-2.10
-DAL @ ATL,Zaccharie Risacher 3pm under 1.5 + Dyson Daniels 10+ pa,2,0.6292,0.4895,2.04,2.15,1.97,-0.0354,1.002,1.85-2.10
-DAL @ ATL,CJ McCollum 19+ pra + Kingston Flemings 10+ pa,2,0.6002,0.4702,2.13,2.23,2.05,-0.0362,1.004,1.85-2.10
-DAL @ ATL,CJ McCollum 1+ 3pm + Zuby Ejiofor 4+ reb,2,0.6819,0.5945,1.68,1.77,1.55,-0.0809,1.001,1.50-1.65
-DAL @ ATL,CJ McCollum 10+ pr + Onyeka Okongwu 10+ pts + Zuby Ejiofor 4+ reb,3,0.6347,0.4997,2.0,2.1,1.79,-0.1034,1.007,1.65-1.85
-DAL @ ATL,CJ McCollum 10+ pr + Kingston Flemings 10+ pr + Zuby Ejiofor 4+ reb,3,0.6513,0.5195,1.92,2.02,1.72,-0.1074,1.007,1.65-1.85
-DAL @ ATL,Onyeka Okongwu 10+ pts + CJ McCollum 1+ 3pm + Kingston Flemings 10+ pr,3,0.676,0.5386,1.86,1.95,1.66,-0.1077,1.007,1.65-1.85
+MIA @ NOP,Derik Queen ast under 3.5 + MIA win,2,0.4564,0.4156,2.41,2.53,2.4,-0.0026,1.018,2.10-2.50
+MIA @ NOP,Ryan Conwell 3pm under 1.5 + Giannis Antetokounmpo 8+ reb,2,0.6299,0.4707,2.12,2.23,2.08,-0.0212,0.998,1.85-2.10
+MIA @ NOP,Ryan Conwell 3pm under 1.5 + Pelle Larsson 10+ pra,2,0.5848,0.4399,2.27,2.39,2.22,-0.0219,1.0,2.10-2.50
+MIA @ NOP,Ryan Conwell 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.6075,0.4534,2.21,2.32,2.16,-0.0219,0.997,2.10-2.50
+MIA @ NOP,Klay Thompson 3pm under 3.5 + Giannis Antetokounmpo 8+ reb,2,0.6804,0.5175,1.93,2.03,1.88,-0.0274,1.0,1.85-2.10
+MIA @ NOP,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6551,0.4977,2.01,2.11,1.95,-0.0296,0.998,1.85-2.10
+MIA @ NOP,MIA win + Bam Adebayo 15+ pts,2,0.5227,0.5331,1.88,1.97,1.8,-0.0399,1.026,1.65-1.85
+MIA @ NOP,Derik Queen ast under 3.5 + Jeremiah Fears 10+ pa,2,0.6803,0.5443,1.84,1.93,1.74,-0.0507,0.998,1.65-1.85
+MIA @ NOP,MIA win + Pelle Larsson 10+ pra,2,0.5427,0.5613,1.78,1.87,1.69,-0.0519,1.018,1.65-1.85
+MIA @ NOP,MIA win + Giannis Antetokounmpo 8+ reb,2,0.5748,0.5905,1.69,1.78,1.58,-0.0671,1.0,1.50-1.65
+MIA @ NOP,MIA win + Bam Adebayo 6+ reb,2,0.5538,0.5684,1.76,1.85,1.64,-0.0686,0.998,1.50-1.65
+MIA @ NOP,Jeremiah Fears 15+ pa + Jalen Green 10+ pts,2,0.6723,0.6022,1.66,1.74,1.52,-0.0865,1.006,1.50-1.65
+DAL @ ATL,ATL win + Onyeka Okongwu 10+ pts,2,0.5199,0.5508,1.82,1.91,1.79,-0.0161,1.018,1.65-1.85
+DAL @ ATL,ATL win + CJ McCollum 10+ pr,2,0.5173,0.5448,1.84,1.93,1.8,-0.0181,1.013,1.65-1.85
+DAL @ ATL,Zaccharie Risacher 3pm under 1.5 + Onyeka Okongwu 10+ pts,2,0.5816,0.4359,2.29,2.41,2.24,-0.0231,1.0,2.10-2.50
+DAL @ ATL,Nickeil Alexander-Walker 4+ ast + CJ McCollum 10+ pr,2,0.5315,0.4051,2.47,2.59,2.41,-0.0233,1.008,2.10-2.50
+DAL @ ATL,CJ McCollum 16+ pa + Onyeka Okongwu 10+ pts,2,0.5633,0.432,2.32,2.43,2.26,-0.0237,1.01,2.10-2.50
+DAL @ ATL,ATL win + CJ McCollum 1+ 3pm,2,0.4921,0.5277,1.89,1.99,1.84,-0.0268,1.011,1.65-1.85
+DAL @ ATL,Zaccharie Risacher 3pm under 1.5 + Luguentz Dort 10+ pra,2,0.6207,0.4738,2.11,2.22,2.05,-0.0285,1.002,1.85-2.10
+DAL @ ATL,CJ McCollum 16+ pa + Kingston Flemings 15+ pra,2,0.5888,0.4622,2.16,2.27,2.1,-0.0309,1.011,1.85-2.10
+DAL @ ATL,Zaccharie Risacher 3pm under 1.5 + Kingston Flemings 15+ pra,2,0.6075,0.466,2.15,2.25,2.08,-0.031,1.001,1.85-2.10
+DAL @ ATL,ATL win + Luguentz Dort 10+ pra,2,0.5493,0.5928,1.69,1.77,1.63,-0.0312,1.009,1.50-1.65
+DAL @ ATL,CJ McCollum 1+ 3pm + Zuby Ejiofor 4+ reb,2,0.6819,0.5923,1.69,1.77,1.55,-0.0797,1.001,1.50-1.65
 DAL @ ATL,CJ McCollum 10+ pr + Zuby Ejiofor 10+ pr + Nickeil Alexander-Walker 2+ 3pm,3,0.6589,0.5379,1.86,1.95,1.65,-0.1144,1.008,1.50-1.65
-DAL @ ATL,CJ McCollum 1+ 3pm + Kingston Flemings 10+ pr + Zuby Ejiofor 10+ pr,3,0.6612,0.5415,1.85,1.94,1.63,-0.1166,1.007,1.50-1.65
 LAL @ CHI,Tre Jones ast under 8.5 + Matisse Thybulle 3pm under 1.5,2,0.7141,0.4435,2.25,2.37,2.39,0.0621,1.0,2.10-2.50
 LAL @ CHI,Buddy Hield 3pm under 2.5 + Matisse Thybulle 3pm under 1.5,2,0.6426,0.4251,2.35,2.47,2.43,0.0324,1.003,2.10-2.50
 LAL @ CHI,Tre Jones ra under 11.5 + Quentin Grimes 5+ pr,2,0.7755,0.5407,1.85,1.94,1.88,0.016,1.0,1.85-2.10
