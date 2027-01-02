@@ -11,18 +11,18 @@ NYK @ DEN,Cameron Johnson 4+ reb + Karl-Anthony Towns 20+ pr,2,0.5761,0.5023,1.9
 NYK @ DEN,Mikal Bridges 10+ pts + Karl-Anthony Towns 1+ 3pm,2,0.6623,0.6018,1.66,1.74,1.51,-0.0892,1.008,1.50-1.65
 NYK @ DEN,Christian Braun 10+ pa + Nikola Jokic 8+ reb,2,0.6664,0.6001,1.67,1.75,1.52,-0.0905,1.003,1.50-1.65
 NYK @ DEN,Mikal Bridges 10+ pts + Nikola Jokic 8+ reb,2,0.6543,0.5894,1.7,1.78,1.54,-0.0912,1.002,1.50-1.65
-MIN @ IND,game over 227.5 + LaMelo Ball 25+ pra,2,0.4515,0.4169,2.4,2.52,2.32,-0.0309,1.053,2.10-2.50
-MIN @ IND,game over 227.5 + LaMelo Ball 20+ pa,2,0.4624,0.4229,2.36,2.48,2.28,-0.0344,1.045,2.10-2.50
-MIN @ IND,game over 227.5 + Rudy Gobert 10+ pa,2,0.4512,0.413,2.42,2.54,2.33,-0.0392,1.04,2.10-2.50
-MIN @ IND,MIN win + Rudy Gobert 10+ pa,2,0.4588,0.4664,2.14,2.25,2.04,-0.0501,1.031,1.85-2.10
-MIN @ IND,MIN win + LaMelo Ball 20+ pa,2,0.4674,0.4749,2.11,2.21,2.0,-0.0508,1.03,1.85-2.10
-MIN @ IND,MIN win + LaMelo Ball 25+ pra,2,0.4547,0.4664,2.14,2.25,2.03,-0.0509,1.033,1.85-2.10
-MIN @ IND,MIN win + Rudy Gobert 15+ pr,2,0.5026,0.5159,1.94,2.04,1.79,-0.0742,1.008,1.65-1.85
-MIN @ IND,Ayo Dosunmu 2+ 3pm + Rudy Gobert 15+ pr,2,0.5726,0.5008,2.0,2.1,1.85,-0.0759,1.004,1.65-1.85
-MIN @ IND,LaMelo Ball 2+ 3pm + Rudy Gobert 10+ pa + Jaden McDaniels 4+ reb,3,0.6132,0.5366,1.86,1.96,1.61,-0.1338,1.012,1.50-1.65
-MIN @ IND,Rudy Gobert 10+ pa + Ayo Dosunmu 10+ pts + LaMelo Ball 25+ pra,3,0.6391,0.5605,1.78,1.87,1.55,-0.134,1.013,1.50-1.65
-MIN @ IND,Rudy Gobert 10+ pa + LaMelo Ball 25+ pra + Jaden McDaniels 4+ reb,3,0.5921,0.5234,1.91,2.01,1.65,-0.1357,1.014,1.65-1.85
-MIN @ IND,LaMelo Ball 2+ 3pm + Rudy Gobert 10+ pa + Ayo Dosunmu 10+ pts,3,0.6588,0.5718,1.75,1.84,1.51,-0.1362,1.006,1.50-1.65
+MIN @ IND,MIN -2.5 + LaMelo Ball 25+ pra,2,0.4009,0.4175,2.4,2.51,2.3,-0.0413,1.034,2.10-2.50
+MIN @ IND,MIN -2.5 + LaMelo Ball 20+ pa,2,0.4121,0.426,2.35,2.46,2.25,-0.0421,1.031,2.10-2.50
+MIN @ IND,MIN -2.5 + Rudy Gobert 10+ pa,2,0.4049,0.4229,2.36,2.48,2.26,-0.0439,1.033,2.10-2.50
+MIN @ IND,Ivica Zubac pra under 27.5 + LaMelo Ball 20+ pra,2,0.5565,0.4561,2.19,2.3,2.06,-0.0595,0.999,1.85-2.10
+MIN @ IND,Ivica Zubac pr under 25.5 + Andrew Nembhard 15+ pra,2,0.5616,0.4582,2.18,2.29,2.05,-0.0609,0.996,1.85-2.10
+MIN @ IND,Ayo Dosunmu 2+ 3pm + LaMelo Ball 20+ pa,2,0.5249,0.4535,2.21,2.32,2.07,-0.0611,1.011,1.85-2.10
+MIN @ IND,Aaron Nesmith 10+ pts + Andrew Nembhard 6+ ast,2,0.6967,0.6029,1.66,1.74,1.53,-0.0755,1.004,1.50-1.65
+MIN @ IND,Aaron Nesmith 10+ pts + Andrew Nembhard 6+ ast + LaMelo Ball 20+ pa,3,0.5991,0.4906,2.04,2.14,1.81,-0.114,1.01,1.65-1.85
+MIN @ IND,Aaron Nesmith 10+ pts + Andrew Nembhard 6+ ast + Ayo Dosunmu 1+ 3pm,3,0.6062,0.4954,2.02,2.12,1.78,-0.1159,1.007,1.65-1.85
+MIN @ IND,Aaron Nesmith 10+ pts + Andrew Nembhard 6+ ast + LaMelo Ball 25+ pra,3,0.5808,0.4791,2.09,2.19,1.84,-0.1164,1.01,1.65-1.85
+MIN @ IND,Aaron Nesmith 10+ pts + Ayo Dosunmu 1+ 3pm + LaMelo Ball 2+ 3pm,3,0.6483,0.5339,1.87,1.97,1.65,-0.121,1.004,1.50-1.65
+MIN @ IND,Aaron Nesmith 10+ pts + LaMelo Ball 20+ pa + Andrew Nembhard 15+ pra,3,0.7017,0.5834,1.71,1.8,1.5,-0.1226,1.006,1.50-1.65
 MIA @ NOP,Derik Queen ast under 3.5 + MIA win,2,0.4564,0.4156,2.41,2.53,2.4,-0.0026,1.018,2.10-2.50
 MIA @ NOP,Ryan Conwell 3pm under 1.5 + Saddiq Bey 10+ pr,2,0.6021,0.4375,2.29,2.4,2.27,-0.007,1.002,2.10-2.50
 MIA @ NOP,MIA win + Jalen Green ast under 3.5,2,0.4436,0.43,2.33,2.44,2.3,-0.0123,1.035,2.10-2.50
@@ -92,12 +92,15 @@ SAC @ PHX,Domantas Sabonis reb under 11.5 + PHX win,2,0.5516,0.4789,2.09,2.19,1.
 SAC @ PHX,Keegan Murray 3pm under 1.5 + PHX win,2,0.5622,0.5145,1.94,2.04,1.84,-0.0545,1.017,1.65-1.85
 SAC @ PHX,Domantas Sabonis ra under 15.5 + Devin Booker 1+ 3pm,2,0.6135,0.5136,1.95,2.04,1.83,-0.0612,1.002,1.65-1.85
 SAC @ PHX,Domantas Sabonis ra under 15.5 + Keegan Murray 5+ pa,2,0.6209,0.5146,1.94,2.04,1.82,-0.0621,0.997,1.65-1.85
-BOS @ POR,POR win + Toumani Camara 10+ pa,2,0.3583,0.4078,2.45,2.57,2.42,-0.0135,1.038,2.10-2.50
-BOS @ POR,POR win + Toumani Camara 15+ pra,2,0.3501,0.3985,2.51,2.64,2.47,-0.0174,1.033,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pts,2,0.527,0.3961,2.52,2.65,2.47,-0.0226,1.003,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Donovan Clingan 5+ pa,2,0.6441,0.505,1.98,2.08,1.9,-0.0409,1.0,1.85-2.10
+BOS @ POR,POR win + Toumani Camara 10+ pa,2,0.3583,0.4087,2.45,2.57,2.41,-0.0143,1.038,2.10-2.50
+BOS @ POR,POR win + Deni Avdija 4+ ast,2,0.3513,0.4111,2.43,2.55,2.35,-0.0334,1.027,2.10-2.50
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pa,2,0.5824,0.4464,2.24,2.35,2.16,-0.0339,0.999,2.10-2.50
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pr,2,0.6415,0.4973,2.01,2.11,1.94,-0.0374,0.999,1.85-2.10
+BOS @ POR,Derrick White pa under 21.5 + Toumani Camara 10+ pr,2,0.6273,0.4883,2.05,2.15,1.96,-0.0406,0.998,1.85-2.10
 BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.6324,0.5013,1.99,2.09,1.91,-0.0429,1.002,1.85-2.10
-BOS @ POR,Derrick White pa under 21.5 + Donovan Clingan 5+ pa,2,0.6299,0.4959,2.02,2.12,1.93,-0.044,0.998,1.85-2.10
-BOS @ POR,Toumani Camara 15+ pra + Donovan Clingan 15+ pra + Deni Avdija 4+ ast,3,0.649,0.5434,1.84,1.93,1.62,-0.1196,1.012,1.50-1.65
-BOS @ POR,Toumani Camara 10+ pa + Donovan Clingan 15+ pra + Deni Avdija 4+ ast,3,0.6612,0.5536,1.81,1.9,1.59,-0.12,1.011,1.50-1.65
-BOS @ POR,Toumani Camara 10+ pa + Donovan Clingan 15+ pra + Deni Avdija 1+ 3pm,3,0.6448,0.543,1.84,1.93,1.62,-0.1216,1.012,1.50-1.65
+BOS @ POR,Neemias Queta blk under 1.5 + Toumani Camara 10+ pa,2,0.6125,0.5142,1.94,2.04,1.81,-0.0697,0.999,1.65-1.85
+BOS @ POR,Neemias Queta blk under 1.5 + Toumani Camara 10+ pr,2,0.6743,0.5726,1.75,1.83,1.62,-0.0737,0.999,1.50-1.65
+BOS @ POR,Neemias Queta blk under 1.5 + Deni Avdija 1+ 3pm,2,0.5948,0.5175,1.93,2.03,1.78,-0.0767,1.005,1.65-1.85
+BOS @ POR,Neemias Queta blk under 1.5 + Toumani Camara 1+ 3pm,2,0.6643,0.5768,1.73,1.82,1.6,-0.0794,1.001,1.50-1.65
+BOS @ POR,Neemias Queta blk under 1.5 + Deni Avdija 4+ ast,2,0.6046,0.5207,1.92,2.02,1.76,-0.0815,0.996,1.65-1.85
+BOS @ POR,Neemias Queta blk under 1.5 + Deni Avdija 4+ reb,2,0.6502,0.5709,1.75,1.84,1.6,-0.0862,0.998,1.50-1.65
