@@ -6544,3 +6544,5 @@ checked_utc,game,mins_to_tip,nba_id_found,source
 2027-01-02T00:52Z,DAL@HOU,38,False,none
 2027-01-02T00:57Z,PHI@MIL,3,False,espn
 2027-01-02T00:57Z,DAL@HOU,33,False,none
+2027-01-02T01:02Z,PHI@MIL,-2,False,espn
+2027-01-02T01:02Z,DAL@HOU,28,False,espn
