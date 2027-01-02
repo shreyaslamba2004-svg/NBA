@@ -1,6 +1,6 @@
 # NBA model · Sat 02 Jan 2027 (US date)
 
-Updated **Sun 03 Jan, 06:43 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 03 Jan, 06:48 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -37,12 +37,12 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | Stephen Curry PTS over 44.5 (45+) | BKN @ GSW | draftkings | 24.00 | 22.32 | 16.22 | 6.2% | 3.9% | 4.5% | +7.4% | +47.9% | 0.1% |
 | Nikola Jokic AST over 15.5 (16+) | NYK @ DEN | draftkings | 26.00 | 24.27 | 17.65 | 5.7% | 3.6% | 4.1% | +7.2% | +47.3% | 0.1% |
 | Giannis Antetokounmpo REB over 15.5 (16+) | MIA @ NOP | draftkings | 4.99 | 4.67 | 3.41 | 29.3% | 18.7% | 21.4% | +7.0% | +46.2% | 0.4% |
-| Karl-Anthony Towns AST over 7.5 (8+) | NYK @ DEN | draftkings | 14.00 | 13.11 | 9.61 | 10.4% | 6.7% | 7.6% | +6.8% | +45.6% | 0.1% |
 | Onyeka Okongwu PTS over 29.5 (30+) | DAL @ ATL | draftkings | 21.00 | 19.69 | 14.47 | 6.9% | 4.5% | 5.1% | +6.7% | +45.1% | 0.1% |
 | Stephen Curry PA over 49.5 (50+) | BKN @ GSW | draftkings | 20.20 | 18.94 | 13.93 | 7.2% | 4.6% | 5.3% | +6.7% | +45.0% | 0.1% |
 | Shai Gilgeous-Alexander AST over 9.5 (10+) | UTA @ OKC | draftkings | 9.50 | 8.91 | 6.57 | 15.2% | 9.8% | 11.2% | +6.6% | +44.6% | 0.2% |
 | Stephen Curry PTS over 39.5 (40+) | BKN @ GSW | draftkings | 12.40 | 11.64 | 8.59 | 11.6% | 7.5% | 8.6% | +6.5% | +44.3% | 0.1% |
 | LaMelo Ball PRA over 49.5 (50+) | MIN @ IND | draftkings | 13.40 | 12.61 | 9.35 | 10.7% | 7.0% | 7.9% | +6.2% | +43.4% | 0.1% |
+| Karl-Anthony Towns PTS over 34.5 (35+) | NYK @ DEN | draftkings | 14.00 | 13.21 | 9.84 | 10.2% | 6.7% | 7.6% | +5.9% | +42.2% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -88,6 +88,7 @@ Out: Kris Dunn (DEN), Rui Hachimura (DEN), Spencer Jones (DEN), Derrick Jones Jr
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Trevon Brazile REB under 5.5 | NYK @ DEN | draftkings | 2.06 | 2.04 | 1.69 | 59.3% | 45.4% | 48.9% | +0.8% | +22.2% | 0.2% |
+| Julian Strawther PTS under 14.5 | NYK @ DEN | draftkings | 1.80 | 1.80 | 1.51 | 66.3% | 51.9% | 55.6% | +0.1% | +19.4% | 0.0% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
@@ -126,11 +127,11 @@ Out: Kris Dunn (DEN), Rui Hachimura (DEN), Spencer Jones (DEN), Derrick Jones Jr
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jamal Murray | 99% | 38.0<br><sub>30,37,37,37,37</sub> | 25.6<br><sub>39,27,38,19,32</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 4.5<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 6.3<br><sub>7,7,3,9,8</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 2.9<br><sub>8,5,4,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.7 | 2.8 | 36.4 |
+| Jamal Murray | 99% | 38.0<br><sub>30,37,37,37,37</sub> | 25.6<br><sub>39,27,38,19,32</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 4.5<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.3<br><sub>7,7,3,9,8</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 2.9<br><sub>8,5,4,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.7 | 2.8 | 36.4 |
 | Nikola Jokic | 99% | 37.0<br><sub>30,36,30,36,30</sub> | 23.9<br><sub>14,22,24,32,19</sub> | 24.5 · –<br><sub>o 46% · u 54%</sub> | 10.8<br><sub>6,14,7,7,10</sub> | 10.5<br><sub>o 46% · u 54%</sub> | 9.2<br><sub>10,14,12,2,3</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 1.5<br><sub>2,0,1,4,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.4 | 0.7 | 3.8 | 43.9 |
 | Christian Braun | 99% | 34.4<br><sub>18,30,20,35,37</sub> | 12.7<br><sub>9,13,9,16,16</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.8<br><sub>2,3,4,4,6</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 2.5<br><sub>2,0,2,3,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.5<br><sub>1,1,1,4,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 1.1 | 0.4 | 1.1 | 20.0 |
 | Cameron Johnson | 99% | 33.1<br><sub>20,32,28,25,35</sub> | 14.3<br><sub>11,15,6,0,27</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 4.3<br><sub>5,5,3,1,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 2.5<br><sub>4,2,2,1,6</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.3<br><sub>1,1,1,0,4</sub> | 1.5<br><sub>o 64% · u 36%</sub> | 1.0 | 0.3 | 1.1 | 21.1 |
-| Julian Strawther | 97% | 25.1<br><sub>21,25,25,26,22</sub> | 12.8<br><sub>15,19,18,9,16</sub> | 14.5 · –<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>6,3,3,1,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.0<br><sub>2,2,3,3,0</sub> |  | 1.9<br><sub>3,2,1,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.2 | 1.2 | 17.9 |
+| Julian Strawther | 97% | 25.1<br><sub>21,25,25,26,22</sub> | 12.8<br><sub>15,19,18,9,16</sub> | 14.5 · –<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>6,3,3,1,2</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 2.0<br><sub>2,2,3,3,0</sub> |  | 1.9<br><sub>3,2,1,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.2 | 1.2 | 17.9 |
 | Trevon Brazile | 99% | 22.5<br><sub>-,-,-,-,-</sub> | 6.7<br><sub>-,-,-,-,-</sub> | 7.5 · –<br><sub>o 45% · u 55%</sub> | 5.1<br><sub>-,-,-,-,-</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 0.6<br><sub>-,-,-,-,-</sub> |  | 0.7<br><sub>-,-,-,-,-</sub> |  | 0.6 | 0.7 | 0.7 | 12.4 |
 | Marvin Bagley III | 99% | 20.2<br><sub>14,12,15,18,19</sub> | 8.4<br><sub>2,6,6,8,6</sub> |  | 5.6<br><sub>3,3,5,6,6</sub> |  | 0.9<br><sub>1,1,0,1,1</sub> |  | 0.4<br><sub>0,0,0,0,1</sub> |  | 0.4 | 0.8 | 0.7 | 14.9 |
 | Bryce Hopkins | 76% | 17.9<br><sub>-,9,14,15,16</sub> | 5.0<br><sub>-,4,4,2,1</sub> |  | 3.9<br><sub>-,5,7,6,2</sub> |  | 0.5<br><sub>-,0,0,0,1</sub> |  | 0.2<br><sub>-,0,0,0,0</sub> |  | 0.5 | 0.2 | 0.7 | 9.4 |
@@ -146,11 +147,11 @@ Out: Kris Dunn (DEN), Rui Hachimura (DEN), Spencer Jones (DEN), Derrick Jones Jr
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jamal Murray (DEN) | 99% | 38.0<br><sub>30,37,37,37,37</sub> | 25.5<br><sub>39,27,38,19,32</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 4.5<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 6.3<br><sub>7,7,3,9,8</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 3.0<br><sub>8,5,4,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.2 | 0.7 | 2.8 | 36.3 |
+| Jamal Murray (DEN) | 99% | 38.0<br><sub>30,37,37,37,37</sub> | 25.5<br><sub>39,27,38,19,32</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 4.5<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.3<br><sub>7,7,3,9,8</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 3.0<br><sub>8,5,4,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.2 | 0.7 | 2.8 | 36.3 |
 | Nikola Jokic (DEN) | 99% | 37.0<br><sub>30,36,30,36,30</sub> | 23.7<br><sub>14,22,24,32,19</sub> | 24.5 · –<br><sub>o 46% · u 54%</sub> | 10.8<br><sub>6,14,7,7,10</sub> | 10.5<br><sub>o 46% · u 54%</sub> | 9.2<br><sub>10,14,12,2,3</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 1.5<br><sub>2,0,1,4,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.4 | 0.7 | 3.8 | 43.8 |
 | Christian Braun (DEN) | 99% | 34.5<br><sub>18,30,20,35,37</sub> | 12.7<br><sub>9,13,9,16,16</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.8<br><sub>2,3,4,4,6</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 2.5<br><sub>2,0,2,3,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.5<br><sub>1,1,1,4,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 1.1 | 0.5 | 1.1 | 20.0 |
 | Cameron Johnson (DEN) | 99% | 33.1<br><sub>20,32,28,25,35</sub> | 14.3<br><sub>11,15,6,0,27</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 4.2<br><sub>5,5,3,1,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 2.5<br><sub>4,2,2,1,6</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.3<br><sub>1,1,1,0,4</sub> | 1.5<br><sub>o 64% · u 36%</sub> | 1.0 | 0.3 | 1.1 | 21.1 |
-| Julian Strawther (DEN) | 97% | 25.3<br><sub>21,25,25,26,22</sub> | 12.9<br><sub>15,19,18,9,16</sub> | 14.5 · –<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>6,3,3,1,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.0<br><sub>2,2,3,3,0</sub> |  | 1.9<br><sub>3,2,1,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.2 | 1.2 | 18.1 |
+| Julian Strawther (DEN) | 97% | 25.3<br><sub>21,25,25,26,22</sub> | 12.9<br><sub>15,19,18,9,16</sub> | 14.5 · –<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>6,3,3,1,2</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 2.0<br><sub>2,2,3,3,0</sub> |  | 1.9<br><sub>3,2,1,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.2 | 1.2 | 18.1 |
 | Trevon Brazile (DEN) | 99% | 22.6<br><sub>-,-,-,-,-</sub> | 6.7<br><sub>-,-,-,-,-</sub> | 7.5 · –<br><sub>o 45% · u 55%</sub> | 5.2<br><sub>-,-,-,-,-</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 0.5<br><sub>-,-,-,-,-</sub> |  | 0.7<br><sub>-,-,-,-,-</sub> |  | 0.6 | 0.7 | 0.7 | 12.4 |
 | Marvin Bagley III (DEN) | 99% | 20.2<br><sub>14,12,15,18,19</sub> | 8.4<br><sub>2,6,6,8,6</sub> |  | 5.6<br><sub>3,3,5,6,6</sub> |  | 0.9<br><sub>1,1,0,1,1</sub> |  | 0.4<br><sub>0,0,0,0,1</sub> |  | 0.4 | 0.8 | 0.7 | 14.9 |
 | Bryce Hopkins (DEN) | 76% | 17.7<br><sub>-,9,14,15,16</sub> | 5.0<br><sub>-,4,4,2,1</sub> |  | 3.9<br><sub>-,5,7,6,2</sub> |  | 0.5<br><sub>-,0,0,0,1</sub> |  | 0.2<br><sub>-,0,0,0,0</sub> |  | 0.5 | 0.2 | 0.7 | 9.4 |
@@ -178,11 +179,11 @@ Out: Kris Dunn (DEN), Rui Hachimura (DEN), Spencer Jones (DEN), Derrick Jones Jr
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jamal Murray (DEN) | 99% | 38.0<br><sub>30,37,37,37,37</sub> | 25.6<br><sub>39,27,38,19,32</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 6.3<br><sub>7,7,3,9,8</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 3.0<br><sub>8,5,4,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.7 | 2.8 | 36.5 |
+| Jamal Murray (DEN) | 99% | 38.0<br><sub>30,37,37,37,37</sub> | 25.6<br><sub>39,27,38,19,32</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>7,3,4,4,4</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 6.3<br><sub>7,7,3,9,8</sub> | 5.5<br><sub>o 56% · u 44%</sub> | 3.0<br><sub>8,5,4,1,3</sub> | 2.5<br><sub>o 58% · u 42%</sub> | 1.1 | 0.7 | 2.8 | 36.5 |
 | Nikola Jokic (DEN) | 99% | 36.9<br><sub>30,36,30,36,30</sub> | 23.8<br><sub>14,22,24,32,19</sub> | 24.5 · –<br><sub>o 46% · u 54%</sub> | 10.8<br><sub>6,14,7,7,10</sub> | 10.5<br><sub>o 46% · u 54%</sub> | 9.2<br><sub>10,14,12,2,3</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 1.5<br><sub>2,0,1,4,0</sub> | 1.5<br><sub>o 47% · u 53%</sub> | 1.4 | 0.7 | 3.8 | 43.8 |
 | Christian Braun (DEN) | 99% | 34.4<br><sub>18,30,20,35,37</sub> | 12.8<br><sub>9,13,9,16,16</sub> | 11.5 · –<br><sub>o 51% · u 49%</sub> | 4.8<br><sub>2,3,4,4,6</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 2.5<br><sub>2,0,2,3,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 1.5<br><sub>1,1,1,4,1</sub> | 1.5<br><sub>o 46% · u 54%</sub> | 1.2 | 0.5 | 1.1 | 20.1 |
 | Cameron Johnson (DEN) | 99% | 33.1<br><sub>20,32,28,25,35</sub> | 14.3<br><sub>11,15,6,0,27</sub> | 12.5 · –<br><sub>o 52% · u 48%</sub> | 4.2<br><sub>5,5,3,1,5</sub> | 3.5<br><sub>o 54% · u 46%</sub> | 2.5<br><sub>4,2,2,1,6</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.3<br><sub>1,1,1,0,4</sub> | 1.5<br><sub>o 64% · u 36%</sub> | 1.0 | 0.3 | 1.1 | 21.1 |
-| Julian Strawther (DEN) | 97% | 25.1<br><sub>21,25,25,26,22</sub> | 12.8<br><sub>15,19,18,9,16</sub> | 14.5 · –<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>6,3,3,1,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.0<br><sub>2,2,3,3,0</sub> |  | 1.9<br><sub>3,2,1,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.2 | 1.2 | 17.9 |
+| Julian Strawther (DEN) | 97% | 25.1<br><sub>21,25,25,26,22</sub> | 12.8<br><sub>15,19,18,9,16</sub> | 14.5 · –<br><sub>o 44% · u 56%</sub> | 3.1<br><sub>6,3,3,1,2</sub> | 3.5<br><sub>o 40% · u 60%</sub> | 2.0<br><sub>2,2,3,3,0</sub> |  | 1.9<br><sub>3,2,1,2,2</sub> | 1.5<br><sub>o 59% · u 41%</sub> | 0.8 | 0.2 | 1.2 | 17.9 |
 | Trevon Brazile (DEN) | 99% | 22.6<br><sub>-,-,-,-,-</sub> | 6.8<br><sub>-,-,-,-,-</sub> | 7.5 · –<br><sub>o 45% · u 55%</sub> | 5.1<br><sub>-,-,-,-,-</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 0.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.6 | 0.7 | 0.7 | 12.4 |
 | Marvin Bagley III (DEN) | 99% | 20.3<br><sub>14,12,15,18,19</sub> | 8.4<br><sub>2,6,6,8,6</sub> |  | 5.7<br><sub>3,3,5,6,6</sub> |  | 0.9<br><sub>1,1,0,1,1</sub> |  | 0.4<br><sub>0,0,0,0,1</sub> |  | 0.4 | 0.8 | 0.7 | 15.0 |
 | Bryce Hopkins (DEN) | 76% | 17.7<br><sub>-,9,14,15,16</sub> | 5.0<br><sub>-,4,4,2,1</sub> |  | 3.8<br><sub>-,5,7,6,2</sub> |  | 0.5<br><sub>-,0,0,0,1</sub> |  | 0.2<br><sub>-,0,0,0,0</sub> |  | 0.5 | 0.2 | 0.7 | 9.4 |
