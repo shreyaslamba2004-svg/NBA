@@ -1,27 +1,28 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CLE @ CHA,Peyton Watson 12+ pts + James Harden 15+ pr,2,0.5058,0.4276,2.34,2.46,2.29,-0.0227,1.008,2.10-2.50
-CLE @ CHA,Peyton Watson 12+ pts + Sam Merrill 10+ pra,2,0.5084,0.4311,2.32,2.44,2.27,-0.0229,1.009,2.10-2.50
-CLE @ CHA,Peyton Watson 12+ pts + Christian Anderson 10+ pra,2,0.4752,0.3971,2.52,2.64,2.46,-0.0241,1.002,2.10-2.50
-CLE @ CHA,Peyton Watson 12+ pts + Sam Merrill 5+ pa,2,0.5462,0.4679,2.14,2.24,2.07,-0.0319,1.003,1.85-2.10
-CLE @ CHA,Sam Merrill 10+ pts + James Harden 10+ pts,2,0.5386,0.4636,2.16,2.26,2.08,-0.034,1.007,1.85-2.10
-CLE @ CHA,James Harden 18+ pts + Grant Williams 5+ pra,2,0.5801,0.4575,2.19,2.3,2.09,-0.0436,1.0,1.85-2.10
-CLE @ CHA,Grayson Allen 3+ ast + Christian Anderson 5+ pr,2,0.6353,0.5196,1.92,2.02,1.82,-0.0567,1.001,1.65-1.85
-CLE @ CHA,Grayson Allen 3+ ast + Grant Williams 5+ pra,2,0.6382,0.5216,1.92,2.01,1.81,-0.058,0.999,1.65-1.85
-CLE @ CHA,Grayson Allen 3+ ast + Grant Williams 5+ pr,2,0.6217,0.5099,1.96,2.06,1.85,-0.0588,1.0,1.65-1.85
-CLE @ CHA,Christian Anderson 10+ pra + Sam Merrill 10+ pr,2,0.6884,0.5889,1.7,1.78,1.57,-0.0741,1.002,1.50-1.65
-CLE @ CHA,Christian Anderson 10+ pra + Brandon Miller 2+ 3pm,2,0.696,0.6062,1.65,1.73,1.52,-0.0795,1.003,1.50-1.65
-CLE @ CHA,Sam Merrill 10+ pr + Brandon Miller 2+ 3pm,2,0.6592,0.5794,1.73,1.81,1.58,-0.084,1.001,1.50-1.65
+CLE @ CHA,Meleek Thomas pts under 9.5 + Christian Anderson 10+ pra,2,0.5371,0.4164,2.4,2.52,2.48,0.0335,0.998,2.10-2.50
+CLE @ CHA,Meleek Thomas pts under 9.5 + Sam Merrill 10+ pra,2,0.5687,0.4375,2.29,2.4,2.36,0.0329,0.994,2.10-2.50
+CLE @ CHA,Meleek Thomas pts under 9.5 + Christian Anderson 5+ pr,2,0.6,0.4737,2.11,2.22,2.17,0.0272,0.999,2.10-2.50
+CLE @ CHA,Meleek Thomas pr under 12.5 + Grant Williams 5+ pra,2,0.6193,0.4727,2.12,2.22,2.05,-0.0312,0.998,1.85-2.10
+CLE @ CHA,Meleek Thomas pr under 12.5 + Christian Anderson 5+ pr,2,0.6148,0.4684,2.13,2.24,2.07,-0.0315,0.997,1.85-2.10
+CLE @ CHA,Meleek Thomas pr under 12.5 + Grant Williams 5+ pr,2,0.6019,0.4615,2.17,2.28,2.09,-0.0346,0.997,1.85-2.10
+CLE @ CHA,Grayson Allen 3+ ast + Christian Anderson 5+ pr,2,0.6353,0.5209,1.92,2.02,1.82,-0.0524,1.001,1.65-1.85
+CLE @ CHA,Grayson Allen 3+ ast + Donovan Mitchell 1+ 3pm,2,0.6298,0.5226,1.91,2.01,1.81,-0.0547,1.003,1.65-1.85
+CLE @ CHA,Grayson Allen 3+ ast + Grant Williams 5+ pra,2,0.6382,0.5243,1.91,2.0,1.8,-0.0547,0.999,1.65-1.85
+CLE @ CHA,Christian Anderson 10+ pra + Brandon Miller 2+ 3pm,2,0.696,0.6087,1.64,1.73,1.51,-0.0809,1.003,1.50-1.65
+CLE @ CHA,Sam Merrill 10+ pra + Christian Anderson 10+ pra + Grant Williams 5+ pra,3,0.7372,0.5826,1.72,1.8,1.53,-0.1095,1.002,1.50-1.65
+CLE @ CHA,Sam Merrill 10+ pra + Christian Anderson 10+ pra + Grant Williams 5+ pr,3,0.7184,0.5703,1.75,1.84,1.56,-0.1103,1.002,1.50-1.65
 NYK @ DEN,DEN win + Cameron Johnson 15+ pra,2,0.46,0.4597,2.18,2.28,2.1,-0.0333,1.024,2.10-2.50
 NYK @ DEN,Trevon Brazile reb under 5.5 + Cameron Johnson 1+ 3pm,2,0.5425,0.4223,2.37,2.49,2.28,-0.0385,0.999,2.10-2.50
-NYK @ DEN,Trevon Brazile reb under 5.5 + Karl-Anthony Towns 25+ pra,2,0.5565,0.4381,2.28,2.4,2.19,-0.0419,1.0,2.10-2.50
+NYK @ DEN,Trevon Brazile reb under 5.5 + Cameron Johnson 10+ pra,2,0.5721,0.4466,2.24,2.35,2.14,-0.0431,0.996,2.10-2.50
 NYK @ DEN,DEN win + Cameron Johnson 1+ 3pm,2,0.5066,0.5203,1.92,2.02,1.81,-0.0583,1.007,1.65-1.85
 NYK @ DEN,Karl-Anthony Towns 4+ ast + Cameron Johnson 1+ 3pm,2,0.5799,0.4863,2.06,2.16,1.92,-0.0643,1.002,1.85-2.10
 NYK @ DEN,Julian Strawther pa under 15.5 + Cameron Johnson 10+ pra,2,0.5793,0.4822,2.07,2.18,1.94,-0.0662,0.999,1.85-2.10
 NYK @ DEN,Christian Braun 19+ pra + Cameron Johnson 10+ pra,2,0.5349,0.4577,2.18,2.29,2.04,-0.0663,1.003,1.85-2.10
-NYK @ DEN,DEN win + Karl-Anthony Towns 20+ pr,2,0.5212,0.5425,1.84,1.94,1.7,-0.0799,0.989,1.65-1.85
-NYK @ DEN,DEN win + Karl-Anthony Towns 25+ pra,2,0.5086,0.5282,1.89,1.99,1.74,-0.0816,0.987,1.65-1.85
-NYK @ DEN,Cameron Johnson 1+ 3pm + Nikola Jokic 8+ reb + Karl-Anthony Towns 30+ pra,3,0.6142,0.531,1.88,1.98,1.63,-0.1334,1.008,1.50-1.65
-NYK @ DEN,Cameron Johnson 1+ 3pm + Nikola Jokic 8+ reb + Karl-Anthony Towns 25+ pr,3,0.6365,0.5508,1.82,1.91,1.57,-0.1337,1.008,1.50-1.65
+NYK @ DEN,Mikal Bridges 10+ pts + Karl-Anthony Towns 1+ 3pm,2,0.6623,0.5944,1.68,1.77,1.54,-0.085,1.008,1.50-1.65
+NYK @ DEN,DEN win + Jalen Brunson 4+ ast,2,0.4786,0.5016,1.99,2.09,1.82,-0.0884,0.983,1.65-1.85
+NYK @ DEN,DEN win + Karl-Anthony Towns 15+ pa,2,0.4992,0.5204,1.92,2.02,1.75,-0.0886,0.98,1.65-1.85
+NYK @ DEN,Mikal Bridges 10+ pts + Karl-Anthony Towns 15+ pts,2,0.6673,0.6042,1.66,1.74,1.51,-0.0894,1.006,1.50-1.65
+NYK @ DEN,Mikal Bridges 10+ pts + Nikola Jokic 8+ reb,2,0.6543,0.5879,1.7,1.79,1.55,-0.0904,1.002,1.50-1.65
 MIN @ IND,Ivica Zubac ra under 13.5 + LaMelo Ball 2+ 3pm,2,0.6149,0.4772,2.1,2.2,2.03,-0.0314,1.002,1.85-2.10
 MIN @ IND,Ivica Zubac ra under 13.5 + Ayo Dosunmu 1+ 3pm,2,0.6129,0.4779,2.09,2.2,2.02,-0.0348,1.0,1.85-2.10
 MIN @ IND,Ivica Zubac pra under 26.5 + LaMelo Ball 2+ 3pm,2,0.5848,0.4558,2.19,2.3,2.11,-0.0369,1.002,2.10-2.50
