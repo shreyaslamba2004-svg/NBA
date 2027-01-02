@@ -1,6 +1,6 @@
 # NBA model · Fri 01 Jan 2027 (US date)
 
-Updated **Sat 02 Jan, 12:18 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sat 02 Jan, 12:28 PM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-01/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -96,7 +96,7 @@ Out: Marcus Smart (HOU), Cooper Flagg (DAL), Daniel Gafford (DAL), Kyrie Irving 
 | Max Christie PTS over 11.5 (12+) | DAL @ HOU | draftkings | 2.42 | 2.03 | 1.68 | 59.5% | 45.7% | 49.2% | +19.2% | +44.0% | 2.0% |
 | Fred VanVleet PTS over 10.5 (11+) | DAL @ HOU | pointsbetau | 2.00 | 1.92 | 1.71 | 58.5% | 50.0% | 52.2% | +4.3% | +16.9% | 1.1% |
 | Morez Johnson Jr. PTS over 12.5 (13+) | DAL @ HOU | draftkings | 2.01 | 1.94 | 1.59 | 62.7% | 47.8% | 51.6% | +3.8% | +26.1% | 0.9% |
-| Max Christie PTS over 10.5 (11+) | DAL @ HOU | ladbrokes_au | 1.85 | 1.80 | 1.51 | 66.4% | 51.6% | 55.4% | +2.4% | +22.7% | 0.7% |
+| Max Christie PTS over 10.5 (11+) | DAL @ HOU | neds | 1.85 | 1.80 | 1.51 | 66.4% | 51.6% | 55.4% | +2.4% | +22.7% | 0.7% |
 | Naji Marshall PTS over 15.5 (16+) | DAL @ HOU | sportsbet | 1.96 | 1.92 | 1.63 | 61.3% | 48.9% | 52.1% | +2.2% | +20.2% | 0.6% |
 | Zaccharie Risacher PTS over 12.5 (13+) | DAL @ HOU | pointsbetau | 2.00 | 1.96 | 1.65 | 60.5% | 47.8% | 51.1% | +2.1% | +20.9% | 0.5% |
 | Alperen Sengun PTS under 22.5 | DAL @ HOU | unibet | 1.92 | 1.88 | 1.77 | 56.6% | 52.0% | 53.2% | +2.0% | +8.6% | 0.5% |
@@ -167,9 +167,9 @@ Out: Ace Bailey (UTA), Josh Green (UTA), Jaxson Hayes (UTA), Jusuf Nurkic (UTA),
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Paul George | 91% | 33.3<br><sub>32,43,25,35,33</sub> | 22.0<br><sub>30,21,6,20,25</sub> | 22.5 · –<br><sub>o 48% · u 52%</sub> | 5.4<br><sub>4,3,3,8,5</sub> | 5.5<br><sub>o 49% · u 51%</sub> | 4.5<br><sub>2,1,2,6,3</sub> | 4.5<br><sub>o 47% · u 53%</sub> | 3.1<br><sub>6,3,2,4,4</sub> | 3.5<br><sub>o 43% · u 57%</sub> | 2.2 | 0.4 | 2.6 | 31.9 |
 | Derrick White | 98% | 32.6<br><sub>36,38,23,33,28</sub> | 17.9<br><sub>16,15,20,12,5</sub> | 16.5 · –<br><sub>o 51% · u 49%</sub> | 4.4<br><sub>5,9,6,3,3</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 5.7<br><sub>7,6,2,7,2</sub> | 5.5<br><sub>o 52% · u 48%</sub> | 2.4<br><sub>3,1,2,2,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 1.2 | 0.9 | 1.5 | 28.0 |
-| Payton Pritchard | 91% | 32.3<br><sub>31,30,27,34,35</sub> | 19.7<br><sub>12,11,19,28,27</sub> | 19.5 · –<br><sub>o 47% · u 53%</sub> | 3.8<br><sub>2,4,2,3,5</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 5.3<br><sub>4,2,6,5,3</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 2.8<br><sub>2,1,3,7,5</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 0.9 | 0.2 | 1.7 | 28.8 |
+| Payton Pritchard | 91% | 32.3<br><sub>31,30,27,34,35</sub> | 19.7<br><sub>12,11,19,28,27</sub> | 18.5 · –<br><sub>o 52% · u 48%</sub> | 3.8<br><sub>2,4,2,3,5</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 5.3<br><sub>4,2,6,5,3</sub> | 5.5<br><sub>o 46% · u 54%</sub> | 2.8<br><sub>2,1,3,7,5</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 0.9 | 0.2 | 1.7 | 28.8 |
 | Neemias Queta | 99% | 26.3<br><sub>-,27,28,23,20</sub> | 13.3<br><sub>-,17,15,16,11</sub> | 12.5 · –<br><sub>o 51% · u 49%</sub> | 9.0<br><sub>-,16,9,7,5</sub> | 8.5<br><sub>o 53% · u 47%</sub> | 2.7<br><sub>-,2,3,1,0</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 0.4<br><sub>-,3,1,0,1</sub> |  | 0.7 | 1.2 | 1.5 | 25.0 |
-| Sam Hauser | 99% | 24.7<br><sub>13,16,15,17,18</sub> | 9.8<br><sub>3,0,3,6,6</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 3.7<br><sub>0,2,1,2,3</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 1.6<br><sub>4,2,0,1,0</sub> |  | 2.0<br><sub>1,0,1,2,2</sub> | 2.5<br><sub>o 43% · u 57%</sub> | 0.7 | 0.2 | 0.4 | 15.2 |
+| Sam Hauser | 99% | 24.7<br><sub>13,16,15,17,18</sub> | 9.8<br><sub>3,0,3,6,6</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 3.7<br><sub>0,2,1,2,3</sub> | 3.5<br><sub>o 51% · u 49%</sub> | 1.6<br><sub>4,2,0,1,0</sub> |  | 2.0<br><sub>1,0,1,2,2</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 0.7 | 0.2 | 0.4 | 15.2 |
 | Baylor Scheierman | 91% | 24.5<br><sub>18,28,16,16,26</sub> | 10.2<br><sub>2,6,13,7,5</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 5.7<br><sub>9,4,4,4,8</sub> | 5.5<br><sub>o 51% · u 49%</sub> | 2.2<br><sub>1,1,1,4,0</sub> |  | 1.6<br><sub>0,2,3,1,1</sub> | 1.5<br><sub>o 55% · u 45%</sub> | 1.0 | 0.1 | 1.1 | 18.1 |
 | Jordan Walsh | 97% | 17.7<br><sub>19,15,19,18,7</sub> | 6.7<br><sub>2,7,10,8,2</sub> |  | 4.0<br><sub>4,6,7,3,4</sub> |  | 0.8<br><sub>1,2,1,1,0</sub> |  | 0.9<br><sub>0,1,2,2,0</sub> |  | 0.7 | 0.4 | 0.4 | 11.5 |
 | Luka Garza | 77% | 16.2<br><sub>20,-,7,5,5</sub> | 7.5<br><sub>6,-,10,3,3</sub> |  | 3.7<br><sub>3,-,5,1,0</sub> |  | 1.5<br><sub>0,-,1,1,0</sub> |  | 0.8<br><sub>2,-,1,1,1</sub> |  | 0.4 | 0.5 | 0.6 | 12.8 |
