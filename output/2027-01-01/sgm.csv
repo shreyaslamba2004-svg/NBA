@@ -1,11 +1,13 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
 BOS @ UTA,Baylor Scheierman 10+ pts + Jaren Jackson Jr. 10+ pa,2,0.502,0.4097,2.44,2.56,2.45,0.0052,1.006,2.10-2.50
-BOS @ UTA,Baylor Scheierman 10+ pts + Svi Mykhailiuk 10+ pra,2,0.4994,0.4096,2.44,2.56,2.44,0.0009,1.003,2.10-2.50
-BOS @ UTA,Baylor Scheierman 10+ pts + Jaren Jackson Jr. 10+ pr,2,0.5447,0.4485,2.23,2.34,2.22,-0.0022,1.002,2.10-2.50
-BOS @ UTA,Cam Thomas pts under 12.5 + Jaren Jackson Jr. 10+ pr,2,0.6012,0.4765,2.1,2.2,2.09,-0.005,0.996,1.85-2.10
-BOS @ UTA,Cam Thomas pts under 12.5 + Svi Mykhailiuk 5+ pa,2,0.6218,0.4971,2.01,2.11,2.0,-0.0055,0.999,1.85-2.10
-BOS @ UTA,Cam Thomas pts under 12.5 + Keyonte George 1+ 3pm,2,0.5945,0.4829,2.07,2.17,2.05,-0.0111,0.999,1.85-2.10
-BOS @ UTA,Jaren Jackson Jr. 10+ pa + Svi Mykhailiuk 10+ pra + Keyonte George 10+ pts,3,0.6934,0.5627,1.78,1.87,1.58,-0.1097,1.011,1.50-1.65
-BOS @ UTA,Jaren Jackson Jr. 10+ pa + Svi Mykhailiuk 10+ pra + Keyonte George 1+ 3pm,3,0.6776,0.5445,1.84,1.93,1.64,-0.1098,1.007,1.50-1.65
-BOS @ UTA,Jaren Jackson Jr. 10+ pa + Svi Mykhailiuk 10+ pra + Paul George 1+ stl,3,0.6376,0.5099,1.96,2.06,1.74,-0.1104,1.005,1.65-1.85
-BOS @ UTA,Svi Mykhailiuk 10+ pra + Jaren Jackson Jr. 10+ pr + Paul George 1+ stl,3,0.6928,0.5591,1.79,1.88,1.58,-0.1156,1.003,1.50-1.65
+BOS @ UTA,Baylor Scheierman 10+ pts + Svi Mykhailiuk 10+ pra,2,0.4994,0.4111,2.43,2.55,2.43,-0.0005,1.003,2.10-2.50
+BOS @ UTA,Baylor Scheierman 10+ pts + Jaren Jackson Jr. 10+ pr,2,0.5447,0.4477,2.23,2.35,2.23,-0.0016,1.002,2.10-2.50
+BOS @ UTA,Cam Thomas pts under 12.5 + Jaren Jackson Jr. 10+ pr,2,0.6012,0.4757,2.1,2.21,2.09,-0.0044,0.996,1.85-2.10
+BOS @ UTA,Cam Thomas pts under 12.5 + Josh Okogie 5+ pr,2,0.6065,0.4844,2.06,2.17,2.05,-0.0066,0.997,1.85-2.10
+BOS @ UTA,Cam Thomas pts under 12.5 + Svi Mykhailiuk 5+ pa,2,0.6218,0.4984,2.01,2.11,1.99,-0.0066,0.999,1.85-2.10
+BOS @ UTA,Jaren Jackson Jr. 10+ pa + Sam Hauser 10+ pra,2,0.6887,0.592,1.69,1.77,1.56,-0.0747,1.003,1.50-1.65
+BOS @ UTA,Svi Mykhailiuk 10+ pra + Sam Hauser 10+ pra,2,0.6861,0.595,1.68,1.76,1.55,-0.0786,1.002,1.50-1.65
+BOS @ UTA,Jaren Jackson Jr. 10+ pa + Svi Mykhailiuk 10+ pra + Josh Okogie 5+ pr,3,0.6928,0.5493,1.82,1.91,1.63,-0.1051,1.008,1.50-1.65
+BOS @ UTA,Jaren Jackson Jr. 10+ pr + Svi Mykhailiuk 10+ pra + Sam Hauser 10+ pra,3,0.6428,0.5154,1.94,2.04,1.73,-0.1102,1.006,1.65-1.85
+BOS @ UTA,Jaren Jackson Jr. 10+ pa + Josh Okogie 5+ pr + Sam Hauser 10+ pra,3,0.6493,0.5207,1.92,2.02,1.71,-0.1109,1.006,1.65-1.85
+BOS @ UTA,Jaren Jackson Jr. 10+ pa + Svi Mykhailiuk 10+ pra + Paul George 1+ stl,3,0.6376,0.5135,1.95,2.04,1.73,-0.1127,1.005,1.65-1.85
