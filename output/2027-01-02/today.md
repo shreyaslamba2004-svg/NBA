@@ -1,6 +1,6 @@
 # NBA model · Sat 02 Jan 2027 (US date)
 
-Updated **Sun 03 Jan, 02:14 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
+Updated **Sun 03 Jan, 02:19 AM** Sydney time. Decimal odds. Stakes are quarter-Kelly as % of bankroll, capped at 2%. **EV and stake use the Blend** of model and no-vig market (the model alone hasn't beaten closing lines in backtests); the model-only view is shown alongside. Lines a point or two off DraftKings': [ladders](output/2027-01-02/ladders.md). Is the model getting better or worse? See [HEALTH.md](HEALTH.md). Past days, projected vs actual: [history](history/README.md).
 
 ## Sanity checks
 
@@ -33,20 +33,20 @@ Same rules as best bets, kept apart because the model's tails (big nights, rare 
 | LaMelo Ball PA over 44.5 (45+) | MIN @ IND | draftkings | 16.80 | 15.04 | 10.19 | 9.8% | 5.6% | 6.7% | +11.7% | +64.8% | 0.2% |
 | Nikola Jokic AST over 15.5 (16+) | NYK @ DEN | draftkings | 29.00 | 25.97 | 17.65 | 5.7% | 3.2% | 3.9% | +11.6% | +64.3% | 0.1% |
 | Devin Booker PRA over 54.5 (55+) | SAC @ PHX | draftkings | 11.80 | 10.60 | 7.23 | 13.8% | 7.9% | 9.4% | +11.3% | +63.2% | 0.3% |
+| Donovan Mitchell PRA over 54.5 (55+) | CLE @ CHA | draftkings | 21.00 | 18.87 | 12.88 | 7.8% | 4.5% | 5.3% | +11.3% | +63.0% | 0.1% |
 | Bam Adebayo PTS over 29.5 (30+) | MIA @ NOP | draftkings | 8.90 | 8.01 | 5.48 | 18.3% | 10.5% | 12.5% | +11.1% | +62.5% | 0.4% |
-| Donovan Mitchell PRA over 54.5 (55+) | CLE @ CHA | draftkings | 21.00 | 18.94 | 12.97 | 7.7% | 4.5% | 5.3% | +11.0% | +61.9% | 0.1% |
 | Luka Doncic PTS over 54.5 (55+) | LAL @ CHI | draftkings | 20.20 | 18.21 | 12.52 | 8.0% | 4.6% | 5.5% | +10.8% | +61.4% | 0.1% |
 | Giannis Antetokounmpo REB over 19.5 (20+) | MIA @ NOP | draftkings | 18.40 | 16.64 | 11.47 | 8.7% | 5.1% | 6.0% | +10.6% | +60.5% | 0.1% |
+| James Harden PA over 39.5 (40+) | CLE @ CHA | draftkings | 15.80 | 14.33 | 9.91 | 10.1% | 5.9% | 7.0% | +10.3% | +59.4% | 0.2% |
 | Giannis Antetokounmpo REB over 17.5 (18+) | MIA @ NOP | draftkings | 9.60 | 8.72 | 6.06 | 16.5% | 9.7% | 11.5% | +10.1% | +58.5% | 0.3% |
-| James Harden PRA over 44.5 (45+) | CLE @ CHA | draftkings | 15.60 | 14.18 | 9.88 | 10.1% | 6.0% | 7.0% | +9.9% | +57.9% | 0.2% |
-| James Harden PA over 39.5 (40+) | CLE @ CHA | draftkings | 15.80 | 14.37 | 10.02 | 10.0% | 5.9% | 7.0% | +9.9% | +57.7% | 0.2% |
+| James Harden PRA over 44.5 (45+) | CLE @ CHA | draftkings | 15.60 | 14.16 | 9.85 | 10.2% | 6.0% | 7.1% | +10.1% | +58.3% | 0.2% |
+| Donovan Mitchell PRA over 49.5 (50+) | CLE @ CHA | draftkings | 11.20 | 10.18 | 7.09 | 14.1% | 8.3% | 9.8% | +10.0% | +58.0% | 0.2% |
 | Shai Gilgeous-Alexander PA over 49.5 (50+) | UTA @ OKC | draftkings | 6.21 | 5.66 | 3.95 | 25.3% | 15.0% | 17.7% | +9.8% | +57.2% | 0.5% |
 | Luka Doncic PRA over 69.5 (70+) | LAL @ CHI | draftkings | 15.80 | 14.41 | 10.07 | 9.9% | 5.9% | 6.9% | +9.7% | +56.9% | 0.2% |
 | LaMelo Ball PTS over 39.5 (40+) | MIN @ IND | draftkings | 26.00 | 23.75 | 16.64 | 6.0% | 3.6% | 4.2% | +9.5% | +56.2% | 0.1% |
-| Donovan Mitchell PRA over 49.5 (50+) | CLE @ CHA | draftkings | 11.20 | 10.28 | 7.26 | 13.8% | 8.3% | 9.7% | +9.0% | +54.2% | 0.2% |
+| Donovan Mitchell AST over 7.5 (8+) | CLE @ CHA | draftkings | 7.60 | 6.96 | 4.90 | 20.4% | 12.3% | 14.4% | +9.2% | +55.1% | 0.4% |
 | Jeremiah Fears AST over 7.5 (8+) | MIA @ NOP | draftkings | 7.50 | 6.88 | 4.86 | 20.6% | 12.5% | 14.5% | +9.0% | +54.2% | 0.4% |
-| Kingston Flemings AST over 9.5 (10+) | DAL @ ATL | draftkings | 8.80 | 8.12 | 5.79 | 17.3% | 10.6% | 12.3% | +8.4% | +51.9% | 0.3% |
-| Jared McCain PA over 34.5 (35+) | UTA @ OKC | draftkings | 15.40 | 14.31 | 10.34 | 9.7% | 6.1% | 7.0% | +7.7% | +48.9% | 0.1% |
+| Donovan Mitchell AST over 9.5 (10+) | CLE @ CHA | draftkings | 21.00 | 19.31 | 13.69 | 7.3% | 4.5% | 5.2% | +8.8% | +53.4% | 0.1% |
 
 ## Not on Sportsbet: check other books (EV ≥ 5%, odds ≤ 4)
 
@@ -70,7 +70,7 @@ Game lines below assume every questionable player sits; each game's section show
 
 | Game | Tip (Syd) | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| CLE @ CHA | Sun 03 Jan 05:00 | 110.7–113.5 | CLE 42% | 2.38 / 1.72 | CHA -3.5 | 224.5 | CHA +2.5 covers 64%; o216.5 66% |
+| CLE @ CHA | Sun 03 Jan 05:00 | 109.9–113.6 | CLE 40% | 2.52 / 1.66 | CHA -3.5 | 223.5 | CHA +2.5 covers 66%; o216.5 64% |
 | NYK @ DEN | Sun 03 Jan 09:00 | 111.1–114.3 | NYK 41% | 2.44 / 1.70 | DEN -3.5 | 225.5 | DEN -4.5 covers 47%; o226.5 47% |
 | MIN @ IND | Sun 03 Jan 11:00 | 113.8–116.5 | MIN 42% | 2.36 / 1.73 | IND -2.5 | 230.5 | IND +2.5 covers 64%; o227.5 56% |
 | MIA @ NOP | Sun 03 Jan 11:00 | 119.6–113.3 | MIA 67% | 1.49 / 3.06 | NOP +6.5 | 232.5 | NOP +6.5 covers 50%; o231.5 52% |
@@ -88,36 +88,37 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Coby White (CHA), Norchad Omier (CLE), N
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Dennis Schroder PA under 16.5 | CLE @ CHA | draftkings | 1.96 | 1.95 | 1.61 | 62.1% | 47.6% | 51.3% | +0.7% | +21.9% | 0.2% |
+| Dennis Schroder PA under 16.5 | CLE @ CHA | draftkings | 1.96 | 1.94 | 1.60 | 62.4% | 47.6% | 51.4% | +0.9% | +22.4% | 0.2% |
 
 | Scenario | Score | Away win | Fair H2H a/h | Fair line | Fair total | vs market |
 |---|--:|--:|--:|--:|--:|--:|
-| Confirmed players only | 110.7–113.5 | CLE 42% | 2.38 / 1.72 | CHA -3.5 | 224.5 | CHA +2.5 covers 64%; o216.5 66% |
-| Expected (weighted by chance each plays) | 111.2–113.1 | CLE 45% | 2.24 / 1.80 | CHA -2.5 | 224.5 | CHA +2.5 covers 62%; o216.5 66% |
-| if Jarrett Allen plays | 111.4–113.0 | CLE 45% | 2.20 / 1.83 | CHA -1.5 | 224.5 | CHA +2.5 covers 60%; o216.5 66% |
+| Confirmed players only | 109.9–113.6 | CLE 40% | 2.52 / 1.66 | CHA -3.5 | 223.5 | CHA +2.5 covers 66%; o216.5 64% |
+| Expected (weighted by chance each plays) | 110.9–112.9 | CLE 44% | 2.26 / 1.79 | CHA -2.5 | 223.5 | CHA +2.5 covers 62%; o216.5 66% |
+| if Jarrett Allen plays | 110.6–112.9 | CLE 44% | 2.30 / 1.77 | CHA -2.5 | 223.5 | CHA +2.5 covers 62%; o216.5 64% |
+| if Craig Porter Jr. plays | 110.8–113.6 | CLE 42% | 2.38 / 1.72 | CHA -3.5 | 224.5 | CHA +2.5 covers 64%; o216.5 66% |
 
 **Questionable players: chance to play, and their projection if they do**
 
 | Player | Status | Chance | Min | PTS | REB | AST | 3PM | STL | BLK | TOV | PRA | Effect on others |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Jaylon Tyson (CLE) | Questionable | 55% | 15.9 | 5.5 | 2.5 | 1.2 | 0.6 | 0.5 | 0.2 | 0.7 | 9.2 | small |
-| Jarrett Allen (CLE) | Questionable | 55% | 29.5 | 12.2 | 7.6 | 1.8 | 0.0 | 0.9 | 1.0 | 1.1 | 21.6 | full tables below |
+| Jarrett Allen (CLE) | Questionable | 55% | 30.8 | 12.3 | 7.9 | 1.8 | 0.0 | 0.9 | 1.0 | 1.1 | 22.0 | full tables below |
+| Jaylon Tyson (CLE) | Questionable | 55% | 18.9 | 6.4 | 3.0 | 1.4 | 0.8 | 0.5 | 0.2 | 0.8 | 10.8 | small |
+| Craig Porter Jr. (CLE) | Questionable | 55% | 20.6 | 4.5 | 3.8 | 3.0 | 0.3 | 0.9 | 0.6 | 0.9 | 11.3 | full tables below |
 
 <details><summary>CLE players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Donovan Mitchell | 99% | 37.7<br><sub>35,34,37,36,35</sub> | 28.4<br><sub>18,21,34,24,42</sub> | 25.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>4,2,4,3,3</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 5.6<br><sub>7,6,5,5,9</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.9<br><sub>2,2,5,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.6 | 0.3 | 2.6 | 38.4 |
-| James Harden | 99% | 37.4<br><sub>35,36,36,36,36</sub> | 21.3<br><sub>17,26,29,24,19</sub> | 18.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>2,2,5,5,3</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 7.0<br><sub>7,11,7,4,6</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.7<br><sub>3,5,2,3,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.5 | 3.0 | 32.7 |
-| Evan Mobley | 99% | 35.5<br><sub>36,33,33,34,32</sub> | 17.3<br><sub>22,14,17,21,21</sub> | 15.5 · –<br><sub>o 50% · u 50%</sub> | 8.2<br><sub>12,10,6,8,10</sub> | 8.5<br><sub>o 44% · u 56%</sub> | 3.6<br><sub>3,4,4,5,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.5<br><sub>4,0,0,2,0</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.8 | 1.3 | 1.4 | 29.1 |
-| Sam Merrill | 99% | 32.1<br><sub>34,30,29,32,31</sub> | 10.8<br><sub>26,8,10,15,8</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 3.4<br><sub>2,1,8,6,6</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 2.5<br><sub>2,3,2,3,3</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 2.1<br><sub>8,2,2,5,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 0.9 | 0.2 | 0.7 | 16.7 |
-| Peyton Watson | 98% | 29.5<br><sub>-,25,23,30,28</sub> | 12.1<br><sub>-,13,3,17,7</sub> | 10.5 · –<br><sub>o 49% · u 51%</sub> | 4.5<br><sub>-,5,3,5,4</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 1.9<br><sub>-,2,0,2,1</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.3<br><sub>-,1,1,3,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 0.9 | 1.0 | 1.2 | 18.4 |
-| Craig Porter Jr. | 88% | 20.6<br><sub>29,20,20,18,22</sub> | 4.4<br><sub>0,8,5,0,5</sub> | 3.5 · –<br><sub>o 50% · u 50%</sub> | 3.8<br><sub>8,3,3,2,4</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 3.0<br><sub>3,3,1,1,4</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 0.3<br><sub>0,2,1,0,1</sub> |  | 0.9 | 0.5 | 0.9 | 11.2 |
-| Meleek Thomas | 99% | 20.1<br><sub>18,20,17,6,19</sub> | 8.6<br><sub>5,5,9,2,14</sub> |  | 2.4<br><sub>4,3,1,2,3</sub> |  | 1.5<br><sub>3,1,5,0,1</sub> |  | 1.3<br><sub>1,1,1,0,3</sub> |  | 0.7 | 0.1 | 0.8 | 12.6 |
-| Thomas Bryant | 88% | 15.3<br><sub>17,15,12,11,6</sub> | 6.2<br><sub>8,11,0,2,2</sub> |  | 3.6<br><sub>2,6,4,1,2</sub> |  | 0.7<br><sub>0,0,1,0,1</sub> |  | 0.8<br><sub>2,2,0,0,0</sub> |  | 0.3 | 0.4 | 0.4 | 10.5 |
-| Tyrese Proctor | 67% | 13.8<br><sub>-,-,2,12,1</sub> | 4.6<br><sub>-,-,0,5,0</sub> |  | 1.7<br><sub>-,-,0,1,0</sub> |  | 1.3<br><sub>-,-,1,0,0</sub> |  | 0.5<br><sub>-,-,0,1,0</sub> |  | 0.4 | 0.1 | 0.5 | 7.6 |
-| Mario Hezonja | 48% | 13.1<br><sub>-,-,-,-,1</sub> | 5.2<br><sub>-,-,-,-,0</sub> |  | 3.3<br><sub>-,-,-,-,0</sub> |  | 1.0<br><sub>-,-,-,-,0</sub> |  | 0.5<br><sub>-,-,-,-,0</sub> |  | 0.3 | 0.1 | 0.5 | 9.5 |
-| Khalifa Diop | 47% | 6.4<br><sub>-,-,1,-,-</sub> | 2.3<br><sub>-,-,0,-,-</sub> |  | 1.4<br><sub>-,-,1,-,-</sub> |  | 0.5<br><sub>-,-,0,-,-</sub> |  | 0.1<br><sub>-,-,0,-,-</sub> |  | 0.2 | 0.2 | 0.5 | 4.2 |
+| Donovan Mitchell | 99% | 38.1<br><sub>35,34,37,36,35</sub> | 28.5<br><sub>18,21,34,24,42</sub> | 25.5 · –<br><sub>o 49% · u 51%</sub> | 4.3<br><sub>4,2,4,3,3</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 5.8<br><sub>7,6,5,5,9</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 3.1<br><sub>2,2,5,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.6 | 0.3 | 2.6 | 38.6 |
+| James Harden | 99% | 37.9<br><sub>35,36,36,36,36</sub> | 21.4<br><sub>17,26,29,24,19</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 4.5<br><sub>2,2,5,5,3</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 7.2<br><sub>7,11,7,4,6</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.8<br><sub>3,5,2,3,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.5 | 3.1 | 33.1 |
+| Evan Mobley | 99% | 36.1<br><sub>36,33,33,34,32</sub> | 16.8<br><sub>22,14,17,21,21</sub> | 15.5 · –<br><sub>o 50% · u 50%</sub> | 8.2<br><sub>12,10,6,8,10</sub> | 8.5<br><sub>o 44% · u 56%</sub> | 3.7<br><sub>3,4,4,5,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>4,0,0,2,0</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.8 | 1.3 | 1.4 | 28.7 |
+| Sam Merrill | 99% | 33.3<br><sub>34,30,29,32,31</sub> | 11.0<br><sub>26,8,10,15,8</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 3.5<br><sub>2,1,8,6,6</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 2.6<br><sub>2,3,2,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 2.2<br><sub>8,2,2,5,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 0.9 | 0.2 | 0.7 | 17.2 |
+| Peyton Watson | 98% | 31.0<br><sub>-,25,23,30,28</sub> | 12.6<br><sub>-,13,3,17,7</sub> | 10.5 · –<br><sub>o 50% · u 50%</sub> | 4.5<br><sub>-,5,3,5,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 2.1<br><sub>-,2,0,2,1</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.4<br><sub>-,1,1,3,1</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 1.1 | 1.2 | 19.2 |
+| Meleek Thomas | 99% | 23.6<br><sub>18,20,17,6,19</sub> | 10.0<br><sub>5,5,9,2,14</sub> |  | 2.9<br><sub>4,3,1,2,3</sub> |  | 1.9<br><sub>3,1,5,0,1</sub> |  | 1.6<br><sub>1,1,1,0,3</sub> |  | 0.9 | 0.2 | 0.9 | 14.7 |
+| Thomas Bryant | 88% | 17.1<br><sub>17,15,12,11,6</sub> | 6.9<br><sub>8,11,0,2,2</sub> |  | 4.0<br><sub>2,6,4,1,2</sub> |  | 0.8<br><sub>0,0,1,0,1</sub> |  | 0.9<br><sub>2,2,0,0,0</sub> |  | 0.4 | 0.4 | 0.5 | 11.7 |
+| Tyrese Proctor | 67% | 16.6<br><sub>-,-,2,12,1</sub> | 5.8<br><sub>-,-,0,5,0</sub> |  | 2.0<br><sub>-,-,0,1,0</sub> |  | 1.6<br><sub>-,-,1,0,0</sub> |  | 0.7<br><sub>-,-,0,1,0</sub> |  | 0.5 | 0.1 | 0.6 | 9.5 |
+| Mario Hezonja | 48% | 15.3<br><sub>-,-,-,-,1</sub> | 6.1<br><sub>-,-,-,-,0</sub> |  | 3.9<br><sub>-,-,-,-,0</sub> |  | 1.2<br><sub>-,-,-,-,0</sub> |  | 0.6<br><sub>-,-,-,-,0</sub> |  | 0.4 | 0.1 | 0.6 | 11.1 |
+| Khalifa Diop | 47% | 7.9<br><sub>-,-,1,-,-</sub> | 2.7<br><sub>-,-,0,-,-</sub> |  | 1.8<br><sub>-,-,1,-,-</sub> |  | 0.6<br><sub>-,-,0,-,-</sub> |  | 0.1<br><sub>-,-,0,-,-</sub> |  | 0.3 | 0.2 | 0.6 | 5.1 |
 
 </details>
 
@@ -125,20 +126,20 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Coby White (CHA), Norchad Omier (CLE), N
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Naz Reid | 99% | 34.1<br><sub>36,34,-,31,40</sub> | 19.3<br><sub>23,31,-,20,15</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 8.4<br><sub>9,10,-,10,7</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>4,3,-,5,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.6<br><sub>6,3,-,4,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.9 | 2.7 | 30.8 |
-| Brandon Miller | 99% | 32.5<br><sub>39,36,36,26,37</sub> | 22.2<br><sub>35,19,33,18,14</sub> | 21.5 · –<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>3,5,5,7,7</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 3.9<br><sub>3,7,4,4,2</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 3.0<br><sub>4,2,4,2,1</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 0.9 | 0.5 | 2.3 | 30.8 |
-| Grayson Allen | 99% | 28.7<br><sub>8,-,34,26,29</sub> | 14.9<br><sub>0,-,24,11,18</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>1,-,6,4,0</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.4<br><sub>1,-,2,3,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.7<br><sub>0,-,4,3,3</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.1 | 0.2 | 1.6 | 21.4 |
-| Moussa Diabate | 97% | 26.8<br><sub>-,-,-,31,23</sub> | 9.5<br><sub>-,-,-,12,8</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 8.5<br><sub>-,-,-,5,6</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>-,-,-,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 0.0<br><sub>-,-,-,0,0</sub> |  | 0.8 | 0.8 | 1.3 | 20.4 |
-| Dennis Schroder | 96% | 26.0<br><sub>26,33,34,28,27</sub> | 10.7<br><sub>19,20,17,13,7</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 2.7<br><sub>3,2,2,4,2</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>4,5,7,5,3</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 1.1<br><sub>3,3,1,1,1</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 0.8 | 0.1 | 1.8 | 18.0 |
-| Christian Anderson | 99% | 21.8<br><sub>23,26,20,25,26</sub> | 9.8<br><sub>2,6,7,18,14</sub> | 8.5 · –<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>2,1,1,0,3</sub> |  | 3.3<br><sub>6,1,6,1,4</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.6<br><sub>0,2,1,3,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 0.7 | 0.2 | 1.3 | 15.4 |
-| Grant Williams | 98% | 21.0<br><sub>26,24,31,23,-</sub> | 8.0<br><sub>20,3,19,2,-</sub> | 7.5 · –<br><sub>o 47% · u 53%</sub> | 2.9<br><sub>1,3,6,2,-</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.4<br><sub>1,1,0,1,-</sub> |  | 1.2<br><sub>3,1,4,0,-</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.6 | 0.5 | 1.0 | 12.2 |
-| Sion James | 88% | 17.9<br><sub>9,20,15,24,19</sub> | 5.3<br><sub>4,15,8,6,6</sub> |  | 2.8<br><sub>1,2,2,7,1</sub> |  | 1.8<br><sub>3,1,1,0,0</sub> |  | 0.7<br><sub>0,3,2,0,1</sub> |  | 0.6 | 0.1 | 0.7 | 9.9 |
-| Ryan Kalkbrenner | 99% | 16.8<br><sub>31,26,28,12,12</sub> | 4.8<br><sub>7,3,6,2,0</sub> |  | 4.5<br><sub>9,5,4,3,2</sub> |  | 1.3<br><sub>6,4,1,3,1</sub> |  | 0.0<br><sub>0,1,0,0,0</sub> |  | 0.4 | 0.9 | 0.7 | 10.7 |
-| Tidjane Salaun | 91% | 13.7<br><sub>15,12,16,8,17</sub> | 5.5<br><sub>6,0,11,0,6</sub> |  | 3.1<br><sub>2,4,5,2,6</sub> |  | 0.7<br><sub>0,2,0,1,0</sub> |  | 0.8<br><sub>2,0,3,0,2</sub> |  | 0.4 | 0.3 | 0.5 | 9.4 |
-| Royce O'Neale | 52% | 11.2<br><sub>-,14,6,-,6</sub> | 3.5<br><sub>-,8,0,-,3</sub> |  | 1.7<br><sub>-,0,0,-,0</sub> |  | 0.8<br><sub>-,1,0,-,0</sub> |  | 0.5<br><sub>-,2,0,-,1</sub> |  | 0.4 | 0.1 | 0.4 | 5.9 |
-| Kylan Boswell | 30% | 8.6<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.5<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 6.0 |
-| Hannes Steinbach | 80% | 8.6<br><sub>14,16,19,4,2</sub> | 3.1<br><sub>6,6,4,0,2</sub> |  | 2.8<br><sub>4,5,7,2,1</sub> |  | 0.5<br><sub>1,0,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.3 | 0.4 | 6.3 |
-| Liam McNeeley | 58% | 6.4<br><sub>1,-,-,3,2</sub> | 2.7<br><sub>0,-,-,0,0</sub> |  | 1.1<br><sub>0,-,-,0,1</sub> |  | 0.6<br><sub>0,-,-,0,1</sub> |  | 0.2<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.0 | 0.3 | 4.4 |
+| Naz Reid | 99% | 34.1<br><sub>36,34,-,31,40</sub> | 19.4<br><sub>23,31,-,20,15</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 8.4<br><sub>9,10,-,10,7</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>4,3,-,5,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.6<br><sub>6,3,-,4,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.9 | 2.7 | 31.0 |
+| Brandon Miller | 99% | 32.5<br><sub>39,36,36,26,37</sub> | 22.3<br><sub>35,19,33,18,14</sub> | 21.5 · –<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>3,5,5,7,7</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 3.8<br><sub>3,7,4,4,2</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 3.0<br><sub>4,2,4,2,1</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 0.9 | 0.5 | 2.3 | 30.9 |
+| Grayson Allen | 99% | 28.7<br><sub>8,-,34,26,29</sub> | 14.8<br><sub>0,-,24,11,18</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>1,-,6,4,0</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.4<br><sub>1,-,2,3,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.7<br><sub>0,-,4,3,3</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.2 | 1.6 | 21.2 |
+| Moussa Diabate | 97% | 26.8<br><sub>-,-,-,31,23</sub> | 9.6<br><sub>-,-,-,12,8</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 8.6<br><sub>-,-,-,5,6</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>-,-,-,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 0.0<br><sub>-,-,-,0,0</sub> |  | 0.8 | 0.8 | 1.3 | 20.5 |
+| Dennis Schroder | 96% | 26.0<br><sub>26,33,34,28,27</sub> | 10.7<br><sub>19,20,17,13,7</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 2.6<br><sub>3,2,2,4,2</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>4,5,7,5,3</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 1.1<br><sub>3,3,1,1,1</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 0.8 | 0.1 | 1.8 | 18.0 |
+| Christian Anderson | 99% | 21.9<br><sub>23,26,20,25,26</sub> | 9.8<br><sub>2,6,7,18,14</sub> | 8.5 · –<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>2,1,1,0,3</sub> |  | 3.3<br><sub>6,1,6,1,4</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.6<br><sub>0,2,1,3,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 0.6 | 0.2 | 1.4 | 15.5 |
+| Grant Williams | 98% | 21.1<br><sub>26,24,31,23,-</sub> | 8.1<br><sub>20,3,19,2,-</sub> | 6.5 · –<br><sub>o 54% · u 46%</sub> | 2.9<br><sub>1,3,6,2,-</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.4<br><sub>1,1,0,1,-</sub> |  | 1.2<br><sub>3,1,4,0,-</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.6 | 0.5 | 1.0 | 12.4 |
+| Sion James | 88% | 18.0<br><sub>9,20,15,24,19</sub> | 5.4<br><sub>4,15,8,6,6</sub> |  | 2.8<br><sub>1,2,2,7,1</sub> |  | 1.8<br><sub>3,1,1,0,0</sub> |  | 0.7<br><sub>0,3,2,0,1</sub> |  | 0.6 | 0.1 | 0.7 | 10.0 |
+| Ryan Kalkbrenner | 99% | 16.7<br><sub>31,26,28,12,12</sub> | 4.8<br><sub>7,3,6,2,0</sub> |  | 4.5<br><sub>9,5,4,3,2</sub> |  | 1.3<br><sub>6,4,1,3,1</sub> |  | 0.0<br><sub>0,1,0,0,0</sub> |  | 0.4 | 0.9 | 0.7 | 10.6 |
+| Tidjane Salaun | 91% | 13.9<br><sub>15,12,16,8,17</sub> | 5.6<br><sub>6,0,11,0,6</sub> |  | 3.1<br><sub>2,4,5,2,6</sub> |  | 0.7<br><sub>0,2,0,1,0</sub> |  | 0.8<br><sub>2,0,3,0,2</sub> |  | 0.4 | 0.3 | 0.6 | 9.4 |
+| Royce O'Neale | 52% | 11.1<br><sub>-,14,6,-,6</sub> | 3.4<br><sub>-,8,0,-,3</sub> |  | 1.7<br><sub>-,0,0,-,0</sub> |  | 0.7<br><sub>-,1,0,-,0</sub> |  | 0.5<br><sub>-,2,0,-,1</sub> |  | 0.4 | 0.1 | 0.4 | 5.8 |
+| Kylan Boswell | 30% | 8.7<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 5.9 |
+| Hannes Steinbach | 80% | 8.7<br><sub>14,16,19,4,2</sub> | 3.1<br><sub>6,6,4,0,2</sub> |  | 2.8<br><sub>4,5,7,2,1</sub> |  | 0.5<br><sub>1,0,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.3 | 0.4 | 6.3 |
+| Liam McNeeley | 58% | 6.4<br><sub>1,-,-,3,2</sub> | 2.7<br><sub>0,-,-,0,0</sub> |  | 1.1<br><sub>0,-,-,0,1</sub> |  | 0.5<br><sub>0,-,-,0,1</sub> |  | 0.2<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.0 | 0.3 | 4.4 |
 
 </details>
 
@@ -146,32 +147,63 @@ Out: PJ Hall (CHA), Kon Knueppel (CHA), Coby White (CHA), Norchad Omier (CLE), N
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Naz Reid (CHA) | 99% | 34.1<br><sub>36,34,-,31,40</sub> | 19.3<br><sub>23,31,-,20,15</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 8.4<br><sub>9,10,-,10,7</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>4,3,-,5,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.6<br><sub>6,3,-,4,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.9 | 2.7 | 30.8 |
-| Brandon Miller (CHA) | 99% | 32.5<br><sub>39,36,36,26,37</sub> | 22.2<br><sub>35,19,33,18,14</sub> | 21.5 · –<br><sub>o 49% · u 51%</sub> | 4.8<br><sub>3,5,5,7,7</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 3.8<br><sub>3,7,4,4,2</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 3.0<br><sub>4,2,4,2,1</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 0.9 | 0.5 | 2.3 | 30.8 |
-| Grayson Allen (CHA) | 99% | 28.7<br><sub>8,-,34,26,29</sub> | 14.8<br><sub>0,-,24,11,18</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>1,-,6,4,0</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.4<br><sub>1,-,2,3,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.7<br><sub>0,-,4,3,3</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.0 | 0.2 | 1.6 | 21.2 |
+| Naz Reid (CHA) | 99% | 34.1<br><sub>36,34,-,31,40</sub> | 19.3<br><sub>23,31,-,20,15</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 8.4<br><sub>9,10,-,10,7</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>4,3,-,5,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.7<br><sub>6,3,-,4,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.9 | 2.7 | 30.8 |
+| Brandon Miller (CHA) | 99% | 32.5<br><sub>39,36,36,26,37</sub> | 22.2<br><sub>35,19,33,18,14</sub> | 21.5 · –<br><sub>o 49% · u 51%</sub> | 4.7<br><sub>3,5,5,7,7</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 3.9<br><sub>3,7,4,4,2</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 3.0<br><sub>4,2,4,2,1</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 0.9 | 0.5 | 2.3 | 30.9 |
+| Grayson Allen (CHA) | 99% | 28.7<br><sub>8,-,34,26,29</sub> | 14.8<br><sub>0,-,24,11,18</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>1,-,6,4,0</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.4<br><sub>1,-,2,3,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.7<br><sub>0,-,4,3,3</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.1 | 0.2 | 1.6 | 21.2 |
 | Moussa Diabate (CHA) | 97% | 26.8<br><sub>-,-,-,31,23</sub> | 9.5<br><sub>-,-,-,12,8</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 8.6<br><sub>-,-,-,5,6</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>-,-,-,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 0.0<br><sub>-,-,-,0,0</sub> |  | 0.8 | 0.8 | 1.3 | 20.5 |
-| Dennis Schroder (CHA) | 96% | 26.0<br><sub>26,33,34,28,27</sub> | 10.7<br><sub>19,20,17,13,7</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 2.6<br><sub>3,2,2,4,2</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>4,5,7,5,3</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 1.1<br><sub>3,3,1,1,1</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 0.8 | 0.1 | 1.8 | 17.9 |
+| Dennis Schroder (CHA) | 96% | 26.0<br><sub>26,33,34,28,27</sub> | 10.7<br><sub>19,20,17,13,7</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 2.6<br><sub>3,2,2,4,2</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 4.7<br><sub>4,5,7,5,3</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 1.1<br><sub>3,3,1,1,1</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 0.8 | 0.1 | 1.8 | 18.0 |
 | Christian Anderson (CHA) | 99% | 21.9<br><sub>23,26,20,25,26</sub> | 9.8<br><sub>2,6,7,18,14</sub> | 8.5 · –<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>2,1,1,0,3</sub> |  | 3.4<br><sub>6,1,6,1,4</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.6<br><sub>0,2,1,3,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 0.7 | 0.2 | 1.3 | 15.4 |
-| Grant Williams (CHA) | 98% | 21.1<br><sub>26,24,31,23,-</sub> | 8.0<br><sub>20,3,19,2,-</sub> | 7.5 · –<br><sub>o 47% · u 53%</sub> | 2.9<br><sub>1,3,6,2,-</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.4<br><sub>1,1,0,1,-</sub> |  | 1.2<br><sub>3,1,4,0,-</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.6 | 0.5 | 1.0 | 12.3 |
-| Sion James (CHA) | 88% | 18.1<br><sub>9,20,15,24,19</sub> | 5.3<br><sub>4,15,8,6,6</sub> |  | 2.8<br><sub>1,2,2,7,1</sub> |  | 1.8<br><sub>3,1,1,0,0</sub> |  | 0.7<br><sub>0,3,2,0,1</sub> |  | 0.6 | 0.1 | 0.7 | 9.9 |
+| Grant Williams (CHA) | 98% | 21.1<br><sub>26,24,31,23,-</sub> | 8.0<br><sub>20,3,19,2,-</sub> | 6.5 · –<br><sub>o 54% · u 46%</sub> | 3.0<br><sub>1,3,6,2,-</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.4<br><sub>1,1,0,1,-</sub> |  | 1.2<br><sub>3,1,4,0,-</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.6 | 0.5 | 1.0 | 12.4 |
+| Sion James (CHA) | 88% | 18.1<br><sub>9,20,15,24,19</sub> | 5.3<br><sub>4,15,8,6,6</sub> |  | 2.8<br><sub>1,2,2,7,1</sub> |  | 1.8<br><sub>3,1,1,0,0</sub> |  | 0.7<br><sub>0,3,2,0,1</sub> |  | 0.6 | 0.1 | 0.7 | 10.0 |
 | Ryan Kalkbrenner (CHA) | 99% | 16.7<br><sub>31,26,28,12,12</sub> | 4.8<br><sub>7,3,6,2,0</sub> |  | 4.5<br><sub>9,5,4,3,2</sub> |  | 1.3<br><sub>6,4,1,3,1</sub> |  | 0.0<br><sub>0,1,0,0,0</sub> |  | 0.4 | 0.9 | 0.7 | 10.6 |
-| Tidjane Salaun (CHA) | 91% | 13.9<br><sub>15,12,16,8,17</sub> | 5.5<br><sub>6,0,11,0,6</sub> |  | 3.1<br><sub>2,4,5,2,6</sub> |  | 0.7<br><sub>0,2,0,1,0</sub> |  | 0.8<br><sub>2,0,3,0,2</sub> |  | 0.4 | 0.3 | 0.6 | 9.4 |
-| Royce O'Neale (CHA) | 52% | 11.1<br><sub>-,14,6,-,6</sub> | 3.4<br><sub>-,8,0,-,3</sub> |  | 1.7<br><sub>-,0,0,-,0</sub> |  | 0.8<br><sub>-,1,0,-,0</sub> |  | 0.5<br><sub>-,2,0,-,1</sub> |  | 0.4 | 0.1 | 0.4 | 5.8 |
-| Hannes Steinbach (CHA) | 80% | 8.7<br><sub>14,16,19,4,2</sub> | 3.1<br><sub>6,6,4,0,2</sub> |  | 2.8<br><sub>4,5,7,2,1</sub> |  | 0.5<br><sub>1,0,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.3 | 0.4 | 6.3 |
+| Tidjane Salaun (CHA) | 91% | 13.9<br><sub>15,12,16,8,17</sub> | 5.5<br><sub>6,0,11,0,6</sub> |  | 3.1<br><sub>2,4,5,2,6</sub> |  | 0.7<br><sub>0,2,0,1,0</sub> |  | 0.8<br><sub>2,0,3,0,2</sub> |  | 0.4 | 0.3 | 0.5 | 9.4 |
+| Royce O'Neale (CHA) | 52% | 11.1<br><sub>-,14,6,-,6</sub> | 3.4<br><sub>-,8,0,-,3</sub> |  | 1.7<br><sub>-,0,0,-,0</sub> |  | 0.7<br><sub>-,1,0,-,0</sub> |  | 0.5<br><sub>-,2,0,-,1</sub> |  | 0.4 | 0.1 | 0.4 | 5.8 |
+| Hannes Steinbach (CHA) | 80% | 8.7<br><sub>14,16,19,4,2</sub> | 3.1<br><sub>6,6,4,0,2</sub> |  | 2.8<br><sub>4,5,7,2,1</sub> |  | 0.5<br><sub>1,0,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.3 | 0.4 | 6.4 |
+| Kylan Boswell (CHA) | 30% | 8.6<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.6<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 6.0 |
+| Liam McNeeley (CHA) | 58% | 6.4<br><sub>1,-,-,3,2</sub> | 2.6<br><sub>0,-,-,0,0</sub> |  | 1.1<br><sub>0,-,-,0,1</sub> |  | 0.5<br><sub>0,-,-,0,1</sub> |  | 0.2<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.0 | 0.3 | 4.3 |
+| Donovan Mitchell (CLE) | 99% | 37.2<br><sub>35,34,37,36,35</sub> | 27.1<br><sub>18,21,34,24,42</sub> | 25.5 · –<br><sub>o 49% · u 51%</sub> | 4.2<br><sub>4,2,4,3,3</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 5.7<br><sub>7,6,5,5,9</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.9<br><sub>2,2,5,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.5 | 0.3 | 2.7 | 37.0 |
+| James Harden (CLE) | 99% | 37.0<br><sub>35,36,36,36,36</sub> | 20.3<br><sub>17,26,29,24,19</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 4.4<br><sub>2,2,5,5,3</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 7.1<br><sub>7,11,7,4,6</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.7<br><sub>3,5,2,3,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.5 | 3.1 | 31.8 |
+| Evan Mobley (CLE) | 99% | 34.9<br><sub>36,33,33,34,32</sub> | 16.1<br><sub>22,14,17,21,21</sub> | 15.5 · –<br><sub>o 50% · u 50%</sub> | 8.0<br><sub>12,10,6,8,10</sub> | 8.5<br><sub>o 44% · u 56%</sub> | 3.5<br><sub>3,4,4,5,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>4,0,0,2,0</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.7 | 1.3 | 1.4 | 27.6 |
+| Jarrett Allen (CLE) | 100% | 30.8<br><sub>32,26,31,27,30</sub> | 12.3<br><sub>11,19,16,10,17</sub> | 11.5 · – | 7.9<br><sub>11,11,10,6,7</sub> | 7.5 | 1.8<br><sub>5,2,2,4,0</sub> | 1.5 | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.9 | 1.0 | 1.1 | 22.0 |
+| Sam Merrill (CLE) | 99% | 30.8<br><sub>34,30,29,32,31</sub> | 10.1<br><sub>26,8,10,15,8</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 3.2<br><sub>2,1,8,6,6</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 2.4<br><sub>2,3,2,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 2.0<br><sub>8,2,2,5,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 0.9 | 0.2 | 0.7 | 15.7 |
+| Peyton Watson (CLE) | 98% | 28.0<br><sub>-,25,23,30,28</sub> | 10.9<br><sub>-,13,3,17,7</sub> | 10.5 · –<br><sub>o 50% · u 50%</sub> | 4.0<br><sub>-,5,3,5,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 1.8<br><sub>-,2,0,2,1</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.2<br><sub>-,1,1,3,1</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 0.9 | 1.2 | 16.8 |
+| Meleek Thomas (CLE) | 99% | 19.2<br><sub>18,20,17,6,19</sub> | 8.2<br><sub>5,5,9,2,14</sub> |  | 2.3<br><sub>4,3,1,2,3</sub> |  | 1.5<br><sub>3,1,5,0,1</sub> |  | 1.2<br><sub>1,1,1,0,3</sub> |  | 0.7 | 0.1 | 0.8 | 12.1 |
+| Thomas Bryant (CLE) | 88% | 12.9<br><sub>17,15,12,11,6</sub> | 5.3<br><sub>8,11,0,2,2</sub> |  | 3.0<br><sub>2,6,4,1,2</sub> |  | 0.6<br><sub>0,0,1,0,1</sub> |  | 0.6<br><sub>2,2,0,0,0</sub> |  | 0.3 | 0.3 | 0.4 | 8.9 |
+| Tyrese Proctor (CLE) | 67% | 11.9<br><sub>-,-,2,12,1</sub> | 4.0<br><sub>-,-,0,5,0</sub> |  | 1.4<br><sub>-,-,0,1,0</sub> |  | 1.2<br><sub>-,-,1,0,0</sub> |  | 0.4<br><sub>-,-,0,1,0</sub> |  | 0.3 | 0.1 | 0.5 | 6.6 |
+| Mario Hezonja (CLE) | 48% | 10.9<br><sub>-,-,-,-,1</sub> | 4.3<br><sub>-,-,-,-,0</sub> |  | 2.8<br><sub>-,-,-,-,0</sub> |  | 0.8<br><sub>-,-,-,-,0</sub> |  | 0.4<br><sub>-,-,-,-,0</sub> |  | 0.3 | 0.1 | 0.5 | 7.9 |
+| Khalifa Diop (CLE) | 47% | 5.7<br><sub>-,-,1,-,-</sub> | 2.0<br><sub>-,-,0,-,-</sub> |  | 1.2<br><sub>-,-,1,-,-</sub> |  | 0.4<br><sub>-,-,0,-,-</sub> |  | 0.1<br><sub>-,-,0,-,-</sub> |  | 0.2 | 0.2 | 0.5 | 3.6 |
+
+</details>
+
+<details><summary>if Craig Porter Jr. plays: both teams</summary>
+
+| Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Naz Reid (CHA) | 99% | 34.1<br><sub>36,34,-,31,40</sub> | 19.5<br><sub>23,31,-,20,15</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 8.4<br><sub>9,10,-,10,7</sub> | 8.5<br><sub>o 50% · u 50%</sub> | 3.1<br><sub>4,3,-,5,4</sub> | 2.5<br><sub>o 56% · u 44%</sub> | 2.7<br><sub>6,3,-,4,1</sub> | 2.5<br><sub>o 49% · u 51%</sub> | 0.9 | 0.9 | 2.7 | 31.0 |
+| Brandon Miller (CHA) | 99% | 32.6<br><sub>39,36,36,26,37</sub> | 22.4<br><sub>35,19,33,18,14</sub> | 21.5 · –<br><sub>o 49% · u 51%</sub> | 4.8<br><sub>3,5,5,7,7</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 3.9<br><sub>3,7,4,4,2</sub> | 3.5<br><sub>o 47% · u 53%</sub> | 3.0<br><sub>4,2,4,2,1</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 0.9 | 0.5 | 2.3 | 31.0 |
+| Grayson Allen (CHA) | 99% | 28.6<br><sub>8,-,34,26,29</sub> | 14.7<br><sub>0,-,24,11,18</sub> | 14.5 · –<br><sub>o 49% · u 51%</sub> | 3.1<br><sub>1,-,6,4,0</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 3.4<br><sub>1,-,2,3,2</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 2.7<br><sub>0,-,4,3,3</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 1.1 | 0.2 | 1.6 | 21.2 |
+| Moussa Diabate (CHA) | 97% | 26.8<br><sub>-,-,-,31,23</sub> | 9.4<br><sub>-,-,-,12,8</sub> | 9.5 · –<br><sub>o 47% · u 53%</sub> | 8.5<br><sub>-,-,-,5,6</sub> | 9.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>-,-,-,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 0.0<br><sub>-,-,-,0,0</sub> |  | 0.8 | 0.8 | 1.3 | 20.4 |
+| Dennis Schroder (CHA) | 96% | 26.0<br><sub>26,33,34,28,27</sub> | 10.7<br><sub>19,20,17,13,7</sub> | 11.5 · –<br><sub>o 47% · u 53%</sub> | 2.6<br><sub>3,2,2,4,2</sub> | 2.5<br><sub>o 54% · u 46%</sub> | 4.6<br><sub>4,5,7,5,3</sub> | 5.5<br><sub>o 42% · u 58%</sub> | 1.1<br><sub>3,3,1,1,1</sub> | 1.5<br><sub>o 37% · u 63%</sub> | 0.8 | 0.1 | 1.8 | 18.0 |
+| Christian Anderson (CHA) | 99% | 21.8<br><sub>23,26,20,25,26</sub> | 9.8<br><sub>2,6,7,18,14</sub> | 8.5 · –<br><sub>o 53% · u 47%</sub> | 2.3<br><sub>2,1,1,0,3</sub> |  | 3.3<br><sub>6,1,6,1,4</sub> | 2.5<br><sub>o 55% · u 45%</sub> | 1.6<br><sub>0,2,1,3,2</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 0.7 | 0.2 | 1.3 | 15.4 |
+| Grant Williams (CHA) | 98% | 21.0<br><sub>26,24,31,23,-</sub> | 8.0<br><sub>20,3,19,2,-</sub> | 6.5 · –<br><sub>o 54% · u 46%</sub> | 2.9<br><sub>1,3,6,2,-</sub> | 2.5<br><sub>o 57% · u 43%</sub> | 1.4<br><sub>1,1,0,1,-</sub> |  | 1.2<br><sub>3,1,4,0,-</sub> | 1.5<br><sub>o 38% · u 62%</sub> | 0.6 | 0.5 | 1.0 | 12.3 |
+| Sion James (CHA) | 88% | 18.0<br><sub>9,20,15,24,19</sub> | 5.3<br><sub>4,15,8,6,6</sub> |  | 2.8<br><sub>1,2,2,7,1</sub> |  | 1.8<br><sub>3,1,1,0,0</sub> |  | 0.7<br><sub>0,3,2,0,1</sub> |  | 0.6 | 0.1 | 0.7 | 9.9 |
+| Ryan Kalkbrenner (CHA) | 99% | 16.8<br><sub>31,26,28,12,12</sub> | 4.8<br><sub>7,3,6,2,0</sub> |  | 4.5<br><sub>9,5,4,3,2</sub> |  | 1.3<br><sub>6,4,1,3,1</sub> |  | 0.0<br><sub>0,1,0,0,0</sub> |  | 0.4 | 0.9 | 0.7 | 10.7 |
+| Tidjane Salaun (CHA) | 91% | 13.9<br><sub>15,12,16,8,17</sub> | 5.6<br><sub>6,0,11,0,6</sub> |  | 3.1<br><sub>2,4,5,2,6</sub> |  | 0.7<br><sub>0,2,0,1,0</sub> |  | 0.8<br><sub>2,0,3,0,2</sub> |  | 0.4 | 0.3 | 0.5 | 9.4 |
+| Royce O'Neale (CHA) | 52% | 11.2<br><sub>-,14,6,-,6</sub> | 3.4<br><sub>-,8,0,-,3</sub> |  | 1.7<br><sub>-,0,0,-,0</sub> |  | 0.8<br><sub>-,1,0,-,0</sub> |  | 0.5<br><sub>-,2,0,-,1</sub> |  | 0.4 | 0.1 | 0.4 | 5.9 |
 | Kylan Boswell (CHA) | 30% | 8.6<br><sub>-,-,-,-,-</sub> | 3.6<br><sub>-,-,-,-,-</sub> |  | 1.5<br><sub>-,-,-,-,-</sub> |  | 0.8<br><sub>-,-,-,-,-</sub> |  | 0.2<br><sub>-,-,-,-,-</sub> |  | 0.3 | 0.2 | 0.4 | 5.9 |
-| Liam McNeeley (CHA) | 58% | 6.4<br><sub>1,-,-,3,2</sub> | 2.7<br><sub>0,-,-,0,0</sub> |  | 1.1<br><sub>0,-,-,0,1</sub> |  | 0.5<br><sub>0,-,-,0,1</sub> |  | 0.2<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.0 | 0.3 | 4.4 |
-| Donovan Mitchell (CLE) | 99% | 36.2<br><sub>35,34,37,36,35</sub> | 26.9<br><sub>18,21,34,24,42</sub> | 25.5 · –<br><sub>o 50% · u 50%</sub> | 4.2<br><sub>4,2,4,3,3</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 5.5<br><sub>7,6,5,5,9</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.8<br><sub>2,2,5,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.4 | 0.3 | 2.6 | 36.6 |
-| James Harden (CLE) | 99% | 36.1<br><sub>35,36,36,36,36</sub> | 20.2<br><sub>17,26,29,24,19</sub> | 18.5 · –<br><sub>o 50% · u 50%</sub> | 4.4<br><sub>2,2,5,5,3</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 7.0<br><sub>7,11,7,4,6</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.6<br><sub>3,5,2,3,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.0 | 0.5 | 3.1 | 31.6 |
-| Evan Mobley (CLE) | 99% | 34.4<br><sub>36,33,33,34,32</sub> | 16.3<br><sub>22,14,17,21,21</sub> | 15.5 · –<br><sub>o 50% · u 50%</sub> | 7.8<br><sub>12,10,6,8,10</sub> | 8.5<br><sub>o 44% · u 56%</sub> | 3.5<br><sub>3,4,4,5,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>4,0,0,2,0</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.7 | 1.2 | 1.4 | 27.6 |
-| Jarrett Allen (CLE) | 100% | 29.5<br><sub>32,26,31,27,30</sub> | 12.2<br><sub>11,19,16,10,17</sub> | 11.5 · – | 7.6<br><sub>11,11,10,6,7</sub> | 7.5 | 1.8<br><sub>5,2,2,4,0</sub> | 1.5 | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.9 | 1.0 | 1.1 | 21.6 |
-| Sam Merrill (CLE) | 99% | 28.9<br><sub>34,30,29,32,31</sub> | 9.6<br><sub>26,8,10,15,8</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 3.0<br><sub>2,1,8,6,6</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 2.2<br><sub>2,3,2,3,3</sub> | 2.5<br><sub>o 39% · u 61%</sub> | 1.9<br><sub>8,2,2,5,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 0.9 | 0.2 | 0.7 | 14.8 |
-| Peyton Watson (CLE) | 98% | 26.6<br><sub>-,25,23,30,28</sub> | 10.5<br><sub>-,13,3,17,7</sub> | 10.5 · –<br><sub>o 49% · u 51%</sub> | 3.9<br><sub>-,5,3,5,4</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 1.7<br><sub>-,2,0,2,1</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.1<br><sub>-,1,1,3,1</sub> | 1.5<br><sub>o 34% · u 66%</sub> | 0.8 | 0.9 | 1.1 | 16.1 |
-| Craig Porter Jr. (CLE) | 88% | 17.6<br><sub>29,20,20,18,22</sub> | 3.8<br><sub>0,8,5,0,5</sub> | 3.5 · –<br><sub>o 50% · u 50%</sub> | 3.2<br><sub>8,3,3,2,4</sub> | 3.5<br><sub>o 45% · u 55%</sub> | 2.7<br><sub>3,3,1,1,4</sub> | 2.5<br><sub>o 50% · u 50%</sub> | 0.2<br><sub>0,2,1,0,1</sub> |  | 0.8 | 0.5 | 0.8 | 9.7 |
-| Meleek Thomas (CLE) | 99% | 17.1<br><sub>18,20,17,6,19</sub> | 7.5<br><sub>5,5,9,2,14</sub> |  | 2.1<br><sub>4,3,1,2,3</sub> |  | 1.3<br><sub>3,1,5,0,1</sub> |  | 1.0<br><sub>1,1,1,0,3</sub> |  | 0.6 | 0.1 | 0.8 | 10.8 |
-| Thomas Bryant (CLE) | 88% | 11.8<br><sub>17,15,12,11,6</sub> | 4.9<br><sub>8,11,0,2,2</sub> |  | 2.8<br><sub>2,6,4,1,2</sub> |  | 0.6<br><sub>0,0,1,0,1</sub> |  | 0.6<br><sub>2,2,0,0,0</sub> |  | 0.2 | 0.3 | 0.3 | 8.3 |
-| Tyrese Proctor (CLE) | 67% | 9.3<br><sub>-,-,2,12,1</sub> | 3.3<br><sub>-,-,0,5,0</sub> |  | 1.1<br><sub>-,-,0,1,0</sub> |  | 0.9<br><sub>-,-,1,0,0</sub> |  | 0.3<br><sub>-,-,0,1,0</sub> |  | 0.3 | 0.1 | 0.4 | 5.3 |
-| Mario Hezonja (CLE) | 48% | 8.7<br><sub>-,-,-,-,1</sub> | 3.6<br><sub>-,-,-,-,0</sub> |  | 2.2<br><sub>-,-,-,-,0</sub> |  | 0.7<br><sub>-,-,-,-,0</sub> |  | 0.3<br><sub>-,-,-,-,0</sub> |  | 0.2 | 0.1 | 0.4 | 6.5 |
-| Khalifa Diop (CLE) | 47% | 5.3<br><sub>-,-,1,-,-</sub> | 1.9<br><sub>-,-,0,-,-</sub> |  | 1.2<br><sub>-,-,1,-,-</sub> |  | 0.4<br><sub>-,-,0,-,-</sub> |  | 0.0<br><sub>-,-,0,-,-</sub> |  | 0.1 | 0.1 | 0.5 | 3.6 |
+| Hannes Steinbach (CHA) | 80% | 8.5<br><sub>14,16,19,4,2</sub> | 3.0<br><sub>6,6,4,0,2</sub> |  | 2.7<br><sub>4,5,7,2,1</sub> |  | 0.5<br><sub>1,0,2,0,0</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.2 | 0.3 | 0.4 | 6.2 |
+| Liam McNeeley (CHA) | 58% | 6.3<br><sub>1,-,-,3,2</sub> | 2.7<br><sub>0,-,-,0,0</sub> |  | 1.1<br><sub>0,-,-,0,1</sub> |  | 0.5<br><sub>0,-,-,0,1</sub> |  | 0.2<br><sub>0,-,-,0,0</sub> |  | 0.2 | 0.0 | 0.3 | 4.3 |
+| Donovan Mitchell (CLE) | 99% | 37.3<br><sub>35,34,37,36,35</sub> | 28.0<br><sub>18,21,34,24,42</sub> | 25.5 · –<br><sub>o 49% · u 51%</sub> | 4.4<br><sub>4,2,4,3,3</sub> | 3.5<br><sub>o 58% · u 42%</sub> | 5.5<br><sub>7,6,5,5,9</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 2.9<br><sub>2,2,5,2,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.6 | 0.3 | 2.7 | 37.9 |
+| James Harden (CLE) | 99% | 37.2<br><sub>35,36,36,36,36</sub> | 21.3<br><sub>17,26,29,24,19</sub> | 18.5 · –<br><sub>o 49% · u 51%</sub> | 4.4<br><sub>2,2,5,5,3</sub> | 4.5<br><sub>o 42% · u 58%</sub> | 7.0<br><sub>7,11,7,4,6</sub> | 6.5<br><sub>o 49% · u 51%</sub> | 2.7<br><sub>3,5,2,3,3</sub> | 2.5<br><sub>o 48% · u 52%</sub> | 1.1 | 0.5 | 3.1 | 32.8 |
+| Evan Mobley (CLE) | 99% | 35.4<br><sub>36,33,33,34,32</sub> | 17.4<br><sub>22,14,17,21,21</sub> | 15.5 · –<br><sub>o 50% · u 50%</sub> | 8.2<br><sub>12,10,6,8,10</sub> | 8.5<br><sub>o 44% · u 56%</sub> | 3.5<br><sub>3,4,4,5,4</sub> | 3.5<br><sub>o 44% · u 56%</sub> | 1.4<br><sub>4,0,0,2,0</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.8 | 1.3 | 1.4 | 29.1 |
+| Sam Merrill (CLE) | 99% | 31.6<br><sub>34,30,29,32,31</sub> | 10.7<br><sub>26,8,10,15,8</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 3.4<br><sub>2,1,8,6,6</sub> | 3.5<br><sub>o 39% · u 61%</sub> | 2.4<br><sub>2,3,2,3,3</sub> | 2.5<br><sub>o 40% · u 60%</sub> | 2.1<br><sub>8,2,2,5,2</sub> | 2.5<br><sub>o 37% · u 63%</sub> | 0.9 | 0.2 | 0.7 | 16.4 |
+| Peyton Watson (CLE) | 98% | 29.1<br><sub>-,25,23,30,28</sub> | 11.9<br><sub>-,13,3,17,7</sub> | 10.5 · –<br><sub>o 50% · u 50%</sub> | 4.3<br><sub>-,5,3,5,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 1.9<br><sub>-,2,0,2,1</sub> | 1.5<br><sub>o 50% · u 50%</sub> | 1.2<br><sub>-,1,1,3,1</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 1.0 | 1.2 | 18.1 |
+| Craig Porter Jr. (CLE) | 100% | 20.6<br><sub>29,20,20,18,22</sub> | 4.5<br><sub>0,8,5,0,5</sub> | 3.5 · – | 3.8<br><sub>8,3,3,2,4</sub> | 3.5 | 3.0<br><sub>3,3,1,1,4</sub> | 2.5 | 0.3<br><sub>0,2,1,0,1</sub> |  | 0.9 | 0.6 | 0.9 | 11.3 |
+| Meleek Thomas (CLE) | 99% | 19.9<br><sub>18,20,17,6,19</sub> | 8.7<br><sub>5,5,9,2,14</sub> |  | 2.4<br><sub>4,3,1,2,3</sub> |  | 1.5<br><sub>3,1,5,0,1</sub> |  | 1.3<br><sub>1,1,1,0,3</sub> |  | 0.7 | 0.1 | 0.8 | 12.6 |
+| Thomas Bryant (CLE) | 88% | 14.7<br><sub>17,15,12,11,6</sub> | 6.0<br><sub>8,11,0,2,2</sub> |  | 3.4<br><sub>2,6,4,1,2</sub> |  | 0.7<br><sub>0,0,1,0,1</sub> |  | 0.7<br><sub>2,2,0,0,0</sub> |  | 0.3 | 0.4 | 0.4 | 10.1 |
+| Tyrese Proctor (CLE) | 67% | 13.6<br><sub>-,-,2,12,1</sub> | 4.7<br><sub>-,-,0,5,0</sub> |  | 1.7<br><sub>-,-,0,1,0</sub> |  | 1.3<br><sub>-,-,1,0,0</sub> |  | 0.5<br><sub>-,-,0,1,0</sub> |  | 0.4 | 0.1 | 0.5 | 7.6 |
+| Mario Hezonja (CLE) | 48% | 12.8<br><sub>-,-,-,-,1</sub> | 5.2<br><sub>-,-,-,-,0</sub> |  | 3.2<br><sub>-,-,-,-,0</sub> |  | 0.9<br><sub>-,-,-,-,0</sub> |  | 0.5<br><sub>-,-,-,-,0</sub> |  | 0.3 | 0.1 | 0.5 | 9.3 |
+| Khalifa Diop (CLE) | 47% | 6.5<br><sub>-,-,1,-,-</sub> | 2.4<br><sub>-,-,0,-,-</sub> |  | 1.4<br><sub>-,-,1,-,-</sub> |  | 0.5<br><sub>-,-,0,-,-</sub> |  | 0.1<br><sub>-,-,0,-,-</sub> |  | 0.2 | 0.2 | 0.5 | 4.3 |
 
 </details>
 
@@ -899,21 +931,16 @@ Out: Jimmy Butler III (GSW), De'Anthony Melton (GSW), Gary Payton II (GSW), Bran
 
 | Bet | Game | Book | Odds | Min odds | Fair (model) | Model | No-vig mkt | Blend | EV | EV model only | Stake |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Mikel Brown Jr. PTS under 16.5 | BKN @ GSW | draftkings | 1.91 | 1.90 | 1.57 | 63.6% | 48.9% | 52.7% | +0.6% | +21.4% | 0.2% |
-| Mikel Brown Jr. PA under 21.5 | BKN @ GSW | draftkings | 1.81 | 1.80 | 1.50 | 66.5% | 51.7% | 55.5% | +0.3% | +20.2% | 0.1% |
-| Mikel Brown Jr. PR under 19.5 | BKN @ GSW | draftkings | 1.83 | 1.82 | 1.52 | 65.8% | 51.2% | 54.9% | +0.3% | +20.2% | 0.1% |
-| Julius Randle PA under 27.5 | BKN @ GSW | draftkings | 1.82 | 1.82 | 1.52 | 65.8% | 51.4% | 55.1% | +0.2% | +19.8% | 0.1% |
-| Anthony Davis PR under 33.5 | BKN @ GSW | draftkings | 1.84 | 1.84 | 1.54 | 64.8% | 50.8% | 54.4% | +0.1% | +19.3% | 0.0% |
-| Anthony Davis PRA under 36.5 | BKN @ GSW | draftkings | 1.83 | 1.83 | 1.54 | 65.0% | 51.0% | 54.6% | +0.1% | +19.2% | 0.0% |
+| Julius Randle PRA under 33.5 | BKN @ GSW | draftkings | 1.92 | 1.91 | 1.60 | 62.6% | 48.7% | 52.3% | +0.2% | +20.0% | 0.1% |
 
 <details><summary>BKN players (confirmed only)</summary>
 
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Julius Randle | 99% | 32.4<br><sub>39,39,30,35,28</sub> | 20.4<br><sub>19,33,23,26,19</sub> | 22.5 · –<br><sub>o 47% · u 53%</sub> | 6.5<br><sub>14,9,7,6,5</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 4.4<br><sub>5,3,2,4,5</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 1.7<br><sub>0,3,3,3,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.2 | 3.1 | 31.4 |
+| Julius Randle | 99% | 32.4<br><sub>39,39,30,35,28</sub> | 20.4<br><sub>19,33,23,26,19</sub> | 23.5 · –<br><sub>o 43% · u 57%</sub> | 6.5<br><sub>14,9,7,6,5</sub> | 6.5<br><sub>o 45% · u 55%</sub> | 4.4<br><sub>5,3,2,4,5</sub> | 4.5<br><sub>o 44% · u 56%</sub> | 1.7<br><sub>0,3,3,3,1</sub> | 1.5<br><sub>o 52% · u 48%</sub> | 0.9 | 0.2 | 3.1 | 31.4 |
 | Trey Murphy III | 99% | 30.9<br><sub>35,35,26,29,31</sub> | 16.4<br><sub>13,27,9,10,23</sub> | 16.5 · –<br><sub>o 47% · u 53%</sub> | 4.4<br><sub>7,5,3,6,4</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 2.5<br><sub>1,3,0,1,1</sub> | 2.5<br><sub>o 44% · u 56%</sub> | 2.6<br><sub>3,4,0,2,7</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 1.1 | 0.4 | 1.6 | 23.3 |
-| Mikel Brown Jr. | 99% | 28.1<br><sub>36,31,28,28,29</sub> | 15.1<br><sub>12,23,10,13,19</sub> | 16.5 · –<br><sub>o 47% · u 53%</sub> | 2.3<br><sub>1,6,2,1,0</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 4.0<br><sub>5,4,5,1,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>2,5,1,3,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.2 | 2.3 | 21.4 |
-| Day'Ron Sharpe | 99% | 25.6<br><sub>24,29,28,29,26</sub> | 9.0<br><sub>7,6,11,5,7</sub> | 8.5 · –<br><sub>o 47% · u 53%</sub> | 8.3<br><sub>7,8,8,9,9</sub> | 7.5<br><sub>o 54% · u 46%</sub> | 3.8<br><sub>2,5,6,5,5</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 0.3<br><sub>0,0,1,1,0</sub> |  | 1.2 | 0.9 | 1.5 | 21.1 |
+| Mikel Brown Jr. | 99% | 28.1<br><sub>36,31,28,28,29</sub> | 15.1<br><sub>12,23,10,13,19</sub> | 16.5 · –<br><sub>o 45% · u 55%</sub> | 2.3<br><sub>1,6,2,1,0</sub> | 2.5<br><sub>o 45% · u 55%</sub> | 4.0<br><sub>5,4,5,1,4</sub> | 4.5<br><sub>o 43% · u 57%</sub> | 2.4<br><sub>2,5,1,3,3</sub> | 2.5<br><sub>o 51% · u 49%</sub> | 0.9 | 0.2 | 2.3 | 21.4 |
+| Day'Ron Sharpe | 99% | 25.6<br><sub>24,29,28,29,26</sub> | 9.0<br><sub>7,6,11,5,7</sub> | 8.5 · –<br><sub>o 48% · u 52%</sub> | 8.3<br><sub>7,8,8,9,9</sub> | 7.5<br><sub>o 54% · u 46%</sub> | 3.8<br><sub>2,5,6,5,5</sub> | 3.5<br><sub>o 48% · u 52%</sub> | 0.3<br><sub>0,0,1,1,0</sub> |  | 1.2 | 0.9 | 1.5 | 21.1 |
 | Danny Wolf | 99% | 23.5<br><sub>22,29,24,27,26</sub> | 9.2<br><sub>7,0,8,14,15</sub> | 8.5 · –<br><sub>o 49% · u 51%</sub> | 5.2<br><sub>4,4,7,2,5</sub> | 4.5<br><sub>o 55% · u 45%</sub> | 2.4<br><sub>0,2,4,3,3</sub> | 2.5<br><sub>o 41% · u 59%</sub> | 1.4<br><sub>1,0,2,3,4</sub> | 1.5<br><sub>o 48% · u 52%</sub> | 0.7 | 0.5 | 1.3 | 16.7 |
 | Egor Demin | 99% | 19.1<br><sub>21,17,19,13,19</sub> | 9.1<br><sub>11,9,9,6,13</sub> | 8.5 · –<br><sub>o 49% · u 51%</sub> | 1.9<br><sub>2,0,2,2,1</sub> |  | 2.5<br><sub>0,2,4,2,3</sub> |  | 1.5<br><sub>3,1,3,2,3</sub> | 1.5<br><sub>o 49% · u 51%</sub> | 0.7 | 0.3 | 1.4 | 13.6 |
 | Joshua Jefferson | 91% | 14.8<br><sub>8,5,5,15,21</sub> | 4.1<br><sub>3,3,0,9,6</sub> |  | 2.4<br><sub>1,1,2,1,1</sub> |  | 1.0<br><sub>1,0,1,2,1</sub> |  | 0.6<br><sub>1,1,0,3,2</sub> |  | 0.4 | 0.2 | 0.6 | 7.5 |
@@ -932,9 +959,9 @@ Out: Jimmy Butler III (GSW), De'Anthony Melton (GSW), Gary Payton II (GSW), Bran
 | Player | Plays | Min | PTS | PTS line DK · SB | REB | REB line DK | AST | AST line DK | 3PM | 3PM line DK | STL | BLK | TOV | PRA |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Yaxel Lendeborg | 99% | 34.1<br><sub>34,36,34,32,36</sub> | 17.9<br><sub>9,15,28,16,19</sub> | 15.5 · –<br><sub>o 52% · u 48%</sub> | 7.0<br><sub>10,7,11,4,7</sub> | 6.5<br><sub>o 47% · u 53%</sub> | 5.1<br><sub>8,8,4,4,2</sub> | 4.5<br><sub>o 54% · u 46%</sub> | 1.6<br><sub>1,1,4,1,1</sub> | 1.5<br><sub>o 51% · u 49%</sub> | 1.1 | 0.8 | 2.9 | 29.9 |
-| Anthony Davis | 99% | 31.8<br><sub>-,-,34,-,-</sub> | 19.4<br><sub>-,-,22,-,-</sub> | 22.5 · –<br><sub>o 46% · u 54%</sub> | 11.2<br><sub>-,-,10,-,-</sub> | 10.5<br><sub>o 49% · u 51%</sub> | 2.7<br><sub>-,-,1,-,-</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 0.5<br><sub>-,-,2,-,-</sub> | 0.5<br><sub>o 46% · u 54%</sub> | 1.2 | 1.9 | 2.1 | 33.3 |
-| Stephen Curry | 84% | 30.9<br><sub>31,30,32,-,-</sub> | 26.3<br><sub>32,23,23,-,-</sub> | 25.5 · –<br><sub>o 48% · u 52%</sub> | 3.9<br><sub>10,3,8,-,-</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 5.0<br><sub>3,2,4,-,-</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 4.5<br><sub>5,4,5,-,-</sub> | 4.5<br><sub>o 46% · u 54%</sub> | 1.0 | 0.5 | 2.6 | 35.1 |
-| Gui Santos | 99% | 27.0<br><sub>23,30,30,28,27</sub> | 10.6<br><sub>2,17,14,5,16</sub> | 9.5 · –<br><sub>o 48% · u 52%</sub> | 4.6<br><sub>1,6,10,3,5</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 3.3<br><sub>2,3,2,8,3</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 1.2<br><sub>0,1,4,0,2</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 0.5 | 1.4 | 18.4 |
+| Anthony Davis | 99% | 31.8<br><sub>-,-,34,-,-</sub> | 19.4<br><sub>-,-,22,-,-</sub> | 22.5 · –<br><sub>o 45% · u 55%</sub> | 11.2<br><sub>-,-,10,-,-</sub> | 10.5<br><sub>o 49% · u 51%</sub> | 2.7<br><sub>-,-,1,-,-</sub> | 2.5<br><sub>o 53% · u 47%</sub> | 0.5<br><sub>-,-,2,-,-</sub> | 0.5<br><sub>o 47% · u 53%</sub> | 1.2 | 1.9 | 2.1 | 33.3 |
+| Stephen Curry | 84% | 30.9<br><sub>31,30,32,-,-</sub> | 26.3<br><sub>32,23,23,-,-</sub> | 24.5 · –<br><sub>o 51% · u 49%</sub> | 3.9<br><sub>10,3,8,-,-</sub> | 3.5<br><sub>o 49% · u 51%</sub> | 5.0<br><sub>3,2,4,-,-</sub> | 4.5<br><sub>o 53% · u 47%</sub> | 4.5<br><sub>5,4,5,-,-</sub> | 4.5<br><sub>o 46% · u 54%</sub> | 1.0 | 0.5 | 2.6 | 35.1 |
+| Gui Santos | 99% | 27.0<br><sub>23,30,30,28,27</sub> | 10.6<br><sub>2,17,14,5,16</sub> | 9.5 · –<br><sub>o 49% · u 51%</sub> | 4.6<br><sub>1,6,10,3,5</sub> | 4.5<br><sub>o 45% · u 55%</sub> | 3.3<br><sub>2,3,2,8,3</sub> | 2.5<br><sub>o 59% · u 41%</sub> | 1.2<br><sub>0,1,4,0,2</sub> | 1.5<br><sub>o 35% · u 65%</sub> | 0.9 | 0.5 | 1.4 | 18.4 |
 | Charles Bassey | 99% | 23.0<br><sub>16,5,6,30,29</sub> | 9.3<br><sub>12,2,2,6,8</sub> |  | 8.4<br><sub>5,2,2,12,11</sub> |  | 1.4<br><sub>0,0,0,3,2</sub> |  | 0.0<br><sub>0,0,0,0,0</sub> |  | 0.6 | 1.2 | 1.1 | 19.2 |
 | Brandon Williams | 98% | 21.2<br><sub>16,20,16,22,23</sub> | 13.0<br><sub>17,9,7,34,18</sub> | 11.5 · –<br><sub>o 52% · u 48%</sub> | 2.6<br><sub>1,4,3,5,2</sub> | 2.5<br><sub>o 46% · u 54%</sub> | 3.2<br><sub>2,3,3,5,3</sub> | 3.5<br><sub>o 41% · u 59%</sub> | 0.9<br><sub>2,0,0,3,1</sub> |  | 0.9 | 0.4 | 1.6 | 18.8 |
 | Georges Niang | 99% | 19.2<br><sub>16,12,11,24,22</sub> | 7.3<br><sub>5,7,4,17,10</sub> |  | 2.6<br><sub>4,0,1,5,5</sub> |  | 1.4<br><sub>2,2,0,0,1</sub> |  | 1.1<br><sub>1,1,0,3,2</sub> |  | 0.4 | 0.1 | 1.0 | 11.4 |

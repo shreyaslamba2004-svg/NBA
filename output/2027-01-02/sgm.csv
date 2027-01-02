@@ -1,16 +1,16 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-CLE @ CHA,CLE win + James Harden 20+ pa,2,0.3706,0.4492,2.23,2.34,2.17,-0.025,1.055,2.10-2.50
-CLE @ CHA,game over 216.5 + James Harden 20+ pa,2,0.5477,0.4065,2.46,2.58,2.38,-0.0322,1.049,2.10-2.50
-CLE @ CHA,Dennis Schroder pra under 19.5 + Grant Williams 5+ pra,2,0.5943,0.458,2.18,2.29,2.11,-0.0336,1.0,2.10-2.50
-CLE @ CHA,Dennis Schroder pra under 19.5 + Brandon Miller 1+ 3pm,2,0.5964,0.4721,2.12,2.22,2.03,-0.0431,1.0,1.85-2.10
-CLE @ CHA,Dennis Schroder pra under 19.5 + James Harden 15+ pa,2,0.59,0.4669,2.14,2.25,2.05,-0.0444,0.998,1.85-2.10
-CLE @ CHA,Dennis Schroder pra under 19.5 + Naz Reid 1+ 3pm,2,0.5839,0.4618,2.17,2.27,2.07,-0.0456,0.997,1.85-2.10
-CLE @ CHA,Dennis Schroder ast under 5.5 + Grant Williams 5+ pra,2,0.6305,0.5124,1.95,2.05,1.84,-0.055,1.001,1.65-1.85
-CLE @ CHA,Sam Merrill 3pm under 2.5 + Grant Williams 5+ pra,2,0.6826,0.5571,1.79,1.88,1.69,-0.0582,0.999,1.65-1.85
-CLE @ CHA,Sam Merrill 3pm under 2.5 + Christian Anderson 5+ pr,2,0.676,0.5528,1.81,1.9,1.7,-0.0589,0.999,1.65-1.85
-CLE @ CHA,Sam Merrill 3pm under 2.5 + Brandon Miller 1+ 3pm,2,0.6867,0.5756,1.74,1.82,1.62,-0.0654,1.002,1.50-1.65
-CLE @ CHA,Sam Merrill 3pm under 2.5 + James Harden 15+ pa,2,0.6772,0.5675,1.76,1.85,1.64,-0.0694,0.997,1.50-1.65
-CLE @ CHA,Dennis Schroder 3pm under 1.5 + Brandon Miller 1+ 3pm,2,0.6631,0.5756,1.74,1.82,1.6,-0.0802,1.0,1.50-1.65
+CLE @ CHA,CLE win + James Harden 20+ pa,2,0.3687,0.4509,2.22,2.33,2.17,-0.0213,1.059,2.10-2.50
+CLE @ CHA,game over 216.5 + James Harden 20+ pa,2,0.545,0.4079,2.45,2.57,2.38,-0.0289,1.052,2.10-2.50
+CLE @ CHA,Dennis Schroder pra under 19.5 + Grant Williams 5+ pra,2,0.5964,0.4588,2.18,2.29,2.11,-0.0319,1.001,2.10-2.50
+CLE @ CHA,Dennis Schroder pra under 19.5 + Donovan Mitchell 1+ 3pm,2,0.5918,0.4666,2.14,2.25,2.05,-0.0412,1.0,1.85-2.10
+CLE @ CHA,Dennis Schroder pra under 19.5 + James Harden 15+ pa,2,0.5936,0.4681,2.14,2.24,2.05,-0.0419,1.0,1.85-2.10
+CLE @ CHA,Dennis Schroder ra under 8.5 + Grant Williams 5+ pra,2,0.6362,0.5079,1.97,2.07,1.88,-0.0458,1.001,1.85-2.10
+CLE @ CHA,Dennis Schroder ra under 8.5 + Donovan Mitchell 1+ 3pm,2,0.6318,0.517,1.93,2.03,1.83,-0.0542,1.001,1.65-1.85
+CLE @ CHA,Dennis Schroder ast under 5.5 + Grant Williams 5+ pra,2,0.6295,0.5121,1.95,2.05,1.84,-0.0556,1.001,1.65-1.85
+CLE @ CHA,Dennis Schroder ast under 5.5 + Donovan Mitchell 1+ 3pm,2,0.6249,0.521,1.92,2.02,1.8,-0.0643,1.0,1.65-1.85
+CLE @ CHA,Sam Merrill 3pm under 2.5 + Donovan Mitchell 1+ 3pm,2,0.6608,0.5615,1.78,1.87,1.65,-0.0756,0.996,1.50-1.65
+CLE @ CHA,Sam Merrill 3pm under 2.5 + James Harden 15+ pa,2,0.662,0.5625,1.78,1.87,1.64,-0.0776,0.994,1.50-1.65
+CLE @ CHA,Dennis Schroder 3pm under 1.5 + Donovan Mitchell 1+ 3pm,2,0.6566,0.5689,1.76,1.85,1.62,-0.0784,1.001,1.50-1.65
 NYK @ DEN,DEN win + Cameron Johnson 2+ 3pm,2,0.3916,0.4022,2.49,2.61,2.45,-0.0147,1.026,2.10-2.50
 NYK @ DEN,DEN -4.5 + Cameron Johnson 10+ pa,2,0.3896,0.4138,2.42,2.54,2.35,-0.0274,1.022,2.10-2.50
 NYK @ DEN,DEN win + Cameron Johnson 10+ pa,2,0.4919,0.5173,1.93,2.03,1.87,-0.0331,1.019,1.85-2.10
@@ -82,17 +82,17 @@ UTA @ OKC,Lauri Markkanen pts under 19.5 + Jared McCain 10+ pa,2,0.5978,0.504,1.
 UTA @ OKC,OKC win + Bennett Stirtz 10+ pra + Kenrich Williams 5+ pa,3,0.7041,0.597,1.68,1.76,1.5,-0.1044,1.008,1.50-1.65
 UTA @ OKC,OKC win + Bennett Stirtz 10+ pra + Jared McCain 10+ pts,3,0.6875,0.5958,1.68,1.76,1.5,-0.1054,1.015,1.50-1.65
 UTA @ OKC,OKC win + Bennett Stirtz 10+ pra + Kenrich Williams 10+ pra,3,0.6538,0.5587,1.79,1.88,1.6,-0.1059,1.009,1.50-1.65
-BKN @ GSW,Anthony Davis pts under 22.5 + Yaxel Lendeborg 4+ reb,2,0.6091,0.4489,2.23,2.34,2.19,-0.0159,0.997,2.10-2.50
-BKN @ GSW,Anthony Davis pa under 25.5 + Yaxel Lendeborg 4+ reb,2,0.6119,0.4552,2.2,2.31,2.15,-0.0194,0.998,2.10-2.50
-BKN @ GSW,Anthony Davis pts under 22.5 + Day'Ron Sharpe 10+ pra,2,0.6554,0.4945,2.02,2.12,1.98,-0.0221,0.999,1.85-2.10
-BKN @ GSW,Anthony Davis pts under 22.5 + Julius Randle 4+ reb,2,0.5893,0.4423,2.26,2.37,2.21,-0.0222,0.997,2.10-2.50
-BKN @ GSW,Anthony Davis pts under 22.5 + Trey Murphy III 1+ 3pm,2,0.635,0.484,2.07,2.17,2.01,-0.0263,0.998,1.85-2.10
-BKN @ GSW,Anthony Davis pts under 22.5 + Day'Ron Sharpe 4+ reb,2,0.6334,0.4821,2.07,2.18,2.02,-0.0268,0.997,1.85-2.10
-BKN @ GSW,Mikel Brown Jr. pa under 21.5 + Day'Ron Sharpe 10+ pra,2,0.6314,0.5109,1.96,2.06,1.85,-0.0565,0.996,1.65-1.85
+BKN @ GSW,Anthony Davis pts under 22.5 + Yaxel Lendeborg 4+ reb,2,0.6091,0.4555,2.2,2.31,2.15,-0.0229,0.997,2.10-2.50
+BKN @ GSW,Anthony Davis pa under 25.5 + Yaxel Lendeborg 4+ reb,2,0.6119,0.4603,2.17,2.28,2.12,-0.0247,0.998,2.10-2.50
+BKN @ GSW,Anthony Davis pts under 22.5 + Julius Randle 4+ reb,2,0.5893,0.4488,2.23,2.34,2.16,-0.0292,0.997,2.10-2.50
+BKN @ GSW,Anthony Davis pts under 22.5 + Trey Murphy III 1+ 3pm,2,0.635,0.4911,2.04,2.14,1.97,-0.0333,0.998,1.85-2.10
+BKN @ GSW,Anthony Davis pts under 22.5 + Day'Ron Sharpe 4+ reb,2,0.6334,0.4892,2.04,2.15,1.98,-0.0337,0.997,1.85-2.10
+BKN @ GSW,Julius Randle pts under 23.5 + Yaxel Lendeborg 4+ reb,2,0.6114,0.4735,2.11,2.22,2.04,-0.0341,1.002,1.85-2.10
 BKN @ GSW,Anthony Davis 1+ blk + Day'Ron Sharpe 15+ pra,2,0.667,0.603,1.66,1.74,1.5,-0.0924,1.002,1.50-1.65
-BKN @ GSW,Anthony Davis 1+ blk + Brandon Williams 10+ pr,2,0.6501,0.5953,1.68,1.76,1.51,-0.1003,0.998,1.50-1.65
+BKN @ GSW,Anthony Davis 1+ blk + Day'Ron Sharpe 6+ reb,2,0.6354,0.5828,1.72,1.8,1.55,-0.0964,1.003,1.50-1.65
+BKN @ GSW,Anthony Davis 1+ blk + Brandon Williams 10+ pr,2,0.6501,0.5962,1.68,1.76,1.51,-0.1007,0.998,1.50-1.65
 BKN @ GSW,Anthony Davis 1+ blk + Yaxel Lendeborg 4+ reb + Day'Ron Sharpe 15+ pra,3,0.5943,0.5089,1.97,2.06,1.71,-0.132,1.006,1.65-1.85
-BKN @ GSW,Anthony Davis 1+ blk + Yaxel Lendeborg 4+ reb + Julius Randle 4+ reb,3,0.6293,0.5377,1.86,1.95,1.61,-0.1357,1.001,1.50-1.65
+BKN @ GSW,Anthony Davis 1+ blk + Yaxel Lendeborg 4+ reb + Day'Ron Sharpe 6+ reb,3,0.5652,0.4909,2.04,2.14,1.76,-0.1374,1.005,1.65-1.85
 BKN @ GSW,Anthony Davis 1+ blk + Julius Randle 4+ reb + Day'Ron Sharpe 15+ pra,3,0.5749,0.5013,1.99,2.09,1.72,-0.1378,1.006,1.65-1.85
 SAC @ PHX,Domantas Sabonis pra under 27.5 + PHX win,2,0.5155,0.437,2.29,2.4,2.25,-0.017,1.024,2.10-2.50
 SAC @ PHX,Domantas Sabonis pa under 16.5 + PHX win,2,0.5084,0.4464,2.24,2.35,2.19,-0.0224,1.033,2.10-2.50
