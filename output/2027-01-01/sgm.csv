@@ -1,9 +1,8 @@
 matchup,legs,n_legs,model_only_prob,model_prob,fair_odds,min_price_worth_taking,multiplied_leg_prices,ev_at_multiplied_prices,correlation_lift,band
-BOS @ UTA,Cam Thomas pts under 12.5 + Jaren Jackson Jr. 10+ pa,2,0.5407,0.4149,2.41,2.53,2.41,0.0014,0.99,2.10-2.50
-BOS @ UTA,Cam Thomas pts under 12.5 + Jaren Jackson Jr. 10+ pra,2,0.616,0.491,2.04,2.14,2.02,-0.0062,0.997,1.85-2.10
-BOS @ UTA,Cam Thomas pts under 12.5 + Keyonte George 1+ 3pm,2,0.5923,0.4792,2.09,2.19,2.06,-0.0122,0.996,1.85-2.10
-BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pa,2,0.5843,0.4238,2.36,2.48,2.33,-0.0122,0.998,2.10-2.50
-BOS @ UTA,Jaren Jackson Jr. 12+ pts + Lauri Markkanen 20+ pr,2,0.5284,0.4282,2.34,2.45,2.3,-0.0143,1.012,2.10-2.50
-BOS @ UTA,Cam Thomas pts under 12.5 + Lauri Markkanen 10+ pts,2,0.6084,0.496,2.02,2.12,1.99,-0.0148,0.997,1.85-2.10
-BOS @ UTA,Lauri Markkanen 20+ pr + Keyonte George 6+ ast,2,0.642,0.5909,1.69,1.78,1.53,-0.0985,1.002,1.50-1.65
-BOS @ UTA,Jaren Jackson Jr. 10+ pa + Keyonte George 6+ ast + Lauri Markkanen 4+ reb,3,0.589,0.4917,2.03,2.14,1.78,-0.1224,1.007,1.65-1.85
+BOS @ UTA,Keyonte George 19+ pts + Jaren Jackson Jr. 10+ pa,2,0.4874,0.408,2.45,2.57,2.47,0.0073,1.011,2.10-2.50
+BOS @ UTA,Keyonte George 19+ pts + Jaren Jackson Jr. 10+ pr,2,0.5314,0.4502,2.22,2.33,2.21,-0.0038,1.004,2.10-2.50
+BOS @ UTA,Cam Thomas pts under 11.5 + Jaren Jackson Jr. 10+ pr,2,0.5395,0.4336,2.31,2.42,2.29,-0.0073,0.995,2.10-2.50
+BOS @ UTA,Keyonte George 19+ pts + Jaren Jackson Jr. 10+ pra,2,0.5461,0.471,2.12,2.23,2.09,-0.0137,1.001,1.85-2.10
+BOS @ UTA,Sam Hauser 3pm under 2.5 + Jaren Jackson Jr. 10+ pr,2,0.6412,0.4763,2.1,2.2,2.05,-0.0214,0.998,1.85-2.10
+BOS @ UTA,Cam Thomas pts under 11.5 + Lauri Markkanen 15+ pr,2,0.5538,0.4665,2.14,2.25,2.09,-0.024,0.996,1.85-2.10
+BOS @ UTA,Jaren Jackson Jr. 10+ pa + Keyonte George 6+ ast + Lauri Markkanen 20+ pra,3,0.583,0.4992,2.0,2.1,1.75,-0.127,1.011,1.65-1.85
