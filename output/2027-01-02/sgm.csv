@@ -40,24 +40,24 @@ MIA @ NOP,Ryan Conwell 3pm under 1.5 + Giannis Antetokounmpo 8+ reb,2,0.6192,0.4
 MIA @ NOP,Klay Thompson 3pm under 3.5 + Bam Adebayo 6+ reb,2,0.6622,0.4994,2.0,2.1,1.95,-0.0244,0.999,1.85-2.10
 MIA @ NOP,Klay Thompson 3pm under 3.5 + Giannis Antetokounmpo 8+ reb,2,0.6894,0.5196,1.92,2.02,1.88,-0.0256,0.998,1.85-2.10
 MIA @ NOP,Ryan Conwell 3pm under 1.5 + Bam Adebayo 6+ reb,2,0.5926,0.4469,2.24,2.35,2.18,-0.0259,0.998,2.10-2.50
+MIA @ NOP,Klay Thompson 3pm under 3.5 + Jalen Green 10+ pr,2,0.707,0.5359,1.87,1.96,1.82,-0.027,0.998,1.65-1.85
 MIA @ NOP,MIA win + Bam Adebayo 15+ pts,2,0.519,0.5355,1.87,1.96,1.8,-0.0367,1.032,1.65-1.85
 MIA @ NOP,Derik Queen ast under 3.5 + Jeremiah Fears 10+ pa,2,0.6839,0.5316,1.88,1.98,1.81,-0.0385,0.997,1.65-1.85
 MIA @ NOP,MIA win + Bam Adebayo 6+ reb,2,0.5481,0.5673,1.76,1.85,1.64,-0.0684,0.999,1.50-1.65
 MIA @ NOP,MIA win + Giannis Antetokounmpo 8+ reb,2,0.5701,0.5897,1.7,1.78,1.58,-0.0704,0.997,1.50-1.65
-MIA @ NOP,Jeremiah Fears 15+ pa + Jalen Green 10+ pts,2,0.6762,0.6017,1.66,1.75,1.52,-0.0841,1.006,1.50-1.65
-MIA @ NOP,MIA win + Jalen Green 1+ 3pm,2,0.5187,0.5475,1.83,1.92,1.67,-0.0879,0.985,1.65-1.85
-DAL @ ATL,Onyeka Okongwu 18+ pa + Dyson Daniels 15+ pr,2,0.5619,0.4289,2.33,2.45,2.29,-0.0171,1.015,2.10-2.50
+MIA @ NOP,MIA win + Jalen Green 10+ pr,2,0.58,0.6033,1.66,1.74,1.53,-0.0793,0.989,1.50-1.65
+DAL @ ATL,Onyeka Okongwu 18+ pa + Dyson Daniels 15+ pr,2,0.5619,0.4242,2.36,2.48,2.33,-0.0123,1.015,2.10-2.50
 DAL @ ATL,CJ McCollum 19+ pra + Dyson Daniels 15+ pr,2,0.5486,0.4183,2.39,2.51,2.35,-0.0179,1.014,2.10-2.50
-DAL @ ATL,CJ McCollum 19+ pra + Onyeka Okongwu 10+ pts,2,0.5652,0.4317,2.32,2.43,2.27,-0.0207,1.012,2.10-2.50
-DAL @ ATL,Morez Johnson Jr. reb under 7.5 + Luguentz Dort 10+ pra,2,0.618,0.4754,2.1,2.21,2.03,-0.0357,0.998,1.85-2.10
-DAL @ ATL,Zaccharie Risacher pts under 13.5 + Luguentz Dort 10+ pra,2,0.6037,0.4673,2.14,2.25,2.06,-0.0364,1.0,1.85-2.10
-DAL @ ATL,Onyeka Okongwu 18+ pa + Luguentz Dort 10+ pra,2,0.611,0.4782,2.09,2.2,2.01,-0.0377,1.003,1.85-2.10
-DAL @ ATL,Dyson Daniels 15+ pr + CJ McCollum 1+ 3pm,2,0.7302,0.6141,1.63,1.71,1.52,-0.0683,1.001,1.50-1.65
-DAL @ ATL,Dyson Daniels 15+ pr + Zuby Ejiofor 4+ reb,2,0.697,0.5946,1.68,1.77,1.56,-0.0749,1.0,1.50-1.65
-DAL @ ATL,CJ McCollum 1+ 3pm + Zuby Ejiofor 4+ reb,2,0.692,0.6013,1.66,1.75,1.53,-0.0774,1.004,1.50-1.65
-DAL @ ATL,Dyson Daniels 15+ pr + Onyeka Okongwu 10+ pts + CJ McCollum 1+ 3pm,3,0.653,0.4999,2.0,2.1,1.82,-0.0911,1.01,1.65-1.85
-DAL @ ATL,Dyson Daniels 15+ pr + Onyeka Okongwu 10+ pts + Nickeil Alexander-Walker 2+ 3pm,3,0.663,0.517,1.93,2.03,1.75,-0.0939,1.014,1.65-1.85
-DAL @ ATL,Dyson Daniels 15+ pr + Onyeka Okongwu 10+ pts + Kingston Flemings 10+ pr,3,0.6991,0.5438,1.84,1.93,1.67,-0.0943,1.012,1.65-1.85
+DAL @ ATL,CJ McCollum 19+ pra + Onyeka Okongwu 10+ pts,2,0.5652,0.4297,2.33,2.44,2.28,-0.0189,1.012,2.10-2.50
+DAL @ ATL,Onyeka Okongwu 18+ pa + Luguentz Dort 10+ pra,2,0.611,0.4713,2.12,2.23,2.05,-0.0318,1.003,1.85-2.10
+DAL @ ATL,Morez Johnson Jr. pr under 19.5 + Luguentz Dort 10+ pra,2,0.606,0.463,2.16,2.27,2.09,-0.0327,0.998,1.85-2.10
+DAL @ ATL,Morez Johnson Jr. reb under 7.5 + Luguentz Dort 10+ pra,2,0.618,0.4738,2.11,2.22,2.04,-0.0345,0.998,1.85-2.10
+DAL @ ATL,Dyson Daniels 15+ pr + CJ McCollum 1+ 3pm,2,0.7302,0.6152,1.63,1.71,1.51,-0.0688,1.001,1.50-1.65
+DAL @ ATL,Dyson Daniels 15+ pr + Zuby Ejiofor 4+ reb,2,0.697,0.5969,1.68,1.76,1.55,-0.0763,1.0,1.50-1.65
+DAL @ ATL,CJ McCollum 1+ 3pm + Zuby Ejiofor 4+ reb,2,0.692,0.6048,1.65,1.74,1.52,-0.0794,1.004,1.50-1.65
+DAL @ ATL,Onyeka Okongwu 10+ pts + Dyson Daniels 15+ pr + CJ McCollum 1+ 3pm,3,0.653,0.4985,2.01,2.11,1.83,-0.09,1.01,1.65-1.85
+DAL @ ATL,Onyeka Okongwu 10+ pts + Dyson Daniels 15+ pr + Kingston Flemings 10+ pr,3,0.6991,0.5413,1.85,1.94,1.68,-0.0926,1.012,1.65-1.85
+DAL @ ATL,Dyson Daniels 15+ pr + CJ McCollum 1+ 3pm + Luguentz Dort 10+ pra,3,0.6919,0.5412,1.85,1.94,1.66,-0.1035,1.004,1.65-1.85
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Jake LaRavia ra under 6.5,2,0.5586,0.4114,2.43,2.55,2.4,-0.0113,1.005,2.10-2.50
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Jake LaRavia reb under 4.5,2,0.5239,0.3955,2.53,2.65,2.47,-0.0234,1.004,2.10-2.50
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + LAL win,2,0.4869,0.493,2.03,2.13,1.96,-0.0349,0.988,1.85-2.10
@@ -71,17 +71,17 @@ LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Luka Doncic 6+ ast,2,0.6753,0.5472,1.
 LAL @ CHI,LAL win + Austin Reaves 1+ 3pm,2,0.5177,0.6124,1.63,1.71,1.52,-0.0719,1.012,1.50-1.65
 LAL @ CHI,LAL win + Matisse Thybulle 1+ stl,2,0.4963,0.5929,1.69,1.77,1.54,-0.0876,0.998,1.50-1.65
 UTA @ OKC,Lauri Markkanen 3pm under 3.5 + OKC win,2,0.6275,0.5178,1.93,2.03,1.88,-0.0253,1.015,1.85-2.10
-UTA @ OKC,Keyonte George pra under 29.5 + OKC win,2,0.5115,0.4428,2.26,2.37,2.19,-0.0286,1.032,2.10-2.50
-UTA @ OKC,Keyonte George pa under 25.5 + OKC win,2,0.4964,0.4352,2.3,2.41,2.23,-0.0288,1.037,2.10-2.50
 UTA @ OKC,game under 228.5 + OKC win,2,0.3469,0.4324,2.31,2.43,2.24,-0.0306,1.027,2.10-2.50
+UTA @ OKC,Kenrich Williams 9+ pts + OKC win,2,0.5278,0.449,2.23,2.34,2.16,-0.0307,1.02,2.10-2.50
+UTA @ OKC,Lauri Markkanen pts under 18.5 + OKC win,2,0.4998,0.4317,2.32,2.43,2.24,-0.0323,1.027,2.10-2.50
 UTA @ OKC,Bennett Stirtz 12+ pa + OKC win,2,0.5424,0.4647,2.15,2.26,2.08,-0.0333,1.021,1.85-2.10
-UTA @ OKC,Lauri Markkanen 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6391,0.4944,2.02,2.12,1.95,-0.0379,0.999,1.85-2.10
+UTA @ OKC,Lauri Markkanen 3pm under 3.5 + Bennett Stirtz 10+ pra,2,0.6391,0.4955,2.02,2.12,1.94,-0.0387,0.999,1.85-2.10
 UTA @ OKC,Lauri Markkanen 3pm under 3.5 + Kenrich Williams 5+ pa,2,0.7002,0.5556,1.8,1.89,1.72,-0.0453,1.001,1.65-1.85
 UTA @ OKC,Lauri Markkanen 3pm under 3.5 + Jared McCain 10+ pts,2,0.677,0.5461,1.83,1.92,1.73,-0.0537,0.998,1.65-1.85
-UTA @ OKC,Kenrich Williams 10+ pa + Bennett Stirtz 1+ 3pm,2,0.5996,0.5074,1.97,2.07,1.84,-0.0677,1.004,1.65-1.85
-UTA @ OKC,Bennett Stirtz 10+ pra + OKC win + Kenrich Williams 10+ pra,3,0.6538,0.5553,1.8,1.89,1.61,-0.1079,1.009,1.50-1.65
+UTA @ OKC,Kenrich Williams 10+ pa + Bennett Stirtz 1+ 3pm,2,0.5996,0.5081,1.97,2.07,1.83,-0.0681,1.004,1.65-1.85
+UTA @ OKC,Bennett Stirtz 10+ pra + OKC win + Kenrich Williams 10+ pra,3,0.6538,0.5566,1.8,1.89,1.6,-0.1086,1.009,1.50-1.65
 UTA @ OKC,OKC win + Kenrich Williams 10+ pra + Jared McCain 15+ pa,3,0.6227,0.551,1.81,1.91,1.62,-0.1088,1.023,1.50-1.65
-UTA @ OKC,OKC win + Bennett Stirtz 1+ 3pm + Jared McCain 15+ pa,3,0.6169,0.5474,1.83,1.92,1.62,-0.1129,1.02,1.50-1.65
+UTA @ OKC,OKC win + Bennett Stirtz 1+ 3pm + Jared McCain 15+ pa,3,0.6169,0.5482,1.82,1.92,1.62,-0.1133,1.02,1.50-1.65
 BKN @ GSW,Julius Randle pts under 23.5 + Anthony Davis 1+ blk,2,0.5657,0.4257,2.35,2.47,2.29,-0.0259,0.998,2.10-2.50
 BKN @ GSW,Julius Randle pts under 23.5 + Yaxel Lendeborg 4+ reb,2,0.6114,0.4669,2.14,2.25,2.08,-0.0277,1.002,1.85-2.10
 BKN @ GSW,Julius Randle pa under 27.5 + Anthony Davis 1+ blk,2,0.5408,0.4124,2.42,2.55,2.34,-0.0335,0.996,2.10-2.50
