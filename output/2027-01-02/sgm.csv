@@ -57,14 +57,14 @@ DAL @ ATL,Luguentz Dort 3pm under 2.5 + Kingston Flemings 4+ ast,2,0.6182,0.5214
 DAL @ ATL,Corey Kispert 3pm under 2.5 + Kingston Flemings 10+ pa,2,0.6642,0.5583,1.79,1.88,1.66,-0.071,0.997,1.65-1.85
 DAL @ ATL,Luguentz Dort 3pm under 2.5 + Dyson Daniels 10+ pr,2,0.6929,0.5877,1.7,1.79,1.57,-0.0754,0.996,1.50-1.65
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Buddy Hield 3pm under 2.5,2,0.6298,0.4491,2.23,2.34,2.22,-0.002,1.002,2.10-2.50
-LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Jake LaRavia ra under 6.5,2,0.5594,0.4036,2.48,2.6,2.47,-0.0048,1.002,2.10-2.50
-LAL @ CHI,Buddy Hield ra under 5.5 + Quentin Grimes 5+ pa,2,0.586,0.455,2.2,2.31,2.12,-0.0346,1.0,2.10-2.50
+LAL @ CHI,Buddy Hield ra under 5.5 + Quentin Grimes 5+ pa,2,0.586,0.4531,2.21,2.32,2.13,-0.034,1.0,2.10-2.50
+LAL @ CHI,Buddy Hield ra under 5.5 + Quentin Grimes 5+ pr,2,0.5882,0.4539,2.2,2.31,2.13,-0.034,0.999,2.10-2.50
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Quentin Grimes 1+ 3pm,2,0.7054,0.5445,1.84,1.93,1.77,-0.0349,0.999,1.65-1.85
 LAL @ CHI,Nic Claxton ast under 2.5 + Quentin Grimes 5+ pr,2,0.6367,0.4989,2.0,2.1,1.92,-0.0418,0.999,1.85-2.10
-LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Buddy Hield 5+ pr,2,0.8045,0.634,1.58,1.66,1.51,-0.0419,1.0,1.50-1.65
 LAL @ CHI,Nic Claxton ast under 2.5 + Quentin Grimes 5+ pa,2,0.6339,0.4977,2.01,2.11,1.92,-0.0423,0.999,1.85-2.10
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Austin Reaves 1+ 3pm,2,0.7671,0.6056,1.65,1.73,1.58,-0.0425,1.0,1.50-1.65
-LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Luka Doncic 2+ 3pm,2,0.7898,0.6285,1.59,1.67,1.52,-0.0457,0.999,1.50-1.65
+LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Buddy Hield 5+ pa,2,0.7878,0.6238,1.6,1.68,1.53,-0.0439,0.999,1.50-1.65
+LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Norman Powell 10+ pts,2,0.7875,0.6268,1.6,1.68,1.52,-0.0456,0.999,1.50-1.65
 LAL @ CHI,Nic Claxton ast under 2.5 + Luka Doncic 4+ ast,2,0.6123,0.493,2.03,2.13,1.93,-0.0474,1.003,1.85-2.10
 LAL @ CHI,Matisse Thybulle 3pm under 1.5 + Austin Reaves 4+ ast,2,0.6863,0.5488,1.82,1.91,1.73,-0.0495,0.997,1.65-1.85
 LAL @ CHI,Nic Claxton ra under 10.5 + Quentin Grimes 5+ pr,2,0.6634,0.5337,1.87,1.97,1.78,-0.0524,0.998,1.65-1.85
@@ -103,14 +103,14 @@ SAC @ PHX,Domantas Sabonis pr under 24.5 + Jordan Goodwin 5+ pr,2,0.6261,0.5119,
 SAC @ PHX,Miles Bridges 3+ ast + Jordan Goodwin 5+ pr,2,0.5949,0.5256,1.9,2.0,1.75,-0.0825,1.002,1.65-1.85
 SAC @ PHX,Keegan Murray 3pm under 1.5 + Jordan Goodwin 5+ pr,2,0.6438,0.5627,1.78,1.87,1.63,-0.0832,1.0,1.50-1.65
 SAC @ PHX,PHX win + Miles Bridges 1+ 3pm + Keegan Murray 10+ pr,3,0.5953,0.5629,1.78,1.87,1.51,-0.1495,0.99,1.50-1.65
-BOS @ POR,Derrick White 3pm under 2.5 + Deni Avdija 1+ 3pm,2,0.5636,0.4399,2.27,2.39,2.19,-0.0381,1.001,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pr,2,0.6415,0.5014,1.99,2.09,1.91,-0.0404,0.999,1.85-2.10
-BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pa,2,0.5824,0.4546,2.2,2.31,2.11,-0.0406,0.999,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Donovan Clingan 5+ pa,2,0.6441,0.505,1.98,2.08,1.9,-0.0409,1.0,1.85-2.10
-BOS @ POR,Derrick White 3pm under 2.5 + Deni Avdija 4+ ast,2,0.5779,0.4559,2.19,2.3,2.1,-0.0422,1.001,2.10-2.50
-BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 1+ 3pm,2,0.6324,0.5032,1.99,2.09,1.9,-0.0442,1.002,1.85-2.10
-BOS @ POR,Deni Avdija 6+ ast + Toumani Camara 10+ pr,2,0.59,0.5085,1.97,2.06,1.83,-0.0715,1.004,1.65-1.85
-BOS @ POR,Deni Avdija 6+ ast + Toumani Camara 1+ 3pm,2,0.581,0.5097,1.96,2.06,1.81,-0.0762,1.006,1.65-1.85
-BOS @ POR,Deni Avdija 6+ ast + Donovan Clingan 5+ pa,2,0.5897,0.5097,1.96,2.06,1.81,-0.0762,1.0,1.65-1.85
-BOS @ POR,Deni Avdija 1+ 3pm + Toumani Camara 10+ pa + Donovan Clingan 15+ pra,3,0.6448,0.5482,1.82,1.92,1.6,-0.1249,1.012,1.50-1.65
-BOS @ POR,Toumani Camara 10+ pa + Deni Avdija 4+ ast + Donovan Clingan 15+ pra,3,0.6612,0.5682,1.76,1.85,1.53,-0.1287,1.011,1.50-1.65
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 15+ pra,2,0.5719,0.4371,2.29,2.4,2.22,-0.0318,1.0,2.10-2.50
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pa,2,0.5824,0.4462,2.24,2.35,2.17,-0.0337,0.999,2.10-2.50
+BOS @ POR,Derrick White pa under 21.5 + Toumani Camara 15+ pra,2,0.5591,0.429,2.33,2.45,2.25,-0.0354,0.998,2.10-2.50
+BOS @ POR,Derrick White 3pm under 2.5 + Toumani Camara 10+ pr,2,0.6415,0.497,2.01,2.11,1.94,-0.0372,0.999,1.85-2.10
+BOS @ POR,Derrick White pa under 21.5 + Toumani Camara 10+ pr,2,0.6273,0.488,2.05,2.15,1.97,-0.0404,0.998,1.85-2.10
+BOS @ POR,Derrick White 3pm under 2.5 + Donovan Clingan 5+ pa,2,0.6441,0.5077,1.97,2.07,1.89,-0.0428,1.0,1.85-2.10
+BOS @ POR,Derrick White pts under 16.5 + Deni Avdija 20+ pra,2,0.6251,0.5114,1.96,2.05,1.84,-0.0585,0.999,1.65-1.85
+BOS @ POR,Deni Avdija 6+ ast + Toumani Camara 1+ 3pm,2,0.581,0.5051,1.98,2.08,1.84,-0.0715,1.006,1.65-1.85
+BOS @ POR,Deni Avdija 6+ ast + Donovan Clingan 5+ pa,2,0.5897,0.5096,1.96,2.06,1.82,-0.0746,1.0,1.65-1.85
+BOS @ POR,Toumani Camara 10+ pa + Deni Avdija 1+ 3pm + Donovan Clingan 15+ pra,3,0.6448,0.5416,1.85,1.94,1.62,-0.1208,1.012,1.50-1.65
+BOS @ POR,Toumani Camara 10+ pa + Deni Avdija 4+ ast + Donovan Clingan 15+ pra,3,0.6612,0.5614,1.78,1.87,1.56,-0.1246,1.011,1.50-1.65
